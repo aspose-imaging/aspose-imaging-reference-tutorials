@@ -175,20 +175,20 @@ Készen állsz a megvalósításra? Látogass el a [Aspose.Imaging dokumentáci�
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging legújabb verziója Java-hoz?**  
-   - A legújabb verzió az írás idején a 25.5, de a frissítésekért ellenőrizd a hivatalos weboldalt.
+**Mi az Aspose.Imaging legújabb verziója Java-hoz?**  
+A legújabb verzió az írás idején a 25.5, de a frissítésekért ellenőrizd a hivatalos weboldalt.
 
-2. **Hogyan kezelhetek hatékonyan nagy képfájlokat Java-ban?**  
-   - Használjon memóriahatékony technikákat, például a képek darabokban történő feldolgozását és az erőforrások körültekintő kezelését.
+**Hogyan kezelhetek hatékonyan nagy képfájlokat Java-ban?**  
+Használjon memóriahatékony technikákat, például a képek darabokban történő feldolgozását és az erőforrások körültekintő kezelését.
 
-3. **Használható az Aspose.Imaging más Java keretrendszerekkel?**  
-   - Igen, jól integrálható a Spring Boot-tal, a Java EE-vel és másokkal.
+**Használható az Aspose.Imaging más Java keretrendszerekkel?**  
+Igen, jól integrálható a Spring Boot-tal, a Java EE-vel és másokkal.
 
-4. **Milyen licencopciók vannak az Aspose.Imaginghez?**  
-   - Ideiglenes licencet szerezhet kiértékeléshez, vagy teljes licencet vásárolhat éles használatra.
+**Milyen licencopciók vannak az Aspose.Imaginghez?**  
+Ideiglenes licencet szerezhet kiértékeléshez, vagy teljes licencet vásárolhat éles használatra.
 
-5. **Hol találok támogatást, ha problémákba ütközöm?**  
-   - Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/imaging/14) a közösségi és hivatalos támogatásért.
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/imaging/14) a közösségi és hivatalos támogatásért.
 
 ## Erőforrás
 

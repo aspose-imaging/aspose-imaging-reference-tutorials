@@ -221,34 +221,32 @@ try (Image image = Image.load(dataDir + "aspose-logo.jpg")) {
 
 ## 常見問答
 
-**Q1：如何在我的專案中安裝 Aspose.Imaging？**  
-A1：您可以如本教學所示，透過 Maven 或 Gradle 相依性加入。更多細節請參考 [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/java/)。
+**Q1: 如何在我的專案中安裝 Aspose.Imaging？**  
+A1: 您可以如本教學所示，透過 Maven 或 Gradle 相依性加入。更多細節請參考 [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/java/)。
 
-**Q2：使用 Aspose.Imaging 快取影像有什麼好處？**  
-A2：快取可減少重複載入作業，從而提升應用程式效能與回應時間。
+**Q2: 使用 Aspose.Imaging 快取影像有什麼好處？**  
+A2: 快取可減少重複載入作業，從而提升應用程式效能與回應時間。
 
-**Q3：我可以在不失去長寬比的情況下使用 Aspose.Imaging 調整影像大小嗎？**  
-A3：可以，使用如 `resizeWidthProportionally` 或 `resizeHeightProportionally` 等方法，即可在調整大小時保持原始長寬比。
+**Q3: 我可以在不失去長寬比的情況下使用 Aspose.Imaging 調整影像大小嗎？**  
+A3: 可以，使用如 `resizeWidthProportionally` 或 `resizeHeightProportionally` 等方法，即可在調整大小時保持原始長寬比。
 
-**Q4：如何使用 Aspose.Imaging 以不同格式儲存影像？**  
-A4：使用特定的選項類別，如 `PngOptions`、`JpegOptions` 等，來設定並儲存不同格式的影像。
+**Q4: 如何使用 Aspose.Imaging 以不同格式儲存影像？**  
+A4: 使用特定的選項類別，如 `PngOptions`、`JpegOptions` 等，來設定並儲存不同格式的影像。
 
-**Q5：如果我的影像處理應用程式執行緩慢，我該怎麼辦？**  
-A5：確保在載入後快取影像，使用比例調整方法有效率地調整大小，並透過即時釋放資源來有效管理記憶體。
+**Q5: 如果我的影像處理應用程式執行緩慢，我該怎麼辦？**  
+A5: 確保在載入後快取影像，使用比例調整方法有效率地調整大小，並透過即時釋放資源來有效管理記憶體。
 
-## 常見問題
+**Q6: Aspose.Imaging 適合大規模批次處理嗎？**  
+A6: 絕對適合。結合快取與串流 API，您可以以最小記憶體開銷處理數千張影像。
 
-**Q：Aspose.Imaging 適合大規模批次處理嗎？**  
-A：絕對適合。結合快取與串流 API，您可以以最小記憶體開銷處理數千張影像。
+**Q7: 此函式庫支援動畫 GIF 的調整大小嗎？**  
+A7: 支援，Aspose.Imaging 能在調整大小時保留動畫框格資料。
 
-**Q：此函式庫支援動畫 GIF 的調整大小嗎？**  
-A：支援，Aspose.Imaging 能在調整大小時保留動畫框格資料。
+**Q8: 我可以將此工作流程整合到 Spring Boot 服務中嗎？**  
+A8: 當然可以。只需將影像處理程式碼注入服務 Bean，並提供 REST 端點以即時最佳化。
 
-**Q：我可以將此工作流程整合到 Spring Boot 服務中嗎？**  
-A：當然可以。只需將影像處理程式碼注入服務 Bean，並提供 REST 端點以即時最佳化。
-
-**Q：開發與正式環境在授權上有何限制？**  
-A：免費試用版在開發與測試階段無限制。正式環境部署則需購買授權，或使用臨時授權進行短期評估。
+**Q9: 開發與正式環境在授權上有何限制？**  
+A9: 免費試用版在開發與測試階段無限制。正式環境部署則需購買授權，或使用臨時授權進行短期評估。
 
 ## 結論
 

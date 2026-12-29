@@ -126,16 +126,21 @@ In deze handleiding hebt u geleerd hoe u de grootte van afbeeldingen kunt aanpas
 Overweeg als volgende stap om andere functies van Aspose.Imaging te verkennen of verdiep je verder in beeldverwerkingstechnieken. Klaar om het uit te proberen? Begin met de implementatie van deze oplossing in een klein project en breid het vervolgens uit!
 
 ## FAQ-sectie
-1. **Wat is Lanczos resampling?**
-   - Een geavanceerd algoritme voor het aanpassen van de afbeeldingsgrootte, waardoor kwaliteitsverlies tot een minimum wordt beperkt.
-2. **Kan ik met Aspose.Imaging de grootte van niet-JPEG-formaten aanpassen?**
-   - Ja, Aspose.Imaging ondersteunt verschillende formaten zoals PNG, BMP en TIFF.
-3. **Bestaat er een limiet aan de afbeeldingsafmetingen bij het wijzigen van het formaat?**
-   - Er is geen specifieke limiet, maar houd rekening met het geheugengebruik bij zeer grote afbeeldingen.
-4. **Hoe ga ik om met uitzonderingen in mijn code?**
-   - Gebruik try-catch-blokken in uw beeldverwerkingslogica om fouten op een elegante manier te beheren.
-5. **Waar kan ik meer informatie over Aspose.Imaging vinden?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/imaging/net/) voor uitgebreide handleidingen en voorbeelden.
+
+**Wat is Lanczos resampling?**  
+Een geavanceerd algoritme voor het aanpassen van de afbeeldingsgrootte, waardoor kwaliteitsverlies tot een minimum wordt beperkt.
+
+**Kan ik met Aspose.Imaging de grootte van niet-JPEG-formaten aanpassen?**  
+Ja, Aspose.Imaging ondersteunt verschillende formaten zoals PNG, BMP en TIFF.
+
+**Bestaat er een limiet aan de afbeeldingsafmetingen bij het wijzigen van het formaat?**  
+Er is geen specifieke limiet, maar houd rekening met het geheugengebruik bij zeer grote afbeeldingen.
+
+**Hoe ga ik om met uitzonderingen in mijn code?**  
+Gebruik try-catch-blokken in uw beeldverwerkingslogica om fouten op een elegante manier te beheren.
+
+**Waar kan ik meer informatie over Aspose.Imaging vinden?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/imaging/net/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 - **Documentatie**: https://reference.aspose.com/imaging/net/

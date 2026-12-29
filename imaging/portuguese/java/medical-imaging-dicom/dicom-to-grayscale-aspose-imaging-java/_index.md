@@ -126,20 +126,20 @@ Aplicar escala de cinza em imagens DICOM com o Aspose.Imaging Java é um process
 
 ## Seção de perguntas frequentes
 
-**P1: Quais são os requisitos de sistema para usar o Aspose.Imaging Java?**
-- Requer JDK 8 ou superior e pode ser executado em qualquer plataforma suportada por Java.
+**Quais são os requisitos de sistema para usar o Aspose.Imaging Java?**  
+Requer JDK 8 ou superior e pode ser executado em qualquer plataforma suportada por Java.
 
-**P2: Posso processar imagens não DICOM com esta configuração?**
-- Sim, o Aspose.Imaging suporta vários formatos de imagem além do DICOM.
+**Posso processar imagens não DICOM com esta configuração?**  
+Sim, o Aspose.Imaging suporta vários formatos de imagem além do DICOM.
 
-**T3: Como lidar com arquivos de imagem grandes de forma eficiente?**
-- Utilize o processamento em lote e otimize o uso de memória, conforme discutido na seção de desempenho.
+**Como lidar com arquivos de imagem grandes de forma eficiente?**  
+Utilize o processamento em lote e otimize o uso de memória, conforme discutido na seção de desempenho.
 
-**T4: Quais opções de licenciamento estão disponíveis para o Aspose.Imaging Java?**
-- As opções incluem um teste gratuito, uma licença temporária para avaliação ou a compra de uma licença completa.
+**Quais opções de licenciamento estão disponíveis para o Aspose.Imaging Java?**  
+As opções incluem um teste gratuito, uma licença temporária para avaliação ou a compra de uma licença completa.
 
-**P5: Há alguma limitação no recurso de escala de cinza?**
-- O recurso geralmente é robusto, mas sempre teste com seus tipos de imagem e dados específicos.
+**Há alguma limitação no recurso de escala de cinza?**  
+O recurso geralmente é robusto, mas sempre teste com seus tipos de imagem e dados específicos.
 
 ## Recursos
 

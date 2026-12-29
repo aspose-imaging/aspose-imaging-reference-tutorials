@@ -169,20 +169,20 @@ Como próximos passos, tente integrar esse recurso a um projeto existente ou exp
 
 ## Seção de perguntas frequentes
 
-1. **Posso processar arquivos TIFF maiores que 4 GB com o Aspose.Imaging?**
-   - Sim, o Aspose.Imaging foi projetado para lidar com arquivos grandes de forma eficiente.
+**Posso processar arquivos TIFF maiores que 4 GB com o Aspose.Imaging?**  
+Sim, o Aspose.Imaging foi projetado para lidar com arquivos grandes de forma eficiente.
 
-2. **Existe algum custo associado ao uso do Aspose.Imaging?**
-   - Embora a biblioteca ofereça um teste gratuito, o uso contínuo além do período de teste exige a compra de uma licença.
+**Existe algum custo associado ao uso do Aspose.Imaging?**  
+Embora a biblioteca ofereça um teste gratuito, o uso contínuo além do período de teste exige a compra de uma licença.
 
-3. **Como soluciono erros ao carregar imagens TIFF?**
-   - Verifique se o caminho do arquivo está correto e se você instalou todas as dependências corretamente. Verifique se há exceções geradas durante a execução.
+**Como soluciono erros ao carregar imagens TIFF?**  
+Verifique se o caminho do arquivo está correto e se você instalou todas as dependências corretamente. Verifique se há exceções geradas durante a execução.
 
-4. **O Aspose.Imaging pode lidar com outros formatos de imagem além de TIFF?**
-   - Com certeza! O Aspose.Imaging suporta uma ampla variedade de formatos de imagem, incluindo JPEG, PNG, BMP e muito mais.
+**O Aspose.Imaging pode lidar com outros formatos de imagem além de TIFF?**  
+Com certeza! O Aspose.Imaging suporta uma ampla variedade de formatos de imagem, incluindo JPEG, PNG, BMP e muito mais.
 
-5. **Quais são os requisitos de sistema para usar o Aspose.Imaging em Java?**
-   - É necessário um JDK compatível, juntamente com um IDE ou ferramentas de linha de comando para executar seus aplicativos Java.
+**Quais são os requisitos de sistema para usar o Aspose.Imaging em Java?**  
+É necessário um JDK compatível, juntamente com um IDE ou ferramentas de linha de comando para executar seus aplicativos Java.
 
 ## Recursos
 

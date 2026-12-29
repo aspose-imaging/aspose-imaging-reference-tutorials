@@ -181,20 +181,20 @@ Próbáld ki ezt a megoldást egy projektben még ma, és nézd meg, hogyan emel
 
 ## GYIK szekció (H2)
 
-1. **Hogyan kezeljem a fájlok betöltése közben fellépő hibákat?**
-   - Győződjön meg arról, hogy az EMF útvonala helyes és elérhető.
+**Hogyan kezeljem a fájlok betöltése közben fellépő hibákat?**  
+Győződjön meg arról, hogy az EMF útvonala helyes és elérhető.
 
-2. **Több fájlt is konvertálhatok egyszerre?**
-   - Igen, a hatékonyság érdekében alkalmazzon kötegelt feldolgozást.
+**Több fájlt is konvertálhatok egyszerre?**  
+Igen, a hatékonyság érdekében alkalmazzon kötegelt feldolgozást.
 
-3. **Mik a long tail kulcsszavak az Aspose.Imaginghez?**
-   - „Aspose.Imaging Java konverziós példák” vagy „EMF konvertálása SVG-vé Java-ban”.
+**Mik a long tail kulcsszavak az Aspose.Imaginghez?**  
+„Aspose.Imaging Java konverziós példák” vagy „EMF konvertálása SVG-vé Java-ban”.
 
-4. **Ingyenes az Aspose.Imaging?**
-   - könyvtár próbalicenccel érhető el; a teljes funkciókhoz vásárlás szükséges.
+**Ingyenes az Aspose.Imaging?**  
+könyvtár próbalicenccel érhető el; a teljes funkciókhoz vásárlás szükséges.
 
-5. **Hol kaphatok támogatást, ha szükségem van rá?**
-   - Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/c/imaging/14) segítségért.
+**Hol kaphatok támogatást, ha szükségem van rá?**  
+Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/c/imaging/14) segítségért.
 
 ## Erőforrás
 

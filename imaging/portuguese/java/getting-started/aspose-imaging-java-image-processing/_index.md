@@ -167,20 +167,20 @@ Pronto para levar suas habilidades em processamento de imagens para o próximo n
 
 ## Seção de perguntas frequentes
 
-1. **Como posso lidar com imagens grandes sem ficar sem memória?**
-   - Usar `setBufferSizeHint()` para gerenciar o uso de memória de forma eficaz.
+**Como posso lidar com imagens grandes sem ficar sem memória?**  
+Usar `setBufferSizeHint()` para gerenciar o uso de memória de forma eficaz.
 
-2. **O Aspose.Imaging pode ser usado para processamento em lote?**
-   - Sim, você pode percorrer vários arquivos e aplicar as mesmas etapas de processamento.
+**O Aspose.Imaging pode ser usado para processamento em lote?**  
+Sim, você pode percorrer vários arquivos e aplicar as mesmas etapas de processamento.
 
-3. **Quais são os benefícios de usar o dithering FloydSteinberg?**
-   - Ele reduz faixas de cores e cria gradientes mais suaves nas imagens.
+**Quais são os benefícios de usar o dithering FloydSteinberg?**  
+Ele reduz faixas de cores e cria gradientes mais suaves nas imagens.
 
-4. **O Aspose.Imaging é adequado para aplicações em tempo real?**
-   - Embora otimizado para desempenho, considere restrições de recursos quando usado em cenários em tempo real.
+**O Aspose.Imaging é adequado para aplicações em tempo real?**  
+Embora otimizado para desempenho, considere restrições de recursos quando usado em cenários em tempo real.
 
-5. **Como obtenho uma licença temporária para testes?**
-   - Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária.
+**Como obtenho uma licença temporária para testes?**  
+Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária.
 
 ## Recursos
 

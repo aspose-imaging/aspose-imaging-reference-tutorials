@@ -156,16 +156,20 @@ Redo att testa dessa tekniker? Implementera dem i ditt nästa projekt och upplev
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Imaging för .NET till?**
-   - Den används för att skapa, redigera och konvertera bilder programmatiskt i .NET-applikationer.
-2. **Hur installerar jag Aspose.Imaging i mitt .NET-projekt?**
-   - Använd .NET CLI eller pakethanteraren med `dotnet add package Aspose.Imaging` eller `Install-Package Aspose.Imaging`.
-3. **Kan jag skapa anpassade former i bilder med Aspose.Imaging?**
-   - Ja, du kan rita olika former som ellipser och polygoner med hjälp av grafikobjektet.
-4. **Vilka är fördelarna med att använda en gradientpensel i bildbehandling?**
-   - Övertoningspenslar ger visuellt intresse och djup till grafik genom att blanda färger smidigt.
-5. **Hur hanterar jag licenser för Aspose.Imaging?**
-   - Skaffa en gratis provperiod, en tillfällig licens eller köp en fullständig licens beroende på dina behov.
+**Vad används Aspose.Imaging för .NET till?**  
+Den används för att skapa, redigera och konvertera bilder programmatiskt i .NET-applikationer.
+
+**Hur installerar jag Aspose.Imaging i mitt .NET-projekt?**  
+Använd .NET CLI eller pakethanteraren med `dotnet add package Aspose.Imaging` eller `Install-Package Aspose.Imaging`.
+
+**Kan jag skapa anpassade former i bilder med Aspose.Imaging?**  
+Ja, du kan rita olika former som ellipser och polygoner med hjälp av grafikobjektet.
+
+**Vilka är fördelarna med att använda en gradientpensel i bildbehandling?**  
+Övertoningspenslar ger visuellt intresse och djup till grafik genom att blanda färger smidigt.
+
+**Hur hanterar jag licenser för Aspose.Imaging?**  
+Skaffa en gratis provperiod, en tillfällig licens eller köp en fullständig licens beroende på dina behov.
 
 ## Resurser
 

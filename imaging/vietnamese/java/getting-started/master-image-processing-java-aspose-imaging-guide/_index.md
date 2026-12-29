@@ -200,20 +200,20 @@ Bây giờ bạn đã thành thạo các kỹ thuật thiết yếu khi sử d�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phiên bản Java tối thiểu cần có cho Aspose.Imaging là bao nhiêu?**
-   - Nên sử dụng JDK 8 trở lên để đảm bảo khả năng tương thích và truy cập vào tất cả các tính năng của thư viện.
+**Phiên bản Java tối thiểu cần có cho Aspose.Imaging là bao nhiêu?**  
+Nên sử dụng JDK 8 trở lên để đảm bảo khả năng tương thích và truy cập vào tất cả các tính năng của thư viện.
 
-2. **Tôi có thể áp dụng giấy phép vào đơn đăng ký của mình như thế nào?**
-   - Thiết lập giấy phép của bạn bằng cách sử dụng `License.setLicense("path/to/license")` trước khi xử lý bất kỳ hình ảnh nào.
+**Tôi có thể áp dụng giấy phép vào đơn đăng ký của mình như thế nào?**  
+Thiết lập giấy phép của bạn bằng cách sử dụng `License.setLicense("path/to/license")` trước khi xử lý bất kỳ hình ảnh nào.
 
-3. **Tôi có thể xử lý định dạng PNG và JPEG cùng lúc không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng khác nhau bao gồm PNG và JPEG một cách liền mạch.
+**Tôi có thể xử lý định dạng PNG và JPEG cùng lúc không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng khác nhau bao gồm PNG và JPEG một cách liền mạch.
 
-4. **Những vấn đề thường gặp khi tải hình ảnh là gì?**
-   - Đảm bảo đường dẫn hình ảnh là chính xác và bạn có quyền đọc đối với thư mục.
+**Những vấn đề thường gặp khi tải hình ảnh là gì?**  
+Đảm bảo đường dẫn hình ảnh là chính xác và bạn có quyền đọc đối với thư mục.
 
-5. **Làm thế nào để tối ưu hóa hiệu suất cho hình ảnh lớn?**
-   - Hãy cân nhắc việc thay đổi kích thước hình ảnh trước khi xử lý hoặc sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả.
+**Làm thế nào để tối ưu hóa hiệu suất cho hình ảnh lớn?**  
+Hãy cân nhắc việc thay đổi kích thước hình ảnh trước khi xử lý hoặc sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả.
 
 ## Tài nguyên
 

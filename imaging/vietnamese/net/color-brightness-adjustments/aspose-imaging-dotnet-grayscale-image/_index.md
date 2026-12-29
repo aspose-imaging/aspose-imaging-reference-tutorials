@@ -132,20 +132,20 @@ Sẵn sàng triển khai các giải pháp này trong dự án của riêng bạ
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Làm thế nào để thiết lập Aspose.Imaging trên máy Mac?**
-- A: Bạn có thể sử dụng .NET Core, một nền tảng đa nền tảng, cho phép bạn chạy Aspose.Imaging trên macOS.
+**Câu hỏi 1: Làm thế nào để thiết lập Aspose.Imaging trên máy Mac?**  
+Bạn có thể sử dụng .NET Core, một nền tảng đa nền tảng, cho phép bạn chạy Aspose.Imaging trên macOS.
 
-**Câu hỏi 2: Aspose.Imaging có thể xử lý hình ảnh lớn một cách hiệu quả không?**
-- A: Có, với khả năng quản lý bộ nhớ đệm và bộ nhớ phù hợp, nó có thể xử lý hình ảnh lớn một cách hiệu quả.
+**Câu hỏi 2: Aspose.Imaging có thể xử lý hình ảnh lớn một cách hiệu quả không?**  
+Có, với khả năng quản lý bộ nhớ đệm và bộ nhớ phù hợp, nó có thể xử lý hình ảnh lớn một cách hiệu quả.
 
-**Câu hỏi 3: Có giới hạn số lần chuyển đổi hình ảnh mà tôi có thể thực hiện không?**
-- A: Không có giới hạn nào được đặt ra; tuy nhiên, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống của bạn.
+**Câu hỏi 3: Có giới hạn số lần chuyển đổi hình ảnh mà tôi có thể thực hiện không?**  
+Không có giới hạn nào được đặt ra; tuy nhiên, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống của bạn.
 
-**Câu hỏi 4: Tôi sẽ nhận được hỗ trợ như thế nào nếu gặp sự cố với Aspose.Imaging?**
-- A: Bạn có thể liên hệ thông qua diễn đàn hỗ trợ chính thức của họ để được trợ giúp.
+**Câu hỏi 4: Tôi sẽ nhận được hỗ trợ như thế nào nếu gặp sự cố với Aspose.Imaging?**  
+Bạn có thể liên hệ thông qua diễn đàn hỗ trợ chính thức của họ để được trợ giúp.
 
-**Câu hỏi 5: Một số lỗi thường gặp khi sử dụng Aspose.Imaging cho .NET là gì?**
-- A: Không lưu trữ đệm những hình ảnh thường xuyên truy cập hoặc không quản lý bộ nhớ đúng cách có thể dẫn đến các vấn đề về hiệu suất.
+**Câu hỏi 5: Một số lỗi thường gặp khi sử dụng Aspose.Imaging cho .NET là gì?**  
+Không lưu trữ đệm những hình ảnh thường xuyên truy cập hoặc không quản lý bộ nhớ đúng cách có thể dẫn đến các vấn đề về hiệu suất.
 
 ## Tài nguyên
 Để biết thêm thông tin chi tiết và tài nguyên, hãy kiểm tra những thông tin sau:

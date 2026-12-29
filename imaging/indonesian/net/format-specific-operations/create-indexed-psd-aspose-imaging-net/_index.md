@@ -128,16 +128,21 @@ Anda kini telah menguasai dasar-dasar pembuatan file PSD terindeks dengan Aspose
 Siap untuk mengeksplorasi lebih jauh? Cobalah menerapkan solusinya dalam skenario dunia nyata!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Imaging untuk .NET?**
-   - Pustaka canggih yang memungkinkan pengembang untuk memanipulasi format gambar, termasuk berkas PSD.
-2. **Dapatkah saya menggunakan Aspose.Imaging untuk proyek komersial?**
-   - Ya, tetapi Anda harus memperoleh lisensi yang sesuai dari [Asumsikan](https://purchase.aspose.com/buy).
-3. **Bagaimana cara mengurangi ukuran berkas PSD menggunakan Aspose.Imaging?**
-   - Gunakan kompresi RLE dan warna terindeks untuk meminimalkan ukuran file secara efektif.
-4. **Apa sajakah alternatif untuk Aspose.Imaging untuk .NET?**
-   - Pertimbangkan pustaka seperti ImageMagick atau Magick.NET, tergantung pada kebutuhan spesifik Anda.
-5. **Bagaimana saya dapat menangani gambar besar dengan Aspose.Imaging?**
-   - Optimalkan penggunaan memori dengan membuang objek dengan benar dan menggunakan metode kompresi yang efisien.
+
+**Apa itu Aspose.Imaging untuk .NET?**  
+Pustaka canggih yang memungkinkan pengembang untuk memanipulasi format gambar, termasuk berkas PSD.
+
+**Dapatkah saya menggunakan Aspose.Imaging untuk proyek komersial?**  
+Ya, tetapi Anda harus memperoleh lisensi yang sesuai dari [Asumsikan](https://purchase.aspose.com/buy).
+
+**Bagaimana cara mengurangi ukuran berkas PSD menggunakan Aspose.Imaging?**  
+Gunakan kompresi RLE dan warna terindeks untuk meminimalkan ukuran file secara efektif.
+
+**Apa sajakah alternatif untuk Aspose.Imaging untuk .NET?**  
+Pertimbangkan pustaka seperti ImageMagick atau Magick.NET, tergantung pada kebutuhan spesifik Anda.
+
+**Bagaimana saya dapat menangani gambar besar dengan Aspose.Imaging?**  
+Optimalkan penggunaan memori dengan membuang objek dengan benar dan menggunakan metode kompresi yang efisien.
 
 ## Sumber daya
 - **Dokumentasi:** [Aspose.Imaging untuk .NET](https://reference.aspose.com/imaging/net/)

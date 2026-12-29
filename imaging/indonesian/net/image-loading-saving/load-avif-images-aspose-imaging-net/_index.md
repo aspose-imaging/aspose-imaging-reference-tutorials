@@ -130,16 +130,20 @@ Anda kini telah mempelajari cara memuat gambar AVIF menggunakan Aspose.Imaging u
 
 ## Bagian FAQ
 
-1. **Apa manfaat utama menggunakan AVIF dibandingkan format gambar lainnya?**
-   - AVIF menyediakan kompresi unggul tanpa kehilangan kualitas, membuatnya ideal untuk penggunaan web.
-2. **Bagaimana cara menangani file AVIF besar secara efisien dengan Aspose.Imaging?**
-   - Gunakan pemrosesan asinkron dan optimalkan manajemen memori untuk menangani file yang lebih besar secara efektif.
-3. **Bisakah saya mengonversi gambar AVIF ke format lain menggunakan Aspose.Imaging?**
-   - Ya, Anda dapat mengonversi gambar AVIF ke berbagai format lain seperti JPEG, PNG, atau BMP.
-4. **Apa yang harus saya lakukan jika gambar gagal dimuat di aplikasi saya?**
-   - Periksa jalur file, pastikan izin yang benar, dan verifikasi bahwa lingkungan Anda disiapkan dengan benar untuk menangani file AVIF.
-5. **Apakah Aspose.Imaging cocok untuk aplikasi tingkat perusahaan?**
-   - Tentu saja! Rangkaian fiturnya yang tangguh membuatnya ideal untuk proyek kecil dan solusi perusahaan berskala besar.
+**Apa manfaat utama menggunakan AVIF dibandingkan format gambar lainnya?**  
+AVIF menyediakan kompresi unggul tanpa kehilangan kualitas, membuatnya ideal untuk penggunaan web.
+
+**Bagaimana cara menangani file AVIF besar secara efisien dengan Aspose.Imaging?**  
+Gunakan pemrosesan asinkron dan optimalkan manajemen memori untuk menangani file yang lebih besar secara efektif.
+
+**Bisakah saya mengonversi gambar AVIF ke format lain menggunakan Aspose.Imaging?**  
+Ya, Anda dapat mengonversi gambar AVIF ke berbagai format lain seperti JPEG, PNG, atau BMP.
+
+**Apa yang harus saya lakukan jika gambar gagal dimuat di aplikasi saya?**  
+Periksa jalur file, pastikan izin yang benar, dan verifikasi bahwa lingkungan Anda disiapkan dengan benar untuk menangani file AVIF.
+
+**Apakah Aspose.Imaging cocok untuk aplikasi tingkat perusahaan?**  
+Tentu saja! Rangkaian fiturnya yang tangguh membuatnya ideal untuk proyek kecil dan solusi perusahaan berskala besar.
 
 ## Sumber daya
 

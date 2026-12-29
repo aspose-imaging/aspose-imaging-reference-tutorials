@@ -169,16 +169,20 @@ Sind Sie bereit, Ihre neu erworbenen Fähigkeiten in die Tat umzusetzen? Probier
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Imaging für .NET verwendet?**
-   - Es handelt sich um eine vielseitige Bibliothek zur Bildbearbeitung, einschließlich Formatkonvertierung, Bearbeitung und Verarbeitung in .NET-Anwendungen.
-2. **Wie konvertiere ich andere Formate mit Aspose.Imaging?**
-   - Ähnlich wie bei WMF zu WebP konfigurieren Sie spezifische Rasterungsoptionen für das gewünschte Ausgabeformat und verwenden Sie entsprechende `ImageOptionsBase` Klassen.
-3. **Kann Aspose.Imaging Stapelbildkonvertierungen verarbeiten?**
-   - Ja, Sie können ein Verzeichnis mit Bildern durchlaufen und programmgesteuert eine Konvertierungslogik auf jede Datei anwenden.
-4. **Welche Probleme treten häufig beim Laden von Bildern in .NET auf?**
-   - Probleme entstehen oft durch falsche Pfade oder nicht unterstützte Formate. Stellen Sie sicher, dass Ihr Setup den Anforderungen der Bibliothek entspricht.
-5. **Ist Aspose.Imaging für kommerzielle Projekte geeignet?**
-   - Auf jeden Fall, es unterstützt eine breite Palette an Funktionen und ist unter verschiedenen Lizenzoptionen für unterschiedliche Projektgrößen verfügbar.
+**Wofür wird Aspose.Imaging für .NET verwendet?**  
+Es handelt sich um eine vielseitige Bibliothek zur Bildbearbeitung, einschließlich Formatkonvertierung, Bearbeitung und Verarbeitung in .NET-Anwendungen.
+
+**Wie konvertiere ich andere Formate mit Aspose.Imaging?**  
+Ähnlich wie bei WMF zu WebP konfigurieren Sie spezifische Rasterungsoptionen für das gewünschte Ausgabeformat und verwenden Sie entsprechende `ImageOptionsBase` Klassen.
+
+**Kann Aspose.Imaging Stapelbildkonvertierungen verarbeiten?**  
+Ja, Sie können ein Verzeichnis mit Bildern durchlaufen und programmgesteuert eine Konvertierungslogik auf jede Datei anwenden.
+
+**Welche Probleme treten häufig beim Laden von Bildern in .NET auf?**  
+Probleme entstehen oft durch falsche Pfade oder nicht unterstützte Formate. Stellen Sie sicher, dass Ihr Setup den Anforderungen der Bibliothek entspricht.
+
+**Ist Aspose.Imaging für kommerzielle Projekte geeignet?**  
+Auf jeden Fall, es unterstützt eine breite Palette an Funktionen und ist unter verschiedenen Lizenzoptionen für unterschiedliche Projektgrößen verfügbar.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

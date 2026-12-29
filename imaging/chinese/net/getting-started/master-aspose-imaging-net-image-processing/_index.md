@@ -145,16 +145,21 @@ Aspose.Imaging 可用于各种实际场景，例如：
 **号召性用语**：在您的下一个项目中实现这些功能并看看它们带来的不同！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Imaging .NET？**
-   - 一个强大的库，用于处理 .NET 应用程序中的各种图像处理任务。
-2. **如何安装 Aspose.Imaging？**
-   - 使用提供的 CLI、包管理器命令或通过 NuGet UI，如前所述。
-3. **我可以在商业项目中使用 Aspose.Imaging 吗？**
-   - 是的，但请确保您拥有适当的商业使用许可证。
-4. **Aspose.Imaging 支持哪些文件格式？**
-   - 它支持超过 100 种图像格式，包括 JPEG、PNG、GIF 等。
-5. **如何解决 Aspose.Imaging 的常见问题？**
-   - 参考 [Aspose 的支持论坛](https://forum.aspose.com/c/imaging/14) 寻找解决方案或查看其详细文档。
+
+**什么是 Aspose.Imaging .NET？**  
+一个强大的库，用于处理 .NET 应用程序中的各种图像处理任务。
+
+**如何安装 Aspose.Imaging？**  
+使用提供的 CLI、包管理器命令或通过 NuGet UI，如前所述。
+
+**我可以在商业项目中使用 Aspose.Imaging 吗？**  
+是的，但请确保您拥有适当的商业使用许可证。
+
+**Aspose.Imaging 支持哪些文件格式？**  
+它支持超过 100 种图像格式，包括 JPEG、PNG、GIF 等。
+
+**如何解决 Aspose.Imaging 的常见问题？**  
+参考 [Aspose 的支持论坛](https://forum.aspose.com/c/imaging/14) 寻找解决方案或查看其详细文档。
 
 ## 资源
 - **文档**：综合指南 [Aspose 文档](https://reference.aspose.com/imaging/net/)

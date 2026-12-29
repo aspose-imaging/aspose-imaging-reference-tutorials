@@ -179,20 +179,20 @@ Redo att omsätta denna kunskap i praktiken? Fördjupa dig i [Aspose.Imaging-dok
 
 ## FAQ-sektion
 
-1. **Vad är fördelen med att använda Aspose.Imaging för Java jämfört med andra bibliotek?**  
-   - Aspose.Imaging erbjuder omfattande stöd för flera bildformat, inklusive DjVu, med avancerade alternativ för anpassning.
+**Vad är fördelen med att använda Aspose.Imaging för Java jämfört med andra bibliotek?**  
+Aspose.Imaging erbjuder omfattande stöd för flera bildformat, inklusive DjVu, med avancerade alternativ för anpassning.
 
-2. **Kan jag konvertera bilder i batchläge?**  
-   - Ja, du kan använda loopar eller multitrådning för att bearbeta flera filer samtidigt.
+**Kan jag konvertera bilder i batchläge?**  
+Ja, du kan använda loopar eller multitrådning för att bearbeta flera filer samtidigt.
 
-3. **Finns det en gräns för storleken på DjVu-filer som Aspose.Imaging kan hantera?**  
-   - Även om det inte finns någon explicit gräns för filstorlek, kan prestandan variera beroende på systemets resurser.
+**Finns det en gräns för storleken på DjVu-filer som Aspose.Imaging kan hantera?**  
+Även om det inte finns någon explicit gräns för filstorlek, kan prestandan variera beroende på systemets resurser.
 
-4. **Hur felsöker jag om min konvertering misslyckas?**  
-   - Kontrollera om det finns undantag och se till att alla nödvändiga konfigurationer är korrekt konfigurerade. Se dokumentationen eller supportforumen för hjälp.
+**Hur felsöker jag om min konvertering misslyckas?**  
+Kontrollera om det finns undantag och se till att alla nödvändiga konfigurationer är korrekt konfigurerade. Se dokumentationen eller supportforumen för hjälp.
 
-5. **Kan Aspose.Imaging användas kommersiellt?**  
-   - Ja, men du måste köpa en licens för kommersiellt bruk. En gratis provversion finns tillgänglig för utvärderingsändamål.
+**Kan Aspose.Imaging användas kommersiellt?**  
+Ja, men du måste köpa en licens för kommersiellt bruk. En gratis provversion finns tillgänglig för utvärderingsändamål.
 
 ## Resurser
 

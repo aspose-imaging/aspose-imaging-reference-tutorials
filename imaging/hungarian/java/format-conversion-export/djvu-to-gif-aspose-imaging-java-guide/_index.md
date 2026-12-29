@@ -230,20 +230,20 @@ Most már rendelkezik egy teljes, termelés‑kész módszerrel a DjVu fájlok G
 
 ## GyIK szakasz
 
-1. **Miért használják az Aspose.Imaging for Java‑t?**  
-   Ez egy könyvtár, amely fejlett kép‑feldolgozási és konvertálási feladatokra lett tervezve több fájlformátumon.
+**Miért használják az Aspose.Imaging for Java‑t?**  
+Ez egy könyvtár, amely fejlett kép‑feldolgozási és konvertálási feladatokra lett tervezve több fájlformátumon.
 
-2. **Hogyan szerezhetek ingyenes próba licencet az Aspose.Imaging‑hez?**  
-   Látogassa meg az [Aspose weboldalt](https://purchase.aspose.com/temporary-license/), hogy ideiglenes licencet kérjen.
+**Hogyan szerezhetek ingyenes próba licencet az Aspose.Imaging‑hez?**  
+Látogassa meg az [Aspose weboldalt](https://purchase.aspose.com/temporary-license/), hogy ideiglenes licencet kérjen.
 
-3. **Mik a gyakori problémák képek konvertálásakor az Aspose.Imaging‑kel?**  
-   A gyakori kihívások közé tartozik a memóriahasználat kezelése és a függőségek megfelelő telepítése.
+**Mik a gyakori problémák képek konvertálásakor az Aspose.Imaging‑kel?**  
+A gyakori kihívások közé tartozik a memóriahasználat kezelése és a függőségek megfelelő telepítése.
 
-4. **Konvertálhatok más képformátumokat az Aspose.Imaging‑kel?**  
-   Igen, számos képformátumot támogat a DjVu‑n és a GIF‑en kívül.
+**Konvertálhatok más képformátumokat az Aspose.Imaging‑kel?**  
+Igen, számos képformátumot támogat a DjVu‑n és a GIF‑en kívül.
 
-5. **Hol találok részletesebb dokumentációt az Aspose.Imaging funkciókról?**  
-   Részletes információk a [Aspose.Imaging for Java dokumentációban](https://reference.aspose.com/imaging/java/).
+**Hol találok részletesebb dokumentációt az Aspose.Imaging funkciókról?**  
+Részletes információk a [Aspose.Imaging for Java dokumentációban](https://reference.aspose.com/imaging/java/).
 
 **További kérdések**
 

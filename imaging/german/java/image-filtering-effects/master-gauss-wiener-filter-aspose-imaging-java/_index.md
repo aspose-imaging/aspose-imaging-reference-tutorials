@@ -185,20 +185,20 @@ Sie haben nun gelernt, wie Sie Aspose.Imaging für Java nutzen, um Bilder zu lad
 
 ## FAQ-Bereich
 
-1. **Was ist der Hauptzweck von Aspose.Imaging für Java?**
-   - Es wird für umfassende Bildbearbeitungen verwendet, einschließlich Laden, Bearbeiten, Filtern und Speichern von Bildern in verschiedenen Formaten.
+**Was ist der Hauptzweck von Aspose.Imaging für Java?**  
+Es wird für umfassende Bildbearbeitungen verwendet, einschließlich Laden, Bearbeiten, Filtern und Speichern von Bildern in verschiedenen Formaten.
 
-2. **Kann ich mit Aspose.Imaging mehrere Filter auf ein Bild anwenden?**
-   - Ja, Sie können mehrere Filtervorgänge auf einem `RasterImage`.
+**Kann ich mit Aspose.Imaging mehrere Filter auf ein Bild anwenden?**  
+Ja, Sie können mehrere Filtervorgänge auf einem `RasterImage`.
 
-3. **Wie gehe ich mit Aspose.Imaging mit nicht unterstützten Bildformaten um?**
-   - Informieren Sie sich in der Dokumentation der Bibliothek über unterstützte Formate und verwenden Sie in Ihrem Code die richtige Fehlerbehandlung.
+**Wie gehe ich mit Aspose.Imaging mit nicht unterstützten Bildformaten um?**  
+Informieren Sie sich in der Dokumentation der Bibliothek über unterstützte Formate und verwenden Sie in Ihrem Code die richtige Fehlerbehandlung.
 
-4. **Fallen für die Verwendung von Aspose.Imaging für Java Kosten an?**
-   - Obwohl es eine kommerzielle Version gibt, können Sie mit einer kostenlosen Testversion oder einer temporären Lizenz beginnen.
+**Fallen für die Verwendung von Aspose.Imaging für Java Kosten an?**  
+Obwohl es eine kommerzielle Version gibt, können Sie mit einer kostenlosen Testversion oder einer temporären Lizenz beginnen.
 
-5. **Was soll ich tun, wenn die Bildübertragung fehlschlägt?**
-   - Stellen Sie sicher, dass das Eingabeformat die Umwandlung in `RasterImage` und prüfen Sie, ob beim Laden der Bilddatei Fehler auftreten.
+**Was soll ich tun, wenn die Bildübertragung fehlschlägt?**  
+Stellen Sie sicher, dass das Eingabeformat die Umwandlung in `RasterImage` und prüfen Sie, ob beim Laden der Bilddatei Fehler auftreten.
 
 ## Ressourcen
 

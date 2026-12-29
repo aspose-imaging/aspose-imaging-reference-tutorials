@@ -160,16 +160,20 @@ Gotowy do wdrożenia tych rozwiązań? Eksperymentuj z różnymi konfiguracjami 
 
 ## Sekcja FAQ
 
-1. **Jak ustawić czas trwania klatki tylko dla określonych klatek?**
-   - Używać `((GifFrameBlock)image.Pages[frameIndex]).FrameTime = milliseconds;` aby kierować do poszczególnych klatek.
-2. **Czy mogę początkowo używać Aspose.Imaging bez licencji?**
-   - Tak, zacznij od bezpłatnego okresu próbnego, a później uzyskaj tymczasową lub pełną licencję, jeśli będzie to potrzebne.
-3. **Jakie są korzyści z ustawiania liczby pętli w plikach GIF?**
-   - Umożliwia precyzyjną kontrolę czasu trwania animacji, co jest przydatne w przypadku powtarzających się wskazówek wizualnych.
-4. **Czy można programowo usunąć pliki po ich przetworzeniu?**
-   - Tak, sprawdź istnienie pliku i użyj go `File.Delete()` aby usunąć je automatycznie.
-5. **Na co powinienem zwrócić uwagę w kontekście wydajności podczas korzystania z Aspose.Imaging w dużych projektach?**
-   - Zoptymalizuj wykorzystanie zasobów, skutecznie zarządzając pamięcią i postępując zgodnie z wytycznymi .NET.
+**Jak ustawić czas trwania klatki tylko dla określonych klatek?**  
+Używać `((GifFrameBlock)image.Pages[frameIndex]).FrameTime = milliseconds;` aby kierować do poszczególnych klatek.
+
+**Czy mogę początkowo używać Aspose.Imaging bez licencji?**  
+Tak, zacznij od bezpłatnego okresu próbnego, a później uzyskaj tymczasową lub pełną licencję, jeśli będzie to potrzebne.
+
+**Jakie są korzyści z ustawiania liczby pętli w plikach GIF?**  
+Umożliwia precyzyjną kontrolę czasu trwania animacji, co jest przydatne w przypadku powtarzających się wskazówek wizualnych.
+
+**Czy można programowo usunąć pliki po ich przetworzeniu?**  
+Tak, sprawdź istnienie pliku i użyj go `File.Delete()` aby usunąć je automatycznie.
+
+**Na co powinienem zwrócić uwagę w kontekście wydajności podczas korzystania z Aspose.Imaging w dużych projektach?**  
+Zoptymalizuj wykorzystanie zasobów, skutecznie zarządzając pamięcią i postępując zgodnie z wytycznymi .NET.
 
 ## Zasoby
 

@@ -110,16 +110,21 @@ Vous avez appris à convertir un fichier WMF en PNG avec Aspose.Imaging .NET. Ce
 **Appel à l'action :** Essayez d'implémenter cette solution dans votre prochain projet ! Partagez vos résultats et vos questions sur le [Forum Aspose](https://forum.aspose.com/c/imaging/14).
 
 ## Section FAQ
-1. **Qu'est-ce qu'un fichier WMF ?**
-   - Un métafichier Windows (WMF) est un format graphique permettant de stocker des données vectorielles, souvent utilisé dans les applications héritées.
-2. **Puis-je convertir d'autres formats d'image avec Aspose.Imaging ?**
-   - Oui, Aspose.Imaging prend en charge de nombreux formats, notamment JPEG, TIFF et BMP.
-3. **Existe-t-il une limite à la taille des images que je peux traiter ?**
-   - Bien qu'il n'y ait pas de limite stricte, les images volumineuses peuvent nécessiter une gestion minutieuse de la mémoire.
-4. **Que faire si mon PNG converti est différent du WMF d'origine ?**
-   - Vérifiez les paramètres de rastérisation ; assurez-vous que la couleur d'arrière-plan et les dimensions sont correctement configurées.
-5. **Comment gérer les licences pour une utilisation commerciale ?**
-   - Achetez une licence via [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour un accès et une assistance complets.
+
+**Qu'est-ce qu'un fichier WMF ?**  
+Un métafichier Windows (WMF) est un format graphique permettant de stocker des données vectorielles, souvent utilisé dans les applications héritées.
+
+**Puis-je convertir d'autres formats d'image avec Aspose.Imaging ?**  
+Oui, Aspose.Imaging prend en charge de nombreux formats, notamment JPEG, TIFF et BMP.
+
+**Existe-t-il une limite à la taille des images que je peux traiter ?**  
+Bien qu'il n'y ait pas de limite stricte, les images volumineuses peuvent nécessiter une gestion minutieuse de la mémoire.
+
+**Que faire si mon PNG converti est différent du WMF d'origine ?**  
+Vérifiez les paramètres de rastérisation ; assurez-vous que la couleur d'arrière-plan et les dimensions sont correctement configurées.
+
+**Comment gérer les licences pour une utilisation commerciale ?**  
+Achetez une licence via [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour un accès et une assistance complets.
 
 ## Ressources
 - **Documentation:** Explorez le guide complet sur [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/).

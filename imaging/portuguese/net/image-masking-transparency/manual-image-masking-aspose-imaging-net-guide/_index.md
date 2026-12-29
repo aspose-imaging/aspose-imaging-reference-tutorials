@@ -155,16 +155,21 @@ Agora você aprendeu a mascarar manualmente uma imagem usando formas personaliza
 Para continuar explorando os recursos do Aspose.Imaging, considere se aprofundar em sua documentação ou experimentar diferentes recursos de processamento de imagem.
 
 ## Seção de perguntas frequentes
-1. **O que é mascaramento manual?**
-   - O mascaramento manual permite que você defina áreas específicas de uma imagem para ficarem visíveis ou ocultas usando formas personalizadas.
-2. **Como instalo o Aspose.Imaging para .NET?**
-   - Use o .NET CLI, o Console do Gerenciador de Pacotes ou a interface do usuário do Gerenciador de Pacotes NuGet, conforme descrito neste tutorial.
-3. **Posso usar o Aspose.Imaging com outras linguagens de programação?**
-   - Sim, o Aspose fornece bibliotecas para diversas plataformas e linguagens, incluindo Java, C++ e muito mais.
-4. **Quais são alguns problemas comuns ao mascarar imagens?**
-   - Problemas comuns incluem definições de caminho incorretas, exceções não tratadas ou gargalos de desempenho devido a tamanhos grandes de imagem.
-5. **Onde posso encontrar suporte se tiver mais dúvidas?**
-   - Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14) para assistência de especialistas da comunidade e da equipe da Aspose.
+
+**O que é mascaramento manual?**  
+O mascaramento manual permite que você defina áreas específicas de uma imagem para ficarem visíveis ou ocultas usando formas personalizadas.
+
+**Como instalo o Aspose.Imaging para .NET?**  
+Use o .NET CLI, o Console do Gerenciador de Pacotes ou a interface do usuário do Gerenciador de Pacotes NuGet, conforme descrito neste tutorial.
+
+**Posso usar o Aspose.Imaging com outras linguagens de programação?**  
+Sim, o Aspose fornece bibliotecas para diversas plataformas e linguagens, incluindo Java, C++ e muito mais.
+
+**Quais são alguns problemas comuns ao mascarar imagens?**  
+Problemas comuns incluem definições de caminho incorretas, exceções não tratadas ou gargalos de desempenho devido a tamanhos grandes de imagem.
+
+**Onde posso encontrar suporte se tiver mais dúvidas?**  
+Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14) para assistência de especialistas da comunidade e da equipe da Aspose.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

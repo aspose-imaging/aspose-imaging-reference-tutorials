@@ -126,20 +126,20 @@ Becerilerinizi daha da ileriye taşımaya hazır mısınız? Bu çözümü proje
 
 ## SSS Bölümü
 
-1. **Medyan filtresi nedir?**
-   Medyan filtresi, her pikselin değerini, komşuluğunun medyanı ile değiştirerek gürültüyü azaltır.
+**Medyan filtresi nedir?**  
+Medyan filtresi, her pikselin değerini, komşuluğunun medyanı ile değiştirerek gürültüyü azaltır.
 
-2. **Aspose.Imaging for .NET'i kullanmaya nasıl başlarım?**
-   NuGet üzerinden kurulumu yapın ve ortamınızı daha önce anlatıldığı gibi ayarlayın.
+**Aspose.Imaging for .NET'i kullanmaya nasıl başlarım?**  
+NuGet üzerinden kurulumu yapın ve ortamınızı daha önce anlatıldığı gibi ayarlayın.
 
-3. **Aspose.Imaging'i kullanarak başka filtreler uygulayabilir miyim?**
-   Evet, Aspose.Imaging medyan filtrelemenin ötesinde çeşitli görüntü işleme işlemlerini destekler.
+**Aspose.Imaging'i kullanarak başka filtreler uygulayabilir miyim?**  
+Evet, Aspose.Imaging medyan filtrelemenin ötesinde çeşitli görüntü işleme işlemlerini destekler.
 
-4. **Bu yöntem tüm DICOM görüntüleri için uygun mudur?**
-   Genel olarak uygulanabilir, ancak özel bağlamlar özel yaklaşımlar veya ek ön işleme gerektirebilir.
+**Bu yöntem tüm DICOM görüntüleri için uygun mudur?**  
+Genel olarak uygulanabilir, ancak özel bağlamlar özel yaklaşımlar veya ek ön işleme gerektirebilir.
 
-5. **Büyük projelerde Aspose.Imaging for .NET kullanmanın sınırlamaları nelerdir?**
-   Büyük dosyalar için yeterli bellek ve işlem gücü sağlayın. Gerekirse görevleri modülerleştirmeyi düşünün.
+**Büyük projelerde Aspose.Imaging for .NET kullanmanın sınırlamaları nelerdir?**  
+Büyük dosyalar için yeterli bellek ve işlem gücü sağlayın. Gerekirse görevleri modülerleştirmeyi düşünün.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/imaging/net/)

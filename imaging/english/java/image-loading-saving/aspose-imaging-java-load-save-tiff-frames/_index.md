@@ -191,20 +191,20 @@ In this tutorial, we've covered the essentials of loading, copying, and saving T
 
 ## FAQ Section
 
-1. **How do I install Aspose.Imaging for Java?**
-   - Follow the setup guide using Maven, Gradle, or direct download.
+**How do I install Aspose.Imaging for Java?**  
+Follow the setup guide using Maven, Gradle, or direct download.
 
-2. **What are some common issues when loading TIFF images?**
-   - Ensure file paths are correct and that you handle exceptions properly to manage stream-related errors.
+**What are some common issues when loading TIFF images?**  
+Ensure file paths are correct and that you handle exceptions properly to manage stream-related errors.
 
-3. **Can I manipulate multiple frames at once?**
-   - Yes, Aspose.Imaging supports batch processing of frames for efficient handling.
+**Can I manipulate multiple frames at once?**  
+Yes, Aspose.Imaging supports batch processing of frames for efficient handling.
 
-4. **How do I optimize performance with large images?**
-   - Use streaming options and memory-efficient methods provided by the library.
+**How do I optimize performance with large images?**  
+Use streaming options and memory-efficient methods provided by the library.
 
-5. **Where can I find more documentation on TIFF frame manipulation?**
-   - Visit [Aspose.Imaging Java Documentation](https://reference.aspose.com/imaging/java/) for detailed guides and API references.
+**Where can I find more documentation on TIFF frame manipulation?**  
+Visit [Aspose.Imaging Java Documentation](https://reference.aspose.com/imaging/java/) for detailed guides and API references.
 
 ## Resources
 

@@ -155,20 +155,20 @@ Ebben az oktatóanyagban azt tárgyaltuk, hogyan rajzolhatunk íveket képekre a
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging?**
-   - Az Aspose.Imaging egy átfogó könyvtár képfeldolgozáshoz Java és más nyelveken.
-   
-2. **Használhatom az Aspose.Imaging programot licenc vásárlása nélkül?**
-   - Igen, ingyenes próbaverzióval felfedezheted a funkcióit.
+**Mi az Aspose.Imaging?**  
+Az Aspose.Imaging egy átfogó könyvtár képfeldolgozáshoz Java és más nyelveken.
 
-3. **Hogyan menthetem el a kimeneti képet?**
-   - Használd a `save` metódust az Image objektumon, megadva a fájl elérési útját és formátumát.
+**Használhatom az Aspose.Imaging programot licenc vásárlása nélkül?**  
+Igen, ingyenes próbaverzióval felfedezheted a funkcióit.
 
-4. **Melyek az ívek képeken való rajzolásának főbb felhasználási esetei?**
-   - Az alkalmazások közé tartozik a grafikai tervezés fejlesztése, az adatvizualizáció és a felhasználói felület komponenseinek létrehozása.
+**Hogyan menthetem el a kimeneti képet?**  
+Használd a `save` metódust az Image objektumon, megadva a fájl elérési útját és formátumát.
 
-5. **Alkalmas az Aspose.Imaging nagyméretű képfeldolgozási feladatokra?**
-   - Igen, úgy tervezték, hogy hatékonyan kezelje a kiterjedt képmanipulációt.
+**Melyek az ívek képeken való rajzolásának főbb felhasználási esetei?**  
+Az alkalmazások közé tartozik a grafikai tervezés fejlesztése, az adatvizualizáció és a felhasználói felület komponenseinek létrehozása.
+
+**Alkalmas az Aspose.Imaging nagyméretű képfeldolgozási feladatokra?**  
+Igen, úgy tervezték, hogy hatékonyan kezelje a kiterjedt képmanipulációt.
 
 ## Erőforrás
 

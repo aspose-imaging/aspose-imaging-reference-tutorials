@@ -112,16 +112,22 @@ Stosując się do tych najlepszych praktyk, możesz mieć pewność, że Twoja a
 W tym samouczku omówiliśmy, jak odczytywać wartości pikseli z 16-bitowych obrazów TIFF przy użyciu Aspose.Imaging dla .NET. Dowiedziałeś się, jak skonfigurować bibliotekę, odczytywać i przetwarzać dane pikseli oraz stosować je w rzeczywistych scenariuszach. 
 Następnym krokiem może być zapoznanie się z dodatkowymi funkcjami pakietu Aspose.Imaging lub integracja z innymi formatami obrazów obsługiwanymi przez bibliotekę.
 ## Sekcja FAQ
-1. **Jak radzić sobie z różną głębią bitową pliku TIFF?**
-   - Konfiguruj `LoadOptions` aby spełnić specyficzne potrzeby każdego typu obrazu.
-2. **Czy mogę przetwarzać wielostronicowe pliki TIFF?**
-   - Tak, można przeglądać strony, korzystając z metod obsługi stron Aspose.Imaging.
-3. **Co zrobić, jeśli moja aplikacja wymaga przetwarzania w czasie rzeczywistym?**
-   - Optymalizacja poprzez wykorzystanie operacji asynchronicznych i efektywnych strategii zarządzania pamięcią.
-4. **Czy obowiązują opłaty licencyjne za użytkowanie komercyjne?**
-   - Dostępna jest bezpłatna wersja próbna. Aby odblokować pełen zakres funkcji, należy zakupić licencję na aplikacje komercyjne.
-5. **Jak rozwiązać błędy ładowania obrazu?**
-   - Upewnij się, że ścieżka pliku jest prawidłowa, format jest zgodny i masz odpowiednie uprawnienia.
+
+**Jak radzić sobie z różną głębią bitową pliku TIFF?**  
+Konfiguruj `LoadOptions` aby spełnić specyficzne potrzeby każdego typu obrazu.
+
+**Czy mogę przetwarzać wielostronicowe pliki TIFF?**  
+Tak, można przeglądać strony, korzystając z metod obsługi stron Aspose.Imaging.
+
+**Co zrobić, jeśli moja aplikacja wymaga przetwarzania w czasie rzeczywistym?**  
+Optymalizacja poprzez wykorzystanie operacji asynchronicznych i efektywnych strategii zarządzania pamięcią.
+
+**Czy obowiązują opłaty licencyjne za użytkowanie komercyjne?**  
+Dostępna jest bezpłatna wersja próbna. Aby odblokować pełen zakres funkcji, należy zakupić licencję na aplikacje komercyjne.
+
+**Jak rozwiązać błędy ładowania obrazu?**  
+Upewnij się, że ścieżka pliku jest prawidłowa, format jest zgodny i masz odpowiednie uprawnienia.
+
 ## Zasoby
 - [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - [Pobierz Aspose.Imaging dla .NET](https://releases.aspose.com/imaging/net/)

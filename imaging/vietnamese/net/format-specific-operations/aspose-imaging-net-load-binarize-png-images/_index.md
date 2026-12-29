@@ -130,16 +130,21 @@ Trong hướng dẫn này, bạn đã học cách khai thác sức mạnh của 
 
 ## Phần Câu hỏi thường gặp
 ### Những câu hỏi thường gặp
-1. **Ngưỡng nhị phân là gì?**
-   - Ngưỡng nhị phân chuyển đổi hình ảnh thành đen trắng dựa trên giá trị cường độ điểm ảnh.
-2. **Làm thế nào để điều chỉnh ngưỡng cho hình ảnh của tôi?**
-   - Thử nghiệm với các giá trị ngưỡng thấp và cao khác nhau bằng cách sử dụng `BinarizeBradley` cho đến khi bạn đạt được kết quả mong muốn.
-3. **Aspose.Imaging có thể xử lý các định dạng hình ảnh khác không?**
-   - Có, nó hỗ trợ nhiều định dạng hình ảnh bao gồm JPEG, BMP, GIF, v.v.
-4. **Tôi phải làm sao nếu gặp vấn đề về bộ nhớ trong quá trình xử lý?**
-   - Đảm bảo xử lý đúng cách các đối tượng hình ảnh và cân nhắc xử lý hình ảnh theo từng đợt nhỏ hơn.
-5. **Tôi có thể tìm thêm thông tin về các tính năng của Aspose.Imaging ở đâu?**
-   - Ghé thăm [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/) để có hướng dẫn và ví dụ toàn diện.
+
+**Ngưỡng nhị phân là gì?**  
+Ngưỡng nhị phân chuyển đổi hình ảnh thành đen trắng dựa trên giá trị cường độ điểm ảnh.
+
+**Làm thế nào để điều chỉnh ngưỡng cho hình ảnh của tôi?**  
+Thử nghiệm với các giá trị ngưỡng thấp và cao khác nhau bằng cách sử dụng `BinarizeBradley` cho đến khi bạn đạt được kết quả mong muốn.
+
+**Aspose.Imaging có thể xử lý các định dạng hình ảnh khác không?**  
+Có, nó hỗ trợ nhiều định dạng hình ảnh bao gồm JPEG, BMP, GIF, v.v.
+
+**Tôi phải làm sao nếu gặp vấn đề về bộ nhớ trong quá trình xử lý?**  
+Đảm bảo xử lý đúng cách các đối tượng hình ảnh và cân nhắc xử lý hình ảnh theo từng đợt nhỏ hơn.
+
+**Tôi có thể tìm thêm thông tin về các tính năng của Aspose.Imaging ở đâu?**  
+Ghé thăm [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

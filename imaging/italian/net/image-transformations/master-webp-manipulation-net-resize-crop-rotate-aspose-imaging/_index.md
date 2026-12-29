@@ -194,16 +194,20 @@ Implementa queste soluzioni nei tuoi progetti oggi stesso!
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Imaging per .NET?**
-   - Utilizzare la CLI .NET, la console di Gestione pacchetti o l'interfaccia utente di Gestione pacchetti NuGet come descritto sopra.
-2. **Posso ridimensionare le immagini senza perdere qualità?**
-   - Sì, l'utilizzo di metodi di ricampionamento di alta qualità garantisce una perdita minima nella qualità dell'immagine.
-3. **Quali formati di file supporta Aspose.Imaging?**
-   - Supporta un'ampia gamma di formati, tra cui WebP, JPEG, PNG e altri.
-4. **Come posso ottenere una licenza di prova gratuita per Aspose.Imaging?**
-   - Visita il [Sito web di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea.
-5. **È possibile automatizzare l'elaborazione delle immagini in modalità batch?**
-   - Sì, è possibile elaborare più immagini a livello di programmazione, iterando sui file e applicando trasformazioni.
+**Come faccio a installare Aspose.Imaging per .NET?**  
+Utilizzare la CLI .NET, la console di Gestione pacchetti o l'interfaccia utente di Gestione pacchetti NuGet come descritto sopra.
+
+**Posso ridimensionare le immagini senza perdere qualità?**  
+Sì, l'utilizzo di metodi di ricampionamento di alta qualità garantisce una perdita minima nella qualità dell'immagine.
+
+**Quali formati di file supporta Aspose.Imaging?**  
+Supporta un'ampia gamma di formati, tra cui WebP, JPEG, PNG e altri.
+
+**Come posso ottenere una licenza di prova gratuita per Aspose.Imaging?**  
+Visita il [Sito web di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea.
+
+**È possibile automatizzare l'elaborazione delle immagini in modalità batch?**  
+Sì, è possibile elaborare più immagini a livello di programmazione, iterando sui file e applicando trasformazioni.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/net/)

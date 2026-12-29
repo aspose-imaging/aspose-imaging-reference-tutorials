@@ -147,11 +147,21 @@ den här handledningen utforskade vi hur man använder ett medianfilter för att
 Redo att komma igång? Genomför dessa steg och upplev förbättrad bildkvalitet idag!
 
 ## FAQ-sektion
-1. **Vad är ett medianfilter, och varför ska man använda det?** Ett medianfilter minskar brus samtidigt som det bevarar kanterna genom att ersätta varje pixels värde med medianen av angränsande pixlars värden.
-2. **Hur konfigurerar jag Aspose.Imaging för .NET på min dator?** Installera via NuGet med .NET CLI eller pakethanterarkonsolen enligt beskrivningen i installationsavsnittet.
-3. **Kan jag använda ett medianfilter på färgbilder?** Ja, även om det tillämpas separat för varje kanal (RGB).
-4. **Vilka alternativa filter finns tillgängliga i Aspose.Imaging för .NET?** Andra filter inkluderar Gaussisk oskärpa, bilaterala filter och skärpningsfilter, bland andra.
-5. **Hur optimerar jag prestandan vid bearbetning av stora bilder?** Ändra storlek på bilder före filtrering, bearbeta filer i omgångar och hantera minne effektivt genom att kassera objekt efter användning.
+
+**Vad är ett medianfilter, och varför ska man använda det?**  
+Ett medianfilter minskar brus samtidigt som det bevarar kanterna genom att ersätta varje pixels värde med medianen av angränsande pixlars värden.
+
+**Hur konfigurerar jag Aspose.Imaging för .NET på min dator?**  
+Installera via NuGet med .NET CLI eller pakethanterarkonsolen enligt beskrivningen i installationsavsnittet.
+
+**Kan jag använda ett medianfilter på färgbilder?**  
+Ja, även om det tillämpas separat för varje kanal (RGB).
+
+**Vilka alternativa filter finns tillgängliga i Aspose.Imaging för .NET?**  
+Andra filter inkluderar Gaussisk oskärpa, bilaterala filter och skärpningsfilter, bland andra.
+
+**Hur optimerar jag prestandan vid bearbetning av stora bilder?**  
+Ändra storlek på bilder före filtrering, bearbeta filer i omgångar och hantera minne effektivt genom att kassera objekt efter användning.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

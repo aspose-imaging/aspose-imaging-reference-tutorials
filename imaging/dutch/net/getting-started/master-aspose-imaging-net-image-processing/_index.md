@@ -145,16 +145,21 @@ Je hebt nu geleerd hoe je afbeeldingen kunt laden, filteren en opslaan met Aspos
 **Oproep tot actie**: Implementeer deze functies in uw volgende project en zie het verschil dat ze maken!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Imaging .NET?**
-   - Een robuuste bibliotheek voor het uitvoeren van diverse beeldverwerkingstaken binnen .NET-toepassingen.
-2. **Hoe installeer ik Aspose.Imaging?**
-   - Gebruik de meegeleverde CLI, Package Manager-opdrachten of via NuGet UI zoals eerder beschreven.
-3. **Kan ik Aspose.Imaging gebruiken in een commercieel project?**
-   - Ja, maar zorg ervoor dat u de juiste licentie heeft voor commercieel gebruik.
-4. **Welke bestandsformaten ondersteunt Aspose.Imaging?**
-   - Het ondersteunt meer dan 100 afbeeldingsformaten, waaronder JPEG, PNG, GIF en meer.
-5. **Hoe kan ik veelvoorkomende problemen met Aspose.Imaging oplossen?**
-   - Verwijzen naar [Aspose's ondersteuningsforum](https://forum.aspose.com/c/imaging/14) voor oplossingen of raadpleeg de gedetailleerde documentatie.
+
+**Wat is Aspose.Imaging .NET?**  
+Een robuuste bibliotheek voor het uitvoeren van diverse beeldverwerkingstaken binnen .NET-toepassingen.
+
+**Hoe installeer ik Aspose.Imaging?**  
+Gebruik de meegeleverde CLI, Package Manager-opdrachten of via NuGet UI zoals eerder beschreven.
+
+**Kan ik Aspose.Imaging gebruiken in een commercieel project?**  
+Ja, maar zorg ervoor dat u de juiste licentie heeft voor commercieel gebruik.
+
+**Welke bestandsformaten ondersteunt Aspose.Imaging?**  
+Het ondersteunt meer dan 100 afbeeldingsformaten, waaronder JPEG, PNG, GIF en meer.
+
+**Hoe kan ik veelvoorkomende problemen met Aspose.Imaging oplossen?**  
+Verwijzen naar [Aspose's ondersteuningsforum](https://forum.aspose.com/c/imaging/14) voor oplossingen of raadpleeg de gedetailleerde documentatie.
 
 ## Bronnen
 - **Documentatie**: Uitgebreide gidsen op [Aspose-documentatie](https://reference.aspose.com/imaging/net/)

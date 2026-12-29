@@ -155,20 +155,20 @@ In deze tutorial hebben we behandeld hoe je bogen op afbeeldingen tekent met Asp
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Imaging?**
-   - Aspose.Imaging is een uitgebreide bibliotheek voor beeldverwerking in Java en andere talen.
-   
-2. **Kan ik Aspose.Imaging gebruiken zonder een licentie aan te schaffen?**
-   - Ja, u kunt beginnen met een gratis proefperiode om de functies te verkennen.
+**Wat is Aspose.Imaging?**  
+Aspose.Imaging is een uitgebreide bibliotheek voor beeldverwerking in Java en andere talen.
 
-3. **Hoe sla ik de uitvoerafbeelding op?**
-   - Gebruik de `save` op uw Image-object, waarbij u het bestandspad en de indeling opgeeft.
+**Kan ik Aspose.Imaging gebruiken zonder een licentie aan te schaffen?**  
+Ja, u kunt beginnen met een gratis proefperiode om de functies te verkennen.
 
-4. **Wat zijn de belangrijkste toepassingsgevallen voor het tekenen van bogen in afbeeldingen?**
-   - Toepassingen zijn onder meer verbeteringen in grafisch ontwerp, datavisualisatie en het maken van UI-componenten.
+**Hoe sla ik de uitvoerafbeelding op?**  
+Gebruik de `save` op uw Image-object, waarbij u het bestandspad en de indeling opgeeft.
 
-5. **Is Aspose.Imaging geschikt voor grootschalige beeldverwerkingstaken?**
-   - Ja, het is ontworpen om uitgebreide beeldmanipulatie efficiënt uit te voeren.
+**Wat zijn de belangrijkste toepassingsgevallen voor het tekenen van bogen in afbeeldingen?**  
+Toepassingen zijn onder meer verbeteringen in grafisch ontwerp, datavisualisatie en het maken van UI-componenten.
+
+**Is Aspose.Imaging geschikt voor grootschalige beeldverwerkingstaken?**  
+Ja, het is ontworpen om uitgebreide beeldmanipulatie efficiënt uit te voeren.
 
 ## Bronnen
 

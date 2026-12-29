@@ -188,9 +188,12 @@ Dalam panduan ini, kami membahas cara memuat dan mengubah ukuran gambar secara e
 Siap untuk mencobanya? Mulailah menerapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.Imaging for .NET digunakan?**
-   - Ini adalah pustaka untuk memuat, memproses, dan menyimpan gambar dalam berbagai format dalam aplikasi .NET.
-2. **Bisakah saya mengubah ukuran gambar tanpa kehilangan kualitas menggunakan Aspose.Imaging?**
-   - Ya, dengan memilih metode resampling yang tepat seperti Lanczos atau Nearest Neighbor berdasarkan kebutuhan Anda.
-3. **Apakah ada biaya yang terkait dengan penggunaan Aspose.Imaging untuk .NET?**
-   - Meskipun menawarkan uji coba gratis, penggunaan jangka panjang mengharuskan pembelian lisensi dari situs web mereka.
+
+**Untuk apa Aspose.Imaging for .NET digunakan?**  
+Ini adalah pustaka untuk memuat, memproses, dan menyimpan gambar dalam berbagai format dalam aplikasi .NET.
+
+**Bisakah saya mengubah ukuran gambar tanpa kehilangan kualitas menggunakan Aspose.Imaging?**  
+Ya, dengan memilih metode resampling yang tepat seperti Lanczos atau Nearest Neighbor berdasarkan kebutuhan Anda.
+
+**Apakah ada biaya yang terkait dengan penggunaan Aspose.Imaging untuk .NET?**  
+Meskipun menawarkan uji coba gratis, penggunaan jangka panjang mengharuskan pembelian lisensi dari situs web mereka.

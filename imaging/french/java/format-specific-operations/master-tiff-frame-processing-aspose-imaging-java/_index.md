@@ -138,20 +138,20 @@ Vous devriez maintenant maîtriser le chargement d'images TIFF et l'enregistreme
 
 ## Section FAQ
 
-1. **Quel est le principal cas d’utilisation de l’enregistrement d’images TIFF au format PNG ?**
-   - Idéal pour les scénarios nécessitant une analyse ou un affichage d'image individuel, tels que l'imagerie médicale et la gestion de documents.
+**Quel est le principal cas d’utilisation de l’enregistrement d’images TIFF au format PNG ?**  
+Idéal pour les scénarios nécessitant une analyse ou un affichage d'image individuel, tels que l'imagerie médicale et la gestion de documents.
 
-2. **Comment gérer efficacement les fichiers TIFF volumineux avec Aspose.Imaging ?**
-   - Utilisez le traitement par lots et optimisez l’utilisation de la mémoire en tirant parti de try-with-resources.
+**Comment gérer efficacement les fichiers TIFF volumineux avec Aspose.Imaging ?**  
+Utilisez le traitement par lots et optimisez l’utilisation de la mémoire en tirant parti de try-with-resources.
 
-3. **Puis-je personnaliser la qualité de sortie PNG lors de l'enregistrement des images ?**
-   - Oui, ajuster `PngOptions` paramètres pour affiner la compression et la qualité de l'image.
+**Puis-je personnaliser la qualité de sortie PNG lors de l'enregistrement des images ?**  
+Oui, ajuster `PngOptions` paramètres pour affiner la compression et la qualité de l'image.
 
-4. **Est-il possible d'automatiser l'extraction de trames TIFF pour les fichiers en masse ?**
-   - Absolument, vous pouvez créer des scripts de traitement par lots à l'aide des API robustes d'Aspose.Imaging.
+**Est-il possible d'automatiser l'extraction de trames TIFF pour les fichiers en masse ?**  
+Absolument, vous pouvez créer des scripts de traitement par lots à l'aide des API robustes d'Aspose.Imaging.
 
-5. **Comment obtenir une licence temporaire pour Aspose.Imaging ?**
-   - Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour postuler et démarrer rapidement.
+**Comment obtenir une licence temporaire pour Aspose.Imaging ?**  
+Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour postuler et démarrer rapidement.
 
 ## Ressources
 

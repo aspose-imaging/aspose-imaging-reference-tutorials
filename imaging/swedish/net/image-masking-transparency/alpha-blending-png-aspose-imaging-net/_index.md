@@ -130,16 +130,21 @@ Du har nu bemästrat alfablandning med Aspose.Imaging för .NET! Den här kraftf
 - Utforska andra Aspose.Imaging-funktioner, som att beskära eller ändra storlek på bilder.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Imaging?** 
-   Ett omfattande .NET-bibliotek för bildbehandling, inklusive formatkonvertering och manipulation.
-2. **Kan jag använda den här koden i ett kommersiellt projekt?**
-   Ja, men se till att du har en lämplig licens från Aspose.
-3. **Hur hanterar jag bilder av olika storlekar under blandning?**
-   Ändra storlek på överlägget eller bakgrunden så att det matchar måtten innan du blandar.
-4. **Vilka filformat stöder Aspose.Imaging?**
-   Den stöder ett brett spektrum av filer, inklusive JPEG, PNG, BMP och många fler.
-5. **Är alfablandning resurskrävande?**
-   Det beror på bildens storlek; optimera genom att ändra storleken på bilderna när det är möjligt.
+
+**Vad är Aspose.Imaging?**  
+Ett omfattande .NET-bibliotek för bildbehandling, inklusive formatkonvertering och manipulation.
+
+**Kan jag använda den här koden i ett kommersiellt projekt?**  
+Ja, men se till att du har en lämplig licens från Aspose.
+
+**Hur hanterar jag bilder av olika storlekar under blandning?**  
+Ändra storlek på överlägget eller bakgrunden så att det matchar måtten innan du blandar.
+
+**Vilka filformat stöder Aspose.Imaging?**  
+Den stöder ett brett spektrum av filer, inklusive JPEG, PNG, BMP och många fler.
+
+**Är alfablandning resurskrävande?**  
+Det beror på bildens storlek; optimera genom att ändra storleken på bilderna när det är möjligt.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

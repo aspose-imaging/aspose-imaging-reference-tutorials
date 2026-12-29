@@ -120,16 +120,21 @@ Om uw vaardigheden met Aspose.Imaging verder te verbeteren, kunt u aanvullende f
 **Volgende stappen:** Probeer deze oplossing te implementeren in een voorbeeldproject om uw begrip te vergroten. Vergeet niet onze bronnen te raadplegen voor meer gedetailleerde documentatie en ondersteuningsopties.
 
 ## FAQ-sectie
-1. **Wat is het verschil tussen SVG- en BMP-formaten?**
-   - SVG is een vectorformaat dat schaalbaar is zonder kwaliteitsverlies, terwijl BMP een rasterformaat is dat geschikt is voor afbeeldingen met een vaste resolutie.
-2. **Kan ik andere afbeeldingstypen converteren met Aspose.Imaging?**
-   - Ja, Aspose.Imaging ondersteunt verschillende formaten, zoals JPEG, PNG, TIFF, etc., met vergelijkbare conversietechnieken.
-3. **Is er een manier om meerdere SVG-bestanden tegelijk te verwerken?**
-   - Absoluut! Je kunt de meegeleverde code uitbreiden door over een map met SVG-bestanden te itereren en dezelfde conversielogica toe te passen.
-4. **Wat moet ik doen als mijn BMP-uitvoerbestand vervormd is?**
-   - Verifieer uw `SvgRasterizationOptions` instellingen, met name `PageWidth` En `PageHeight`, om er zeker van te zijn dat ze voldoen aan uw beeldvereisten.
-5. **Hoe kan ik de prestaties van afbeeldingen met een hoge resolutie verbeteren?**
-   - Overweeg het geheugengebruik te optimaliseren door afbeeldingen in kleinere batches te verwerken of door rasterparameters aan te passen om de balans tussen kwaliteit en prestaties te behouden.
+
+**Wat is het verschil tussen SVG- en BMP-formaten?**  
+SVG is een vectorformaat dat schaalbaar is zonder kwaliteitsverlies, terwijl BMP een rasterformaat is dat geschikt is voor afbeeldingen met een vaste resolutie.
+
+**Kan ik andere afbeeldingstypen converteren met Aspose.Imaging?**  
+Ja, Aspose.Imaging ondersteunt verschillende formaten, zoals JPEG, PNG, TIFF, etc., met vergelijkbare conversietechnieken.
+
+**Is er een manier om meerdere SVG-bestanden tegelijk te verwerken?**  
+Absoluut! Je kunt de meegeleverde code uitbreiden door over een map met SVG-bestanden te itereren en dezelfde conversielogica toe te passen.
+
+**Wat moet ik doen als mijn BMP-uitvoerbestand vervormd is?**  
+Verifieer uw `SvgRasterizationOptions` instellingen, met name `PageWidth` En `PageHeight`, om er zeker van te zijn dat ze voldoen aan uw beeldvereisten.
+
+**Hoe kan ik de prestaties van afbeeldingen met een hoge resolutie verbeteren?**  
+Overweeg het geheugengebruik te optimaliseren door afbeeldingen in kleinere batches te verwerken of door rasterparameters aan te passen om de balans tussen kwaliteit en prestaties te behouden.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/imaging/net/)

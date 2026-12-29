@@ -194,16 +194,20 @@ Terapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Imaging untuk .NET?**
-   - Gunakan .NET CLI, Konsol Manajer Paket, atau UI Manajer Paket NuGet seperti yang diuraikan di atas.
-2. **Bisakah saya mengubah ukuran gambar tanpa kehilangan kualitas?**
-   - Ya, penggunaan metode resampling berkualitas tinggi menjamin kehilangan kualitas gambar yang minimal.
-3. **Format file apa yang didukung Aspose.Imaging?**
-   - Mendukung berbagai format termasuk WebP, JPEG, PNG, dan banyak lagi.
-4. **Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.Imaging?**
-   - Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk mengajukan permohonan lisensi sementara.
-5. **Apakah mungkin untuk mengotomatisasi pemrosesan gambar dalam mode batch?**
-   - Ya, Anda dapat memproses beberapa gambar secara terprogram dengan mengulangi berkas dan menerapkan transformasi.
+**Bagaimana cara menginstal Aspose.Imaging untuk .NET?**  
+Gunakan .NET CLI, Konsol Manajer Paket, atau UI Manajer Paket NuGet seperti yang diuraikan di atas.
+
+**Bisakah saya mengubah ukuran gambar tanpa kehilangan kualitas?**  
+Ya, penggunaan metode resampling berkualitas tinggi menjamin kehilangan kualitas gambar yang minimal.
+
+**Format file apa yang didukung Aspose.Imaging?**  
+Mendukung berbagai format termasuk WebP, JPEG, PNG, dan banyak lagi.
+
+**Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.Imaging?**  
+Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk mengajukan permohonan lisensi sementara.
+
+**Apakah mungkin untuk mengotomatisasi pemrosesan gambar dalam mode batch?**  
+Ya, Anda dapat memproses beberapa gambar secara terprogram dengan mengulangi berkas dan menerapkan transformasi.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/)

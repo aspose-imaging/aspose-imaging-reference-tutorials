@@ -137,16 +137,20 @@ Dalam panduan ini, Anda menjelajahi cara menggambar persegi panjang pada gambar 
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging?**
-   - Pustaka yang canggih untuk pemrosesan gambar dalam aplikasi .NET.
-2. **Bagaimana cara menginstal Aspose.Imaging untuk .NET?**
-   - Gunakan NuGet Package Manager, .NET CLI, atau Konsol Package Manager seperti yang ditunjukkan di atas.
-3. **Dapatkah saya menggunakan Aspose.Imaging secara gratis?**
-   - Ya, versi uji coba tersedia dengan fitur terbatas.
-4. **Format gambar apa yang didukung Aspose.Imaging?**
-   - Mendukung berbagai format termasuk BMP, PNG, JPEG, dan banyak lagi.
-5. **Bagaimana saya dapat mengoptimalkan kinerja saat memproses gambar?**
-   - Ikuti praktik terbaik untuk manajemen memori dan pertimbangkan untuk menggunakan teknik pemrograman paralel.
+**Apa itu Aspose.Imaging?**  
+Pustaka yang canggih untuk pemrosesan gambar dalam aplikasi .NET.
+
+**Bagaimana cara menginstal Aspose.Imaging untuk .NET?**  
+Gunakan NuGet Package Manager, .NET CLI, atau Konsol Package Manager seperti yang ditunjukkan di atas.
+
+**Dapatkah saya menggunakan Aspose.Imaging secara gratis?**  
+Ya, versi uji coba tersedia dengan fitur terbatas.
+
+**Format gambar apa yang didukung Aspose.Imaging?**  
+Mendukung berbagai format termasuk BMP, PNG, JPEG, dan banyak lagi.
+
+**Bagaimana saya dapat mengoptimalkan kinerja saat memproses gambar?**  
+Ikuti praktik terbaik untuk manajemen memori dan pertimbangkan untuk menggunakan teknik pemrograman paralel.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

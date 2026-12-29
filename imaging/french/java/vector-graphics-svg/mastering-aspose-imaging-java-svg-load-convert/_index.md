@@ -133,20 +133,20 @@ Prêt à aller plus loin ? Essayez d'implémenter ces solutions dans votre proc
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging pour Java ?**
-   - Aspose.Imaging pour Java est une bibliothèque puissante qui fournit des capacités complètes de traitement d'image, y compris la gestion SVG.
+**Qu'est-ce qu'Aspose.Imaging pour Java ?**  
+Aspose.Imaging pour Java est une bibliothèque puissante qui fournit des capacités complètes de traitement d'image, y compris la gestion SVG.
 
-2. **Comment commencer à utiliser Aspose.Imaging ?**
-   - Commencez par configurer votre environnement et ajoutez les dépendances nécessaires via Maven ou Gradle.
+**Comment commencer à utiliser Aspose.Imaging ?**  
+Commencez par configurer votre environnement et ajoutez les dépendances nécessaires via Maven ou Gradle.
 
-3. **Puis-je convertir d'autres formats d'image avec Aspose.Imaging ?**
-   - Oui, Aspose.Imaging prend en charge une large gamme de formats au-delà de SVG et PNG.
+**Puis-je convertir d'autres formats d'image avec Aspose.Imaging ?**  
+Oui, Aspose.Imaging prend en charge une large gamme de formats au-delà de SVG et PNG.
 
-4. **Quels sont les problèmes courants lors du chargement d’images ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects ou des types de fichiers non pris en charge. Assurez-vous que vos fichiers se trouvent dans le répertoire spécifié.
+**Quels sont les problèmes courants lors du chargement d’images ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects ou des types de fichiers non pris en charge. Assurez-vous que vos fichiers se trouvent dans le répertoire spécifié.
 
-5. **Où puis-je trouver plus de ressources sur Aspose.Imaging pour Java ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/imaging/java/) et explorez les forums communautaires pour obtenir de l'aide.
+**Où puis-je trouver plus de ressources sur Aspose.Imaging pour Java ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/imaging/java/) et explorez les forums communautaires pour obtenir de l'aide.
 
 ## Ressources
 

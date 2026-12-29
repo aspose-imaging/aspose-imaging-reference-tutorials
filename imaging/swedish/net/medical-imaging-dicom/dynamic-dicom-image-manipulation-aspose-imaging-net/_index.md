@@ -191,20 +191,20 @@ Redo att ta dina kunskaper vidare? Försök att implementera dessa tekniker i di
 
 ## FAQ-sektion
 
-1. **Hur får jag en gratis provlicens för Aspose.Imaging?**
-   - Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/) för att begära en kostnadsfri utvärderingslicens.
+**Hur får jag en gratis provlicens för Aspose.Imaging?**  
+Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/) för att begära en kostnadsfri utvärderingslicens.
 
-2. **Kan jag rita anpassade former på DICOM-bilder med Aspose.Imaging?**
-   - Ja, du kan skapa anpassade grafikobjekt och definiera din egen ritlogik.
+**Kan jag rita anpassade former på DICOM-bilder med Aspose.Imaging?**  
+Ja, du kan skapa anpassade grafikobjekt och definiera din egen ritlogik.
 
-3. **Vilka systemkrav finns för att använda Aspose.Imaging?**
-   - En kompatibel .NET-miljö (version 3.1 eller senare) behövs för att använda Aspose.Imaging effektivt.
+**Vilka systemkrav finns för att använda Aspose.Imaging?**  
+En kompatibel .NET-miljö (version 3.1 eller senare) behövs för att använda Aspose.Imaging effektivt.
 
-4. **Hur hanterar jag stora DICOM-filer effektivt med Aspose.Imaging?**
-   - Använd strömmande och asynkrona bearbetningsmetoder för att hantera minnesanvändningen bättre.
+**Hur hanterar jag stora DICOM-filer effektivt med Aspose.Imaging?**  
+Använd strömmande och asynkrona bearbetningsmetoder för att hantera minnesanvändningen bättre.
 
-5. **Är det möjligt att integrera Aspose.Imaging med andra bildbibliotek?**
-   - Ja, Aspose.Imaging kan kombineras med andra .NET-kompatibla bildverktyg för förbättrad funktionalitet.
+**Är det möjligt att integrera Aspose.Imaging med andra bildbibliotek?**  
+Ja, Aspose.Imaging kan kombineras med andra .NET-kompatibla bildverktyg för förbättrad funktionalitet.
 
 ## Resurser
 

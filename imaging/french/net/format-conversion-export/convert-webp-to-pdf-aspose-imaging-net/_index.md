@@ -133,20 +133,20 @@ En suivant ce guide, vous avez appris à convertir des images WebP en PDF avec A
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging ?**
-   - Une puissante bibliothèque .NET conçue pour traiter et convertir des images dans différents formats, notamment WebP et PDF.
+**Qu'est-ce qu'Aspose.Imaging ?**  
+Une puissante bibliothèque .NET conçue pour traiter et convertir des images dans différents formats, notamment WebP et PDF.
 
-2. **Comment démarrer avec Aspose.Imaging ?**
-   - Installez-le via NuGet ou le gestionnaire de packages de votre choix et suivez ce tutoriel pour une tâche de conversion de base.
+**Comment démarrer avec Aspose.Imaging ?**  
+Installez-le via NuGet ou le gestionnaire de packages de votre choix et suivez ce tutoriel pour une tâche de conversion de base.
 
-3. **Puis-je utiliser Aspose.Imaging dans des environnements de production ?**
-   - Oui, après avoir acquis une licence valide pour garantir une fonctionnalité complète sans limitations.
+**Puis-je utiliser Aspose.Imaging dans des environnements de production ?**  
+Oui, après avoir acquis une licence valide pour garantir une fonctionnalité complète sans limitations.
 
-4. **Quels sont les problèmes courants lors de la conversion d’images avec Aspose.Imaging ?**
-   - Assurez-vous que le fichier d'entrée est correctement formaté et que les chemins sont configurés avec précision pour éviter les erreurs lors de la conversion.
+**Quels sont les problèmes courants lors de la conversion d’images avec Aspose.Imaging ?**  
+Assurez-vous que le fichier d'entrée est correctement formaté et que les chemins sont configurés avec précision pour éviter les erreurs lors de la conversion.
 
-5. **Comment puis-je optimiser les performances en utilisant Aspose.Imaging ?**
-   - Éliminez correctement les objets, mettez à jour votre bibliothèque régulièrement et gérez efficacement l’utilisation de la mémoire dans les applications .NET.
+**Comment puis-je optimiser les performances en utilisant Aspose.Imaging ?**  
+Éliminez correctement les objets, mettez à jour votre bibliothèque régulièrement et gérez efficacement l’utilisation de la mémoire dans les applications .NET.
 
 ## Ressources
 

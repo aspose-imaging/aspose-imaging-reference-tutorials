@@ -150,16 +150,21 @@ Teraz wiesz, jak utworzyć APNG z pojedynczego obrazu za pomocą Aspose.Imaging 
 **Następne kroki**:Eksperymentuj z różnymi efektami animacji lub poznaj dalsze funkcje biblioteki Aspose.Imaging.
 
 ## Sekcja FAQ
-1. **Czym jest APNG?**
-   - Animowany plik PNG obsługujący przezroczystość i płynne animacje bez konieczności używania plików wideo.
-2. **Jak dostosować czas wyświetlania klatek w APNG?**
-   - Modyfikować `DefaultFrameTime` i zarządzaj czasem trwania każdej klatki, aby uzyskać precyzyjną kontrolę nad szybkością animacji.
-3. **Czy Aspose.Imaging obsługuje duże obrazy?**
-   - Tak, ale upewnij się, że Twój system ma wystarczające zasoby, aby zapobiec problemom z wydajnością.
-4. **Czy można animować wiele obrazów?**
-   - Choć ten samouczek skupia się na pojedynczym obrazie, możesz rozszerzyć logikę, aby uwzględnić wiele klatek z różnych źródeł.
-5. **Jak uzyskać licencję na Aspose.Imaging?**
-   - Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) aby uzyskać informacje o opcjach licencjonowania i wsparciu.
+
+**Czym jest APNG?**  
+Animowany plik PNG obsługujący przezroczystość i płynne animacje bez konieczności używania plików wideo.
+
+**Jak dostosować czas wyświetlania klatek w APNG?**  
+Modyfikować `DefaultFrameTime` i zarządzaj czasem trwania każdej klatki, aby uzyskać precyzyjną kontrolę nad szybkością animacji.
+
+**Czy Aspose.Imaging obsługuje duże obrazy?**  
+Tak, ale upewnij się, że Twój system ma wystarczające zasoby, aby zapobiec problemom z wydajnością.
+
+**Czy można animować wiele obrazów?**  
+Choć ten samouczek skupia się na pojedynczym obrazie, możesz rozszerzyć logikę, aby uwzględnić wiele klatek z różnych źródeł.
+
+**Jak uzyskać licencję na Aspose.Imaging?**  
+Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) aby uzyskać informacje o opcjach licencjonowania i wsparciu.
 
 ## Zasoby
 - **Dokumentacja**:Dowiedz się więcej na [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/).

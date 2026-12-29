@@ -164,20 +164,20 @@ Sonraki adımlarda, kütüphanenin sağladığı diğer çizim işlevlerini keş
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging nedir?**
-   - Gelişmiş görüntü işleme görevleri için güçlü bir Java kütüphanesi.
-   
-2. **Projem için Aspose.Imaging'i nasıl kurarım?**
-   - Maven veya Gradle'ı kullanın veya doğrudan resmi siteden indirin.
-   
-3. **Aspose.Imaging'i ticari projelerde kullanabilir miyim?**
-   - Evet, uzun süreli ticari kullanım için lisansa ihtiyaç vardır.
+**Aspose.Imaging nedir?**  
+Gelişmiş görüntü işleme görevleri için güçlü bir Java kütüphanesi.
 
-4. **Java'da görüntü işlemede karşılaşılan yaygın sorunlar nelerdir?**
-   - Uygun kaynak yönetimi yapılmadığında bellek sızıntıları ve yavaş performans meydana gelebilir.
+**Projem için Aspose.Imaging'i nasıl kurarım?**  
+Maven veya Gradle'ı kullanın veya doğrudan resmi siteden indirin.
 
-5. **Görselleri web kullanımı için nasıl optimize edebilirim?**
-   - Çözünürlüğü ayarlamak ve görüntüleri etkili bir şekilde sıkıştırmak için Aspose.Imaging'i kullanın.
+**Aspose.Imaging'i ticari projelerde kullanabilir miyim?**  
+Evet, uzun süreli ticari kullanım için lisansa ihtiyaç vardır.
+
+**Java'da görüntü işlemede karşılaşılan yaygın sorunlar nelerdir?**  
+Uygun kaynak yönetimi yapılmadığında bellek sızıntıları ve yavaş performans meydana gelebilir.
+
+**Görselleri web kullanımı için nasıl optimize edebilirim?**  
+Çözünürlüğü ayarlamak ve görüntüleri etkili bir şekilde sıkıştırmak için Aspose.Imaging'i kullanın.
 
 ## Kaynaklar
 

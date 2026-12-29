@@ -175,20 +175,20 @@ Ya aprendió a cargar imágenes JPEG, recuperar datos de miniaturas de los metad
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la última versión de Aspose.Imaging para Java?**  
-   - La última versión al momento de escribir este artículo es la 25.5, pero consulte el sitio oficial para obtener actualizaciones.
+**¿Cuál es la última versión de Aspose.Imaging para Java?**  
+La última versión al momento de escribir este artículo es la 25.5, pero consulte el sitio oficial para obtener actualizaciones.
 
-2. **¿Cómo puedo manejar archivos de imágenes grandes de manera eficiente en Java?**  
-   - Utilice técnicas que hagan un uso eficiente de la memoria, como procesar imágenes en fragmentos y administrar los recursos con cuidado.
+**¿Cómo puedo manejar archivos de imágenes grandes de manera eficiente en Java?**  
+Utilice técnicas que hagan un uso eficiente de la memoria, como procesar imágenes en fragmentos y administrar los recursos con cuidado.
 
-3. **¿Se puede utilizar Aspose.Imaging con otros frameworks Java?**  
-   - Sí, se integra bien con Spring Boot, Java EE y otros.
+**¿Se puede utilizar Aspose.Imaging con otros frameworks Java?**  
+Sí, se integra bien con Spring Boot, Java EE y otros.
 
-4. **¿Cuáles son las opciones de licencia para Aspose.Imaging?**  
-   - Puede obtener una licencia temporal para evaluación o comprar una licencia completa para uso en producción.
+**¿Cuáles son las opciones de licencia para Aspose.Imaging?**  
+Puede obtener una licencia temporal para evaluación o comprar una licencia completa para uso en producción.
 
-5. **¿Dónde puedo encontrar ayuda si tengo problemas?**  
-   - Visita el [Foro de Aspose](https://forum.aspose.com/c/imaging/14) para apoyo comunitario y oficial.
+**¿Dónde puedo encontrar ayuda si tengo problemas?**  
+Visita el [Foro de Aspose](https://forum.aspose.com/c/imaging/14) para apoyo comunitario y oficial.
 
 ## Recursos
 

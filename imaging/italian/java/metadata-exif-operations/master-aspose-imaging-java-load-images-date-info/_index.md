@@ -147,20 +147,20 @@ Ora hai imparato come caricare immagini e recuperare le date di ultima modifica 
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Imaging per Java?**
-   - È una potente libreria per l'elaborazione delle immagini nelle applicazioni Java, che supporta vari formati di immagini e operazioni.
+**Che cos'è Aspose.Imaging per Java?**  
+È una potente libreria per l'elaborazione delle immagini nelle applicazioni Java, che supporta vari formati di immagini e operazioni.
 
-2. **Come posso iniziare a usare Aspose.Imaging?**
-   - Scaricalo tramite Maven o Gradle, configura il tuo ambiente e usa gli esempi forniti per iniziare a programmare.
+**Come posso iniziare a usare Aspose.Imaging?**  
+Scaricalo tramite Maven o Gradle, configura il tuo ambiente e usa gli esempi forniti per iniziare a programmare.
 
-3. **Posso elaborare più formati di immagine con Aspose.Imaging?**
-   - Sì, Aspose.Imaging supporta un'ampia gamma di formati immagine, tra cui JPEG, PNG, GIF, BMP e altri.
+**Posso elaborare più formati di immagine con Aspose.Imaging?**  
+Sì, Aspose.Imaging supporta un'ampia gamma di formati immagine, tra cui JPEG, PNG, GIF, BMP e altri.
 
-4. **È possibile recuperare altri metadati oltre alle date di modifica?**
-   - Assolutamente! Puoi accedere a vari tipi di metadati come EXIF, IPTC e XMP.
+**È possibile recuperare altri metadati oltre alle date di modifica?**  
+Assolutamente! Puoi accedere a vari tipi di metadati come EXIF, IPTC e XMP.
 
-5. **Cosa devo fare se la mia applicazione esaurisce la memoria durante l'elaborazione delle immagini?**
-   - Assicuratevi di eliminare correttamente gli oggetti immagine, valutate l'idea di elaborare le immagini in batch più piccoli o aumentate la dimensione heap della vostra JVM.
+**Cosa devo fare se la mia applicazione esaurisce la memoria durante l'elaborazione delle immagini?**  
+Assicuratevi di eliminare correttamente gli oggetti immagine, valutate l'idea di elaborare le immagini in batch più piccoli o aumentate la dimensione heap della vostra JVM.
 
 ## Risorse
 

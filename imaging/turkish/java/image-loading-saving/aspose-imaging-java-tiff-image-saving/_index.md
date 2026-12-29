@@ -148,20 +148,20 @@ Aspose.Imaging'in diğer özelliklerini keşfedin veya mevcut projelerinize ente
 
 ## SSS Bölümü (H2)
 
-1. **Aspose.Imaging için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
+**Aspose.Imaging için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
 
-2. **Bu kütüphaneyi TIFF dışındaki diğer resim formatlarıyla da kullanabilir miyim?**
-   - Evet, Aspose.Imaging JPEG, PNG ve BMP dahil olmak üzere çok çeşitli görüntü formatlarını destekler.
+**Bu kütüphaneyi TIFF dışındaki diğer resim formatlarıyla da kullanabilir miyim?**  
+Evet, Aspose.Imaging JPEG, PNG ve BMP dahil olmak üzere çok çeşitli görüntü formatlarını destekler.
 
-3. **Uygulamamın görüntüleri işlerken belleği dolarsa ne yapmalıyım?**
-   - JVM'nizin yığın boyutunu artırın veya kodunuzu büyük dosyaları daha verimli bir şekilde işleyecek şekilde optimize edin.
+**Uygulamamın görüntüleri işlerken belleği dolarsa ne yapmalıyım?**  
+JVM'nizin yığın boyutunu artırın veya kodunuzu büyük dosyaları daha verimli bir şekilde işleyecek şekilde optimize edin.
 
-4. **Eş zamanlı görüntü işleme desteği var mı?**
-   - Aspose.Imaging iş parçacığı güvenlidir ve birden fazla görüntüyü aynı anda işlemenize olanak tanır.
+**Eş zamanlı görüntü işleme desteği var mı?**  
+Aspose.Imaging iş parçacığı güvenlidir ve birden fazla görüntüyü aynı anda işlemenize olanak tanır.
 
-5. **Aspose.Imaging projesine nasıl katkıda bulunabilirim?**
-   - Keşfedin [Aspose.Imaging GitHub Deposu](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) Fırsatlara katkıda bulunmak için.
+**Aspose.Imaging projesine nasıl katkıda bulunabilirim?**  
+Keşfedin [Aspose.Imaging GitHub Deposu](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) Fırsatlara katkıda bulunmak için.
 
 ## Kaynaklar
 

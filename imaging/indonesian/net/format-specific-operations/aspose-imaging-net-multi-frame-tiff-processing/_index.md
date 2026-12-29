@@ -145,16 +145,20 @@ Anda kini telah menguasai pemuatan dan penyimpanan bingkai TIFF menggunakan Aspo
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani file TIFF berukuran besar?**
-   - Uraikan beban kerja pemrosesan menggunakan teknik manajemen memori yang efisien dan pertimbangkan multi-threading jika diperlukan.
-2. **Dapatkah saya menggunakan metode ini untuk mengonversi bingkai TIFF ke format lain?**
-   - Ya, Aspose.Imaging mendukung berbagai format gambar untuk konversi.
-3. **Apa saja kesalahan umum saat memuat berkas TIFF?**
-   - Periksa jalur berkas dan pastikan berkas tidak rusak atau dalam format yang tidak didukung.
-4. **Bagaimana saya dapat mengoptimalkan kinerja lebih lanjut?**
-   - Gunakan aliran yang di-buffer dan proses gambar secara paralel jika berlaku pada kasus penggunaan Anda.
-5. **Apakah ada dukungan untuk format gambar lain selain TIFF?**
-   - Tentu saja, Aspose.Imaging mendukung banyak format seperti PNG, JPEG, BMP, dll.
+**Bagaimana cara menangani file TIFF berukuran besar?**  
+Uraikan beban kerja pemrosesan menggunakan teknik manajemen memori yang efisien dan pertimbangkan multi-threading jika diperlukan.
+
+**Dapatkah saya menggunakan metode ini untuk mengonversi bingkai TIFF ke format lain?**  
+Ya, Aspose.Imaging mendukung berbagai format gambar untuk konversi.
+
+**Apa saja kesalahan umum saat memuat berkas TIFF?**  
+Periksa jalur berkas dan pastikan berkas tidak rusak atau dalam format yang tidak didukung.
+
+**Bagaimana saya dapat mengoptimalkan kinerja lebih lanjut?**  
+Gunakan aliran yang di-buffer dan proses gambar secara paralel jika berlaku pada kasus penggunaan Anda.
+
+**Apakah ada dukungan untuk format gambar lain selain TIFF?**  
+Tentu saja, Aspose.Imaging mendukung banyak format seperti PNG, JPEG, BMP, dll.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

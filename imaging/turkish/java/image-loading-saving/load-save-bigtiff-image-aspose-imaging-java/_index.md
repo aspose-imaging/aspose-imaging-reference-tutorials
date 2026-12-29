@@ -164,20 +164,20 @@ Yeteneklerinizi daha da geliştirmek için Aspose.Imaging'in gelişmiş görünt
 
 ## SSS Bölümü
 
-1. **BigTIFF dosyası nedir?**
-   - BigTIFF dosyası, 64 bitlik ofsetleri destekleyerek daha büyük dosya boyutlarına olanak tanıyan TIFF formatının bir uzantısıdır.
+**BigTIFF dosyası nedir?**  
+BigTIFF dosyası, 64 bitlik ofsetleri destekleyerek daha büyük dosya boyutlarına olanak tanıyan TIFF formatının bir uzantısıdır.
 
-2. **Maven veya Gradle kullanarak Java için Aspose.Imaging'i nasıl kurarım?**
-   - Bağımlılığınızı ekleyin `pom.xml` veya `build.gradle` Kurulum bölümünde gösterildiği gibi.
+**Maven veya Gradle kullanarak Java için Aspose.Imaging'i nasıl kurarım?**  
+Bağımlılığınızı ekleyin `pom.xml` veya `build.gradle` Kurulum bölümünde gösterildiği gibi.
 
-3. **Lisans olmadan Aspose.Imaging'i kullanabilir miyim?**
-   - Ücretsiz denemeyle başlayabilirsiniz, ancak tam lisansı satın alana kadar bazı özellikler kısıtlanabilir.
+**Lisans olmadan Aspose.Imaging'i kullanabilir miyim?**  
+Ücretsiz denemeyle başlayabilirsiniz, ancak tam lisansı satın alana kadar bazı özellikler kısıtlanabilir.
 
-4. **Aspose.Imaging kullanarak BigTIFF görüntülerini hangi formatlarda kaydedebilirim?**
-   - BigTIFF resimlerini TiffLzwRgba gibi çeşitli TIFF alt formatlarına ve Aspose.Imaging tarafından desteklenen diğer resim formatlarına dönüştürebilir ve kaydedebilirsiniz.
+**Aspose.Imaging kullanarak BigTIFF görüntülerini hangi formatlarda kaydedebilirim?**  
+BigTIFF resimlerini TiffLzwRgba gibi çeşitli TIFF alt formatlarına ve Aspose.Imaging tarafından desteklenen diğer resim formatlarına dönüştürebilir ve kaydedebilirsiniz.
 
-5. **Aspose.Imaging ile resim yüklerken veya kaydederken oluşan hataları nasıl çözerim?**
-   - Uygulamanızın dosyayla ilgili sorunları zarif bir şekilde ele almasını sağlayarak istisnaları etkili bir şekilde yönetmek için try-catch bloklarını kullanın.
+**Aspose.Imaging ile resim yüklerken veya kaydederken oluşan hataları nasıl çözerim?**  
+Uygulamanızın dosyayla ilgili sorunları zarif bir şekilde ele almasını sağlayarak istisnaları etkili bir şekilde yönetmek için try-catch bloklarını kullanın.
 
 ## Kaynaklar
 

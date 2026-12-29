@@ -163,20 +163,20 @@ Pour les prochaines étapes, envisagez d'explorer d'autres fonctionnalités comm
 
 ## Section FAQ
 
-**Q1 : Comment démarrer avec Aspose.Imaging pour Java ?**
-- Commencez par l'ajouter en tant que dépendance à l'aide de Maven ou Gradle et téléchargez le fichier de licence nécessaire depuis leur site officiel.
+**Q1: Comment démarrer avec Aspose.Imaging pour Java ?**  
+Commencez par l'ajouter en tant que dépendance à l'aide de Maven ou Gradle et téléchargez le fichier de licence nécessaire depuis leur site officiel.
 
-**Q2 : Quels sont les problèmes courants lors de la mise en cache d’images ?**
-- Assurez-vous de disposer de suffisamment de mémoire, surtout pour les images haute résolution. La mise en cache peut augmenter considérablement l'utilisation de la mémoire.
+**Q2: Quels sont les problèmes courants lors de la mise en cache d’images ?**  
+Assurez-vous de disposer de suffisamment de mémoire, surtout pour les images haute résolution. La mise en cache peut augmenter considérablement l'utilisation de la mémoire.
 
-**Q3 : Puis-je utiliser Aspose.Imaging pour le traitement par lots de plusieurs images ?**
-- Oui, la bibliothèque prend en charge les opérations par lots en itérant sur les collections d'images et en appliquant les transformations ou les stratégies de mise en cache souhaitées.
+**Q3: Puis-je utiliser Aspose.Imaging pour le traitement par lots de plusieurs images ?**  
+Oui, la bibliothèque prend en charge les opérations par lots en itérant sur les collections d'images et en appliquant les transformations ou les stratégies de mise en cache souhaitées.
 
-**Q4 : L'utilisation d'Aspose.Imaging est-elle gratuite ?**
-- Vous pouvez télécharger une version d'essai aux fonctionnalités limitées. Pour bénéficier de toutes les fonctionnalités, vous devrez acquérir une licence.
+**Q4: L'utilisation d'Aspose.Imaging est-elle gratuite ?**  
+Vous pouvez télécharger une version d'essai aux fonctionnalités limitées. Pour bénéficier de toutes les fonctionnalités, vous devrez acquérir une licence.
 
-**Q5 : Comment gérer des images dans différents formats à l’aide d’Aspose.Imaging ?**
-- La bibliothèque prend en charge de nombreux formats prêts à l'emploi, permettant une conversion et une manipulation transparentes quel que soit le format source.
+**Q5: Comment gérer des images dans différents formats à l’aide d’Aspose.Imaging ?**  
+La bibliothèque prend en charge de nombreux formats prêts à l'emploi, permettant une conversion et une manipulation transparentes quel que soit le format source.
 
 ## Ressources
 

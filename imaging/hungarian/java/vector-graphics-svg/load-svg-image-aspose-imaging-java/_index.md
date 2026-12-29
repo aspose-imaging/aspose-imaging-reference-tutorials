@@ -151,20 +151,20 @@ Az Aspose.Imaging további megismeréséhez érdemes lehet más funkciókat is m
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Imaging-et Java-hoz?**
-   - Használj Maven vagy Gradle függőségeket, vagy töltsd le közvetlenül a weboldalukról.
+**Hogyan telepíthetem az Aspose.Imaging-et Java-hoz?**  
+Használj Maven vagy Gradle függőségeket, vagy töltsd le közvetlenül a weboldalukról.
 
-2. **Milyen licencelési lehetőségek vannak az Aspose.Imaginghez?**
-   - A lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licenc és a teljes licenc megvásárlása.
+**Milyen licencelési lehetőségek vannak az Aspose.Imaginghez?**  
+A lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licenc és a teljes licenc megvásárlása.
 
-3. **Használhatom az Aspose.Imaging-et más programozási nyelvekkel?**
-   - Igen, több nyelvet is támogat, beleértve a .NET-et, a C++-t és másokat.
+**Használhatom az Aspose.Imaging-et más programozási nyelvekkel?**  
+Igen, több nyelvet is támogat, beleértve a .NET-et, a C++-t és másokat.
 
-4. **Hogyan kezeljem a kivételeket képek betöltésekor?**
-   - A try-catch blokkok segítségével kezelheti a gyakori hibákat, például a „fájl nem található” vagy az olvasási problémákat.
+**Hogyan kezeljem a kivételeket képek betöltésekor?**  
+A try-catch blokkok segítségével kezelheti a gyakori hibákat, például a „fájl nem található” vagy az olvasási problémákat.
 
-5. **Vannak-e korlátozások a betölthető SVG fájlokra vonatkozóan?**
-   - Az Aspose.Imaging számos SVG-funkciót támogat, de szükség esetén mindig ellenőrizze a kompatibilitást az adott SVG-verziókkal.
+**Vannak-e korlátozások a betölthető SVG fájlokra vonatkozóan?**  
+Az Aspose.Imaging számos SVG-funkciót támogat, de szükség esetén mindig ellenőrizze a kompatibilitást az adott SVG-verziókkal.
 
 ## Erőforrás
 

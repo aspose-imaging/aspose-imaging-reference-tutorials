@@ -150,25 +150,20 @@ Pronto para aprimorar suas habilidades? Experimente implementar esta solução n
 
 ## Seção de perguntas frequentes
 
-1. **Quais são os requisitos de sistema para usar o Aspose.Imaging para Java?**
+**Quais são os requisitos de sistema para usar o Aspose.Imaging para Java?**  
+Certifique-se de ter o JDK 8 ou posterior e um IDE compatível configurado em sua máquina.
 
-   Certifique-se de ter o JDK 8 ou posterior e um IDE compatível configurado em sua máquina.
+**Posso carregar imagens de diferentes formatos com o Aspose.Imaging?**  
+Sim, o Aspose.Imaging suporta vários formatos de imagem, como BMP, JPEG, PNG, GIF, etc.
 
-2. **Posso carregar imagens de diferentes formatos com o Aspose.Imaging?**
+**Como lidar com exceções quando o carregamento de uma imagem falha?**  
+Use blocos try-catch para gerenciar com elegância erros de arquivo não encontrado ou outros problemas de E/S.
 
-   Sim, o Aspose.Imaging suporta vários formatos de imagem, como BMP, JPEG, PNG, GIF, etc.
+**É possível integrar o Aspose.Imaging com serviços de nuvem?**  
+Sim, você pode usar as APIs do Aspose.Imaging em conjunto com soluções de armazenamento em nuvem para maior escalabilidade.
 
-3. **Como lidar com exceções quando o carregamento de uma imagem falha?**
-
-   Use blocos try-catch para gerenciar com elegância erros de arquivo não encontrado ou outros problemas de E/S.
-
-4. **É possível integrar o Aspose.Imaging com serviços de nuvem?**
-
-   Sim, você pode usar as APIs do Aspose.Imaging em conjunto com soluções de armazenamento em nuvem para maior escalabilidade.
-
-5. **Quais são os benefícios de usar uma licença temporária para o Aspose.Imaging?**
-
-   Uma licença temporária fornece acesso a todos os recursos sem marcas d'água, permitindo testes completos antes da compra.
+**Quais são os benefícios de usar uma licença temporária para o Aspose.Imaging?**  
+Uma licença temporária fornece acesso a todos os recursos sem marcas d'água, permitindo testes completos antes da compra.
 
 ## Recursos
 

@@ -184,20 +184,20 @@ Siap menerapkan solusi ini? Terjunlah ke dunia pemrosesan gambar tingkat lanjut 
 
 ## Bagian FAQ
 
-1. **Apa itu berkas WMF, dan mengapa mengonversinya ke PNG?**
-   - Metafile Windows (WMF) menyimpan grafik vektor untuk aplikasi Windows. Mengonversi WMF ke PNG memastikan kompatibilitas di berbagai platform.
+**Apa itu berkas WMF, dan mengapa mengonversinya ke PNG?**  
+Metafile Windows (WMF) menyimpan grafik vektor untuk aplikasi Windows. Mengonversi WMF ke PNG memastikan kompatibilitas di berbagai platform.
 
-2. **Bagaimana cara memecahkan masalah kesalahan pemuatan di Aspose.Imaging?**
-   - Pastikan jalur berkas Anda benar dan pustaka diinisialisasi dengan benar dengan lisensi yang valid.
+**Bagaimana cara memecahkan masalah kesalahan pemuatan di Aspose.Imaging?**  
+Pastikan jalur berkas Anda benar dan pustaka diinisialisasi dengan benar dengan lisensi yang valid.
 
-3. **Bisakah saya mengonversi format gambar lain menggunakan Aspose.Imaging?**
-   - Ya, Aspose.Imaging mendukung berbagai format termasuk JPEG, TIFF, BMP, dan banyak lagi.
+**Bisakah saya mengonversi format gambar lain menggunakan Aspose.Imaging?**  
+Ya, Aspose.Imaging mendukung berbagai format termasuk JPEG, TIFF, BMP, dan banyak lagi.
 
-4. **Apa praktik terbaik untuk mengoptimalkan kinerja konversi?**
-   - Gunakan pengaturan rasterisasi yang tepat dan pantau sumber daya sistem selama pemrosesan batch.
+**Apa praktik terbaik untuk mengoptimalkan kinerja konversi?**  
+Gunakan pengaturan rasterisasi yang tepat dan pantau sumber daya sistem selama pemrosesan batch.
 
-5. **Bagaimana cara mendapatkan dukungan jika saya mengalami masalah?**
-   - Kunjungi [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging/14) untuk dukungan komunitas atau menghubungi tim dukungan profesional mereka.
+**Bagaimana cara mendapatkan dukungan jika saya mengalami masalah?**  
+Kunjungi [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging/14) untuk dukungan komunitas atau menghubungi tim dukungan profesional mereka.
 
 ## Sumber daya
 

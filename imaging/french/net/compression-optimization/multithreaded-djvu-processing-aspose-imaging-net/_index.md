@@ -163,20 +163,20 @@ En implémentant le traitement DJVU multithread avec Aspose.Imaging .NET, vous p
 
 ## Section FAQ
 
-1. **Qu'est-ce que le multithreading et pourquoi l'utiliser avec les fichiers DJVU ?**
-   - Le multithreading permet l'exécution simultanée de tâches, accélérant considérablement le traitement des images en utilisant plusieurs cœurs de processeur.
+**Qu'est-ce que le multithreading et pourquoi l'utiliser avec les fichiers DJVU ?**  
+Le multithreading permet l'exécution simultanée de tâches, accélérant considérablement le traitement des images en utilisant plusieurs cœurs de processeur.
 
-2. **Comment gérer les exceptions lors du traitement multithread ?**
-   - Utilisez des blocs try-catch dans chaque tâche pour gérer avec élégance les erreurs sans affecter les autres threads.
+**Comment gérer les exceptions lors du traitement multithread ?**  
+Utilisez des blocs try-catch dans chaque tâche pour gérer avec élégance les erreurs sans affecter les autres threads.
 
-3. **Puis-je traiter des images non DJVU en utilisant cette méthode ?**
-   - Oui, Aspose.Imaging prend en charge différents formats ; ajustez le code pour différents types d'entrée selon vos besoins.
+**Puis-je traiter des images non DJVU en utilisant cette méthode ?**  
+Oui, Aspose.Imaging prend en charge différents formats ; ajustez le code pour différents types d'entrée selon vos besoins.
 
-4. **Quelle est la configuration système requise pour des performances optimales ?**
-   - Un processeur multicœur et une RAM suffisante pour gérer plusieurs tâches simultanément sont recommandés.
+**Quelle est la configuration système requise pour des performances optimales ?**  
+Un processeur multicœur et une RAM suffisante pour gérer plusieurs tâches simultanément sont recommandés.
 
-5. **Comment puis-je résoudre le problème si mon application plante pendant le traitement ?**
-   - Vérifiez le nombre de threads, assurez une gestion appropriée des ressources et implémentez une journalisation détaillée dans chaque tâche pour le débogage.
+**Comment puis-je résoudre le problème si mon application plante pendant le traitement ?**  
+Vérifiez le nombre de threads, assurez une gestion appropriée des ressources et implémentez une journalisation détaillée dans chaque tâche pour le débogage.
 
 ## Ressources
 - [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/)

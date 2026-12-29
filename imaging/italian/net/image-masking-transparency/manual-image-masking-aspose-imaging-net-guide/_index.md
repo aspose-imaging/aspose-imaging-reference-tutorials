@@ -155,16 +155,21 @@ Ora hai imparato come mascherare manualmente un'immagine utilizzando forme perso
 Per continuare a esplorare le capacità di Aspose.Imaging, ti consigliamo di leggere più a fondo la sua documentazione o di sperimentare diverse funzionalità di elaborazione delle immagini.
 
 ## Sezione FAQ
-1. **Che cosa è il mascheramento manuale?**
-   - Il mascheramento manuale consente di definire aree specifiche di un'immagine da rendere visibili o nascoste mediante forme personalizzate.
-2. **Come faccio a installare Aspose.Imaging per .NET?**
-   - Utilizzare la CLI .NET, la console di Gestione pacchetti o l'interfaccia utente di Gestione pacchetti NuGet come descritto in questa esercitazione.
-3. **Posso usare Aspose.Imaging con altri linguaggi di programmazione?**
-   - Sì, Aspose fornisce librerie per più piattaforme e linguaggi, tra cui Java, C++ e altri.
-4. **Quali sono alcuni problemi comuni quando si mascherano le immagini?**
-   - Tra i problemi più comuni rientrano definizioni di percorsi errati, eccezioni non gestite o colli di bottiglia nelle prestazioni dovuti a immagini di grandi dimensioni.
-5. **Dove posso trovare supporto se ho ulteriori domande?**
-   - Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/imaging/14) per ricevere assistenza dagli esperti della comunità e dallo staff di Aspose.
+
+**Che cosa è il mascheramento manuale?**  
+Il mascheramento manuale consente di definire aree specifiche di un'immagine da rendere visibili o nascoste mediante forme personalizzate.
+
+**Come faccio a installare Aspose.Imaging per .NET?**  
+Utilizzare la CLI .NET, la console di Gestione pacchetti o l'interfaccia utente di Gestione pacchetti NuGet come descritto in questa esercitazione.
+
+**Posso usare Aspose.Imaging con altri linguaggi di programmazione?**  
+Sì, Aspose fornisce librerie per più piattaforme e linguaggi, tra cui Java, C++ e altri.
+
+**Quali sono alcuni problemi comuni quando si mascherano le immagini?**  
+Tra i problemi più comuni rientrano definizioni di percorsi errati, eccezioni non gestite o colli di bottiglia nelle prestazioni dovuti a immagini di grandi dimensioni.
+
+**Dove posso trovare supporto se ho ulteriori domande?**  
+Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/imaging/14) per ricevere assistenza dagli esperti della comunità e dallo staff di Aspose.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

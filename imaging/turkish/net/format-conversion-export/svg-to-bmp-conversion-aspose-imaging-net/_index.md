@@ -120,16 +120,21 @@ Aspose.Imaging ile ilgili becerilerinizi daha da geliştirmek için ek işlevler
 **Sonraki Adımlar:** Anlayışınızı güçlendirmek için bu çözümü bir örnek projede uygulamaya çalışın. Daha ayrıntılı dokümantasyon ve destek seçenekleri için kaynaklarımıza göz atmayı unutmayın.
 
 ## SSS Bölümü
-1. **SVG ve BMP formatları arasındaki fark nedir?**
-   - SVG, kalite kaybı olmadan ölçeklenebilen bir vektör formatıdır; BMP ise sabit çözünürlüklü görüntüler için uygun bir raster formatıdır.
-2. **Aspose.Imaging kullanarak diğer görüntü türlerini dönüştürebilir miyim?**
-   - Evet, Aspose.Imaging JPEG, PNG, TIFF gibi çeşitli formatları benzer dönüştürme teknikleriyle destekler.
-3. **Birden fazla SVG dosyasını aynı anda toplu olarak işlemenin bir yolu var mı?**
-   - Kesinlikle! Sağlanan kodu, SVG dosyaları dizini üzerinde yineleyerek ve aynı dönüştürme mantığını uygulayarak genişletebilirsiniz.
-4. **Çıktı BMP dosyam bozulursa ne yapmalıyım?**
-   - Doğrulayın `SvgRasterizationOptions` ayarlar, özellikle `PageWidth` Ve `PageHeight`Görüntü gereksinimlerinizi karşıladıklarından emin olmak için.
-5. **Yüksek çözünürlüklü görüntülerde performansı nasıl artırabilirim?**
-   - Görüntüleri daha küçük gruplar halinde işleyerek veya kalite ve performansı dengeleyecek şekilde rasterleştirme parametrelerini ayarlayarak bellek kullanımını optimize etmeyi düşünün.
+
+**SVG ve BMP formatları arasındaki fark nedir?**  
+SVG, kalite kaybı olmadan ölçeklenebilen bir vektör formatıdır; BMP ise sabit çözünürlüklü görüntüler için uygun bir raster formatıdır.
+
+**Aspose.Imaging kullanarak diğer görüntü türlerini dönüştürebilir miyim?**  
+Evet, Aspose.Imaging JPEG, PNG, TIFF gibi çeşitli formatları benzer dönüştürme teknikleriyle destekler.
+
+**Birden fazla SVG dosyasını aynı anda toplu olarak işlemenin bir yolu var mı?**  
+Kesinlikle! Sağlanan kodu, SVG dosyaları dizini üzerinde yineleyerek ve aynı dönüştürme mantığını uygulayarak genişletebilirsiniz.
+
+**Çıktı BMP dosyam bozulursa ne yapmalıyım?**  
+Doğrulayın `SvgRasterizationOptions` ayarlar, özellikle `PageWidth` Ve `PageHeight`Görüntü gereksinimlerinizi karşıladıklarından emin olmak için.
+
+**Yüksek çözünürlüklü görüntülerde performansı nasıl artırabilirim?**  
+Görüntüleri daha küçük gruplar halinde işleyerek veya kalite ve performansı dengeleyecek şekilde rasterleştirme parametrelerini ayarlayarak bellek kullanımını optimize etmeyi düşünün.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/imaging/net/)

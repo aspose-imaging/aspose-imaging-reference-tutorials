@@ -184,20 +184,20 @@ Bu eğitimde, Aspose.Imaging for Java kullanarak sıkıştırılmış SVG dosyal
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Imaging'i nasıl yüklerim?**
-   - Maven veya Gradle bağımlılıklarını kullanarak kurulum yapın veya doğrudan sürüm sayfalarından indirin.
+**Java için Aspose.Imaging'i nasıl yüklerim?**  
+Maven veya Gradle bağımlılıklarını kullanarak kurulum yapın veya doğrudan sürüm sayfalarından indirin.
 
-2. **Aspose.Imaging ile diğer görüntü formatlarını sıkıştırabilir miyim?**
-   - Evet, Aspose.Imaging SVG'nin ötesinde çeşitli görüntü formatlarını destekler.
+**Aspose.Imaging ile diğer görüntü formatlarını sıkıştırabilir miyim?**  
+Evet, Aspose.Imaging SVG'nin ötesinde çeşitli görüntü formatlarını destekler.
 
-3. **SVG dosyalarını sıkıştırmanın faydaları nelerdir?**
-   - SVG'leri sıkıştırmak, kalite kaybı yaşamadan dosya boyutunu küçültür, yükleme sürelerini iyileştirir ve depolama alanından tasarruf sağlar.
+**SVG dosyalarını sıkıştırmanın faydaları nelerdir?**  
+SVG'leri sıkıştırmak, kalite kaybı yaşamadan dosya boyutunu küçültür, yükleme sürelerini iyileştirir ve depolama alanından tasarruf sağlar.
 
-4. **Bir SVG dosyasını ne kadar sıkıştırabileceğime dair bir sınır var mı?**
-   - Sıkıştırma verimliliği değişkendir; ancak Aspose.Imaging, minimum kayıpla yüksek kaliteli çıktı sağlar.
+**Bir SVG dosyasını ne kadar sıkıştırabileceğime dair bir sınır var mı?**  
+Sıkıştırma verimliliği değişkendir; ancak Aspose.Imaging, minimum kayıpla yüksek kaliteli çıktı sağlar.
 
-5. **Aspose.Imaging için lisans nasıl alabilirim?**
-   - Ücretsiz deneme için başvuruda bulunabilir veya resmi web sitesi üzerinden lisans satın alabilirsiniz.
+**Aspose.Imaging için lisans nasıl alabilirim?**  
+Ücretsiz deneme için başvuruda bulunabilir veya resmi web sitesi üzerinden lisans satın alabilirsiniz.
 
 ## Kaynaklar
 

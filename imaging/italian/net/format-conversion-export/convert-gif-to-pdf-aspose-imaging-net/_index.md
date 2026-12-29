@@ -122,20 +122,21 @@ Esplora le funzionalità aggiuntive della libreria Aspose.Imaging o amplia quest
 Pronti a iniziare la conversione? Andate su [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/net/) per informazioni più dettagliate!
 
 ## Sezione FAQ
-1. **Posso convertire altri formati di immagine utilizzando Aspose.Imaging?**
-   - Sì, Aspose.Imaging supporta vari formati raster e vettoriali oltre ai GIF.
 
-2. **C'è un limite al numero di immagini che posso convertire contemporaneamente?**
-   - Non esiste un limite specifico, ma le prestazioni possono variare in base alle risorse del sistema.
+**Posso convertire altri formati di immagine utilizzando Aspose.Imaging?**  
+Sì, Aspose.Imaging supporta vari formati raster e vettoriali oltre ai GIF.
 
-3. **Come posso gestire le licenze per progetti commerciali?**
-   - Ottieni una licenza commerciale dalla pagina di acquisto di Aspose per rimuovere eventuali limitazioni di valutazione.
+**C'è un limite al numero di immagini che posso convertire contemporaneamente?**  
+Non esiste un limite specifico, ma le prestazioni possono variare in base alle risorse del sistema.
 
-4. **Cosa succede se il risultato del mio PDF non è quello previsto?**
-   - Ricontrolla il tuo `PdfOptions` impostazioni e assicurati che la qualità dell'immagine in ingresso soddisfi i tuoi requisiti.
+**Come posso gestire le licenze per progetti commerciali?**  
+Ottieni una licenza commerciale dalla pagina di acquisto di Aspose per rimuovere eventuali limitazioni di valutazione.
 
-5. **Posso automatizzare questo processo per le conversioni batch?**
-   - Certamente, è possibile scorrere più immagini in una directory per eseguire l'elaborazione in batch.
+**Cosa succede se il risultato del mio PDF non è quello previsto?**  
+Ricontrolla il tuo `PdfOptions` impostazioni e assicurati che la qualità dell'immagine in ingresso soddisfi i tuoi requisiti.
+
+**Posso automatizzare questo processo per le conversioni batch?**  
+Certamente, è possibile scorrere più immagini in una directory per eseguire l'elaborazione in batch.
 
 ## Risorse
 - [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/net/)

@@ -128,20 +128,20 @@ Bu eğitimde, Aspose.Imaging for .NET kullanarak bir GIF'ten tek tek kareleri TI
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for .NET nedir?**
-   - Çeşitli formatları destekleyen ve gelişmiş manipülasyon yetenekleri sunan güçlü bir görüntü işleme kütüphanesidir.
-   
-2. **Satın almadan önce Aspose.Imaging'i nasıl test edebilirim?**
-   - Ücretsiz deneme sürümünü şuradan indirebilirsiniz: [Aspose web sitesi](https://releases.aspose.com/imaging/net/).
+**Aspose.Imaging for .NET nedir?**  
+Çeşitli formatları destekleyen ve gelişmiş manipülasyon yetenekleri sunan güçlü bir görüntü işleme kütüphanesidir.
 
-3. **Bu kütüphane ile aynı anda birden fazla GIF işleyebilir miyim?**
-   - Evet, görüntü dizinleri arasında yineleme yaparak toplu işlem yapmak mümkündür.
+**Satın almadan önce Aspose.Imaging'i nasıl test edebilirim?**  
+Ücretsiz deneme sürümünü şuradan indirebilirsiniz: [Aspose web sitesi](https://releases.aspose.com/imaging/net/).
 
-4. **Aspose.Imaging GIF ve TIFF dışında hangi formatları destekliyor?**
-   - JPEG, PNG, BMP ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
+**Bu kütüphane ile aynı anda birden fazla GIF işleyebilir miyim?**  
+Evet, görüntü dizinleri arasında yineleme yaparak toplu işlem yapmak mümkündür.
 
-5. **Aspose.Imaging kullanırken hatalarla nasıl başa çıkabilirim?**
-   - İstisnaları yönetmek ve hata düzeltmeleri için en son kitaplık sürümüne sahip olduğunuzdan emin olmak için try-catch bloklarını kullanın.
+**Aspose.Imaging GIF ve TIFF dışında hangi formatları destekliyor?**  
+JPEG, PNG, BMP ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
+
+**Aspose.Imaging kullanırken hatalarla nasıl başa çıkabilirim?**  
+İstisnaları yönetmek ve hata düzeltmeleri için en son kitaplık sürümüne sahip olduğunuzdan emin olmak için try-catch bloklarını kullanın.
 
 ## Kaynaklar
 

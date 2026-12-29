@@ -154,20 +154,20 @@ Gdy poczujesz się bardziej komfortowo z Aspose.Imaging, rozważ eksplorację in
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Imaging dla .NET?**
-   - To kompleksowa biblioteka do przetwarzania obrazu, obsługująca różne operacje, w tym rysowanie łuków.
+**Czym jest Aspose.Imaging dla .NET?**  
+To kompleksowa biblioteka do przetwarzania obrazu, obsługująca różne operacje, w tym rysowanie łuków.
 
-2. **Czy mogę używać Aspose.Imaging na systemie Linux lub macOS?**
-   - Tak, jest to rozwiązanie wieloplatformowe i można go używać w dowolnym środowisku obsługującym .NET Core.
+**Czy mogę używać Aspose.Imaging na systemie Linux lub macOS?**  
+Tak, jest to rozwiązanie wieloplatformowe i można go używać w dowolnym środowisku obsługującym .NET Core.
 
-3. **Jak zarządzać licencjami Aspose.Imaging?**
-   - Zacznij od bezpłatnego okresu próbnego i w razie potrzeby złóż wniosek o tymczasową licencję. W przypadku projektów komercyjnych należy zakupić licencję.
+**Jak zarządzać licencjami Aspose.Imaging?**  
+Zacznij od bezpłatnego okresu próbnego i w razie potrzeby złóż wniosek o tymczasową licencję. W przypadku projektów komercyjnych należy zakupić licencję.
 
-4. **Jakie formaty obrazów są obsługiwane przez Aspose.Imaging?**
-   - Obsługuje formaty BMP, PNG, JPEG, GIF, TIFF i inne.
+**Jakie formaty obrazów są obsługiwane przez Aspose.Imaging?**  
+Obsługuje formaty BMP, PNG, JPEG, GIF, TIFF i inne.
 
-5. **Jak mogę zoptymalizować wydajność podczas korzystania z Aspose.Imaging?**
-   - Szybko pozbywaj się obiektów i postępuj zgodnie z najlepszymi praktykami zarządzania pamięcią .NET.
+**Jak mogę zoptymalizować wydajność podczas korzystania z Aspose.Imaging?**  
+Szybko pozbywaj się obiektów i postępuj zgodnie z najlepszymi praktykami zarządzania pamięcią .NET.
 
 ## Zasoby
 

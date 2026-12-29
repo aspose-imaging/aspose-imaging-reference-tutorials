@@ -135,20 +135,20 @@ Bereit zum Ausprobieren? Führen Sie diese Schritte aus und verbessern Sie noch 
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Imaging für .NET?** 
-   Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, in .NET-Anwendungen mit verschiedenen Bildformaten, einschließlich WebP, zu arbeiten.
+**Was ist Aspose.Imaging für .NET?**  
+Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, in .NET-Anwendungen mit verschiedenen Bildformaten, einschließlich WebP, zu arbeiten.
 
-2. **Wie installiere ich Aspose.Imaging?**
-   Verwenden Sie die .NET-CLI oder die Paket-Manager-Konsole, wie in diesem Lernprogramm gezeigt.
+**Wie installiere ich Aspose.Imaging?**  
+Verwenden Sie die .NET-CLI oder die Paket-Manager-Konsole, wie in diesem Lernprogramm gezeigt.
 
-3. **Kann ich Aspose.Imaging kostenlos nutzen?**
-   Ja, Sie können mit einer kostenlosen Testlizenz beginnen und die Funktionen testen.
+**Kann ich Aspose.Imaging kostenlos nutzen?**  
+Ja, Sie können mit einer kostenlosen Testlizenz beginnen und die Funktionen testen.
 
-4. **Welche häufigen Probleme treten beim Laden von WebP-Bildern auf?**
-   Stellen Sie sicher, dass der Bildpfad korrekt ist und dass Ihr Projekt auf die neueste Version von Aspose.Imaging verweist.
+**Welche häufigen Probleme treten beim Laden von WebP-Bildern auf?**  
+Stellen Sie sicher, dass der Bildpfad korrekt ist und dass Ihr Projekt auf die neueste Version von Aspose.Imaging verweist.
 
-5. **Wie optimiere ich die Leistung bei der Bildverarbeitung?**
-   Verwalten Sie den Speicher effizient, verarbeiten Sie in Stapeln und verwenden Sie optimierte Einstellungen für bestimmte Vorgänge.
+**Wie optimiere ich die Leistung bei der Bildverarbeitung?**  
+Verwalten Sie den Speicher effizient, verarbeiten Sie in Stapeln und verwenden Sie optimierte Einstellungen für bestimmte Vorgänge.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

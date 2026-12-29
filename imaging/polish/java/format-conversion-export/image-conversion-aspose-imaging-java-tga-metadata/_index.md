@@ -239,20 +239,20 @@ W trakcie tego tutorialu poznałeś, jak **convert png to tga** oraz pliki JPEG 
 
 ## Sekcja FAQ
 
-1. **Jaki jest najlepszy format obrazu dla bezstratnej jakości?**  
-   - TGA jest doskonałym wyborem do utrzymania jakości obrazu bez artefaktów kompresji.
+**Jaki jest najlepszy format obrazu dla bezstratnej jakości?**  
+TGA jest doskonałym wyborem do utrzymania jakości obrazu bez artefaktów kompresji.
 
-2. **Jak radzić sobie z dużymi obrazami w Javie?**  
-   - Używaj efektywnych technik zarządzania pamięcią i rozważ przetwarzanie obrazów w mniejszych segmentach.
+**Jak radzić sobie z dużymi obrazami w Javie?**  
+Używaj efektywnych technik zarządzania pamięcią i rozważ przetwarzanie obrazów w mniejszych segmentach.
 
-3. **Czy Aspose.Imaging może konwertować inne formaty oprócz JPEG i PNG do TGA?**  
-   - Tak, obsługuje szeroką gamę formatów; zapoznaj się z dokumentacją po więcej szczegółów.
+**Czy Aspose.Imaging może konwertować inne formaty oprócz JPEG i PNG do TGA?**  
+Tak, obsługuje szeroką gamę formatów; zapoznaj się z dokumentacją po więcej szczegółów.
 
-4. **Jakie są typowe problemy z konwersją obrazów?**  
-   - Upewnij się, że ścieżki plików są poprawne i obsługuj wyjątki podczas procesów ładowania/zapisu.
+**Jakie są typowe problemy z konwersją obrazów?**  
+Upewnij się, że ścieżki plików są poprawne i obsługuj wyjątki podczas procesów ładowania/zapisu.
 
-5. **Jak uzyskać licencję na Aspose.Imaging Java?**  
-   - Odwiedź [Aspose's Purchase Page](https://purchase.aspose.com/buy), aby zapoznać się z opcjami licencjonowania.
+**Jak uzyskać licencję na Aspose.Imaging Java?**  
+Odwiedź [Aspose's Purchase Page](https://purchase.aspose.com/buy), aby zapoznać się z opcjami licencjonowania.
 
 ## Dodatkowe często zadawane pytania
 

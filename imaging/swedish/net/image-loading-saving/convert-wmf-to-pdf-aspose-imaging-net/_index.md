@@ -146,20 +146,20 @@ Redo att dyka djupare? Utforska resurserna nedan eller börja konvertera WMF-fil
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Imaging för .NET till?**
-   - Det är ett mångsidigt bibliotek för bildbehandling, som låter dig konvertera bilder i olika format, inklusive WMF och PDF.
+**Vad används Aspose.Imaging för .NET till?**  
+Det är ett mångsidigt bibliotek för bildbehandling, som låter dig konvertera bilder i olika format, inklusive WMF och PDF.
 
-2. **Hur hanterar jag stora WMF-filer under konvertering?**
-   - Använd batchbehandling och minneshanteringstekniker för att effektivt hantera större filer.
+**Hur hanterar jag stora WMF-filer under konvertering?**  
+Använd batchbehandling och minneshanteringstekniker för att effektivt hantera större filer.
 
-3. **Kan jag anpassa PDF-formatet för utdata?**
-   - Ja, genom att justera `PdfOptions` och `WmfRasterizationOptions`, kan du styra olika aspekter av utdatafilen.
+**Kan jag anpassa PDF-formatet för utdata?**  
+Ja, genom att justera `PdfOptions` och `WmfRasterizationOptions`, kan du styra olika aspekter av utdatafilen.
 
-4. **Vilka är vanliga fel vid konvertering av WMF till PDF?**
-   - Vanliga problem inkluderar felaktiga filsökvägar, skadade filer eller otillräckliga behörigheter vid sparning.
+**Vilka är vanliga fel vid konvertering av WMF till PDF?**  
+Vanliga problem inkluderar felaktiga filsökvägar, skadade filer eller otillräckliga behörigheter vid sparning.
 
-5. **Är Aspose.Imaging gratis för kommersiellt bruk?**
-   - En testversion finns tillgänglig, men för kommersiella projekt måste en licens köpas.
+**Är Aspose.Imaging gratis för kommersiellt bruk?**  
+En testversion finns tillgänglig, men för kommersiella projekt måste en licens köpas.
 
 ## Resurser
 - [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/net/)

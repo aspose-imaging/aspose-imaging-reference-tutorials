@@ -126,20 +126,20 @@ Die Graustufendarstellung von DICOM-Bildern mit Aspose.Imaging Java ist ein unko
 
 ## FAQ-Bereich
 
-**F1: Was sind die Systemanforderungen für die Verwendung von Aspose.Imaging Java?**
-- Erfordert JDK 8 oder höher und kann auf jeder von Java unterstützten Plattform ausgeführt werden.
+**F1: Was sind die Systemanforderungen für die Verwendung von Aspose.Imaging Java?**  
+Erfordert JDK 8 oder höher und kann auf jeder von Java unterstützten Plattform ausgeführt werden.
 
-**F2: Kann ich mit diesem Setup Nicht-DICOM-Bilder verarbeiten?**
-- Ja, Aspose.Imaging unterstützt neben DICOM verschiedene Bildformate.
+**F2: Kann ich mit diesem Setup Nicht-DICOM-Bilder verarbeiten?**  
+Ja, Aspose.Imaging unterstützt neben DICOM verschiedene Bildformate.
 
-**F3: Wie gehe ich effizient mit großen Bilddateien um?**
-- Nutzen Sie die Stapelverarbeitung und optimieren Sie die Speichernutzung, wie im Abschnitt „Leistung“ beschrieben.
+**F3: Wie gehe ich effizient mit großen Bilddateien um?**  
+Nutzen Sie die Stapelverarbeitung und optimieren Sie die Speichernutzung, wie im Abschnitt „Leistung“ beschrieben.
 
-**F4: Welche Lizenzierungsoptionen sind für Aspose.Imaging Java verfügbar?**
-- Zu den Optionen gehören eine kostenlose Testversion, eine temporäre Lizenz zur Evaluierung oder der Kauf einer Volllizenz.
+**F4: Welche Lizenzierungsoptionen sind für Aspose.Imaging Java verfügbar?**  
+Zu den Optionen gehören eine kostenlose Testversion, eine temporäre Lizenz zur Evaluierung oder der Kauf einer Volllizenz.
 
-**F5: Gibt es Einschränkungen bei der Graustufenfunktion?**
-- Die Funktion ist im Allgemeinen robust, testen Sie sie jedoch immer mit Ihren spezifischen Bildtypen und Daten.
+**F5: Gibt es Einschränkungen bei der Graustufenfunktion?**  
+Die Funktion ist im Allgemeinen robust, testen Sie sie jedoch immer mit Ihren spezifischen Bildtypen und Daten.
 
 ## Ressourcen
 

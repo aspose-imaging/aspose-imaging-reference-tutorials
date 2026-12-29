@@ -142,20 +142,20 @@ Khám phá thêm các tính năng của Aspose.Imaging hoặc tích hợp các k
 
 ## Phần Câu hỏi thường gặp
 
-1. **Sự khác biệt giữa sao chép và đổi tên tệp TIFF là gì?**  
-   Sao chép sẽ tạo ra bản sao chính xác, trong khi đổi tên sẽ cung cấp tên mới để sắp xếp tốt hơn mà không làm thay đổi nội dung.
+**Sự khác biệt giữa sao chép và đổi tên tệp TIFF là gì?**  
+Sao chép sẽ tạo ra bản sao chính xác, trong khi đổi tên sẽ cung cấp tên mới để sắp xếp tốt hơn mà không làm thay đổi nội dung.
 
-2. **Tôi có thể chỉnh sửa các định dạng hình ảnh khác bằng Aspose.Imaging .NET không?**  
-   Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm JPEG, PNG, GIF, BMP, v.v.
+**Tôi có thể chỉnh sửa các định dạng hình ảnh khác bằng Aspose.Imaging .NET không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm JPEG, PNG, GIF, BMP, v.v.
 
-3. **Làm thế nào để xử lý các tệp TIFF lớn một cách hiệu quả?**  
-   Sử dụng tính năng quản lý bộ nhớ của Aspose.Imaging để xử lý hình ảnh lớn mà không tiêu tốn quá nhiều tài nguyên.
+**Làm thế nào để xử lý các tệp TIFF lớn một cách hiệu quả?**  
+Sử dụng tính năng quản lý bộ nhớ của Aspose.Imaging để xử lý hình ảnh lớn mà không tiêu tốn quá nhiều tài nguyên.
 
-4. **Có cách nào để xử lý hàng loạt nhiều ảnh TIFF không?**  
-   Có, triển khai vòng lặp hoặc xử lý song song để xử lý nhiều hình ảnh.
+**Có cách nào để xử lý hàng loạt nhiều ảnh TIFF không?**  
+Có, triển khai vòng lặp hoặc xử lý song song để xử lý nhiều hình ảnh.
 
-5. **Tôi phải làm sao nếu gặp lỗi trong quá trình chỉnh sửa hình ảnh?**  
-   Kiểm tra quyền tệp và đảm bảo tất cả đường dẫn đều chính xác. Tham khảo tài liệu của Aspose để biết mẹo khắc phục sự cố.
+**Tôi phải làm sao nếu gặp lỗi trong quá trình chỉnh sửa hình ảnh?**  
+Kiểm tra quyền tệp và đảm bảo tất cả đường dẫn đều chính xác. Tham khảo tài liệu của Aspose để biết mẹo khắc phục sự cố.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)

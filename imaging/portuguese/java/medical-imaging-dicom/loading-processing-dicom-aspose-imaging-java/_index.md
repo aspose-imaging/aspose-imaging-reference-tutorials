@@ -155,20 +155,20 @@ Para continuar explorando o que o Aspose.Imaging pode oferecer, considere experi
 
 ## Seção de perguntas frequentes
 
-1. **O que é um arquivo DICOM?**
-   - Um arquivo DICOM (Digital Imaging and Communications in Medicine) armazena informações de imagens médicas junto com dados do paciente.
+**O que é um arquivo DICOM?**  
+Um arquivo DICOM (Digital Imaging and Communications in Medicine) armazena informações de imagens médicas junto com dados do paciente.
 
-2. **Por que usar o método de Otsu para binarização?**
-   - O limiar do Otsu calcula automaticamente um valor de limiar global ideal, ideal para separar o primeiro plano do plano de fundo.
+**Por que usar o método de Otsu para binarização?**  
+O limiar do Otsu calcula automaticamente um valor de limiar global ideal, ideal para separar o primeiro plano do plano de fundo.
 
-3. **Posso processar várias imagens de uma vez?**
-   - Sim, você pode percorrer diretórios e aplicar esses métodos para processar imagens em lote.
+**Posso processar várias imagens de uma vez?**  
+Sim, você pode percorrer diretórios e aplicar esses métodos para processar imagens em lote.
 
-4. **Como lidar com erros no processamento de imagens?**
-   - Implemente blocos try-catch em seu código para gerenciar exceções com elegância.
+**Como lidar com erros no processamento de imagens?**  
+Implemente blocos try-catch em seu código para gerenciar exceções com elegância.
 
-5. **O Aspose.Imaging for Java é adequado para aplicações de imagens médicas de alto volume?**
-   - Com certeza! Ele é otimizado para desempenho, tornando-o ideal para lidar com grandes volumes de imagens com eficiência.
+**O Aspose.Imaging for Java é adequado para aplicações de imagens médicas de alto volume?**  
+Com certeza! Ele é otimizado para desempenho, tornando-o ideal para lidar com grandes volumes de imagens com eficiência.
 
 ## Recursos
 

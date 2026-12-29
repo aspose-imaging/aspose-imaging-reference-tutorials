@@ -193,20 +193,20 @@ public class SaveCroppedDicomAsBmp {
 
 ## 常见问题解答部分
 
-1. **Java 中 DICOM 图像的主要用途是什么？**
-   - DICOM 图像广泛用于医学成像应用中，用于存储和处理诊断信息。
+**Java 中 DICOM 图像的主要用途是什么？**  
+DICOM 图像广泛用于医学成像应用中，用于存储和处理诊断信息。
 
-2. **如何解决加载 DICOM 文件时出现的错误？**
-   - 确保您的文件路径正确，并检查文件格式是否受 Aspose.Imaging 支持。
+**如何解决加载 DICOM 文件时出现的错误？**  
+确保您的文件路径正确，并检查文件格式是否受 Aspose.Imaging 支持。
 
-3. **我可以使用 Aspose.Imaging 批量处理图像吗？**
-   - 是的，您可以循环处理多幅图像，并对每幅图像应用相同的操作。
+**我可以使用 Aspose.Imaging 批量处理图像吗？**  
+是的，您可以循环处理多幅图像，并对每幅图像应用相同的操作。
 
-4. **Aspose.Imaging 有哪些许可选项？**
-   - 您可以先免费试用，也可以购买许可证以完全访问功能。
+**Aspose.Imaging 有哪些许可选项？**  
+您可以先免费试用，也可以购买许可证以完全访问功能。
 
-5. **在哪里可以找到有关 Aspose.Imaging 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/imaging/java/) 及其支持论坛以获取更多信息和帮助。
+**在哪里可以找到有关 Aspose.Imaging 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/imaging/java/) 及其支持论坛以获取更多信息和帮助。
 
 ## 资源
 

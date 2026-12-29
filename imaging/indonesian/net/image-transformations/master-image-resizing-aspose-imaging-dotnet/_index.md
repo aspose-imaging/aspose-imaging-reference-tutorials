@@ -126,16 +126,21 @@ Dalam panduan ini, Anda telah mempelajari cara mengubah ukuran gambar menggunaka
 Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur-fitur Aspose.Imaging lainnya atau pelajari lebih dalam teknik pemrosesan gambar. Siap untuk mencobanya? Mulailah dengan menerapkan solusi ini dalam proyek kecil dan kembangkan dari sana!
 
 ## Bagian FAQ
-1. **Apa itu resampling Lanczos?**
-   - Algoritma canggih untuk mengubah ukuran gambar yang meminimalkan kehilangan kualitas.
-2. **Bisakah saya mengubah ukuran format non-JPEG dengan Aspose.Imaging?**
-   - Ya, Aspose.Imaging mendukung berbagai format seperti PNG, BMP, dan TIFF.
-3. **Apakah ada batasan dimensi gambar saat mengubah ukuran?**
-   - Tidak ada batasan khusus, tetapi perhatikan penggunaan memori untuk gambar yang sangat besar.
-4. **Bagaimana cara menangani pengecualian dalam kode saya?**
-   - Gunakan blok try-catch di sekitar logika pemrosesan gambar Anda untuk mengelola kesalahan dengan baik.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Imaging?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/imaging/net/) untuk panduan dan contoh yang lengkap.
+
+**Apa itu resampling Lanczos?**  
+Algoritma canggih untuk mengubah ukuran gambar yang meminimalkan kehilangan kualitas.
+
+**Bisakah saya mengubah ukuran format non-JPEG dengan Aspose.Imaging?**  
+Ya, Aspose.Imaging mendukung berbagai format seperti PNG, BMP, dan TIFF.
+
+**Apakah ada batasan dimensi gambar saat mengubah ukuran?**  
+Tidak ada batasan khusus, tetapi perhatikan penggunaan memori untuk gambar yang sangat besar.
+
+**Bagaimana cara menangani pengecualian dalam kode saya?**  
+Gunakan blok try-catch di sekitar logika pemrosesan gambar Anda untuk mengelola kesalahan dengan baik.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Imaging?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/imaging/net/) untuk panduan dan contoh yang lengkap.
 
 ## Sumber daya
 - **Dokumentasi**: https://reference.aspose.com/imaging/net/

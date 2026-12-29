@@ -150,7 +150,9 @@ Du har nu bemästrat implementeringen av automatisk bildmaskning med Aspose.Imag
 Utforska fler funktioner i Aspose.Imaging, såsom bildkonvertering och manipulation. Överväg att integrera det i större system för att frigöra dess fulla potential.
 Redo att testa det? Implementera dessa steg i dina projekt och upplev kraften i automatiserad bildmaskering med Aspose.Imaging för .NET!
 ## FAQ-sektion
-1. **Vad är den primära användningen av automatisk bildmaskering i .NET-applikationer?**
-   Automatisk bildmaskering hjälper till att separera förgrund från bakgrund, perfekt för bilder av e-handelsprodukter.
-2. **Hur optimerar jag prestandan när jag använder Aspose.Imaging för .NET?**
-   Hantera resurser effektivt och överväg parallell bearbetning för att hantera flera uppgifter samtidigt.
+
+**Vad är den primära användningen av automatisk bildmaskering i .NET-applikationer?**  
+Automatisk bildmaskering hjälper till att separera förgrund från bakgrund, perfekt för bilder av e-handelsprodukter.
+
+**Hur optimerar jag prestandan när jag använder Aspose.Imaging för .NET?**  
+Hantera resurser effektivt och överväg parallell bearbetning för att hantera flera uppgifter samtidigt.

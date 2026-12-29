@@ -212,20 +212,20 @@ Aspose.Imaging을 사용하여 성능을 최적화하는 데는 다음이 포함
 
 ## FAQ 섹션
 
-1. **Aspose.Imaging이란 무엇인가요?**
-   - BMP, PNG, JPEG 등 다양한 포맷의 이미지 조작을 위한 강력한 라이브러리입니다.
+**Aspose.Imaging이란 무엇인가요?**  
+BMP, PNG, JPEG 등 다양한 포맷의 이미지 조작을 위한 강력한 라이브러리입니다.
 
-2. **Aspose.Imaging을 사용하여 Java에서 임시 파일을 어떻게 관리합니까?**
-   - 사용 `File.createTempFile` 만들고 `deleteOnExit()` 삭제를 예약합니다.
+**Aspose.Imaging을 사용하여 Java에서 임시 파일을 어떻게 관리합니까?**  
+사용 `File.createTempFile` 만들고 `deleteOnExit()` 삭제를 예약합니다.
 
-3. **Aspose.Imaging은 대용량 이미지를 효율적으로 처리할 수 있나요?**
-   - 네, 최적화된 메모리 관리와 스트림 처리를 통해서 가능합니다.
+**Aspose.Imaging은 대용량 이미지를 효율적으로 처리할 수 있나요?**  
+네, 최적화된 메모리 관리와 스트림 처리를 통해서 가능합니다.
 
-4. **다른 라이브러리에 비해 Aspose.Imaging을 사용하면 어떤 이점이 있나요?**
-   - 포괄적인 형식 지원, 고품질 출력, Java 애플리케이션과의 통합 용이성.
+**다른 라이브러리에 비해 Aspose.Imaging을 사용하면 어떤 이점이 있나요?**  
+포괄적인 형식 지원, 고품질 출력, Java 애플리케이션과의 통합 용이성.
 
-5. **Java용 Aspose.Imaging에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose.Imaging 문서](https://reference.aspose.com/imaging/java/) 자세한 가이드와 예시를 확인하세요.
+**Java용 Aspose.Imaging에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose.Imaging 문서](https://reference.aspose.com/imaging/java/) 자세한 가이드와 예시를 확인하세요.
 
 ## 자원
 

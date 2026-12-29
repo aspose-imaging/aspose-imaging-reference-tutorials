@@ -189,20 +189,20 @@ Next steps include exploring additional functionalities of the Aspose.Imaging li
 
 ## FAQ Section
 
-1. **How do I obtain a temporary license?**
-   - Visit [Temporary License](https://purchase.aspose.com/temporary-license/) to request one.
-   
-2. **What does metered licensing help manage?**
-   - It helps track and control API usage, ensuring cost-effective operations.
+**How do I obtain a temporary license?**  
+Visit [Temporary License](https://purchase.aspose.com/temporary-license/) to request one.
 
-3. **Can I integrate Aspose.Imaging with other Java frameworks?**
-   - Yes, it seamlessly integrates with popular frameworks like Spring Boot or Jakarta EE.
+**What does metered licensing help manage?**  
+It helps track and control API usage, ensuring cost-effective operations.
 
-4. **How do I monitor API consumption effectively?**
-   - Use the `Metered.getConsumptionQuantity()` method before and after processing images to track usage.
+**Can I integrate Aspose.Imaging with other Java frameworks?**  
+Yes, it seamlessly integrates with popular frameworks like Spring Boot or Jakarta EE.
 
-5. **Is there support available if I encounter issues?**
-   - Visit [Aspose Forum](https://forum.aspose.com/c/imaging/14) for assistance from community experts.
+**How do I monitor API consumption effectively?**  
+Use the `Metered.getConsumptionQuantity()` method before and after processing images to track usage.
+
+**Is there support available if I encounter issues?**  
+Visit [Aspose Forum](https://forum.aspose.com/c/imaging/14) for assistance from community experts.
 
 ## Resources
 

@@ -123,16 +123,21 @@ Aspose.Imaging 可以無縫整合到更大的系統中，用於自動化影像�
 **號召性用語**：嘗試在您的下一個專案中實施此解決方案！優化影像的好處非常顯著，尤其是基於 Web 的應用程式。
 
 ## 常見問題部分
-1. **什麼是有損 GIF 壓縮？**
-   - 這是一種透過控制像素差異來允許輕微的品質下降以減少 GIF 檔案大小的方法。
-2. **Aspose.Imaging 如何有效處理大型影像檔案？**
-   - 該庫提供節省記憶體的方法並支援批次以實現最佳效能。
-3. **我可以調整壓縮的損耗程度嗎？**
-   - 是的，透過修改 `MaxDiff` 參數內的 `GifOptions`。
-4. **使用 Aspose.Imaging for .NET 有哪些好處？**
-   - 它提供強大的影像處理功能，並可輕鬆整合到各種開發環境中。
-5. **在哪裡可以找到有關 Aspose.Imaging 的更多資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/imaging/net/) 以取得詳細指南和 API 參考。
+
+**什麼是有損 GIF 壓縮？**  
+這是一種透過控制像素差異來允許輕微的品質下降以減少 GIF 檔案大小的方法。
+
+**Aspose.Imaging 如何有效處理大型影像檔案？**  
+該庫提供節省記憶體的方法並支援批次以實現最佳效能。
+
+**我可以調整壓縮的損耗程度嗎？**  
+是的，透過修改 `MaxDiff` 參數內的 `GifOptions`。
+
+**使用 Aspose.Imaging for .NET 有哪些好處？**  
+它提供強大的影像處理功能，並可輕鬆整合到各種開發環境中。
+
+**在哪裡可以找到有關 Aspose.Imaging 的更多資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/imaging/net/) 以取得詳細指南和 API 參考。
 
 ## 資源
 - **文件**： [了解更多](https://reference.aspose.com/imaging/net/)

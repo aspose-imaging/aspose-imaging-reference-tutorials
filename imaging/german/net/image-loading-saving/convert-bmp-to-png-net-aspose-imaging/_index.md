@@ -131,20 +131,20 @@ Sind Sie bereit, Bilder in Ihren .NET-Anwendungen zu konvertieren? Probieren Sie
 
 ## FAQ-Bereich
 
-**1. Was ist Aspose.Imaging für .NET?**
-- Eine Bibliothek, die es Entwicklern ermöglicht, Bildverarbeitungsaufgaben, einschließlich Formatkonvertierungen, innerhalb ihrer .NET-Anwendungen durchzuführen.
+**1. Was ist Aspose.Imaging für .NET?**  
+Eine Bibliothek, die es Entwicklern ermöglicht, Bildverarbeitungsaufgaben, einschließlich Formatkonvertierungen, innerhalb ihrer .NET-Anwendungen durchzuführen.
 
-**2. Wie installiere ich Aspose.Imaging?**
-- Sie können es über den NuGet Package Manager oder über die .NET CLI installieren mit `dotnet add package Aspose.Imaging`.
+**2. Wie installiere ich Aspose.Imaging?**  
+Sie können es über den NuGet Package Manager oder über die .NET CLI installieren mit `dotnet add package Aspose.Imaging`.
 
-**3. Kann ich andere Bilder als BMP in PNG konvertieren?**
-- Ja, Aspose.Imaging unterstützt eine Vielzahl von Bildformaten für die Konvertierung.
+**3. Kann ich andere Bilder als BMP in PNG konvertieren?**  
+Ja, Aspose.Imaging unterstützt eine Vielzahl von Bildformaten für die Konvertierung.
 
-**4. Benötige ich eine Lizenz, um Aspose.Imaging in der Produktion zu verwenden?**
-- Für kommerzielle Anwendungen benötigen Sie eine kostenpflichtige oder temporäre Lizenz.
+**4. Benötige ich eine Lizenz, um Aspose.Imaging in der Produktion zu verwenden?**  
+Für kommerzielle Anwendungen benötigen Sie eine kostenpflichtige oder temporäre Lizenz.
 
-**5. Welche häufigen Probleme treten bei der Verwendung von Aspose.Imaging auf?**
-- Zu den häufigsten Problemen zählen falsche Dateipfade und Lizenzierungsfehler. Stellen Sie für einen reibungslosen Betrieb sicher, dass beide richtig eingerichtet sind.
+**5. Welche häufigen Probleme treten bei der Verwendung von Aspose.Imaging auf?**  
+Zu den häufigsten Problemen zählen falsche Dateipfade und Lizenzierungsfehler. Stellen Sie für einen reibungslosen Betrieb sicher, dass beide richtig eingerichtet sind.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Imaging .NET Dokumentation](https://reference.aspose.com/imaging/net/)

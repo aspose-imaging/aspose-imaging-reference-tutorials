@@ -151,20 +151,20 @@ Agora você tem um conhecimento abrangente sobre como exportar arquivos EMF para
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o benefício de usar o Aspose.Imaging para .NET?**
-   - Ele fornece uma maneira robusta e flexível de manipular imagens em vários formatos com facilidade.
+**Qual é o benefício de usar o Aspose.Imaging para .NET?**  
+Ele fornece uma maneira robusta e flexível de manipular imagens em vários formatos com facilidade.
 
-2. **Posso converter arquivos EMF em modo de lote?**
-   - Sim, você pode modificar este código para processar vários arquivos dentro de um diretório.
+**Posso converter arquivos EMF em modo de lote?**  
+Sim, você pode modificar este código para processar vários arquivos dentro de um diretório.
 
-3. **Como lidar com arquivos de imagem grandes durante a conversão?**
-   - Considere usar práticas de eficiência de memória e ajuste as configurações de rasterização conforme necessário.
+**Como lidar com arquivos de imagem grandes durante a conversão?**  
+Considere usar práticas de eficiência de memória e ajuste as configurações de rasterização conforme necessário.
 
-4. **Quais são os requisitos de sistema para o Aspose.Imaging .NET?**
-   - Compatível com ambientes .NET Framework e .NET Core/5+/6+.
+**Quais são os requisitos de sistema para o Aspose.Imaging .NET?**  
+Compatível com ambientes .NET Framework e .NET Core/5+/6+.
 
-5. **Há suporte disponível caso eu encontre problemas?**
-   - Sim, você pode acessar fóruns da comunidade e canais de suporte oficiais por meio [Suporte Aspose](https://forum.aspose.com/c/imaging/14).
+**Há suporte disponível caso eu encontre problemas?**  
+Sim, você pode acessar fóruns da comunidade e canais de suporte oficiais por meio [Suporte Aspose](https://forum.aspose.com/c/imaging/14).
 
 ## Recursos
 

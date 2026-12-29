@@ -209,20 +209,20 @@ Fontolja meg az Aspose.Imaging további funkcióinak felfedezését, hogy még t
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging Java-hoz?**
-   - Egy nagy teljesítményű képszerkesztő könyvtár, amely fejlett képmanipulációs képességeket biztosít, beleértve a formátumok széles skálájának támogatását.
+**Mi az Aspose.Imaging Java-hoz?**  
+Egy nagy teljesítményű képszerkesztő könyvtár, amely fejlett képmanipulációs képességeket biztosít, beleértve a formátumok széles skálájának támogatását.
 
-2. **Konvertálhatok más vektoros formátumokat is az SVG-n kívül az Aspose.Imaging segítségével?**
-   - Igen, támogatja a különféle vektoros és raszteres képformátumokat, például az EPS, EMF, BMP, TIFF és egyebeket.
+**Konvertálhatok más vektoros formátumokat is az SVG-n kívül az Aspose.Imaging segítségével?**  
+Igen, támogatja a különféle vektoros és raszteres képformátumokat, például az EPS, EMF, BMP, TIFF és egyebeket.
 
-3. **Hogyan kezelhetem a licencelési problémákat az Aspose.Imaging használatával?**
-   - Ideiglenes licencet szerezhet kiértékelésre, vagy előfizetést vásárolhat közvetlenül a weboldalukról.
+**Hogyan kezelhetem a licencelési problémákat az Aspose.Imaging használatával?**  
+Ideiglenes licencet szerezhet kiértékelésre, vagy előfizetést vásárolhat közvetlenül a weboldalukról.
 
-4. **Milyen gyakori hibák vannak a képek konvertálásakor?**
-   - Győződjön meg arról, hogy a bemeneti fájlok elérési útja helyes, és hatékonyan kezelje a memória-erőforrásokat a szivárgások megelőzése érdekében.
+**Milyen gyakori hibák vannak a képek konvertálásakor?**  
+Győződjön meg arról, hogy a bemeneti fájlok elérési útja helyes, és hatékonyan kezelje a memória-erőforrásokat a szivárgások megelőzése érdekében.
 
-5. **Lehetséges a képminőség testreszabása a konvertálás során?**
-   - Igen, a raszterezési beállítások, például a felbontás és a színmélység módosításával az optimális eredmény elérése érdekében.
+**Lehetséges a képminőség testreszabása a konvertálás során?**  
+Igen, a raszterezési beállítások, például a felbontás és a színmélység módosításával az optimális eredmény elérése érdekében.
 
 ## Erőforrás
 

@@ -189,20 +189,20 @@ Försök att implementera den här lösningen i ditt nästa projekt för att se 
 
 ## FAQ-sektion
 
-1. **Vad är en urklippsbana, och varför är den viktig?**
-   - En urklippsbana definierar formen på ett objekt i en bild för exakt redigering eller beskärning. Den är avgörande för sömlös integration med grafisk designprogramvara.
+**Vad är en urklippsbana, och varför är den viktig?**  
+En urklippsbana definierar formen på ett objekt i en bild för exakt redigering eller beskärning. Den är avgörande för sömlös integration med grafisk designprogramvara.
 
-2. **Hur installerar jag Aspose.Imaging för .NET?**
-   - Du kan använda .NET CLI, Package Manager-konsolen eller NuGet-gränssnittet för att lägga till Aspose.Imaging som ett beroende.
+**Hur installerar jag Aspose.Imaging för .NET?**  
+Du kan använda .NET CLI, Package Manager-konsolen eller NuGet-gränssnittet för att lägga till Aspose.Imaging som ett beroende.
 
-3. **Kan jag extrahera sökvägar från vilken TIFF-bild som helst?**
-   - Sökvägar kan extraheras om de finns inom TIFF-filens sökvägsresurser. Inte alla bilder innehåller dessa resurser som standard.
+**Kan jag extrahera sökvägar från vilken TIFF-bild som helst?**  
+Sökvägar kan extraheras om de finns inom TIFF-filens sökvägsresurser. Inte alla bilder innehåller dessa resurser som standard.
 
-4. **Vilka är några vanliga problem när man skapar urklippsbanor?**
-   - Felaktiga koordinatvärden eller felkonfigurerade sökvägsposter kan leda till fel. Se till att dina koordinater bildar en giltig sökväg.
+**Vilka är några vanliga problem när man skapar urklippsbanor?**  
+Felaktiga koordinatvärden eller felkonfigurerade sökvägsposter kan leda till fel. Se till att dina koordinater bildar en giltig sökväg.
 
-5. **Hur optimerar jag prestandan med Aspose.Imaging?**
-   - Hantera minne effektivt, använd asynkron bearbetning där det är möjligt och överväg batchoperationer för stora datamängder.
+**Hur optimerar jag prestandan med Aspose.Imaging?**  
+Hantera minne effektivt, använd asynkron bearbetning där det är möjligt och överväg batchoperationer för stora datamängder.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Imaging .NET-referens](https://reference.aspose.com/imaging/net/)

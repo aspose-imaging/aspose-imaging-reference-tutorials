@@ -155,20 +155,20 @@ Hãy thực hiện bước tiếp theo và bắt đầu triển khai giải phá
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể lưu khung hình sang định dạng khác không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng như JPEG, BMP, GIF, v.v., bằng cách sử dụng các định dạng tương ứng của chúng `ImageOptions`.
+**Tôi có thể lưu khung hình sang định dạng khác không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng như JPEG, BMP, GIF, v.v., bằng cách sử dụng các định dạng tương ứng của chúng `ImageOptions`.
 
-2. **Nếu tệp TIFF của tôi quá lớn thì sao?**
-   - Hãy cân nhắc việc xử lý hình ảnh thành nhiều phần nhỏ hơn hoặc tối ưu hóa cài đặt bộ nhớ trong môi trường của bạn.
+**Nếu tệp TIFF của tôi quá lớn thì sao?**  
+Hãy cân nhắc việc xử lý hình ảnh thành nhiều phần nhỏ hơn hoặc tối ưu hóa cài đặt bộ nhớ trong môi trường của bạn.
 
-3. **Có sự khác biệt về hiệu suất giữa các phiên bản .NET khác nhau khi sử dụng Aspose.Imaging không?**
-   - Hiệu suất có thể khác nhau; nên thử nghiệm trên thiết lập cụ thể của bạn để xác định cấu hình tốt nhất.
+**Có sự khác biệt về hiệu suất giữa các phiên bản .NET khác nhau khi sử dụng Aspose.Imaging không?**  
+Hiệu suất có thể khác nhau; nên thử nghiệm trên thiết lập cụ thể của bạn để xác định cấu hình tốt nhất.
 
-4. **Tôi phải xử lý các tệp TIFF có cấu hình màu nhúng như thế nào?**
-   - Aspose.Imaging giữ nguyên cấu hình màu trong quá trình xử lý, do đó chúng sẽ không bị thay đổi trong các tệp PNG đã lưu.
+**Tôi phải xử lý các tệp TIFF có cấu hình màu nhúng như thế nào?**  
+Aspose.Imaging giữ nguyên cấu hình màu trong quá trình xử lý, do đó chúng sẽ không bị thay đổi trong các tệp PNG đã lưu.
 
-5. **Tôi có thể sử dụng thư viện này cho các ứng dụng web không?**
-   - Có, Aspose.Imaging có thể được sử dụng trong các dự án ASP.NET, đảm bảo xử lý dữ liệu hình ảnh phù hợp ở phía máy chủ.
+**Tôi có thể sử dụng thư viện này cho các ứng dụng web không?**  
+Có, Aspose.Imaging có thể được sử dụng trong các dự án ASP.NET, đảm bảo xử lý dữ liệu hình ảnh phù hợp ở phía máy chủ.
 
 ## Tài nguyên
 

@@ -124,11 +124,21 @@ Dalam tutorial ini, Anda telah mempelajari cara mengekstrak gambar raster dari f
 Siap untuk mencobanya? Terapkan solusi ini pada proyek Anda berikutnya dan lihat bagaimana solusi ini meningkatkan alur kerja Anda!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Imaging untuk .NET?** Ini adalah pustaka yang menyediakan kemampuan pemrosesan gambar tingkat lanjut, termasuk bekerja dengan berkas SVG.
-2. **Bisakah saya langsung menggunakan Aspose.Imaging tanpa harus membeli lisensi?** Ya, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi fitur-fiturnya.
-3. **Apakah mungkin untuk mengekstrak gambar non-raster dari SVG menggunakan metode ini?** Implementasi khusus ini berfokus pada gambar raster; tipe lain mungkin memerlukan pendekatan berbeda.
-4. **Bagaimana cara menangani file SVG besar secara efisien?** Memprosesnya secara berkelompok dan memastikan praktik manajemen memori yang efisien diikuti.
-5. **Bisakah Aspose.Imaging diintegrasikan dengan proyek .NET yang ada dengan mulus?** Ya, itu dapat ditambahkan melalui NuGet atau pengelola paket lainnya dan berfungsi dengan baik dalam ekosistem .NET.
+
+**Apa itu Aspose.Imaging untuk .NET?**  
+Ini adalah pustaka yang menyediakan kemampuan pemrosesan gambar tingkat lanjut, termasuk bekerja dengan berkas SVG.
+
+**Bisakah saya langsung menggunakan Aspose.Imaging tanpa harus membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi fitur-fiturnya.
+
+**Apakah mungkin untuk mengekstrak gambar non-raster dari SVG menggunakan metode ini?**  
+Implementasi khusus ini berfokus pada gambar raster; tipe lain mungkin memerlukan pendekatan berbeda.
+
+**Bagaimana cara menangani file SVG besar secara efisien?**  
+Memprosesnya secara berkelompok dan memastikan praktik manajemen memori yang efisien diikuti.
+
+**Bisakah Aspose.Imaging diintegrasikan dengan proyek .NET yang ada dengan mulus?**  
+Ya, itu dapat ditambahkan melalui NuGet atau pengelola paket lainnya dan berfungsi dengan baik dalam ekosistem .NET.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Pencitraan Aspose](https://reference.aspose.com/imaging/net/)

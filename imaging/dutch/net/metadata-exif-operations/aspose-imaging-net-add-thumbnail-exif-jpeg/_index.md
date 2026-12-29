@@ -145,20 +145,20 @@ Klaar om het uit te proberen? Implementeer deze oplossing in uw project en zie h
 
 ## FAQ-sectie
 
-1. **Wat is het doel van het toevoegen van een miniatuur aan EXIF-gegevens?**
-   - Door miniaturen rechtstreeks in EXIF in te sluiten, wordt het beheer van metagegevens verbeterd. Zo kunt u sneller voorbeelden bekijken zonder dat u de afbeeldingen op volledige grootte hoeft te openen.
+**Wat is het doel van het toevoegen van een miniatuur aan EXIF-gegevens?**  
+Door miniaturen rechtstreeks in EXIF in te sluiten, wordt het beheer van metagegevens verbeterd. Zo kunt u sneller voorbeelden bekijken zonder dat u de afbeeldingen op volledige grootte hoeft te openen.
 
-2. **Hoe ga ik efficiënt om met geheugen bij het verwerken van afbeeldingen met Aspose.Imaging?**
-   - Gebruik `using` verklaringen en gooi de middelen na gebruik zo snel mogelijk weg.
+**Hoe ga ik efficiënt om met geheugen bij het verwerken van afbeeldingen met Aspose.Imaging?**  
+Gebruik `using` verklaringen en gooi de middelen na gebruik zo snel mogelijk weg.
 
-3. **Kan ik afbeeldingen in bulk verwerken met Aspose.Imaging?**
-   - Ja, batchverwerking wordt ondersteund voor efficiënte beeldverwerking.
+**Kan ik afbeeldingen in bulk verwerken met Aspose.Imaging?**  
+Ja, batchverwerking wordt ondersteund voor efficiënte beeldverwerking.
 
-4. **Is er een licentie vereist om Aspose.Imaging te gebruiken?**
-   - kunt een gratis proefversie of tijdelijke licentie gebruiken ter evaluatie, maar voor productiegebruik moet u een volledige licentie aanschaffen.
+**Is er een licentie vereist om Aspose.Imaging te gebruiken?**  
+kunt een gratis proefversie of tijdelijke licentie gebruiken ter evaluatie, maar voor productiegebruik moet u een volledige licentie aanschaffen.
 
-5. **Wat zijn de voordelen van het gebruik van MemoryStream voor beeldverwerking?**
-   - Het maakt in-memoryverwerking mogelijk zonder dat bestanden naar schijf worden geschreven, wat de prestaties en beveiliging verbetert.
+**Wat zijn de voordelen van het gebruik van MemoryStream voor beeldverwerking?**  
+Het maakt in-memoryverwerking mogelijk zonder dat bestanden naar schijf worden geschreven, wat de prestaties en beveiliging verbetert.
 
 ## Bronnen
 

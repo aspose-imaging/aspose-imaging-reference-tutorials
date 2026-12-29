@@ -141,20 +141,20 @@ Fedezze fel a további lehetőségeket a [Aspose dokumentáció](https://referen
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging .NET-hez?**
-   - Egy nagy teljesítményű könyvtár a .NET alkalmazásokban található képek feldolgozásához, amely a formátumok és műveletek széles skáláját támogatja.
+**Mi az Aspose.Imaging .NET-hez?**  
+Egy nagy teljesítményű könyvtár a .NET alkalmazásokban található képek feldolgozásához, amely a formátumok és műveletek széles skáláját támogatja.
 
-2. **Hogyan telepíthetem az Aspose.Imaging-et?**
-   - A .NET CLI vagy a Package Manager használatával adja hozzá a projekthez a fent részletezettek szerint.
+**Hogyan telepíthetem az Aspose.Imaging-et?**  
+A .NET CLI vagy a Package Manager használatával adja hozzá a projekthez a fent részletezettek szerint.
 
-3. **Használhatom az Aspose.Imaging programot licenc vásárlása nélkül?**
-   - Igen, de az értékelés során korlátozásokkal.
+**Használhatom az Aspose.Imaging programot licenc vásárlása nélkül?**  
+Igen, de az értékelés során korlátozásokkal.
 
-4. **Milyen képformátumokat támogat az Aspose.Imaging?**
-   - Számos formátumot támogat, beleértve a JPEG, PNG, BMP és egyebeket.
+**Milyen képformátumokat támogat az Aspose.Imaging?**  
+Számos formátumot támogat, beleértve a JPEG, PNG, BMP és egyebeket.
 
-5. **Hogyan kezeljem hatékonyan a nagyméretű képeket?**
-   - Használja a memóriakezelés legjobb gyakorlatait, például `using` erőforrás-elhelyezési nyilatkozatok.
+**Hogyan kezeljem hatékonyan a nagyméretű képeket?**  
+Használja a memóriakezelés legjobb gyakorlatait, például `using` erőforrás-elhelyezési nyilatkozatok.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/)

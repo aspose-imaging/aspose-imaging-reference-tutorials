@@ -270,20 +270,20 @@ Gratulacje! Udało Ci się nauczyć, jak konwertować obrazy DjVu do TIFF przy u
 
 ## Sekcja FAQ
 
-1. **Czy mogę konwertować inne formaty obrazów za pomocą Aspose.Imaging?**
-   - Tak, Aspose.Imaging obsługuje szeroką gamę formatów, w tym JPEG, PNG, BMP, GIF i inne.
+**Czy mogę konwertować inne formaty obrazów za pomocą Aspose.Imaging?**  
+Tak, Aspose.Imaging obsługuje szeroką gamę formatów, w tym JPEG, PNG, BMP, GIF i inne.
 
-2. **Jakie są najczęstsze problemy występujące przy konwersji obrazów?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików, nieobsługiwane ustawienia formatu i wycieki pamięci spowodowane niewłaściwym zarządzaniem zasobami.
+**Jakie są najczęstsze problemy występujące przy konwersji obrazów?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików, nieobsługiwane ustawienia formatu i wycieki pamięci spowodowane niewłaściwym zarządzaniem zasobami.
 
-3. **Jak wydajnie obsługiwać duże pliki DjVu?**
-   - Korzystaj z przetwarzania wsadowego i optymalizuj ustawienia eksportu, aby efektywnie zarządzać dużymi plikami, nie wykorzystując nadmiernej ilości zasobów.
+**Jak wydajnie obsługiwać duże pliki DjVu?**  
+Korzystaj z przetwarzania wsadowego i optymalizuj ustawienia eksportu, aby efektywnie zarządzać dużymi plikami, nie wykorzystując nadmiernej ilości zasobów.
 
-4. **Czy Aspose.Imaging nadaje się do zadań konwersji dużej liczby obrazów?**
-   - Oczywiście! Jego solidna wydajność sprawia, że jest idealny do scenariuszy przetwarzania obrazów o dużej objętości i złożonych.
+**Czy Aspose.Imaging nadaje się do zadań konwersji dużej liczby obrazów?**  
+Oczywiście! Jego solidna wydajność sprawia, że jest idealny do scenariuszy przetwarzania obrazów o dużej objętości i złożonych.
 
-5. **Czy mogę zmienić głębię kolorów w plikach eksportowanych do formatu TIFF?**
-   - Tak, możesz skonfigurować ustawienia głębi kolorów w `TiffOptions` aby spełnić Twoje potrzeby.
+**Czy mogę zmienić głębię kolorów w plikach eksportowanych do formatu TIFF?**  
+Tak, możesz skonfigurować ustawienia głębi kolorów w `TiffOptions` aby spełnić Twoje potrzeby.
 
 ## Zasoby
 

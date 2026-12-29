@@ -146,20 +146,20 @@ En este tutorial, exploramos cómo convertir archivos WMF a PDF con Aspose.Imagi
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Imaging para .NET?**
-   - Es una biblioteca versátil para el procesamiento de imágenes que le permite convertir imágenes en diferentes formatos, incluidos WMF y PDF.
+**¿Para qué se utiliza Aspose.Imaging para .NET?**  
+Es una biblioteca versátil para el procesamiento de imágenes que le permite convertir imágenes en diferentes formatos, incluidos WMF y PDF.
 
-2. **¿Cómo manejo archivos WMF grandes durante la conversión?**
-   - Utilice técnicas de procesamiento por lotes y gestión de memoria para gestionar de forma eficiente archivos más grandes.
+**¿Cómo manejo archivos WMF grandes durante la conversión?**  
+Utilice técnicas de procesamiento por lotes y gestión de memoria para gestionar de forma eficiente archivos más grandes.
 
-3. **¿Puedo personalizar el formato PDF de salida?**
-   - Sí, mediante ajustes `PdfOptions` y `WmfRasterizationOptions`, puede controlar varios aspectos del archivo de salida.
+**¿Puedo personalizar el formato PDF de salida?**  
+Sí, mediante ajustes `PdfOptions` y `WmfRasterizationOptions`, puede controlar varios aspectos del archivo de salida.
 
-4. **¿Cuáles son los errores comunes en la conversión de WMF a PDF?**
-   - Los problemas comunes incluyen rutas de archivos incorrectas, archivos dañados o permisos insuficientes durante las operaciones de guardado.
+**¿Cuáles son los errores comunes en la conversión de WMF a PDF?**  
+Los problemas comunes incluyen rutas de archivos incorrectas, archivos dañados o permisos insuficientes durante las operaciones de guardado.
 
-5. **¿Aspose.Imaging es gratuito para uso comercial?**
-   - Hay una versión de prueba disponible, pero para proyectos comerciales se debe comprar una licencia.
+**¿Aspose.Imaging es gratuito para uso comercial?**  
+Hay una versión de prueba disponible, pero para proyectos comerciales se debe comprar una licencia.
 
 ## Recursos
 - [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/)

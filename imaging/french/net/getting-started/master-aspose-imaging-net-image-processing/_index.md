@@ -145,16 +145,21 @@ Vous savez maintenant comment charger, filtrer et enregistrer des images avec As
 **Appel à l'action**:Implémentez ces fonctionnalités dans votre prochain projet et voyez la différence qu’elles font !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Imaging .NET ?**
-   - Une bibliothèque robuste pour gérer diverses tâches de traitement d'images dans les applications .NET.
-2. **Comment installer Aspose.Imaging ?**
-   - Utilisez l’interface de ligne de commande fournie, les commandes du gestionnaire de packages ou via l’interface utilisateur NuGet comme décrit précédemment.
-3. **Puis-je utiliser Aspose.Imaging dans un projet commercial ?**
-   - Oui, mais assurez-vous de disposer de la licence appropriée pour une utilisation commerciale.
-4. **Quels formats de fichiers Aspose.Imaging prend-il en charge ?**
-   - Il prend en charge plus de 100 formats d'image, notamment JPEG, PNG, GIF, etc.
-5. **Comment puis-je résoudre les problèmes courants avec Aspose.Imaging ?**
-   - Se référer à [Forum d'assistance d'Aspose](https://forum.aspose.com/c/imaging/14) pour des solutions ou consultez leur documentation détaillée.
+
+**Qu'est-ce qu'Aspose.Imaging .NET ?**  
+Une bibliothèque robuste pour gérer diverses tâches de traitement d'images dans les applications .NET.
+
+**Comment installer Aspose.Imaging ?**  
+Utilisez l’interface de ligne de commande fournie, les commandes du gestionnaire de packages ou via l’interface utilisateur NuGet comme décrit précédemment.
+
+**Puis-je utiliser Aspose.Imaging dans un projet commercial ?**  
+Oui, mais assurez-vous de disposer de la licence appropriée pour une utilisation commerciale.
+
+**Quels formats de fichiers Aspose.Imaging prend-il en charge ?**  
+Il prend en charge plus de 100 formats d'image, notamment JPEG, PNG, GIF, etc.
+
+**Comment puis-je résoudre les problèmes courants avec Aspose.Imaging ?**  
+Se référer à [Forum d'assistance d'Aspose](https://forum.aspose.com/c/imaging/14) pour des solutions ou consultez leur documentation détaillée.
 
 ## Ressources
 - **Documentation**:Guides complets à [Documentation Aspose](https://reference.aspose.com/imaging/net/)

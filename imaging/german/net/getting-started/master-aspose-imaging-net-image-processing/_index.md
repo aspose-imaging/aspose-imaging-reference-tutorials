@@ -145,16 +145,21 @@ Sie haben nun gelernt, wie Sie Bilder mit Aspose.Imaging .NET laden, filtern und
 **Handlungsaufforderung**: Implementieren Sie diese Funktionen in Ihrem nächsten Projekt und sehen Sie, welchen Unterschied sie machen!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Imaging .NET?**
-   - Eine robuste Bibliothek zur Handhabung verschiedener Bildverarbeitungsaufgaben innerhalb von .NET-Anwendungen.
-2. **Wie installiere ich Aspose.Imaging?**
-   - Verwenden Sie die bereitgestellte CLI, die Paket-Manager-Befehle oder die NuGet-Benutzeroberfläche, wie zuvor beschrieben.
-3. **Kann ich Aspose.Imaging in einem kommerziellen Projekt verwenden?**
-   - Ja, aber stellen Sie sicher, dass Sie über die entsprechende Lizenz für die kommerzielle Nutzung verfügen.
-4. **Welche Dateiformate unterstützt Aspose.Imaging?**
-   - Es unterstützt über 100 Bildformate, darunter JPEG, PNG, GIF und mehr.
-5. **Wie kann ich häufige Probleme mit Aspose.Imaging beheben?**
-   - Siehe [Asposes Support-Forum](https://forum.aspose.com/c/imaging/14) nach Lösungen oder sehen Sie sich die ausführliche Dokumentation an.
+
+**Was ist Aspose.Imaging .NET?**  
+Eine robuste Bibliothek zur Handhabung verschiedener Bildverarbeitungsaufgaben innerhalb von .NET-Anwendungen.
+
+**Wie installiere ich Aspose.Imaging?**  
+Verwenden Sie die bereitgestellte CLI, die Paket-Manager-Befehle oder die NuGet-Benutzeroberfläche, wie zuvor beschrieben.
+
+**Kann ich Aspose.Imaging in einem kommerziellen Projekt verwenden?**  
+Ja, aber stellen Sie sicher, dass Sie über die entsprechende Lizenz für die kommerzielle Nutzung verfügen.
+
+**Welche Dateiformate unterstützt Aspose.Imaging?**  
+Es unterstützt über 100 Bildformate, darunter JPEG, PNG, GIF und mehr.
+
+**Wie kann ich häufige Probleme mit Aspose.Imaging beheben?**  
+Siehe [Asposes Support-Forum](https://forum.aspose.com/c/imaging/14) nach Lösungen oder sehen Sie sich die ausführliche Dokumentation an.
 
 ## Ressourcen
 - **Dokumentation**: Umfassende Anleitungen unter [Aspose-Dokumentation](https://reference.aspose.com/imaging/net/)

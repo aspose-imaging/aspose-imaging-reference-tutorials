@@ -193,20 +193,20 @@ Neste tutorial, exploramos como carregar, recortar e salvar imagens DICOM usando
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o uso principal das imagens DICOM em Java?**
-   - As imagens DICOM são amplamente utilizadas em aplicações de imagens médicas para armazenar e processar informações de diagnóstico.
+**Qual é o uso principal das imagens DICOM em Java?**  
+As imagens DICOM são amplamente utilizadas em aplicações de imagens médicas para armazenar e processar informações de diagnóstico.
 
-2. **Como soluciono erros ao carregar arquivos DICOM?**
-   - Certifique-se de que o caminho do arquivo esteja correto e verifique se o formato do arquivo é suportado pelo Aspose.Imaging.
+**Como soluciono erros ao carregar arquivos DICOM?**  
+Certifique-se de que o caminho do arquivo esteja correto e verifique se o formato do arquivo é suportado pelo Aspose.Imaging.
 
-3. **Posso usar o Aspose.Imaging para processamento em lote de imagens?**
-   - Sim, você pode processar várias imagens em um loop, aplicando as mesmas operações a cada uma.
+**Posso usar o Aspose.Imaging para processamento em lote de imagens?**  
+Sim, você pode processar várias imagens em um loop, aplicando as mesmas operações a cada uma.
 
-4. **Quais são as opções de licenciamento para o Aspose.Imaging?**
-   - Você pode começar com um teste gratuito ou comprar uma licença para ter acesso total aos recursos.
+**Quais são as opções de licenciamento para o Aspose.Imaging?**  
+Você pode começar com um teste gratuito ou comprar uma licença para ter acesso total aos recursos.
 
-5. **Onde posso encontrar mais recursos no Aspose.Imaging?**
-   - Visita [Documentação Aspose](https://reference.aspose.com/imaging/java/) e seus fóruns de suporte para obter informações e assistência adicionais.
+**Onde posso encontrar mais recursos no Aspose.Imaging?**  
+Visita [Documentação Aspose](https://reference.aspose.com/imaging/java/) e seus fóruns de suporte para obter informações e assistência adicionais.
 
 ## Recursos
 

@@ -112,20 +112,21 @@ Vous maîtrisez désormais les bases du chargement et de la mise en cache d'imag
 Prêt à passer à l'étape suivante ? Essayez d'implémenter cette solution dans votre projet dès aujourd'hui !
 
 ## Section FAQ
-**Q1 : Comment installer Aspose.Imaging pour .NET ?**
-- Utilisez le gestionnaire de packages NuGet ou .NET CLI comme indiqué ci-dessus.
 
-**Q2 : Qu'est-ce que la mise en cache d'images et pourquoi est-elle importante ?**
-- La mise en cache des images réduit les temps de chargement en stockant les données en mémoire pour un accès rapide, améliorant ainsi les performances des applications.
+**Q1: Comment installer Aspose.Imaging pour .NET ?**  
+Utilisez le gestionnaire de packages NuGet ou .NET CLI comme indiqué ci-dessus.
 
-**Q3 : Puis-je utiliser Aspose.Imaging avec des applications ASP.NET ?**
-- Oui, il s'intègre parfaitement pour gérer les images sur les plateformes Web.
+**Q2: Qu'est-ce que la mise en cache d'images et pourquoi est-elle importante ?**  
+La mise en cache des images réduit les temps de chargement en stockant les données en mémoire pour un accès rapide, améliorant ainsi les performances des applications.
 
-**Q4 : Que dois-je faire si mon image ne se charge pas correctement ?**
-- Vérifiez vos chemins de fichiers et assurez-vous que le format d'image est pris en charge par Aspose.Imaging.
+**Q3: Puis-je utiliser Aspose.Imaging avec des applications ASP.NET ?**  
+Oui, il s'intègre parfaitement pour gérer les images sur les plateformes Web.
 
-**Q5 : Comment puis-je optimiser l’utilisation de la mémoire dans .NET avec Aspose.Imaging ?**
-- Éliminez correctement les images en utilisant `Dispose` ou dans un `using` bloquer pour gérer efficacement les ressources.
+**Q4: Que dois-je faire si mon image ne se charge pas correctement ?**  
+Vérifiez vos chemins de fichiers et assurez-vous que le format d'image est pris en charge par Aspose.Imaging.
+
+**Q5: Comment puis-je optimiser l’utilisation de la mémoire dans .NET avec Aspose.Imaging ?**  
+Éliminez correctement les images en utilisant `Dispose` ou dans un `using` bloquer pour gérer efficacement les ressources.
 
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/)

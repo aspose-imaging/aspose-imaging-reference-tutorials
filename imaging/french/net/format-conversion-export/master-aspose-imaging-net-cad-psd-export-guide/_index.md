@@ -154,16 +154,21 @@ Grâce à ce guide, vous maîtriserez le chargement et l'exportation de fichiers
 **Prochaines étapes**:Expérimentez différentes configurations ou intégrez ces fonctionnalités dans des applications plus grandes.
 
 ## Section FAQ
-1. **Comment installer Aspose.Imaging ?**
-   - Utilisez l’interface de ligne de commande .NET, la console du gestionnaire de packages ou l’interface utilisateur NuGet comme décrit ci-dessus.
-2. **Puis-je exporter des fichiers CAO vers des formats autres que PSD ?**
-   - Oui, Aspose.Imaging prend en charge divers formats de sortie ; vérifiez [Documentation Aspose](https://reference.aspose.com/imaging/net/) pour plus de détails.
-3. **Que dois-je faire si mon application manque de mémoire ?**
-   - Assurez-vous de jeter les objets en utilisant `.Dispose()` et envisagez de traiter les images en lots plus petits.
-4. **Existe-t-il une limite à la taille des fichiers CAO que je peux traiter ?**
-   - Le traitement de fichiers volumineux peut nécessiter plus de mémoire ; optimisez-la selon les besoins en fonction des capacités de votre système.
-5. **Où puis-je trouver de l’aide si je rencontre des problèmes ?**
-   - Visite [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14) pour obtenir de l'aide et des conseils communautaires.
+
+**Comment installer Aspose.Imaging ?**  
+Utilisez l’interface de ligne de commande .NET, la console du gestionnaire de packages ou l’interface utilisateur NuGet comme décrit ci-dessus.
+
+**Puis-je exporter des fichiers CAO vers des formats autres que PSD ?**  
+Oui, Aspose.Imaging prend en charge divers formats de sortie ; vérifiez [Documentation Aspose](https://reference.aspose.com/imaging/net/) pour plus de détails.
+
+**Que dois-je faire si mon application manque de mémoire ?**  
+Assurez-vous de jeter les objets en utilisant `.Dispose()` et envisagez de traiter les images en lots plus petits.
+
+**Existe-t-il une limite à la taille des fichiers CAO que je peux traiter ?**  
+Le traitement de fichiers volumineux peut nécessiter plus de mémoire ; optimisez-la selon les besoins en fonction des capacités de votre système.
+
+**Où puis-je trouver de l’aide si je rencontre des problèmes ?**  
+Visite [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14) pour obtenir de l'aide et des conseils communautaires.
 
 ## Ressources
 - **Documentation**: Explorez l'intégralité [Documentation d'Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

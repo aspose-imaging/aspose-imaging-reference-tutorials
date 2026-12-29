@@ -126,16 +126,21 @@ Kini Anda memiliki pemahaman yang mendalam tentang cara memuat gambar menggunaka
 Siap menerapkan solusi ini dalam proyek Anda? Cobalah!
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Imaging untuk .NET?**
-   - Anda dapat menginstalnya menggunakan .NET CLI, Konsol Manajer Paket, atau UI NuGet.
-2. **Apa keuntungan menggunakan font khusus dengan gambar?**
-   - Font khusus memberikan tipografi dan peluang pencitraan merek yang unik dalam pemrosesan gambar.
-3. **Dapatkah saya menggunakan fitur ini untuk pemrosesan batch besar?**
-   - Ya, pastikan manajemen memori yang optimal untuk menangani operasi massal secara efisien.
-4. **Bagaimana cara mengelola lisensi untuk Aspose.Imaging?**
-   - Anda dapat memulai dengan uji coba gratis atau memperoleh lisensi sementara untuk penggunaan jangka panjang.
-5. **Apa saja pilihan rendering yang tersedia di Aspose.Imaging?**
-   - Pilihannya meliputi petunjuk penyajian teks dan mode penghalusan, yang memengaruhi kualitas keluaran.
+
+**Bagaimana cara menginstal Aspose.Imaging untuk .NET?**  
+Anda dapat menginstalnya menggunakan .NET CLI, Konsol Manajer Paket, atau UI NuGet.
+
+**Apa keuntungan menggunakan font khusus dengan gambar?**  
+Font khusus memberikan tipografi dan peluang pencitraan merek yang unik dalam pemrosesan gambar.
+
+**Dapatkah saya menggunakan fitur ini untuk pemrosesan batch besar?**  
+Ya, pastikan manajemen memori yang optimal untuk menangani operasi massal secara efisien.
+
+**Bagaimana cara mengelola lisensi untuk Aspose.Imaging?**  
+Anda dapat memulai dengan uji coba gratis atau memperoleh lisensi sementara untuk penggunaan jangka panjang.
+
+**Apa saja pilihan rendering yang tersedia di Aspose.Imaging?**  
+Pilihannya meliputi petunjuk penyajian teks dan mode penghalusan, yang memengaruhi kualitas keluaran.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/imaging/net/)

@@ -174,20 +174,20 @@ Ce tutoriel vous a permis d'acquérir les connaissances nécessaires pour charge
 
 ## Section FAQ
 
-1. **Qu'est-ce que SVG et pourquoi devrais-je convertir mes images en SVG ?**
-   - SVG signifie Scalable Vector Graphics (Graphiques vectoriels évolutifs). Ce format est idéal pour les visuels de haute qualité nécessitant un redimensionnement sans perte de clarté.
+**Qu'est-ce que SVG et pourquoi devrais-je convertir mes images en SVG ?**  
+SVG signifie Scalable Vector Graphics (Graphiques vectoriels évolutifs). Ce format est idéal pour les visuels de haute qualité nécessitant un redimensionnement sans perte de clarté.
 
-2. **Aspose.Imaging peut-il gérer tous les formats d'image ?**
-   - Oui, Aspose.Imaging prend en charge une large gamme de formats raster et vectoriels. Consultez la section [documentation](https://reference.aspose.com/imaging/java/) pour plus de détails.
+**Aspose.Imaging peut-il gérer tous les formats d'image ?**  
+Oui, Aspose.Imaging prend en charge une large gamme de formats raster et vectoriels. Consultez la section [documentation](https://reference.aspose.com/imaging/java/) pour plus de détails.
 
-3. **Comment obtenir une licence d'essai gratuite pour Aspose.Imaging ?**
-   - Visite [Page de sortie d'Aspose](https://releases.aspose.com/imaging/java/) pour télécharger une version d'essai.
+**Comment obtenir une licence d'essai gratuite pour Aspose.Imaging ?**  
+Visite [Page de sortie d'Aspose](https://releases.aspose.com/imaging/java/) pour télécharger une version d'essai.
 
-4. **Que dois-je faire si ma sortie SVG n’est pas celle attendue ?**
-   - Vérifiez les paramètres de rastérisation et assurez-vous qu’ils correspondent aux dimensions de votre image.
+**Que dois-je faire si ma sortie SVG n’est pas celle attendue ?**  
+Vérifiez les paramètres de rastérisation et assurez-vous qu’ils correspondent aux dimensions de votre image.
 
-5. **Aspose.Imaging est-il adapté au traitement par lots d'images ?**
-   - Absolument ! Aspose.Imaging est optimisé pour gérer efficacement plusieurs images.
+**Aspose.Imaging est-il adapté au traitement par lots d'images ?**  
+Absolument ! Aspose.Imaging est optimisé pour gérer efficacement plusieurs images.
 
 ## Ressources
 

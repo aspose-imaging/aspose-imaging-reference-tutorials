@@ -238,20 +238,20 @@ V průběhu tohoto tutoriálu jste se seznámili s tím, jak **převést png na 
 
 ## Sekce FAQ
 
-1. **What is the best image format for lossless quality?**  
-   - TGA je skvělá volba pro zachování kvality obrázku bez kompresních artefaktů.
+**What is the best image format for lossless quality?**  
+TGA je skvělá volba pro zachování kvality obrázku bez kompresních artefaktů.
 
-2. **How do I handle large images in Java?**  
-   - Používejte efektivní techniky správy paměti a zvažte zpracování obrázků v menších segmentech.
+**How do I handle large images in Java?**  
+Používejte efektivní techniky správy paměti a zvažte zpracování obrázků v menších segmentech.
 
-3. **Can Aspose.Imaging convert other formats besides JPEG and PNG to TGA?**  
-   - Ano, podporuje širokou škálu formátů; podrobnosti najdete v dokumentaci.
+**Can Aspose.Imaging convert other formats besides JPEG and PNG to TGA?**  
+Ano, podporuje širokou škálu formátů; podrobnosti najdete v dokumentaci.
 
-4. **What are some common issues with image conversion?**  
-   - Zajistěte správné cesty k souborům a ošetřete výjimky během načítání/ukládání.
+**What are some common issues with image conversion?**  
+Zajistěte správné cesty k souborům a ošetřete výjimky během načítání/ukládání.
 
-5. **How do I acquire a license for Aspose.Imaging Java?**  
-   - Navštivte [Stránku nákupu Aspose](https://purchase.aspose.com/buy) a prozkoumejte možnosti licencování.
+**How do I acquire a license for Aspose.Imaging Java?**  
+Navštivte [Stránku nákupu Aspose](https://purchase.aspose.com/buy) a prozkoumejte možnosti licencování.
 
 ## Další často kladené otázky
 

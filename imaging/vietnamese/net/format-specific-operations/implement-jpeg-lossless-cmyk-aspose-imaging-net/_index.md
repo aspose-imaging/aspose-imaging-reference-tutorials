@@ -141,20 +141,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách triển khai 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Nén JPEG không mất dữ liệu là gì?**
-   - Một phương pháp nén hình ảnh mà không làm mất dữ liệu, đồng thời vẫn giữ nguyên chất lượng ban đầu.
+**Nén JPEG không mất dữ liệu là gì?**  
+Một phương pháp nén hình ảnh mà không làm mất dữ liệu, đồng thời vẫn giữ nguyên chất lượng ban đầu.
 
-2. **Tại sao nên sử dụng cấu hình RGB và CMYK tùy chỉnh?**
-   - Để đảm bảo màu sắc đồng nhất trên các thiết bị và loại phương tiện khác nhau.
+**Tại sao nên sử dụng cấu hình RGB và CMYK tùy chỉnh?**  
+Để đảm bảo màu sắc đồng nhất trên các thiết bị và loại phương tiện khác nhau.
 
-3. **Làm thế nào để quản lý các tệp hình ảnh lớn một cách hiệu quả bằng Aspose.Imaging?**
-   - Sử dụng luồng bộ nhớ và phân bổ tài nguyên hợp lý để xử lý hình ảnh lớn mà không làm giảm hiệu suất.
+**Làm thế nào để quản lý các tệp hình ảnh lớn một cách hiệu quả bằng Aspose.Imaging?**  
+Sử dụng luồng bộ nhớ và phân bổ tài nguyên hợp lý để xử lý hình ảnh lớn mà không làm giảm hiệu suất.
 
-4. **Phương pháp này có thể sử dụng để xử lý hàng loạt không?**
-   - Có, lặp qua nhiều hình ảnh và áp dụng cùng một logic để xử lý hàng loạt hiệu quả.
+**Phương pháp này có thể sử dụng để xử lý hàng loạt không?**  
+Có, lặp qua nhiều hình ảnh và áp dụng cùng một logic để xử lý hàng loạt hiệu quả.
 
-5. **Thực hành tốt nhất để thiết lập Aspose.Imaging trong môi trường sản xuất là gì?**
-   - Đảm bảo bạn đã có được giấy phép phù hợp và thiết lập chế độ xử lý lỗi phù hợp để quản lý các ngoại lệ một cách hiệu quả.
+**Thực hành tốt nhất để thiết lập Aspose.Imaging trong môi trường sản xuất là gì?**  
+Đảm bảo bạn đã có được giấy phép phù hợp và thiết lập chế độ xử lý lỗi phù hợp để quản lý các ngoại lệ một cách hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/imaging/net/)

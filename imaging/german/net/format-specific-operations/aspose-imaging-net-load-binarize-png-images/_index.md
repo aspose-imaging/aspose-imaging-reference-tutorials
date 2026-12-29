@@ -130,16 +130,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie die Leistungsfähigkeit von Aspose
 
 ## FAQ-Bereich
 ### Häufig gestellte Fragen
-1. **Was ist binäre Schwellenwertbildung?**
-   - Durch binäre Schwellenwertbildung wird ein Bild basierend auf den Pixelintensitätswerten in Schwarzweiß umgewandelt.
-2. **Wie passe ich den Schwellenwert für meine Bilder an?**
-   - Experimentieren Sie mit unterschiedlichen niedrigen und hohen Schwellenwerten mithilfe `BinarizeBradley` bis Sie die gewünschten Ergebnisse erzielen.
-3. **Kann Aspose.Imaging andere Bildformate verarbeiten?**
-   - Ja, es unterstützt eine Vielzahl von Bildformaten, darunter JPEG, BMP, GIF usw.
-4. **Was passiert, wenn während der Verarbeitung Speicherprobleme auftreten?**
-   - Sorgen Sie für die ordnungsgemäße Entsorgung von Bildobjekten und erwägen Sie die Verarbeitung von Bildern in kleineren Stapeln.
-5. **Wo finde ich weitere Informationen zu den Funktionen von Aspose.Imaging?**
-   - Besuchen Sie die [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/net/) für umfassende Anleitungen und Beispiele.
+
+**Was ist binäre Schwellenwertbildung?**  
+Durch binäre Schwellenwertbildung wird ein Bild basierend auf den Pixelintensitätswerten in Schwarzweiß umgewandelt.
+
+**Wie passe ich den Schwellenwert für meine Bilder an?**  
+Experimentieren Sie mit unterschiedlichen niedrigen und hohen Schwellenwerten mithilfe `BinarizeBradley` bis Sie die gewünschten Ergebnisse erzielen.
+
+**Kann Aspose.Imaging andere Bildformate verarbeiten?**  
+Ja, es unterstützt eine Vielzahl von Bildformaten, darunter JPEG, BMP, GIF usw.
+
+**Was passiert, wenn während der Verarbeitung Speicherprobleme auftreten?**  
+Sorgen Sie für die ordnungsgemäße Entsorgung von Bildobjekten und erwägen Sie die Verarbeitung von Bildern in kleineren Stapeln.
+
+**Wo finde ich weitere Informationen zu den Funktionen von Aspose.Imaging?**  
+Besuchen Sie die [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/net/) für umfassende Anleitungen und Beispiele.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Imaging .NET-Referenz](https://reference.aspose.com/imaging/net/)

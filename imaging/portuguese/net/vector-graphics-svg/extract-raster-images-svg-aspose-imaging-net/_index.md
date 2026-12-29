@@ -124,11 +124,21 @@ Neste tutorial, você aprendeu a extrair imagens raster de arquivos SVG usando o
 Pronto para experimentar? Implemente esta solução no seu próximo projeto e veja como ela aprimora seu fluxo de trabalho!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Imaging para .NET?** É uma biblioteca que fornece recursos avançados de processamento de imagens, incluindo trabalho com arquivos SVG.
-2. **Posso usar o Aspose.Imaging sem comprar uma licença imediatamente?** Sim, você pode começar com um teste gratuito para avaliar seus recursos.
-3. **É possível extrair imagens não raster de SVG usando esse método?** Esta implementação específica se concentra em imagens raster; outros tipos podem exigir abordagens diferentes.
-4. **Como posso lidar com arquivos SVG grandes de forma eficiente?** Processe-os em lotes e garanta que práticas eficientes de gerenciamento de memória sejam seguidas.
-5. **O Aspose.Imaging pode ser integrado perfeitamente a projetos .NET existentes?** Sim, ele pode ser adicionado via NuGet ou outros gerenciadores de pacotes e funciona bem no ecossistema .NET.
+
+**O que é Aspose.Imaging para .NET?**  
+É uma biblioteca que fornece recursos avançados de processamento de imagens, incluindo trabalho com arquivos SVG.
+
+**Posso usar o Aspose.Imaging sem comprar uma licença imediatamente?**  
+Sim, você pode começar com um teste gratuito para avaliar seus recursos.
+
+**É possível extrair imagens não raster de SVG usando esse método?**  
+Esta implementação específica se concentra em imagens raster; outros tipos podem exigir abordagens diferentes.
+
+**Como posso lidar com arquivos SVG grandes de forma eficiente?**  
+Processe-os em lotes e garanta que práticas eficientes de gerenciamento de memória sejam seguidas.
+
+**O Aspose.Imaging pode ser integrado perfeitamente a projetos .NET existentes?**  
+Sim, ele pode ser adicionado via NuGet ou outros gerenciadores de pacotes e funciona bem no ecossistema .NET.
 
 ## Recursos
 - **Documentação**: [Documentação de imagens Aspose](https://reference.aspose.com/imaging/net/)

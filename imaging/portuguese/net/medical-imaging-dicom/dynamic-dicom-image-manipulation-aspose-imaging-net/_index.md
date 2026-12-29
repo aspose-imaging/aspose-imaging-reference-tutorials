@@ -191,20 +191,20 @@ Pronto para aprimorar suas habilidades? Experimente implementar essas técnicas 
 
 ## Seção de perguntas frequentes
 
-1. **Como obtenho uma licença de teste gratuita para o Aspose.Imaging?**
-   - Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença de avaliação gratuita.
+**Como obtenho uma licença de teste gratuita para o Aspose.Imaging?**  
+Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença de avaliação gratuita.
 
-2. **Posso desenhar formas personalizadas em imagens DICOM com o Aspose.Imaging?**
-   - Sim, você pode criar objetos gráficos personalizados e definir sua própria lógica de desenho.
+**Posso desenhar formas personalizadas em imagens DICOM com o Aspose.Imaging?**  
+Sim, você pode criar objetos gráficos personalizados e definir sua própria lógica de desenho.
 
-3. **Quais são os requisitos de sistema para usar o Aspose.Imaging?**
-   - Um ambiente .NET compatível (versão 3.1 ou superior) é necessário para usar o Aspose.Imaging efetivamente.
+**Quais são os requisitos de sistema para usar o Aspose.Imaging?**  
+Um ambiente .NET compatível (versão 3.1 ou superior) é necessário para usar o Aspose.Imaging efetivamente.
 
-4. **Como posso lidar com arquivos DICOM grandes de forma eficiente com o Aspose.Imaging?**
-   - Utilize métodos de streaming e processamento assíncrono para gerenciar melhor o uso da memória.
+**Como posso lidar com arquivos DICOM grandes de forma eficiente com o Aspose.Imaging?**  
+Utilize métodos de streaming e processamento assíncrono para gerenciar melhor o uso da memória.
 
-5. **É possível integrar o Aspose.Imaging com outras bibliotecas de imagens?**
-   - Sim, o Aspose.Imaging pode ser combinado com outras ferramentas de imagem compatíveis com .NET para melhor funcionalidade.
+**É possível integrar o Aspose.Imaging com outras bibliotecas de imagens?**  
+Sim, o Aspose.Imaging pode ser combinado com outras ferramentas de imagem compatíveis com .NET para melhor funcionalidade.
 
 ## Recursos
 

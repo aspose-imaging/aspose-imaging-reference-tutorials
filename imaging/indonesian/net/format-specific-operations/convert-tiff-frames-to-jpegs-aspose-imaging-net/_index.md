@@ -218,7 +218,8 @@ Anda kini telah mempelajari cara mengonversi bingkai TIFF menjadi JPEG secara ef
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging untuk .NET?**
-   - Ini adalah pustaka hebat yang menyederhanakan manipulasi gambar, termasuk tugas konversi dan pengeditan.
-2. **Bisakah saya mengonversi gambar TIFF ke format selain JPEG menggunakan Aspose.Imaging?**
-   - Ya, Aspose.Imaging mendukung berbagai format gambar untuk konversi.
+**Apa itu Aspose.Imaging untuk .NET?**  
+Ini adalah pustaka hebat yang menyederhanakan manipulasi gambar, termasuk tugas konversi dan pengeditan.
+
+**Bisakah saya mengonversi gambar TIFF ke format selain JPEG menggunakan Aspose.Imaging?**  
+Ya, Aspose.Imaging mendukung berbagai format gambar untuk konversi.

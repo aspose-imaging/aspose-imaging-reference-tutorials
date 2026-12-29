@@ -181,20 +181,20 @@ try (Image image = Image.load(dataDir + "sampleTiff1.tiff")) {
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Imaging for Java？**
-   - 添加 Maven/Gradle 依賴項或直接從 [發布頁面](https://releases。aspose.com/imaging/java/).
+**如何安裝 Aspose.Imaging for Java？**  
+添加 Maven/Gradle 依賴項或直接從 [發布頁面](https://releases。aspose.com/imaging/java/).
 
-2. **我可以在商業項目中使用 Aspose.Imaging 嗎？**
-   - 是的，但您需要購買許可證。
+**我可以在商業項目中使用 Aspose.Imaging 嗎？**  
+是的，但您需要購買許可證。
 
-3. **Aspose.Imaging 是否與所有 Java 版本相容？**
-   - 它通常與現代 JDK 相容；請查看文件以了解特定要求。
+**Aspose.Imaging 是否與所有 Java 版本相容？**  
+它通常與現代 JDK 相容；請查看文件以了解特定要求。
 
-4. **Aspose.Imaging 支援哪些文件格式？**
-   - 它支援超過 50 種影像格式，包括 JPEG、PNG、TIFF 等。
+**Aspose.Imaging 支援哪些文件格式？**  
+它支援超過 50 種影像格式，包括 JPEG、PNG、TIFF 等。
 
-5. **如果我遇到問題，如何獲得協助？**
-   - 訪問 [Aspose 的論壇](https://forum.aspose.com/c/imaging/14) 尋求支持和社區建議。
+**如果我遇到問題，如何獲得協助？**  
+訪問 [Aspose 的論壇](https://forum.aspose.com/c/imaging/14) 尋求支持和社區建議。
 
 ## 資源
 

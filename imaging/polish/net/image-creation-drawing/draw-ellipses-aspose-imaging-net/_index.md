@@ -139,16 +139,20 @@ Kolejne kroki mogą obejmować integrację tej funkcji z większą aplikacją lu
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Imaging dla .NET?**
-   - Aby dodać go do projektu, należy użyć .NET CLI, konsoli Menedżera pakietów lub interfejsu użytkownika NuGet.
-2. **Czy mogę rysować inne kształty za pomocą Aspose.Imaging?**
-   - Tak, możesz rysować prostokąty, linie i inne obiekty, używając obiektu Grafika.
-3. **Jakie są najczęstsze problemy przy rysowaniu obrazów?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i niewłaściwe użycie obiektów graficznych.
-4. **Czy istnieje możliwość dalszego dostosowania stylów elipsy?**
-   - Oczywiście! Dostosuj ustawienia pióra dla różnych stylów lub grubości kreski.
-5. **Jak wydajnie obsługiwać duże pliki graficzne?**
-   - Stosuj efektywne techniki zarządzania pamięcią, np. szybko pozbywaj się nieużywanych zasobów.
+**Jak zainstalować Aspose.Imaging dla .NET?**  
+Aby dodać go do projektu, należy użyć .NET CLI, konsoli Menedżera pakietów lub interfejsu użytkownika NuGet.
+
+**Czy mogę rysować inne kształty za pomocą Aspose.Imaging?**  
+Tak, możesz rysować prostokąty, linie i inne obiekty, używając obiektu Grafika.
+
+**Jakie są najczęstsze problemy przy rysowaniu obrazów?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i niewłaściwe użycie obiektów graficznych.
+
+**Czy istnieje możliwość dalszego dostosowania stylów elipsy?**  
+Oczywiście! Dostosuj ustawienia pióra dla różnych stylów lub grubości kreski.
+
+**Jak wydajnie obsługiwać duże pliki graficzne?**  
+Stosuj efektywne techniki zarządzania pamięcią, np. szybko pozbywaj się nieużywanych zasobów.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/imaging/net/)

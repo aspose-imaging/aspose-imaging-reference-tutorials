@@ -187,20 +187,20 @@ Entdecken Sie im nächsten Schritt erweiterte Funktionen im [offizielle Dokument
 
 ## FAQ-Bereich
 
-1. **Wie kann ich die Farbtiefe meiner BMP-Bilder ändern?**
-   - Passen Sie die `BitsPerPixel` Eigentum Ihrer `BmpOptions`.
+**Wie kann ich die Farbtiefe meiner BMP-Bilder ändern?**  
+Passen Sie die `BitsPerPixel` Eigentum Ihrer `BmpOptions`.
 
-2. **Kann ich mit Aspose.Imaging komplexe Formen zeichnen?**
-   - Ja, verwenden `GraphicsPath` um mehrere Formen zu komplexen Figuren zu kombinieren.
+**Kann ich mit Aspose.Imaging komplexe Formen zeichnen?**  
+Ja, verwenden `GraphicsPath` um mehrere Formen zu komplexen Figuren zu kombinieren.
 
-3. **Welche Probleme treten häufig bei der Verwendung von HatchBrush auf?**
-   - Stellen Sie sicher, dass Pinselstile und -farben richtig eingestellt sind, um unerwartete Ergebnisse zu vermeiden.
+**Welche Probleme treten häufig bei der Verwendung von HatchBrush auf?**  
+Stellen Sie sicher, dass Pinselstile und -farben richtig eingestellt sind, um unerwartete Ergebnisse zu vermeiden.
 
-4. **Wie verwalte ich den Speicher bei großen Bildern effizient?**
-   - Entsorgen Sie Bildobjekte umgehend nach der Verarbeitung, um Ressourcen freizugeben.
+**Wie verwalte ich den Speicher bei großen Bildern effizient?**  
+Entsorgen Sie Bildobjekte umgehend nach der Verarbeitung, um Ressourcen freizugeben.
 
-5. **Ist Aspose.Imaging für Echtzeitanwendungen geeignet?**
-   - Obwohl es leistungsstark ist, hängt die Leistung von den Systemfunktionen und der Bildkomplexität ab.
+**Ist Aspose.Imaging für Echtzeitanwendungen geeignet?**  
+Obwohl es leistungsstark ist, hängt die Leistung von den Systemfunktionen und der Bildkomplexität ab.
 
 ## Ressourcen
 

@@ -157,16 +157,20 @@ Prossimi passi? Sperimenta diverse configurazioni o integra questa funzionalità
 
 ## Sezione FAQ
 
-1. **Che cos'è la segmentazione Graph Cut in Aspose.Imaging?**
-   - Si tratta di una tecnica utilizzata per segmentare le immagini in base alla teoria dei grafi, isolando in modo efficiente parti specifiche dell'immagine.
-2. **Come posso gestire file di grandi dimensioni con Aspose.Imaging?**
-   - Prendi in considerazione la suddivisione delle attività e l'ottimizzazione delle impostazioni come `FeatheringRadius` per prestazioni migliori.
-3. **Aspose.Imaging può essere utilizzato in progetti commerciali?**
-   - Sì, ma assicurati di avere la licenza appropriata al termine del periodo di prova.
-4. **È possibile modificare dinamicamente i parametri di segmentazione?**
-   - Assolutamente! Regola opzioni come `CalculateDefaultStrokes` E `FeatheringRadius` in base alle tue esigenze.
-5. **Dove posso trovare altri esempi di utilizzo di Aspose.Imaging?**
-   - Visita il [Documentazione di Aspose](https://reference.aspose.com/imaging/net/) per guide dettagliate ed esempi di codice.
+**Che cos'è la segmentazione Graph Cut in Aspose.Imaging?**  
+Si tratta di una tecnica utilizzata per segmentare le immagini in base alla teoria dei grafi, isolando in modo efficiente parti specifiche dell'immagine.
+
+**Come posso gestire file di grandi dimensioni con Aspose.Imaging?**  
+Prendi in considerazione la suddivisione delle attività e l'ottimizzazione delle impostazioni come `FeatheringRadius` per prestazioni migliori.
+
+**Aspose.Imaging può essere utilizzato in progetti commerciali?**  
+Sì, ma assicurati di avere la licenza appropriata al termine del periodo di prova.
+
+**È possibile modificare dinamicamente i parametri di segmentazione?**  
+Assolutamente! Regola opzioni come `CalculateDefaultStrokes` E `FeatheringRadius` in base alle tue esigenze.
+
+**Dove posso trovare altri esempi di utilizzo di Aspose.Imaging?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/imaging/net/) per guide dettagliate ed esempi di codice.
 
 ## Risorse
 

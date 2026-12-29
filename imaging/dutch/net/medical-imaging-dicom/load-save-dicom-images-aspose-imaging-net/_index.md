@@ -105,16 +105,22 @@ File.Delete(Path.Combine(dataDir, "output.png"));
 Door deze tutorial te volgen, hebt u geleerd hoe u DICOM-afbeeldingen kunt laden en opslaan met Aspose.Imaging voor .NET. Deze mogelijkheden zijn met name handig in toepassingen in de gezondheidszorg en maken flexibelere beeldverwerking mogelijk.
 Voor verdere verkenning kunt u dieper ingaan op de aanvullende functies die de Aspose.Imaging-bibliotheek biedt, zoals beeldmanipulatie- of compressietechnieken.
 ## FAQ-sectie
-**V1: Hoe kan ik grote DICOM-bestanden efficiënt verwerken?**  
-A1: Gebruik geheugenefficiënte methoden en streamverwerking om bronnen effectief te beheren.
-**V2: Kan ik andere medische beeldformaten converteren met Aspose.Imaging?**  
-A2: Ja, de bibliotheek ondersteunt meerdere afbeeldingsformaten naast DICOM.
-**Vraag 3: Wat zijn enkele veelvoorkomende fouten bij het laden van afbeeldingen?**  
-A3: Typische problemen zijn onder andere onjuiste bestandspaden en ontbrekende afhankelijkheden. Zorg ervoor dat uw configuratie correct is.
-**V4: Hoe kan ik de prestaties van grootschalige toepassingen verder optimaliseren?**  
-A4: Overweeg het gebruik van asynchrone verwerking en het optimaliseren van de .NET garbage collector-instellingen.
-**V5: Is er ondersteuning voor cloudgebaseerde omgevingen met Aspose.Imaging?**  
-A5: Ja, Aspose.Imaging ondersteunt cloudomgevingen en maakt integratie in verschillende SaaS-platformen mogelijk.
+
+**Hoe kan ik grote DICOM-bestanden efficiënt verwerken?**  
+A: Gebruik geheugenefficiënte methoden en streamverwerking om bronnen effectief te beheren.
+
+**Kan ik andere medische beeldformaten converteren met Aspose.Imaging?**  
+A: Ja, de bibliotheek ondersteunt meerdere afbeeldingsformaten naast DICOM.
+
+**Wat zijn enkele veelvoorkomende fouten bij het laden van afbeeldingen?**  
+A: Typische problemen zijn onder andere onjuiste bestandspaden en ontbrekende afhankelijkheden. Zorg ervoor dat uw configuratie correct is.
+
+**Hoe kan ik de prestaties van grootschalige toepassingen verder optimaliseren?**  
+A: Overweeg het gebruik van asynchrone verwerking en het optimaliseren van de .NET garbage collector-instellingen.
+
+**Is er ondersteuning voor cloudgebaseerde omgevingen met Aspose.Imaging?**  
+A: Ja, Aspose.Imaging ondersteunt cloudomgevingen en maakt integratie in verschillende SaaS-platformen mogelijk.
+
 ## Bronnen
 - [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/)
 - [Download Aspose.Imaging](https://releases.aspose.com/imaging/net/)

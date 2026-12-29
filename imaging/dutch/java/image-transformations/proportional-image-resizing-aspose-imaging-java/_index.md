@@ -175,20 +175,20 @@ Klaar om het uit te proberen? Ga naar [Aspose.Imaging-documentatie](https://refe
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Imaging voor Java?**
-   - Het is een krachtige beeldverwerkingsbibliotheek die verschillende formaten en bewerkingen ondersteunt.
-   
-2. **Hoe verkrijg ik een tijdelijk rijbewijs?**
-   - Bezoek [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
+**Wat is Aspose.Imaging voor Java?**  
+Het is een krachtige beeldverwerkingsbibliotheek die verschillende formaten en bewerkingen ondersteunt.
 
-3. **Kan ik afbeeldingen in bulk verkleinen met Aspose.Imaging?**
-   - Ja, u kunt meerdere afbeeldingen efficiënt verwerken met batchverwerkingstechnieken.
+**Hoe verkrijg ik een tijdelijk rijbewijs?**  
+Bezoek [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
 
-4. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Imaging?**
-   - JDK 8 of hoger en een compatibele Java IDE.
+**Kan ik afbeeldingen in bulk verkleinen met Aspose.Imaging?**  
+Ja, u kunt meerdere afbeeldingen efficiënt verwerken met batchverwerkingstechnieken.
 
-5. **Waar kan ik ondersteuning vinden als ik problemen ondervind?**
-   - Doe mee met de [Aspose Forum](https://forum.aspose.com/c/imaging/14) voor steun van de gemeenschap en de overheid.
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Imaging?**  
+JDK 8 of hoger en een compatibele Java IDE.
+
+**Waar kan ik ondersteuning vinden als ik problemen ondervind?**  
+Doe mee met de [Aspose Forum](https://forum.aspose.com/c/imaging/14) voor steun van de gemeenschap en de overheid.
 
 ## Bronnen
 

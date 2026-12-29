@@ -161,11 +161,15 @@ Most már elsajátítottad az Aspose.Imaging for .NET használatának alapjait a
 - Fedezze fel az Aspose.Imaging további funkcióit a haladóbb felhasználási esetekhez.
 Készen állsz, hogy továbbfejleszd a képességeidet? Merülj el az átfogó… [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/) további információkért és példákért.
 ## GYIK szekció
-1. **Mi az Aspose.Imaging, és miért érdemes használni?**
-   - Az Aspose.Imaging egy robusztus könyvtárat biztosít a .NET alkalmazások képfeldolgozásához, olyan funkciókat kínálva, mint a formátumkonverzió, a manipuláció és az optimalizálás.
-2. **Hogyan kezelhetem a különböző fájlformátumokat az Aspose.Imaging segítségével?**
-   - Használj speciális osztályokat (pl. `OdImage`) a különféle fájltípusok megfelelő ellenőrzéséhez és feldolgozásához.
-3. **Használhatom az Aspose.Imaging programot képek kötegelt feldolgozásához?**
-   - Igen, automatizálhatja több kép betöltését, feldolgozását és mentését egy ciklusban vagy párhuzamos feladatok használatával.
-4. **Melyek a memóriakezelés legjobb gyakorlatai az Aspose.Imaging használatával?**
-   - Használat után haladéktalanul dobja ki a képi elemeket az erőforrások felszabadítása érdekében.
+
+**Mi az Aspose.Imaging, és miért érdemes használni?**  
+Az Aspose.Imaging egy robusztus könyvtárat biztosít a .NET alkalmazások képfeldolgozásához, olyan funkciókat kínálva, mint a formátumkonverzió, a manipuláció és az optimalizálás.
+
+**Hogyan kezelhetem a különböző fájlformátumokat az Aspose.Imaging segítségével?**  
+Használj speciális osztályokat (pl. `OdImage`) a különféle fájltípusok megfelelő ellenőrzéséhez és feldolgozásához.
+
+**Használhatom az Aspose.Imaging programot képek kötegelt feldolgozásához?**  
+Igen, automatizálhatja több kép betöltését, feldolgozását és mentését egy ciklusban vagy párhuzamos feladatok használatával.
+
+**Melyek a memóriakezelés legjobb gyakorlatai az Aspose.Imaging használatával?**  
+Használat után haladéktalanul dobja ki a képi elemeket az erőforrások felszabadítása érdekében.

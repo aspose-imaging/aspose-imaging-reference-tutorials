@@ -167,20 +167,20 @@ Teraz nauczyłeś się, jak kompresować obrazy za pomocą JPEG-LS i konwertowa�
 
 ## Sekcja FAQ
 
-1. **Czym jest kompresja JPEG-LS?**
-   - JPEG-LS to bezstratny i niemal bezstratny standard kompresji stosowany do przechowywania obrazów wysokiej jakości.
+**Czym jest kompresja JPEG-LS?**  
+JPEG-LS to bezstratny i niemal bezstratny standard kompresji stosowany do przechowywania obrazów wysokiej jakości.
 
-2. **Jak redukcja liczby bitów na kanał wpływa na jakość obrazu?**
-   - Zmniejszenie liczby bitów na kanał zmniejsza rozmiar pliku, ale może prowadzić do pewnej degradacji szczegółów obrazu, w zależności od stopnia redukcji.
+**Jak redukcja liczby bitów na kanał wpływa na jakość obrazu?**  
+Zmniejszenie liczby bitów na kanał zmniejsza rozmiar pliku, ale może prowadzić do pewnej degradacji szczegółów obrazu, w zależności od stopnia redukcji.
 
-3. **Czy mogę używać Aspose.Imaging .NET z dowolną wersją .NET Framework?**
-   - Tak, o ile używasz .NET Core lub .NET Framework 4.6 lub nowszego.
+**Czy mogę używać Aspose.Imaging .NET z dowolną wersją .NET Framework?**  
+Tak, o ile używasz .NET Core lub .NET Framework 4.6 lub nowszego.
 
-4. **Co zrobić, jeśli moje obrazy nie są kompresowane prawidłowo?**
-   - Sprawdź ścieżki do obrazów, upewnij się, że odwołania do bibliotek są prawidłowe i zweryfikuj ustawienia konfiguracji dotyczące kompresji JPEG-LS.
+**Co zrobić, jeśli moje obrazy nie są kompresowane prawidłowo?**  
+Sprawdź ścieżki do obrazów, upewnij się, że odwołania do bibliotek są prawidłowe i zweryfikuj ustawienia konfiguracji dotyczące kompresji JPEG-LS.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Imaging?**
-   - Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/imaging/net/) lub na forach, gdzie znajdziesz dalsze wskazówki.
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Imaging?**  
+Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/imaging/net/) lub na forach, gdzie znajdziesz dalsze wskazówki.
 
 ## Zasoby
 

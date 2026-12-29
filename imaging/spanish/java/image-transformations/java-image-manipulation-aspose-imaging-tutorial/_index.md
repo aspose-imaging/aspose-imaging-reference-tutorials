@@ -186,20 +186,20 @@ Experimente con diferentes formatos de archivos compatibles con Aspose.Imaging o
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Imaging para Java en mi IDE?**
-   - Utilice las dependencias de Maven/Gradle o descargue el archivo JAR directamente y agréguelo a la ruta de la biblioteca de su proyecto.
+**¿Cómo instalo Aspose.Imaging para Java en mi IDE?**  
+Utilice las dependencias de Maven/Gradle o descargue el archivo JAR directamente y agréguelo a la ruta de la biblioteca de su proyecto.
 
-2. **¿Puedo cargar imágenes desde URL usando Aspose.Imaging?**
-   - Sí, puedes cargar imágenes desde una URL especificando la cadena de URL en lugar de una ruta de archivo local.
+**¿Puedo cargar imágenes desde URL usando Aspose.Imaging?**  
+Sí, puedes cargar imágenes desde una URL especificando la cadena de URL en lugar de una ruta de archivo local.
 
-3. **¿Qué formatos admite Aspose.Imaging para guardar imágenes?**
-   - Admite varios formatos, incluidos PNG, JPEG, BMP, TIFF y más.
+**¿Qué formatos admite Aspose.Imaging para guardar imágenes?**  
+Admite varios formatos, incluidos PNG, JPEG, BMP, TIFF y más.
 
-4. **¿Existen limitaciones en el uso de la versión de prueba gratuita de Aspose.Imaging?**
-   - La prueba gratuita incluye marcas de agua de evaluación en las imágenes procesadas, pero ofrece acceso completo a las funciones.
+**¿Existen limitaciones en el uso de la versión de prueba gratuita de Aspose.Imaging?**  
+La prueba gratuita incluye marcas de agua de evaluación en las imágenes procesadas, pero ofrece acceso completo a las funciones.
 
-5. **¿Cómo puedo optimizar el rendimiento del procesamiento de imágenes con Aspose.Imaging?**
-   - Utilice prácticas de gestión de memoria eficientes, como la eliminación de objetos, y considere el procesamiento por lotes para conjuntos de datos grandes.
+**¿Cómo puedo optimizar el rendimiento del procesamiento de imágenes con Aspose.Imaging?**  
+Utilice prácticas de gestión de memoria eficientes, como la eliminación de objetos, y considere el procesamiento por lotes para conjuntos de datos grandes.
 
 ## Recursos
 

@@ -169,20 +169,20 @@ Pronti a portare i vostri progetti Java a un livello superiore? Immergetevi e in
 
 ## Sezione FAQ
 
-**D1: Come gestisco le eccezioni quando carico un'immagine AVIF con Aspose.Imaging?**
-- Usa blocchi try-catch intorno al tuo `Image.load()` Metodo per catturare e gestire eventuali errori che si verificano durante la lettura dei file.
+**D1: Come gestisco le eccezioni quando carico un'immagine AVIF con Aspose.Imaging?**  
+Usa blocchi try-catch intorno al tuo `Image.load()` Metodo per catturare e gestire eventuali errori che si verificano durante la lettura dei file.
 
-**D2: Aspose.Imaging può elaborare altri formati di immagine oltre ad AVIF?**
-- Sì, Aspose.Imaging supporta un'ampia gamma di formati, tra cui JPEG, PNG, TIFF e altri. Consulta la documentazione per dettagli specifici su ciascun formato.
+**D2: Aspose.Imaging può elaborare altri formati di immagine oltre ad AVIF?**  
+Sì, Aspose.Imaging supporta un'ampia gamma di formati, tra cui JPEG, PNG, TIFF e altri. Consulta la documentazione per dettagli specifici su ciascun formato.
 
-**D3: Aspose.Imaging supporta l'elaborazione batch delle immagini?**
-- Assolutamente! Puoi elaborare più immagini in un ciclo, applicando la stessa logica a ogni file singolarmente.
+**D3: Aspose.Imaging supporta l'elaborazione batch delle immagini?**  
+Assolutamente! Puoi elaborare più immagini in un ciclo, applicando la stessa logica a ogni file singolarmente.
 
-**D4: Come posso assicurarmi che la mia applicazione sia ottimizzata quando utilizzo Aspose.Imaging?**
-- Monitora l'utilizzo della memoria e ottimizza il tuo codice utilizzando flussi bufferizzati e gestendo le risorse in modo efficace all'interno delle istruzioni try-with-resources.
+**D4: Come posso assicurarmi che la mia applicazione sia ottimizzata quando utilizzo Aspose.Imaging?**  
+Monitora l'utilizzo della memoria e ottimizza il tuo codice utilizzando flussi bufferizzati e gestendo le risorse in modo efficace all'interno delle istruzioni try-with-resources.
 
-**D5: Dove posso trovare altri esempi di utilizzo di Aspose.Imaging per Java?**
-- IL [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/java/) fornisce numerosi esempi e casi d'uso per aiutarti a iniziare a svolgere varie attività di elaborazione delle immagini.
+**D5: Dove posso trovare altri esempi di utilizzo di Aspose.Imaging per Java?**  
+IL [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/java/) fornisce numerosi esempi e casi d'uso per aiutarti a iniziare a svolgere varie attività di elaborazione delle immagini.
 
 ## Risorse
 

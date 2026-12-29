@@ -186,20 +186,20 @@ Các bước tiếp theo:
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging cho Java là gì?**
-   - Một thư viện toàn diện hỗ trợ nhiều định dạng hình ảnh, cho phép các nhà phát triển xử lý hình ảnh theo chương trình trong các ứng dụng Java.
+**Aspose.Imaging cho Java là gì?**  
+Một thư viện toàn diện hỗ trợ nhiều định dạng hình ảnh, cho phép các nhà phát triển xử lý hình ảnh theo chương trình trong các ứng dụng Java.
 
-2. **Tôi có thể chuyển đổi các loại tệp khác bằng Aspose.Imaging không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng bao gồm JPEG, TIFF, BMP, v.v.
+**Tôi có thể chuyển đổi các loại tệp khác bằng Aspose.Imaging không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng bao gồm JPEG, TIFF, BMP, v.v.
 
-3. **Aspose.Imaging có phù hợp cho các dự án quy mô lớn không?**
-   - Chắc chắn rồi! Nó được thiết kế để xử lý hiệu quả các tác vụ xử lý hình ảnh mở rộng.
+**Aspose.Imaging có phù hợp cho các dự án quy mô lớn không?**  
+Chắc chắn rồi! Nó được thiết kế để xử lý hiệu quả các tác vụ xử lý hình ảnh mở rộng.
 
-4. **Làm thế nào để xử lý các ngoại lệ trong xử lý hình ảnh bằng Aspose.Imaging?**
-   - Sử dụng các khối try-catch xung quanh các thao tác hình ảnh của bạn để quản lý các ngoại lệ một cách khéo léo.
+**Làm thế nào để xử lý các ngoại lệ trong xử lý hình ảnh bằng Aspose.Imaging?**  
+Sử dụng các khối try-catch xung quanh các thao tác hình ảnh của bạn để quản lý các ngoại lệ một cách khéo léo.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Imaging cho Java ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/imaging/java/) và diễn đàn hỗ trợ của họ để có hướng dẫn toàn diện và hỗ trợ cộng đồng.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Imaging cho Java ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/imaging/java/) và diễn đàn hỗ trợ của họ để có hướng dẫn toàn diện và hỗ trợ cộng đồng.
 
 ## Tài nguyên
 

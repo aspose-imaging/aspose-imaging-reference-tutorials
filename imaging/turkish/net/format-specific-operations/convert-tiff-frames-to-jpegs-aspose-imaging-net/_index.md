@@ -218,7 +218,8 @@ Artık Aspose.Imaging for .NET kullanarak TIFF karelerini JPEG'lere etkili bir �
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for .NET nedir?**
-   - Dönüştürme ve düzenleme görevleri de dahil olmak üzere görüntü düzenleme işlemlerini basitleştiren güçlü bir kütüphanedir.
-2. **Aspose.Imaging kullanarak TIFF görüntülerini JPEG dışındaki formatlara dönüştürebilir miyim?**
-   - Evet, Aspose.Imaging dönüştürme için geniş yelpazede görüntü formatlarını destekler.
+**Aspose.Imaging for .NET nedir?**  
+Dönüştürme ve düzenleme görevleri de dahil olmak üzere görüntü düzenleme işlemlerini basitleştiren güçlü bir kütüphanedir.
+
+**Aspose.Imaging kullanarak TIFF görüntülerini JPEG dışındaki formatlara dönüştürebilir miyim?**  
+Evet, Aspose.Imaging dönüştürme için geniş yelpazede görüntü formatlarını destekler.

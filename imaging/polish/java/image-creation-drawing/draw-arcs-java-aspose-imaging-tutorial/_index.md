@@ -155,20 +155,20 @@ tym samouczku omówiliśmy, jak rysować łuki na obrazach za pomocą Aspose.Ima
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Imaging?**
-   - Aspose.Imaging to kompleksowa biblioteka do przetwarzania obrazu w Javie i innych językach.
-   
-2. **Czy mogę używać Aspose.Imaging bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby poznać jego funkcje.
+**Czym jest Aspose.Imaging?**  
+Aspose.Imaging to kompleksowa biblioteka do przetwarzania obrazu w Javie i innych językach.
 
-3. **Jak zapisać obraz wyjściowy?**
-   - Użyj `save` metodę na obiekcie Image, określając ścieżkę do pliku i format.
+**Czy mogę używać Aspose.Imaging bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby poznać jego funkcje.
 
-4. **Jakie są główne przypadki użycia rysowania łuków na obrazach?**
-   - Zastosowania obejmują udoskonalanie projektów graficznych, wizualizację danych i tworzenie komponentów interfejsu użytkownika.
+**Jak zapisać obraz wyjściowy?**  
+Użyj `save` metodę na obiekcie Image, określając ścieżkę do pliku i format.
 
-5. **Czy Aspose.Imaging nadaje się do zadań przetwarzania obrazów na dużą skalę?**
-   - Tak, jest on zaprojektowany tak, aby sprawnie radzić sobie z rozległą manipulacją obrazem.
+**Jakie są główne przypadki użycia rysowania łuków na obrazach?**  
+Zastosowania obejmują udoskonalanie projektów graficznych, wizualizację danych i tworzenie komponentów interfejsu użytkownika.
+
+**Czy Aspose.Imaging nadaje się do zadań przetwarzania obrazów na dużą skalę?**  
+Tak, jest on zaprojektowany tak, aby sprawnie radzić sobie z rozległą manipulacją obrazem.
 
 ## Zasoby
 

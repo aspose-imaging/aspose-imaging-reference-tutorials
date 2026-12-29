@@ -166,20 +166,20 @@ Klaar om deze krachtige oplossing te implementeren? Duik vandaag nog in Aspose.I
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Imaging voor Java?**
-   - Een uitgebreide beeldverwerkingsbibliotheek die verschillende formaten ondersteunt, waaronder PSD.
+**Wat is Aspose.Imaging voor Java?**  
+Een uitgebreide beeldverwerkingsbibliotheek die verschillende formaten ondersteunt, waaronder PSD.
 
-2. **Hoe stel ik Aspose.Imaging in met Maven of Gradle?**
-   - Voeg de opgegeven afhankelijkheid toe aan uw `pom.xml` of `build.gradle`.
+**Hoe stel ik Aspose.Imaging in met Maven of Gradle?**  
+Voeg de opgegeven afhankelijkheid toe aan uw `pom.xml` of `build.gradle`.
 
-3. **Kan ik met deze methode afbeeldingen in een ander formaat dan BMP opslaan?**
-   - Ja, Aspose.Imaging ondersteunt meerdere afbeeldingformaten voor het laden en opslaan.
+**Kan ik met deze methode afbeeldingen in een ander formaat dan BMP opslaan?**  
+Ja, Aspose.Imaging ondersteunt meerdere afbeeldingformaten voor het laden en opslaan.
 
-4. **Wat moet ik doen als ik een IOException tegenkom tijdens het opslaan?**
-   - Zorg ervoor dat de uitvoermap schrijfbaar is en controleer de bestandsrechten.
+**Wat moet ik doen als ik een IOException tegenkom tijdens het opslaan?**  
+Zorg ervoor dat de uitvoermap schrijfbaar is en controleer de bestandsrechten.
 
-5. **Waar kan ik een licentie voor langdurig gebruik krijgen?**
-   - Aankoop bij [De website van Aspose](https://purchase.aspose.com/buy) of vraag een tijdelijke proeflicentie aan.
+**Waar kan ik een licentie voor langdurig gebruik krijgen?**  
+Aankoop bij [De website van Aspose](https://purchase.aspose.com/buy) of vraag een tijdelijke proeflicentie aan.
 
 ## Bronnen
 

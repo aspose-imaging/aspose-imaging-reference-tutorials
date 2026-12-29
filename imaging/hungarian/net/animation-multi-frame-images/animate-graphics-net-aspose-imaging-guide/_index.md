@@ -175,11 +175,21 @@ A teljesítmény optimalizálása érdekében:
 Megtanultad, hogyan készíthetsz animált grafikákat az Aspose.Imaging for .NET segítségével. Jelenetek beállításával, animációk definiálásával és grafikus objektumok renderelésével dinamikus vizuális elemeket kelthetsz életre alkalmazásaidban. Fedezd fel a témát további technikákkal, integráld ezeket a technikákat nagyobb projektekbe, vagy kísérletezz különböző animációs stílusokkal.
 
 ## GYIK szekció
-1. **Mi az Aspose.Imaging?** Egy könyvtár képfeldolgozáshoz .NET alkalmazásokban.
-2. **Hogyan telepíthetem az Aspose.Imaging-et?** A NuGet csomagkezelővel adhatod hozzá a könyvtárat a projektedhez.
-3. **Tudok összetett jeleneteket animálni?** Igen, több animáció és objektum kombinálásával.
-4. **Milyen gyakori animációs típusok vannak?** Lineáris, párhuzamos és szekvenciális animációk.
-5. **Hogyan optimalizálhatom az animációk teljesítményét?** Használjon hatékony kódolási gyakorlatokat, és gondosan kezelje az erőforrás-felhasználást.
+
+**Mi az Aspose.Imaging?**  
+Egy könyvtár képfeldolgozáshoz .NET alkalmazásokban.
+
+**Hogyan telepíthetem az Aspose.Imaging-et?**  
+A NuGet csomagkezelővel adhatod hozzá a könyvtárat a projektedhez.
+
+**Tudok összetett jeleneteket animálni?**  
+Igen, több animáció és objektum kombinálásával.
+
+**Milyen gyakori animációs típusok vannak?**  
+Lineáris, párhuzamos és szekvenciális animációk.
+
+**Hogyan optimalizálhatom az animációk teljesítményét?**  
+Használjon hatékony kódolási gyakorlatokat, és gondosan kezelje az erőforrás-felhasználást.
 
 ## Erőforrás
 - [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/)

@@ -189,19 +189,19 @@ Je beheerst nu hoe je JPG-afbeeldingen kunt verkleinen en multi-frame TIFF-besta
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Imaging?**  
-   Een krachtige bibliotheek voor het uitvoeren van diverse beeldverwerkingstaken in Java-toepassingen.
+**Wat is Aspose.Imaging?**  
+Een krachtige bibliotheek voor het uitvoeren van diverse beeldverwerkingstaken in Java-toepassingen.
 
-2. **Hoe installeer ik Aspose.Imaging voor Java met Maven?**  
-   Voeg het hierboven verstrekte afhankelijkheidsfragment toe aan uw `pom.xml`.
+**Hoe installeer ik Aspose.Imaging voor Java met Maven?**  
+Voeg het hierboven verstrekte afhankelijkheidsfragment toe aan uw `pom.xml`.
 
-3. **Kan ik ook andere afbeeldingen dan JPG's verkleinen?**  
-   Ja, Aspose.Imaging ondersteunt meerdere formaten, waaronder PNG en BMP.
+**Kan ik ook andere afbeeldingen dan JPG's verkleinen?**  
+Ja, Aspose.Imaging ondersteunt meerdere formaten, waaronder PNG en BMP.
 
-4. **Wat is nearest neighbor resampling?**  
-   Een methode waarbij harde randen behouden blijven door tijdens het aanpassen van de grootte de dichtstbijzijnde pixelwaarde te selecteren.
+**Wat is nearest neighbor resampling?**  
+Een methode waarbij harde randen behouden blijven door tijdens het aanpassen van de grootte de dichtstbijzijnde pixelwaarde te selecteren.
 
-5. **Hoe verbeteren TIFF-frames het beheer van afbeeldingen?**  
-   Door meerdere afbeeldingen in één bestand te consolideren, kunt u grotere verzamelingen van gerelateerde afbeeldingen eenvoudiger verwerken en distribueren.
+**Hoe verbeteren TIFF-frames het beheer van afbeeldingen?**  
+Door meerdere afbeeldingen in één bestand te consolideren, kunt u grotere verzamelingen van gerelateerde afbeeldingen eenvoudiger verwerken en distribueren.
 
 Voor meer informatie, zie Aspose.Imaging's [documentatie](https://reference.aspose.com/imaging/java/) en hun verkennen [downloadpagina](https://releases.aspose.com/imaging/java/) voor de laatste updates. Voor ondersteuningsvragen kunt u terecht op de [Aspose-forum](https://forum.aspose.com/c/imaging/14).

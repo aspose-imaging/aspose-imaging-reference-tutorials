@@ -168,22 +168,6 @@ Artık Java'da **TIFF'i JPEG'e dönüştürmeyi**, çok‑çerçeveli bir TIFF't
 ### Sonraki adımlar
 Boyutlandırma, kırpma veya filtre uygulama gibi daha fazla özelliği keşfetmek için [resmi belgelere](https://reference.aspose.com/imaging/java/) göz atın. Araç setinizi genişletmek için diğer çıktı formatlarıyla (PNG, BMP) deneyler yapın.
 
-## SSS bölümü
-- **Çok‑çerçeveli TIFF nedir?**  
-  Çok‑çerçeveli bir TIFF, tek bir dosya içinde birden fazla görüntü içerir ve genellikle tarama veya animasyon gibi dizileri depolamak için kullanılır.  
-
-- **Aspose.Imaging ile diğer görüntü formatlarını dönüştürebilir miyim?**  
-  Evet, Aspose.Imaging PNG, BMP, GIF ve daha birçok formatı destekler.  
-
-- **Aspose.Imaging'i çalıştırmak için sistem gereksinimleri nelerdir?**  
-  Java'nın yüklü olduğundan ve IDE'nizin gerektiğinde Maven veya Gradle kullanacak şekilde yapılandırıldığından emin olun.  
-
-- **Büyük TIFF dosyalarını nasıl yönetirim?**  
-  Bellek yönetimi için try‑with‑resources kullanın ve gerekirse görüntüleri parçalar halinde işleyin.  
-
-- **Aspose.Imaging ile ek görüntü manipülasyonları destekleniyor mu?**  
-  Kesinlikle—boyutlandırabilir, kırpabilir, filtre uygulayabilir ve daha fazlasını yapabilirsiniz.
-
 ## Sıkça Sorulan Sorular
 
 **S: Maven bağımlılığı yerel kütüphaneleri içeriyor mu?**  
@@ -200,6 +184,21 @@ C: Her `TiffFrame`, EXIF ve diğer TIFF etiketlerini döndüren bir `getMetadata
 
 **S: TIFF LZW, CCITT gibi sıkıştırma kullanıyorsa ne olur?**  
 C: Aspose.Imaging, yükleme sırasında desteklenen TIFF sıkıştırma şemalarını otomatik olarak açar.
+
+- **Çok‑çerçeveli TIFF nedir?**  
+  Çok‑çerçeveli bir TIFF, tek bir dosya içinde birden fazla görüntü içerir ve genellikle tarama veya animasyon gibi dizileri depolamak için kullanılır.  
+
+- **Aspose.Imaging ile diğer görüntü formatlarını dönüştürebilir miyim?**  
+  Evet, Aspose.Imaging PNG, BMP, GIF ve daha birçok formatı destekler.  
+
+- **Aspose.Imaging'i çalıştırmak için sistem gereksinimleri nelerdir?**  
+  Java'nın yüklü olduğundan ve IDE'nizin gerektiğinde Maven veya Gradle kullanacak şekilde yapılandırıldığından emin olun.  
+
+- **Büyük TIFF dosyalarını nasıl yönetirim?**  
+  Bellek yönetimi için try‑with‑resources kullanın ve gerekirse görüntüleri parçalar halinde işleyin.  
+
+- **Aspose.Imaging ile ek görüntü manipülasyonları destekleniyor mu?**  
+  Kesinlikle—boyutlandırabilir, kırpabilir, filtre uygulayabilir ve daha fazlasını yapabilirsiniz.
 
 ## Kaynaklar
 - [Aspose.Imaging Dokümantasyonu](https://reference.aspose.com/imaging/java/)  

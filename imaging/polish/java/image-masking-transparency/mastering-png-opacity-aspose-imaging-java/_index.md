@@ -150,20 +150,20 @@ Gotowy na dalsze odkrywanie? Spróbuj wdrożyć to rozwiązanie i zobacz, jak pr
 
 ## Sekcja FAQ
 
-1. **Czym jest nieprzezroczystość PNG i dlaczego jest ważna w programowaniu w Javie?**
-   - Krycie PNG umożliwia zarządzanie poziomami przezroczystości obrazu, co jest niezwykle istotne przy tworzeniu atrakcyjnych wizualnie grafik, które płynnie integrują się z różnymi tłami.
+**Czym jest nieprzezroczystość PNG i dlaczego jest ważna w programowaniu w Javie?**  
+Krycie PNG umożliwia zarządzanie poziomami przezroczystości obrazu, co jest niezwykle istotne przy tworzeniu atrakcyjnych wizualnie grafik, które płynnie integrują się z różnymi tłami.
 
-2. **Jak radzić sobie z błędami podczas ładowania obrazów za pomocą Aspose.Imaging?**
-   - Użyj bloków try-catch, aby wyłapać wyjątki, takie jak `FileNotFoundException` Lub `IOException`zapewniając niezawodną obsługę błędów w Twojej aplikacji.
+**Jak radzić sobie z błędami podczas ładowania obrazów za pomocą Aspose.Imaging?**  
+Użyj bloków try-catch, aby wyłapać wyjątki, takie jak `FileNotFoundException` Lub `IOException`zapewniając niezawodną obsługę błędów w Twojej aplikacji.
 
-3. **Czy mogę używać tej funkcji w przypadku obrazów w formatach innych niż PNG?**
-   - Chociaż PNG idealnie nadaje się do uzyskania przezroczystości, warto zapoznać się z innymi formatami obsługiwanymi przez Aspose.Imaging, które mogą odpowiadać Twoim potrzebom.
+**Czy mogę używać tej funkcji w przypadku obrazów w formatach innych niż PNG?**  
+Chociaż PNG idealnie nadaje się do uzyskania przezroczystości, warto zapoznać się z innymi formatami obsługiwanymi przez Aspose.Imaging, które mogą odpowiadać Twoim potrzebom.
 
-4. **Czy przetwarzanie dużych obrazów ma wpływ na wydajność?**
-   - Tak, większe obrazy wymagają więcej pamięci i mocy obliczeniowej; zoptymalizuj je, używając odpowiednich ustawień rozdzielczości i formatu.
+**Czy przetwarzanie dużych obrazów ma wpływ na wydajność?**  
+Tak, większe obrazy wymagają więcej pamięci i mocy obliczeniowej; zoptymalizuj je, używając odpowiednich ustawień rozdzielczości i formatu.
 
-5. **Jak dokonać aktualizacji do najnowszej wersji Aspose.Imaging dla Java?**
-   - Zaktualizuj konfigurację Maven lub Gradle, używając najnowszego numeru wersji z [Strona wydań Aspose](https://releases.aspose.com/imaging/java/).
+**Jak dokonać aktualizacji do najnowszej wersji Aspose.Imaging dla Java?**  
+Zaktualizuj konfigurację Maven lub Gradle, używając najnowszego numeru wersji z [Strona wydań Aspose](https://releases.aspose.com/imaging/java/).
 
 ## Zasoby
 

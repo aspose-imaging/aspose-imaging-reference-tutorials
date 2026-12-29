@@ -157,16 +157,20 @@ Anda kini telah menguasai dasar-dasar memuat, mengonversi, dan menyelaraskan gam
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging untuk .NET?**
-   - Ini adalah perpustakaan untuk pemrosesan gambar yang komprehensif, termasuk konversi dan manipulasi format.
-2. **Dapatkah saya menggunakan Aspose.Imaging untuk tujuan komersial?**
-   - Ya, beli lisensi untuk menggunakannya secara komersial tanpa batasan.
-3. **Bagaimana cara menangani gambar besar dengan Aspose.Imaging?**
-   - Optimalkan penggunaan memori dengan membuang objek dan pertimbangkan pemrosesan batch.
-4. **Apakah ada dukungan untuk format gambar lain selain TIFF?**
-   - Tentu saja! Aspose.Imaging mendukung berbagai format termasuk JPEG, PNG, BMP, dll.
-5. **Bagaimana jika resolusinya tidak selaras dengan sempurna setelah menelepon.... `AlignResolutions()`?**
-   - Periksa properti berkas masukan Anda dan pastikan berkas tersebut memenuhi persyaratan dasar; konsultasikan forum dukungan untuk masalah yang rumit.
+**Apa itu Aspose.Imaging untuk .NET?**  
+Ini adalah perpustakaan untuk pemrosesan gambar yang komprehensif, termasuk konversi dan manipulasi format.
+
+**Dapatkah saya menggunakan Aspose.Imaging untuk tujuan komersial?**  
+Ya, beli lisensi untuk menggunakannya secara komersial tanpa batasan.
+
+**Bagaimana cara menangani gambar besar dengan Aspose.Imaging?**  
+Optimalkan penggunaan memori dengan membuang objek dan pertimbangkan pemrosesan batch.
+
+**Apakah ada dukungan untuk format gambar lain selain TIFF?**  
+Tentu saja! Aspose.Imaging mendukung berbagai format termasuk JPEG, PNG, BMP, dll.
+
+**Bagaimana jika resolusinya tidak selaras dengan sempurna setelah menelepon.... `AlignResolutions()`?**  
+Periksa properti berkas masukan Anda dan pastikan berkas tersebut memenuhi persyaratan dasar; konsultasikan forum dukungan untuk masalah yang rumit.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/imaging/net/)

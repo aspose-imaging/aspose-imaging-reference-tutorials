@@ -236,23 +236,6 @@ try (TgaImage image = (TgaImage) Image.load(inputFile)) {
 - استكشف ميزات Aspose.Imaging الإضافية مثل تغيير الحجم، الاقتصاص، والتصفية.
 - جرّب صيغ صور مختلفة مدعومة من Aspose.Imaging لتطبيقات متنوعة.
 
-## قسم الأسئلة المتكررة
-
-1. **What is the best image format for lossless quality?**  
-   - TGA هو خيار ممتاز للحفاظ على جودة الصورة دون تشوهات الضغط.
-
-2. **How do I handle large images in Java?**  
-   - استخدم تقنيات إدارة الذاكرة الفعالة وفكّر في معالجة الصور على أجزاء أصغر.
-
-3. **Can Aspose.Imaging convert other formats besides JPEG and PNG to TGA?**  
-   - نعم، يدعم مجموعة واسعة من الصيغ؛ راجع الوثائق لمزيد من التفاصيل.
-
-4. **What are some common issues with image conversion?**  
-   - تأكد من صحة مسارات الملفات وتعامل مع الاستثناءات أثناء عمليات التحميل/الحفظ.
-
-5. **How do I acquire a license for Aspose.Imaging Java?**  
-   - زر [صفحة شراء Aspose](https://purchase.aspose.com/buy) لاستكشاف خيارات الترخيص.
-
 ## أسئلة شائعة إضافية
 
 **Q: Does Aspose.Imaging support batch conversion of multiple PNG files to TGA?**  
@@ -263,6 +246,21 @@ A: بالرغم من أن TGA يستخدم حقول رأس خاصة به، يو�
 
 **Q: Is there a limit to the image size I can process?**  
 A: يمكن لـ Aspose.Imaging معالجة صور بحجم مئات الميجابايت عبر تدفق البيانات، لذا نادراً ما تواجه حدًا ثابتًا ما لم تتجاوز مساحة الذاكرة المتاحة في JVM.
+
+**Q: What is the best image format for lossless quality?**  
+A: TGA هو خيار ممتاز للحفاظ على جودة الصورة دون تشوهات الضغط.
+
+**Q: How do I handle large images in Java?**  
+A: استخدم تقنيات إدارة الذاكرة الفعالة وفكّر في معالجة الصور على أجزاء أصغر.
+
+**Q: Can Aspose.Imaging convert other formats besides JPEG and PNG to TGA?**  
+A: نعم، يدعم مجموعة واسعة من الصيغ؛ راجع الوثائق لمزيد من التفاصيل.
+
+**Q: What are some common issues with image conversion?**  
+A: تأكد من صحة مسارات الملفات وتعامل مع الاستثناءات أثناء عمليات التحميل/الحفظ.
+
+**Q: How do I acquire a license for Aspose.Imaging Java?**  
+A: زر [صفحة شراء Aspose](https://purchase.aspose.com/buy) لاستكشاف خيارات الترخيص.
 
 ## الموارد
 

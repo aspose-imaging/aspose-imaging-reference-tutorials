@@ -130,16 +130,21 @@ background.Save(Path.Combine(outputDir, "blended.png"), new PngOptions() { Color
 - 探索其他 Aspose.Imaging 功能，例如裁切或調整圖片大小。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Imaging？** 
-   用於影像處理的綜合 .NET 函式庫，包括格式轉換和操作。
-2. **我可以在商業專案中使用此程式碼嗎？**
-   是的，但請確保您擁有 Aspose 的適當許可證。
-3. **混合過程中如何處理不同尺寸的影像？**
-   混合之前調整覆蓋或背景的大小以匹配尺寸。
-4. **Aspose.Imaging 支援哪些文件格式？**
-   它支援多種格式，包括 JPEG、PNG、BMP 等等。
-5. **Alpha 混合是否佔用大量資源？**
-   這取決於影像大小；盡可能透過調整影像大小進行最佳化。
+
+**什麼是 Aspose.Imaging？**  
+用於影像處理的綜合 .NET 函式庫，包括格式轉換和操作。
+
+**我可以在商業專案中使用此程式碼嗎？**  
+是的，但請確保您擁有 Aspose 的適當許可證。
+
+**混合過程中如何處理不同尺寸的影像？**  
+混合之前調整覆蓋或背景的大小以匹配尺寸。
+
+**Aspose.Imaging 支援哪些文件格式？**  
+它支援多種格式，包括 JPEG、PNG、BMP 等等。
+
+**Alpha 混合是否佔用大量資源？**  
+這取決於影像大小；盡可能透過調整影像大小進行最佳化。
 
 ## 資源
 - [文件](https://reference.aspose.com/imaging/net/)

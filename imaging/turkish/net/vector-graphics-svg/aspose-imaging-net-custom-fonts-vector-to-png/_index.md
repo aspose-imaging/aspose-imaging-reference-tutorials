@@ -194,17 +194,17 @@ Sonraki adımlar? Bu özellikleri bir örnek projeye entegre etmeyi deneyin veya
 
 ## SSS Bölümü
 
-**1. Özel dizinlerdeki eksik yazı tiplerini nasıl hallederim?**
-- Belirtilen klasörde tüm gerekli yazı tiplerinin mevcut olduğundan emin olun; aksi takdirde metin oluşturma beklendiği gibi gerçekleşmeyebilir.
+**1. Özel dizinlerdeki eksik yazı tiplerini nasıl hallederim?**  
+Belirtilen klasörde tüm gerekli yazı tiplerinin mevcut olduğundan emin olun; aksi takdirde metin oluşturma beklendiği gibi gerçekleşmeyebilir.
 
-**2. Aspose.Imaging kullanarak SVG dosyalarını doğrudan dışa aktarabilir miyim?**
-- Evet, Aspose.Imaging SVG'den PNG'ye ve diğer formatlara doğrudan dönüşümü destekler.
+**2. Aspose.Imaging kullanarak SVG dosyalarını doğrudan dışa aktarabilir miyim?**  
+Evet, Aspose.Imaging SVG'den PNG'ye ve diğer formatlara doğrudan dönüşümü destekler.
 
-**3. PNG çıktım dönüştürme işleminden sonra bozuk görünüyorsa ne yapmalıyım?**
-- Sayfa boyutları ve çözünürlük gibi vektör rasterleştirme ayarlarını kontrol edin; bunları orijinal dosyanın ölçeğine uyacak şekilde ayarlayın.
+**3. PNG çıktım dönüştürme işleminden sonra bozuk görünüyorsa ne yapmalıyım?**  
+Sayfa boyutları ve çözünürlük gibi vektör rasterleştirme ayarlarını kontrol edin; bunları orijinal dosyanın ölçeğine uyacak şekilde ayarlayın.
 
-**4. Tek bir projede birden fazla özel yazı tipi kullanmak mümkün müdür?**
-- Evet, Aspose.Imaging uygulamanız içerisinde farklı ihtiyaçlarınız için farklı font klasörleri belirlemenize olanak tanır.
+**4. Tek bir projede birden fazla özel yazı tipi kullanmak mümkün müdür?**  
+Evet, Aspose.Imaging uygulamanız içerisinde farklı ihtiyaçlarınız için farklı font klasörleri belirlemenize olanak tanır.
 
-**5. Dışa aktardığım PNG dosyaları bulanık veya pikselli görünüyorsa ne yapmalıyım?**
-- Çözünürlük ayarlarını artırın `PngOptions` görüntü netliğini artırmak için.
+**5. Dışa aktardığım PNG dosyaları bulanık veya pikselli görünüyorsa ne yapmalıyım?**  
+Çözünürlük ayarlarını artırın `PngOptions` görüntü netliğini artırmak için.

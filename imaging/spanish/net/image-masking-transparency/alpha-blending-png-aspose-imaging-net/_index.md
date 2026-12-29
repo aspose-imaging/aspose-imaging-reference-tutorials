@@ -130,16 +130,21 @@ Estos ejemplos ilustran cómo la combinación alfa puede mejorar tanto el atract
 - Explore otras funcionalidades de Aspose.Imaging, como recortar o cambiar el tamaño de las imágenes.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Imaging?** 
-   Una biblioteca .NET completa para el procesamiento de imágenes, que incluye conversión y manipulación de formatos.
-2. **¿Puedo usar este código en un proyecto comercial?**
-   Sí, pero asegúrese de tener una licencia adecuada de Aspose.
-3. **¿Cómo manejo imágenes de diferentes tamaños durante la fusión?**
-   Cambie el tamaño de la superposición o el fondo para que coincidan con las dimensiones antes de fusionarlos.
-4. **¿Qué formatos de archivos admite Aspose.Imaging?**
-   Admite una amplia gama, incluidos JPEG, PNG, BMP y muchos más.
-5. **¿La mezcla alfa consume muchos recursos?**
-   Depende del tamaño de la imagen; optimice redimensionando las imágenes cuando sea posible.
+
+**¿Qué es Aspose.Imaging?**  
+Una biblioteca .NET completa para el procesamiento de imágenes, que incluye conversión y manipulación de formatos.
+
+**¿Puedo usar este código en un proyecto comercial?**  
+Sí, pero asegúrese de tener una licencia adecuada de Aspose.
+
+**¿Cómo manejo imágenes de diferentes tamaños durante la fusión?**  
+Cambie el tamaño de la superposición o el fondo para que coincidan con las dimensiones antes de fusionarlos.
+
+**¿Qué formatos de archivos admite Aspose.Imaging?**  
+Admite una amplia gama, incluidos JPEG, PNG, BMP y muchos más.
+
+**¿La mezcla alfa consume muchos recursos?**  
+Depende del tamaño de la imagen; optimice redimensionando las imágenes cuando sea posible.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/imaging/net/)

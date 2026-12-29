@@ -130,20 +130,20 @@ Bu çözümü uygulamaya hazır mısınız? Farklı görüntü türleri ve yapı
 
 ## SSS Bölümü
 
-1. **Java'da Aspose.Imaging'in birincil kullanımı nedir?**
-   - Java uygulamaları içindeki karmaşık görüntü işleme görevlerini basitleştirir.
+**Java'da Aspose.Imaging'in birincil kullanımı nedir?**  
+Java uygulamaları içindeki karmaşık görüntü işleme görevlerini basitleştirir.
 
-2. **Çeşitli görüntü formatları arasında uyumluluğu nasıl sağlayabilirim?**
-   - Gösterildiği gibi biçime özgü işlemleri uygulamak için koşullu denetimleri kullanın.
+**Çeşitli görüntü formatları arasında uyumluluğu nasıl sağlayabilirim?**  
+Gösterildiği gibi biçime özgü işlemleri uygulamak için koşullu denetimleri kullanın.
 
-3. **Aspose.Imaging'i bulut hizmetleriyle entegre edebilir miyim?**
-   - Evet, ölçeklenebilir çözümler için bulut depolama ile birleştirilebilir.
+**Aspose.Imaging'i bulut hizmetleriyle entegre edebilir miyim?**  
+Evet, ölçeklenebilir çözümler için bulut depolama ile birleştirilebilir.
 
-4. **Aspose.Imaging'i kullanmak için sistem gereksinimleri nelerdir?**
-   - Bir Java Geliştirme Kiti (JDK) ve uyumlu bir IDE.
+**Aspose.Imaging'i kullanmak için sistem gereksinimleri nelerdir?**  
+Bir Java Geliştirme Kiti (JDK) ve uyumlu bir IDE.
 
-5. **Sorun giderme konusunda destek mevcut mu?**
-   - Ziyaret etmek [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14) yardım için.
+**Sorun giderme konusunda destek mevcut mu?**  
+Ziyaret etmek [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14) yardım için.
 
 ## Kaynaklar
 

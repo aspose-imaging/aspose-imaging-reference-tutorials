@@ -127,20 +127,20 @@ Aprendió a desenfocar una imagen con Aspose.Imaging para .NET, incluyendo los p
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo solucionar errores de carga de imágenes?**
-   - Asegúrese de que la ruta del archivo sea correcta y accesible, y verifique que el archivo no esté dañado.
+**¿Cómo puedo solucionar errores de carga de imágenes?**  
+Asegúrese de que la ruta del archivo sea correcta y accesible, y verifique que el archivo no esté dañado.
 
-2. **¿Puedo ajustar la intensidad del desenfoque dinámicamente?**
-   - Sí, modificar el `GaussianBlurFilterOptions` Valores de radio para lograr diferentes efectos.
+**¿Puedo ajustar la intensidad del desenfoque dinámicamente?**  
+Sí, modificar el `GaussianBlurFilterOptions` Valores de radio para lograr diferentes efectos.
 
-3. **¿Es Aspose.Imaging adecuado para el procesamiento de imágenes a gran escala?**
-   - ¡Por supuesto! Está diseñado para ofrecer rendimiento y eficiencia en entornos profesionales.
+**¿Es Aspose.Imaging adecuado para el procesamiento de imágenes a gran escala?**  
+¡Por supuesto! Está diseñado para ofrecer rendimiento y eficiencia en entornos profesionales.
 
-4. **¿Qué pasa si mi aplicación falla después de aplicar filtros?**
-   - Verifique el uso de la memoria y asegúrese de que todos los recursos se eliminen correctamente después de las operaciones.
+**¿Qué pasa si mi aplicación falla después de aplicar filtros?**  
+Verifique el uso de la memoria y asegúrese de que todos los recursos se eliminen correctamente después de las operaciones.
 
-5. **¿Cómo puedo obtener más información sobre otras funciones de Aspose.Imaging?**
-   - Explora el [documentación oficial](https://reference.aspose.com/imaging/net/) para guías completas sobre capacidades adicionales.
+**¿Cómo puedo obtener más información sobre otras funciones de Aspose.Imaging?**  
+Explora el [documentación oficial](https://reference.aspose.com/imaging/net/) para guías completas sobre capacidades adicionales.
 
 ## Recursos
 - **Documentación**: [Referencia de Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

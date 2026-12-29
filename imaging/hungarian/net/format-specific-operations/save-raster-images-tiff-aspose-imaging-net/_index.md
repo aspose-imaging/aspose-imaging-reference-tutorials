@@ -148,16 +148,21 @@ Az útmutató követésével megtanultad, hogyan menthetsz raszteres képet TIFF
 Készen állsz a megvalósítására? Próbáld ki őket a projektjeidben, és tapasztald meg az előnyeiket első kézből!
 
 ## GYIK szekció
-1. **Mi az AdobeDeflate tömörítés?**
-   - Egy módszer a TIFF fájlok méretének csökkentésére a minőség megőrzése mellett, a Lempel-Ziv-Welch (LZW) tömörítés és a futási hosszúságú kódolás kombinációjával.
-2. **Használhatom az Aspose.Imaging-et más képformátumokkal?**
-   - Igen, az Aspose.Imaging számos képformátumot támogat, beleértve a JPEG, PNG, BMP, GIF és egyebeket.
-3. **Hogyan kezdhetem el az Aspose.Imaging ingyenes próbaverzióját?**
-   - Töltsd le az ingyenes verziót innen [Aspose kiadási oldal](https://releases.aspose.com/imaging/net/).
-4. **Milyen bevált gyakorlatok vannak az Aspose.Imaging .NET alkalmazásokban való használatára?**
-   - A memória hatékony kezelése és a .NET aszinkron feldolgozási képességeinek kihasználása érdekében mindig szabaduljon meg a képobjektumoktól.
-5. **Hol találok további forrásokat az Aspose.Imaging-ről?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/imaging/net/) részletes útmutatókért és példákért.
+
+**Mi az AdobeDeflate tömörítés?**  
+Egy módszer a TIFF fájlok méretének csökkentésére a minőség megőrzése mellett, a Lempel-Ziv-Welch (LZW) tömörítés és a futási hosszúságú kódolás kombinációjával.
+
+**Használhatom az Aspose.Imaging-et más képformátumokkal?**  
+Igen, az Aspose.Imaging számos képformátumot támogat, beleértve a JPEG, PNG, BMP, GIF és egyebeket.
+
+**Hogyan kezdhetem el az Aspose.Imaging ingyenes próbaverzióját?**  
+Töltsd le az ingyenes verziót innen [Aspose kiadási oldal](https://releases.aspose.com/imaging/net/).
+
+**Milyen bevált gyakorlatok vannak az Aspose.Imaging .NET alkalmazásokban való használatára?**  
+A memória hatékony kezelése és a .NET aszinkron feldolgozási képességeinek kihasználása érdekében mindig szabaduljon meg a képobjektumoktól.
+
+**Hol találok további forrásokat az Aspose.Imaging-ről?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/imaging/net/) részletes útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció:** [Tudj meg többet](https://reference.aspose.com/imaging/net/)

@@ -189,20 +189,20 @@ Probeer deze oplossing eens uit in uw volgende project en zie hoe het uw workflo
 
 ## FAQ-sectie
 
-1. **Wat is een knippad en waarom is het belangrijk?**
-   - Een knippad definieert de vorm van een object in een afbeelding voor nauwkeurige bewerking of bijsnijding. Het is cruciaal voor naadloze integratie met grafische ontwerpsoftware.
+**Wat is een knippad en waarom is het belangrijk?**  
+Een knippad definieert de vorm van een object in een afbeelding voor nauwkeurige bewerking of bijsnijding. Het is cruciaal voor naadloze integratie met grafische ontwerpsoftware.
 
-2. **Hoe installeer ik Aspose.Imaging voor .NET?**
-   - U kunt de .NET CLI, Package Manager Console of NuGet UI gebruiken om Aspose.Imaging als afhankelijkheid toe te voegen.
+**Hoe installeer ik Aspose.Imaging voor .NET?**  
+U kunt de .NET CLI, Package Manager Console of NuGet UI gebruiken om Aspose.Imaging als afhankelijkheid toe te voegen.
 
-3. **Kan ik paden uit elke TIFF-afbeelding halen?**
-   - Paden kunnen worden geëxtraheerd als ze zich binnen de padbronnen van het TIFF-bestand bevinden. Niet alle afbeeldingen bevatten standaard deze bronnen.
+**Kan ik paden uit elke TIFF-afbeelding halen?**  
+Paden kunnen worden geëxtraheerd als ze zich binnen de padbronnen van het TIFF-bestand bevinden. Niet alle afbeeldingen bevatten standaard deze bronnen.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het maken van knippaden?**
-   - Onjuiste coördinaatwaarden of verkeerd geconfigureerde padrecords kunnen tot fouten leiden. Zorg ervoor dat uw coördinaten een geldig pad vormen.
+**Wat zijn enkele veelvoorkomende problemen bij het maken van knippaden?**  
+Onjuiste coördinaatwaarden of verkeerd geconfigureerde padrecords kunnen tot fouten leiden. Zorg ervoor dat uw coördinaten een geldig pad vormen.
 
-5. **Hoe optimaliseer ik de prestaties met Aspose.Imaging?**
-   - Beheer het geheugen effectief, maak waar mogelijk gebruik van asynchrone verwerking en overweeg batchbewerkingen voor grote datasets.
+**Hoe optimaliseer ik de prestaties met Aspose.Imaging?**  
+Beheer het geheugen effectief, maak waar mogelijk gebruik van asynchrone verwerking en overweeg batchbewerkingen voor grote datasets.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Imaging .NET-referentie](https://reference.aspose.com/imaging/net/)

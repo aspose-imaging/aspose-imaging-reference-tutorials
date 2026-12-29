@@ -163,20 +163,20 @@ Készen állsz a kezdésre? Alkalmazd ezeket a technikákat a következő projek
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Imaging-et kereskedelmi projektekhez?**
-   Igen, vásárolhat licencet kereskedelmi célú felhasználásra.
+**Használhatom az Aspose.Imaging-et kereskedelmi projektekhez?**  
+Igen, vásárolhat licencet kereskedelmi célú felhasználásra.
 
-2. **Van képméret-korlát az Aspose.Imaging használatával?**
-   Nincsenek inherens korlátok, de nagyon nagy fájlok esetén vegye figyelembe a teljesítményre gyakorolt hatásokat.
+**Van képméret-korlát az Aspose.Imaging használatával?**  
+Nincsenek inherens korlátok, de nagyon nagy fájlok esetén vegye figyelembe a teljesítményre gyakorolt hatásokat.
 
-3. **Hogyan frissíthetem az Aspose.Imaging legújabb verziójára?**
-   Használd a NuGet-et, vagy töltsd le manuálisan a hivatalos weboldalról.
+**Hogyan frissíthetem az Aspose.Imaging legújabb verziójára?**  
+Használd a NuGet-et, vagy töltsd le manuálisan a hivatalos weboldalról.
 
-4. **Mit tegyek, ha az SVG-m nem töltődik be megfelelően?**
-   Ellenőrizd a fájlelérési utakat, és győződj meg róla, hogy az SVG érvényes.
+**Mit tegyek, ha az SVG-m nem töltődik be megfelelően?**  
+Ellenőrizd a fájlelérési utakat, és győződj meg róla, hogy az SVG érvényes.
 
-5. **Lehetséges a memóriában tárolt képek módosítása mentés nélkül?**
-   Igen, közvetlenül a képobjektumokon is végrehajthat különféle műveleteket.
+**Lehetséges a memóriában tárolt képek módosítása mentés nélkül?**  
+Igen, közvetlenül a képobjektumokon is végrehajthat különféle műveleteket.
 
 ## Erőforrás
 

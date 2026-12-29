@@ -155,20 +155,20 @@ Trong hướng dẫn này, bạn đã học cách tải và lưu hình ảnh DIC
 
 ### Những câu hỏi thường gặp về Aspose.Imaging cho Java
 
-1. **Yêu cầu hệ thống để sử dụng Aspose.Imaging là gì?**
-   - Yêu cầu JDK 8 trở lên.
-   
-2. **Tôi có thể sử dụng Aspose.Imaging mà không cần giấy phép không?**
-   - Có, nhưng có hạn chế về chức năng.
+**Yêu cầu hệ thống để sử dụng Aspose.Imaging là gì?**  
+Yêu cầu JDK 8 trở lên.
 
-3. **Làm thế nào để xử lý các tệp DICOM lớn một cách hiệu quả?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách quản lý tài nguyên một cách hợp lý.
+**Tôi có thể sử dụng Aspose.Imaging mà không cần giấy phép không?**  
+Có, nhưng có hạn chế về chức năng.
 
-4. **Tôi có thể chuyển đổi hình ảnh DICOM sang định dạng nào bằng Aspose.Imaging?**
-   - Hỗ trợ nhiều định dạng như PNG, JPEG, BMP, v.v.
+**Làm thế nào để xử lý các tệp DICOM lớn một cách hiệu quả?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách quản lý tài nguyên một cách hợp lý.
 
-5. **Tôi có thể tìm thêm tài liệu về Aspose.Imaging cho Java ở đâu?**
-   - Ghé thăm [tài liệu chính thức](https://reference.aspose.com/imaging/java/).
+**Tôi có thể chuyển đổi hình ảnh DICOM sang định dạng nào bằng Aspose.Imaging?**  
+Hỗ trợ nhiều định dạng như PNG, JPEG, BMP, v.v.
+
+**Tôi có thể tìm thêm tài liệu về Aspose.Imaging cho Java ở đâu?**  
+Ghé thăm [tài liệu chính thức](https://reference.aspose.com/imaging/java/).
 
 ## Tài nguyên
 

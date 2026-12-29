@@ -137,16 +137,20 @@ Al aprovechar Aspose.Imaging para .NET, puede gestionar eficientemente la carga 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es la optimización de memoria en la carga de imágenes?**
-   - Implica establecer límites en el uso de memoria durante el procesamiento de imágenes para mejorar la eficiencia.
-2. **¿Cómo mejora el tramado la calidad de la imagen?**
-   - El tramado ayuda a simular colores que no están presentes en la paleta de la imagen, mejorando la fidelidad visual.
-3. **¿Puedo utilizar Aspose.Imaging para proyectos comerciales?**
-   - Sí, pero necesitas una licencia válida para uso a largo plazo.
-4. **¿Cuáles son algunos problemas comunes al cargar imágenes con restricciones de memoria?**
-   - Los problemas más comunes incluyen rutas de archivos incorrectas y tamaños de búfer insuficientes.
-5. **¿Cómo puedo solucionar errores de tramado en Aspose.Imaging?**
-   - Asegúrese de que el formato de la imagen admita las transformaciones de color previstas y verifique la compatibilidad del algoritmo.
+**¿Qué es la optimización de memoria en la carga de imágenes?**  
+Implica establecer límites en el uso de memoria durante el procesamiento de imágenes para mejorar la eficiencia.
+
+**¿Cómo mejora el tramado la calidad de la imagen?**  
+El tramado ayuda a simular colores que no están presentes en la paleta de la imagen, mejorando la fidelidad visual.
+
+**¿Puedo utilizar Aspose.Imaging para proyectos comerciales?**  
+Sí, pero necesitas una licencia válida para uso a largo plazo.
+
+**¿Cuáles son algunos problemas comunes al cargar imágenes con restricciones de memoria?**  
+Los problemas más comunes incluyen rutas de archivos incorrectas y tamaños de búfer insuficientes.
+
+**¿Cómo puedo solucionar errores de tramado en Aspose.Imaging?**  
+Asegúrese de que el formato de la imagen admita las transformaciones de color previstas y verifique la compatibilidad del algoritmo.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

@@ -131,20 +131,20 @@ Dalam tutorial ini, kami mengeksplorasi cara membuka dan memproses gambar menggu
 
 ## Bagian FAQ
 
-1. **Apa manfaat utama menggunakan aliran untuk membuka gambar?**
-   - Aliran memungkinkan pemrosesan langsung tanpa penyimpanan perantara, menghemat waktu dan sumber daya.
-   
-2. **Dapatkah saya menggunakan Aspose.Imaging dengan framework Java lain seperti Spring Boot?**
-   - Ya, mengintegrasikan Aspose.Imaging ke dalam aplikasi Spring Boot mengikuti praktik manajemen ketergantungan standar.
+**Apa manfaat utama menggunakan aliran untuk membuka gambar?**  
+Aliran memungkinkan pemrosesan langsung tanpa penyimpanan perantara, menghemat waktu dan sumber daya.
 
-3. **Bagaimana cara menangani berkas gambar besar di lingkungan dengan keterbatasan memori?**
-   - Gunakan aliran buffer dan proses gambar dalam potongan untuk mengoptimalkan penggunaan memori.
+**Dapatkah saya menggunakan Aspose.Imaging dengan framework Java lain seperti Spring Boot?**  
+Ya, mengintegrasikan Aspose.Imaging ke dalam aplikasi Spring Boot mengikuti praktik manajemen ketergantungan standar.
 
-4. **Format gambar apa saja yang didukung dengan Aspose.Imaging untuk Java?**
-   - Aspose.Imaging mendukung berbagai format, termasuk BMP, JPEG, PNG, GIF, TIFF, dan banyak lagi.
+**Bagaimana cara menangani berkas gambar besar di lingkungan dengan keterbatasan memori?**  
+Gunakan aliran buffer dan proses gambar dalam potongan untuk mengoptimalkan penggunaan memori.
 
-5. **Apakah mungkin untuk memodifikasi gambar sebelum menyimpannya kembali ke disk?**
-   - Tentu saja! Gunakan metode manipulasi Aspose.Imaging untuk mengedit gambar setelah memuatnya dari aliran.
+**Format gambar apa saja yang didukung dengan Aspose.Imaging untuk Java?**  
+Aspose.Imaging mendukung berbagai format, termasuk BMP, JPEG, PNG, GIF, TIFF, dan banyak lagi.
+
+**Apakah mungkin untuk memodifikasi gambar sebelum menyimpannya kembali ke disk?**  
+Tentu saja! Gunakan metode manipulasi Aspose.Imaging untuk mengedit gambar setelah memuatnya dari aliran.
 
 ## Sumber daya
 

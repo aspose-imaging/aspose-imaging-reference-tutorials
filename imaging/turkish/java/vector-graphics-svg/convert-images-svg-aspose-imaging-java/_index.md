@@ -174,20 +174,20 @@ Bu eğitim size birden fazla resim formatını yükleme ve bunları Aspose.Imagi
 
 ## SSS Bölümü
 
-1. **SVG nedir ve neden görsellerimi SVG'ye dönüştürmeliyim?**
-   - SVG, Ölçeklenebilir Vektör Grafikleri anlamına gelir. Netlik kaybetmeden yeniden boyutlandırılması gereken yüksek kaliteli görseller için idealdir.
+**SVG nedir ve neden görsellerimi SVG'ye dönüştürmeliyim?**  
+SVG, Ölçeklenebilir Vektör Grafikleri anlamına gelir. Netlik kaybetmeden yeniden boyutlandırılması gereken yüksek kaliteli görseller için idealdir.
 
-2. **Aspose.Imaging tüm görüntü formatlarını işleyebilir mi?**
-   - Evet, Aspose.Imaging çok çeşitli raster ve vektör formatlarını destekler. Kontrol edin [belgeleme](https://reference.aspose.com/imaging/java/) ayrıntılar için.
+**Aspose.Imaging tüm görüntü formatlarını işleyebilir mi?**  
+Evet, Aspose.Imaging çok çeşitli raster ve vektör formatlarını destekler. Kontrol edin [belgeleme](https://reference.aspose.com/imaging/java/) ayrıntılar için.
 
-3. **Aspose.Imaging için ücretsiz deneme lisansını nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un yayın sayfası](https://releases.aspose.com/imaging/java/) deneme sürümünü indirmek için.
+**Aspose.Imaging için ücretsiz deneme lisansını nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un yayın sayfası](https://releases.aspose.com/imaging/java/) deneme sürümünü indirmek için.
 
-4. **SVG çıktım beklediğim gibi değilse ne yapmalıyım?**
-   - Rasterleştirme ayarlarını doğrulayın ve görüntü boyutlarınızla eşleştiğinden emin olun.
+**SVG çıktım beklediğim gibi değilse ne yapmalıyım?**  
+Rasterleştirme ayarlarını doğrulayın ve görüntü boyutlarınızla eşleştiğinden emin olun.
 
-5. **Aspose.Imaging toplu görüntü işleme için uygun mudur?**
-   - Kesinlikle! Aspose.Imaging, birden fazla görüntüyü verimli bir şekilde işlemek için optimize edilmiştir.
+**Aspose.Imaging toplu görüntü işleme için uygun mudur?**  
+Kesinlikle! Aspose.Imaging, birden fazla görüntüyü verimli bir şekilde işlemek için optimize edilmiştir.
 
 ## Kaynaklar
 

@@ -167,20 +167,20 @@ Bây giờ bạn đã học cách nén hình ảnh bằng JPEG-LS và chuyển �
 
 ## Phần Câu hỏi thường gặp
 
-1. **Nén JPEG-LS là gì?**
-   - JPEG-LS là chuẩn nén không mất dữ liệu và gần như không mất dữ liệu được sử dụng để lưu trữ hình ảnh chất lượng cao.
+**Nén JPEG-LS là gì?**  
+JPEG-LS là chuẩn nén không mất dữ liệu và gần như không mất dữ liệu được sử dụng để lưu trữ hình ảnh chất lượng cao.
 
-2. **Việc giảm bit trên mỗi kênh ảnh hưởng thế nào đến chất lượng hình ảnh?**
-   - Việc giảm số bit trên mỗi kênh sẽ làm giảm kích thước tệp nhưng có thể làm giảm một số chi tiết của hình ảnh, tùy thuộc vào mức độ giảm.
+**Việc giảm bit trên mỗi kênh ảnh hưởng thế nào đến chất lượng hình ảnh?**  
+Việc giảm số bit trên mỗi kênh sẽ làm giảm kích thước tệp nhưng có thể làm giảm một số chi tiết của hình ảnh, tùy thuộc vào mức độ giảm.
 
-3. **Tôi có thể sử dụng Aspose.Imaging .NET với bất kỳ phiên bản .NET Framework nào không?**
-   - Có, miễn là bạn đang sử dụng .NET Core hoặc .NET Framework 4.6 trở lên.
+**Tôi có thể sử dụng Aspose.Imaging .NET với bất kỳ phiên bản .NET Framework nào không?**  
+Có, miễn là bạn đang sử dụng .NET Core hoặc .NET Framework 4.6 trở lên.
 
-4. **Nếu hình ảnh của tôi không được nén đúng cách thì sao?**
-   - Kiểm tra đường dẫn hình ảnh, đảm bảo tham chiếu thư viện chính xác và xác minh cài đặt cấu hình của bạn để nén JPEG-LS.
+**Nếu hình ảnh của tôi không được nén đúng cách thì sao?**  
+Kiểm tra đường dẫn hình ảnh, đảm bảo tham chiếu thư viện chính xác và xác minh cài đặt cấu hình của bạn để nén JPEG-LS.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Imaging ở đâu?**
-   - Ghé thăm [tài liệu chính thức](https://reference.aspose.com/imaging/net/) hoặc diễn đàn để được hướng dẫn thêm.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Imaging ở đâu?**  
+Ghé thăm [tài liệu chính thức](https://reference.aspose.com/imaging/net/) hoặc diễn đàn để được hướng dẫn thêm.
 
 ## Tài nguyên
 

@@ -127,20 +127,20 @@ Nauczyłeś się, jak rozmywać obraz za pomocą Aspose.Imaging dla .NET, wraz z
 
 ## Sekcja FAQ
 
-1. **Jak rozwiązywać problemy z ładowaniem obrazów?**
-   - Sprawdź, czy ścieżka do pliku jest prawidłowa i dostępna, a także czy plik nie jest uszkodzony.
+**Jak rozwiązywać problemy z ładowaniem obrazów?**  
+Sprawdź, czy ścieżka do pliku jest prawidłowa i dostępna, a także czy plik nie jest uszkodzony.
 
-2. **Czy mogę dynamicznie zmieniać intensywność rozmycia?**
-   - Tak, zmodyfikuj `GaussianBlurFilterOptions` wartości promienia w celu uzyskania różnych efektów.
+**Czy mogę dynamicznie zmieniać intensywność rozmycia?**  
+Tak, zmodyfikuj `GaussianBlurFilterOptions` wartości promienia w celu uzyskania różnych efektów.
 
-3. **Czy Aspose.Imaging nadaje się do przetwarzania obrazów na dużą skalę?**
-   - Oczywiście! Jest zaprojektowany do wydajności i efektywności w środowiskach profesjonalnych.
+**Czy Aspose.Imaging nadaje się do przetwarzania obrazów na dużą skalę?**  
+Oczywiście! Jest zaprojektowany do wydajności i efektywności w środowiskach profesjonalnych.
 
-4. **Co się stanie, jeśli moja aplikacja ulegnie awarii po zastosowaniu filtrów?**
-   - Sprawdź wykorzystanie pamięci i upewnij się, że wszystkie zasoby zostały prawidłowo usunięte po zakończeniu operacji.
+**Co się stanie, jeśli moja aplikacja ulegnie awarii po zastosowaniu filtrów?**  
+Sprawdź wykorzystanie pamięci i upewnij się, że wszystkie zasoby zostały prawidłowo usunięte po zakończeniu operacji.
 
-5. **Jak mogę dowiedzieć się więcej o innych funkcjach pakietu Aspose.Imaging?**
-   - Odkryj [oficjalna dokumentacja](https://reference.aspose.com/imaging/net/) aby uzyskać szczegółowe przewodniki dotyczące dodatkowych możliwości.
+**Jak mogę dowiedzieć się więcej o innych funkcjach pakietu Aspose.Imaging?**  
+Odkryj [oficjalna dokumentacja](https://reference.aspose.com/imaging/net/) aby uzyskać szczegółowe przewodniki dotyczące dodatkowych możliwości.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Imaging .NET Dokumentacja](https://reference.aspose.com/imaging/net/)

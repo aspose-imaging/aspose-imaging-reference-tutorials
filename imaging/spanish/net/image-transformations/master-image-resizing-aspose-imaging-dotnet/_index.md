@@ -126,16 +126,21 @@ En esta guía, aprendiste a redimensionar imágenes usando la potente técnica d
 Como próximos pasos, considere explorar otras funciones de Aspose.Imaging o profundizar en las técnicas de procesamiento de imágenes. ¿Listo para probarlo? ¡Comience implementando esta solución en un proyecto pequeño y amplíe su alcance a partir de ahí!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es el remuestreo de Lanczos?**
-   - Un algoritmo sofisticado para cambiar el tamaño de las imágenes que minimiza la pérdida de calidad.
-2. **¿Puedo cambiar el tamaño de formatos que no sean JPEG con Aspose.Imaging?**
-   - Sí, Aspose.Imaging admite varios formatos como PNG, BMP y TIFF.
-3. **¿Existe un límite en las dimensiones de la imagen al cambiar su tamaño?**
-   - No hay un límite específico, pero tenga en cuenta el uso de memoria para imágenes muy grandes.
-4. **¿Cómo manejo las excepciones en mi código?**
-   - Utilice bloques try-catch alrededor de su lógica de procesamiento de imágenes para gestionar los errores con elegancia.
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Imaging?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/imaging/net/) para guías completas y ejemplos.
+
+**¿Qué es el remuestreo de Lanczos?**  
+Un algoritmo sofisticado para cambiar el tamaño de las imágenes que minimiza la pérdida de calidad.
+
+**¿Puedo cambiar el tamaño de formatos que no sean JPEG con Aspose.Imaging?**  
+Sí, Aspose.Imaging admite varios formatos como PNG, BMP y TIFF.
+
+**¿Existe un límite en las dimensiones de la imagen al cambiar su tamaño?**  
+No hay un límite específico, pero tenga en cuenta el uso de memoria para imágenes muy grandes.
+
+**¿Cómo manejo las excepciones en mi código?**  
+Utilice bloques try-catch alrededor de su lógica de procesamiento de imágenes para gestionar los errores con elegancia.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.Imaging?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/imaging/net/) para guías completas y ejemplos.
 
 ## Recursos
 - **Documentación**: https://reference.aspose.com/imaging/net/

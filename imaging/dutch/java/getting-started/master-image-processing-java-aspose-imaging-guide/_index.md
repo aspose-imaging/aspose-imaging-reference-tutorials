@@ -200,20 +200,20 @@ Je beheerst nu de essentiële technieken voor Aspose.Imaging voor Java, van het 
 
 ## FAQ-sectie
 
-1. **Wat is de minimale Java-versie die vereist is voor Aspose.Imaging?**
-   - JDK 8 of hoger wordt aanbevolen om compatibiliteit en toegang tot alle bibliotheekfuncties te garanderen.
+**Wat is de minimale Java-versie die vereist is voor Aspose.Imaging?**  
+JDK 8 of hoger wordt aanbevolen om compatibiliteit en toegang tot alle bibliotheekfuncties te garanderen.
 
-2. **Hoe kan ik een licentie in mijn applicatie toepassen?**
-   - Stel uw licentie in met behulp van `License.setLicense("path/to/license")` voordat u afbeeldingen verwerkt.
+**Hoe kan ik een licentie in mijn applicatie toepassen?**  
+Stel uw licentie in met behulp van `License.setLicense("path/to/license")` voordat u afbeeldingen verwerkt.
 
-3. **Kan ik PNG- en JPEG-formaten tegelijkertijd verwerken?**
-   - Ja, Aspose.Imaging ondersteunt verschillende formaten, waaronder PNG en JPEG, naadloos.
+**Kan ik PNG- en JPEG-formaten tegelijkertijd verwerken?**  
+Ja, Aspose.Imaging ondersteunt verschillende formaten, waaronder PNG en JPEG, naadloos.
 
-4. **Wat zijn veelvoorkomende problemen bij het laden van afbeeldingen?**
-   - Controleer of het pad naar de afbeelding juist is en of u leesrechten voor de map hebt.
+**Wat zijn veelvoorkomende problemen bij het laden van afbeeldingen?**  
+Controleer of het pad naar de afbeelding juist is en of u leesrechten voor de map hebt.
 
-5. **Hoe kan ik de prestaties voor grote afbeeldingen optimaliseren?**
-   - Overweeg om de afbeeldingen eerst te verkleinen voordat u ze verwerkt, of gebruik efficiënte geheugenbeheertechnieken.
+**Hoe kan ik de prestaties voor grote afbeeldingen optimaliseren?**  
+Overweeg om de afbeeldingen eerst te verkleinen voordat u ze verwerkt, of gebruik efficiënte geheugenbeheertechnieken.
 
 ## Bronnen
 

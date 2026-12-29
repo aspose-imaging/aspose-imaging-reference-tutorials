@@ -148,16 +148,21 @@ Du har nu lärt dig hur du extraherar bildrutor från en TIFF-bild och sparar de
 **Nästa steg**Försök att integrera den här funktionen i ett befintligt projekt eller utforska ytterligare Aspose.Imaging-funktioner för mer avancerade bildbehandlingsuppgifter.
 
 ## FAQ-sektion
-1. **Vilket är det bästa sättet att hantera stora TIFF-filer?**
-   - Bryt ner filen med hjälp av ramextrahering och bearbeta ramar individuellt för att hantera minnesanvändningen effektivt.
-2. **Kan jag extrahera icke-standardiserade TIFF-format?**
-   - Ja, Aspose.Imaging stöder ett brett utbud av TIFF-format; kontrollera dokumentationen för specifika fall.
-3. **Hur får jag en tillfällig licens?**
-   - Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/) att begära en.
-4. **Vilka systemkrav finns för att använda Aspose.Imaging?**
-   - Se till att du har .NET Framework eller .NET Core/5+ installerat på ditt system.
-5. **Finns det en gräns för hur många bildrutor jag kan extrahera?**
-   - Ingen inneboende begränsning, men prestandan kan variera beroende på bildstorlek och systemresurser.
+
+**Vilket är det bästa sättet att hantera stora TIFF-filer?**  
+Bryt ner filen med hjälp av ramextrahering och bearbeta ramar individuellt för att hantera minnesanvändningen effektivt.
+
+**Kan jag extrahera icke-standardiserade TIFF-format?**  
+Ja, Aspose.Imaging stöder ett brett utbud av TIFF-format; kontrollera dokumentationen för specifika fall.
+
+**Hur får jag en tillfällig licens?**  
+Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/) att begära en.
+
+**Vilka systemkrav finns för att använda Aspose.Imaging?**  
+Se till att du har .NET Framework eller .NET Core/5+ installerat på ditt system.
+
+**Finns det en gräns för hur många bildrutor jag kan extrahera?**  
+Ingen inneboende begränsning, men prestandan kan variera beroende på bildstorlek och systemresurser.
 
 ## Resurser
 - [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/net/)

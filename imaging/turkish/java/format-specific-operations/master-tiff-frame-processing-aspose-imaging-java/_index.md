@@ -138,20 +138,20 @@ Artık, Aspose.Imaging for Java kullanarak TIFF görüntülerinin nasıl yüklen
 
 ## SSS Bölümü
 
-1. **TIFF karelerini PNG olarak kaydetmenin birincil kullanım durumu nedir?**
-   - Tıbbi görüntüleme ve belge yönetimi gibi bireysel kare analizi veya gösterimi gerektiren senaryolar için idealdir.
+**TIFF karelerini PNG olarak kaydetmenin birincil kullanım durumu nedir?**  
+Tıbbi görüntüleme ve belge yönetimi gibi bireysel kare analizi veya gösterimi gerektiren senaryolar için idealdir.
 
-2. **Aspose.Imaging ile büyük TIFF dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Toplu işlemeyi kullanın ve try-with-resources'ı kullanarak bellek kullanımını optimize edin.
+**Aspose.Imaging ile büyük TIFF dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Toplu işlemeyi kullanın ve try-with-resources'ı kullanarak bellek kullanımını optimize edin.
 
-3. **Çerçeveleri kaydederken çıktı PNG kalitesini özelleştirebilir miyim?**
-   - Evet, ayarla `PngOptions` Sıkıştırma ve görüntü kalitesini ince ayar yapmak için ayarlar.
+**Çerçeveleri kaydederken çıktı PNG kalitesini özelleştirebilir miyim?**  
+Evet, ayarla `PngOptions` Sıkıştırma ve görüntü kalitesini ince ayar yapmak için ayarlar.
 
-4. **Toplu dosyalar için TIFF kare çıkarma işlemini otomatikleştirmek mümkün müdür?**
-   - Kesinlikle, Aspose.Imaging'in güçlü API'lerini kullanarak toplu işleme komut dosyası yazabilirsiniz.
+**Toplu dosyalar için TIFF kare çıkarma işlemini otomatikleştirmek mümkün müdür?**  
+Kesinlikle, Aspose.Imaging'in güçlü API'lerini kullanarak toplu işleme komut dosyası yazabilirsiniz.
 
-5. **Aspose.Imaging için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'nin Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) başvurmak ve hızlı bir şekilde başlamak için.
+**Aspose.Imaging için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'nin Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) başvurmak ve hızlı bir şekilde başlamak için.
 
 ## Kaynaklar
 

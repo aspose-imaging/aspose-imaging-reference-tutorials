@@ -134,16 +134,21 @@ En este tutorial, aprendiste a implementar funciones de lectura y escritura de a
 Explore más a fondo integrando estas técnicas en sus proyectos o experimentando con otros productos Aspose como Aspose.Cells para tareas de manipulación de datos más complejas.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo las excepciones en las operaciones de E/S de archivos?**
-   - Utilice bloques try-catch para administrar con elegancia `IOExceptions`.
-2. **¿Puedo utilizar las bibliotecas de Aspose para aplicaciones a gran escala?**
-   - Sí, las bibliotecas Aspose están diseñadas para aplicaciones de nivel empresarial y ofrecen un rendimiento sólido.
-3. **¿Qué codificación debo utilizar para leer archivos?**
-   - UTF-8 es una opción ampliamente admitida y recomendada.
-4. **¿Cómo puedo asegurarme de que las rutas de mis archivos sean correctas en diferentes sistemas operativos?**
-   - Usar `Paths.get()` para manejar las diferencias de rutas de archivos entre sistemas operativos.
-5. **¿Dónde puedo encontrar más recursos sobre las bibliotecas de Aspose?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/imaging/net/) para guías completas y ejemplos.
+
+**¿Cómo manejo las excepciones en las operaciones de E/S de archivos?**  
+Utilice bloques try-catch para administrar con elegancia `IOExceptions`.
+
+**¿Puedo utilizar las bibliotecas de Aspose para aplicaciones a gran escala?**  
+Sí, las bibliotecas Aspose están diseñadas para aplicaciones de nivel empresarial y ofrecen un rendimiento sólido.
+
+**¿Qué codificación debo utilizar para leer archivos?**  
+UTF-8 es una opción ampliamente admitida y recomendada.
+
+**¿Cómo puedo asegurarme de que las rutas de mis archivos sean correctas en diferentes sistemas operativos?**  
+Usar `Paths.get()` para manejar las diferencias de rutas de archivos entre sistemas operativos.
+
+**¿Dónde puedo encontrar más recursos sobre las bibliotecas de Aspose?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/imaging/net/) para guías completas y ejemplos.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/imaging/net/)

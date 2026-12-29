@@ -128,16 +128,21 @@ using (var psd = Image.Create(createOptions, 500, 500))
 더 자세히 알아볼 준비가 되셨나요? 실제 상황에서 솔루션을 구현해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Imaging for .NET이란 무엇인가요?**
-   - PSD 파일을 포함한 이미지 형식을 조작할 수 있는 강력한 라이브러리입니다.
-2. **Aspose.Imaging을 상업용 프로젝트에 사용할 수 있나요?**
-   - 네, 하지만 적절한 라이센스를 취득해야 합니다. [아스포제](https://purchase.aspose.com/buy).
-3. **Aspose.Imaging을 사용하여 PSD 파일 크기를 어떻게 줄일 수 있나요?**
-   - RLE 압축과 인덱스 색상을 사용하여 파일 크기를 효과적으로 최소화합니다.
-4. **.NET에서 Aspose.Imaging을 대체할 수 있는 것은 무엇이 있나요?**
-   - 특정 요구 사항에 따라 ImageMagick이나 Magick.NET과 같은 라이브러리를 고려해보세요.
-5. **Aspose.Imaging을 사용하여 큰 이미지를 어떻게 처리할 수 있나요?**
-   - 객체를 적절히 폐기하고 효율적인 압축 방법을 사용하여 메모리 사용을 최적화합니다.
+
+**Aspose.Imaging for .NET이란 무엇인가요?**  
+PSD 파일을 포함한 이미지 형식을 조작할 수 있는 강력한 라이브러리입니다.
+
+**Aspose.Imaging을 상업용 프로젝트에 사용할 수 있나요?**  
+네, 하지만 적절한 라이센스를 취득해야 합니다. [아스포제](https://purchase.aspose.com/buy).
+
+**Aspose.Imaging을 사용하여 PSD 파일 크기를 어떻게 줄일 수 있나요?**  
+RLE 압축과 인덱스 색상을 사용하여 파일 크기를 효과적으로 최소화합니다.
+
+**.NET에서 Aspose.Imaging을 대체할 수 있는 것은 무엇이 있나요?**  
+특정 요구 사항에 따라 ImageMagick이나 Magick.NET과 같은 라이브러리를 고려해보세요.
+
+**Aspose.Imaging을 사용하여 큰 이미지를 어떻게 처리할 수 있나요?**  
+객체를 적절히 폐기하고 효율적인 압축 방법을 사용하여 메모리 사용을 최적화합니다.
 
 ## 자원
 - **선적 서류 비치:** [.NET용 Aspose.Imaging](https://reference.aspose.com/imaging/net/)

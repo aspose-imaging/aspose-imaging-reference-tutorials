@@ -112,20 +112,21 @@ Bây giờ bạn đã nắm vững những điều cơ bản về tải hình �
 Sẵn sàng thực hiện bước tiếp theo? Hãy thử triển khai giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Làm thế nào để cài đặt Aspose.Imaging cho .NET?**
-- Sử dụng NuGet Package Manager hoặc .NET CLI như minh họa ở trên.
 
-**Câu hỏi 2: Bộ nhớ đệm hình ảnh là gì và tại sao nó lại quan trọng?**
-- Lưu trữ hình ảnh vào bộ nhớ đệm giúp giảm thời gian tải bằng cách lưu trữ dữ liệu trong bộ nhớ để truy cập nhanh, cải thiện hiệu suất ứng dụng.
+**Câu hỏi 1: Làm thế nào để cài đặt Aspose.Imaging cho .NET?**  
+Sử dụng NuGet Package Manager hoặc .NET CLI như minh họa ở trên.
 
-**Câu hỏi 3: Tôi có thể sử dụng Aspose.Imaging với các ứng dụng ASP.NET không?**
-- Có, nó tích hợp liền mạch để xử lý hình ảnh trên các nền tảng web.
+**Câu hỏi 2: Bộ nhớ đệm hình ảnh là gì và tại sao nó lại quan trọng?**  
+Lưu trữ hình ảnh vào bộ nhớ đệm giúp giảm thời gian tải bằng cách lưu trữ dữ liệu trong bộ nhớ để truy cập nhanh, cải thiện hiệu suất ứng dụng.
 
-**Câu hỏi 4: Tôi phải làm gì nếu hình ảnh của tôi không tải đúng cách?**
-- Kiểm tra lại đường dẫn tệp và đảm bảo định dạng hình ảnh được Aspose.Imaging hỗ trợ.
+**Câu hỏi 3: Tôi có thể sử dụng Aspose.Imaging với các ứng dụng ASP.NET không?**  
+Có, nó tích hợp liền mạch để xử lý hình ảnh trên các nền tảng web.
 
-**Câu hỏi 5: Làm thế nào để tối ưu hóa việc sử dụng bộ nhớ trong .NET bằng Aspose.Imaging?**
-- Xử lý hình ảnh đúng cách bằng cách sử dụng `Dispose` hoặc trong vòng một `using` khối để quản lý tài nguyên hiệu quả.
+**Câu hỏi 4: Tôi phải làm gì nếu hình ảnh của tôi không tải đúng cách?**  
+Kiểm tra lại đường dẫn tệp và đảm bảo định dạng hình ảnh được Aspose.Imaging hỗ trợ.
+
+**Câu hỏi 5: Làm thế nào để tối ưu hóa việc sử dụng bộ nhớ trong .NET bằng Aspose.Imaging?**  
+Xử lý hình ảnh đúng cách bằng cách sử dụng `Dispose` hoặc trong vòng một `using` khối để quản lý tài nguyên hiệu quả.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)

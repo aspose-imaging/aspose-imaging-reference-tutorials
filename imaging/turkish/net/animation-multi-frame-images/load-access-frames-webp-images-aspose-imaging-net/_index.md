@@ -135,20 +135,20 @@ Denemeye hazır mısınız? Bu adımları uygulayın ve görüntü işleme yeten
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for .NET nedir?** 
-   Geliştiricilerin .NET uygulamaları içerisinde WebP de dahil olmak üzere çeşitli resim formatlarıyla çalışabilmelerini sağlayan bir kütüphanedir.
+**Aspose.Imaging for .NET nedir?**  
+Geliştiricilerin .NET uygulamaları içerisinde WebP de dahil olmak üzere çeşitli resim formatlarıyla çalışabilmelerini sağlayan bir kütüphanedir.
 
-2. **Aspose.Imaging'i nasıl kurarım?**
-   Bu eğitimde gösterildiği gibi .NET CLI'yi veya Paket Yöneticisi Konsolunu kullanın.
+**Aspose.Imaging'i nasıl kurarım?**  
+Bu eğitimde gösterildiği gibi .NET CLI'yi veya Paket Yöneticisi Konsolunu kullanın.
 
-3. **Aspose.Imaging'i ücretsiz kullanabilir miyim?**
-   Evet, ücretsiz deneme lisansıyla başlayabilir ve özelliklerini değerlendirebilirsiniz.
+**Aspose.Imaging'i ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz deneme lisansıyla başlayabilir ve özelliklerini değerlendirebilirsiniz.
 
-4. **WebP görsellerini yüklerken karşılaşılan yaygın sorunlar nelerdir?**
-   Görüntü yolunun doğru olduğundan ve projenizin Aspose.Imaging'in en son sürümüne başvurduğundan emin olun.
+**WebP görsellerini yüklerken karşılaşılan yaygın sorunlar nelerdir?**  
+Görüntü yolunun doğru olduğundan ve projenizin Aspose.Imaging'in en son sürümüne başvurduğundan emin olun.
 
-5. **Görüntüleri işlerken performansı nasıl optimize edebilirim?**
-   Belleği etkin bir şekilde yönetin, toplu işlemler yapın ve belirli işlemler için optimize edilmiş ayarları kullanın.
+**Görüntüleri işlerken performansı nasıl optimize edebilirim?**  
+Belleği etkin bir şekilde yönetin, toplu işlemler yapın ve belirli işlemler için optimize edilmiş ayarları kullanın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/imaging/net/)

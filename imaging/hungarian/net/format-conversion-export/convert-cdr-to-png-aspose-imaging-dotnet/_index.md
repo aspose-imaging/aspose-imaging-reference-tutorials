@@ -151,16 +151,20 @@ Ebben az oktatóanyagban megtanultad, hogyan konvertálhatsz CDR fájlokat PNG f
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging?**
-   - Átfogó képfeldolgozó könyvtár .NET-ben, amely számos formátumot támogat, beleértve a CDR-t és a PNG-t.
-2. **Lehetséges más vektoros formátumokat konvertálni ezzel a módszerrel?**
-   - Igen, az Aspose.Imaging a CDR-en kívül számos más vektorfájl-formátumot is támogat, például az AI-t és az SVG-t.
-3. **Használhatom az Aspose.Imaging-et kereskedelmi projektekhez?**
-   - Természetesen! A licenc megszerzése után az Aspose.Imaging integrálható mind nyílt forráskódú, mind kereskedelmi alkalmazásokba.
-4. **Hogyan kezelhetem hatékonyan a nagyméretű kötegelt konverziókat?**
-   - Használja ki a többszálú vagy aszinkron módszereket a képek párhuzamos feldolgozásához, csökkentve ezzel az átalakítási időt.
-5. **Mi van, ha a PNG kimenetem a konvertálás után nem átlátszó?**
-   - Biztosítsa `PngOptions.ColorType` erre van beállítva `TruecolorWithAlpha` a CDR fájl átláthatóságának megőrzése érdekében.
+**Mi az Aspose.Imaging?**  
+Átfogó képfeldolgozó könyvtár .NET-ben, amely számos formátumot támogat, beleértve a CDR-t és a PNG-t.
+
+**Lehetséges más vektoros formátumokat konvertálni ezzel a módszerrel?**  
+Igen, az Aspose.Imaging a CDR-en kívül számos más vektorfájl-formátumot is támogat, például az AI-t és az SVG-t.
+
+**Használhatom az Aspose.Imaging-et kereskedelmi projektekhez?**  
+Természetesen! A licenc megszerzése után az Aspose.Imaging integrálható mind nyílt forráskódú, mind kereskedelmi alkalmazásokba.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű kötegelt konverziókat?**  
+Használja ki a többszálú vagy aszinkron módszereket a képek párhuzamos feldolgozásához, csökkentve ezzel az átalakítási időt.
+
+**Mi van, ha a PNG kimenetem a konvertálás után nem átlátszó?**  
+Biztosítsa `PngOptions.ColorType` erre van beállítva `TruecolorWithAlpha` a CDR fájl átláthatóságának megőrzése érdekében.
 
 ## Erőforrás
 

@@ -186,20 +186,20 @@ Bereit, tiefer einzutauchen? Versuchen Sie noch heute, diese Lösungen in Ihren 
 
 ## FAQ-Bereich
 
-1. **Wie lassen sich große DJVU-Dateien mit Aspose.Imaging Java am besten verarbeiten?**
-   - Optimieren Sie die Speichernutzung, indem Sie Hinweise zur Puffergröße anpassen und für ausreichend JVM-Heap-Speicherplatz sorgen.
+**Wie lassen sich große DJVU-Dateien mit Aspose.Imaging Java am besten verarbeiten?**  
+Optimieren Sie die Speichernutzung, indem Sie Hinweise zur Puffergröße anpassen und für ausreichend JVM-Heap-Speicherplatz sorgen.
 
-2. **Kann ich Aspose.Imaging Java auf einer Cloud-Plattform verwenden?**
-   - Ja, Sie können Ihre Java-Anwendungen, die Aspose.Imaging nutzen, auf jedem Cloud-Dienst bereitstellen, der die JVM unterstützt.
+**Kann ich Aspose.Imaging Java auf einer Cloud-Plattform verwenden?**  
+Ja, Sie können Ihre Java-Anwendungen, die Aspose.Imaging nutzen, auf jedem Cloud-Dienst bereitstellen, der die JVM unterstützt.
 
-3. **Wie behebe ich Bildladefehler in Aspose.Imaging?**
-   - Überprüfen Sie Dateipfade und Berechtigungen und stellen Sie sicher, dass die Bibliothek in Ihren Projektabhängigkeiten richtig konfiguriert ist.
+**Wie behebe ich Bildladefehler in Aspose.Imaging?**  
+Überprüfen Sie Dateipfade und Berechtigungen und stellen Sie sicher, dass die Bibliothek in Ihren Projektabhängigkeiten richtig konfiguriert ist.
 
-4. **Ist es möglich, mit Aspose.Imaging Java andere Formate zu konvertieren?**
-   - Absolut! Aspose.Imaging unterstützt neben DJVU und PNG eine Vielzahl von Bildformaten.
+**Ist es möglich, mit Aspose.Imaging Java andere Formate zu konvertieren?**  
+Absolut! Aspose.Imaging unterstützt neben DJVU und PNG eine Vielzahl von Bildformaten.
 
-5. **Wie erhalte ich eine kostenlose Testlizenz für Aspose.Imaging?**
-   - Besuchen Sie die [Aspose-Website](https://purchase.aspose.com/temporary-license/) um eine vorläufige Lizenz anzufordern.
+**Wie erhalte ich eine kostenlose Testlizenz für Aspose.Imaging?**  
+Besuchen Sie die [Aspose-Website](https://purchase.aspose.com/temporary-license/) um eine vorläufige Lizenz anzufordern.
 
 ## Ressourcen
 

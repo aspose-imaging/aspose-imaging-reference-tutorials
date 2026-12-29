@@ -190,20 +190,20 @@ Genom att använda Aspose.Imaging för .NET har du lärt dig hur du effektivt la
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Imaging för .NET?**
-   - Ett kraftfullt bibliotek för bildbehandling i .NET-applikationer, som erbjuder ett brett utbud av funktioner, inklusive laddning, cachning, redigering och sparning av bilder.
+**Vad är Aspose.Imaging för .NET?**  
+Ett kraftfullt bibliotek för bildbehandling i .NET-applikationer, som erbjuder ett brett utbud av funktioner, inklusive laddning, cachning, redigering och sparning av bilder.
 
-2. **Hur förbättrar cachning prestandan?**
-   - Cachning lagrar bilddata i minnet, vilket minskar behovet av att ladda om den från disken vid efterföljande åtkomster, vilket påskyndar operationerna.
+**Hur förbättrar cachning prestandan?**  
+Cachning lagrar bilddata i minnet, vilket minskar behovet av att ladda om den från disken vid efterföljande åtkomster, vilket påskyndar operationerna.
 
-3. **Kan jag justera gammainställningarna för gråskalebilder?**
-   - Ja, även om ändringarna främst påverkar RGB-kanalerna kan du fortfarande justera ljusstyrka och kontrast efter behov.
+**Kan jag justera gammainställningarna för gråskalebilder?**  
+Ja, även om ändringarna främst påverkar RGB-kanalerna kan du fortfarande justera ljusstyrka och kontrast efter behov.
 
-4. **Vilka format stöder Aspose.Imaging för att spara filer?**
-   - Den stöder en mängd olika format, inklusive JPEG, PNG, BMP, TIFF och mer.
+**Vilka format stöder Aspose.Imaging för att spara filer?**  
+Den stöder en mängd olika format, inklusive JPEG, PNG, BMP, TIFF och mer.
 
-5. **Finns det någon gratis provversion av Aspose.Imaging?**
-   - Ja, du kan börja med en [gratis provperiod](https://releases.aspose.com/imaging/net/) att utforska dess funktioner innan köp.
+**Finns det någon gratis provversion av Aspose.Imaging?**  
+Ja, du kan börja med en [gratis provperiod](https://releases.aspose.com/imaging/net/) att utforska dess funktioner innan köp.
 
 ## Resurser
 

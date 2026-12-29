@@ -128,16 +128,21 @@ Vous maîtrisez désormais les bases de la création de fichiers PSD indexés av
 Prêt à explorer davantage ? Essayez de mettre en œuvre la solution dans un scénario réel !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Imaging pour .NET ?**
-   - Une bibliothèque puissante permettant aux développeurs de manipuler des formats d'image, y compris les fichiers PSD.
-2. **Puis-je utiliser Aspose.Imaging pour des projets commerciaux ?**
-   - Oui, mais vous devrez acquérir la licence appropriée auprès de [Aspose](https://purchase.aspose.com/buy).
-3. **Comment réduire la taille d'un fichier PSD à l'aide d'Aspose.Imaging ?**
-   - Utilisez la compression RLE et les couleurs indexées pour minimiser efficacement la taille des fichiers.
-4. **Quelles sont les alternatives à Aspose.Imaging pour .NET ?**
-   - Envisagez des bibliothèques comme ImageMagick ou Magick.NET, en fonction de vos besoins spécifiques.
-5. **Comment puis-je gérer des images volumineuses avec Aspose.Imaging ?**
-   - Optimisez l'utilisation de la mémoire en supprimant correctement les objets et en utilisant des méthodes de compression efficaces.
+
+**Qu'est-ce qu'Aspose.Imaging pour .NET ?**  
+Une bibliothèque puissante permettant aux développeurs de manipuler des formats d'image, y compris les fichiers PSD.
+
+**Puis-je utiliser Aspose.Imaging pour des projets commerciaux ?**  
+Oui, mais vous devrez acquérir la licence appropriée auprès de [Aspose](https://purchase.aspose.com/buy).
+
+**Comment réduire la taille d'un fichier PSD à l'aide d'Aspose.Imaging ?**  
+Utilisez la compression RLE et les couleurs indexées pour minimiser efficacement la taille des fichiers.
+
+**Quelles sont les alternatives à Aspose.Imaging pour .NET ?**  
+Envisagez des bibliothèques comme ImageMagick ou Magick.NET, en fonction de vos besoins spécifiques.
+
+**Comment puis-je gérer des images volumineuses avec Aspose.Imaging ?**  
+Optimisez l'utilisation de la mémoire en supprimant correctement les objets et en utilisant des méthodes de compression efficaces.
 
 ## Ressources
 - **Documentation:** [Aspose.Imaging pour .NET](https://reference.aspose.com/imaging/net/)

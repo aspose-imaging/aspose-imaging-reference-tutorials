@@ -113,16 +113,22 @@ Bạn đã học cách áp dụng bộ lọc Paeth cho hình ảnh PNG bằng As
 - Hãy cân nhắc tích hợp giải pháp này vào các ứng dụng hoặc quy trình làm việc lớn hơn.
 Sẵn sàng áp dụng những kỹ năng này vào thực tế? Triển khai giải pháp ngay và trải nghiệm hình ảnh PNG được tối ưu hóa trong các dự án của bạn!
 ## Phần Câu hỏi thường gặp
-1. **Bộ lọc Paeth là gì và tại sao nên sử dụng nó với PNG?**
-   - Bộ lọc Paeth là một kỹ thuật nén giúp tối ưu hóa các tệp PNG bằng cách giảm sự trùng lặp mà không làm giảm chất lượng.
-2. **Tôi có thể áp dụng các bộ lọc khác bằng Aspose.Imaging không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều loại bộ lọc khác nhau cho các nhu cầu tối ưu hóa khác nhau.
-3. **Bản dùng thử miễn phí của Aspose.Imaging có đủ cho các dự án quy mô lớn không?**
-   - Bản dùng thử miễn phí cung cấp chức năng hạn chế; hãy cân nhắc mua giấy phép để sử dụng rộng rãi.
-4. **Tôi phải xử lý lỗi trong quá trình xử lý hình ảnh như thế nào?**
-   - Triển khai xử lý lỗi mạnh mẽ bằng cách sử dụng khối try-catch và xác thực đường dẫn tệp trước khi thực hiện thao tác.
-5. **Có giải pháp thay thế Aspose.Imaging để tối ưu hóa PNG trong .NET không?**
-   - Trong khi có nhiều thư viện khác, Aspose.Imaging cung cấp các tính năng toàn diện được thiết kế riêng cho việc chỉnh sửa hình ảnh nâng cao.
+
+**Bộ lọc Paeth là gì và tại sao nên sử dụng nó với PNG?**  
+Bộ lọc Paeth là một kỹ thuật nén giúp tối ưu hóa các tệp PNG bằng cách giảm sự trùng lặp mà không làm giảm chất lượng.
+
+**Tôi có thể áp dụng các bộ lọc khác bằng Aspose.Imaging không?**  
+Có, Aspose.Imaging hỗ trợ nhiều loại bộ lọc khác nhau cho các nhu cầu tối ưu hóa khác nhau.
+
+**Bản dùng thử miễn phí của Aspose.Imaging có đủ cho các dự án quy mô lớn không?**  
+Bản dùng thử miễn phí cung cấp chức năng hạn chế; hãy cân nhắc mua giấy phép để sử dụng rộng rãi.
+
+**Tôi phải xử lý lỗi trong quá trình xử lý hình ảnh như thế nào?**  
+Triển khai xử lý lỗi mạnh mẽ bằng cách sử dụng khối try-catch và xác thực đường dẫn tệp trước khi thực hiện thao tác.
+
+**Có giải pháp thay thế Aspose.Imaging để tối ưu hóa PNG trong .NET không?**  
+Trong khi có nhiều thư viện khác, Aspose.Imaging cung cấp các tính năng toàn diện được thiết kế riêng cho việc chỉnh sửa hình ảnh nâng cao.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - **Tải về**: [Phiên bản mới nhất của Aspose.Imaging](https://releases.aspose.com/imaging/net/)

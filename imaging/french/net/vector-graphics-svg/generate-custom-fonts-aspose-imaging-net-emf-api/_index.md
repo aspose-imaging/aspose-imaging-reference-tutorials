@@ -155,20 +155,20 @@ Prêt à développer vos compétences ? Mettez en œuvre ces techniques et déc
 
 ## Section FAQ
 
-1. **Quelle est l’utilité principale de la spécification de polices personnalisées dans les images EMF ?**
-   - Le rendu de police personnalisé permet un contrôle précis de l'apparence du texte, essentiel pour la cohérence de l'image de marque et de la conception sur différents supports.
+**Quelle est l’utilité principale de la spécification de polices personnalisées dans les images EMF ?**  
+Le rendu de police personnalisé permet un contrôle précis de l'apparence du texte, essentiel pour la cohérence de l'image de marque et de la conception sur différents supports.
 
-2. **Puis-je utiliser n'importe quelle police avec Aspose.Imaging ?**
-   - Oui, à condition que le fichier de police soit accessible dans votre dossier de polices défini et compatible avec les capacités de gestion des polices de .NET.
+**Puis-je utiliser n'importe quelle police avec Aspose.Imaging ?**  
+Oui, à condition que le fichier de police soit accessible dans votre dossier de polices défini et compatible avec les capacités de gestion des polices de .NET.
 
-3. **Que dois-je faire si mon image rendue semble déformée ?**
-   - Vérifiez les propriétés de police telles que la taille et les index de glyphes pour détecter d'éventuelles incohérences ou erreurs de configuration.
+**Que dois-je faire si mon image rendue semble déformée ?**  
+Vérifiez les propriétés de police telles que la taille et les index de glyphes pour détecter d'éventuelles incohérences ou erreurs de configuration.
 
-4. **Comment puis-je optimiser les performances lors du traitement d’un grand nombre d’images ?**
-   - Implémentez la mise en cache, utilisez des techniques de streaming et assurez une élimination appropriée des ressources pour gérer efficacement la mémoire.
+**Comment puis-je optimiser les performances lors du traitement d’un grand nombre d’images ?**  
+Implémentez la mise en cache, utilisez des techniques de streaming et assurez une élimination appropriée des ressources pour gérer efficacement la mémoire.
 
-5. **Existe-t-il des limites quant au nombre de polices que je peux utiliser ?**
-   - Il n’existe aucune limite inhérente, mais la gestion des ressources devient cruciale à mesure que vous augmentez votre utilisation des polices.
+**Existe-t-il des limites quant au nombre de polices que je peux utiliser ?**  
+Il n’existe aucune limite inhérente, mais la gestion des ressources devient cruciale à mesure que vous augmentez votre utilisation des polices.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/imaging/net/)

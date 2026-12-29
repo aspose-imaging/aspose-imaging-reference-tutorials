@@ -175,20 +175,20 @@ try (Image image = Image.load(imageFilePath)) {
 
 ## 常见问题解答部分
 
-1. **Aspose.Imaging for Java 用于什么？**
-   - 它提供了一套全面的图像处理工具，包括格式转换、编辑和水印。
+**Aspose.Imaging for Java 用于什么？**  
+它提供了一套全面的图像处理工具，包括格式转换、编辑和水印。
 
-2. **如何获得 Aspose.Imaging 的免费试用许可证？**
-   - 访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 申请临时许可证以用于评估目的。
+**如何获得 Aspose.Imaging 的免费试用许可证？**  
+访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 申请临时许可证以用于评估目的。
 
-3. **Aspose.Imaging 可以处理 PNG 以外的格式吗？**
-   - 是的，它支持多种图像格式，包括 JPEG、TIFF、GIF 和 BMP。
+**Aspose.Imaging 可以处理 PNG 以外的格式吗？**  
+是的，它支持多种图像格式，包括 JPEG、TIFF、GIF 和 BMP。
 
-4. **使用 Aspose.Imaging 加载图像时有哪些常见问题？**
-   - 确保文件路径正确并且您对该目录具有必要的读取权限。
+**使用 Aspose.Imaging 加载图像时有哪些常见问题？**  
+确保文件路径正确并且您对该目录具有必要的读取权限。
 
-5. **处理大图像时如何优化性能？**
-   - 考虑使用高效的内存管理实践并尽可能利用多线程。
+**处理大图像时如何优化性能？**  
+考虑使用高效的内存管理实践并尽可能利用多线程。
 
 ## 资源
 

@@ -137,16 +137,21 @@ Hai imparato con successo come applicare una filigrana con testo ruotato a un'im
 **Prossimi passi**Prova a sperimentare diversi font, colori o angoli di rotazione per vedere come influenzano il risultato finale. Esplora altre funzionalità offerte da Aspose.Imaging per arricchire ulteriormente le tue applicazioni.
 
 ## Sezione FAQ
-1. **Cos'è una filigrana con testo ruotato?**
-   - Filigrana che appare inclinata su un'immagine, spesso utilizzata per scopi di branding o protezione.
-2. **Posso applicare questo metodo ad altri tipi di immagini?**
-   - Sì, funziona con vari formati supportati da Aspose.Imaging.
-3. **Come faccio a cambiare il colore del carattere nella mia filigrana?**
-   - Modificare il `Color` proprietà tua `SolidBrush`.
-4. **Cosa succede se il percorso della mia immagine non è corretto?**
-   - Assicurati che i percorsi dei file siano corretti e accessibili dalla tua applicazione.
-5. **Posso usare questo metodo per elaborare le immagini in batch?**
-   - Sì, puoi scorrere più file e applicare la filigrana a ciascuno di essi.
+
+**Cos'è una filigrana con testo ruotato?**  
+Filigrana che appare inclinata su un'immagine, spesso utilizzata per scopi di branding o protezione.
+
+**Posso applicare questo metodo ad altri tipi di immagini?**  
+Sì, funziona con vari formati supportati da Aspose.Imaging.
+
+**Come faccio a cambiare il colore del carattere nella mia filigrana?**  
+Modificare il `Color` proprietà tua `SolidBrush`.
+
+**Cosa succede se il percorso della mia immagine non è corretto?**  
+Assicurati che i percorsi dei file siano corretti e accessibili dalla tua applicazione.
+
+**Posso usare questo metodo per elaborare le immagini in batch?**  
+Sì, puoi scorrere più file e applicare la filigrana a ciascuno di essi.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/imaging/net/)

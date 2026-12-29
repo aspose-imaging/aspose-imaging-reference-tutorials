@@ -117,20 +117,20 @@ EXIF 資料擷取有許多實際應用：
 
 ## 常見問題部分（H2）
 
-1. **什麼是 EXIF 資料？**
-   - EXIF 數據包含有關照片的元數據，包括相機設定和時間戳記。
+**什麼是 EXIF 資料？**  
+EXIF 數據包含有關照片的元數據，包括相機設定和時間戳記。
 
-2. **如何開始使用 Aspose.Imaging for Java？**
-   - 透過 Maven 或 Gradle 安裝本庫，或直接從 Aspose 的網站下載。
+**如何開始使用 Aspose.Imaging for Java？**  
+透過 Maven 或 Gradle 安裝本庫，或直接從 Aspose 的網站下載。
 
-3. **我可以從 JPEG 以外的格式中提取 EXIF 資料嗎？**
-   - 是的，但具體功能可能因檔案格式功能而異。
+**我可以從 JPEG 以外的格式中提取 EXIF 資料嗎？**  
+是的，但具體功能可能因檔案格式功能而異。
 
-4. **使用 Aspose.Imaging for Java 需要付費嗎？**
-   - 可以免費試用，您可以根據需要購買許可證。
+**使用 Aspose.Imaging for Java 需要付費嗎？**  
+可以免費試用，您可以根據需要購買許可證。
 
-5. **我可以在哪裡找到更多資訊或支援？**
-   - 訪問 [Aspose.Imaging 文檔](https://reference.aspose.com/imaging/java/) 或加入他們的社區論壇以獲得支持。
+**我可以在哪裡找到更多資訊或支援？**  
+訪問 [Aspose.Imaging 文檔](https://reference.aspose.com/imaging/java/) 或加入他們的社區論壇以獲得支持。
 
 ## 資源
 

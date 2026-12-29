@@ -218,7 +218,8 @@ Aspose.Imaging for .NET を使用して、TIFF フレームを JPEG に効率的
 
 ## FAQセクション
 
-1. **Aspose.Imaging for .NET とは何ですか?**
-   - これは、変換や編集タスクを含む画像操作を簡素化する強力なライブラリです。
-2. **Aspose.Imaging を使用して TIFF 画像を JPEG 以外の形式に変換できますか?**
-   - はい、Aspose.Imaging は幅広い画像形式の変換をサポートしています。
+**Aspose.Imaging for .NET とは何ですか?**  
+これは、変換や編集タスクを含む画像操作を簡素化する強力なライブラリです。
+
+**Aspose.Imaging を使用して TIFF 画像を JPEG 以外の形式に変換できますか?**  
+はい、Aspose.Imaging は幅広い画像形式の変換をサポートしています。

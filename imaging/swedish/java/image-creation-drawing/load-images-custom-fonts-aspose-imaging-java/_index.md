@@ -168,20 +168,20 @@ Nästa steg kan inkludera att utforska mer avancerade funktioner i Aspose.Imagin
 
 ## Vanliga frågor (H2)
 
-1. **Hur säkerställer jag att mina teckensnitt laddas korrekt?**
-   - Se till att teckensnittskatalogen är tillgänglig och att sökvägarna är korrekta.
-   
-2. **Vad händer om ett anpassat teckensnitt inte hittas?**
-   - Biblioteket kan återgå till standardsystemteckensnitt, vilket kan leda till potentiella inkonsekvenser.
+**Hur säkerställer jag att mina teckensnitt laddas korrekt?**  
+Se till att teckensnittskatalogen är tillgänglig och att sökvägarna är korrekta.
 
-3. **Kan den här funktionen hantera stora bildfiler effektivt?**
-   - Ja, med korrekt resurshantering hanterar Aspose.Imaging stora filer bra.
+**Vad händer om ett anpassat teckensnitt inte hittas?**  
+Biblioteket kan återgå till standardsystemteckensnitt, vilket kan leda till potentiella inkonsekvenser.
 
-4. **Är det möjligt att använda andra filformat förutom EMF?**
-   - Absolut! Aspose.Imaging stöder en mängd olika vektor- och rasterformat.
+**Kan den här funktionen hantera stora bildfiler effektivt?**  
+Ja, med korrekt resurshantering hanterar Aspose.Imaging stora filer bra.
 
-5. **Hur felsöker jag laddningsproblem?**
-   - Kontrollera dina sökvägar för teckensnitt och se till att teckensnitten är i läsbart format (t.ex. TTF, OTF).
+**Är det möjligt att använda andra filformat förutom EMF?**  
+Absolut! Aspose.Imaging stöder en mängd olika vektor- och rasterformat.
+
+**Hur felsöker jag laddningsproblem?**  
+Kontrollera dina sökvägar för teckensnitt och se till att teckensnitten är i läsbart format (t.ex. TTF, OTF).
 
 ## Resurser
 

@@ -130,16 +130,21 @@ Most már elsajátítottad az alfa-keverés elsajátítását az Aspose.Imaging 
 - Fedezzen fel további Aspose.Imaging funkciókat, például a képek vágását vagy átméretezését.
 
 ## GYIK szekció
-1. **Mi az Aspose.Imaging?** 
-   Átfogó .NET könyvtár képfeldolgozáshoz, beleértve a formátumkonverziót és -manipulációt.
-2. **Használhatom ezt a kódot egy kereskedelmi projektben?**
-   Igen, de győződjön meg róla, hogy rendelkezik a megfelelő Aspose engedéllyel.
-3. **Hogyan kezeljem a különböző méretű képeket keverés közben?**
-   Méretezze át az átfedést vagy a hátteret a keverés előtt, hogy illeszkedjenek a méretekhez.
-4. **Milyen fájlformátumokat támogat az Aspose.Imaging?**
-   Széles skáláját támogatja, beleértve a JPEG, PNG, BMP és még sok más formátumot.
-5. **Erőforrás-igényes az alfa-keverés?**
-   A képmérettől függ; optimalizálás céljából méretezze át a képeket, amikor csak lehetséges.
+
+**Mi az Aspose.Imaging?**  
+Átfogó .NET könyvtár képfeldolgozáshoz, beleértve a formátumkonverziót és -manipulációt.
+
+**Használhatom ezt a kódot egy kereskedelmi projektben?**  
+Igen, de győződjön meg róla, hogy rendelkezik a megfelelő Aspose engedéllyel.
+
+**Hogyan kezeljem a különböző méretű képeket keverés közben?**  
+Méretezze át az átfedést vagy a hátteret a keverés előtt, hogy illeszkedjenek a méretekhez.
+
+**Milyen fájlformátumokat támogat az Aspose.Imaging?**  
+Széles skáláját támogatja, beleértve a JPEG, PNG, BMP és még sok más formátumot.
+
+**Erőforrás-igényes az alfa-keverés?**  
+A képmérettől függ; optimalizálás céljából méretezze át a képeket, amikor csak lehetséges.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/imaging/net/)

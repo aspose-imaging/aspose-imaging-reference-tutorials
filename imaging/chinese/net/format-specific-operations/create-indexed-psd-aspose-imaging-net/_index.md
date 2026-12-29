@@ -128,16 +128,21 @@ using (var psd = Image.Create(createOptions, 500, 500))
 准备好探索更多了吗？尝试在实际场景中实施该解决方案！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Imaging for .NET？**
-   - 一个强大的库，使开发人员能够操作图像格式，包括 PSD 文件。
-2. **我可以将 Aspose.Imaging 用于商业项目吗？**
-   - 是的，但你需要从 [Aspose](https://purchase。aspose.com/buy).
-3. **如何使用 Aspose.Imaging 减小 PSD 文件大小？**
-   - 使用 RLE 压缩和索引颜色有效地最小化文件大小。
-4. **有哪些 Aspose.Imaging for .NET 的替代品？**
-   - 根据您的特定需求，考虑 ImageMagick 或 Magick.NET 等库。
-5. **如何使用 Aspose.Imaging 处理大图像？**
-   - 通过正确处理对象和使用有效的压缩方法来优化内存使用。
+
+**什么是 Aspose.Imaging for .NET？**  
+一个强大的库，使开发人员能够操作图像格式，包括 PSD 文件。
+
+**我可以将 Aspose.Imaging 用于商业项目吗？**  
+是的，但你需要从 [Aspose](https://purchase。aspose.com/buy).
+
+**如何使用 Aspose.Imaging 减小 PSD 文件大小？**  
+使用 RLE 压缩和索引颜色有效地最小化文件大小。
+
+**有哪些 Aspose.Imaging for .NET 的替代品？**  
+根据您的特定需求，考虑 ImageMagick 或 Magick.NET 等库。
+
+**如何使用 Aspose.Imaging 处理大图像？**  
+通过正确处理对象和使用有效的压缩方法来优化内存使用。
 
 ## 资源
 - **文档：** [Aspose.Imaging for .NET](https://reference.aspose.com/imaging/net/)

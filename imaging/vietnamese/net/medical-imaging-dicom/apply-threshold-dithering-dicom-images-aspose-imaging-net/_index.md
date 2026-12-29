@@ -127,20 +127,20 @@ Bạn đã sẵn sàng nâng cao kỹ năng xử lý hình ảnh DICOM chưa? H�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Ngưỡng dithering trong xử lý hình ảnh là gì?**
-   - Đây là một kỹ thuật được sử dụng để mô phỏng nhiều sắc thái xám bằng cách thay đổi phân bố pixel.
+**Ngưỡng dithering trong xử lý hình ảnh là gì?**  
+Đây là một kỹ thuật được sử dụng để mô phỏng nhiều sắc thái xám bằng cách thay đổi phân bố pixel.
 
-2. **Làm thế nào để cài đặt Aspose.Imaging cho .NET?**
-   - Sử dụng NuGet Package Manager hoặc .NET CLI như đã nêu ở trên.
+**Làm thế nào để cài đặt Aspose.Imaging cho .NET?**  
+Sử dụng NuGet Package Manager hoặc .NET CLI như đã nêu ở trên.
 
-3. **Tôi có thể áp dụng điều này cho các định dạng hình ảnh khác không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh khác nhau ngoài DICOM.
+**Tôi có thể áp dụng điều này cho các định dạng hình ảnh khác không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh khác nhau ngoài DICOM.
 
-4. **Một số vấn đề thường gặp khi xử lý hình ảnh lớn là gì?**
-   - Quản lý bộ nhớ rất quan trọng; hãy đảm bảo bạn đang xử lý các luồng đúng cách.
+**Một số vấn đề thường gặp khi xử lý hình ảnh lớn là gì?**  
+Quản lý bộ nhớ rất quan trọng; hãy đảm bảo bạn đang xử lý các luồng đúng cách.
 
-5. **Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Truy cập diễn đàn Aspose hoặc xem tài liệu của họ để biết mẹo khắc phục sự cố.
+**Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**  
+Truy cập diễn đàn Aspose hoặc xem tài liệu của họ để biết mẹo khắc phục sự cố.
 
 ## Tài nguyên
 

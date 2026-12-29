@@ -115,16 +115,22 @@ Wanneer u Aspose.Imaging in .NET gebruikt, kunt u het beste rekening houden met 
 ## Conclusie
 In deze tutorial heb je geleerd hoe je JPEG-afbeeldingen in lossless CMYK-formaat opslaat en converteert naar PNG met Aspose.Imaging voor .NET. Deze vaardigheden zijn van onschatbare waarde voor het behouden van de beeldkwaliteit op verschillende platforms en in verschillende applicaties. Overweeg om andere geavanceerde functies van Aspose.Imaging te verkennen of het te integreren met andere systemen om je projecten te verbeteren.
 ## FAQ-sectie
-**1. Wat is het voordeel van het converteren van JPEG naar CMYK?**
+
+**1. Wat is het voordeel van het converteren van JPEG naar CMYK?**  
 Het converteren van JPEG-afbeeldingen naar CMYK-formaat is essentieel voor printmedia en garandeert kleurnauwkeurigheid en een uitvoer van hoge kwaliteit.
-**2. Welke invloed heeft verliesloze compressie op de beeldkwaliteit?**
+
+**2. Welke invloed heeft verliesloze compressie op de beeldkwaliteit?**  
 Bij verliesloze compressie blijven alle originele gegevens behouden. Hierdoor verslechtert de beeldkwaliteit niet als het bestand kleiner wordt.
-**3. Kan Aspose.Imaging andere afbeeldingformaten verwerken dan JPEG en PNG?**
+
+**3. Kan Aspose.Imaging andere afbeeldingformaten verwerken dan JPEG en PNG?**  
 Ja, Aspose.Imaging ondersteunt een breed scala aan formaten, waaronder TIFF, BMP, GIF en meer.
-**4. Zijn er kosten verbonden aan het gebruik van Aspose.Imaging voor .NET?**
+
+**4. Zijn er kosten verbonden aan het gebruik van Aspose.Imaging voor .NET?**  
 Er is een gratis proefversie beschikbaar, maar voor langdurig gebruik is mogelijk de aanschaf van een licentie of een tijdelijke licentie vereist.
-**5. Waar kan ik meer informatie over Aspose.Imaging vinden?**
+
+**5. Waar kan ik meer informatie over Aspose.Imaging vinden?**  
 Raadpleeg de officiële documentatie en downloadlinks in het gedeelte Bronnen voor uitgebreide begeleiding.
+
 ## Bronnen
 - **Documentatie**: [Aspose.Imaging .NET-documentatie](https://reference.aspose.com/imaging/net/)
 - **Download**: [Aspose.Imaging-downloads](https://releases.aspose.com/imaging/net/)

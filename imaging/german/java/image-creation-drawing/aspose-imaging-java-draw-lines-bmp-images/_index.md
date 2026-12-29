@@ -184,20 +184,20 @@ Zu den nächsten Schritten gehört die Erkundung erweiterter Funktionen wie die 
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Imaging für Java?**
-   - Eine leistungsstarke Bibliothek zur programmgesteuerten Bildbearbeitung, die verschiedene Formate unterstützt.
-   
-2. **Wie richte ich Aspose.Imaging in meinem Projekt ein?**
-   - Verwenden Sie Maven, Gradle oder den direkten Download wie oben beschrieben.
+**Was ist Aspose.Imaging für Java?**  
+Eine leistungsstarke Bibliothek zur programmgesteuerten Bildbearbeitung, die verschiedene Formate unterstützt.
 
-3. **Kann ich mit dieser Bibliothek andere Formen als Linien zeichnen?**
-   - Ja, Aspose.Imaging unterstützt das Zeichnen von Rechtecken, Kreisen und komplexeren Pfaden.
+**Wie richte ich Aspose.Imaging in meinem Projekt ein?**  
+Verwenden Sie Maven, Gradle oder den direkten Download wie oben beschrieben.
 
-4. **Gibt es bei der Verwendung von Aspose.Imaging eine Begrenzung der Bildgröße?**
-   - Das Limit wird hauptsächlich durch die Speicherkapazität Ihres Systems begrenzt.
+**Kann ich mit dieser Bibliothek andere Formen als Linien zeichnen?**  
+Ja, Aspose.Imaging unterstützt das Zeichnen von Rechtecken, Kreisen und komplexeren Pfaden.
 
-5. **Was sind einige Best Practices zur Leistungsoptimierung mit Aspose.Imaging?**
-   - Minimieren Sie Bildoperationen, verwenden Sie effiziente Datenstrukturen und verwalten Sie Ressourcen ordnungsgemäß mit Try-with-Resources.
+**Gibt es bei der Verwendung von Aspose.Imaging eine Begrenzung der Bildgröße?**  
+Das Limit wird hauptsächlich durch die Speicherkapazität Ihres Systems begrenzt.
+
+**Was sind einige Best Practices zur Leistungsoptimierung mit Aspose.Imaging?**  
+Minimieren Sie Bildoperationen, verwenden Sie effiziente Datenstrukturen und verwalten Sie Ressourcen ordnungsgemäß mit Try-with-Resources.
 
 ## Ressourcen
 

@@ -164,16 +164,21 @@ Ezzel az oktatóanyaggal megtanultad, hogyan tölthetsz be, vághatsz és konver
 A következő lépések magukban foglalhatják az Aspose.Imaging által támogatott különböző képformátumokkal való kísérletezést, vagy a munkafolyamatok optimalizálását bizonyos felhasználási esetekhez, például az automatizált jelentéskészítéshez.
 
 ## GYIK szekció
-1. **Mi az a WMF fájl?**
-   - A Windows Metafile (WMF) egy vektorgrafikus formátum, amelyet elsősorban a Microsoft Windows alkalmazásokban használnak.
-2. **Körbevághatok nem téglalap alakú alakzatokat az Aspose.Imaging segítségével?**
-   - Az Aspose.Imaging támogatja a téglalap alakú vágást az egyszerűség kedvéért, de a képeket a vágás után maszkolhatja vagy átalakíthatja.
-3. **Hogyan kezelhetek nagy képeket anélkül, hogy elfogyna a memória?**
-   - Bontsa le a műveleteket kisebb feladatokra, és selejtezze az objektumokat azonnal az erőforrások hatékony kezelése érdekében.
-4. **Az Aspose.Imaging kompatibilis az összes .NET verzióval?**
-   - Igen, a legtöbb modern .NET platformon támogatott, beleértve a .NET Core-t és a .NET 5/6-ot is.
-5. **Milyen raszterizálási lehetőségek vannak a képkonverzióban?**
-   - Ezek a beállítások szabályozzák, hogy a vektoros képek hogyan jelennek meg raszteres formátumokban, például PNG-ben vagy JPEG-ben.
+
+**Mi az a WMF fájl?**  
+A Windows Metafile (WMF) egy vektorgrafikus formátum, amelyet elsősorban a Microsoft Windows alkalmazásokban használnak.
+
+**Körbevághatok nem téglalap alakú alakzatokat az Aspose.Imaging segítségével?**  
+Az Aspose.Imaging támogatja a téglalap alakú vágást az egyszerűség kedvéért, de a képeket a vágás után maszkolhatja vagy átalakíthatja.
+
+**Hogyan kezelhetek nagy képeket anélkül, hogy elfogyna a memória?**  
+Bontsa le a műveleteket kisebb feladatokra, és selejtezze az objektumokat azonnal az erőforrások hatékony kezelése érdekében.
+
+**Az Aspose.Imaging kompatibilis az összes .NET verzióval?**  
+Igen, a legtöbb modern .NET platformon támogatott, beleértve a .NET Core-t és a .NET 5/6-ot is.
+
+**Milyen raszterizálási lehetőségek vannak a képkonverzióban?**  
+Ezek a beállítások szabályozzák, hogy a vektoros képek hogyan jelennek meg raszteres formátumokban, például PNG-ben vagy JPEG-ben.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Imaging .NET dokumentációhoz](https://reference.aspose.com/imaging/net/)

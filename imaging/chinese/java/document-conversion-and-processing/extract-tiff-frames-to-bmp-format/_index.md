@@ -116,42 +116,45 @@ try (TiffImage multiImage = (TiffImage) Image.load(dataDir + "sample.tiff"))
 
 ## 常见问题
 
-### 问题 1：什么是 Aspose.Imaging for Java？
+### 问题 1: 什么是 Aspose.Imaging for Java？
 
 A1: Aspose.Imaging for Java 是一个 Java 库，提供广泛的图像处理功能，使您能够处理各种图像格式并执行转换、编辑和操作等任务。
 
-### 问题 2：我可以使用 Aspose.Imaging for Java 处理不同的图像格式吗？
+### 问题 2: 我可以使用 Aspose.Imaging for Java 处理不同的图像格式吗？
 
 A2: 是的，Aspose.Imaging for Java 支持广泛的图像格式，包括 TIFF、BMP、JPEG、PNG 等等，使其成为图像相关任务的多功能工具。
 
-### 问题 3：在哪里可以找到 Aspose.Imaging for Java 的文档？
+### 问题 3: 在哪里可以找到 Aspose.Imaging for Java 的文档？
 
 A3: 您可以在 **[此处](https://reference.aspose.com/imaging/java/)** 找到 Aspose.Imaging for Java 的详细文档。
 
-### 问题 4：Aspose.Imaging for Java 是否提供免费试用？
+### 问题 4: Aspose.Imaging for Java 是否提供免费试用？
 
 A4: 是的，您可以在 **[此处](https://releases.aspose.com/)** 获取 Aspose.Imaging for Java 的免费试用。
 
-### 问题 5：如何获取 Aspose.Imaging for Java 的支持？
+### 问题 5: 如何获取 Aspose.Imaging for Java 的支持？
 
 A5: 如需任何关于 Aspose.Imaging for Java 的问题、故障或支持，您可以访问支持论坛 **[此处](https://forum.aspose.com/)**。
 
-## 常见问答
+### 问题 6: 我可以使用相同的方法将多页 TIFF 转换为其他格式（例如 PNG）吗？
 
-**问：我可以使用相同的方法将多页 TIFF 转换为其他格式（例如 PNG）吗？**  
-答：当然可以。将 `BmpOptions` 替换为相应的选项类（例如 `PngOptions`），并在 `FileCreateSource` 路径中调整文件扩展名。
+A6: 当然可以。将 `BmpOptions` 替换为相应的选项类（例如 `PngOptions`），并在 `FileCreateSource` 路径中调整文件扩展名。
 
-**问：Aspose.Imaging 能处理压缩的 TIFF（LZW、CCITT）吗？**  
-答：可以，库在提取帧时会透明地解压受支持的 TIFF 压缩方案。
+### 问题 7: Aspose.Imaging 能处理压缩的 TIFF（LZW、CCITT）吗？
 
-**问：转换为 BMP 时能保留 EXIF 元数据吗？**  
-答：BMP 不支持 EXIF 元数据。如果需要保留元数据，请考虑转换为支持的格式（例如 PNG），或在转换后手动复制元数据。
+A7: 可以，库在提取帧时会透明地解压受支持的 TIFF 压缩方案。
 
-**问：如何批量处理文件夹中的多个 TIFF 文件？**  
-答：将上述代码包装在遍历目录中 `File` 对象的循环中，为每个文件更新 `dataDir` 和源文件名。
+### 问题 8: 转换为 BMP 时能保留 EXIF 元数据吗？
 
-**问：商业部署需要什么许可证？**  
-答：生产使用需要付费的 Aspose.Imaging for Java 许可证。开发期间可使用临时试用许可证。
+A8: BMP 不支持 EXIF 元数据。如果需要保留元数据，请考虑转换为支持的格式（例如 PNG），或在转换后手动复制元数据。
+
+### 问题 9: 如何批量处理文件夹中的多个 TIFF 文件？
+
+A9: 将上述代码包装在遍历目录中 `File` 对象的循环中，为每个文件更新 `dataDir` 和源文件名。
+
+### 问题 10: 商业部署需要什么许可证？
+
+A10: 生产使用需要付费的 Aspose.Imaging for Java 许可证。开发期间可使用临时试用许可证。
 
 ---
 

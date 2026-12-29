@@ -213,20 +213,20 @@ Bu öğreticiyi takip ederek, kesinti işlemeyle görüntüleri kaydetmek için 
 
 ## SSS Bölümü
 
-1. **OperationInterruptedException nedir?**
-   - Bu istisna, uzun süren bir işlem sırasında bir kesinti meydana geldiğinde fırlatılır ve bu tür olayları zarif bir şekilde ele almanıza olanak tanır.
+**OperationInterruptedException nedir?**  
+Bu istisna, uzun süren bir işlem sırasında bir kesinti meydana geldiğinde fırlatılır ve bu tür olayları zarif bir şekilde ele almanıza olanak tanır.
 
-2. **Görüntü işleme görevlerimin iş parçacığı açısından güvenli olduğundan nasıl emin olabilirim?**
-   - Kullanmak `InterruptMonitor` ve işlemlerinizde iş parçacığı güvenliğini sağlamak için iş parçacığı yerel örneklerini düzgün bir şekilde yönetin.
+**Görüntü işleme görevlerimin iş parçacığı açısından güvenli olduğundan nasıl emin olabilirim?**  
+Kullanmak `InterruptMonitor` ve işlemlerinizde iş parçacığı güvenliğini sağlamak için iş parçacığı yerel örneklerini düzgün bir şekilde yönetin.
 
-3. **Aspose.Imaging PNG'nin yanı sıra diğer resim formatlarını da işleyebilir mi?**
-   - Evet, JPEG, BMP, GIF, TIFF ve daha fazlası gibi çeşitli formatları destekler ve her birinin kendine özgü seçenek sınıfları vardır.
+**Aspose.Imaging PNG'nin yanı sıra diğer resim formatlarını da işleyebilir mi?**  
+Evet, JPEG, BMP, GIF, TIFF ve daha fazlası gibi çeşitli formatları destekler ve her birinin kendine özgü seçenek sınıfları vardır.
 
-4. **Uygulamamın aynı anda çok sayıda görüntüyü işlemesi gerekiyorsa ne yapmalıyım?**
-   - Yüksek eşzamanlılığı yönetmek için iş parçacığı havuzları ve verimli kaynak yönetimi uygulamalarını uygulamayı düşünün.
+**Uygulamamın aynı anda çok sayıda görüntüyü işlemesi gerekiyorsa ne yapmalıyım?**  
+Yüksek eşzamanlılığı yönetmek için iş parçacığı havuzları ve verimli kaynak yönetimi uygulamalarını uygulamayı düşünün.
 
-5. **Aspose.Imaging kullanırken karşılaşılan yaygın sorunları nasıl giderebilirim?**
-   - Resmi kontrol edin [belgeleme](https://reference.aspose.com/imaging/java/) Ayrıntılı kılavuzlar için veya şu adresi ziyaret edin: [Aspose forumları](https://forum.aspose.com/c/imaging/14) Toplum desteği için.
+**Aspose.Imaging kullanırken karşılaşılan yaygın sorunları nasıl giderebilirim?**  
+Resmi kontrol edin [belgeleme](https://reference.aspose.com/imaging/java/) Ayrıntılı kılavuzlar için veya şu adresi ziyaret edin: [Aspose forumları](https://forum.aspose.com/c/imaging/14) Toplum desteği için.
 
 ## Kaynaklar
 

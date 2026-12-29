@@ -141,16 +141,20 @@ Aspose.Imaging for .NET を使用して、JPEG および TIFF ファイルを DI
 
 ## FAQセクション
 
-1. **DICOM とは何ですか? また、画像変換にとってなぜ重要なのですか?**
-   - DICOMはDigital Imaging and Communications in Medicine（医療におけるデジタル画像と通信）の略称です。医療画像分野で世界的に使用されている標準フォーマットです。
-2. **Aspose.Imaging は JPEG と TIFF 以外の形式も処理できますか?**
-   - はい、Aspose.Imaging は PNG、BMP、GIF など、さまざまな形式をサポートしています。
-3. **Aspose.Imaging を使用した画像変換に関する問題をトラブルシューティングするにはどうすればよいですか?**
-   - 不正なファイルパスやサポートされていない形式などの一般的なエラーがないか確認してください。ガイダンスについては、Aspose のドキュメントを参照してください。
-4. **変換できる画像のサイズに制限はありますか?**
-   - Aspose.Imaging は大きなファイルを適切に処理しますが、処理に十分なリソースがシステムにあることを確認してください。
-5. **Aspose.Imaging for .NET の代替品は何ですか?**
-   - 他のライブラリには ImageMagick や Magick.NET などがありますが、Aspose.Imaging は DICOM などの医療用画像形式に特化した包括的なサポートを提供します。
+**DICOM とは何ですか? また、画像変換にとってなぜ重要なのですか?**  
+DICOMはDigital Imaging and Communications in Medicine（医療におけるデジタル画像と通信）の略称です。医療画像分野で世界的に使用されている標準フォーマットです。
+
+**Aspose.Imaging は JPEG と TIFF 以外の形式も処理できますか?**  
+はい、Aspose.Imaging は PNG、BMP、GIF など、さまざまな形式をサポートしています。
+
+**Aspose.Imaging を使用した画像変換に関する問題をトラブルシューティングするにはどうすればよいですか?**  
+不正なファイルパスやサポートされていない形式などの一般的なエラーがないか確認してください。ガイダンスについては、Aspose のドキュメントを参照してください。
+
+**変換できる画像のサイズに制限はありますか?**  
+Aspose.Imaging は大きなファイルを適切に処理しますが、処理に十分なリソースがシステムにあることを確認してください。
+
+**Aspose.Imaging for .NET の代替品は何ですか?**  
+他のライブラリには ImageMagick や Magick.NET などがありますが、Aspose.Imaging は DICOM などの医療用画像形式に特化した包括的なサポートを提供します。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/imaging/net/)

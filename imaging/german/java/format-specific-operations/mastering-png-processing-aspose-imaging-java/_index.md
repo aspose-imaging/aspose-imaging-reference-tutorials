@@ -175,20 +175,20 @@ Bereit, Ihre Fähigkeiten zu erweitern? Versuchen Sie noch heute, diese Lösunge
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Imaging für Java verwendet?**
-   - Es bietet eine umfassende Suite von Bildverarbeitungstools, einschließlich Formatkonvertierung, Bearbeitung und Wasserzeichen.
+**Wofür wird Aspose.Imaging für Java verwendet?**  
+Es bietet eine umfassende Suite von Bildverarbeitungstools, einschließlich Formatkonvertierung, Bearbeitung und Wasserzeichen.
 
-2. **Wie erhalte ich eine kostenlose Testlizenz für Aspose.Imaging?**
-   - Besuchen Sie die [Aspose-Site](https://purchase.aspose.com/temporary-license/) um eine temporäre Lizenz zu Evaluierungszwecken anzufordern.
+**Wie erhalte ich eine kostenlose Testlizenz für Aspose.Imaging?**  
+Besuchen Sie die [Aspose-Site](https://purchase.aspose.com/temporary-license/) um eine temporäre Lizenz zu Evaluierungszwecken anzufordern.
 
-3. **Kann Aspose.Imaging andere Formate als PNG verarbeiten?**
-   - Ja, es unterstützt eine Vielzahl von Bildformaten, darunter JPEG, TIFF, GIF und BMP.
+**Kann Aspose.Imaging andere Formate als PNG verarbeiten?**  
+Ja, es unterstützt eine Vielzahl von Bildformaten, darunter JPEG, TIFF, GIF und BMP.
 
-4. **Welche häufigen Probleme treten beim Laden von Bildern mit Aspose.Imaging auf?**
-   - Stellen Sie sicher, dass der Dateipfad korrekt ist und dass Sie über die erforderlichen Leseberechtigungen für das Verzeichnis verfügen.
+**Welche häufigen Probleme treten beim Laden von Bildern mit Aspose.Imaging auf?**  
+Stellen Sie sicher, dass der Dateipfad korrekt ist und dass Sie über die erforderlichen Leseberechtigungen für das Verzeichnis verfügen.
 
-5. **Wie kann ich die Leistung bei der Verarbeitung großer Bilder optimieren?**
-   - Erwägen Sie den Einsatz effizienter Speicherverwaltungsverfahren und die Nutzung von Multithreading, wo immer möglich.
+**Wie kann ich die Leistung bei der Verarbeitung großer Bilder optimieren?**  
+Erwägen Sie den Einsatz effizienter Speicherverwaltungsverfahren und die Nutzung von Multithreading, wo immer möglich.
 
 ## Ressourcen
 

@@ -156,20 +156,20 @@ Genom att följa den här guiden har du lärt dig hur du effektivt använder Asp
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora bilder effektivt?**
-   - Använd buffrade strömmar och hantera minnet noggrant för att undvika prestandaflaskhalsar.
+**Hur hanterar jag stora bilder effektivt?**  
+Använd buffrade strömmar och hantera minnet noggrant för att undvika prestandaflaskhalsar.
 
-2. **Kan jag rita andra former förutom rektanglar?**
-   - Ja, utforska metoder som `drawEllipse()` eller `drawLine()` för ytterligare funktioner.
+**Kan jag rita andra former förutom rektanglar?**  
+Ja, utforska metoder som `drawEllipse()` eller `drawLine()` för ytterligare funktioner.
 
-3. **Vad händer om bilden inte sparas korrekt?**
-   - Se till att din utdatakatalog är giltig och tillgänglig, och kontrollera filbehörigheterna.
+**Vad händer om bilden inte sparas korrekt?**  
+Se till att din utdatakatalog är giltig och tillgänglig, och kontrollera filbehörigheterna.
 
-4. **Hur ändrar jag rektangelfärger dynamiskt?**
-   - Modifiera penn- eller penselobjekt med olika färgvärden innan du ritar.
+**Hur ändrar jag rektangelfärger dynamiskt?**  
+Modifiera penn- eller penselobjekt med olika färgvärden innan du ritar.
 
-5. **Kan Aspose.Imaging användas i webbapplikationer?**
-   - Ja, integrera den i Java-baserade webbtjänster för bildbehandlingsuppgifter på serversidan.
+**Kan Aspose.Imaging användas i webbapplikationer?**  
+Ja, integrera den i Java-baserade webbtjänster för bildbehandlingsuppgifter på serversidan.
 
 ## Resurser
 

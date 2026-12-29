@@ -126,20 +126,20 @@ Sẵn sàng nâng cao kỹ năng của bạn? Triển khai giải pháp này và
 
 ## Phần Câu hỏi thường gặp
 
-1. **Bộ lọc trung vị là gì?**
-   Bộ lọc trung vị làm giảm nhiễu bằng cách thay thế giá trị của mỗi pixel bằng giá trị trung vị của vùng lân cận của nó.
+**Bộ lọc trung vị là gì?**  
+Bộ lọc trung vị làm giảm nhiễu bằng cách thay thế giá trị của mỗi pixel bằng giá trị trung vị của vùng lân cận của nó.
 
-2. **Làm thế nào để bắt đầu sử dụng Aspose.Imaging cho .NET?**
-   Cài đặt thông qua NuGet và thiết lập môi trường như đã mô tả trước đó.
+**Làm thế nào để bắt đầu sử dụng Aspose.Imaging cho .NET?**  
+Cài đặt thông qua NuGet và thiết lập môi trường như đã mô tả trước đó.
 
-3. **Tôi có thể áp dụng các bộ lọc khác bằng Aspose.Imaging không?**
-   Có, Aspose.Imaging hỗ trợ nhiều hoạt động xử lý hình ảnh khác nhau ngoài lọc trung vị.
+**Tôi có thể áp dụng các bộ lọc khác bằng Aspose.Imaging không?**  
+Có, Aspose.Imaging hỗ trợ nhiều hoạt động xử lý hình ảnh khác nhau ngoài lọc trung vị.
 
-4. **Phương pháp này có phù hợp với tất cả hình ảnh DICOM không?**
-   Có thể áp dụng chung, nhưng các bối cảnh cụ thể có thể yêu cầu các phương pháp tiếp cận phù hợp hoặc xử lý trước bổ sung.
+**Phương pháp này có phù hợp với tất cả hình ảnh DICOM không?**  
+Có thể áp dụng chung, nhưng các bối cảnh cụ thể có thể yêu cầu các phương pháp tiếp cận phù hợp hoặc xử lý trước bổ sung.
 
-5. **Những hạn chế khi sử dụng Aspose.Imaging cho .NET trong các dự án lớn là gì?**
-   Đảm bảo đủ bộ nhớ và sức mạnh xử lý cho các tệp lớn. Cân nhắc việc mô-đun hóa các tác vụ nếu cần thiết.
+**Những hạn chế khi sử dụng Aspose.Imaging cho .NET trong các dự án lớn là gì?**  
+Đảm bảo đủ bộ nhớ và sức mạnh xử lý cho các tệp lớn. Cân nhắc việc mô-đun hóa các tác vụ nếu cần thiết.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/imaging/net/)

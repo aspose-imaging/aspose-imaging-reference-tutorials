@@ -132,20 +132,20 @@ Ready to take your DICOM image processing skills further? Implement the solution
 
 ## FAQ Section
 
-1. **What is threshold dithering in image processing?**
-   - It's a technique used to simulate multiple shades of gray by varying pixel distribution.
+**What is threshold dithering in image processing?**  
+It's a technique used to simulate multiple shades of gray by varying pixel distribution.
 
-2. **How do I install Aspose.Imaging for .NET?**
-   - Use NuGet Package Manager or .NET CLI as outlined above.
+**How do I install Aspose.Imaging for .NET?**  
+Use NuGet Package Manager or .NET CLI as outlined above.
 
-3. **Can I apply this to other image formats?**
-   - Yes, Aspose.Imaging supports a variety of image formats beyond DICOM.
+**Can I apply this to other image formats?**  
+Yes, Aspose.Imaging supports a variety of image formats beyond DICOM.
 
-4. **What are some common issues when processing large images?**
-   - Memory management is crucial; ensure you're disposing of streams properly.
+**What are some common issues when processing large images?**  
+Memory management is crucial; ensure you're disposing of streams properly.
 
-5. **Where can I get support if I run into problems?**
-   - Visit the Aspose forums or check out their documentation for troubleshooting tips.
+**Where can I get support if I run into problems?**  
+Visit the Aspose forums or check out their documentation for troubleshooting tips.
 
 ## Resources
 

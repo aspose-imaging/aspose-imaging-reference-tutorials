@@ -185,20 +185,20 @@ Untuk lebih meningkatkan keterampilan Anda, pertimbangkan untuk menjelajahi fitu
 
 ## Bagian FAQ
 
-1. **Apa perbedaan antara masking manual dan otomatis?**
-   - Penyamaran otomatis mengotomatiskan penghapusan latar belakang menggunakan algoritma seperti Graph Cut, menghemat waktu dan memastikan konsistensi di seluruh gambar.
+**Apa perbedaan antara masking manual dan otomatis?**  
+Penyamaran otomatis mengotomatiskan penghapusan latar belakang menggunakan algoritma seperti Graph Cut, menghemat waktu dan memastikan konsistensi di seluruh gambar.
 
-2. **Bisakah Aspose.Imaging menangani format gambar non-RGB?**
-   - Ya, ia mendukung berbagai format termasuk PNG, JPEG, BMP, TIFF, dan banyak lagi.
+**Bisakah Aspose.Imaging menangani format gambar non-RGB?**  
+Ya, ia mendukung berbagai format termasuk PNG, JPEG, BMP, TIFF, dan banyak lagi.
 
-3. **Bagaimana cara memecahkan masalah umum saat memuat gambar?**
-   - Pastikan jalur file Anda benar, periksa izin file, dan verifikasi bahwa gambar didukung oleh Aspose.Imaging.
+**Bagaimana cara memecahkan masalah umum saat memuat gambar?**  
+Pastikan jalur file Anda benar, periksa izin file, dan verifikasi bahwa gambar didukung oleh Aspose.Imaging.
 
-4. **Pilihan lisensi apa yang ditawarkan Aspose.Imaging untuk penggunaan komersial?**
-   - Anda dapat membeli lisensi atau memulai dengan uji coba gratis untuk mengevaluasi kemampuannya sebelum berkomitmen.
+**Pilihan lisensi apa yang ditawarkan Aspose.Imaging untuk penggunaan komersial?**  
+Anda dapat membeli lisensi atau memulai dengan uji coba gratis untuk mengevaluasi kemampuannya sebelum berkomitmen.
 
-5. **Bagaimana cara mengintegrasikan Aspose.Imaging dengan kerangka kerja Java lainnya?**
-   - Ia terintegrasi secara mulus dengan proyek Spring Boot, Apache Maven, dan Gradle, antara lain.
+**Bagaimana cara mengintegrasikan Aspose.Imaging dengan kerangka kerja Java lainnya?**  
+Ia terintegrasi secara mulus dengan proyek Spring Boot, Apache Maven, dan Gradle, antara lain.
 
 ## Sumber daya
 

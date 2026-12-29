@@ -151,20 +151,20 @@ Most már átfogó ismeretekkel rendelkezik az EMF fájlok különböző raszter
 
 ## GYIK szekció
 
-1. **Mi az előnye az Aspose.Imaging .NET-hez való használatának?**
-   - Robusztus és rugalmas módot kínál a képek egyszerű kezelésére különböző formátumokban.
+**Mi az előnye az Aspose.Imaging .NET-hez való használatának?**  
+Robusztus és rugalmas módot kínál a képek egyszerű kezelésére különböző formátumokban.
 
-2. **Konvertálhatok EMF fájlokat kötegelt módban?**
-   - Igen, módosíthatod ezt a kódot úgy, hogy több fájlt is feldolgozzon egy könyvtáron belül.
+**Konvertálhatok EMF fájlokat kötegelt módban?**  
+Igen, módosíthatod ezt a kódot úgy, hogy több fájlt is feldolgozzon egy könyvtáron belül.
 
-3. **Hogyan kezeljem a nagy képfájlokat konvertálás közben?**
-   - Fontolja meg a memóriahatékony gyakorlatok alkalmazását, és szükség szerint módosítsa a raszterizálási beállításokat.
+**Hogyan kezeljem a nagy képfájlokat konvertálás közben?**  
+Fontolja meg a memóriahatékony gyakorlatok alkalmazását, és szükség szerint módosítsa a raszterizálási beállításokat.
 
-4. **Milyen rendszerkövetelményekkel rendelkezik az Aspose.Imaging .NET?**
-   - Kompatibilis a .NET Framework és a .NET Core/5+/6+ környezetekkel.
+**Milyen rendszerkövetelményekkel rendelkezik az Aspose.Imaging .NET?**  
+Kompatibilis a .NET Framework és a .NET Core/5+/6+ környezetekkel.
 
-5. **Van elérhető támogatás, ha problémákba ütközöm?**
-   - Igen, hozzáférhetsz a közösségi fórumokhoz és a hivatalos támogatási csatornákhoz a következőn keresztül: [Aspose támogatás](https://forum.aspose.com/c/imaging/14).
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Igen, hozzáférhetsz a közösségi fórumokhoz és a hivatalos támogatási csatornákhoz a következőn keresztül: [Aspose támogatás](https://forum.aspose.com/c/imaging/14).
 
 ## Erőforrás
 

@@ -147,11 +147,21 @@ In deze tutorial hebben we uitgelegd hoe je een mediaanfilter kunt toepassen om 
 Klaar om aan de slag te gaan? Volg deze stappen en ervaar vandaag nog de verbeterde beeldkwaliteit!
 
 ## FAQ-sectie
-1. **Wat is een mediaanfilter en waarom zou u het gebruiken?** Met een mediaanfilter wordt ruis verminderd, maar blijven de randen behouden door de waarde van elke pixel te vervangen door de mediaan van de waarden van aangrenzende pixels.
-2. **Hoe installeer ik Aspose.Imaging voor .NET op mijn computer?** Installeer via NuGet met behulp van de .NET CLI of Package Manager Console zoals beschreven in het installatiegedeelte.
-3. **Kan ik een mediaanfilter toepassen op kleurenafbeeldingen?** Ja, hoewel het apart op elk kanaal (RGB) wordt toegepast.
-4. **Welke alternatieve filters zijn beschikbaar in Aspose.Imaging voor .NET?** Andere filters zijn onder andere Gaussiaans vervagen, bilateraal filter en verscherpingsfilters.
-5. **Hoe optimaliseer ik de prestaties bij het verwerken van grote afbeeldingen?** Wijzig de grootte van afbeeldingen voordat u ze filtert, verwerk bestanden in batches en beheer het geheugen effectief door objecten na gebruik weg te gooien.
+
+**Wat is een mediaanfilter en waarom zou u het gebruiken?**  
+Met een mediaanfilter wordt ruis verminderd, maar blijven de randen behouden door de waarde van elke pixel te vervangen door de mediaan van de waarden van aangrenzende pixels.
+
+**Hoe installeer ik Aspose.Imaging voor .NET op mijn computer?**  
+Installeer via NuGet met behulp van de .NET CLI of Package Manager Console zoals beschreven in het installatiegedeelte.
+
+**Kan ik een mediaanfilter toepassen op kleurenafbeeldingen?**  
+Ja, hoewel het apart op elk kanaal (RGB) wordt toegepast.
+
+**Welke alternatieve filters zijn beschikbaar in Aspose.Imaging voor .NET?**  
+Andere filters zijn onder andere Gaussiaans vervagen, bilateraal filter en verscherpingsfilters.
+
+**Hoe optimaliseer ik de prestaties bij het verwerken van grote afbeeldingen?**  
+Wijzig de grootte van afbeeldingen voordat u ze filtert, verwerk bestanden in batches en beheer het geheugen effectief door objecten na gebruik weg te gooien.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/imaging/net/)

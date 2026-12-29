@@ -150,20 +150,20 @@ Neste tutorial, abordamos como implementar a binarização DICOM usando um limit
 
 ## Seção de perguntas frequentes
 
-1. **O que é um valor limite fixo?**
-   - Um nível predefinido usado para converter imagens em escala de cinza em formato binário, aprimorando certos recursos ou simplificando a análise.
+**O que é um valor limite fixo?**  
+Um nível predefinido usado para converter imagens em escala de cinza em formato binário, aprimorando certos recursos ou simplificando a análise.
 
-2. **Posso usar o Aspose.Imaging for .NET em aplicativos comerciais?**
-   - Sim, mas você precisará comprar uma licença se o seu projeto for além do escopo do teste gratuito.
+**Posso usar o Aspose.Imaging for .NET em aplicativos comerciais?**  
+Sim, mas você precisará comprar uma licença se o seu projeto for além do escopo do teste gratuito.
 
-3. **Quais são os problemas comuns com o processamento de imagens DICOM?**
-   - Caminhos de arquivo e configurações de limite incorretos podem levar a resultados inesperados; certifique-se de que estejam configurados corretamente.
+**Quais são os problemas comuns com o processamento de imagens DICOM?**  
+Caminhos de arquivo e configurações de limite incorretos podem levar a resultados inesperados; certifique-se de que estejam configurados corretamente.
 
-4. **Como posso solucionar problemas de licenciamento durante o desenvolvimento?**
-   - Verifique novamente se você solicitou sua licença corretamente ou considere adquirir uma temporária para testes mais longos.
+**Como posso solucionar problemas de licenciamento durante o desenvolvimento?**  
+Verifique novamente se você solicitou sua licença corretamente ou considere adquirir uma temporária para testes mais longos.
 
-5. **Existem alternativas ao Aspose.Imaging para .NET?**
-   - Embora muitas bibliotecas possam lidar com o processamento de imagens, o Aspose.Imaging é conhecido por seu conjunto abrangente de recursos e facilidade de uso no ambiente .NET.
+**Existem alternativas ao Aspose.Imaging para .NET?**  
+Embora muitas bibliotecas possam lidar com o processamento de imagens, o Aspose.Imaging é conhecido por seu conjunto abrangente de recursos e facilidade de uso no ambiente .NET.
 
 ## Recursos
 - [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/net/)

@@ -150,7 +150,9 @@ Anda kini telah menguasai penerapan auto image masking menggunakan Aspose.Imagin
 Jelajahi lebih banyak fitur Aspose.Imaging, seperti konversi dan manipulasi gambar. Pertimbangkan untuk mengintegrasikannya ke dalam sistem yang lebih besar untuk membuka potensi penuhnya.
 Siap untuk mencobanya? Terapkan langkah-langkah ini dalam proyek Anda dan saksikan kekuatan masking gambar otomatis dengan Aspose.Imaging untuk .NET!
 ## Bagian FAQ
-1. **Apa kegunaan utama dari auto image masking pada aplikasi .NET?**
-   Penyamaran gambar otomatis membantu memisahkan latar depan dari latar belakang, ideal untuk gambar produk e-dagang.
-2. **Bagaimana cara mengoptimalkan kinerja saat menggunakan Aspose.Imaging untuk .NET?**
-   Kelola sumber daya secara efisien dan pertimbangkan pemrosesan paralel untuk menangani beberapa tugas secara bersamaan.
+
+**Apa kegunaan utama dari auto image masking pada aplikasi .NET?**  
+Penyamaran gambar otomatis membantu memisahkan latar depan dari latar belakang, ideal untuk gambar produk e-dagang.
+
+**Bagaimana cara mengoptimalkan kinerja saat menggunakan Aspose.Imaging untuk .NET?**  
+Kelola sumber daya secara efisien dan pertimbangkan pemrosesan paralel untuk menangani beberapa tugas secara bersamaan.

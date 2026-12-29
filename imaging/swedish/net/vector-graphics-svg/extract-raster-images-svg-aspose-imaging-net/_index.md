@@ -124,11 +124,21 @@ I den här handledningen har du lärt dig hur du extraherar rasterbilder från S
 Redo att testa det? Implementera den här lösningen i ditt nästa projekt och se hur den förbättrar ditt arbetsflöde!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Imaging för .NET?** Det är ett bibliotek som erbjuder avancerade bildbehandlingsfunktioner, inklusive att arbeta med SVG-filer.
-2. **Kan jag använda Aspose.Imaging utan att köpa en licens omedelbart?** Ja, du kan börja med en gratis provperiod för att utvärdera dess funktioner.
-3. **Är det möjligt att extrahera bilder som inte är rasterbilder från SVG med den här metoden?** Denna specifika implementering fokuserar på rasterbilder; andra typer kan kräva andra tillvägagångssätt.
-4. **Hur hanterar jag stora SVG-filer effektivt?** Bearbeta dem i omgångar och se till att effektiva metoder för minneshantering följs.
-5. **Kan Aspose.Imaging integreras sömlöst med befintliga .NET-projekt?** Ja, det kan läggas till via NuGet eller andra pakethanterare och fungerar bra inom .NET-ekosystemet.
+
+**Vad är Aspose.Imaging för .NET?**  
+Det är ett bibliotek som erbjuder avancerade bildbehandlingsfunktioner, inklusive att arbeta med SVG-filer.
+
+**Kan jag använda Aspose.Imaging utan att köpa en licens omedelbart?**  
+Ja, du kan börja med en gratis provperiod för att utvärdera dess funktioner.
+
+**Är det möjligt att extrahera bilder som inte är rasterbilder från SVG med den här metoden?**  
+Denna specifika implementering fokuserar på rasterbilder; andra typer kan kräva andra tillvägagångssätt.
+
+**Hur hanterar jag stora SVG-filer effektivt?**  
+Bearbeta dem i omgångar och se till att effektiva metoder för minneshantering följs.
+
+**Kan Aspose.Imaging integreras sömlöst med befintliga .NET-projekt?**  
+Ja, det kan läggas till via NuGet eller andra pakethanterare och fungerar bra inom .NET-ekosystemet.
 
 ## Resurser
 - **Dokumentation**: [Aspose Imaging-dokumentation](https://reference.aspose.com/imaging/net/)

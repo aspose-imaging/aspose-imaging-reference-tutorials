@@ -143,16 +143,21 @@ Dalam tutorial ini, Anda mempelajari cara memuat gambar PNG, mengekstrak dan mem
 Cobalah menerapkan fitur-fitur ini di proyek Anda berikutnya untuk melihat bagaimana Aspose.Imaging for .NET dapat menyederhanakan tugas pemrosesan gambar. Bagikan pengalaman Anda atau ajukan pertanyaan di [Forum Aspose](https://forum.aspose.com/c/imaging/14) jika Anda menghadapi tantangan apa pun.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Imaging untuk .NET?**
-   - Pustaka lengkap yang dirancang untuk menangani berbagai tugas pemrosesan gambar, mendukung berbagai format termasuk PNG dengan transparansi.
-2. **Dapatkah saya menggunakan Aspose.Imaging dalam proyek komersial?**
-   - Ya, tetapi pastikan Anda memiliki lisensi yang sesuai untuk penggunaan produksi.
-3. **Bagaimana cara menginstal Aspose.Imaging melalui UI Manajer Paket NuGet?**
-   - Cari "Aspose.Imaging" dan klik tombol Instal untuk menambahkannya ke proyek Anda.
-4. **Apa persyaratan sistem untuk menggunakan Aspose.Imaging?**
-   - .NET Framework atau Core versi 3.0+ diperlukan, tergantung pada catatan kompatibilitas dari dokumentasi Aspose.
-5. **Bagaimana cara menerapkan pengaturan transparansi dalam gambar PNG?**
-   - Menggunakan `PngImage` untuk mengatur warna transparan dan menyimpannya sesuai pengaturan yang disesuaikan.
+
+**Apa itu Aspose.Imaging untuk .NET?**  
+Pustaka lengkap yang dirancang untuk menangani berbagai tugas pemrosesan gambar, mendukung berbagai format termasuk PNG dengan transparansi.
+
+**Dapatkah saya menggunakan Aspose.Imaging dalam proyek komersial?**  
+Ya, tetapi pastikan Anda memiliki lisensi yang sesuai untuk penggunaan produksi.
+
+**Bagaimana cara menginstal Aspose.Imaging melalui UI Manajer Paket NuGet?**  
+Cari "Aspose.Imaging" dan klik tombol Instal untuk menambahkannya ke proyek Anda.
+
+**Apa persyaratan sistem untuk menggunakan Aspose.Imaging?**  
+.NET Framework atau Core versi 3.0+ diperlukan, tergantung pada catatan kompatibilitas dari dokumentasi Aspose.
+
+**Bagaimana cara menerapkan pengaturan transparansi dalam gambar PNG?**  
+Menggunakan `PngImage` untuk mengatur warna transparan dan menyimpannya sesuai pengaturan yang disesuaikan.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/imaging/net/)

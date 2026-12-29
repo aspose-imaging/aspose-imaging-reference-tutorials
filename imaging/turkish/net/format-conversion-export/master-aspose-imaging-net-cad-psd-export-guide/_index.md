@@ -154,16 +154,21 @@ Bu kılavuzla, Aspose.Imaging for .NET kullanarak CAD dosyalarını yükleme ve 
 **Sonraki Adımlar**: Farklı yapılandırmaları deneyin veya bu işlevleri daha büyük uygulamalara entegre edin.
 
 ## SSS Bölümü
-1. **Aspose.Imaging'i nasıl kurarım?**
-   - Yukarıda açıklandığı gibi .NET CLI, Paket Yöneticisi Konsolu veya NuGet Kullanıcı Arayüzünü kullanın.
-2. **CAD dosyalarını PSD formatı dışındaki formatlara aktarabilir miyim?**
-   - Evet, Aspose.Imaging çeşitli çıktı biçimlerini destekler; kontrol edin [Aspose Belgeleri](https://reference.aspose.com/imaging/net/) Ayrıntılar için.
-3. **Uygulamamın belleği dolarsa ne yapmalıyım?**
-   - Nesneleri kullanarak elden çıkardığınızdan emin olun `.Dispose()` ve görüntüleri daha küçük gruplar halinde işlemeyi düşünün.
-4. **İşleyebileceğim CAD dosyalarının boyutunda bir sınır var mı?**
-   - Büyük dosyaların işlenmesi daha fazla bellek gerektirebilir; sisteminizin kapasitesine göre gerektiği gibi optimize edin.
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret etmek [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14) yardım ve toplum tavsiyesi için.
+
+**Aspose.Imaging'i nasıl kurarım?**  
+Yukarıda açıklandığı gibi .NET CLI, Paket Yöneticisi Konsolu veya NuGet Kullanıcı Arayüzünü kullanın.
+
+**CAD dosyalarını PSD formatı dışındaki formatlara aktarabilir miyim?**  
+Evet, Aspose.Imaging çeşitli çıktı biçimlerini destekler; kontrol edin [Aspose Belgeleri](https://reference.aspose.com/imaging/net/) Ayrıntılar için.
+
+**Uygulamamın belleği dolarsa ne yapmalıyım?**  
+Nesneleri kullanarak elden çıkardığınızdan emin olun `.Dispose()` ve görüntüleri daha küçük gruplar halinde işlemeyi düşünün.
+
+**İşleyebileceğim CAD dosyalarının boyutunda bir sınır var mı?**  
+Büyük dosyaların işlenmesi daha fazla bellek gerektirebilir; sisteminizin kapasitesine göre gerektiği gibi optimize edin.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret etmek [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14) yardım ve toplum tavsiyesi için.
 
 ## Kaynaklar
 - **Belgeleme**: Tümünü keşfedin [Aspose.Imaging .NET Belgeleri](https://reference.aspose.com/imaging/net/)

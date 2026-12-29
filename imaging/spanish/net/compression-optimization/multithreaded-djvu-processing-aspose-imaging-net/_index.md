@@ -163,20 +163,20 @@ Al implementar el procesamiento DJVU multihilo con Aspose.Imaging .NET, puede me
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es el multithreading y por qué usarlo con archivos DJVU?**
-   - El subprocesamiento múltiple permite la ejecución simultánea de tareas, acelerando significativamente el procesamiento de imágenes al utilizar múltiples núcleos de CPU.
+**¿Qué es el multithreading y por qué usarlo con archivos DJVU?**  
+El subprocesamiento múltiple permite la ejecución simultánea de tareas, acelerando significativamente el procesamiento de imágenes al utilizar múltiples núcleos de CPU.
 
-2. **¿Cómo manejo las excepciones durante el procesamiento multiproceso?**
-   - Utilice bloques try-catch dentro de cada tarea para manejar con elegancia cualquier error sin afectar otros subprocesos.
+**¿Cómo manejo las excepciones durante el procesamiento multiproceso?**  
+Utilice bloques try-catch dentro de cada tarea para manejar con elegancia cualquier error sin afectar otros subprocesos.
 
-3. **¿Puedo procesar imágenes que no sean DJVU usando este método?**
-   - Sí, Aspose.Imaging admite varios formatos; ajuste el código para los diferentes tipos de entrada según sea necesario.
+**¿Puedo procesar imágenes que no sean DJVU usando este método?**  
+Sí, Aspose.Imaging admite varios formatos; ajuste el código para los diferentes tipos de entrada según sea necesario.
 
-4. **¿Cuáles son los requisitos del sistema para un rendimiento óptimo?**
-   - Se recomienda un procesador multinúcleo y suficiente RAM para gestionar múltiples tareas simultáneamente.
+**¿Cuáles son los requisitos del sistema para un rendimiento óptimo?**  
+Se recomienda un procesador multinúcleo y suficiente RAM para gestionar múltiples tareas simultáneamente.
 
-5. **¿Cómo puedo solucionar problemas si mi aplicación falla durante el procesamiento?**
-   - Verifique el número de subprocesos, garantice la gestión adecuada de los recursos e implemente un registro detallado dentro de cada tarea para la depuración.
+**¿Cómo puedo solucionar problemas si mi aplicación falla durante el procesamiento?**  
+Verifique el número de subprocesos, garantice la gestión adecuada de los recursos e implemente un registro detallado dentro de cada tarea para la depuración.
 
 ## Recursos
 - [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/)

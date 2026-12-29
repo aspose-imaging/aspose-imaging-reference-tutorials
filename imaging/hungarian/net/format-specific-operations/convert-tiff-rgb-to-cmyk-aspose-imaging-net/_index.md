@@ -118,16 +118,21 @@ Megtanultad, hogyan konvertálhatsz TIFF RGB képeket CMYK formátumba az Aspose
 **Következő lépések**: Próbáljon meg más képformátumokat konvertálni, vagy kísérletezzen a könyvtáron belüli különböző színterekkel.
 
 ## GYIK szekció
-1. **Mi van, ha a TIFF fájlom nem konvertálódik?**
-   - Győződjön meg arról, hogy nem zárolta egy másik alkalmazás, és hogy rendelkezik olvasási/írási jogosultságokkal.
-2. **Több képet is konvertálhatok egyszerre?**
-   - Igen, használjon ciklusokat a hatékony kötegelt feldolgozáshoz.
-3. **Ingyenes az Aspose.Imaging kereskedelmi célú felhasználása?**
-   - Próbaverzió elérhető; hosszú távú kereskedelmi használathoz licenc vásárlása szükséges.
-4. **Hogyan kezeljem a színprofilokat a konvertálás során?**
-   - A könyvtár kezeli az alapvető konverziókat; a haladó profilokhoz további konfigurációra lehet szükség.
-5. **Milyen korlátai vannak az ingyenes Aspose.Imaging verziónak?**
-   - A funkciók korlátozottak lehetnek, és vízjelek jelenhetnek meg a képeken.
+
+**Mi van, ha a TIFF fájlom nem konvertálódik?**  
+Győződjön meg arról, hogy nem zárolta egy másik alkalmazás, és hogy rendelkezik olvasási/írási jogosultságokkal.
+
+**Több képet is konvertálhatok egyszerre?**  
+Igen, használjon ciklusokat a hatékony kötegelt feldolgozáshoz.
+
+**Ingyenes az Aspose.Imaging kereskedelmi célú felhasználása?**  
+Próbaverzió elérhető; hosszú távú kereskedelmi használathoz licenc vásárlása szükséges.
+
+**Hogyan kezeljem a színprofilokat a konvertálás során?**  
+A könyvtár kezeli az alapvető konverziókat; a haladó profilokhoz további konfigurációra lehet szükség.
+
+**Milyen korlátai vannak az ingyenes Aspose.Imaging verziónak?**  
+A funkciók korlátozottak lehetnek, és vízjelek jelenhetnek meg a képeken.
 
 ## Erőforrás
 - [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/)

@@ -184,20 +184,20 @@ Các bước tiếp theo bao gồm khám phá các tính năng nâng cao hơn nh
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging cho Java là gì?**
-   - Một thư viện mạnh mẽ để xử lý hình ảnh theo chương trình, hỗ trợ nhiều định dạng khác nhau.
-   
-2. **Làm thế nào để thiết lập Aspose.Imaging trong dự án của tôi?**
-   - Sử dụng Maven, Gradle hoặc tải xuống trực tiếp như đã nêu ở trên.
+**Aspose.Imaging cho Java là gì?**  
+Một thư viện mạnh mẽ để xử lý hình ảnh theo chương trình, hỗ trợ nhiều định dạng khác nhau.
 
-3. **Tôi có thể vẽ các hình dạng khác ngoài đường thẳng bằng thư viện này không?**
-   - Có, Aspose.Imaging hỗ trợ vẽ hình chữ nhật, hình tròn và các đường dẫn phức tạp hơn.
+**Làm thế nào để thiết lập Aspose.Imaging trong dự án của tôi?**  
+Sử dụng Maven, Gradle hoặc tải xuống trực tiếp như đã nêu ở trên.
 
-4. **Có giới hạn kích thước hình ảnh khi sử dụng Aspose.Imaging không?**
-   - Giới hạn này chủ yếu bị hạn chế bởi dung lượng bộ nhớ của hệ thống bạn.
+**Tôi có thể vẽ các hình dạng khác ngoài đường thẳng bằng thư viện này không?**  
+Có, Aspose.Imaging hỗ trợ vẽ hình chữ nhật, hình tròn và các đường dẫn phức tạp hơn.
 
-5. **Một số biện pháp tốt nhất để tối ưu hóa hiệu suất với Aspose.Imaging là gì?**
-   - Giảm thiểu các thao tác trên hình ảnh, sử dụng cấu trúc dữ liệu hiệu quả và quản lý tài nguyên hợp lý với tính năng thử với tài nguyên.
+**Có giới hạn kích thước hình ảnh khi sử dụng Aspose.Imaging không?**  
+Giới hạn này chủ yếu bị hạn chế bởi dung lượng bộ nhớ của hệ thống bạn.
+
+**Một số biện pháp tốt nhất để tối ưu hóa hiệu suất với Aspose.Imaging là gì?**  
+Giảm thiểu các thao tác trên hình ảnh, sử dụng cấu trúc dữ liệu hiệu quả và quản lý tài nguyên hợp lý với tính năng thử với tài nguyên.
 
 ## Tài nguyên
 

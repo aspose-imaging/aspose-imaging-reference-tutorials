@@ -152,16 +152,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u DjVu-afbeeldingen naar TIF
 Wij moedigen u aan om dit conversieproces in uw projecten te implementeren en de uitgebreide mogelijkheden van Aspose.Imaging voor .NET te verkennen!
 
 ## FAQ-sectie
-1. **Wat is een DjVu-bestand?**
-   - Een DjVu-formaat is geoptimaliseerd voor het opslaan van gescande documenten, vooral documenten met afbeeldingen zoals foto's of tekeningen.
-2. **Kan ik met deze methode kleuren DjVu-bestanden naar TIFF converteren?**
-   - Ja, pas de `TiffExpectedFormat` optie in TiffOptions voor gekleurde uitvoer.
-3. **Hoe ga ik om met grote DjVu-bestanden tijdens de conversie?**
-   - Verwerk ze indien mogelijk in kleinere delen en zorg ervoor dat uw systeem over voldoende geheugen beschikt.
-4. **Wat zijn de voordelen van het converteren van DjVu naar TIFF?**
-   - Verbeterde compatibiliteit met diverse platforms en toepassingen die het TIFF-formaat ondersteunen.
-5. **Is Aspose.Imaging gratis te gebruiken?**
-   - Er is een gratis proefversie beschikbaar, maar voor uitgebreid of commercieel gebruik is mogelijk een licentie vereist.
+
+**Wat is een DjVu-bestand?**  
+Een DjVu-formaat is geoptimaliseerd voor het opslaan van gescande documenten, vooral documenten met afbeeldingen zoals foto's of tekeningen.
+
+**Kan ik met deze methode kleuren DjVu-bestanden naar TIFF converteren?**  
+Ja, pas de `TiffExpectedFormat` optie in TiffOptions voor gekleurde uitvoer.
+
+**Hoe ga ik om met grote DjVu-bestanden tijdens de conversie?**  
+Verwerk ze indien mogelijk in kleinere delen en zorg ervoor dat uw systeem over voldoende geheugen beschikt.
+
+**Wat zijn de voordelen van het converteren van DjVu naar TIFF?**  
+Verbeterde compatibiliteit met diverse platforms en toepassingen die het TIFF-formaat ondersteunen.
+
+**Is Aspose.Imaging gratis te gebruiken?**  
+Er is een gratis proefversie beschikbaar, maar voor uitgebreid of commercieel gebruik is mogelijk een licentie vereist.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/)

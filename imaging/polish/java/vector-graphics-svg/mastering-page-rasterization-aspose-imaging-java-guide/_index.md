@@ -183,20 +183,20 @@ Gotowy, aby przenieść swoje projekty obrazowania na wyższy poziom? Spróbuj w
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Imaging dla Java?**  
-   Jest to solidna biblioteka do przetwarzania i manipulowania obrazami w aplikacjach Java, obsługująca różnorodne formaty i operacje.
+**Czym jest Aspose.Imaging dla Java?**  
+Jest to solidna biblioteka do przetwarzania i manipulowania obrazami w aplikacjach Java, obsługująca różnorodne formaty i operacje.
 
-2. **Jak skonfigurować Aspose.Imaging w moim projekcie?**  
-   Użyj zależności Maven lub Gradle, jak pokazano wcześniej, aby płynnie zintegrować je z procesem kompilacji.
+**Jak skonfigurować Aspose.Imaging w moim projekcie?**  
+Użyj zależności Maven lub Gradle, jak pokazano wcześniej, aby płynnie zintegrować je z procesem kompilacji.
 
-3. **Czy mogę używać Aspose.Imaging bez licencji?**  
-   Tak, możesz zacząć od bezpłatnego okresu próbnego, ale aby uzyskać pełną funkcjonalność, rozważ nabycie licencji tymczasowej lub stałej.
+**Czy mogę używać Aspose.Imaging bez licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, ale aby uzyskać pełną funkcjonalność, rozważ nabycie licencji tymczasowej lub stałej.
 
-4. **Czym są wektorowe obrazy wielostronicowe?**  
-   Są to pliki graficzne zawierające wiele stron grafiki wektorowej, często używane w dokumentach i ilustracjach wymagających skalowalności.
+**Czym są wektorowe obrazy wielostronicowe?**  
+Są to pliki graficzne zawierające wiele stron grafiki wektorowej, często używane w dokumentach i ilustracjach wymagających skalowalności.
 
-5. **Jak radzić sobie z wyjątkami podczas tworzenia opcji rasteryzacji?**  
-   Użyj bloków try-catch do zarządzania `InstantiationException` I `IllegalAccessException`, zapewniając stabilność Twojej aplikacji.
+**Jak radzić sobie z wyjątkami podczas tworzenia opcji rasteryzacji?**  
+Użyj bloków try-catch do zarządzania `InstantiationException` I `IllegalAccessException`, zapewniając stabilność Twojej aplikacji.
 
 ## Zasoby
 

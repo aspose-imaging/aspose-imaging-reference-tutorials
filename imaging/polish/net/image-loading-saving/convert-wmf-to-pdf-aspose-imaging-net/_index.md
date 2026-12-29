@@ -146,20 +146,20 @@ Gotowy na głębsze zanurzenie? Przeglądaj zasoby poniżej lub zacznij konwerto
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Imaging for .NET?**
-   - To wszechstronna biblioteka do przetwarzania obrazu, umożliwiająca konwersję obrazów w różnych formatach, w tym WMF i PDF.
+**Do czego służy Aspose.Imaging for .NET?**  
+To wszechstronna biblioteka do przetwarzania obrazu, umożliwiająca konwersję obrazów w różnych formatach, w tym WMF i PDF.
 
-2. **Jak postępować z dużymi plikami WMF podczas konwersji?**
-   - Korzystaj z przetwarzania wsadowego i technik zarządzania pamięcią, aby wydajnie obsługiwać większe pliki.
+**Jak postępować z dużymi plikami WMF podczas konwersji?**  
+Korzystaj z przetwarzania wsadowego i technik zarządzania pamięcią, aby wydajnie obsługiwać większe pliki.
 
-3. **Czy mogę dostosować format wyjściowy PDF?**
-   - Tak, poprzez regulację `PdfOptions` I `WmfRasterizationOptions`, możesz kontrolować różne aspekty pliku wyjściowego.
+**Czy mogę dostosować format wyjściowy PDF?**  
+Tak, poprzez regulację `PdfOptions` I `WmfRasterizationOptions`, możesz kontrolować różne aspekty pliku wyjściowego.
 
-4. **Jakie są najczęstsze błędy przy konwersji plików WMF do PDF?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików, uszkodzone pliki lub niewystarczające uprawnienia podczas operacji zapisywania.
+**Jakie są najczęstsze błędy przy konwersji plików WMF do PDF?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików, uszkodzone pliki lub niewystarczające uprawnienia podczas operacji zapisywania.
 
-5. **Czy Aspose.Imaging jest darmowy do użytku komercyjnego?**
-   - Dostępna jest wersja próbna, ale w przypadku projektów komercyjnych konieczne jest zakupienie licencji.
+**Czy Aspose.Imaging jest darmowy do użytku komercyjnego?**  
+Dostępna jest wersja próbna, ale w przypadku projektów komercyjnych konieczne jest zakupienie licencji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/)

@@ -137,16 +137,21 @@ Je hebt met succes geleerd hoe je een gedraaid tekstwatermerk op een afbeelding 
 **Volgende stappen**Experimenteer met verschillende lettertypen, kleuren of rotatiehoeken om te zien hoe deze het eindresultaat beïnvloeden. Ontdek meer functies van Aspose.Imaging om uw applicaties verder te verrijken.
 
 ## FAQ-sectie
-1. **Wat is een gedraaid tekstwatermerk?**
-   - Een watermerk dat schuin op een afbeelding wordt weergegeven. Vaak gebruikt voor branding of bescherming.
-2. **Kan ik deze methode toepassen op andere soorten afbeeldingen?**
-   - Ja, het werkt met verschillende formaten die door Aspose.Imaging worden ondersteund.
-3. **Hoe verander ik de kleur van het lettertype in mijn watermerk?**
-   - Wijzig de `Color` eigendom van uw `SolidBrush`.
-4. **Wat moet ik doen als het pad naar mijn afbeelding onjuist is?**
-   - Zorg ervoor dat uw bestandspaden correct zijn en toegankelijk zijn vanuit uw toepassing.
-5. **Kan ik deze methode gebruiken voor batchverwerking van afbeeldingen?**
-   - Ja, u kunt door meerdere bestanden bladeren en op elk bestand een watermerk toepassen.
+
+**Wat is een gedraaid tekstwatermerk?**  
+Een watermerk dat schuin op een afbeelding wordt weergegeven. Vaak gebruikt voor branding of bescherming.
+
+**Kan ik deze methode toepassen op andere soorten afbeeldingen?**  
+Ja, het werkt met verschillende formaten die door Aspose.Imaging worden ondersteund.
+
+**Hoe verander ik de kleur van het lettertype in mijn watermerk?**  
+Wijzig de `Color` eigendom van uw `SolidBrush`.
+
+**Wat moet ik doen als het pad naar mijn afbeelding onjuist is?**  
+Zorg ervoor dat uw bestandspaden correct zijn en toegankelijk zijn vanuit uw toepassing.
+
+**Kan ik deze methode gebruiken voor batchverwerking van afbeeldingen?**  
+Ja, u kunt door meerdere bestanden bladeren en op elk bestand een watermerk toepassen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/imaging/net/)

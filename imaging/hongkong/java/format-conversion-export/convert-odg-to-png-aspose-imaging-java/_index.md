@@ -158,23 +158,6 @@ image.save(outFileName, new PngOptions() {
 | *授權未生效* | 檢查授權檔案路徑，並確保在任何影像操作之前初始化 `License` 類別。 |
 | *OutOfMemoryError* | 逐一處理檔案，必要時提升 JVM 堆積大小（`-Xmx`）。 |
 
-## 常見問答
-
-1. **如何取得 Aspose.Imaging 的臨時授權？**  
-   - 前往 [臨時授權頁面](https://purchase.aspose.com/temporary-license/) 申請。
-
-2. **可以使用 Aspose.Imaging 批次轉換影像嗎？**  
-   - 可以，您可以遍歷 ODG 檔案目錄，對每個檔案套用相同的轉換邏輯。
-
-3. **如果 PNG 輸出品質不如預期該怎麼辦？**  
-   - 檢查光柵化設定（頁面尺寸、DPI），確保與來源尺寸相符。
-
-4. **Aspose.Imaging for Java 可以免費使用嗎？**  
-   - 提供試用版，但正式功能與生產環境需購買授權。
-
-5. **在哪裡可以找到更多 Aspose.Imaging 的文件？**  
-   - 完整指南與 API 參考可於 [Aspose 文件中心](https://reference.aspose.com/imaging/java/) 取得。
-
 ## 其他常見問答
 
 **Q: 可以在不使用 Gradle 的 Maven 專案中使用此程式碼嗎？**  
@@ -191,6 +174,21 @@ A: 可將載入、光柵化與儲存的程式碼放入迴圈，遍歷目錄中�
 
 **Q: 本教學測試使用的版本是？**  
 A: 本程式碼已於 Aspose.Imaging for Java 25.5 版本測試通過。
+
+**Q: 如何取得 Aspose.Imaging 的臨時授權？**  
+A: 前往 [臨時授權頁面](https://purchase.aspose.com/temporary-license/) 申請。
+
+**Q: 可以使用 Aspose.Imaging 批次轉換影像嗎？**  
+A: 可以，您可以遍歷 ODG 檔案目錄，對每個檔案套用相同的轉換邏輯。
+
+**Q: 如果 PNG 輸出品質不如預期該怎麼辦？**  
+A: 檢查光柵化設定（頁面尺寸、DPI），確保與來源尺寸相符。
+
+**Q: Aspose.Imaging for Java 可以免費使用嗎？**  
+A: 提供試用版，但正式功能與生產環境需購買授權。
+
+**Q: 在哪裡可以找到更多 Aspose.Imaging 的文件？**  
+A: 完整指南與 API 參考可於 [Aspose 文件中心](https://reference.aspose.com/imaging/java/) 取得。
 
 ## 資源
 

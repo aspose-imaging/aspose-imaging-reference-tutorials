@@ -148,16 +148,21 @@ Teraz wiesz, jak wyodrębnić klatki z obrazu TIFF i zapisać je jako pliki BMP 
 **Następne kroki**: Spróbuj zintegrować tę funkcję z istniejącym projektem lub zapoznaj się z dodatkowymi możliwościami pakietu Aspose.Imaging w przypadku bardziej zaawansowanych zadań przetwarzania obrazu.
 
 ## Sekcja FAQ
-1. **Jaki jest najlepszy sposób obsługi dużych plików TIFF?**
-   - Podziel plik na mniejsze części, wykorzystując ekstrakcję ramek, i przetwarzaj ramki osobno, aby efektywnie zarządzać wykorzystaniem pamięci.
-2. **Czy mogę wyodrębnić pliki w niestandardowych formatach TIFF?**
-   - Tak, Aspose.Imaging obsługuje szeroką gamę formatów TIFF. Zapoznaj się z dokumentacją, aby poznać szczegóły dotyczące konkretnych przypadków.
-3. **Jak uzyskać tymczasową licencję?**
-   - Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
-4. **Jakie są wymagania systemowe dla korzystania z Aspose.Imaging?**
-   - Upewnij się, że w systemie zainstalowany jest .NET Framework lub .NET Core/5+.
-5. **Czy liczba klatek, które mogę wyodrębnić, jest ograniczona?**
-   - Brak ograniczeń, ale wydajność może się różnić w zależności od rozmiaru obrazu i zasobów systemowych.
+
+**Jaki jest najlepszy sposób obsługi dużych plików TIFF?**  
+Podziel plik na mniejsze części, wykorzystując ekstrakcję ramek, i przetwarzaj ramki osobno, aby efektywnie zarządzać wykorzystaniem pamięci.
+
+**Czy mogę wyodrębnić pliki w niestandardowych formatach TIFF?**  
+Tak, Aspose.Imaging obsługuje szeroką gamę formatów TIFF. Zapoznaj się z dokumentacją, aby poznać szczegóły dotyczące konkretnych przypadków.
+
+**Jak uzyskać tymczasową licencję?**  
+Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
+
+**Jakie są wymagania systemowe dla korzystania z Aspose.Imaging?**  
+Upewnij się, że w systemie zainstalowany jest .NET Framework lub .NET Core/5+.
+
+**Czy liczba klatek, które mogę wyodrębnić, jest ograniczona?**  
+Brak ograniczeń, ale wydajność może się różnić w zależności od rozmiaru obrazu i zasobów systemowych.
 
 ## Zasoby
 - [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/)

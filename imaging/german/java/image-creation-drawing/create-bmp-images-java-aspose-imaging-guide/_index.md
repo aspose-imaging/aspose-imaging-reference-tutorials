@@ -212,20 +212,20 @@ Die nächsten Schritte umfassen die Erkundung weiterer Funktionen von Aspose.Ima
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Imaging?**
-   - Eine robuste Bibliothek zur Bildbearbeitung in verschiedenen Formaten, einschließlich BMP, PNG und JPEG.
+**Was ist Aspose.Imaging?**  
+Eine robuste Bibliothek zur Bildbearbeitung in verschiedenen Formaten, einschließlich BMP, PNG und JPEG.
 
-2. **Wie verwalte ich temporäre Dateien in Java mit Aspose.Imaging?**
-   - Verwenden `File.createTempFile` zu schaffen und `deleteOnExit()` um die Löschung zu planen.
+**Wie verwalte ich temporäre Dateien in Java mit Aspose.Imaging?**  
+Verwenden `File.createTempFile` zu schaffen und `deleteOnExit()` um die Löschung zu planen.
 
-3. **Kann Aspose.Imaging große Bilder effizient verarbeiten?**
-   - Ja, durch optimiertes Speichermanagement und Stream-Handling.
+**Kann Aspose.Imaging große Bilder effizient verarbeiten?**  
+Ja, durch optimiertes Speichermanagement und Stream-Handling.
 
-4. **Welche Vorteile bietet die Verwendung von Aspose.Imaging gegenüber anderen Bibliotheken?**
-   - Umfassende Formatunterstützung, hochwertige Ausgabe und einfache Integration mit Java-Anwendungen.
+**Welche Vorteile bietet die Verwendung von Aspose.Imaging gegenüber anderen Bibliotheken?**  
+Umfassende Formatunterstützung, hochwertige Ausgabe und einfache Integration mit Java-Anwendungen.
 
-5. **Wo finde ich weitere Ressourcen zu Aspose.Imaging für Java?**
-   - Besuchen [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/java/) für detaillierte Anleitungen und Beispiele.
+**Wo finde ich weitere Ressourcen zu Aspose.Imaging für Java?**  
+Besuchen [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/java/) für detaillierte Anleitungen und Beispiele.
 
 ## Ressourcen
 

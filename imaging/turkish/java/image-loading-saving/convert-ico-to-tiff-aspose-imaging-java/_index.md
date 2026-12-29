@@ -154,20 +154,20 @@ Denemeye hazır mısınız? Bugün öğrendiklerinizi uygulayın ve sonuçları 
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for Java ne için kullanılır?**
-   - Java için Aspose.Imaging, çeşitli formatlardaki görüntüleri işlemek için çok yönlü bir kütüphanedir ve güçlü görüntü işleme özelliklerine ihtiyaç duyan geliştiriciler için idealdir.
+**Aspose.Imaging for Java ne için kullanılır?**  
+Java için Aspose.Imaging, çeşitli formatlardaki görüntüleri işlemek için çok yönlü bir kütüphanedir ve güçlü görüntü işleme özelliklerine ihtiyaç duyan geliştiriciler için idealdir.
 
-2. **Aspose.Imaging'i kullanarak diğer görüntü formatlarını dönüştürebilir miyim?**
-   - Evet, Aspose.Imaging ICO ve TIFF'in ötesinde çok çeşitli görüntü formatlarını destekler.
+**Aspose.Imaging'i kullanarak diğer görüntü formatlarını dönüştürebilir miyim?**  
+Evet, Aspose.Imaging ICO ve TIFF'in ötesinde çok çeşitli görüntü formatlarını destekler.
 
-3. **Toplu görüntü işleme desteği var mı?**
-   - Aspose.Imaging, toplu işleme yetenekleri sayesinde birden fazla dosyayı verimli bir şekilde işlemenizi sağlayan araçlar sunar.
+**Toplu görüntü işleme desteği var mı?**  
+Aspose.Imaging, toplu işleme yetenekleri sayesinde birden fazla dosyayı verimli bir şekilde işlemenizi sağlayan araçlar sunar.
 
-4. **Aspose.Imaging ile büyük görselleri nasıl işlerim?**
-   - Veri akışı veya optimize edilmiş görüntü boyutları gibi verimli bellek yönetimi tekniklerinden yararlanın.
+**Aspose.Imaging ile büyük görselleri nasıl işlerim?**  
+Veri akışı veya optimize edilmiş görüntü boyutları gibi verimli bellek yönetimi tekniklerinden yararlanın.
 
-5. **Ücretsiz deneme sürümünün bazı sınırlamaları nelerdir?**
-   - Ücretsiz deneme sürümü belirli özelliklerde kullanım sınırlamaları getirebilir; geçici bir lisans edinmek test süresince tam erişim sağlayabilir.
+**Ücretsiz deneme sürümünün bazı sınırlamaları nelerdir?**  
+Ücretsiz deneme sürümü belirli özelliklerde kullanım sınırlamaları getirebilir; geçici bir lisans edinmek test süresince tam erişim sağlayabilir.
 
 ## Kaynaklar
 

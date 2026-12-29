@@ -151,20 +151,20 @@ public class LoadSVG {
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Imaging for Java？**
-   - 使用 Maven 或 Gradle 依赖项或直接从其网站下载。
+**如何安装 Aspose.Imaging for Java？**  
+使用 Maven 或 Gradle 依赖项或直接从其网站下载。
 
-2. **Aspose.Imaging 有哪些许可选项？**
-   - 选项包括免费试用、临时许可证和购买完整许可证。
+**Aspose.Imaging 有哪些许可选项？**  
+选项包括免费试用、临时许可证和购买完整许可证。
 
-3. **我可以将 Aspose.Imaging 与其他编程语言一起使用吗？**
-   - 是的，它支持多种语言，包括.NET、C++ 和其他语言。
+**我可以将 Aspose.Imaging 与其他编程语言一起使用吗？**  
+是的，它支持多种语言，包括.NET、C++ 和其他语言。
 
-4. **如何处理加载图像时的异常？**
-   - 使用 try-catch 块来管理常见错误，例如找不到文件或读取问题。
+**如何处理加载图像时的异常？**  
+使用 try-catch 块来管理常见错误，例如找不到文件或读取问题。
 
-5. **可加载的 SVG 文件有任何限制吗？**
-   - Aspose.Imaging 支持广泛的 SVG 功能，但如果需要，请务必验证与特定 SVG 版本的兼容性。
+**可加载的 SVG 文件有任何限制吗？**  
+Aspose.Imaging 支持广泛的 SVG 功能，但如果需要，请务必验证与特定 SVG 版本的兼容性。
 
 ## 资源
 

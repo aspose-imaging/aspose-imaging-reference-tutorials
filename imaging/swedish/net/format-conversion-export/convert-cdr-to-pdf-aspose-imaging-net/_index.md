@@ -155,16 +155,21 @@ I den här handledningen utforskade vi hur man konverterar CDR-filer till PDF-fi
 **Nästa steg**Överväg att utforska andra funktioner i Aspose.Imaging, som bildmanipulation eller formatkonverteringar, för att ytterligare förbättra dina applikationer. För omfattande dokumentation, besök [Aspose-dokumentation](https://reference.aspose.com/imaging/net/).
 
 ## FAQ-sektion
-1. **Hur felsöker jag problem med filsökvägar?**
-   - Se till att sökvägarna är korrekta och tillgängliga genom att kontrollera behörigheterna.
-2. **Kan Aspose.Imaging hantera stora CDR-filer effektivt?**
-   - Ja, med korrekt minneshanteringsteknik kan den bearbeta stora filer effektivt.
-3. **Finns det en gräns för hur många sidor jag kan konvertera samtidigt?**
-   - Biblioteket stöder flersidig konvertering, men prestandan kan variera beroende på systemresurser.
-4. **Vad händer om min konverterade PDF ser annorlunda ut än den ursprungliga CDR-filen?**
-   - Kontrollera rasteriseringsinställningarna och se till att de matchar dina krav för färgprofiler och dimensioner.
-5. **Kan jag använda Aspose.Imaging i ett kommersiellt program?**
-   - Absolut! Skaffa en licens för att använda den fullt ut utan begränsningar.
+
+**Hur felsöker jag problem med filsökvägar?**  
+Se till att sökvägarna är korrekta och tillgängliga genom att kontrollera behörigheterna.
+
+**Kan Aspose.Imaging hantera stora CDR-filer effektivt?**  
+Ja, med korrekt minneshanteringsteknik kan den bearbeta stora filer effektivt.
+
+**Finns det en gräns för hur många sidor jag kan konvertera samtidigt?**  
+Biblioteket stöder flersidig konvertering, men prestandan kan variera beroende på systemresurser.
+
+**Vad händer om min konverterade PDF ser annorlunda ut än den ursprungliga CDR-filen?**  
+Kontrollera rasteriseringsinställningarna och se till att de matchar dina krav för färgprofiler och dimensioner.
+
+**Kan jag använda Aspose.Imaging i ett kommersiellt program?**  
+Absolut! Skaffa en licens för att använda den fullt ut utan begränsningar.
 
 ## Resurser
 - **Dokumentation**: [Aspose Imaging .NET-dokumentation](https://reference.aspose.com/imaging/net/)

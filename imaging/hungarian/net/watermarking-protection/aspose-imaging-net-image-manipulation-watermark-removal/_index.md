@@ -141,20 +141,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan használhatjuk az Aspose.Im
 Következő lépésként érdemes lehet kipróbálni az Aspose.Imaging egyéb fejlett funkcióit, vagy integrálni ezeket a képességeket nagyobb alkalmazásokba.
 
 ## GYIK szekció
-**1. Mi az Aspose.Imaging .NET-hez?**
-- Ez egy olyan könyvtár, amely átfogó képmanipulációs funkciókat biztosít a .NET környezetben.
 
-**2. Hogyan telepítsem az Aspose.Imaging-et?**
-- Telepítse a .NET CLI, a Package Manager vagy a NuGet felhasználói felületén keresztül a fent bemutatott módon.
+**1. Mi az Aspose.Imaging .NET-hez?**  
+Ez egy olyan könyvtár, amely átfogó képmanipulációs funkciókat biztosít a .NET környezetben.
 
-**3. Használhatom az Aspose.Imaging-et kereskedelmi projektekhez?**
-- Igen, de az ingyenes próbaidőszak után licencet kell vásárolnia.
+**2. Hogyan telepítsem az Aspose.Imaging-et?**  
+Telepítse a .NET CLI, a Package Manager vagy a NuGet felhasználói felületén keresztül a fent bemutatott módon.
 
-**4. Milyen képformátumokat támogat az Aspose.Imaging?**
-- Különböző formátumokat támogat, beleértve a PNG-t, JPEG-et, BMP-t és egyebeket.
+**3. Használhatom az Aspose.Imaging-et kereskedelmi projektekhez?**  
+Igen, de az ingyenes próbaidőszak után licencet kell vásárolnia.
 
-**5. Hogyan távolíthatok el vízjeleket a képekről az Aspose.Imaging segítségével?**
-- Használd a `ContentAwareFillWatermarkOptions` grafikus maszkkal a nem kívánt vízjelek célzására és eltávolítására.
+**4. Milyen képformátumokat támogat az Aspose.Imaging?**  
+Különböző formátumokat támogat, beleértve a PNG-t, JPEG-et, BMP-t és egyebeket.
+
+**5. Hogyan távolíthatok el vízjeleket a képekről az Aspose.Imaging segítségével?**  
+Használd a `ContentAwareFillWatermarkOptions` grafikus maszkkal a nem kívánt vízjelek célzására és eltávolítására.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Imaging .NET referencia](https://reference.aspose.com/imaging/net/)

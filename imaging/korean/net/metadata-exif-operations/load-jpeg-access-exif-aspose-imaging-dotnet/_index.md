@@ -144,20 +144,20 @@ if (exif != null)
 
 ## FAQ 섹션
 
-**Q1: Aspose.Imaging을 ASP.NET Core와 함께 사용할 수 있나요?**
-- 네! Aspose.Imaging은 ASP.NET Core를 포함한 다양한 .NET 프레임워크와 호환됩니다.
+**Aspose.Imaging을 ASP.NET Core와 함께 사용할 수 있나요?**  
+네! Aspose.Imaging은 ASP.NET Core를 포함한 다양한 .NET 프레임워크와 호환됩니다.
 
-**질문 2: EXIF 데이터가 없는 이미지는 어떻게 처리하나요?**
-- 확인하다 `null` 에 `exif` 존재하지 않는 메타데이터에 접근할 때 예외가 발생하는 것을 방지하기 위해 객체를 사용합니다.
+**EXIF 데이터가 없는 이미지는 어떻게 처리하나요?**  
+확인하다 `null` 에 `exif` 존재하지 않는 메타데이터에 접근할 때 예외가 발생하는 것을 방지하기 위해 객체를 사용합니다.
 
-**질문 3: Aspose.Imaging에서 처리할 수 있는 이미지 크기에 제한이 있나요?**
-- Aspose.Imaging은 대용량 파일을 효율적으로 처리하지만, 처리하는 동안 사용자 환경의 메모리 제한을 고려해야 합니다.
+**Aspose.Imaging에서 처리할 수 있는 이미지 크기에 제한이 있나요?**  
+Aspose.Imaging은 대용량 파일을 효율적으로 처리하지만, 처리하는 동안 사용자 환경의 메모리 제한을 고려해야 합니다.
 
-**질문 4: Aspose.Imaging을 사용하여 EXIF 데이터를 수정할 수 있나요?**
-- 네, Aspose.Imaging for .NET을 사용하면 EXIF 데이터를 읽고 쓸 수 있습니다.
+**Aspose.Imaging을 사용하여 EXIF 데이터를 수정할 수 있나요?**  
+네, Aspose.Imaging for .NET을 사용하면 EXIF 데이터를 읽고 쓸 수 있습니다.
 
-**질문 5: 설치 문제는 어떻게 해결하나요?**
-- 호환되는 버전의 Aspose.Imaging과 .NET 환경을 사용하고 있는지 확인하세요. 구체적인 오류 메시지는 공식 문서나 포럼을 참조하세요.
+**설치 문제는 어떻게 해결하나요?**  
+호환되는 버전의 Aspose.Imaging과 .NET 환경을 사용하고 있는지 확인하세요. 구체적인 오류 메시지는 공식 문서나 포럼을 참조하세요.
 
 ## 자원
 

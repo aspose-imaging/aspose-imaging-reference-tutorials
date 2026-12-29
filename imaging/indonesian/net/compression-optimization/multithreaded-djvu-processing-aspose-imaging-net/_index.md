@@ -163,20 +163,20 @@ Dengan menerapkan pemrosesan DJVU multithreaded dengan Aspose.Imaging .NET, Anda
 
 ## Bagian FAQ
 
-1. **Apa itu multithreading, dan mengapa menggunakannya dengan file DJVU?**
-   - Multithreading memungkinkan eksekusi tugas secara bersamaan, secara signifikan mempercepat pemrosesan gambar dengan memanfaatkan beberapa inti CPU.
+**Apa itu multithreading, dan mengapa menggunakannya dengan file DJVU?**  
+Multithreading memungkinkan eksekusi tugas secara bersamaan, secara signifikan mempercepat pemrosesan gambar dengan memanfaatkan beberapa inti CPU.
 
-2. **Bagaimana cara menangani pengecualian selama pemrosesan multithread?**
-   - Gunakan blok try-catch dalam setiap tugas untuk menangani kesalahan dengan baik tanpa memengaruhi thread lain.
+**Bagaimana cara menangani pengecualian selama pemrosesan multithread?**  
+Gunakan blok try-catch dalam setiap tugas untuk menangani kesalahan dengan baik tanpa memengaruhi thread lain.
 
-3. **Bisakah saya memproses gambar non-DJVU menggunakan metode ini?**
-   - Ya, Aspose.Imaging mendukung berbagai format; sesuaikan kode untuk berbagai jenis input sesuai kebutuhan.
+**Bisakah saya memproses gambar non-DJVU menggunakan metode ini?**  
+Ya, Aspose.Imaging mendukung berbagai format; sesuaikan kode untuk berbagai jenis input sesuai kebutuhan.
 
-4. **Apa persyaratan sistem untuk kinerja optimal?**
-   - Direkomendasikan prosesor multi-inti dan RAM yang cukup untuk menangani beberapa tugas secara bersamaan.
+**Apa persyaratan sistem untuk kinerja optimal?**  
+Direkomendasikan prosesor multi-inti dan RAM yang cukup untuk menangani beberapa tugas secara bersamaan.
 
-5. **Bagaimana saya dapat memecahkan masalah jika aplikasi saya mogok selama pemrosesan?**
-   - Periksa jumlah utas, pastikan manajemen sumber daya yang tepat, dan terapkan pencatatan terperinci dalam setiap tugas untuk debugging.
+**Bagaimana saya dapat memecahkan masalah jika aplikasi saya mogok selama pemrosesan?**  
+Periksa jumlah utas, pastikan manajemen sumber daya yang tepat, dan terapkan pencatatan terperinci dalam setiap tugas untuk debugging.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/)

@@ -183,20 +183,20 @@ Pronto para levar seus projetos de imagem para o próximo nível? Experimente im
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Imaging para Java?**  
-   É uma biblioteca robusta para processamento e manipulação de imagens em aplicativos Java, suportando vários formatos e operações.
+**O que é Aspose.Imaging para Java?**  
+É uma biblioteca robusta para processamento e manipulação de imagens em aplicativos Java, suportando vários formatos e operações.
 
-2. **Como configuro o Aspose.Imaging no meu projeto?**  
-   Use dependências do Maven ou Gradle, como mostrado anteriormente, para integrá-lo perfeitamente ao seu processo de compilação.
+**Como configuro o Aspose.Imaging no meu projeto?**  
+Use dependências do Maven ou Gradle, como mostrado anteriormente, para integrá-lo perfeitamente ao seu processo de compilação.
 
-3. **Posso usar o Aspose.Imaging sem uma licença?**  
-   Sim, você pode começar com uma avaliação gratuita, mas para obter a funcionalidade completa, considere adquirir uma licença temporária ou permanente.
+**Posso usar o Aspose.Imaging sem uma licença?**  
+Sim, você pode começar com uma avaliação gratuita, mas para obter a funcionalidade completa, considere adquirir uma licença temporária ou permanente.
 
-4. **O que são imagens vetoriais de várias páginas?**  
-   São arquivos de imagem que contêm várias páginas de gráficos vetoriais, geralmente usados em documentos e ilustrações que exigem escalabilidade.
+**O que são imagens vetoriais de várias páginas?**  
+São arquivos de imagem que contêm várias páginas de gráficos vetoriais, geralmente usados em documentos e ilustrações que exigem escalabilidade.
 
-5. **Como lidar com exceções ao criar opções de rasterização?**  
-   Use blocos try-catch para gerenciar `InstantiationException` e `IllegalAccessException`, garantindo que seu aplicativo permaneça robusto.
+**Como lidar com exceções ao criar opções de rasterização?**  
+Use blocos try-catch para gerenciar `InstantiationException` e `IllegalAccessException`, garantindo que seu aplicativo permaneça robusto.
 
 ## Recursos
 

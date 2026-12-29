@@ -151,20 +151,21 @@ Bu kılavuzu takip ederek, Aspose.Imaging .NET tarafından sağlanan sağlam öz
 - Ek destek için Aspose.Imaging'in kapsamlı belgelerini ve topluluk forumlarını inceleyin.
 
 ## SSS Bölümü
-1. **.NET'te büyük TIFF dosyalarını işlemenin en iyi yolu nedir?**
-   - Aspose.Imaging gibi kütüphanelerle FileStreams'i kullanmak, büyük TIFF dosyalarıyla uğraşırken verimli bellek yönetimi sağlar.
 
-2. **Aynı olmayan TIFF karelerini birleştirebilir miyim?**
-   - Evet, ancak çerçevelerin birleştirme için uyumlu olduğundan emin olun; aksi takdirde, bunları standartlaştırmak için ek işleme ihtiyacınız olabilir.
+**.NET'te büyük TIFF dosyalarını işlemenin en iyi yolu nedir?**  
+Aspose.Imaging gibi kütüphanelerle FileStreams'i kullanmak, büyük TIFF dosyalarıyla uğraşırken verimli bellek yönetimi sağlar.
 
-3. **Aspose.Imaging .NET'i kullanmak ücretsiz mi?**
-   - Sınırlı özelliklerle ücretsiz deneme sunar. Tam işlevsellik için geçici bir lisans satın almayı veya edinmeyi düşünün.
+**Aynı olmayan TIFF karelerini birleştirebilir miyim?**  
+Evet, ancak çerçevelerin birleştirme için uyumlu olduğundan emin olun; aksi takdirde, bunları standartlaştırmak için ek işleme ihtiyacınız olabilir.
 
-4. **Mevcut bir .NET uygulamasına TIFF düzenlemeyi nasıl entegre edebilirim?**
-   - Aspose.Imaging paketini yükleyin ve uygulama mantığınız içerisinde görüntü yükleme ve işlemeyi uygulamak için API yönergelerini izleyin.
+**Aspose.Imaging .NET'i kullanmak ücretsiz mi?**  
+Sınırlı özelliklerle ücretsiz deneme sunar. Tam işlevsellik için geçici bir lisans satın almayı veya edinmeyi düşünün.
 
-5. **Aspose.Imaging kullanarak TIFF dosyalarıyla çalışırken karşılaşılan yaygın hatalar nelerdir?**
-   - Yaygın sorunlar arasında dosya yolu hataları, uyumsuz dosya biçimleri veya kitaplık yöntemlerinin yanlış kullanımı yer alır. Tüm yolların doğru olduğundan ve resmi belgeleri yakından takip ettiğinizden emin olun.
+**Mevcut bir .NET uygulamasına TIFF düzenlemeyi nasıl entegre edebilirim?**  
+Aspose.Imaging paketini yükleyin ve uygulama mantığınız içerisinde görüntü yükleme ve işlemeyi uygulamak için API yönergelerini izleyin.
+
+**Aspose.Imaging kullanarak TIFF dosyalarıyla çalışırken karşılaşılan yaygın hatalar nelerdir?**  
+Yaygın sorunlar arasında dosya yolu hataları, uyumsuz dosya biçimleri veya kitaplık yöntemlerinin yanlış kullanımı yer alır. Tüm yolların doğru olduğundan ve resmi belgeleri yakından takip ettiğinizden emin olun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/imaging/net/)

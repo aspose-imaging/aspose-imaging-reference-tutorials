@@ -166,20 +166,20 @@ Aprendió a cargar imágenes, configurar opciones de guardado y guardarlas como 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Imaging para Java?**
-   - Una biblioteca de procesamiento de imágenes integral que admite varios formatos, incluido PSD.
+**¿Qué es Aspose.Imaging para Java?**  
+Una biblioteca de procesamiento de imágenes integral que admite varios formatos, incluido PSD.
 
-2. **¿Cómo configuro Aspose.Imaging con Maven o Gradle?**
-   - Agregue la dependencia especificada a su `pom.xml` o `build.gradle`.
+**¿Cómo configuro Aspose.Imaging con Maven o Gradle?**  
+Agregue la dependencia especificada a su `pom.xml` o `build.gradle`.
 
-3. **¿Puedo guardar imágenes en formato distinto a BMP usando este método?**
-   - Sí, Aspose.Imaging admite múltiples formatos de imagen para cargar y guardar.
+**¿Puedo guardar imágenes en formato distinto a BMP usando este método?**  
+Sí, Aspose.Imaging admite múltiples formatos de imagen para cargar y guardar.
 
-4. **¿Qué pasa si encuentro una IOException al guardar?**
-   - Asegúrese de que el directorio de salida sea escribible y verifique los permisos de archivo.
+**¿Qué pasa si encuentro una IOException al guardar?**  
+Asegúrese de que el directorio de salida sea escribible y verifique los permisos de archivo.
 
-5. **¿Dónde puedo obtener una licencia para uso a largo plazo?**
-   - Comprar desde [El sitio web de Aspose](https://purchase.aspose.com/buy) o solicitar una licencia de prueba temporal.
+**¿Dónde puedo obtener una licencia para uso a largo plazo?**  
+Comprar desde [El sitio web de Aspose](https://purchase.aspose.com/buy) o solicitar una licencia de prueba temporal.
 
 ## Recursos
 

@@ -159,20 +159,20 @@ Kami mendorong Anda untuk menerapkan teknik ini dalam proyek Anda dan berbagi pe
 
 ## Bagian FAQ
 
-1. **Apa itu JPEG-LS?**
-   - JPEG-LS adalah standar kompresi gambar yang dikenal karena kemampuan kompresi lossless atau hampir lossless, membuatnya ideal untuk penyimpanan gambar berkualitas tinggi.
+**Apa itu JPEG-LS?**  
+JPEG-LS adalah standar kompresi gambar yang dikenal karena kemampuan kompresi lossless atau hampir lossless, membuatnya ideal untuk penyimpanan gambar berkualitas tinggi.
 
-2. **Mengapa menggunakan mode warna CMYK?**
-   - CMYK sangat penting dalam proses pencetakan karena selaras dengan warna tinta yang digunakan oleh printer, memastikan reproduksi warna yang akurat.
+**Mengapa menggunakan mode warna CMYK?**  
+CMYK sangat penting dalam proses pencetakan karena selaras dengan warna tinta yang digunakan oleh printer, memastikan reproduksi warna yang akurat.
 
-3. **Bisakah Aspose.Imaging menangani format gambar lain?**
-   - Ya, Aspose.Imaging mendukung berbagai format gambar termasuk PNG, TIFF, BMP, dan banyak lagi.
+**Bisakah Aspose.Imaging menangani format gambar lain?**  
+Ya, Aspose.Imaging mendukung berbagai format gambar termasuk PNG, TIFF, BMP, dan banyak lagi.
 
-4. **Bagaimana cara memecahkan masalah kesalahan konversi di Aspose.Imaging?**
-   - Periksa kompatibilitas format file input, pastikan lisensi yang tepat, dan rujuk forum dukungan Aspose untuk masalah spesifik.
+**Bagaimana cara memecahkan masalah kesalahan konversi di Aspose.Imaging?**  
+Periksa kompatibilitas format file input, pastikan lisensi yang tepat, dan rujuk forum dukungan Aspose untuk masalah spesifik.
 
-5. **Apa keuntungan menggunakan Aspose.Imaging dibandingkan pustaka .NET asli?**
-   - Aspose.Imaging menawarkan serangkaian fitur yang lebih luas, kinerja yang lebih baik dengan file besar, dan dukungan lintas platform dibandingkan dengan pustaka penanganan gambar .NET standar.
+**Apa keuntungan menggunakan Aspose.Imaging dibandingkan pustaka .NET asli?**  
+Aspose.Imaging menawarkan serangkaian fitur yang lebih luas, kinerja yang lebih baik dengan file besar, dan dukungan lintas platform dibandingkan dengan pustaka penanganan gambar .NET standar.
 
 ## Sumber daya
 

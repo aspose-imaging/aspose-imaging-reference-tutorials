@@ -128,20 +128,20 @@ Trong hướng dẫn này, bạn đã học cách chuyển đổi từng khung h
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging dành cho .NET là gì?**
-   - Đây là thư viện xử lý hình ảnh mạnh mẽ hỗ trợ nhiều định dạng khác nhau và cung cấp khả năng xử lý nâng cao.
-   
-2. **Tôi có thể kiểm tra Aspose.Imaging như thế nào trước khi mua?**
-   - Bạn có thể tải xuống bản dùng thử miễn phí từ [Trang web Aspose](https://releases.aspose.com/imaging/net/).
+**Aspose.Imaging dành cho .NET là gì?**  
+Đây là thư viện xử lý hình ảnh mạnh mẽ hỗ trợ nhiều định dạng khác nhau và cung cấp khả năng xử lý nâng cao.
 
-3. **Tôi có thể xử lý nhiều ảnh GIF cùng lúc bằng thư viện này không?**
-   - Có, có thể xử lý hàng loạt bằng cách lặp qua các thư mục hình ảnh.
+**Tôi có thể kiểm tra Aspose.Imaging như thế nào trước khi mua?**  
+Bạn có thể tải xuống bản dùng thử miễn phí từ [Trang web Aspose](https://releases.aspose.com/imaging/net/).
 
-4. **Aspose.Imaging hỗ trợ những định dạng nào ngoài GIF và TIFF?**
-   - Nó hỗ trợ nhiều định dạng khác nhau bao gồm JPEG, PNG, BMP, v.v.
+**Tôi có thể xử lý nhiều ảnh GIF cùng lúc bằng thư viện này không?**  
+Có, có thể xử lý hàng loạt bằng cách lặp qua các thư mục hình ảnh.
 
-5. **Tôi phải xử lý lỗi như thế nào khi sử dụng Aspose.Imaging?**
-   - Sử dụng khối try-catch để quản lý ngoại lệ và đảm bảo bạn có phiên bản thư viện mới nhất để sửa lỗi.
+**Aspose.Imaging hỗ trợ những định dạng nào ngoài GIF và TIFF?**  
+Nó hỗ trợ nhiều định dạng khác nhau bao gồm JPEG, PNG, BMP, v.v.
+
+**Tôi phải xử lý lỗi như thế nào khi sử dụng Aspose.Imaging?**  
+Sử dụng khối try-catch để quản lý ngoại lệ và đảm bảo bạn có phiên bản thư viện mới nhất để sửa lỗi.
 
 ## Tài nguyên
 

@@ -150,20 +150,20 @@ Prêt à explorer davantage ? Essayez cette solution et découvrez comment elle
 
 ## Section FAQ
 
-1. **Qu'est-ce que l'opacité PNG et pourquoi est-elle importante dans le développement Java ?**
-   - L'opacité PNG vous permet de gérer les niveaux de transparence de l'image, essentiels pour créer des graphiques visuellement attrayants qui s'intègrent parfaitement à différents arrière-plans.
+**Qu'est-ce que l'opacité PNG et pourquoi est-elle importante dans le développement Java ?**  
+L'opacité PNG vous permet de gérer les niveaux de transparence de l'image, essentiels pour créer des graphiques visuellement attrayants qui s'intègrent parfaitement à différents arrière-plans.
 
-2. **Comment gérer les erreurs lors du chargement d'images avec Aspose.Imaging ?**
-   - Utilisez des blocs try-catch pour intercepter des exceptions telles que `FileNotFoundException` ou `IOException`garantissant une gestion robuste des erreurs dans votre application.
+**Comment gérer les erreurs lors du chargement d'images avec Aspose.Imaging ?**  
+Utilisez des blocs try-catch pour intercepter des exceptions telles que `FileNotFoundException` ou `IOException`garantissant une gestion robuste des erreurs dans votre application.
 
-3. **Puis-je utiliser cette fonctionnalité avec des formats d’image non PNG ?**
-   - Bien que le format PNG soit idéal pour la transparence, explorez d'autres formats pris en charge par Aspose.Imaging qui peuvent répondre à des besoins différents.
+**Puis-je utiliser cette fonctionnalité avec des formats d’image non PNG ?**  
+Bien que le format PNG soit idéal pour la transparence, explorez d'autres formats pris en charge par Aspose.Imaging qui peuvent répondre à des besoins différents.
 
-4. **Y a-t-il un impact sur les performances lors du traitement d’images volumineuses ?**
-   - Oui, les images plus grandes nécessitent plus de mémoire et de puissance de traitement ; optimisez-les en utilisant des paramètres de résolution et de format appropriés.
+**Y a-t-il un impact sur les performances lors du traitement d’images volumineuses ?**  
+Oui, les images plus grandes nécessitent plus de mémoire et de puissance de traitement ; optimisez-les en utilisant des paramètres de résolution et de format appropriés.
 
-5. **Comment mettre à jour vers la dernière version d'Aspose.Imaging pour Java ?**
-   - Mettez à jour votre configuration Maven ou Gradle avec le dernier numéro de version du [Page de publication d'Aspose](https://releases.aspose.com/imaging/java/).
+**Comment mettre à jour vers la dernière version d'Aspose.Imaging pour Java ?**  
+Mettez à jour votre configuration Maven ou Gradle avec le dernier numéro de version du [Page de publication d'Aspose](https://releases.aspose.com/imaging/java/).
 
 ## Ressources
 

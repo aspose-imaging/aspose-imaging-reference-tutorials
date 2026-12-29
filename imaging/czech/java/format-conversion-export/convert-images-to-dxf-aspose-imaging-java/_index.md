@@ -165,20 +165,20 @@ Utils.deleteFile(outDir + "output.dxf");
 
 ## Sekce FAQ
 
-1. **Mohu použít Aspose.Imaging s jinými formáty souborů?**  
-   - Ano! Aspose.Imaging podporuje desítky rastrových i vektorových formátů nad rámec DXF.
+**Mohu použít Aspose.Imaging s jinými formáty souborů?**  
+Ano! Aspose.Imaging podporuje desítky rastrových i vektorových formátů nad rámec DXF.
 
-2. **Co když se můj obrázek nepřevádí správně?**  
-   - Zkontrolujte nastavení DXF a potvrďte, že typ zdrojového obrázku je podporován.
+**Co když se můj obrázek nepřevádí správně?**  
+Zkontrolujte nastavení DXF a potvrďte, že typ zdrojového obrázku je podporován.
 
-3. **Jak zvládnout velké dávky obrázků?**  
-   - Obalte ukázkový kód smyčkou a opakovaně používejte jedinou instanci `DxfOptions` pro zlepšení výkonu.
+**Jak zvládnout velké dávky obrázků?**  
+Obalte ukázkový kód smyčkou a opakovaně používejte jedinou instanci `DxfOptions` pro zlepšení výkonu.
 
-4. **Existuje limit velikosti obrázků, které mohu převést?**  
-   - Limit je dán dostupnou pamětí JVM; přidělte více haldy pro větší soubory.
+**Existuje limit velikosti obrázků, které mohu převést?**  
+Limit je dán dostupnou pamětí JVM; přidělte více haldy pro větší soubory.
 
-5. **Mohu dále přizpůsobit výstup DXF?**  
-   - Rozhodně. Prozkoumejte další vlastnosti `DxfOptions`, jako `setExportLayers` a `setExportText`.
+**Mohu dále přizpůsobit výstup DXF?**  
+Rozhodně. Prozkoumejte další vlastnosti `DxfOptions`, jako `setExportLayers` a `setExportText`.
 
 ## Často kladené otázky
 

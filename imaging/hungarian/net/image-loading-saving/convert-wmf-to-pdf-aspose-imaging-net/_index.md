@@ -146,20 +146,20 @@ Készen állsz a mélyebb elmélyülésre? Fedezd fel az alábbi forrásokat, va
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Imaging for .NET-et?**
-   - Ez egy sokoldalú képfeldolgozó könyvtár, amely lehetővé teszi a képek különböző formátumokba, például WMF-be és PDF-be konvertálását.
+**Mire használják az Aspose.Imaging for .NET-et?**  
+Ez egy sokoldalú képfeldolgozó könyvtár, amely lehetővé teszi a képek különböző formátumokba, például WMF-be és PDF-be konvertálását.
 
-2. **Hogyan kezeljem a nagy WMF fájlokat konvertálás közben?**
-   - Kötegelt feldolgozási és memóriakezelési technikákat használjon a nagyobb fájlok hatékony kezeléséhez.
+**Hogyan kezeljem a nagy WMF fájlokat konvertálás közben?**  
+Kötegelt feldolgozási és memóriakezelési technikákat használjon a nagyobb fájlok hatékony kezeléséhez.
 
-3. **Testreszabhatom a kimeneti PDF formátumot?**
-   - Igen, beállítással `PdfOptions` és `WmfRasterizationOptions`, a kimeneti fájl különböző aspektusait szabályozhatja.
+**Testreszabhatom a kimeneti PDF formátumot?**  
+Igen, beállítással `PdfOptions` és `WmfRasterizationOptions`, a kimeneti fájl különböző aspektusait szabályozhatja.
 
-4. **Milyen gyakori hibák fordulnak elő a WMF PDF-be konvertálása során?**
-   - Gyakori problémák lehetnek a helytelen fájlelérési utak, a sérült fájlok vagy a nem megfelelő jogosultságok a mentési műveletek során.
+**Milyen gyakori hibák fordulnak elő a WMF PDF-be konvertálása során?**  
+Gyakori problémák lehetnek a helytelen fájlelérési utak, a sérült fájlok vagy a nem megfelelő jogosultságok a mentési műveletek során.
 
-5. **Ingyenes az Aspose.Imaging kereskedelmi célú felhasználása?**
-   - Létezik próbaverzió, de kereskedelmi projektekhez licencet kell vásárolni.
+**Ingyenes az Aspose.Imaging kereskedelmi célú felhasználása?**  
+Létezik próbaverzió, de kereskedelmi projektekhez licencet kell vásárolni.
 
 ## Erőforrás
 - [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/)

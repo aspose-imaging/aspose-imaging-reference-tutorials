@@ -207,20 +207,20 @@ In questo tutorial, abbiamo esplorato come configurare le opzioni bitmap e diseg
 
 ## Sezione FAQ
 
-1. **Qual è lo scopo di impostare i bit per pixel nelle opzioni bitmap?**
-   - Impostando il valore 32, definisce la profondità e la qualità del colore, consentendo di ottenere immagini più ricche con trasparenza alfa.
+**Qual è lo scopo di impostare i bit per pixel nelle opzioni bitmap?**  
+Impostando il valore 32, definisce la profondità e la qualità del colore, consentendo di ottenere immagini più ricche con trasparenza alfa.
 
-2. **Come posso ottimizzare le prestazioni mentre disegno più linee?**
-   - Utilizzo `beginUpdate()` prima di iniziare e `endUpdate()` dopo aver completato le operazioni di disegno.
+**Come posso ottimizzare le prestazioni mentre disegno più linee?**  
+Utilizzo `beginUpdate()` prima di iniziare e `endUpdate()` dopo aver completato le operazioni di disegno.
 
-3. **Qual è l'importanza di utilizzare pennelli diversi nei disegni lineari?**
-   - I pennelli consentono di personalizzare lo stile, ad esempio applicando riempimenti uniformi o a motivi per le linee.
+**Qual è l'importanza di utilizzare pennelli diversi nei disegni lineari?**  
+I pennelli consentono di personalizzare lo stile, ad esempio applicando riempimenti uniformi o a motivi per le linee.
 
-4. **Posso integrare Aspose.Imaging con altre librerie Java?**
-   - Sì, può essere integrato senza problemi in progetti che utilizzano framework e librerie Java diffusi.
+**Posso integrare Aspose.Imaging con altre librerie Java?**  
+Sì, può essere integrato senza problemi in progetti che utilizzano framework e librerie Java diffusi.
 
-5. **Come posso risolvere gli errori durante il salvataggio di un'immagine?**
-   - Assicurarsi che la directory di output sia specificata correttamente e scrivibile. Verificare eventuali eccezioni durante l'operazione di salvataggio.
+**Come posso risolvere gli errori durante il salvataggio di un'immagine?**  
+Assicurarsi che la directory di output sia specificata correttamente e scrivibile. Verificare eventuali eccezioni durante l'operazione di salvataggio.
 
 ## Risorse
 

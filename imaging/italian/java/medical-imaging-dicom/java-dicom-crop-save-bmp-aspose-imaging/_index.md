@@ -193,20 +193,20 @@ In questo tutorial abbiamo illustrato come caricare, ritagliare e salvare immagi
 
 ## Sezione FAQ
 
-1. **Qual è l'uso principale delle immagini DICOM in Java?**
-   - Le immagini DICOM sono ampiamente utilizzate nelle applicazioni di imaging medico per l'archiviazione e l'elaborazione di informazioni diagnostiche.
+**Qual è l'uso principale delle immagini DICOM in Java?**  
+Le immagini DICOM sono ampiamente utilizzate nelle applicazioni di imaging medico per l'archiviazione e l'elaborazione di informazioni diagnostiche.
 
-2. **Come posso risolvere gli errori durante il caricamento dei file DICOM?**
-   - Assicurati che il percorso del file sia corretto e controlla se il formato del file è supportato da Aspose.Imaging.
+**Come posso risolvere gli errori durante il caricamento dei file DICOM?**  
+Assicurati che il percorso del file sia corretto e controlla se il formato del file è supportato da Aspose.Imaging.
 
-3. **Posso usare Aspose.Imaging per l'elaborazione batch di immagini?**
-   - Sì, è possibile elaborare più immagini in un ciclo, applicando a ciascuna le stesse operazioni.
+**Posso usare Aspose.Imaging per l'elaborazione batch di immagini?**  
+Sì, è possibile elaborare più immagini in un ciclo, applicando a ciascuna le stesse operazioni.
 
-4. **Quali sono le opzioni di licenza per Aspose.Imaging?**
-   - Puoi iniziare con una prova gratuita o acquistare una licenza per avere accesso completo alle funzionalità.
+**Quali sono le opzioni di licenza per Aspose.Imaging?**  
+Puoi iniziare con una prova gratuita o acquistare una licenza per avere accesso completo alle funzionalità.
 
-5. **Dove posso trovare altre risorse su Aspose.Imaging?**
-   - Visita [Documentazione di Aspose](https://reference.aspose.com/imaging/java/) e i loro forum di supporto per ulteriori informazioni e assistenza.
+**Dove posso trovare altre risorse su Aspose.Imaging?**  
+Visita [Documentazione di Aspose](https://reference.aspose.com/imaging/java/) e i loro forum di supporto per ulteriori informazioni e assistenza.
 
 ## Risorse
 

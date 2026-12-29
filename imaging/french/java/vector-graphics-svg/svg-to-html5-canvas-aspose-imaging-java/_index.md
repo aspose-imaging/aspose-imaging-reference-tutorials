@@ -142,20 +142,20 @@ En suivant ce guide, vous avez appris à convertir des fichiers SVG en élément
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging pour Java ?**
-   - Une bibliothèque complète pour le traitement d'images en Java, offrant la prise en charge d'une large gamme de formats d'images.
-   
-2. **Comment obtenir une licence pour Aspose.Imaging ?**
-   - Commencez par un essai gratuit ou demandez une licence temporaire ; les options d'achat sont disponibles sur leur site Web.
+**Qu'est-ce qu'Aspose.Imaging pour Java ?**  
+Une bibliothèque complète pour le traitement d'images en Java, offrant la prise en charge d'une large gamme de formats d'images.
 
-3. **Puis-je convertir d’autres types de fichiers à l’aide d’Aspose.Imaging ?**
-   - Oui, il prend en charge de nombreux formats au-delà de SVG et HTML5 canvas.
+**Comment obtenir une licence pour Aspose.Imaging ?**  
+Commencez par un essai gratuit ou demandez une licence temporaire ; les options d'achat sont disponibles sur leur site Web.
 
-4. **Quelle est la configuration système requise pour utiliser Aspose.Imaging ?**
-   - Une version compatible de Java (JDK) et un environnement de développement capable d'exécuter votre code.
+**Puis-je convertir d’autres types de fichiers à l’aide d’Aspose.Imaging ?**  
+Oui, il prend en charge de nombreux formats au-delà de SVG et HTML5 canvas.
 
-5. **Comment puis-je résoudre les problèmes courants liés à la conversion d’images ?**
-   - Consultez les messages d’erreur, assurez-vous que les chemins de fichiers sont corrects et consultez la documentation ou les forums Aspose.Imaging.
+**Quelle est la configuration système requise pour utiliser Aspose.Imaging ?**  
+Une version compatible de Java (JDK) et un environnement de développement capable d'exécuter votre code.
+
+**Comment puis-je résoudre les problèmes courants liés à la conversion d’images ?**  
+Consultez les messages d’erreur, assurez-vous que les chemins de fichiers sont corrects et consultez la documentation ou les forums Aspose.Imaging.
 
 ## Ressources
 

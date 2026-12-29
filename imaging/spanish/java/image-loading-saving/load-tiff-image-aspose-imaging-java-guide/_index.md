@@ -169,20 +169,20 @@ Como próximos pasos, intente integrar esta capacidad en un proyecto existente o
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo procesar archivos TIFF de más de 4 GB con Aspose.Imaging?**
-   - Sí, Aspose.Imaging está diseñado para manejar archivos grandes de manera eficiente.
+**¿Puedo procesar archivos TIFF de más de 4 GB con Aspose.Imaging?**  
+Sí, Aspose.Imaging está diseñado para manejar archivos grandes de manera eficiente.
 
-2. **¿Existe algún costo asociado con el uso de Aspose.Imaging?**
-   - Si bien la biblioteca ofrece una prueba gratuita, el uso continuo más allá del período de prueba requiere la compra de una licencia.
+**¿Existe algún costo asociado con el uso de Aspose.Imaging?**  
+Si bien la biblioteca ofrece una prueba gratuita, el uso continuo más allá del período de prueba requiere la compra de una licencia.
 
-3. **¿Cómo puedo solucionar errores al cargar imágenes TIFF?**
-   - Asegúrese de que la ruta del archivo sea correcta y de que haya instalado todas las dependencias correctamente. Compruebe si se han generado excepciones durante la ejecución.
+**¿Cómo puedo solucionar errores al cargar imágenes TIFF?**  
+Asegúrese de que la ruta del archivo sea correcta y de que haya instalado todas las dependencias correctamente. Compruebe si se han generado excepciones durante la ejecución.
 
-4. **¿Puede Aspose.Imaging manejar otros formatos de imagen además de TIFF?**
-   - ¡Por supuesto! Aspose.Imaging admite una amplia gama de formatos de imagen, como JPEG, PNG, BMP y más.
+**¿Puede Aspose.Imaging manejar otros formatos de imagen además de TIFF?**  
+¡Por supuesto! Aspose.Imaging admite una amplia gama de formatos de imagen, como JPEG, PNG, BMP y más.
 
-5. **¿Cuáles son los requisitos del sistema para utilizar Aspose.Imaging en Java?**
-   - Se requiere un JDK compatible, junto con un IDE o herramientas de línea de comandos para ejecutar sus aplicaciones Java.
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.Imaging en Java?**  
+Se requiere un JDK compatible, junto con un IDE o herramientas de línea de comandos para ejecutar sus aplicaciones Java.
 
 ## Recursos
 

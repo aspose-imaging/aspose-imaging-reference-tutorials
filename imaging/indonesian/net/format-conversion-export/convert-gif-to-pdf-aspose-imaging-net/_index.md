@@ -122,20 +122,21 @@ Jelajahi fitur tambahan pustaka Aspose.Imaging atau perluas tutorial ini dengan 
 Siap untuk mulai mengonversi? Kunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/) untuk informasi lebih rinci!
 
 ## Bagian FAQ
-1. **Bisakah saya mengonversi format gambar lain menggunakan Aspose.Imaging?**
-   - Ya, Aspose.Imaging mendukung berbagai format raster dan vektor selain GIF.
 
-2. **Apakah ada batasan jumlah gambar yang dapat saya konversi sekaligus?**
-   - Tidak ada batasan khusus, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem.
+**Bisakah saya mengonversi format gambar lain menggunakan Aspose.Imaging?**  
+Ya, Aspose.Imaging mendukung berbagai format raster dan vektor selain GIF.
 
-3. **Bagaimana cara saya menangani perizinan untuk proyek komersial?**
-   - Dapatkan lisensi komersial dari halaman pembelian Aspose untuk menghapus batasan evaluasi apa pun.
+**Apakah ada batasan jumlah gambar yang dapat saya konversi sekaligus?**  
+Tidak ada batasan khusus, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem.
 
-4. **Bagaimana jika hasil PDF saya tidak sesuai harapan?**
-   - Periksa kembali `PdfOptions` pengaturan dan memastikan kualitas gambar masukan memenuhi kebutuhan Anda.
+**Bagaimana cara saya menangani perizinan untuk proyek komersial?**  
+Dapatkan lisensi komersial dari halaman pembelian Aspose untuk menghapus batasan evaluasi apa pun.
 
-5. **Bisakah saya mengotomatiskan proses ini untuk konversi batch?**
-   - Tentu saja, Anda dapat mengulang beberapa gambar dalam satu direktori untuk melakukan pemrosesan batch.
+**Bagaimana jika hasil PDF saya tidak sesuai harapan?**  
+Periksa kembali `PdfOptions` pengaturan dan memastikan kualitas gambar masukan memenuhi kebutuhan Anda.
+
+**Bisakah saya mengotomatiskan proses ini untuk konversi batch?**  
+Tentu saja, Anda dapat mengulang beberapa gambar dalam satu direktori untuk melakukan pemrosesan batch.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/)

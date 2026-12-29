@@ -147,20 +147,20 @@ Artık Aspose.Imaging for Java kullanarak görüntüleri nasıl yükleyeceğiniz
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Imaging nedir?**
-   - Java uygulamalarında görüntü işleme için güçlü bir kütüphanedir, çeşitli görüntü formatlarını ve işlemlerini destekler.
+**Java için Aspose.Imaging nedir?**  
+Java uygulamalarında görüntü işleme için güçlü bir kütüphanedir, çeşitli görüntü formatlarını ve işlemlerini destekler.
 
-2. **Aspose.Imaging'i kullanmaya nasıl başlarım?**
-   - Maven veya Gradle üzerinden indirin, ortamınızı kurun ve verilen örnekleri kullanarak kodlamaya başlayın.
+**Aspose.Imaging'i kullanmaya nasıl başlarım?**  
+Maven veya Gradle üzerinden indirin, ortamınızı kurun ve verilen örnekleri kullanarak kodlamaya başlayın.
 
-3. **Aspose.Imaging ile birden fazla görüntü formatını işleyebilir miyim?**
-   - Evet, Aspose.Imaging JPEG, PNG, GIF, BMP ve daha fazlası dahil olmak üzere çok çeşitli görüntü formatlarını destekler.
+**Aspose.Imaging ile birden fazla görüntü formatını işleyebilir miyim?**  
+Evet, Aspose.Imaging JPEG, PNG, GIF, BMP ve daha fazlası dahil olmak üzere çok çeşitli görüntü formatlarını destekler.
 
-4. **Değişiklik tarihlerinin dışında başka meta verilere ulaşmak mümkün müdür?**
-   - Kesinlikle! EXIF, IPTC ve XMP verileri gibi çeşitli meta veri türlerine erişebilirsiniz.
+**Değişiklik tarihlerinin dışında başka meta verilere ulaşmak mümkün müdür?**  
+Kesinlikle! EXIF, IPTC ve XMP verileri gibi çeşitli meta veri türlerine erişebilirsiniz.
 
-5. **Uygulamamın görüntüleri işlerken belleği dolarsa ne yapmalıyım?**
-   - Görüntü nesnelerini doğru şekilde elden çıkardığınızdan emin olun, görüntüleri daha küçük gruplar halinde işlemeyi düşünün veya JVM'nizin yığın boyutunu artırın.
+**Uygulamamın görüntüleri işlerken belleği dolarsa ne yapmalıyım?**  
+Görüntü nesnelerini doğru şekilde elden çıkardığınızdan emin olun, görüntüleri daha küçük gruplar halinde işlemeyi düşünün veya JVM'nizin yığın boyutunu artırın.
 
 ## Kaynaklar
 

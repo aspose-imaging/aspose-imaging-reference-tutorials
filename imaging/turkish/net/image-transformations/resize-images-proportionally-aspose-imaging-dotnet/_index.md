@@ -107,16 +107,22 @@ Artık Aspose.Imaging for .NET kullanarak görselleri orantılı olarak nasıl y
 - Bu teknikleri daha büyük projelere entegre etmeyi keşfedin.
 Denemeye hazır mısınız? Bu çözümü bir sonraki projenizde uygulayın!
 ## SSS Bölümü
-1. **Orantılı yeniden boyutlandırma için en iyi resim formatı hangisidir?**
-   - JPEG ve PNG, kalite ve dosya boyutu arasındaki denge nedeniyle yaygın olarak kullanılan formatlardır.
-2. **Birden fazla resmi yeniden boyutlandırırken performansı nasıl optimize edebilirim?**
-   - Toplu işleme tekniklerini ve önbelleğe alma stratejilerini kullanmayı düşünün.
-3. **Aspose.Imaging tüm .NET sürümlerini destekliyor mu?**
-   - Evet, .NET framework'lerinin geniş bir yelpazesini destekler ve çoğu projeyle uyumluluğu garanti eder.
-4. **Aspose.Imaging büyük resim dosyalarını verimli bir şekilde işleyebilir mi?**
-   - Evet, verimli bellek yönetimi sayesinde büyük boyutlu görsellerin sorunsuz bir şekilde işlenmesine yardımcı olur.
-5. **Orantılı yeniden boyutlandırmada sık karşılaşılan hatalar nelerdir ve bunları nasıl düzeltebilirim?**
-   - Yaygın sorunlar arasında yanlış dosya yolları veya desteklenmeyen formatlar bulunur; sorunsuz bir çalışma için kurulumunuzun doğru olduğundan emin olun.
+
+**Orantılı yeniden boyutlandırma için en iyi resim formatı hangisidir?**  
+JPEG ve PNG, kalite ve dosya boyutu arasındaki denge nedeniyle yaygın olarak kullanılan formatlardır.
+
+**Birden fazla resmi yeniden boyutlandırırken performansı nasıl optimize edebilirim?**  
+Toplu işleme tekniklerini ve önbelleğe alma stratejilerini kullanmayı düşünün.
+
+**Aspose.Imaging tüm .NET sürümlerini destekliyor mu?**  
+Evet, .NET framework'lerinin geniş bir yelpazesini destekler ve çoğu projeyle uyumluluğu garanti eder.
+
+**Aspose.Imaging büyük resim dosyalarını verimli bir şekilde işleyebilir mi?**  
+Evet, verimli bellek yönetimi sayesinde büyük boyutlu görsellerin sorunsuz bir şekilde işlenmesine yardımcı olur.
+
+**Orantılı yeniden boyutlandırmada sık karşılaşılan hatalar nelerdir ve bunları nasıl düzeltebilirim?**  
+Yaygın sorunlar arasında yanlış dosya yolları veya desteklenmeyen formatlar bulunur; sorunsuz bir çalışma için kurulumunuzun doğru olduğundan emin olun.
+
 ## Kaynaklar
 - [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/)
 - [Aspose.Imaging'i indirin](https://releases.aspose.com/imaging/net/)

@@ -184,20 +184,20 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến những điều c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Imaging cho Java?**
-   - Làm theo hướng dẫn thiết lập bằng Maven, Gradle hoặc tải xuống trực tiếp.
+**Làm thế nào để cài đặt Aspose.Imaging cho Java?**  
+Làm theo hướng dẫn thiết lập bằng Maven, Gradle hoặc tải xuống trực tiếp.
 
-2. **Một số vấn đề thường gặp khi tải ảnh TIFF là gì?**
-   - Đảm bảo đường dẫn tệp chính xác và bạn xử lý ngoại lệ đúng cách để quản lý lỗi liên quan đến luồng.
+**Một số vấn đề thường gặp khi tải ảnh TIFF là gì?**  
+Đảm bảo đường dẫn tệp chính xác và bạn xử lý ngoại lệ đúng cách để quản lý lỗi liên quan đến luồng.
 
-3. **Tôi có thể thao tác nhiều khung hình cùng một lúc không?**
-   - Có, Aspose.Imaging hỗ trợ xử lý hàng loạt khung hình để xử lý hiệu quả.
+**Tôi có thể thao tác nhiều khung hình cùng một lúc không?**  
+Có, Aspose.Imaging hỗ trợ xử lý hàng loạt khung hình để xử lý hiệu quả.
 
-4. **Làm thế nào để tối ưu hóa hiệu suất với hình ảnh lớn?**
-   - Sử dụng các tùy chọn phát trực tuyến và phương pháp tiết kiệm bộ nhớ do thư viện cung cấp.
+**Làm thế nào để tối ưu hóa hiệu suất với hình ảnh lớn?**  
+Sử dụng các tùy chọn phát trực tuyến và phương pháp tiết kiệm bộ nhớ do thư viện cung cấp.
 
-5. **Tôi có thể tìm thêm tài liệu về thao tác khung TIFF ở đâu?**
-   - Thăm nom [Tài liệu Java Aspose.Imaging](https://reference.aspose.com/imaging/java/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
+**Tôi có thể tìm thêm tài liệu về thao tác khung TIFF ở đâu?**  
+Thăm nom [Tài liệu Java Aspose.Imaging](https://reference.aspose.com/imaging/java/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
 
 ## Tài nguyên
 

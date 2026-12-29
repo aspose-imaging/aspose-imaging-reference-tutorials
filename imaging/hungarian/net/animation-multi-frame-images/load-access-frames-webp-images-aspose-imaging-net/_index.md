@@ -135,20 +135,20 @@ Készen állsz kipróbálni? Hajtsd végre ezeket a lépéseket, és fejleszd k�
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging .NET-hez?** 
-   Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy különféle képformátumokkal, beleértve a WebP-t is, dolgozzanak a .NET alkalmazásokon belül.
+**Mi az Aspose.Imaging .NET-hez?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy különféle képformátumokkal, beleértve a WebP-t is, dolgozzanak a .NET alkalmazásokon belül.
 
-2. **Hogyan telepíthetem az Aspose.Imaging-et?**
-   Használja a .NET CLI-t vagy a Package Manager Console-t az ebben az oktatóanyagban bemutatott módon.
+**Hogyan telepíthetem az Aspose.Imaging-et?**  
+Használja a .NET CLI-t vagy a Package Manager Console-t az ebben az oktatóanyagban bemutatott módon.
 
-3. **Ingyenesen használhatom az Aspose.Imaging-et?**
-   Igen, elkezdheti egy ingyenes próbalicenccel, és kiértékelheti a funkcióit.
+**Ingyenesen használhatom az Aspose.Imaging-et?**  
+Igen, elkezdheti egy ingyenes próbalicenccel, és kiértékelheti a funkcióit.
 
-4. **Milyen gyakori problémák merülhetnek fel a WebP képek betöltésekor?**
-   Győződjön meg arról, hogy a kép elérési útja helyes, és hogy a projekt az Aspose.Imaging legújabb verziójára hivatkozik.
+**Milyen gyakori problémák merülhetnek fel a WebP képek betöltésekor?**  
+Győződjön meg arról, hogy a kép elérési útja helyes, és hogy a projekt az Aspose.Imaging legújabb verziójára hivatkozik.
 
-5. **Hogyan optimalizálhatom a teljesítményt képek feldolgozása közben?**
-   Hatékonyan kezelheti a memóriát, kötegelt feldolgozást végezhet, és optimalizált beállításokat használhat az adott műveletekhez.
+**Hogyan optimalizálhatom a teljesítményt képek feldolgozása közben?**  
+Hatékonyan kezelheti a memóriát, kötegelt feldolgozást végezhet, és optimalizált beállításokat használhat az adott műveletekhez.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/imaging/net/)

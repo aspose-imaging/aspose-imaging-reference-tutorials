@@ -179,20 +179,20 @@ Explore funciones adicionales y opciones de personalización en la documentació
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la ventaja de utilizar Aspose.Imaging para Java sobre otras bibliotecas?**  
-   - Aspose.Imaging proporciona soporte integral para múltiples formatos de imagen, incluido DjVu, con opciones avanzadas de personalización.
+**¿Cuál es la ventaja de utilizar Aspose.Imaging para Java sobre otras bibliotecas?**  
+Aspose.Imaging proporciona soporte integral para múltiples formatos de imagen, incluido DjVu, con opciones avanzadas de personalización.
 
-2. **¿Puedo convertir imágenes en modo por lotes?**  
-   - Sí, puedes usar bucles o subprocesos múltiples para procesar varios archivos simultáneamente.
+**¿Puedo convertir imágenes en modo por lotes?**  
+Sí, puedes usar bucles o subprocesos múltiples para procesar varios archivos simultáneamente.
 
-3. **¿Existe un límite en el tamaño de los archivos DjVu que Aspose.Imaging puede manejar?**  
-   - Si bien no existe un límite explícito de tamaño de archivo, el rendimiento puede variar según los recursos de su sistema.
+**¿Existe un límite en el tamaño de los archivos DjVu que Aspose.Imaging puede manejar?**  
+Si bien no existe un límite explícito de tamaño de archivo, el rendimiento puede variar según los recursos de su sistema.
 
-4. **¿Cómo puedo solucionar problemas si mi conversión falla?**  
-   - Compruebe si hay excepciones y asegúrese de que todas las configuraciones necesarias estén correctamente configuradas. Consulte la documentación o los foros de soporte para obtener ayuda.
+**¿Cómo puedo solucionar problemas si mi conversión falla?**  
+Compruebe si hay excepciones y asegúrese de que todas las configuraciones necesarias estén correctamente configuradas. Consulte la documentación o los foros de soporte para obtener ayuda.
 
-5. **¿Se puede utilizar Aspose.Imaging en una aplicación comercial?**  
-   - Sí, pero necesitarás comprar una licencia para uso comercial. Hay una prueba gratuita disponible para evaluar el producto.
+**¿Se puede utilizar Aspose.Imaging en una aplicación comercial?**  
+Sí, pero necesitarás comprar una licencia para uso comercial. Hay una prueba gratuita disponible para evaluar el producto.
 
 ## Recursos
 

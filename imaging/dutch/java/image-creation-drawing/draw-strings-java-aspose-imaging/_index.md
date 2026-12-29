@@ -177,20 +177,20 @@ Je weet nu hoe je strings met verschillende uitlijningen op afbeeldingen kunt te
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Imaging voor Java?**
-   - Een bibliotheek voor geavanceerde beeldverwerkings- en manipulatietaken in Java-toepassingen.
+**Wat is Aspose.Imaging voor Java?**  
+Een bibliotheek voor geavanceerde beeldverwerkings- en manipulatietaken in Java-toepassingen.
 
-2. **Hoe kan ik de lettergrootte dynamisch wijzigen?**
-   - Gebruik verschillende waarden in de `fontSizes` array om de tekstafmetingen indien nodig aan te passen.
+**Hoe kan ik de lettergrootte dynamisch wijzigen?**  
+Gebruik verschillende waarden in de `fontSizes` array om de tekstafmetingen indien nodig aan te passen.
 
-3. **Kan ik aangepaste lettertypen gebruiken met deze code?**
-   - Ja, zorg ervoor dat uw aangepaste lettertypen op het systeem zijn geïnstalleerd of neem ze op in uw projectbronnen.
+**Kan ik aangepaste lettertypen gebruiken met deze code?**  
+Ja, zorg ervoor dat uw aangepaste lettertypen op het systeem zijn geïnstalleerd of neem ze op in uw projectbronnen.
 
-4. **Wat moet ik doen als mijn afbeelding wazig is?**
-   - Controleer de resolutie-instellingen van uw afbeeldingen en zorg ervoor dat de opties voor renderen van hoge kwaliteit zijn ingeschakeld.
+**Wat moet ik doen als mijn afbeelding wazig is?**  
+Controleer de resolutie-instellingen van uw afbeeldingen en zorg ervoor dat de opties voor renderen van hoge kwaliteit zijn ingeschakeld.
 
-5. **Is het mogelijk om tekst ook verticaal uit te lijnen?**
-   - Hoewel deze tutorial zich richt op horizontale uitlijning, kunt u ook de volgende onderwerpen verkennen: `StringFormatFlags` voor extra opmaakmogelijkheden.
+**Is het mogelijk om tekst ook verticaal uit te lijnen?**  
+Hoewel deze tutorial zich richt op horizontale uitlijning, kunt u ook de volgende onderwerpen verkennen: `StringFormatFlags` voor extra opmaakmogelijkheden.
 
 ## Bronnen
 

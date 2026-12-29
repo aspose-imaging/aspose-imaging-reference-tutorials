@@ -176,20 +176,20 @@ Gotowy do wdrożenia tego rozwiązania? Wypróbuj je i zobacz, jak ulepszy Twoje
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z dużymi plikami DICOM?**
-   - Stosuj efektywne techniki zarządzania pamięcią i rozważ podzielenie przetwarzania na mniejsze zadania.
+**Jak radzić sobie z dużymi plikami DICOM?**  
+Stosuj efektywne techniki zarządzania pamięcią i rozważ podzielenie przetwarzania na mniejsze zadania.
 
-2. **Czy mogę dostosować inne właściwości obrazu za pomocą Aspose.Imaging?**
-   - Tak, możesz regulować jasność, kontrast i stosować filtry.
+**Czy mogę dostosować inne właściwości obrazu za pomocą Aspose.Imaging?**  
+Tak, możesz regulować jasność, kontrast i stosować filtry.
 
-3. **Jakie są najlepsze praktyki integracji Aspose.Imaging z systemami korporacyjnymi?**
-   - Zapewnij niezawodną obsługę błędów, zoptymalizuj wydajność i regularnie aktualizuj biblioteki do najnowszych wersji.
+**Jakie są najlepsze praktyki integracji Aspose.Imaging z systemami korporacyjnymi?**  
+Zapewnij niezawodną obsługę błędów, zoptymalizuj wydajność i regularnie aktualizuj biblioteki do najnowszych wersji.
 
-4. **Czy korzystanie z Aspose.Imaging wiąże się z kosztami licencyjnymi?**
-   - Mimo że dostępna jest bezpłatna wersja próbna, warto rozważyć zakup licencji umożliwiającej dłuższe użytkowanie.
+**Czy korzystanie z Aspose.Imaging wiąże się z kosztami licencyjnymi?**  
+Mimo że dostępna jest bezpłatna wersja próbna, warto rozważyć zakup licencji umożliwiającej dłuższe użytkowanie.
 
-5. **Jak mogę rozwiązać typowe problemy z ładowaniem obrazu?**
-   - Sprawdź ścieżki plików, upewnij się, że formaty plików są prawidłowe i sprawdź, czy podczas procesu ładowania nie wystąpiły żadne wyjątki.
+**Jak mogę rozwiązać typowe problemy z ładowaniem obrazu?**  
+Sprawdź ścieżki plików, upewnij się, że formaty plików są prawidłowe i sprawdź, czy podczas procesu ładowania nie wystąpiły żadne wyjątki.
 
 ## Zasoby
 

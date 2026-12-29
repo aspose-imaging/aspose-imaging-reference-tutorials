@@ -139,16 +139,20 @@ Volgende stappen kunnen bestaan uit het integreren van deze functie in een grote
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Imaging voor .NET?**
-   - Gebruik .NET CLI, Package Manager Console of NuGet UI om het aan uw project toe te voegen.
-2. **Kan ik andere vormen tekenen met Aspose.Imaging?**
-   - Ja, u kunt rechthoeken, lijnen en meer tekenen met het Graphics-object.
-3. **Wat zijn veelvoorkomende problemen bij het tekenen van afbeeldingen?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden en onjuist gebruik van grafische objecten.
-4. **Is het mogelijk om de stijl van ellipsen verder aan te passen?**
-   - Absoluut! Pas de peninstellingen aan voor verschillende streepjesstijlen of -diktes.
-5. **Hoe verwerk ik grote afbeeldingsbestanden efficiënt?**
-   - Gebruik efficiënte geheugenbeheertechnieken, zoals het snel verwijderen van ongebruikte bronnen.
+**Hoe installeer ik Aspose.Imaging voor .NET?**  
+Gebruik .NET CLI, Package Manager Console of NuGet UI om het aan uw project toe te voegen.
+
+**Kan ik andere vormen tekenen met Aspose.Imaging?**  
+Ja, u kunt rechthoeken, lijnen en meer tekenen met het Graphics-object.
+
+**Wat zijn veelvoorkomende problemen bij het tekenen van afbeeldingen?**  
+Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden en onjuist gebruik van grafische objecten.
+
+**Is het mogelijk om de stijl van ellipsen verder aan te passen?**  
+Absoluut! Pas de peninstellingen aan voor verschillende streepjesstijlen of -diktes.
+
+**Hoe verwerk ik grote afbeeldingsbestanden efficiënt?**  
+Gebruik efficiënte geheugenbeheertechnieken, zoals het snel verwijderen van ongebruikte bronnen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/imaging/net/)

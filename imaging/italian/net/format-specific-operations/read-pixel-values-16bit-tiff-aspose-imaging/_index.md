@@ -112,16 +112,22 @@ Adottando queste best practice, puoi garantire che la tua applicazione rimanga e
 In questo tutorial abbiamo spiegato come leggere i valori dei pixel da immagini TIFF a 16 bit utilizzando Aspose.Imaging per .NET. Abbiamo imparato a configurare la libreria, a leggere ed elaborare i dati dei pixel e ad applicarli in scenari reali. 
 Come passo successivo, valuta la possibilità di esplorare funzionalità aggiuntive di Aspose.Imaging o di integrarle con altri formati di immagine supportati dalla libreria.
 ## Sezione FAQ
-1. **Come posso gestire diverse profondità di bit TIFF?**
-   - Configurare `LoadOptions` per soddisfare le esigenze specifiche di ogni tipo di immagine.
-2. **Posso elaborare file TIFF multipagina?**
-   - Sì, è possibile scorrere le pagine utilizzando i metodi di gestione delle pagine di Aspose.Imaging.
-3. **Cosa succede se la mia domanda richiede l'elaborazione in tempo reale?**
-   - Ottimizzare mediante l'uso di operazioni asincrone e strategie efficienti di gestione della memoria.
-4. **Sono previsti costi di licenza per l'uso commerciale?**
-   - È disponibile una prova gratuita; per sbloccare tutte le funzionalità, acquista una licenza per le applicazioni commerciali.
-5. **Come posso risolvere gli errori di caricamento delle immagini?**
-   - Assicurare il percorso corretto del file, la compatibilità del formato e le autorizzazioni adeguate.
+
+**Come posso gestire diverse profondità di bit TIFF?**  
+Configurare `LoadOptions` per soddisfare le esigenze specifiche di ogni tipo di immagine.
+
+**Posso elaborare file TIFF multipagina?**  
+Sì, è possibile scorrere le pagine utilizzando i metodi di gestione delle pagine di Aspose.Imaging.
+
+**Cosa succede se la mia domanda richiede l'elaborazione in tempo reale?**  
+Ottimizzare mediante l'uso di operazioni asincrone e strategie efficienti di gestione della memoria.
+
+**Sono previsti costi di licenza per l'uso commerciale?**  
+È disponibile una prova gratuita; per sbloccare tutte le funzionalità, acquista una licenza per le applicazioni commerciali.
+
+**Come posso risolvere gli errori di caricamento delle immagini?**  
+Assicurare il percorso corretto del file, la compatibilità del formato e le autorizzazioni adeguate.
+
 ## Risorse
 - [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - [Scarica Aspose.Imaging per .NET](https://releases.aspose.com/imaging/net/)

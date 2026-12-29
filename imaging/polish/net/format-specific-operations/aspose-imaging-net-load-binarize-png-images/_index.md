@@ -130,16 +130,21 @@ W tym samouczku nauczyłeś się, jak wykorzystać moc Aspose.Imaging dla .NET d
 
 ## Sekcja FAQ
 ### Często zadawane pytania
-1. **Czym jest progowanie binarne?**
-   - Progowanie binarne konwertuje obraz na czarno-biały w oparciu o wartości intensywności pikseli.
-2. **Jak mogę dostosować próg dla moich obrazów?**
-   - Eksperymentuj z różnymi niskimi i wysokimi wartościami progowymi, używając `BinarizeBradley` aż do uzyskania pożądanych rezultatów.
-3. **Czy Aspose.Imaging obsługuje inne formaty obrazów?**
-   - Tak, obsługuje szeroką gamę formatów obrazów, w tym JPEG, BMP, GIF itp.
-4. **Co zrobić, jeśli podczas przetwarzania wystąpią problemy z pamięcią?**
-   - Należy zadbać o właściwą utylizację obiektów graficznych i rozważyć przetwarzanie obrazów w mniejszych partiach.
-5. **Gdzie mogę znaleźć więcej informacji na temat funkcji Aspose.Imaging?**
-   - Odwiedź [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/) aby uzyskać kompleksowe przewodniki i przykłady.
+
+**Czym jest progowanie binarne?**  
+Progowanie binarne konwertuje obraz na czarno-biały w oparciu o wartości intensywności pikseli.
+
+**Jak mogę dostosować próg dla moich obrazów?**  
+Eksperymentuj z różnymi niskimi i wysokimi wartościami progowymi, używając `BinarizeBradley` aż do uzyskania pożądanych rezultatów.
+
+**Czy Aspose.Imaging obsługuje inne formaty obrazów?**  
+Tak, obsługuje szeroką gamę formatów obrazów, w tym JPEG, BMP, GIF itp.
+
+**Co zrobić, jeśli podczas przetwarzania wystąpią problemy z pamięcią?**  
+Należy zadbać o właściwą utylizację obiektów graficznych i rozważyć przetwarzanie obrazów w mniejszych partiach.
+
+**Gdzie mogę znaleźć więcej informacji na temat funkcji Aspose.Imaging?**  
+Odwiedź [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Imaging .NET Dokumentacja](https://reference.aspose.com/imaging/net/)

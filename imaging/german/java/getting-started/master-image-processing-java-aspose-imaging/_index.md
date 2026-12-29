@@ -143,20 +143,20 @@ Sind Sie bereit, Ihre Bildverarbeitung auf das nächste Level zu heben? Versuche
 
 ## FAQ-Bereich
 
-1. **Was ist ein Puffergrößenhinweis in Aspose.Imaging für Java?**  
-   Es legt das Speicherlimit beim Laden eines Bildes fest und sorgt so für eine effiziente Ressourcennutzung.
-   
-2. **Wie wende ich mit Aspose.Imaging verschiedene Filter an?**  
-   Entdecken Sie die `com.aspose.imaging.imagefilters` Paket für verschiedene Filteroptionen über die Medianfilterung hinaus.
+**Was ist ein Puffergrößenhinweis in Aspose.Imaging für Java?**  
+Es legt das Speicherlimit beim Laden eines Bildes fest und sorgt so für eine effiziente Ressourcennutzung.
 
-3. **Kann ich Aspose.Imaging mit anderen Java-Frameworks wie Spring Boot verwenden?**  
-   Ja, integrieren Sie es nahtlos in Ihre vorhandenen Java-Anwendungen.
+**Wie wende ich mit Aspose.Imaging verschiedene Filter an?**  
+Entdecken Sie die `com.aspose.imaging.imagefilters` Paket für verschiedene Filteroptionen über die Medianfilterung hinaus.
 
-4. **Welche Vorteile bietet die Verwendung eines Medianfilters bei der Bildverarbeitung?**  
-   Es reduziert effektiv Rauschen und glättet Bilder, ohne die Kanten wesentlich zu verwischen.
+**Kann ich Aspose.Imaging mit anderen Java-Frameworks wie Spring Boot verwenden?**  
+Ja, integrieren Sie es nahtlos in Ihre vorhandenen Java-Anwendungen.
 
-5. **Wo finde ich weitere Dokumentation zu Aspose.Imaging?**  
-   Besuchen [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/java/) für umfassende Anleitungen und API-Referenzen.
+**Welche Vorteile bietet die Verwendung eines Medianfilters bei der Bildverarbeitung?**  
+Es reduziert effektiv Rauschen und glättet Bilder, ohne die Kanten wesentlich zu verwischen.
+
+**Wo finde ich weitere Dokumentation zu Aspose.Imaging?**  
+Besuchen [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/java/) für umfassende Anleitungen und API-Referenzen.
 
 ## Ressourcen
 

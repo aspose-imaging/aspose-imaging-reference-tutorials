@@ -126,17 +126,20 @@ Nauczyłeś się, jak przekonwertować plik SVG do skompresowanego formatu SVGZ 
 
 ## Sekcja FAQ
 
-1. **Czym jest SVGZ?**
-   - SVGZ to skompresowana wersja plików SVG, która zachowuje jakość grafiki wektorowej, jednocześnie zmniejszając rozmiar pliku.
-   
-2. **Czy mogę używać Aspose.Imaging za darmo?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby przetestować podstawowe funkcje.
-3. **Jak radzić sobie z dużymi zbiorami obrazów?**
-   - Zoptymalizuj każdy obraz i upewnij się, że wdrożono efektywne praktyki zarządzania pamięcią.
-4. **Czy format SVGZ jest szeroko obsługiwany przez różne przeglądarki?**
-   - Większość nowoczesnych przeglądarek obsługuje format SVGZ. Należy jednak sprawdzić ich kompatybilność z urządzeniami docelowymi.
-5. **Czy mogę kompresować inne formaty obrazów za pomocą Aspose.Imaging?**
-   - Tak, Aspose.Imaging obsługuje różne formaty obrazów w celu kompresji i manipulacji.
+**Czym jest SVGZ?**  
+SVGZ to skompresowana wersja plików SVG, która zachowuje jakość grafiki wektorowej, jednocześnie zmniejszając rozmiar pliku.
+
+**Czy mogę używać Aspose.Imaging za darmo?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby przetestować podstawowe funkcje.
+
+**Jak radzić sobie z dużymi zbiorami obrazów?**  
+Zoptymalizuj każdy obraz i upewnij się, że wdrożono efektywne praktyki zarządzania pamięcią.
+
+**Czy format SVGZ jest szeroko obsługiwany przez różne przeglądarki?**  
+Większość nowoczesnych przeglądarek obsługuje format SVGZ. Należy jednak sprawdzić ich kompatybilność z urządzeniami docelowymi.
+
+**Czy mogę kompresować inne formaty obrazów za pomocą Aspose.Imaging?**  
+Tak, Aspose.Imaging obsługuje różne formaty obrazów w celu kompresji i manipulacji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/)

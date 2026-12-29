@@ -146,20 +146,20 @@ Prêt à aller plus loin ? Explorez les ressources ci-dessous ou commencez dès
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Imaging pour .NET ?**
-   - Il s'agit d'une bibliothèque polyvalente pour le traitement d'images, vous permettant de convertir des images dans différents formats, notamment WMF et PDF.
+**À quoi sert Aspose.Imaging pour .NET ?**  
+Il s'agit d'une bibliothèque polyvalente pour le traitement d'images, vous permettant de convertir des images dans différents formats, notamment WMF et PDF.
 
-2. **Comment gérer les fichiers WMF volumineux lors de la conversion ?**
-   - Utilisez des techniques de traitement par lots et de gestion de la mémoire pour gérer efficacement des fichiers plus volumineux.
+**Comment gérer les fichiers WMF volumineux lors de la conversion ?**  
+Utilisez des techniques de traitement par lots et de gestion de la mémoire pour gérer efficacement des fichiers plus volumineux.
 
-3. **Puis-je personnaliser le format PDF de sortie ?**
-   - Oui, en ajustant `PdfOptions` et `WmfRasterizationOptions`, vous pouvez contrôler divers aspects du fichier de sortie.
+**Puis-je personnaliser le format PDF de sortie ?**  
+Oui, en ajustant `PdfOptions` et `WmfRasterizationOptions`, vous pouvez contrôler divers aspects du fichier de sortie.
 
-4. **Quelles sont les erreurs courantes lors de la conversion de WMF en PDF ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects, des fichiers corrompus ou des autorisations insuffisantes lors des opérations d'enregistrement.
+**Quelles sont les erreurs courantes lors de la conversion de WMF en PDF ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects, des fichiers corrompus ou des autorisations insuffisantes lors des opérations d'enregistrement.
 
-5. **Aspose.Imaging est-il gratuit pour une utilisation commerciale ?**
-   - Une version d'essai est disponible, mais pour les projets commerciaux, une licence doit être achetée.
+**Aspose.Imaging est-il gratuit pour une utilisation commerciale ?**  
+Une version d'essai est disponible, mais pour les projets commerciaux, une licence doit être achetée.
 
 ## Ressources
 - [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/)

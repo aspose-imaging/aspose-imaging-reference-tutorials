@@ -209,20 +209,20 @@ Pertimbangkan untuk menjelajahi fitur-fitur Aspose.Imaging lebih lanjut untuk me
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging untuk Java?**
-   - Pustaka pencitraan canggih yang menyediakan kemampuan manipulasi gambar tingkat lanjut, termasuk dukungan untuk berbagai format.
+**Apa itu Aspose.Imaging untuk Java?**  
+Pustaka pencitraan canggih yang menyediakan kemampuan manipulasi gambar tingkat lanjut, termasuk dukungan untuk berbagai format.
 
-2. **Bisakah saya mengonversi format vektor lain selain SVG menggunakan Aspose.Imaging?**
-   - Ya, ia mendukung berbagai format gambar vektor dan raster seperti EPS, EMF, BMP, TIFF, dan banyak lagi.
+**Bisakah saya mengonversi format vektor lain selain SVG menggunakan Aspose.Imaging?**  
+Ya, ia mendukung berbagai format gambar vektor dan raster seperti EPS, EMF, BMP, TIFF, dan banyak lagi.
 
-3. **Bagaimana cara menangani masalah lisensi dengan Aspose.Imaging?**
-   - Anda dapat memperoleh lisensi sementara untuk evaluasi atau membeli langganan langsung dari situs web mereka.
+**Bagaimana cara menangani masalah lisensi dengan Aspose.Imaging?**  
+Anda dapat memperoleh lisensi sementara untuk evaluasi atau membeli langganan langsung dari situs web mereka.
 
-4. **Apa saja kendala umum saat mengonversi gambar?**
-   - Pastikan jalur berkas input benar dan kelola sumber daya memori secara efisien untuk mencegah kebocoran.
+**Apa saja kendala umum saat mengonversi gambar?**  
+Pastikan jalur berkas input benar dan kelola sumber daya memori secara efisien untuk mencegah kebocoran.
 
-5. **Apakah mungkin untuk menyesuaikan kualitas gambar selama konversi?**
-   - Ya, dengan menyesuaikan opsi rasterisasi seperti resolusi dan kedalaman warna untuk hasil yang optimal.
+**Apakah mungkin untuk menyesuaikan kualitas gambar selama konversi?**  
+Ya, dengan menyesuaikan opsi rasterisasi seperti resolusi dan kedalaman warna untuk hasil yang optimal.
 
 ## Sumber daya
 

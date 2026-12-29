@@ -167,20 +167,20 @@ Próbálja meg alkalmazni ezeket a megoldásokat a projektjeiben még ma!
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging .NET-hez?**
-   - Ez egy hatékony könyvtár a .NET alkalmazásokban található képek feldolgozásához, amely több formátumot is támogat, beleértve a TIFF-et is.
+**Mi az Aspose.Imaging .NET-hez?**  
+Ez egy hatékony könyvtár a .NET alkalmazásokban található képek feldolgozásához, amely több formátumot is támogat, beleértve a TIFF-et is.
 
-2. **Hogyan tudom beállítani a pufferméretre vonatkozó tippet kép betöltésekor?**
-   - Használat `LoadOptions { BufferSizeHint = <size> }` hívás közben `Image.Load`.
+**Hogyan tudom beállítani a pufferméretre vonatkozó tippet kép betöltésekor?**  
+Használat `LoadOptions { BufferSizeHint = <size> }` hívás közben `Image.Load`.
 
-3. **Az Aspose.Imaging a TIFF-en kívül más képformátumokat is tud kezelni?**
-   - Igen, számos képformátumot támogat, beleértve a JPEG, PNG, BMP és egyebeket.
+**Az Aspose.Imaging a TIFF-en kívül más képformátumokat is tud kezelni?**  
+Igen, számos képformátumot támogat, beleértve a JPEG, PNG, BMP és egyebeket.
 
-4. **Vannak-e költségek az Aspose.Imaging használatának?**
-   - Ingyenes próbaverzióval kezdheted, de a teljes funkciók eléréséhez licencet kell vásárolnod.
+**Vannak-e költségek az Aspose.Imaging használatának?**  
+Ingyenes próbaverzióval kezdheted, de a teljes funkciók eléréséhez licencet kell vásárolnod.
 
-5. **Milyen előnyei vannak a TIFF képek alapértelmezett beállításokkal történő mentésének?**
-   - Ez biztosítja a képek kompatibilitását és minőségét anélkül, hogy kiterjedt konfigurációra lenne szükség.
+**Milyen előnyei vannak a TIFF képek alapértelmezett beállításokkal történő mentésének?**  
+Ez biztosítja a képek kompatibilitását és minőségét anélkül, hogy kiterjedt konfigurációra lenne szükség.
 
 ## Erőforrás
 - [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/)

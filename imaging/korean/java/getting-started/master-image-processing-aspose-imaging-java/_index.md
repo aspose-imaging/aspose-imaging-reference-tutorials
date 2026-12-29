@@ -189,19 +189,19 @@ try (TiffImage tiffImage = new TiffImage(outputSettings, newWidth, newHeight)) {
 
 ## FAQ 섹션
 
-1. **Aspose.Imaging이란 무엇인가요?**  
-   Java 애플리케이션에서 다양한 이미지 처리 작업을 처리하기 위한 강력한 라이브러리입니다.
+**Aspose.Imaging이란 무엇인가요?**  
+Java 애플리케이션에서 다양한 이미지 처리 작업을 처리하기 위한 강력한 라이브러리입니다.
 
-2. **Maven을 사용하여 Java용 Aspose.Imaging을 어떻게 설치합니까?**  
-   위에 제공된 종속성 스니펫을 추가하세요. `pom.xml`.
+**Maven을 사용하여 Java용 Aspose.Imaging을 어떻게 설치합니까?**  
+위에 제공된 종속성 스니펫을 추가하세요. `pom.xml`.
 
-3. **JPG 외의 이미지 크기를 조절할 수 있나요?**  
-   네, Aspose.Imaging은 PNG, BMP 등 다양한 형식을 지원합니다.
+**JPG 외의 이미지 크기를 조절할 수 있나요?**  
+네, Aspose.Imaging은 PNG, BMP 등 다양한 형식을 지원합니다.
 
-4. **최근접 이웃 리샘플링이란 무엇입니까?**  
-   크기 조정 시 가장 가까운 픽셀 값을 선택하여 선명한 모서리를 유지하는 방법입니다.
+**최근접 이웃 리샘플링이란 무엇입니까?**  
+크기 조정 시 가장 가까운 픽셀 값을 선택하여 선명한 모서리를 유지하는 방법입니다.
 
-5. **TIFF 프레임은 어떻게 이미지 관리를 개선합니까?**  
-   여러 이미지를 하나의 파일에 통합하면 관련 이미지의 대규모 컬렉션을 더 쉽게 처리하고 배포할 수 있습니다.
+**TIFF 프레임은 어떻게 이미지 관리를 개선합니까?**  
+여러 이미지를 하나의 파일에 통합하면 관련 이미지의 대규모 컬렉션을 더 쉽게 처리하고 배포할 수 있습니다.
 
 더 많은 리소스는 Aspose.Imaging의 리소스를 참조하세요. [선적 서류 비치](https://reference.aspose.com/imaging/java/) 그리고 그들의 탐험 [다운로드 페이지](https://releases.aspose.com/imaging/java/) 최신 업데이트를 확인하세요. 지원 문의는 다음 사이트를 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/imaging/14).

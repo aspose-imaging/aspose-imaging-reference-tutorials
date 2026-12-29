@@ -151,20 +151,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tải và n�
 - Khám phá tài liệu mở rộng và diễn đàn cộng đồng của Aspose.Imaging để được hỗ trợ thêm.
 
 ## Phần Câu hỏi thường gặp
-1. **Cách tốt nhất để xử lý các tệp TIFF lớn trong .NET là gì?**
-   - Sử dụng FileStreams với các thư viện như Aspose.Imaging đảm bảo quản lý bộ nhớ hiệu quả khi xử lý các tệp TIFF lớn.
 
-2. **Tôi có thể nối các khung TIFF không giống hệt nhau không?**
-   - Có, nhưng hãy đảm bảo rằng các khung tương thích để ghép nối; nếu không, bạn có thể cần xử lý bổ sung để chuẩn hóa chúng.
+**Cách tốt nhất để xử lý các tệp TIFF lớn trong .NET là gì?**  
+Sử dụng FileStreams với các thư viện như Aspose.Imaging đảm bảo quản lý bộ nhớ hiệu quả khi xử lý các tệp TIFF lớn.
 
-3. **Aspose.Imaging .NET có miễn phí sử dụng không?**
-   - Nó cung cấp bản dùng thử miễn phí với các tính năng hạn chế. Để có đầy đủ chức năng, hãy cân nhắc mua hoặc lấy giấy phép tạm thời.
+**Tôi có thể nối các khung TIFF không giống hệt nhau không?**  
+Có, nhưng hãy đảm bảo rằng các khung tương thích để ghép nối; nếu không, bạn có thể cần xử lý bổ sung để chuẩn hóa chúng.
 
-4. **Làm thế nào để tích hợp thao tác TIFF vào ứng dụng .NET hiện có?**
-   - Cài đặt gói Aspose.Imaging và làm theo hướng dẫn API của gói này để triển khai tải và xử lý hình ảnh trong logic ứng dụng của bạn.
+**Aspose.Imaging .NET có miễn phí sử dụng không?**  
+Nó cung cấp bản dùng thử miễn phí với các tính năng hạn chế. Để có đầy đủ chức năng, hãy cân nhắc mua hoặc lấy giấy phép tạm thời.
 
-5. **Một số lỗi thường gặp khi làm việc với tệp TIFF bằng Aspose.Imaging là gì?**
-   - Các vấn đề thường gặp bao gồm lỗi đường dẫn tệp, định dạng tệp không tương thích hoặc sử dụng sai phương pháp thư viện. Đảm bảo tất cả các đường dẫn đều chính xác và bạn đang tuân thủ chặt chẽ tài liệu chính thức.
+**Làm thế nào để tích hợp thao tác TIFF vào ứng dụng .NET hiện có?**  
+Cài đặt gói Aspose.Imaging và làm theo hướng dẫn API của gói này để triển khai tải và xử lý hình ảnh trong logic ứng dụng của bạn.
+
+**Một số lỗi thường gặp khi làm việc với tệp TIFF bằng Aspose.Imaging là gì?**  
+Các vấn đề thường gặp bao gồm lỗi đường dẫn tệp, định dạng tệp không tương thích hoặc sử dụng sai phương pháp thư viện. Đảm bảo tất cả các đường dẫn đều chính xác và bạn đang tuân thủ chặt chẽ tài liệu chính thức.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/imaging/net/)

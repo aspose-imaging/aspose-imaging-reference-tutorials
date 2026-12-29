@@ -200,20 +200,20 @@ Aspose.Imaging 的功能遠遠超過簡單的轉換。以下是一些實際應�
 
 ## 常見問題部分
 
-1. **使用 WebP 格式有什麼優點？**
-   - WebP 提供卓越的壓縮能力，可在不損失品質的情況下減少檔案大小。
+**使用 WebP 格式有什麼優點？**  
+WebP 提供卓越的壓縮能力，可在不損失品質的情況下減少檔案大小。
 
-2. **如何獲得 Aspose.Imaging 的免費許可證？**
-   - 申請臨時許可證 [Aspose的網站](https://purchase。aspose.com/temporary-license/).
+**如何獲得 Aspose.Imaging 的免費許可證？**  
+申請臨時許可證 [Aspose的網站](https://purchase。aspose.com/temporary-license/).
 
-3. **Aspose.Imaging 除了 WebP 和 GIF 之外還能處理其他影像格式嗎？**
-   - 是的，它支援多種格式，包括 JPEG、PNG、BMP、TIFF 等。
+**Aspose.Imaging 除了 WebP 和 GIF 之外還能處理其他影像格式嗎？**  
+是的，它支援多種格式，包括 JPEG、PNG、BMP、TIFF 等。
 
-4. **如果我的應用程式在圖像處理過程中崩潰，我該怎麼辦？**
-   - 確保使用正確的記憶體管理 `using` 語句並檢查程式碼中的異常。
+**如果我的應用程式在圖像處理過程中崩潰，我該怎麼辦？**  
+確保使用正確的記憶體管理 `using` 語句並檢查程式碼中的異常。
 
-5. **如何使用 Aspose.Imaging 提高影像轉換速度？**
-   - 利用批次和非同步操作來提高效能。
+**如何使用 Aspose.Imaging 提高影像轉換速度？**  
+利用批次和非同步操作來提高效能。
 
 ## 資源
 

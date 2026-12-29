@@ -270,20 +270,20 @@ Xin chúc mừng! Bạn đã học thành công cách chuyển đổi hình ản
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể chuyển đổi các định dạng hình ảnh khác bằng Aspose.Imaging không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng bao gồm JPEG, PNG, BMP, GIF, v.v.
+**Tôi có thể chuyển đổi các định dạng hình ảnh khác bằng Aspose.Imaging không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng bao gồm JPEG, PNG, BMP, GIF, v.v.
 
-2. **Một số vấn đề thường gặp khi chuyển đổi hình ảnh là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác, định dạng cài đặt trước không được hỗ trợ và rò rỉ bộ nhớ do quản lý tài nguyên không đúng cách.
+**Một số vấn đề thường gặp khi chuyển đổi hình ảnh là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác, định dạng cài đặt trước không được hỗ trợ và rò rỉ bộ nhớ do quản lý tài nguyên không đúng cách.
 
-3. **Làm thế nào để xử lý các tệp DjVu lớn một cách hiệu quả?**
-   - Sử dụng xử lý hàng loạt và tối ưu hóa cài đặt xuất để quản lý các tệp lớn một cách hiệu quả mà không tốn quá nhiều tài nguyên.
+**Làm thế nào để xử lý các tệp DjVu lớn một cách hiệu quả?**  
+Sử dụng xử lý hàng loạt và tối ưu hóa cài đặt xuất để quản lý các tệp lớn một cách hiệu quả mà không tốn quá nhiều tài nguyên.
 
-4. **Aspose.Imaging có phù hợp cho các tác vụ chuyển đổi hình ảnh khối lượng lớn không?**
-   - Chắc chắn rồi! Hiệu suất mạnh mẽ của nó khiến nó trở nên lý tưởng cho các tình huống xử lý hình ảnh phức tạp và khối lượng lớn.
+**Aspose.Imaging có phù hợp cho các tác vụ chuyển đổi hình ảnh khối lượng lớn không?**  
+Chắc chắn rồi! Hiệu suất mạnh mẽ của nó khiến nó trở nên lý tưởng cho các tình huống xử lý hình ảnh phức tạp và khối lượng lớn.
 
-5. **Tôi có thể sửa đổi độ sâu màu của tệp xuất TIFF không?**
-   - Có, bạn có thể cấu hình cài đặt độ sâu màu trong `TiffOptions` để phù hợp với nhu cầu của bạn.
+**Tôi có thể sửa đổi độ sâu màu của tệp xuất TIFF không?**  
+Có, bạn có thể cấu hình cài đặt độ sâu màu trong `TiffOptions` để phù hợp với nhu cầu của bạn.
 
 ## Tài nguyên
 

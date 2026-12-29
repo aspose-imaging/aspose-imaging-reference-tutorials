@@ -126,20 +126,20 @@ Het grijsschalen van DICOM-afbeeldingen met Aspose.Imaging Java is een eenvoudig
 
 ## FAQ-sectie
 
-**V1: Wat zijn de systeemvereisten voor het gebruik van Aspose.Imaging Java?**
-- Vereist JDK 8 of hoger en kan worden uitgevoerd op elk platform dat door Java wordt ondersteund.
+**V1: Wat zijn de systeemvereisten voor het gebruik van Aspose.Imaging Java?**  
+Vereist JDK 8 of hoger en kan worden uitgevoerd op elk platform dat door Java wordt ondersteund.
 
-**V2: Kan ik met deze configuratie ook niet-DICOM-afbeeldingen verwerken?**
-- Ja, Aspose.Imaging ondersteunt verschillende afbeeldingsformaten naast DICOM.
+**V2: Kan ik met deze configuratie ook niet-DICOM-afbeeldingen verwerken?**  
+Ja, Aspose.Imaging ondersteunt verschillende afbeeldingsformaten naast DICOM.
 
-**V3: Hoe kan ik grote afbeeldingsbestanden efficiënt verwerken?**
-- Maak gebruik van batchverwerking en optimaliseer het geheugengebruik zoals besproken in het gedeelte over prestaties.
+**V3: Hoe kan ik grote afbeeldingsbestanden efficiënt verwerken?**  
+Maak gebruik van batchverwerking en optimaliseer het geheugengebruik zoals besproken in het gedeelte over prestaties.
 
-**V4: Welke licentieopties zijn beschikbaar voor Aspose.Imaging Java?**
-- Opties zijn onder andere een gratis proefversie, een tijdelijke licentie ter evaluatie of de aanschaf van een volledige licentie.
+**V4: Welke licentieopties zijn beschikbaar voor Aspose.Imaging Java?**  
+Opties zijn onder andere een gratis proefversie, een tijdelijke licentie ter evaluatie of de aanschaf van een volledige licentie.
 
-**V5: Zijn er beperkingen aan de grijstintenfunctie?**
-- De functie is over het algemeen robuust, maar test het altijd met uw specifieke afbeeldingstypen en gegevens.
+**V5: Zijn er beperkingen aan de grijstintenfunctie?**  
+De functie is over het algemeen robuust, maar test het altijd met uw specifieke afbeeldingstypen en gegevens.
 
 ## Bronnen
 

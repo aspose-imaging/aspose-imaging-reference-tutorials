@@ -113,16 +113,22 @@ Aprendió a aplicar el filtro Paeth a imágenes PNG con Aspose.Imaging en .NET, 
 - Considere integrar esta solución en aplicaciones o flujos de trabajo más grandes.
 ¿Listo para poner en práctica estas habilidades? ¡Implementa la solución ahora y disfruta de imágenes PNG optimizadas en tus proyectos!
 ## Sección de preguntas frecuentes
-1. **¿Qué es el filtro Paeth y por qué usarlo con archivos PNG?**
-   - El filtro Paeth es una técnica de compresión que optimiza los archivos PNG al reducir la redundancia sin pérdida de calidad.
-2. **¿Puedo aplicar otros filtros usando Aspose.Imaging?**
-   - Sí, Aspose.Imaging admite varios tipos de filtros para diferentes necesidades de optimización.
-3. **¿Es suficiente la prueba gratuita de Aspose.Imaging para proyectos a gran escala?**
-   - La prueba gratuita ofrece una funcionalidad limitada; considere comprar una licencia para un uso extensivo.
-4. **¿Cómo manejo los errores durante el procesamiento de imágenes?**
-   - Implemente un manejo de errores robusto utilizando bloques try-catch y valide las rutas de archivos antes de las operaciones.
-5. **¿Existen alternativas a Aspose.Imaging para la optimización PNG en .NET?**
-   - Si bien existen otras bibliotecas, Aspose.Imaging ofrece funciones integrales diseñadas para la manipulación avanzada de imágenes.
+
+**¿Qué es el filtro Paeth y por qué usarlo con archivos PNG?**  
+El filtro Paeth es una técnica de compresión que optimiza los archivos PNG al reducir la redundancia sin pérdida de calidad.
+
+**¿Puedo aplicar otros filtros usando Aspose.Imaging?**  
+Sí, Aspose.Imaging admite varios tipos de filtros para diferentes necesidades de optimización.
+
+**¿Es suficiente la prueba gratuita de Aspose.Imaging para proyectos a gran escala?**  
+La prueba gratuita ofrece una funcionalidad limitada; considere comprar una licencia para un uso extensivo.
+
+**¿Cómo manejo los errores durante el procesamiento de imágenes?**  
+Implemente un manejo de errores robusto utilizando bloques try-catch y valide las rutas de archivos antes de las operaciones.
+
+**¿Existen alternativas a Aspose.Imaging para la optimización PNG en .NET?**  
+Si bien existen otras bibliotecas, Aspose.Imaging ofrece funciones integrales diseñadas para la manipulación avanzada de imágenes.
+
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - **Descargar**: [Últimos lanzamientos de Aspose.Imaging](https://releases.aspose.com/imaging/net/)

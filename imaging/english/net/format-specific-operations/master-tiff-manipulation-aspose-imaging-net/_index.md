@@ -147,20 +147,20 @@ Explore more features of Aspose.Imaging or integrate these capabilities into you
 
 ## FAQ Section
 
-1. **What is the difference between copying and renaming a TIFF file?**  
-   Copying creates an exact duplicate, while renaming provides a new name for better organization without altering content.
+**What is the difference between copying and renaming a TIFF file?**  
+Copying creates an exact duplicate, while renaming provides a new name for better organization without altering content.
 
-2. **Can I modify other image formats using Aspose.Imaging .NET?**  
-   Yes, it supports various formats including JPEG, PNG, GIF, BMP, and more.
+**Can I modify other image formats using Aspose.Imaging .NET?**  
+Yes, it supports various formats including JPEG, PNG, GIF, BMP, and more.
 
-3. **How do I handle large TIFF files efficiently?**  
-   Utilize Aspose.Imaging's memory management features to process large images without consuming excessive resources.
+**How do I handle large TIFF files efficiently?**  
+Utilize Aspose.Imaging's memory management features to process large images without consuming excessive resources.
 
-4. **Is there a way to batch process multiple TIFF images?**  
-   Yes, implement loops or parallel processing for handling batches of images.
+**Is there a way to batch process multiple TIFF images?**  
+Yes, implement loops or parallel processing for handling batches of images.
 
-5. **What if I encounter errors during image modification?**  
-   Check file permissions and ensure all paths are correct. Refer to Aspose's documentation for troubleshooting tips.
+**What if I encounter errors during image modification?**  
+Check file permissions and ensure all paths are correct. Refer to Aspose's documentation for troubleshooting tips.
 
 ## Resources
 - [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/net/)

@@ -268,20 +268,20 @@ Nyugodtan kísérletezzen és alkalmazza ezeket a módszereket a következő pro
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Imaging programot Java-hoz?**
-   - Használja a Mavent, a Gradle-t vagy a közvetlen letöltést a fent leírtak szerint.
+**Hogyan telepíthetem az Aspose.Imaging programot Java-hoz?**  
+Használja a Mavent, a Gradle-t vagy a közvetlen letöltést a fent leírtak szerint.
 
-2. **Milyen fájlformátumokat támogat az Aspose.Imaging?**
-   - Az Aspose.Imaging számos formátumot támogat, beleértve a BMP, GIF, JPEG, PNG és WMF fájlokat.
+**Milyen fájlformátumokat támogat az Aspose.Imaging?**  
+Az Aspose.Imaging számos formátumot támogat, beleértve a BMP, GIF, JPEG, PNG és WMF fájlokat.
 
-3. **Használhatom az Aspose.Imaging-et kereskedelmi projektekhez?**
-   - Igen, de győződjön meg arról, hogy rendelkezik a megfelelő jogosítvánnyal.
+**Használhatom az Aspose.Imaging-et kereskedelmi projektekhez?**  
+Igen, de győződjön meg arról, hogy rendelkezik a megfelelő jogosítvánnyal.
 
-4. **Hogyan kezelhetem a licencelési problémákat az Aspose.Imaging használatával?**
-   - Kezdje ingyenes próbaverzióval, vagy igényeljen ideiglenes licencet a funkciók vásárlás előtti kipróbálásához.
+**Hogyan kezelhetem a licencelési problémákat az Aspose.Imaging használatával?**  
+Kezdje ingyenes próbaverzióval, vagy igényeljen ideiglenes licencet a funkciók vásárlás előtti kipróbálásához.
 
-5. **Mit tegyek, ha lassú a grafikai renderelésem?**
-   - Optimalizálja az erőforrás-felhasználást az objektumok újrafelhasználásával és a memória hatékony kezelésével.
+**Mit tegyek, ha lassú a grafikai renderelésem?**  
+Optimalizálja az erőforrás-felhasználást az objektumok újrafelhasználásával és a memória hatékony kezelésével.
 
 ## Erőforrás
 

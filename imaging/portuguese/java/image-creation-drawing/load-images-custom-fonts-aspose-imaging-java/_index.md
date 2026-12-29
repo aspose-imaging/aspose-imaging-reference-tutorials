@@ -168,20 +168,20 @@ Os próximos passos podem incluir explorar recursos mais avançados do Aspose.Im
 
 ## Seção de perguntas frequentes (H2)
 
-1. **Como posso garantir que minhas fontes sejam carregadas corretamente?**
-   - Certifique-se de que o diretório de fontes esteja acessível e que os caminhos estejam corretos.
-   
-2. **O que acontece se uma fonte personalizada não for encontrada?**
-   - A biblioteca pode retornar às fontes padrão do sistema, resultando em possíveis inconsistências.
+**Como posso garantir que minhas fontes sejam carregadas corretamente?**  
+Certifique-se de que o diretório de fontes esteja acessível e que os caminhos estejam corretos.
 
-3. **Este recurso pode lidar com arquivos de imagem grandes de forma eficiente?**
-   - Sim, com o gerenciamento adequado de recursos, o Aspose.Imaging lida bem com arquivos grandes.
+**O que acontece se uma fonte personalizada não for encontrada?**  
+A biblioteca pode retornar às fontes padrão do sistema, resultando em possíveis inconsistências.
 
-4. **É possível usar outros formatos de arquivo além do EMF?**
-   - Com certeza! O Aspose.Imaging suporta uma variedade de formatos vetoriais e raster.
+**Este recurso pode lidar com arquivos de imagem grandes de forma eficiente?**  
+Sim, com o gerenciamento adequado de recursos, o Aspose.Imaging lida bem com arquivos grandes.
 
-5. **Como soluciono problemas de carregamento?**
-   - Verifique os caminhos das fontes e certifique-se de que elas estejam em um formato legível (por exemplo, TTF, OTF).
+**É possível usar outros formatos de arquivo além do EMF?**  
+Com certeza! O Aspose.Imaging suporta uma variedade de formatos vetoriais e raster.
+
+**Como soluciono problemas de carregamento?**  
+Verifique os caminhos das fontes e certifique-se de que elas estejam em um formato legível (por exemplo, TTF, OTF).
 
 ## Recursos
 

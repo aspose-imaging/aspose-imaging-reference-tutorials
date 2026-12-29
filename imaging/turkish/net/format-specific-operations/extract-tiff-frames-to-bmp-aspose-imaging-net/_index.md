@@ -148,16 +148,21 @@ Artık Aspose.Imaging .NET kullanarak bir TIFF görüntüsünden kareleri nasıl
 **Sonraki Adımlar**: Bu özelliği mevcut bir projeye entegre etmeyi deneyin veya daha gelişmiş görüntü işleme görevleri için Aspose.Imaging'in ek yeteneklerini keşfedin.
 
 ## SSS Bölümü
-1. **Büyük TIFF dosyalarıyla başa çıkmanın en iyi yolu nedir?**
-   - Çerçeve ayıklamayı kullanarak dosyayı parçalara ayırın ve bellek kullanımını etkili bir şekilde yönetmek için çerçeveleri tek tek işleyin.
-2. **Standart dışı TIFF formatlarını çıkarabilir miyim?**
-   - Evet, Aspose.Imaging çok çeşitli TIFF formatlarını destekler; özel durumlar için belgeleri kontrol edin.
-3. **Geçici ehliyet nasıl alınır?**
-   - Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
-4. **Aspose.Imaging'i kullanmak için sistem gereksinimleri nelerdir?**
-   - Sisteminizde .NET Framework veya .NET Core/5+'ın yüklü olduğundan emin olun.
-5. **Çıkarabileceğim kare sayısında bir sınır var mı?**
-   - Doğal bir sınır yoktur, ancak performans görüntü boyutuna ve sistem kaynaklarına bağlı olarak değişebilir.
+
+**Büyük TIFF dosyalarıyla başa çıkmanın en iyi yolu nedir?**  
+Çerçeve ayıklamayı kullanarak dosyayı parçalara ayırın ve bellek kullanımını etkili bir şekilde yönetmek için çerçeveleri tek tek işleyin.
+
+**Standart dışı TIFF formatlarını çıkarabilir miyim?**  
+Evet, Aspose.Imaging çok çeşitli TIFF formatlarını destekler; özel durumlar için belgeleri kontrol edin.
+
+**Geçici ehliyet nasıl alınır?**  
+Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
+
+**Aspose.Imaging'i kullanmak için sistem gereksinimleri nelerdir?**  
+Sisteminizde .NET Framework veya .NET Core/5+'ın yüklü olduğundan emin olun.
+
+**Çıkarabileceğim kare sayısında bir sınır var mı?**  
+Doğal bir sınır yoktur, ancak performans görüntü boyutuna ve sistem kaynaklarına bağlı olarak değişebilir.
 
 ## Kaynaklar
 - [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/)

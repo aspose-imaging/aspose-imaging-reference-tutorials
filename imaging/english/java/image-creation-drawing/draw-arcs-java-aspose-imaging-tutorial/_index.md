@@ -162,20 +162,20 @@ In this tutorial, we've covered how to draw arcs on images using Aspose.Imaging 
 
 ## FAQ Section
 
-1. **What is Aspose.Imaging?**
-   - Aspose.Imaging is a comprehensive library for image processing in Java and other languages.
-   
-2. **Can I use Aspose.Imaging without purchasing a license?**
-   - Yes, you can start with a free trial to explore its features.
+**What is Aspose.Imaging?**  
+Aspose.Imaging is a comprehensive library for image processing in Java and other languages.
 
-3. **How do I save the output image?**
-   - Use the `save` method on your Image object, specifying the file path and format.
+**Can I use Aspose.Imaging without purchasing a license?**  
+Yes, you can start with a free trial to explore its features.
 
-4. **What are the primary use cases for drawing arcs in images?**
-   - Applications include graphic design enhancements, data visualization, and UI component creation.
+**How do I save the output image?**  
+Use the `save` method on your Image object, specifying the file path and format.
 
-5. **Is Aspose.Imaging suitable for large-scale image processing tasks?**
-   - Yes, it is designed to handle extensive image manipulation efficiently.
+**What are the primary use cases for drawing arcs in images?**  
+Applications include graphic design enhancements, data visualization, and UI component creation.
+
+**Is Aspose.Imaging suitable for large-scale image processing tasks?**  
+Yes, it is designed to handle extensive image manipulation efficiently.
 
 ## Resources
 

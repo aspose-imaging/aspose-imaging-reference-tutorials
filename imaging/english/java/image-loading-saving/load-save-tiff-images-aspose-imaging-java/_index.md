@@ -151,20 +151,20 @@ In this tutorial, we explored how to effectively load and save TIFF images using
 
 ## FAQ Section
 
-1. **What is the primary use of Aspose.Imaging Java?**
-   - It's used for advanced image processing, including loading, manipulating, and saving images in various formats.
+**What is the primary use of Aspose.Imaging Java?**  
+It's used for advanced image processing, including loading, manipulating, and saving images in various formats.
 
-2. **How do I handle large TIFF files efficiently?**
-   - Utilize memory-efficient methods like streaming and batch processing.
+**How do I handle large TIFF files efficiently?**  
+Utilize memory-efficient methods like streaming and batch processing.
 
-3. **Can I use Aspose.Imaging Java without a license?**
-   - Yes, but with limitations. Consider applying for a temporary or full license for expanded capabilities.
+**Can I use Aspose.Imaging Java without a license?**  
+Yes, but with limitations. Consider applying for a temporary or full license for expanded capabilities.
 
-4. **What other formats does Aspose.Imaging support?**
-   - It supports numerous image formats including PNG, JPEG, BMP, and more.
+**What other formats does Aspose.Imaging support?**  
+It supports numerous image formats including PNG, JPEG, BMP, and more.
 
-5. **Where can I find further documentation on TiffOptions configurations?**
-   - Visit the [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/java/) for detailed guides and API references.
+**Where can I find further documentation on TiffOptions configurations?**  
+Visit the [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/java/) for detailed guides and API references.
 
 ## Resources
 

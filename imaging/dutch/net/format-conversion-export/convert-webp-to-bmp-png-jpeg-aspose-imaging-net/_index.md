@@ -147,20 +147,20 @@ Klaar om het uit te proberen? Implementeer deze oplossingen en ontdek hoe ze de 
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Imaging .NET gebruikt?**
-   - Het is een krachtige bibliotheek voor het beheren en manipuleren van afbeeldingen in .NET-toepassingen, met ondersteuning voor een breed scala aan formaten, waaronder conversies.
+**Waarvoor wordt Aspose.Imaging .NET gebruikt?**  
+Het is een krachtige bibliotheek voor het beheren en manipuleren van afbeeldingen in .NET-toepassingen, met ondersteuning voor een breed scala aan formaten, waaronder conversies.
 
-2. **Kan ik grote hoeveelheden WebP-bestanden met deze methode converteren?**
-   - Ja, u kunt het proces binnen lussen automatiseren om meerdere bestanden efficiënt te verwerken.
+**Kan ik grote hoeveelheden WebP-bestanden met deze methode converteren?**  
+Ja, u kunt het proces binnen lussen automatiseren om meerdere bestanden efficiënt te verwerken.
 
-3. **Is Aspose.Imaging compatibel met alle .NET-versies?**
-   - Het ondersteunt zowel .NET Framework als .NET Core/5+, waardoor het veelzijdig is voor verschillende projectomgevingen.
+**Is Aspose.Imaging compatibel met alle .NET-versies?**  
+Het ondersteunt zowel .NET Framework als .NET Core/5+, waardoor het veelzijdig is voor verschillende projectomgevingen.
 
-4. **Wat zijn de voordelen van het converteren van WebP naar JPEG of PNG?**
-   - Deze formaten bieden een bredere compatibiliteit op verschillende platforms en in verschillende toepassingen, waardoor de toegankelijkheid wordt verbeterd.
+**Wat zijn de voordelen van het converteren van WebP naar JPEG of PNG?**  
+Deze formaten bieden een bredere compatibiliteit op verschillende platforms en in verschillende toepassingen, waardoor de toegankelijkheid wordt verbeterd.
 
-5. **Hoe kan ik fouten tijdens de afbeeldingconversie oplossen?**
-   - Implementeer try-catch-blokken in uw conversiecode om uitzonderingen te beheren en problemen effectief op te lossen.
+**Hoe kan ik fouten tijdens de afbeeldingconversie oplossen?**  
+Implementeer try-catch-blokken in uw conversiecode om uitzonderingen te beheren en problemen effectief op te lossen.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Imaging .NET-referentie](https://reference.aspose.com/imaging/net/)

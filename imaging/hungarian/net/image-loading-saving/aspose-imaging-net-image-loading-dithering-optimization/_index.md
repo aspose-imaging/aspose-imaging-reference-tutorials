@@ -137,16 +137,20 @@ Készen áll a kezdésre? Merüljön el a megoldások megvalósításában, és 
 
 ## GYIK szekció
 
-1. **Mi a memóriaoptimalizálás a képbetöltés során?**
-   - Ez magában foglalja a memóriahasználat korlátozását a képfeldolgozás során a hatékonyság növelése érdekében.
-2. **Hogyan javítja a dithering a képminőséget?**
-   - A dithering segít a kép palettáján nem szereplő színek szimulálásában, növelve a vizuális hűséget.
-3. **Használhatom az Aspose.Imaging-et kereskedelmi projektekhez?**
-   - Igen, de hosszú távú használathoz érvényes jogosítvány szükséges.
-4. **Milyen gyakori problémák merülnek fel memóriakorlátos képek betöltésekor?**
-   - Gyakori problémák közé tartoznak a helytelen fájlelérési utak és a nem megfelelő pufferméret.
-5. **Hogyan javíthatom ki a dithering hibákat az Aspose.Imagingben?**
-   - Győződjön meg arról, hogy a képformátum támogatja a kívánt színátalakításokat, és ellenőrizze az algoritmus kompatibilitását.
+**Mi a memóriaoptimalizálás a képbetöltés során?**  
+Ez magában foglalja a memóriahasználat korlátozását a képfeldolgozás során a hatékonyság növelése érdekében.
+
+**Hogyan javítja a dithering a képminőséget?**  
+A dithering segít a kép palettáján nem szereplő színek szimulálásában, növelve a vizuális hűséget.
+
+**Használhatom az Aspose.Imaging-et kereskedelmi projektekhez?**  
+Igen, de hosszú távú használathoz érvényes jogosítvány szükséges.
+
+**Milyen gyakori problémák merülnek fel memóriakorlátos képek betöltésekor?**  
+Gyakori problémák közé tartoznak a helytelen fájlelérési utak és a nem megfelelő pufferméret.
+
+**Hogyan javíthatom ki a dithering hibákat az Aspose.Imagingben?**  
+Győződjön meg arról, hogy a képformátum támogatja a kívánt színátalakításokat, és ellenőrizze az algoritmus kompatibilitását.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Imaging .NET dokumentáció](https://reference.aspose.com/imaging/net/)

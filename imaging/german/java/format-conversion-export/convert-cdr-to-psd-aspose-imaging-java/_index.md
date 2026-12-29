@@ -189,8 +189,6 @@ A: Ja, Aspose.Imaging unterstützt eine breite Palette von Bildformaten. Weitere
 **F: Wo finde ich Hilfe, wenn Probleme auftreten?**  
 A: Besuchen Sie das **[Aspose‑Support‑Forum](https://forum.aspose.com/c/imaging/14)** für Unterstützung durch die Community und Aspose‑Experten.
 
-## Häufig gestellte Fragen
-
 **F: Bleibt der Text editierbar?**  
 A: Wenn das ursprüngliche CDR den Text als separate Objekte enthält, kann Aspose.Imaging diese als editierbare Textebenen im PSD erhalten.
 

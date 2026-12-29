@@ -154,20 +154,20 @@ Aspose.Imaging ile daha rahat hale geldikçe, görüntü dönüştürme veya gel
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for .NET nedir?**
-   - Yay çizimi de dahil olmak üzere çeşitli işlemleri destekleyen kapsamlı bir görüntü işleme kütüphanesidir.
+**Aspose.Imaging for .NET nedir?**  
+Yay çizimi de dahil olmak üzere çeşitli işlemleri destekleyen kapsamlı bir görüntü işleme kütüphanesidir.
 
-2. **Aspose.Imaging'i Linux veya macOS'ta kullanabilir miyim?**
-   - Evet, platformlar arasıdır ve .NET Core'u destekleyen her türlü ortamda kullanılabilir.
+**Aspose.Imaging'i Linux veya macOS'ta kullanabilir miyim?**  
+Evet, platformlar arasıdır ve .NET Core'u destekleyen her türlü ortamda kullanılabilir.
 
-3. **Aspose.Imaging için lisanslamayı nasıl yönetebilirim?**
-   - Ücretsiz denemeyle başlayın ve gerekirse geçici lisans başvurusunda bulunun. Ticari projeler için bir lisans satın alın.
+**Aspose.Imaging için lisanslamayı nasıl yönetebilirim?**  
+Ücretsiz denemeyle başlayın ve gerekirse geçici lisans başvurusunda bulunun. Ticari projeler için bir lisans satın alın.
 
-4. **Aspose.Imaging hangi görüntü formatlarını destekliyor?**
-   - BMP, PNG, JPEG, GIF, TIFF ve daha fazlasını destekler.
+**Aspose.Imaging hangi görüntü formatlarını destekliyor?**  
+BMP, PNG, JPEG, GIF, TIFF ve daha fazlasını destekler.
 
-5. **Aspose.Imaging kullanırken performansı nasıl optimize edebilirim?**
-   - Nesneleri derhal elden çıkarın ve .NET bellek yönetiminin en iyi uygulamalarını izleyin.
+**Aspose.Imaging kullanırken performansı nasıl optimize edebilirim?**  
+Nesneleri derhal elden çıkarın ve .NET bellek yönetiminin en iyi uygulamalarını izleyin.
 
 ## Kaynaklar
 

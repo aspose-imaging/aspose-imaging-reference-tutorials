@@ -170,20 +170,20 @@ As next steps, consider exploring additional features like resizing, color adjus
 
 ## FAQ Section
 
-**Q1: How do I get started with Aspose.Imaging for Java?**
-- Start by adding it as a dependency using Maven or Gradle and download the necessary license file from their official site.
+**Q1: How do I get started with Aspose.Imaging for Java?**  
+Start by adding it as a dependency using Maven or Gradle and download the necessary license file from their official site.
 
-**Q2: What are some common issues when caching images?**
-- Ensure that you have sufficient memory available, especially when dealing with high-resolution images. Caching can increase memory usage significantly.
+**Q2: What are some common issues when caching images?**  
+Ensure that you have sufficient memory available, especially when dealing with high-resolution images. Caching can increase memory usage significantly.
 
-**Q3: Can I use Aspose.Imaging for batch processing of multiple images?**
-- Yes, the library supports batch operations by iterating over image collections and applying desired transformations or caching strategies.
+**Q3: Can I use Aspose.Imaging for batch processing of multiple images?**  
+Yes, the library supports batch operations by iterating over image collections and applying desired transformations or caching strategies.
 
-**Q4: Is Aspose.Imaging free to use?**
-- You can download a trial version with limited capabilities. For full functionality, you'll need to acquire a license.
+**Q4: Is Aspose.Imaging free to use?**  
+You can download a trial version with limited capabilities. For full functionality, you'll need to acquire a license.
 
-**Q5: How do I handle images in different formats using Aspose.Imaging?**
-- The library supports numerous formats out-of-the-box, allowing for seamless conversion and manipulation regardless of the source format.
+**Q5: How do I handle images in different formats using Aspose.Imaging?**  
+The library supports numerous formats out-of-the-box, allowing for seamless conversion and manipulation regardless of the source format.
 
 ## Resources
 

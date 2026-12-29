@@ -128,16 +128,21 @@ Most már elsajátítottad az indexelt PSD fájlok létrehozásának alapjait az
 Készen állsz a további felfedezésre? Próbáld ki a megoldást egy valós helyzetben!
 
 ## GYIK szekció
-1. **Mi az Aspose.Imaging .NET-hez?**
-   - Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára a képformátumok, beleértve a PSD fájlokat is, kezelését.
-2. **Használhatom az Aspose.Imaging-et kereskedelmi projektekhez?**
-   - Igen, de ehhez be kell szerezned a megfelelő engedélyt [Aspose](https://purchase.aspose.com/buy).
-3. **Hogyan csökkenthetem a PSD fájl méretét az Aspose.Imaging segítségével?**
-   - Használjon RLE tömörítést és indexelt színeket a fájlméretek hatékony minimalizálásához.
-4. **Milyen alternatívái vannak az Aspose.Imaging for .NET-nek?**
-   - Fontolja meg az olyan könyvtárakat, mint az ImageMagick vagy a Magick.NET, az Ön konkrét igényeitől függően.
-5. **Hogyan kezelhetek nagy képeket az Aspose.Imaging segítségével?**
-   - Optimalizálja a memóriahasználatot az objektumok megfelelő eltávolításával és hatékony tömörítési módszerek használatával.
+
+**Mi az Aspose.Imaging .NET-hez?**  
+Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára a képformátumok, beleértve a PSD fájlokat is, kezelését.
+
+**Használhatom az Aspose.Imaging-et kereskedelmi projektekhez?**  
+Igen, de ehhez be kell szerezned a megfelelő engedélyt [Aspose](https://purchase.aspose.com/buy).
+
+**Hogyan csökkenthetem a PSD fájl méretét az Aspose.Imaging segítségével?**  
+Használjon RLE tömörítést és indexelt színeket a fájlméretek hatékony minimalizálásához.
+
+**Milyen alternatívái vannak az Aspose.Imaging for .NET-nek?**  
+Fontolja meg az olyan könyvtárakat, mint az ImageMagick vagy a Magick.NET, az Ön konkrét igényeitől függően.
+
+**Hogyan kezelhetek nagy képeket az Aspose.Imaging segítségével?**  
+Optimalizálja a memóriahasználatot az objektumok megfelelő eltávolításával és hatékony tömörítési módszerek használatával.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Imaging .NET-hez](https://reference.aspose.com/imaging/net/)

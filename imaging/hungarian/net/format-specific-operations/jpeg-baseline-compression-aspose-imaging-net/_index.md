@@ -125,16 +125,20 @@ Készen állsz arra, hogy képfeldolgozási készségeidet a következő szintre
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Imaging for .NET-et?**
-   - Használja a NuGet-et vagy a CLI-t a korábban bemutatott módon.
-2. **Használható az alap tömörítés minden JPEG képhez?**
-   - Igen, de mindig tesztelj, hogy a minőség megfelel-e az elvárásaidnak.
-3. **Milyen előnyei vannak a pufferméret-tippek használatának?**
-   - Segítenek optimalizálni a memóriahasználatot a képfeldolgozás során.
-4. **Hogyan kezelhetek hatékonyan nagy képmennyiségeket?**
-   - Vegye figyelembe az aszinkron feldolgozási és kötegelt kezelési technikákat.
-5. **Lehetséges automatizálni a JPEG tömörítést egy CI/CD folyamatban?**
-   - Igen, integráld az Aspose.Imaging-et a build szkriptekbe az automatizált feladatokhoz.
+**Hogyan telepíthetem az Aspose.Imaging for .NET-et?**  
+Használja a NuGet-et vagy a CLI-t a korábban bemutatott módon.
+
+**Használható az alap tömörítés minden JPEG képhez?**  
+Igen, de mindig tesztelj, hogy a minőség megfelel-e az elvárásaidnak.
+
+**Milyen előnyei vannak a pufferméret-tippek használatának?**  
+Segítenek optimalizálni a memóriahasználatot a képfeldolgozás során.
+
+**Hogyan kezelhetek hatékonyan nagy képmennyiségeket?**  
+Vegye figyelembe az aszinkron feldolgozási és kötegelt kezelési technikákat.
+
+**Lehetséges automatizálni a JPEG tömörítést egy CI/CD folyamatban?**  
+Igen, integráld az Aspose.Imaging-et a build szkriptekbe az automatizált feladatokhoz.
 
 ## Erőforrás
 - [Aspose.Imaging .NET dokumentáció](https://reference.aspose.com/imaging/net/)

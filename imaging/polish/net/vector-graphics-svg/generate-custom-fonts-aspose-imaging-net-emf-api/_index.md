@@ -155,20 +155,20 @@ Gotowy, aby rozwinąć swoje umiejętności? Wdróż te techniki i zobacz, jak p
 
 ## Sekcja FAQ
 
-1. **Jaki jest główny cel określania niestandardowych czcionek w obrazach EMF?**
-   - Niestandardowe renderowanie czcionek pozwala na precyzyjną kontrolę wyglądu tekstu, co ma kluczowe znaczenie dla spójności marki i projektu w różnych mediach.
+**Jaki jest główny cel określania niestandardowych czcionek w obrazach EMF?**  
+Niestandardowe renderowanie czcionek pozwala na precyzyjną kontrolę wyglądu tekstu, co ma kluczowe znaczenie dla spójności marki i projektu w różnych mediach.
 
-2. **Czy mogę używać dowolnej czcionki z Aspose.Imaging?**
-   - Tak, pod warunkiem, że plik czcionki jest dostępny w zdefiniowanym folderze czcionek i jest zgodny z możliwościami obsługi czcionek w środowisku .NET.
+**Czy mogę używać dowolnej czcionki z Aspose.Imaging?**  
+Tak, pod warunkiem, że plik czcionki jest dostępny w zdefiniowanym folderze czcionek i jest zgodny z możliwościami obsługi czcionek w środowisku .NET.
 
-3. **Co zrobić, jeśli mój renderowany obraz jest zniekształcony?**
-   - Sprawdź właściwości czcionki, takie jak rozmiar i indeksy glifów, pod kątem niespójności lub błędów w konfiguracji.
+**Co zrobić, jeśli mój renderowany obraz jest zniekształcony?**  
+Sprawdź właściwości czcionki, takie jak rozmiar i indeksy glifów, pod kątem niespójności lub błędów w konfiguracji.
 
-4. **Jak mogę zoptymalizować wydajność podczas przetwarzania dużej liczby obrazów?**
-   - Wprowadź buforowanie, wykorzystaj techniki przesyłania strumieniowego i zapewnij właściwą utylizację zasobów, aby efektywnie zarządzać pamięcią.
+**Jak mogę zoptymalizować wydajność podczas przetwarzania dużej liczby obrazów?**  
+Wprowadź buforowanie, wykorzystaj techniki przesyłania strumieniowego i zapewnij właściwą utylizację zasobów, aby efektywnie zarządzać pamięcią.
 
-5. **Czy istnieją ograniczenia co do liczby czcionek, których mogę używać?**
-   - Nie ma tu żadnych ograniczeń, ale zarządzanie zasobami staje się kluczowe w miarę zwiększania wykorzystania czcionek.
+**Czy istnieją ograniczenia co do liczby czcionek, których mogę używać?**  
+Nie ma tu żadnych ograniczeń, ale zarządzanie zasobami staje się kluczowe w miarę zwiększania wykorzystania czcionek.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/imaging/net/)

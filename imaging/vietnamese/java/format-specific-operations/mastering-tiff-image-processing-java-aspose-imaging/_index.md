@@ -218,20 +218,20 @@ Bạn đã học cách khai thác sức mạnh của Aspose.Imaging for Java đ�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tệp TIFF là gì?**
-   - TIFF (Định dạng tệp hình ảnh có gắn thẻ) là định dạng linh hoạt, dễ thích ứng để lưu trữ hình ảnh có thể bao gồm nhiều trang và nhiều lớp thông tin.
+**Tệp TIFF là gì?**  
+TIFF (Định dạng tệp hình ảnh có gắn thẻ) là định dạng linh hoạt, dễ thích ứng để lưu trữ hình ảnh có thể bao gồm nhiều trang và nhiều lớp thông tin.
 
-2. **Làm thế nào tôi có thể xử lý các tệp TIFF lớn một cách hiệu quả?**
-   - Sử dụng tính năng quản lý bộ nhớ của Aspose.Imaging và tối ưu hóa mã của bạn để xử lý các tệp lớn mà không hết tài nguyên.
+**Làm thế nào tôi có thể xử lý các tệp TIFF lớn một cách hiệu quả?**  
+Sử dụng tính năng quản lý bộ nhớ của Aspose.Imaging và tối ưu hóa mã của bạn để xử lý các tệp lớn mà không hết tài nguyên.
 
-3. **Tôi có thể xử lý tệp TIFF trong các ứng dụng thời gian thực không?**
-   - Có, với khả năng quản lý tài nguyên và tối ưu hóa phù hợp, bạn có thể kết hợp xử lý TIFF vào các ứng dụng thời gian thực.
+**Tôi có thể xử lý tệp TIFF trong các ứng dụng thời gian thực không?**  
+Có, với khả năng quản lý tài nguyên và tối ưu hóa phù hợp, bạn có thể kết hợp xử lý TIFF vào các ứng dụng thời gian thực.
 
-4. **Những hạn chế khi sử dụng Aspose.Imaging cho Java là gì?**
-   - Mặc dù mạnh mẽ, hãy đảm bảo hệ thống của bạn đáp ứng các yêu cầu cần thiết để tránh tình trạng tắc nghẽn hiệu suất, đặc biệt là với các tệp lớn.
+**Những hạn chế khi sử dụng Aspose.Imaging cho Java là gì?**  
+Mặc dù mạnh mẽ, hãy đảm bảo hệ thống của bạn đáp ứng các yêu cầu cần thiết để tránh tình trạng tắc nghẽn hiệu suất, đặc biệt là với các tệp lớn.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Imaging ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/imaging/java/) và khám phá các diễn đàn cộng đồng để được hỗ trợ và biết thêm thông tin.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Imaging ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/imaging/java/) và khám phá các diễn đàn cộng đồng để được hỗ trợ và biết thêm thông tin.
 
 ## Tài nguyên
 

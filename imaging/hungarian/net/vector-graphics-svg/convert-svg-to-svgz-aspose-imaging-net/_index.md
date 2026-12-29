@@ -126,17 +126,20 @@ Megtanultad, hogyan konvertálhatsz egy SVG fájlt tömörített SVGZ formátumb
 
 ## GYIK szekció
 
-1. **Mi az SVGZ?**
-   - Az SVGZ az SVG fájlok tömörített változata, amely megőrzi a vektorgrafikák minőségét, miközben csökkenti a fájlméretet.
-   
-2. **Ingyenesen használhatom az Aspose.Imaging-et?**
-   - Igen, ingyenes próbaverzióval kezdheted az alapfunkciók tesztelését.
-3. **Hogyan kezeljek nagy képmennyiségeket?**
-   - Optimalizálja az egyes képeket, és gondoskodjon a hatékony memóriakezelési gyakorlatok alkalmazásáról.
-4. **Széles körben támogatott az SVGZ a böngészőkben?**
-   - A legtöbb modern böngésző támogatja az SVGZ-t; azonban ellenőrizze a kompatibilitást a célközönség eszközeivel.
-5. **Tömöríthetek más képformátumokat az Aspose.Imaging segítségével?**
-   - Igen, az Aspose.Imaging különféle képformátumokat támogat tömörítési és manipulációs feladatokhoz.
+**Mi az SVGZ?**  
+Az SVGZ az SVG fájlok tömörített változata, amely megőrzi a vektorgrafikák minőségét, miközben csökkenti a fájlméretet.
+
+**Ingyenesen használhatom az Aspose.Imaging-et?**  
+Igen, ingyenes próbaverzióval kezdheted az alapfunkciók tesztelését.
+
+**Hogyan kezeljek nagy képmennyiségeket?**  
+Optimalizálja az egyes képeket, és gondoskodjon a hatékony memóriakezelési gyakorlatok alkalmazásáról.
+
+**Széles körben támogatott az SVGZ a böngészőkben?**  
+A legtöbb modern böngésző támogatja az SVGZ-t; azonban ellenőrizze a kompatibilitást a célközönség eszközeivel.
+
+**Tömöríthetek más képformátumokat az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging különféle képformátumokat támogat tömörítési és manipulációs feladatokhoz.
 
 ## Erőforrás
 - [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/)

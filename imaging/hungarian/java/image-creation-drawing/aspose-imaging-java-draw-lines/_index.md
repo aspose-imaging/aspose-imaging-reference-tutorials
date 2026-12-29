@@ -207,20 +207,20 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan konfigurálhatók a bitkép
 
 ## GYIK szekció
 
-1. **Mi a célja a bitek/pixel számának beállításának a bitkép beállításokban?**
-   - Meghatározza a színmélységet és -minőséget, gazdagabb képeket eredményezve alfa-átlátszósággal, ha 32-re van állítva.
+**Mi a célja a bitek/pixel számának beállításának a bitkép beállításokban?**  
+Meghatározza a színmélységet és -minőséget, gazdagabb képeket eredményezve alfa-átlátszósággal, ha 32-re van állítva.
 
-2. **Hogyan optimalizálhatom a teljesítményt több vonal rajzolása közben?**
-   - Használat `beginUpdate()` mielőtt elkezdené, és `endUpdate()` miután befejezted a rajzolási műveleteidet.
+**Hogyan optimalizálhatom a teljesítményt több vonal rajzolása közben?**  
+Használat `beginUpdate()` mielőtt elkezdené, és `endUpdate()` miután befejezted a rajzolási műveleteidet.
 
-3. **Mi a jelentősége a különböző ecsetek használatának a vonalrajzokban?**
-   - Az ecsetek lehetővé teszik a stílus testreszabását, például a vonalak tömör vagy mintás kitöltését.
+**Mi a jelentősége a különböző ecsetek használatának a vonalrajzokban?**  
+Az ecsetek lehetővé teszik a stílus testreszabását, például a vonalak tömör vagy mintás kitöltését.
 
-4. **Integrálhatom az Aspose.Imaging-et más Java könyvtárakkal?**
-   - Igen, zökkenőmentesen integrálható olyan projektekbe, amelyek népszerű Java keretrendszereket és könyvtárakat használnak.
+**Integrálhatom az Aspose.Imaging-et más Java könyvtárakkal?**  
+Igen, zökkenőmentesen integrálható olyan projektekbe, amelyek népszerű Java keretrendszereket és könyvtárakat használnak.
 
-5. **Hogyan javíthatom ki a kép mentése közbeni hibákat?**
-   - Győződjön meg arról, hogy a kimeneti könyvtár helyesen van megadva és írható. Ellenőrizze, hogy vannak-e kivételek a mentési művelet során.
+**Hogyan javíthatom ki a kép mentése közbeni hibákat?**  
+Győződjön meg arról, hogy a kimeneti könyvtár helyesen van megadva és írható. Ellenőrizze, hogy vannak-e kivételek a mentési művelet során.
 
 ## Erőforrás
 

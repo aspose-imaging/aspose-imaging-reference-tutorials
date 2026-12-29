@@ -164,20 +164,20 @@ Aby jeszcze bardziej zwiększyć swoje możliwości, zapoznaj się z dodatkowymi
 
 ## Sekcja FAQ
 
-1. **Czym jest plik BigTIFF?**
-   - Plik BigTIFF jest rozszerzeniem formatu TIFF umożliwiającym zapisywanie większych rozmiarów plików dzięki obsłudze przesunięć 64-bitowych.
+**Czym jest plik BigTIFF?**  
+Plik BigTIFF jest rozszerzeniem formatu TIFF umożliwiającym zapisywanie większych rozmiarów plików dzięki obsłudze przesunięć 64-bitowych.
 
-2. **Jak zainstalować Aspose.Imaging dla Java za pomocą Maven lub Gradle?**
-   - Dodaj zależność do swojego `pom.xml` Lub `build.gradle` jak pokazano w sekcji konfiguracji.
+**Jak zainstalować Aspose.Imaging dla Java za pomocą Maven lub Gradle?**  
+Dodaj zależność do swojego `pom.xml` Lub `build.gradle` jak pokazano w sekcji konfiguracji.
 
-3. **Czy mogę używać Aspose.Imaging bez licencji?**
-   - Możesz zacząć od bezpłatnego okresu próbnego, ale niektóre funkcje mogą być ograniczone do momentu nabycia pełnej licencji.
+**Czy mogę używać Aspose.Imaging bez licencji?**  
+Możesz zacząć od bezpłatnego okresu próbnego, ale niektóre funkcje mogą być ograniczone do momentu nabycia pełnej licencji.
 
-4. **jakich formatach mogę zapisywać obrazy BigTIFF za pomocą Aspose.Imaging?**
-   - Obrazy BigTIFF można konwertować i zapisywać w różnych podformatach TIFF, takich jak TiffLzwRgba, a także w innych formatach obrazów obsługiwanych przez Aspose.Imaging.
+**jakich formatach mogę zapisywać obrazy BigTIFF za pomocą Aspose.Imaging?**  
+Obrazy BigTIFF można konwertować i zapisywać w różnych podformatach TIFF, takich jak TiffLzwRgba, a także w innych formatach obrazów obsługiwanych przez Aspose.Imaging.
 
-5. **Jak radzić sobie z błędami występującymi podczas ładowania lub zapisywania obrazów za pomocą Aspose.Imaging?**
-   - Użyj bloków try-catch do efektywnego zarządzania wyjątkami, dzięki czemu będziesz mieć pewność, że Twoja aplikacja prawidłowo obsługuje problemy związane z plikami.
+**Jak radzić sobie z błędami występującymi podczas ładowania lub zapisywania obrazów za pomocą Aspose.Imaging?**  
+Użyj bloków try-catch do efektywnego zarządzania wyjątkami, dzięki czemu będziesz mieć pewność, że Twoja aplikacja prawidłowo obsługuje problemy związane z plikami.
 
 ## Zasoby
 

@@ -146,20 +146,20 @@ Hãy thoải mái thử triển khai các bước này vào môi trường phát
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể chuyển đổi các định dạng hình ảnh khác bằng Aspose.Imaging không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng khác nhau bao gồm PNG, JPEG, TIFF, v.v.
+**Tôi có thể chuyển đổi các định dạng hình ảnh khác bằng Aspose.Imaging không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng khác nhau bao gồm PNG, JPEG, TIFF, v.v.
 
-2. **Phải làm sao nếu tệp WebP của tôi bị hỏng hoặc không thể đọc được?**
-   - Đảm bảo tính toàn vẹn của tệp nguồn trước khi xử lý chúng bằng Aspose.Imaging.
+**Phải làm sao nếu tệp WebP của tôi bị hỏng hoặc không thể đọc được?**  
+Đảm bảo tính toàn vẹn của tệp nguồn trước khi xử lý chúng bằng Aspose.Imaging.
 
-3. **Làm thế nào để xử lý việc chuyển đổi hình ảnh lớn một cách hiệu quả?**
-   - Hãy cân nhắc sử dụng các kỹ thuật xử lý hàng loạt để quản lý tài nguyên hệ thống một cách hiệu quả.
+**Làm thế nào để xử lý việc chuyển đổi hình ảnh lớn một cách hiệu quả?**  
+Hãy cân nhắc sử dụng các kỹ thuật xử lý hàng loạt để quản lý tài nguyên hệ thống một cách hiệu quả.
 
-4. **Có thể chuyển đổi hình ảnh mà không làm giảm chất lượng không?**
-   - Có, Aspose.Imaging duy trì các tiêu chuẩn chuyển đổi chất lượng cao trên nhiều định dạng khác nhau.
+**Có thể chuyển đổi hình ảnh mà không làm giảm chất lượng không?**  
+Có, Aspose.Imaging duy trì các tiêu chuẩn chuyển đổi chất lượng cao trên nhiều định dạng khác nhau.
 
-5. **Tôi có thể tìm thấy các tính năng nâng cao hơn của thư viện ở đâu?**
-   - Thăm nom [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/) để biết thông tin chi tiết về các chức năng bổ sung.
+**Tôi có thể tìm thấy các tính năng nâng cao hơn của thư viện ở đâu?**  
+Thăm nom [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/) để biết thông tin chi tiết về các chức năng bổ sung.
 
 ## Tài nguyên
 

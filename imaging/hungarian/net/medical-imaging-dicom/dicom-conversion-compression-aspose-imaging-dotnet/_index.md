@@ -201,5 +201,6 @@ Most már megtanultad, hogyan konvertálhatsz képeket DICOM formátumba az Aspo
 A következő lépések magukban foglalhatják az Aspose.Imaging fejlett funkcióinak feltárását, vagy ezen konverziók integrálását nagyobb egészségügyi megoldásokba.
 
 ## GYIK szekció
-1. **Ingyenesen használhatom az Aspose.Imaging-et?**
-   - Igen, elkezdheted egy [ingyenes próba](https://purchase.aspose.com/temporary-license/), amely lehetővé teszi a funkciók értékelését a vásárlás előtt.
+
+**Ingyenesen használhatom az Aspose.Imaging-et?**  
+Igen, elkezdheted egy [ingyenes próba](https://purchase.aspose.com/temporary-license/), amely lehetővé teszi a funkciók értékelését a vásárlás előtt.

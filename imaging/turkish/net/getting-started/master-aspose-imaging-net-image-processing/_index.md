@@ -145,16 +145,21 @@ Artık Aspose.Imaging .NET kullanarak görüntüleri nasıl yükleyeceğinizi, f
 **Harekete Geçirici Mesaj**:Bu özellikleri bir sonraki projenizde uygulayın ve yarattığı farkı görün!
 
 ## SSS Bölümü
-1. **Aspose.Imaging .NET nedir?**
-   - .NET uygulamaları içerisinde çeşitli görüntü işleme görevlerini yönetmek için sağlam bir kütüphane.
-2. **Aspose.Imaging'i nasıl kurarım?**
-   - Daha önce anlatıldığı gibi sağlanan CLI'yi, Paket Yöneticisi komutlarını veya NuGet kullanıcı arayüzünü kullanın.
-3. **Aspose.Imaging'i ticari bir projede kullanabilir miyim?**
-   - Evet, ancak ticari kullanım için uygun lisansa sahip olduğunuzdan emin olun.
-4. **Aspose.Imaging hangi dosya formatlarını destekliyor?**
-   - JPEG, PNG, GIF ve daha fazlası dahil olmak üzere 100'den fazla resim formatını destekler.
-5. **Aspose.Imaging ile ilgili yaygın sorunları nasıl giderebilirim?**
-   - Başvurun [Aspose'un destek forumu](https://forum.aspose.com/c/imaging/14) Çözümler için lütfen tıklayın veya detaylı dokümantasyona bakın.
+
+**Aspose.Imaging .NET nedir?**  
+.NET uygulamaları içerisinde çeşitli görüntü işleme görevlerini yönetmek için sağlam bir kütüphane.
+
+**Aspose.Imaging'i nasıl kurarım?**  
+Daha önce anlatıldığı gibi sağlanan CLI'yi, Paket Yöneticisi komutlarını veya NuGet kullanıcı arayüzünü kullanın.
+
+**Aspose.Imaging'i ticari bir projede kullanabilir miyim?**  
+Evet, ancak ticari kullanım için uygun lisansa sahip olduğunuzdan emin olun.
+
+**Aspose.Imaging hangi dosya formatlarını destekliyor?**  
+JPEG, PNG, GIF ve daha fazlası dahil olmak üzere 100'den fazla resim formatını destekler.
+
+**Aspose.Imaging ile ilgili yaygın sorunları nasıl giderebilirim?**  
+Başvurun [Aspose'un destek forumu](https://forum.aspose.com/c/imaging/14) Çözümler için lütfen tıklayın veya detaylı dokümantasyona bakın.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı rehberler [Aspose Belgeleri](https://reference.aspose.com/imaging/net/)

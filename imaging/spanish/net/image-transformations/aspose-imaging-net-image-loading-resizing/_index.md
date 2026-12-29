@@ -143,16 +143,21 @@ Ya aprendió a implementar técnicas eficientes de carga y redimensionamiento de
 
 ## Sección de preguntas frecuentes
 ### Preguntas frecuentes:
-1. **¿Qué es Aspose.Imaging .NET?**
-   - Es una biblioteca completa diseñada para tareas avanzadas de procesamiento de imágenes dentro de aplicaciones .NET.
-2. **¿Cómo puedo manejar imágenes grandes de manera eficiente?**
-   - Utilice el `BufferSizeHint` para establecer límites de memoria durante la carga de imágenes.
-3. **¿Puedo cambiar el tamaño de las imágenes sin perder calidad?**
-   - Sí, el uso de algoritmos como el remuestreo de Lanczos garantiza resultados de alta calidad.
-4. **¿Es Aspose.Imaging adecuado para aplicaciones web?**
-   - ¡Por supuesto! Optimiza las imágenes eficazmente para que las páginas carguen más rápido.
-5. **¿Cuáles son las opciones de licencia para Aspose.Imaging?**
-   - Puede comenzar con una prueba gratuita y elegir entre licencias temporales o completas según sus necesidades.
+
+**¿Qué es Aspose.Imaging .NET?**  
+Es una biblioteca completa diseñada para tareas avanzadas de procesamiento de imágenes dentro de aplicaciones .NET.
+
+**¿Cómo puedo manejar imágenes grandes de manera eficiente?**  
+Utilice el `BufferSizeHint` para establecer límites de memoria durante la carga de imágenes.
+
+**¿Puedo cambiar el tamaño de las imágenes sin perder calidad?**  
+Sí, el uso de algoritmos como el remuestreo de Lanczos garantiza resultados de alta calidad.
+
+**¿Es Aspose.Imaging adecuado para aplicaciones web?**  
+¡Por supuesto! Optimiza las imágenes eficazmente para que las páginas carguen más rápido.
+
+**¿Cuáles son las opciones de licencia para Aspose.Imaging?**  
+Puede comenzar con una prueba gratuita y elegir entre licencias temporales o completas según sus necesidades.
 
 ## Recursos
 Para obtener más información, consulte estos recursos:

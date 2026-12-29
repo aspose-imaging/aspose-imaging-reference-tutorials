@@ -141,16 +141,20 @@ Sonraki adımlar arasında Aspose.Imaging'in daha gelişmiş özelliklerini keş
 
 ## SSS Bölümü
 
-1. **DICOM nedir ve görüntü dönüşümü için neden önemlidir?**
-   - DICOM, Tıpta Dijital Görüntüleme ve İletişim anlamına gelir. Tıbbi görüntülemede küresel olarak kullanılan standart bir formattır.
-2. **Aspose.Imaging JPEG ve TIFF dışındaki formatları da işleyebiliyor mu?**
-   - Evet, Aspose.Imaging PNG, BMP ve GIF dahil olmak üzere çok sayıda formatı destekler.
-3. **Aspose.Imaging'i kullanarak görüntü dönüştürmeyle ilgili sorunları nasıl giderebilirim?**
-   - Yanlış dosya yolları veya desteklenmeyen biçimler gibi yaygın hataları kontrol edin. Rehberlik için Aspose'un belgelerine bakın.
-4. **Dönüştürebileceğim görsellerin boyutunda bir sınırlama var mı?**
-   - Aspose.Imaging büyük dosyaları iyi yönetse de, sisteminizin işleme için yeterli kaynaklara sahip olduğundan emin olun.
-5. **.NET için Aspose.Imaging'e alternatifler nelerdir?**
-   - Diğer kütüphaneler arasında ImageMagick ve Magick.NET bulunur, ancak Aspose.Imaging, DICOM gibi tıbbi görüntüleme formatları için kapsamlı destek sunar.
+**DICOM nedir ve görüntü dönüşümü için neden önemlidir?**  
+DICOM, Tıpta Dijital Görüntüleme ve İletişim anlamına gelir. Tıbbi görüntülemede küresel olarak kullanılan standart bir formattır.
+
+**Aspose.Imaging JPEG ve TIFF dışındaki formatları da işleyebiliyor mu?**  
+Evet, Aspose.Imaging PNG, BMP ve GIF dahil olmak üzere çok sayıda formatı destekler.
+
+**Aspose.Imaging'i kullanarak görüntü dönüştürmeyle ilgili sorunları nasıl giderebilirim?**  
+Yanlış dosya yolları veya desteklenmeyen biçimler gibi yaygın hataları kontrol edin. Rehberlik için Aspose'un belgelerine bakın.
+
+**Dönüştürebileceğim görsellerin boyutunda bir sınırlama var mı?**  
+Aspose.Imaging büyük dosyaları iyi yönetse de, sisteminizin işleme için yeterli kaynaklara sahip olduğundan emin olun.
+
+**.NET için Aspose.Imaging'e alternatifler nelerdir?**  
+Diğer kütüphaneler arasında ImageMagick ve Magick.NET bulunur, ancak Aspose.Imaging, DICOM gibi tıbbi görüntüleme formatları için kapsamlı destek sunar.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/imaging/net/)

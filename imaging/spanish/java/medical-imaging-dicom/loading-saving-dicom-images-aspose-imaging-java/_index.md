@@ -181,20 +181,20 @@ Considere experimentar con diferentes formatos de imagen y explorar bibliotecas 
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Puedo utilizar Aspose.Imaging para otros formatos de imagen?**
-- Sí, Aspose.Imaging admite una amplia gama de formatos de imagen más allá de DICOM y PNG.
+**¿Puedo utilizar Aspose.Imaging para otros formatos de imagen?**  
+Sí, Aspose.Imaging admite una amplia gama de formatos de imagen más allá de DICOM y PNG.
 
-**P2: ¿Cómo manejo los errores al cargar imágenes?**
-- Utilice bloques try-catch para gestionar excepciones de manera efectiva durante el proceso de carga de imágenes.
+**¿Cómo manejo los errores al cargar imágenes?**  
+Utilice bloques try-catch para gestionar excepciones de manera efectiva durante el proceso de carga de imágenes.
 
-**P3: ¿Existe soporte para el procesamiento por lotes de archivos DICOM?**
-- El procesamiento por lotes se puede implementar iterando sobre un directorio de archivos DICOM utilizando técnicas estándar de manejo de archivos Java.
+**¿Existe soporte para el procesamiento por lotes de archivos DICOM?**  
+El procesamiento por lotes se puede implementar iterando sobre un directorio de archivos DICOM utilizando técnicas estándar de manejo de archivos Java.
 
-**P4: ¿Cuáles son los costos de licencia para Aspose.Imaging?**
-- Los detalles de la licencia y la información de precios se pueden encontrar en [Página de compra de Aspose](https://purchase.aspose.com/buy).
+**¿Cuáles son los costos de licencia para Aspose.Imaging?**  
+Los detalles de la licencia y la información de precios se pueden encontrar en [Página de compra de Aspose](https://purchase.aspose.com/buy).
 
-**Q5: ¿Hay algún requisito de sistema para ejecutar Aspose.Imaging?**
-- Asegúrate de tener instalado un JDK compatible. No hay restricciones específicas del sistema operativo, lo que lo hace versátil en diferentes plataformas.
+**¿Hay algún requisito de sistema para ejecutar Aspose.Imaging?**  
+Asegúrate de tener instalado un JDK compatible. No hay restricciones específicas del sistema operativo, lo que lo hace versátil en diferentes plataformas.
 
 ## Recursos
 

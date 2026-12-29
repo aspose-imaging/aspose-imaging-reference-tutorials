@@ -155,20 +155,20 @@ DICOM meta verilerini Aspose.Imaging for Java ile yönetmek, tıbbi görüntüle
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Imaging'i nasıl yüklerim?**
-   - Maven veya Gradle bağımlılıklarını kullanın veya doğrudan sürümler sayfasından indirin.
+**Java için Aspose.Imaging'i nasıl yüklerim?**  
+Maven veya Gradle bağımlılıklarını kullanın veya doğrudan sürümler sayfasından indirin.
 
-2. **Aspose.Imaging'i test etmek için ücretsiz deneme sürümünü kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayın ve daha uzun süreli testler için geçici bir lisans almayı düşünün.
+**Aspose.Imaging'i test etmek için ücretsiz deneme sürümünü kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayın ve daha uzun süreli testler için geçici bir lisans almayı düşünün.
 
-3. **Hangi JDK sürümleri uyumludur?**
-   - JDK 8 veya üzeri önerilir.
+**Hangi JDK sürümleri uyumludur?**  
+JDK 8 veya üzeri önerilir.
 
-4. **Görüntü kalitesini etkilemeden meta veriler nasıl değiştirilebilir?**
-   - Meta veri manipülasyonu piksel verilerini değiştirmez, böylece görüntü kalitesinin bozulmadan kalması sağlanır.
+**Görüntü kalitesini etkilemeden meta veriler nasıl değiştirilebilir?**  
+Meta veri manipülasyonu piksel verilerini değiştirmez, böylece görüntü kalitesinin bozulmadan kalması sağlanır.
 
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret edin [Aspose.Görüntüleme forumu](https://forum.aspose.com/c/imaging/14) Topluluk uzmanlarından ve Aspose çalışanlarından yardım isteyin.
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose.Görüntüleme forumu](https://forum.aspose.com/c/imaging/14) Topluluk uzmanlarından ve Aspose çalışanlarından yardım isteyin.
 
 ## Kaynaklar
 

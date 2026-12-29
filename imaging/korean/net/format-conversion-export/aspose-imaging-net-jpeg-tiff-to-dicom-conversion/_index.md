@@ -141,16 +141,20 @@ Aspose.Imaging을 사용할 때 최적의 성능을 얻으려면:
 
 ## FAQ 섹션
 
-1. **DICOM이란 무엇이고, 이미지 변환에 왜 중요한가요?**
-   - DICOM은 Digital Imaging and Communications in Medicine의 약자로, 의료 영상 분야에서 전 세계적으로 사용되는 표준 형식입니다.
-2. **Aspose.Imaging은 JPEG와 TIFF 외에 다른 포맷도 처리할 수 있나요?**
-   - 네, Aspose.Imaging은 PNG, BMP, GIF 등 다양한 형식을 지원합니다.
-3. **Aspose.Imaging을 사용하여 이미지 변환과 관련된 문제를 해결하려면 어떻게 해야 하나요?**
-   - 잘못된 파일 경로나 지원되지 않는 형식과 같은 일반적인 오류를 확인하세요. 자세한 내용은 Aspose 설명서를 참조하세요.
-4. **변환할 수 있는 이미지 크기에 제한이 있나요?**
-   - Aspose.Imaging은 대용량 파일을 잘 처리하지만, 시스템에 처리에 필요한 리소스가 충분한지 확인하세요.
-5. **.NET에서 Aspose.Imaging을 대체할 수 있는 것은 무엇이 있나요?**
-   - 다른 라이브러리로는 ImageMagick과 Magick.NET이 있지만 Aspose.Imaging은 DICOM과 같은 의료 영상 형식에 대한 포괄적인 지원을 제공합니다.
+**DICOM이란 무엇이고, 이미지 변환에 왜 중요한가요?**  
+DICOM은 Digital Imaging and Communications in Medicine의 약자로, 의료 영상 분야에서 전 세계적으로 사용되는 표준 형식입니다.
+
+**Aspose.Imaging은 JPEG와 TIFF 외에 다른 포맷도 처리할 수 있나요?**  
+네, Aspose.Imaging은 PNG, BMP, GIF 등 다양한 형식을 지원합니다.
+
+**Aspose.Imaging을 사용하여 이미지 변환과 관련된 문제를 해결하려면 어떻게 해야 하나요?**  
+잘못된 파일 경로나 지원되지 않는 형식과 같은 일반적인 오류를 확인하세요. 자세한 내용은 Aspose 설명서를 참조하세요.
+
+**변환할 수 있는 이미지 크기에 제한이 있나요?**  
+Aspose.Imaging은 대용량 파일을 잘 처리하지만, 시스템에 처리에 필요한 리소스가 충분한지 확인하세요.
+
+**.NET에서 Aspose.Imaging을 대체할 수 있는 것은 무엇이 있나요?**  
+다른 라이브러리로는 ImageMagick과 Magick.NET이 있지만 Aspose.Imaging은 DICOM과 같은 의료 영상 형식에 대한 포괄적인 지원을 제공합니다.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/imaging/net/)

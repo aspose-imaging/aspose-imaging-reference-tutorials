@@ -153,20 +153,20 @@ Sẵn sàng nâng cao kỹ năng của bạn? Hãy thử các kỹ thuật này 
 
 ## Phần Câu hỏi thường gặp
 
-1. **DICOM là gì và tại sao phải thay đổi kích thước theo tỷ lệ?**
-   - DICOM là viết tắt của Digital Imaging and Communications in Medicine (Hình ảnh và truyền thông kỹ thuật số trong y học), một tiêu chuẩn để xử lý thông tin hình ảnh y tế. Thay đổi kích thước theo tỷ lệ sẽ giữ nguyên tỷ lệ khung hình của hình ảnh, rất quan trọng để duy trì độ chính xác của chẩn đoán.
+**DICOM là gì và tại sao phải thay đổi kích thước theo tỷ lệ?**  
+DICOM là viết tắt của Digital Imaging and Communications in Medicine (Hình ảnh và truyền thông kỹ thuật số trong y học), một tiêu chuẩn để xử lý thông tin hình ảnh y tế. Thay đổi kích thước theo tỷ lệ sẽ giữ nguyên tỷ lệ khung hình của hình ảnh, rất quan trọng để duy trì độ chính xác của chẩn đoán.
 
-2. **Tôi có thể sử dụng Aspose.Imaging với các framework Java khác không?**
-   - Có, nó có thể được tích hợp vào nhiều dự án Java khác nhau, bao gồm cả ứng dụng web và máy tính để bàn.
+**Tôi có thể sử dụng Aspose.Imaging với các framework Java khác không?**  
+Có, nó có thể được tích hợp vào nhiều dự án Java khác nhau, bao gồm cả ứng dụng web và máy tính để bàn.
 
-3. **Những vấn đề thường gặp khi tải tệp DICOM là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng hoặc định dạng không được hỗ trợ. Đảm bảo môi trường của bạn được cấu hình đúng để xử lý DICOM.
+**Những vấn đề thường gặp khi tải tệp DICOM là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng hoặc định dạng không được hỗ trợ. Đảm bảo môi trường của bạn được cấu hình đúng để xử lý DICOM.
 
-4. **Làm thế nào để xử lý hình ảnh lớn hiệu quả trong Java bằng Aspose.Imaging?**
-   - Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và cân nhắc việc chia nhỏ các nhiệm vụ lớn thành các phần nhỏ hơn, dễ quản lý hơn.
+**Làm thế nào để xử lý hình ảnh lớn hiệu quả trong Java bằng Aspose.Imaging?**  
+Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và cân nhắc việc chia nhỏ các nhiệm vụ lớn thành các phần nhỏ hơn, dễ quản lý hơn.
 
-5. **Có phải trả phí cấp phép khi sử dụng Aspose.Imaging không?**
-   - Có bản dùng thử miễn phí; tuy nhiên, để tiếp tục sử dụng, bạn cần phải mua giấy phép hoặc xin giấy phép tạm thời.
+**Có phải trả phí cấp phép khi sử dụng Aspose.Imaging không?**  
+Có bản dùng thử miễn phí; tuy nhiên, để tiếp tục sử dụng, bạn cần phải mua giấy phép hoặc xin giấy phép tạm thời.
 
 ## Tài nguyên
 

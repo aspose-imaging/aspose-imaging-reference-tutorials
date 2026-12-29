@@ -134,16 +134,21 @@ Ce tutoriel vous a présenté les bases de la création et du dessin d'images BM
 Prêt à créer de superbes images BMP ? Suivez ces étapes dès aujourd'hui et exploitez tout le potentiel d'Aspose.Imaging dans vos applications .NET !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Imaging pour .NET ?**
-   - Une bibliothèque qui offre des capacités étendues de traitement d'images, notamment la conversion de format, la manipulation et la création.
-2. **Puis-je créer d’autres types d’images avec Aspose.Imaging ?**
-   - Oui, il prend en charge divers formats tels que PNG, JPEG, TIFF, etc., au-delà de BMP.
-3. **Comment gérer les licences pour une utilisation commerciale ?**
-   - Acquérez une licence via le canal d’achat officiel pour garantir la conformité et un service ininterrompu.
-4. **Que faire si la sortie de mon image n’est pas celle attendue ?**
-   - Vérifiez à nouveau les paramètres de configuration tels que `BitsPerPixel` ou des spécifications de couleur dans vos commandes de dessin.
-5. **Aspose.Imaging est-il adapté au traitement d’images à haut volume ?**
-   - Oui, mais optimisez l’utilisation des ressources et envisagez un traitement parallèle pour gérer efficacement les gros lots.
+
+**Qu'est-ce qu'Aspose.Imaging pour .NET ?**  
+Une bibliothèque qui offre des capacités étendues de traitement d'images, notamment la conversion de format, la manipulation et la création.
+
+**Puis-je créer d’autres types d’images avec Aspose.Imaging ?**  
+Oui, il prend en charge divers formats tels que PNG, JPEG, TIFF, etc., au-delà de BMP.
+
+**Comment gérer les licences pour une utilisation commerciale ?**  
+Acquérez une licence via le canal d’achat officiel pour garantir la conformité et un service ininterrompu.
+
+**Que faire si la sortie de mon image n’est pas celle attendue ?**  
+Vérifiez à nouveau les paramètres de configuration tels que `BitsPerPixel` ou des spécifications de couleur dans vos commandes de dessin.
+
+**Aspose.Imaging est-il adapté au traitement d’images à haut volume ?**  
+Oui, mais optimisez l’utilisation des ressources et envisagez un traitement parallèle pour gérer efficacement les gros lots.
 
 ## Ressources
 - **Documentation:** [Documentation d'Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

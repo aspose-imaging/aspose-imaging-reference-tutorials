@@ -151,16 +151,20 @@ if (System.IO.File.Exists(filePath))
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Imaging？**
-   - .NET 中用於影像處理的綜合函式庫，支援包括 CDR 和 PNG 在內的多種格式。
-2. **可以使用這種方法轉換其他向量格式嗎？**
-   - 是的，Aspose.Imaging 支援 CDR 之外的各種向量檔案格式，例如 AI 和 SVG。
-3. **我可以將 Aspose.Imaging 用於商業項目嗎？**
-   - 當然！獲得許可證後，您可以將 Aspose.Imaging 整合到開源和商業應用程式中。
-4. **如何有效處理大量轉換？**
-   - 利用多執行緒或非同步方法並行處理影像，減少整體轉換時間。
-5. **如果我的 PNG 輸出在轉換後缺乏透明度怎麼辦？**
-   - 確保 `PngOptions.ColorType` 設定為 `TruecolorWithAlpha` 保持 CDR 檔案的透明度。
+**什麼是 Aspose.Imaging？**  
+.NET 中用於影像處理的綜合函式庫，支援包括 CDR 和 PNG 在內的多種格式。
+
+**可以使用這種方法轉換其他向量格式嗎？**  
+是的，Aspose.Imaging 支援 CDR 之外的各種向量檔案格式，例如 AI 和 SVG。
+
+**我可以將 Aspose.Imaging 用於商業項目嗎？**  
+當然！獲得許可證後，您可以將 Aspose.Imaging 整合到開源和商業應用程式中。
+
+**如何有效處理大量轉換？**  
+利用多執行緒或非同步方法並行處理影像，減少整體轉換時間。
+
+**如果我的 PNG 輸出在轉換後缺乏透明度怎麼辦？**  
+確保 `PngOptions.ColorType` 設定為 `TruecolorWithAlpha` 保持 CDR 檔案的透明度。
 
 ## 資源
 

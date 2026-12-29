@@ -189,16 +189,20 @@ Fontold meg az Aspose.Imaging egyéb funkcióinak felfedezését az alkalmazáso
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging .NET?**
-   - Egy nagy teljesítményű könyvtár különféle képfeldolgozási feladatok kezeléséhez .NET alkalmazásokon belül.
-2. **Hogyan kezeljem a képkonvertálás során fellépő hibákat?**
-   - A kritikus szakaszok köré try-catch blokkokat kell bevezetni a kivételek hatékony észlelése és kezelése érdekében.
-3. **Több képet is konvertálhatok egyszerre?**
-   - Igen, különálló szálak kezelésével vagy aszinkron metódusok használatával több képet is feldolgozhat egyszerre.
-4. **Milyen rendszerkövetelmények vannak az Aspose.Imaging futtatásához?**
-   - Győződjön meg arról, hogy a .NET Framework 4.6.1+ telepítve van a gépén az Aspose.Imaging kompatibilitás érdekében.
-5. **Hogyan frissíthetek az Aspose.Imaging újabb verziójára?**
-   - A legújabb kiadásra való frissítéshez használd a Visual Studio NuGet csomagkezelőjét.
+**Mi az Aspose.Imaging .NET?**  
+Egy nagy teljesítményű könyvtár különféle képfeldolgozási feladatok kezeléséhez .NET alkalmazásokon belül.
+
+**Hogyan kezeljem a képkonvertálás során fellépő hibákat?**  
+A kritikus szakaszok köré try-catch blokkokat kell bevezetni a kivételek hatékony észlelése és kezelése érdekében.
+
+**Több képet is konvertálhatok egyszerre?**  
+Igen, különálló szálak kezelésével vagy aszinkron metódusok használatával több képet is feldolgozhat egyszerre.
+
+**Milyen rendszerkövetelmények vannak az Aspose.Imaging futtatásához?**  
+Győződjön meg arról, hogy a .NET Framework 4.6.1+ telepítve van a gépén az Aspose.Imaging kompatibilitás érdekében.
+
+**Hogyan frissíthetek az Aspose.Imaging újabb verziójára?**  
+A legújabb kiadásra való frissítéshez használd a Visual Studio NuGet csomagkezelőjét.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/imaging/net/)

@@ -147,11 +147,21 @@ Dans ce tutoriel, nous avons exploré l'application d'un filtre médian pour dé
 Prêt à vous lancer ? Suivez ces étapes et profitez d'une qualité d'image améliorée dès aujourd'hui !
 
 ## Section FAQ
-1. **Qu'est-ce qu'un filtre médian et pourquoi l'utiliser ?** Un filtre médian réduit le bruit tout en préservant les bords en remplaçant la valeur de chaque pixel par la médiane des valeurs des pixels voisins.
-2. **Comment configurer Aspose.Imaging pour .NET sur ma machine ?** Installez via NuGet à l’aide de la CLI .NET ou de la console du gestionnaire de packages comme indiqué dans la section de configuration.
-3. **Puis-je appliquer un filtre médian aux images en couleur ?** Oui, bien qu'il soit appliqué séparément à chaque canal (RVB).
-4. **Quels sont les filtres alternatifs disponibles dans Aspose.Imaging pour .NET ?** D'autres filtres incluent le flou gaussien, le filtre bilatéral et les filtres de netteté, entre autres.
-5. **Comment optimiser les performances lors du traitement d’images volumineuses ?** Redimensionnez les images avant le filtrage, traitez les fichiers par lots et gérez efficacement la mémoire en supprimant les objets après utilisation.
+
+**Qu'est-ce qu'un filtre médian et pourquoi l'utiliser ?**  
+Un filtre médian réduit le bruit tout en préservant les bords en remplaçant la valeur de chaque pixel par la médiane des valeurs des pixels voisins.
+
+**Comment configurer Aspose.Imaging pour .NET sur ma machine ?**  
+Installez via NuGet à l’aide de la CLI .NET ou de la console du gestionnaire de packages comme indiqué dans la section de configuration.
+
+**Puis-je appliquer un filtre médian aux images en couleur ?**  
+Oui, bien qu'il soit appliqué séparément à chaque canal (RVB).
+
+**Quels sont les filtres alternatifs disponibles dans Aspose.Imaging pour .NET ?**  
+D'autres filtres incluent le flou gaussien, le filtre bilatéral et les filtres de netteté, entre autres.
+
+**Comment optimiser les performances lors du traitement d’images volumineuses ?**  
+Redimensionnez les images avant le filtrage, traitez les fichiers par lots et gérez efficacement la mémoire en supprimant les objets après utilisation.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/imaging/net/)

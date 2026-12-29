@@ -143,16 +143,21 @@ Siap menerapkan keterampilan ini? Cobalah menerapkan solusi ini dalam proyek And
 
 ## Bagian FAQ
 ### Pertanyaan Umum:
-1. **Apa itu Aspose.Imaging .NET?**
-   - Ini adalah pustaka komprehensif yang dirancang untuk tugas-tugas pemrosesan gambar tingkat lanjut dalam aplikasi .NET.
-2. **Bagaimana cara menangani gambar besar secara efisien?**
-   - Gunakan `BufferSizeHint` untuk menetapkan batas memori selama pemuatan gambar.
-3. **Bisakah saya mengubah ukuran gambar tanpa kehilangan kualitas?**
-   - Ya, penggunaan algoritma seperti resample Lanczos menjamin hasil berkualitas tinggi.
-4. **Apakah Aspose.Imaging cocok untuk aplikasi web?**
-   - Tentu saja! Alat ini mengoptimalkan gambar secara efektif untuk mempercepat waktu pemuatan halaman.
-5. **Apa saja pilihan lisensi untuk Aspose.Imaging?**
-   - Anda dapat memulai dengan uji coba gratis dan memilih lisensi sementara atau penuh berdasarkan kebutuhan Anda.
+
+**Apa itu Aspose.Imaging .NET?**  
+Ini adalah pustaka komprehensif yang dirancang untuk tugas-tugas pemrosesan gambar tingkat lanjut dalam aplikasi .NET.
+
+**Bagaimana cara menangani gambar besar secara efisien?**  
+Gunakan `BufferSizeHint` untuk menetapkan batas memori selama pemuatan gambar.
+
+**Bisakah saya mengubah ukuran gambar tanpa kehilangan kualitas?**  
+Ya, penggunaan algoritma seperti resample Lanczos menjamin hasil berkualitas tinggi.
+
+**Apakah Aspose.Imaging cocok untuk aplikasi web?**  
+Tentu saja! Alat ini mengoptimalkan gambar secara efektif untuk mempercepat waktu pemuatan halaman.
+
+**Apa saja pilihan lisensi untuk Aspose.Imaging?**  
+Anda dapat memulai dengan uji coba gratis dan memilih lisensi sementara atau penuh berdasarkan kebutuhan Anda.
 
 ## Sumber daya
 Untuk informasi lebih lanjut, lihat sumber daya berikut:

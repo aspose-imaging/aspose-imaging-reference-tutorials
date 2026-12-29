@@ -208,20 +208,20 @@ Bereit für den nächsten Schritt? Versuchen Sie, diese Fähigkeiten in Ihren ei
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Imaging für Java verwendet?**
-   - Es handelt sich um eine leistungsstarke Bibliothek zur Bildbearbeitung, die verschiedene Formate unterstützt und umfangreiche Zeichenwerkzeuge bietet.
-   
-2. **Kann ich die Farbtiefe mit Aspose.Imaging anpassen?**
-   - Ja! Durch die Einstellung von Bits pro Pixel mit `setBitsPerPixel()`können Sie die Farbqualität Ihrer Bilder definieren.
+**Wofür wird Aspose.Imaging für Java verwendet?**  
+Es handelt sich um eine leistungsstarke Bibliothek zur Bildbearbeitung, die verschiedene Formate unterstützt und umfangreiche Zeichenwerkzeuge bietet.
 
-3. **Wie gehe ich mit mehreren Formen in einem einzigen Bild um?**
-   - Verwenden `GraphicsPath` Und `Figure` um mehrere Formen effizient zu organisieren und zu verwalten.
+**Kann ich die Farbtiefe mit Aspose.Imaging anpassen?**  
+Ja! Durch die Einstellung von Bits pro Pixel mit `setBitsPerPixel()`können Sie die Farbqualität Ihrer Bilder definieren.
 
-4. **Ist es möglich, Pfade mit unterschiedlichen Mustern zu füllen?**
-   - Absolut! Die `HatchBrush` ermöglicht verschiedene Hintergrund-, Vordergrundfarben und Schraffurstile.
+**Wie gehe ich mit mehreren Formen in einem einzigen Bild um?**  
+Verwenden `GraphicsPath` Und `Figure` um mehrere Formen effizient zu organisieren und zu verwalten.
 
-5. **Was sind die Best Practices zum Speichern von Bildern in Aspose.Imaging?**
-   - Stellen Sie die korrekte Angabe des Dateipfads sicher und verwalten Sie Ressourcen effektiv mithilfe von „Try-with-Resources“.
+**Ist es möglich, Pfade mit unterschiedlichen Mustern zu füllen?**  
+Absolut! Die `HatchBrush` ermöglicht verschiedene Hintergrund-, Vordergrundfarben und Schraffurstile.
+
+**Was sind die Best Practices zum Speichern von Bildern in Aspose.Imaging?**  
+Stellen Sie die korrekte Angabe des Dateipfads sicher und verwalten Sie Ressourcen effektiv mithilfe von „Try-with-Resources“.
 
 ## Ressourcen
 

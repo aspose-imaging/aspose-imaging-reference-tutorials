@@ -183,20 +183,20 @@ Sẵn sàng đưa dự án hình ảnh của bạn lên tầm cao mới? Hãy th
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging cho Java là gì?**  
-   Đây là thư viện mạnh mẽ để xử lý và thao tác hình ảnh trong các ứng dụng Java, hỗ trợ nhiều định dạng và thao tác khác nhau.
+**Aspose.Imaging cho Java là gì?**  
+Đây là thư viện mạnh mẽ để xử lý và thao tác hình ảnh trong các ứng dụng Java, hỗ trợ nhiều định dạng và thao tác khác nhau.
 
-2. **Làm thế nào để thiết lập Aspose.Imaging trong dự án của tôi?**  
-   Sử dụng các phụ thuộc Maven hoặc Gradle như đã trình bày ở trên để tích hợp liền mạch vào quy trình xây dựng của bạn.
+**Làm thế nào để thiết lập Aspose.Imaging trong dự án của tôi?**  
+Sử dụng các phụ thuộc Maven hoặc Gradle như đã trình bày ở trên để tích hợp liền mạch vào quy trình xây dựng của bạn.
 
-3. **Tôi có thể sử dụng Aspose.Imaging mà không cần giấy phép không?**  
-   Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng để có đầy đủ chức năng, hãy cân nhắc mua giấy phép tạm thời hoặc vĩnh viễn.
+**Tôi có thể sử dụng Aspose.Imaging mà không cần giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng để có đầy đủ chức năng, hãy cân nhắc mua giấy phép tạm thời hoặc vĩnh viễn.
 
-4. **Hình ảnh vector nhiều trang là gì?**  
-   Đây là các tệp hình ảnh chứa nhiều trang đồ họa vector, thường được sử dụng trong các tài liệu và hình minh họa yêu cầu khả năng mở rộng.
+**Hình ảnh vector nhiều trang là gì?**  
+Đây là các tệp hình ảnh chứa nhiều trang đồ họa vector, thường được sử dụng trong các tài liệu và hình minh họa yêu cầu khả năng mở rộng.
 
-5. **Tôi phải xử lý các trường hợp ngoại lệ khi tạo tùy chọn rasterization như thế nào?**  
-   Sử dụng khối try-catch để quản lý `InstantiationException` Và `IllegalAccessException`, đảm bảo ứng dụng của bạn luôn mạnh mẽ.
+**Tôi phải xử lý các trường hợp ngoại lệ khi tạo tùy chọn rasterization như thế nào?**  
+Sử dụng khối try-catch để quản lý `InstantiationException` Và `IllegalAccessException`, đảm bảo ứng dụng của bạn luôn mạnh mẽ.
 
 ## Tài nguyên
 

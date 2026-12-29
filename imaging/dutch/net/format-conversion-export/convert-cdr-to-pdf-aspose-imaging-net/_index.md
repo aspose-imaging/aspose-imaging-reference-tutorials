@@ -155,16 +155,21 @@ In deze tutorial hebben we uitgelegd hoe je CDR-bestanden naar PDF kunt converte
 **Volgende stappen**: Overweeg om andere functies van Aspose.Imaging te verkennen, zoals beeldmanipulatie of formaatconversie, om uw applicaties verder te verbeteren. Voor uitgebreide documentatie kunt u terecht op [Aspose-documentatie](https://reference.aspose.com/imaging/net/).
 
 ## FAQ-sectie
-1. **Hoe los ik problemen met het bestandspad op?**
-   - Controleer de machtigingen om te controleren of de paden correct en toegankelijk zijn.
-2. **Kan Aspose.Imaging grote CDR-bestanden efficiënt verwerken?**
-   - Ja, met de juiste geheugenbeheertechnieken kan het grote bestanden effectief verwerken.
-3. **Zit er een limiet aan het aantal pagina's dat ik tegelijk kan converteren?**
-   - De bibliotheek ondersteunt conversie van meerdere pagina's, maar de prestaties kunnen variëren afhankelijk van de systeembronnen.
-4. **Wat moet ik doen als mijn geconverteerde PDF er anders uitziet dan de originele CDR?**
-   - Controleer de rasterinstellingen en zorg dat deze overeenkomen met uw vereisten voor kleurprofielen en afmetingen.
-5. **Kan ik Aspose.Imaging gebruiken in een commerciële toepassing?**
-   - Absoluut! Vraag een licentie aan om het volledig en zonder beperkingen te gebruiken.
+
+**Hoe los ik problemen met het bestandspad op?**  
+Controleer de machtigingen om te controleren of de paden correct en toegankelijk zijn.
+
+**Kan Aspose.Imaging grote CDR-bestanden efficiënt verwerken?**  
+Ja, met de juiste geheugenbeheertechnieken kan het grote bestanden effectief verwerken.
+
+**Zit er een limiet aan het aantal pagina's dat ik tegelijk kan converteren?**  
+De bibliotheek ondersteunt conversie van meerdere pagina's, maar de prestaties kunnen variëren afhankelijk van de systeembronnen.
+
+**Wat moet ik doen als mijn geconverteerde PDF er anders uitziet dan de originele CDR?**  
+Controleer de rasterinstellingen en zorg dat deze overeenkomen met uw vereisten voor kleurprofielen en afmetingen.
+
+**Kan ik Aspose.Imaging gebruiken in een commerciële toepassing?**  
+Absoluut! Vraag een licentie aan om het volledig en zonder beperkingen te gebruiken.
 
 ## Bronnen
 - **Documentatie**: [Aspose Imaging .NET-documentatie](https://reference.aspose.com/imaging/net/)

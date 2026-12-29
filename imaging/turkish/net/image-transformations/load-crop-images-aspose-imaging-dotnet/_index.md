@@ -158,16 +158,20 @@ Becerilerinizi daha da geliştirmek için Aspose.Imaging'de bulunan yeniden boyu
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging ile farklı görüntü formatlarını nasıl işlerim?**
-   - Kullanmak `Image.Load` PNG veya BMP gibi çeşitli formatlar için dosya yolunu belirterek.
-2. **Aspose.Imaging'i bir web uygulamasında kullanabilir miyim?**
-   - Evet, sunucu tarafı görüntü işleme için ASP.NET uygulamalarına sorunsuz bir şekilde entegre olur.
-3. **Büyük görsellerle çalışırken performans ipuçları nelerdir?**
-   - Belleği etkili bir şekilde yönetmek için gerektiğinde görüntüleri önbelleğe alın ve parçalar halinde işleyin.
-4. **Aspose.Imaging'i kullanmanın herhangi bir maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcut ancak uzun süreli kullanım için lisans satın alınması gerekebilir.
-5. **Aspose.Imaging hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Keşfedin [Aspose Belgeleri](https://reference.aspose.com/imaging/net/) ve ek görüşler ve topluluk desteği için forumlar.
+**Aspose.Imaging ile farklı görüntü formatlarını nasıl işlerim?**  
+Kullanmak `Image.Load` PNG veya BMP gibi çeşitli formatlar için dosya yolunu belirterek.
+
+**Aspose.Imaging'i bir web uygulamasında kullanabilir miyim?**  
+Evet, sunucu tarafı görüntü işleme için ASP.NET uygulamalarına sorunsuz bir şekilde entegre olur.
+
+**Büyük görsellerle çalışırken performans ipuçları nelerdir?**  
+Belleği etkili bir şekilde yönetmek için gerektiğinde görüntüleri önbelleğe alın ve parçalar halinde işleyin.
+
+**Aspose.Imaging'i kullanmanın herhangi bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcut ancak uzun süreli kullanım için lisans satın alınması gerekebilir.
+
+**Aspose.Imaging hakkında daha fazla kaynağı nerede bulabilirim?**  
+Keşfedin [Aspose Belgeleri](https://reference.aspose.com/imaging/net/) ve ek görüşler ve topluluk desteği için forumlar.
 
 ## Kaynaklar
 - **Belgeler:** https://reference.aspose.com/imaging/net/

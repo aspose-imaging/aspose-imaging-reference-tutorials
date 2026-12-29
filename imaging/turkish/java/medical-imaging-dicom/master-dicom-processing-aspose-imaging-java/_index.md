@@ -148,20 +148,20 @@ Hemen harekete geçin ve bu çözümü uygulamaya çalışın!
 
 ## SSS Bölümü
 
-1. **DICOM nedir?**
-   - DICOM, tıbbi görüntülemede bilgi işleme, depolama, yazdırma ve iletme standardı olan Dijital Görüntüleme ve Tıpta İletişim anlamına gelir.
+**DICOM nedir?**  
+DICOM, tıbbi görüntülemede bilgi işleme, depolama, yazdırma ve iletme standardı olan Dijital Görüntüleme ve Tıpta İletişim anlamına gelir.
 
-2. **Aspose.Imaging for Java'yı kullanmaya nasıl başlarım?**
-   - Kütüphaneyi resmi web sitesinden indirerek başlayın [Aspose.Imaging sürüm sayfası](https://releases.aspose.com/imaging/java/) ve yukarıda verilen kurulum talimatlarını izleyin.
+**Aspose.Imaging for Java'yı kullanmaya nasıl başlarım?**  
+Kütüphaneyi resmi web sitesinden indirerek başlayın [Aspose.Imaging sürüm sayfası](https://releases.aspose.com/imaging/java/) ve yukarıda verilen kurulum talimatlarını izleyin.
 
-3. **Aspose.Imaging'i kullanarak diğer görüntü formatlarını işleyebilir miyim?**
-   - Evet, Aspose.Imaging DICOM'un ötesinde JPEG, PNG, GIF, TIFF ve daha fazlası dahil olmak üzere çok çeşitli görüntü formatlarını destekler.
+**Aspose.Imaging'i kullanarak diğer görüntü formatlarını işleyebilir miyim?**  
+Evet, Aspose.Imaging DICOM'un ötesinde JPEG, PNG, GIF, TIFF ve daha fazlası dahil olmak üzere çok çeşitli görüntü formatlarını destekler.
 
-4. **DICOM görüntüleri yüklenirken karşılaşılan yaygın sorunlar nelerdir?**
-   - Dosya yolunun doğru olduğundan ve DICOM dosyaları için uygun okuma izinlerine sahip olduğunuzdan emin olun.
+**DICOM görüntüleri yüklenirken karşılaşılan yaygın sorunlar nelerdir?**  
+Dosya yolunun doğru olduğundan ve DICOM dosyaları için uygun okuma izinlerine sahip olduğunuzdan emin olun.
 
-5. **Aspose.Imaging'de performansı nasıl optimize edebilirim?**
-   - Verimli bellek yönetimi uygulamalarını kullanın ve performansı artırmak için görevleri eş zamanlı olarak işlemeyi göz önünde bulundurun.
+**Aspose.Imaging'de performansı nasıl optimize edebilirim?**  
+Verimli bellek yönetimi uygulamalarını kullanın ve performansı artırmak için görevleri eş zamanlı olarak işlemeyi göz önünde bulundurun.
 
 ## Kaynaklar
 

@@ -160,20 +160,20 @@ Ez az oktatóanyag végigvezette Önt a DICOM metaadatok betöltésén, módosí
 
 ## GYIK szekció
 
-1. **Mi a DICOM?**
-   - A DICOM a Digital Imaging and Communications in Medicine (Digitális képalkotás és kommunikáció az orvostudományban) rövidítése, amely az orvosi képalkotásban használt információk kezelésére, tárolására, nyomtatására és továbbítására szolgáló szabvány.
+**Mi a DICOM?**  
+A DICOM a Digital Imaging and Communications in Medicine (Digitális képalkotás és kommunikáció az orvostudományban) rövidítése, amely az orvosi képalkotásban használt információk kezelésére, tárolására, nyomtatására és továbbítására szolgáló szabvány.
 
-2. **Módosíthatok több DICOM fájlt egyszerre az Aspose.Imaging segítségével?**
-   - Igen, a kötegelt feldolgozási képességek lehetővé teszik több fájl hatékony kezelését.
+**Módosíthatok több DICOM fájlt egyszerre az Aspose.Imaging segítségével?**  
+Igen, a kötegelt feldolgozási képességek lehetővé teszik több fájl hatékony kezelését.
 
-3. **Hogyan szerezhetek licencet az Aspose.Imaginghez?**
-   - Látogassa meg a [Aspose licencelési oldal](https://purchase.aspose.com/buy) ideiglenes engedély megvásárlásához vagy igényléséhez.
+**Hogyan szerezhetek licencet az Aspose.Imaginghez?**  
+Látogassa meg a [Aspose licencelési oldal](https://purchase.aspose.com/buy) ideiglenes engedély megvásárlásához vagy igényléséhez.
 
-4. **Milyen gyakori problémák merülnek fel a DICOM metaadatokkal való munka során?**
-   - Gyakori problémák közé tartoznak a helytelen fájlelérési utak, az eltérő adatformátumok és a nem megfelelő jogosultságok.
+**Milyen gyakori problémák merülnek fel a DICOM metaadatokkal való munka során?**  
+Gyakori problémák közé tartoznak a helytelen fájlelérési utak, az eltérő adatformátumok és a nem megfelelő jogosultságok.
 
-5. **Hol találok további forrásokat az Aspose.Imaging-ről?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/imaging/net/) részletes útmutatókért és API-referenciákért.
+**Hol találok további forrásokat az Aspose.Imaging-ről?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/imaging/net/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Imaging .NET dokumentációhoz](https://reference.aspose.com/imaging/net/)

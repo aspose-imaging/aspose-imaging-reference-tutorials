@@ -159,23 +159,6 @@ image.save(outFileName, new PngOptions() {
 | *Licença não aplicada* | Verifique o caminho do arquivo de licença e que a classe `License` está inicializada antes de qualquer chamada de imagem. |
 | *OutOfMemoryError* | Processar arquivos sequencialmente e considerar aumentar o tamanho do heap da JVM (`-Xmx`). |
 
-## Seção de Perguntas Frequentes
-
-1. **Como obtenho uma licença temporária para Aspose.Imaging?**  
-   - Visite a [temporary license page](https://purchase.aspose.com/temporary-license/) para solicitar uma.
-
-2. **Posso converter imagens em lote usando Aspose.Imaging?**  
-   - Sim, você pode percorrer um diretório de arquivos ODG e aplicar a mesma lógica de conversão a cada arquivo.
-
-3. **E se a qualidade do PNG de saída não for a esperada?**  
-   - Revise as configurações de rasterização (tamanho da página, DPI) e assegure que correspondam às dimensões da fonte.
-
-4. **Aspose.Imaging para Java é gratuito para uso?**  
-   - Uma versão de avaliação está disponível, mas uma licença é necessária para acesso total aos recursos e uso em produção.
-
-5. **Onde encontro mais documentação sobre Aspose.Imaging?**  
-   - Guias abrangentes e referências de API estão acessíveis em [Aspose Documentation](https://reference.aspose.com/imaging/java/).
-
 ## Perguntas Frequentes Adicionais
 
 **Q: Posso usar este código em um projeto Maven sem Gradle?**  
@@ -192,6 +175,21 @@ A: Envolva a lógica de carregamento, rasterização e salvamento dentro de um l
 
 **Q: Qual versão foi testada para este tutorial?**  
 A: O código foi testado com Aspose.Imaging for Java 25.5.
+
+**Q: Como obtenho uma licença temporária para Aspose.Imaging?**  
+A: Visite a [temporary license page](https://purchase.aspose.com/temporary-license/) para solicitar uma.
+
+**Q: Posso converter imagens em lote usando Aspose.Imaging?**  
+A: Sim, você pode percorrer um diretório de arquivos ODG e aplicar a mesma lógica de conversão a cada arquivo.
+
+**Q: E se a qualidade do PNG de saída não for a esperada?**  
+A: Revise as configurações de rasterização (tamanho da página, DPI) e assegure que correspondam às dimensões da fonte.
+
+**Q: Aspose.Imaging para Java é gratuito para uso?**  
+A: Uma versão de avaliação está disponível, mas uma licença é necessária para acesso total aos recursos e uso em produção.
+
+**Q: Onde encontro mais documentação sobre Aspose.Imaging?**  
+A: Guias abrangentes e referências de API estão acessíveis em [Aspose Documentation](https://reference.aspose.com/imaging/java/).
 
 ## Recursos
 

@@ -162,20 +162,20 @@ Bây giờ bạn đã học cách kết hợp nhiều hình ảnh thành một b
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging hỗ trợ những định dạng nào?**
-   - Nó hỗ trợ nhiều định dạng bao gồm BMP, JPEG, PNG, TIFF, GIF và nhiều định dạng khác.
+**Aspose.Imaging hỗ trợ những định dạng nào?**  
+Nó hỗ trợ nhiều định dạng bao gồm BMP, JPEG, PNG, TIFF, GIF và nhiều định dạng khác.
 
-2. **Tôi có thể kết hợp nhiều hơn hai hình ảnh cùng một lúc không?**
-   - Có, bạn có thể mở rộng logic để chứa nhiều hình ảnh bằng cách điều chỉnh tọa độ và kích thước cho phù hợp.
+**Tôi có thể kết hợp nhiều hơn hai hình ảnh cùng một lúc không?**  
+Có, bạn có thể mở rộng logic để chứa nhiều hình ảnh bằng cách điều chỉnh tọa độ và kích thước cho phù hợp.
 
-3. **Tôi phải xử lý lỗi trong quá trình xử lý hình ảnh như thế nào?**
-   - Sử dụng các khối try-catch để xử lý lỗi và ghi nhật ký, đảm bảo thực hiện trơn tru.
+**Tôi phải xử lý lỗi trong quá trình xử lý hình ảnh như thế nào?**  
+Sử dụng các khối try-catch để xử lý lỗi và ghi nhật ký, đảm bảo thực hiện trơn tru.
 
-4. **Aspose.Imaging có phải là phần mềm đa nền tảng không?**
-   - Hoàn toàn đúng! Nó hỗ trợ mọi nền tảng có thể chạy .NET, bao gồm Windows, Linux và macOS.
+**Aspose.Imaging có phải là phần mềm đa nền tảng không?**  
+Hoàn toàn đúng! Nó hỗ trợ mọi nền tảng có thể chạy .NET, bao gồm Windows, Linux và macOS.
 
-5. **Chi phí cấp phép là bao nhiêu?**
-   - Giá cả thay đổi tùy theo cách sử dụng; hãy cân nhắc [trang mua hàng](https://purchase.aspose.com/buy) để có kế hoạch chi tiết.
+**Chi phí cấp phép là bao nhiêu?**  
+Giá cả thay đổi tùy theo cách sử dụng; hãy cân nhắc [trang mua hàng](https://purchase.aspose.com/buy) để có kế hoạch chi tiết.
 
 ## Tài nguyên
 

@@ -164,16 +164,21 @@ Siguiendo este tutorial, ha aprendido a cargar, recortar y convertir imágenes W
 Los próximos pasos podrían incluir experimentar con diferentes formatos de imagen compatibles con Aspose.Imaging u optimizar los flujos de trabajo para casos de uso específicos, como la generación automatizada de informes.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un archivo WMF?**
-   - Un metarchivo de Windows (WMF) es un formato de gráficos vectoriales utilizado principalmente en aplicaciones de Microsoft Windows.
-2. **¿Puedo recortar formas no rectangulares con Aspose.Imaging?**
-   - Aspose.Imaging admite el recorte rectangular para mayor simplicidad, pero puede enmascarar o transformar las imágenes después del recorte.
-3. **¿Cómo puedo manejar imágenes grandes sin quedarme sin memoria?**
-   - Divida las operaciones en tareas más pequeñas y deseche los objetos rápidamente para administrar los recursos de manera eficaz.
-4. **¿Aspose.Imaging es compatible con todas las versiones .NET?**
-   - Sí, es compatible con la mayoría de las plataformas .NET modernas, incluidas .NET Core y .NET 5/6.
-5. **¿Cuáles son las opciones de rasterización en la conversión de imágenes?**
-   - Estas configuraciones controlan cómo se procesan las imágenes vectoriales en formatos rasterizados como PNG o JPEG.
+
+**¿Qué es un archivo WMF?**  
+Un metarchivo de Windows (WMF) es un formato de gráficos vectoriales utilizado principalmente en aplicaciones de Microsoft Windows.
+
+**¿Puedo recortar formas no rectangulares con Aspose.Imaging?**  
+Aspose.Imaging admite el recorte rectangular para mayor simplicidad, pero puede enmascarar o transformar las imágenes después del recorte.
+
+**¿Cómo puedo manejar imágenes grandes sin quedarme sin memoria?**  
+Divida las operaciones en tareas más pequeñas y deseche los objetos rápidamente para administrar los recursos de manera eficaz.
+
+**¿Aspose.Imaging es compatible con todas las versiones .NET?**  
+Sí, es compatible con la mayoría de las plataformas .NET modernas, incluidas .NET Core y .NET 5/6.
+
+**¿Cuáles son las opciones de rasterización en la conversión de imágenes?**  
+Estas configuraciones controlan cómo se procesan las imágenes vectoriales en formatos rasterizados como PNG o JPEG.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Imaging para .NET](https://reference.aspose.com/imaging/net/)

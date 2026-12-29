@@ -161,11 +161,15 @@ Opanowałeś już podstawy korzystania z Aspose.Imaging dla .NET, aby skutecznie
 - Poznaj dodatkowe funkcje Aspose.Imaging przeznaczone do bardziej zaawansowanych zastosowań.
 Gotowy, aby rozwinąć swoje umiejętności? Zanurz się w kompleksowym [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/) aby uzyskać więcej informacji i przykładów.
 ## Sekcja FAQ
-1. **Czym jest Aspose.Imaging i dlaczego warto z niego korzystać?**
-   - Aspose.Imaging to niezawodna biblioteka do przetwarzania obrazów w aplikacjach .NET, oferująca takie funkcje, jak konwersja formatu, manipulacja i optymalizacja.
-2. **Jak obsługiwać różne formaty plików w Aspose.Imaging?**
-   - Użyj określonych klas (np. `OdImage`) w celu odpowiedniego sprawdzania i przetwarzania różnych typów plików.
-3. **Czy mogę używać Aspose.Imaging do przetwarzania wsadowego obrazów?**
-   - Tak, można zautomatyzować ładowanie, przetwarzanie i zapisywanie wielu obrazów w pętli lub przy użyciu zadań równoległych.
-4. **Jakie są najlepsze praktyki zarządzania pamięcią w Aspose.Imaging?**
-   - Pozbywaj się obiektów graficznych niezwłocznie po ich wykorzystaniu, aby zwolnić zasoby.
+
+**Czym jest Aspose.Imaging i dlaczego warto z niego korzystać?**  
+Aspose.Imaging to niezawodna biblioteka do przetwarzania obrazów w aplikacjach .NET, oferująca takie funkcje, jak konwersja formatu, manipulacja i optymalizacja.
+
+**Jak obsługiwać różne formaty plików w Aspose.Imaging?**  
+Użyj określonych klas (np. `OdImage`) w celu odpowiedniego sprawdzania i przetwarzania różnych typów plików.
+
+**Czy mogę używać Aspose.Imaging do przetwarzania wsadowego obrazów?**  
+Tak, można zautomatyzować ładowanie, przetwarzanie i zapisywanie wielu obrazów w pętli lub przy użyciu zadań równoległych.
+
+**Jakie są najlepsze praktyki zarządzania pamięcią w Aspose.Imaging?**  
+Pozbywaj się obiektów graficznych niezwłocznie po ich wykorzystaniu, aby zwolnić zasoby.

@@ -181,20 +181,20 @@ Congratulazioni! Hai imparato a caricare, manipolare e salvare immagini utilizza
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Imaging per Java?**
-   - Aggiungi la dipendenza Maven/Gradle o scarica direttamente da [pagina delle release](https://releases.aspose.com/imaging/java/).
+**Come faccio a installare Aspose.Imaging per Java?**  
+Aggiungi la dipendenza Maven/Gradle o scarica direttamente da [pagina delle release](https://releases.aspose.com/imaging/java/).
 
-2. **Posso utilizzare Aspose.Imaging in un progetto commerciale?**
-   - Sì, ma dovrai acquistare una licenza.
+**Posso utilizzare Aspose.Imaging in un progetto commerciale?**  
+Sì, ma dovrai acquistare una licenza.
 
-3. **Aspose.Imaging è compatibile con tutte le versioni di Java?**
-   - È generalmente compatibile con i JDK moderni; consultare la documentazione per i requisiti specifici.
+**Aspose.Imaging è compatibile con tutte le versioni di Java?**  
+È generalmente compatibile con i JDK moderni; consultare la documentazione per i requisiti specifici.
 
-4. **Quali formati di file supporta Aspose.Imaging?**
-   - Supporta oltre 50 formati di immagine, tra cui JPEG, PNG, TIFF e altri.
+**Quali formati di file supporta Aspose.Imaging?**  
+Supporta oltre 50 formati di immagine, tra cui JPEG, PNG, TIFF e altri.
 
-5. **Come posso ottenere assistenza se riscontro dei problemi?**
-   - Visita [Forum di Aspose](https://forum.aspose.com/c/imaging/14) per supporto e consigli alla comunità.
+**Come posso ottenere assistenza se riscontro dei problemi?**  
+Visita [Forum di Aspose](https://forum.aspose.com/c/imaging/14) per supporto e consigli alla comunità.
 
 ## Risorse
 

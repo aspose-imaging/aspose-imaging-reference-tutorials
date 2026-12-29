@@ -168,16 +168,21 @@ Siguiendo esta guía, ha aprendido a convertir imágenes CMX a TIFF eficazmente 
 ¿Listo para poner en práctica estas habilidades? ¡Explora las capacidades de Aspose.Imaging hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es el formato TIFF y por qué utilizarlo para conversiones de imágenes?**
-   - Se prefiere el formato TIFF (Tagged Image File Format) por su compatibilidad con múltiples imágenes en un solo archivo y compresión sin pérdidas.
-2. **¿Cómo manejo archivos CMX grandes con Aspose.Imaging?**
-   - Utilice técnicas de gestión de memoria eficientes como la `using` Declaración para garantizar que los recursos se liberen rápidamente.
-3. **¿Puedo convertir otros formatos usando Aspose.Imaging?**
-   - Sí, Aspose.Imaging admite una amplia gama de formatos de imagen para conversión y procesamiento.
-4. **¿Qué debo hacer si mis archivos TIFF aparecen dañados después de la conversión?**
-   - Verifique que las opciones de rasterización coincidan con los requisitos de su imagen y verifique las rutas de archivos para detectar errores.
-5. **¿Hay soporte disponible si encuentro problemas con Aspose.Imaging?**
-   - Sí, visita el [Foro de Aspose](https://forum.aspose.com/c/imaging/14) para obtener apoyo de la comunidad o comuníquese directamente con su equipo de soporte.
+
+**¿Qué es el formato TIFF y por qué utilizarlo para conversiones de imágenes?**  
+Se prefiere el formato TIFF (Tagged Image File Format) por su compatibilidad con múltiples imágenes en un solo archivo y compresión sin pérdidas.
+
+**¿Cómo manejo archivos CMX grandes con Aspose.Imaging?**  
+Utilice técnicas de gestión de memoria eficientes como la `using` Declaración para garantizar que los recursos se liberen rápidamente.
+
+**¿Puedo convertir otros formatos usando Aspose.Imaging?**  
+Sí, Aspose.Imaging admite una amplia gama de formatos de imagen para conversión y procesamiento.
+
+**¿Qué debo hacer si mis archivos TIFF aparecen dañados después de la conversión?**  
+Verifique que las opciones de rasterización coincidan con los requisitos de su imagen y verifique las rutas de archivos para detectar errores.
+
+**¿Hay soporte disponible si encuentro problemas con Aspose.Imaging?**  
+Sí, visita el [Foro de Aspose](https://forum.aspose.com/c/imaging/14) para obtener apoyo de la comunidad o comuníquese directamente con su equipo de soporte.
 
 ## Recursos
 - [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/)

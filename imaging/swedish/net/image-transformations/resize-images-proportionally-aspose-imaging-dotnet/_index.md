@@ -107,16 +107,22 @@ Du har nu lärt dig hur du ändrar storlek på bilder proportionellt med Aspose.
 - Utforska möjligheten att integrera dessa tekniker i större projekt.
 Redo att testa det? Implementera den här lösningen i ditt nästa projekt!
 ## FAQ-sektion
-1. **Vilket är det bästa bildformatet för proportionell storleksändring?**
-   - JPEG och PNG är vanligt förekommande format på grund av deras balans mellan kvalitet och filstorlek.
-2. **Hur kan jag optimera prestandan när jag ändrar storlek på flera bilder?**
-   - Överväg att använda batchbearbetningstekniker och cachningsstrategier.
-3. **Stöder Aspose.Imaging alla .NET-versioner?**
-   - Ja, det stöder ett brett utbud av .NET-ramverk, vilket säkerställer kompatibilitet med de flesta projekt.
-4. **Kan Aspose.Imaging hantera stora bildfiler effektivt?**
-   - Ja, dess effektiva minneshantering hjälper till att bearbeta stora bilder smidigt.
-5. **Vilka är några vanliga fel vid proportionell storleksändring och hur kan jag åtgärda dem?**
-   - Vanliga problem inkluderar felaktiga sökvägar eller format som inte stöds; se till att din installation är korrekt för problemfri drift.
+
+**Vilket är det bästa bildformatet för proportionell storleksändring?**  
+JPEG och PNG är vanligt förekommande format på grund av deras balans mellan kvalitet och filstorlek.
+
+**Hur kan jag optimera prestandan när jag ändrar storlek på flera bilder?**  
+Överväg att använda batchbearbetningstekniker och cachningsstrategier.
+
+**Stöder Aspose.Imaging alla .NET-versioner?**  
+Ja, det stöder ett brett utbud av .NET-ramverk, vilket säkerställer kompatibilitet med de flesta projekt.
+
+**Kan Aspose.Imaging hantera stora bildfiler effektivt?**  
+Ja, dess effektiva minneshantering hjälper till att bearbeta stora bilder smidigt.
+
+**Vilka är några vanliga fel vid proportionell storleksändring och hur kan jag åtgärda dem?**  
+Vanliga problem inkluderar felaktiga sökvägar eller format som inte stöds; se till att din installation är korrekt för problemfri drift.
+
 ## Resurser
 - [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/net/)
 - [Ladda ner Aspose.Imaging](https://releases.aspose.com/imaging/net/)

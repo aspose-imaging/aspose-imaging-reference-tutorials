@@ -126,20 +126,20 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Terapkan solusi ini dalam
 
 ## Bagian FAQ
 
-1. **Apa itu filter median?**
-   Filter median mengurangi noise dengan mengganti nilai setiap piksel dengan median tetangganya.
+**Apa itu filter median?**  
+Filter median mengurangi noise dengan mengganti nilai setiap piksel dengan median tetangganya.
 
-2. **Bagaimana cara memulai dengan Aspose.Imaging untuk .NET?**
-   Instal melalui NuGet dan atur lingkungan Anda seperti yang dijelaskan sebelumnya.
+**Bagaimana cara memulai dengan Aspose.Imaging untuk .NET?**  
+Instal melalui NuGet dan atur lingkungan Anda seperti yang dijelaskan sebelumnya.
 
-3. **Bisakah saya menerapkan filter lain menggunakan Aspose.Imaging?**
-   Ya, Aspose.Imaging mendukung berbagai operasi pemrosesan gambar di luar penyaringan median.
+**Bisakah saya menerapkan filter lain menggunakan Aspose.Imaging?**  
+Ya, Aspose.Imaging mendukung berbagai operasi pemrosesan gambar di luar penyaringan median.
 
-4. **Apakah metode ini cocok untuk semua gambar DICOM?**
-   Berlaku secara umum, tetapi konteks tertentu mungkin memerlukan pendekatan khusus atau praproses tambahan.
+**Apakah metode ini cocok untuk semua gambar DICOM?**  
+Berlaku secara umum, tetapi konteks tertentu mungkin memerlukan pendekatan khusus atau praproses tambahan.
 
-5. **Apa batasan penggunaan Aspose.Imaging untuk .NET dalam proyek besar?**
-   Pastikan memori dan daya pemrosesan memadai untuk file berukuran besar. Pertimbangkan untuk memodulasi tugas jika perlu.
+**Apa batasan penggunaan Aspose.Imaging untuk .NET dalam proyek besar?**  
+Pastikan memori dan daya pemrosesan memadai untuk file berukuran besar. Pertimbangkan untuk memodulasi tugas jika perlu.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/imaging/net/)

@@ -167,20 +167,20 @@ Ontdek meer functies die Aspose.Imaging biedt in hun [officiële documentatie](h
 
 ## FAQ-sectie
 
-1. **Wat is het voordeel van cache-optimalisatie?**
-   - Cache-optimalisatie verlaagt het schijf- en geheugengebruik en verbetert zo de prestaties tijdens beeldverwerkingstaken.
-   
-2. **Kan ik GIF's maken met meer dan 256 kleuren?**
-   - Hoewel u in Aspose.Imaging voor .NET een aangepast kleurenpalet met maximaal 256 kleuren kunt definiëren, is het van cruciaal belang om een balans te vinden tussen kwaliteit en bestandsgrootte.
+**Wat is het voordeel van cache-optimalisatie?**  
+Cache-optimalisatie verlaagt het schijf- en geheugengebruik en verbetert zo de prestaties tijdens beeldverwerkingstaken.
 
-3. **Hoe kan ik grootschalige beeldverwerking efficiënt uitvoeren?**
-   - Gebruik cache-instellingen om de toewijzing van bronnen effectief te beheren en overweeg batchverwerkingstechnieken.
+**Kan ik GIF's maken met meer dan 256 kleuren?**  
+Hoewel u in Aspose.Imaging voor .NET een aangepast kleurenpalet met maximaal 256 kleuren kunt definiëren, is het van cruciaal belang om een balans te vinden tussen kwaliteit en bestandsgrootte.
 
-4. **Is er ondersteuning beschikbaar als ik problemen ondervind met Aspose.Imaging?**
-   - Ja, u kunt hulp vinden op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14).
+**Hoe kan ik grootschalige beeldverwerking efficiënt uitvoeren?**  
+Gebruik cache-instellingen om de toewijzing van bronnen effectief te beheren en overweeg batchverwerkingstechnieken.
 
-5. **Wat zijn enkele best practices voor het gebruik van aangepaste paletten in GIF's?**
-   - Kies kleuren die nauw aansluiten bij uw ontwerpdoelen en test verschillende combinaties om optimale resultaten te bereiken.
+**Is er ondersteuning beschikbaar als ik problemen ondervind met Aspose.Imaging?**  
+Ja, u kunt hulp vinden op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14).
+
+**Wat zijn enkele best practices voor het gebruik van aangepaste paletten in GIF's?**  
+Kies kleuren die nauw aansluiten bij uw ontwerpdoelen en test verschillende combinaties om optimale resultaten te bereiken.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Imaging .NET-documentatie](https://reference.aspose.com/imaging/net/)

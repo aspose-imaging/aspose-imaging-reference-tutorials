@@ -136,16 +136,21 @@ Próbáld meg megvalósítani ezt a megoldást a következő projektedben, hogy 
 
 ## GYIK szekció (H2)
 Íme néhány gyakori kérdés, ami felmerülhet benned:
-1. **Hogyan kezeljek nagyszámú képet?**
-   - Használja a kötegelt feldolgozást és kezelje hatékonyan a memóriát az erőforrások felhasználás utáni felszabadításával.
-2. **Az Aspose.Imaging működik nem TIFF formátumokkal?**
-   - Igen, számos képformátumot támogat, beleértve a JPEG, PNG, BMP, GIF és egyebeket.
-3. **Milyen előnyei vannak a többoldalas TIFF fájlok használatának?**
-   - Leegyszerűsítik a dokumentumkezelést azáltal, hogy több képet egyetlen fájlba vonnak össze.
-4. **Alkalmas az Aspose.Imaging kereskedelmi projektekhez?**
-   - Abszolút! Elég robusztus a vállalati szintű alkalmazásokhoz, licencvásárlási lehetőségekkel.
-5. **Hogyan oldhatom meg a képbetöltési hibákat?**
-   - Betöltés előtt ellenőrizze a fájlok elérési útját, jogosultságait, és győződjön meg arról, hogy a fájlok nem sérültek.
+
+**Hogyan kezeljek nagyszámú képet?**  
+Használja a kötegelt feldolgozást és kezelje hatékonyan a memóriát az erőforrások felhasználás utáni felszabadításával.
+
+**Az Aspose.Imaging működik nem TIFF formátumokkal?**  
+Igen, számos képformátumot támogat, beleértve a JPEG, PNG, BMP, GIF és egyebeket.
+
+**Milyen előnyei vannak a többoldalas TIFF fájlok használatának?**  
+Leegyszerűsítik a dokumentumkezelést azáltal, hogy több képet egyetlen fájlba vonnak össze.
+
+**Alkalmas az Aspose.Imaging kereskedelmi projektekhez?**  
+Abszolút! Elég robusztus a vállalati szintű alkalmazásokhoz, licencvásárlási lehetőségekkel.
+
+**Hogyan oldhatom meg a képbetöltési hibákat?**  
+Betöltés előtt ellenőrizze a fájlok elérési útját, jogosultságait, és győződjön meg arról, hogy a fájlok nem sérültek.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/imaging/net/)

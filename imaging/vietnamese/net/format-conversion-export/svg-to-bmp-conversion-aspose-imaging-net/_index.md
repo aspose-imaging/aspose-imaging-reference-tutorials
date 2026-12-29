@@ -120,16 +120,21 @@ Trong hướng dẫn này, bạn đã học cách chuyển đổi hiệu quả h
 **Các bước tiếp theo:** Hãy thử triển khai giải pháp này trong một dự án mẫu để củng cố hiểu biết của bạn. Đừng quên xem tài nguyên của chúng tôi để biết thêm tài liệu chi tiết và các tùy chọn hỗ trợ.
 
 ## Phần Câu hỏi thường gặp
-1. **Sự khác biệt giữa định dạng SVG và BMP là gì?**
-   - SVG là định dạng vector, có thể mở rộng mà không làm giảm chất lượng, trong khi BMP là định dạng raster phù hợp với hình ảnh có độ phân giải cố định.
-2. **Tôi có thể chuyển đổi các loại hình ảnh khác bằng Aspose.Imaging không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng như JPEG, PNG, TIFF, v.v., với các kỹ thuật chuyển đổi tương tự.
-3. **Có cách nào để xử lý hàng loạt nhiều tệp SVG cùng lúc không?**
-   - Hoàn toàn được! Bạn có thể mở rộng mã được cung cấp bằng cách lặp qua một thư mục tệp SVG và áp dụng cùng một logic chuyển đổi.
-4. **Tôi phải làm gì nếu tệp BMP đầu ra của tôi bị méo?**
-   - Xác minh của bạn `SvgRasterizationOptions` cài đặt, đặc biệt `PageWidth` Và `PageHeight`, để đảm bảo chúng đáp ứng được yêu cầu về hình ảnh của bạn.
-5. **Làm thế nào để nâng cao hiệu suất cho hình ảnh có độ phân giải cao?**
-   - Hãy cân nhắc tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý hình ảnh theo từng đợt nhỏ hơn hoặc điều chỉnh các thông số rasterization để cân bằng chất lượng và hiệu suất.
+
+**Sự khác biệt giữa định dạng SVG và BMP là gì?**  
+SVG là định dạng vector, có thể mở rộng mà không làm giảm chất lượng, trong khi BMP là định dạng raster phù hợp với hình ảnh có độ phân giải cố định.
+
+**Tôi có thể chuyển đổi các loại hình ảnh khác bằng Aspose.Imaging không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng như JPEG, PNG, TIFF, v.v., với các kỹ thuật chuyển đổi tương tự.
+
+**Có cách nào để xử lý hàng loạt nhiều tệp SVG cùng lúc không?**  
+Hoàn toàn được! Bạn có thể mở rộng mã được cung cấp bằng cách lặp qua một thư mục tệp SVG và áp dụng cùng một logic chuyển đổi.
+
+**Tôi phải làm gì nếu tệp BMP đầu ra của tôi bị méo?**  
+Xác minh của bạn `SvgRasterizationOptions` cài đặt, đặc biệt `PageWidth` Và `PageHeight`, để đảm bảo chúng đáp ứng được yêu cầu về hình ảnh của bạn.
+
+**Làm thế nào để nâng cao hiệu suất cho hình ảnh có độ phân giải cao?**  
+Hãy cân nhắc tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý hình ảnh theo từng đợt nhỏ hơn hoặc điều chỉnh các thông số rasterization để cân bằng chất lượng và hiệu suất.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/imaging/net/)

@@ -175,20 +175,20 @@ Gotowy, aby rozwinąć swoje umiejętności? Spróbuj wdrożyć te rozwiązania 
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Imaging for Java?**
-   - Oferuje kompleksowy zestaw narzędzi do przetwarzania obrazu, obejmujący konwersję formatu, edycję i dodawanie znaków wodnych.
+**Do czego służy Aspose.Imaging for Java?**  
+Oferuje kompleksowy zestaw narzędzi do przetwarzania obrazu, obejmujący konwersję formatu, edycję i dodawanie znaków wodnych.
 
-2. **Jak uzyskać bezpłatną licencję próbną na Aspose.Imaging?**
-   - Odwiedź [Strona Aspose](https://purchase.aspose.com/temporary-license/) aby poprosić o tymczasową licencję w celach ewaluacyjnych.
+**Jak uzyskać bezpłatną licencję próbną na Aspose.Imaging?**  
+Odwiedź [Strona Aspose](https://purchase.aspose.com/temporary-license/) aby poprosić o tymczasową licencję w celach ewaluacyjnych.
 
-3. **Czy Aspose.Imaging obsługuje formaty inne niż PNG?**
-   - Tak, obsługuje szeroką gamę formatów obrazów, w tym JPEG, TIFF, GIF i BMP.
+**Czy Aspose.Imaging obsługuje formaty inne niż PNG?**  
+Tak, obsługuje szeroką gamę formatów obrazów, w tym JPEG, TIFF, GIF i BMP.
 
-4. **Jakie są najczęstsze problemy występujące podczas ładowania obrazów za pomocą Aspose.Imaging?**
-   - Sprawdź, czy ścieżka do pliku jest prawidłowa i czy masz niezbędne uprawnienia do odczytu katalogu.
+**Jakie są najczęstsze problemy występujące podczas ładowania obrazów za pomocą Aspose.Imaging?**  
+Sprawdź, czy ścieżka do pliku jest prawidłowa i czy masz niezbędne uprawnienia do odczytu katalogu.
 
-5. **Jak mogę zoptymalizować wydajność podczas przetwarzania dużych obrazów?**
-   - Należy rozważyć wykorzystanie efektywnych praktyk zarządzania pamięcią i wykorzystanie wielowątkowości, gdzie to możliwe.
+**Jak mogę zoptymalizować wydajność podczas przetwarzania dużych obrazów?**  
+Należy rozważyć wykorzystanie efektywnych praktyk zarządzania pamięcią i wykorzystanie wielowątkowości, gdzie to możliwe.
 
 ## Zasoby
 

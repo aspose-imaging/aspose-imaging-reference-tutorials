@@ -207,20 +207,20 @@ Sepanjang tutorial ini, kami mengeksplorasi cara mengonfigurasi opsi bitmap dan 
 
 ## Bagian FAQ
 
-1. **Apa tujuan pengaturan bit per piksel dalam opsi bitmap?**
-   - Ini menentukan kedalaman dan kualitas warna, memungkinkan gambar yang lebih kaya dengan transparansi alfa saat diatur ke 32.
+**Apa tujuan pengaturan bit per piksel dalam opsi bitmap?**  
+Ini menentukan kedalaman dan kualitas warna, memungkinkan gambar yang lebih kaya dengan transparansi alfa saat diatur ke 32.
 
-2. **Bagaimana saya dapat mengoptimalkan kinerja saat menggambar banyak garis?**
-   - Menggunakan `beginUpdate()` sebelum memulai dan `endUpdate()` setelah menyelesaikan operasi menggambar Anda.
+**Bagaimana saya dapat mengoptimalkan kinerja saat menggambar banyak garis?**  
+Menggunakan `beginUpdate()` sebelum memulai dan `endUpdate()` setelah menyelesaikan operasi menggambar Anda.
 
-3. **Apa pentingnya penggunaan kuas yang berbeda dalam menggambar garis?**
-   - Kuas memungkinkan Anda menyesuaikan gaya, seperti isian garis padat atau berpola.
+**Apa pentingnya penggunaan kuas yang berbeda dalam menggambar garis?**  
+Kuas memungkinkan Anda menyesuaikan gaya, seperti isian garis padat atau berpola.
 
-4. **Dapatkah saya mengintegrasikan Aspose.Imaging dengan pustaka Java lainnya?**
-   - Ya, ini dapat diintegrasikan secara mulus ke dalam proyek yang menggunakan kerangka kerja dan pustaka Java populer.
+**Dapatkah saya mengintegrasikan Aspose.Imaging dengan pustaka Java lainnya?**  
+Ya, ini dapat diintegrasikan secara mulus ke dalam proyek yang menggunakan kerangka kerja dan pustaka Java populer.
 
-5. **Bagaimana cara mengatasi kesalahan saat menyimpan gambar?**
-   - Pastikan direktori keluaran ditentukan dengan benar dan dapat ditulis. Periksa pengecualian apa pun selama operasi penyimpanan.
+**Bagaimana cara mengatasi kesalahan saat menyimpan gambar?**  
+Pastikan direktori keluaran ditentukan dengan benar dan dapat ditulis. Periksa pengecualian apa pun selama operasi penyimpanan.
 
 ## Sumber daya
 

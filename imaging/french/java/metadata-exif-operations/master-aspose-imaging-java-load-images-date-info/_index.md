@@ -147,20 +147,20 @@ Vous savez maintenant comment charger des images et récupérer les dates de der
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging pour Java ?**
-   - C'est une bibliothèque puissante pour le traitement d'images dans les applications Java, prenant en charge divers formats d'image et opérations.
+**Qu'est-ce qu'Aspose.Imaging pour Java ?**  
+C'est une bibliothèque puissante pour le traitement d'images dans les applications Java, prenant en charge divers formats d'image et opérations.
 
-2. **Comment démarrer avec Aspose.Imaging ?**
-   - Téléchargez-le via Maven ou Gradle, configurez votre environnement et utilisez les exemples fournis pour commencer à coder.
+**Comment démarrer avec Aspose.Imaging ?**  
+Téléchargez-le via Maven ou Gradle, configurez votre environnement et utilisez les exemples fournis pour commencer à coder.
 
-3. **Puis-je traiter plusieurs formats d’image avec Aspose.Imaging ?**
-   - Oui, Aspose.Imaging prend en charge une large gamme de formats d'image, notamment JPEG, PNG, GIF, BMP, etc.
+**Puis-je traiter plusieurs formats d’image avec Aspose.Imaging ?**  
+Oui, Aspose.Imaging prend en charge une large gamme de formats d'image, notamment JPEG, PNG, GIF, BMP, etc.
 
-4. **Est-il possible de récupérer d’autres métadonnées en plus des dates de modification ?**
-   - Absolument ! Vous pouvez accéder à différents types de métadonnées, telles que les données EXIF, IPTC et XMP.
+**Est-il possible de récupérer d’autres métadonnées en plus des dates de modification ?**  
+Absolument ! Vous pouvez accéder à différents types de métadonnées, telles que les données EXIF, IPTC et XMP.
 
-5. **Que dois-je faire si mon application manque de mémoire lors du traitement des images ?**
-   - Assurez-vous de supprimer correctement les objets d'image, envisagez de traiter les images par lots plus petits ou augmentez la taille du tas de votre JVM.
+**Que dois-je faire si mon application manque de mémoire lors du traitement des images ?**  
+Assurez-vous de supprimer correctement les objets d'image, envisagez de traiter les images par lots plus petits ou augmentez la taille du tas de votre JVM.
 
 ## Ressources
 

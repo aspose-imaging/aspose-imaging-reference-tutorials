@@ -150,7 +150,9 @@ Most már elsajátítottad az automatikus képmaszkolás megvalósítását az A
 Fedezze fel az Aspose.Imaging további funkcióit, például a képkonvertálást és -manipulációt. Fontolja meg nagyobb rendszerekbe való integrálását a benne rejlő összes lehetőség kiaknázása érdekében.
 Készen állsz kipróbálni? Alkalmazd ezeket a lépéseket a projektjeidben, és tapasztald meg az Aspose.Imaging for .NET automatizált képmaszkolásának erejét!
 ## GYIK szekció
-1. **Mi az automatikus képmaszkolás elsődleges felhasználása .NET alkalmazásokban?**
-   Az automatikus képmaszkolás segít elkülöníteni az előteret a háttértől, ami ideális az e-kereskedelmi termékek képeihez.
-2. **Hogyan optimalizálhatom a teljesítményt az Aspose.Imaging for .NET használatakor?**
-   Hatékonyan kezelje az erőforrásokat, és vegye figyelembe a párhuzamos feldolgozást több feladat egyidejű kezeléséhez.
+
+**Mi az automatikus képmaszkolás elsődleges felhasználása .NET alkalmazásokban?**  
+Az automatikus képmaszkolás segít elkülöníteni az előteret a háttértől, ami ideális az e-kereskedelmi termékek képeihez.
+
+**Hogyan optimalizálhatom a teljesítményt az Aspose.Imaging for .NET használatakor?**  
+Hatékonyan kezelje az erőforrásokat, és vegye figyelembe a párhuzamos feldolgozást több feladat egyidejű kezeléséhez.

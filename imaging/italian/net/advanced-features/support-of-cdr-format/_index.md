@@ -110,22 +110,25 @@ A4: Aspose.Imaging per .NET supporta un'ampia gamma di formati immagine, inclusi
 
 A5: Certamente! Puoi ottenere una prova gratuita di Aspose.Imaging per .NET da [questo link](https://releases.aspose.com/). Provalo per vedere se soddisfa le tue esigenze.
 
-## Domande frequenti
+### Q6: La libreria supporta la lettura di file CDR crittografati o protetti da password?
 
-**D: La libreria supporta la lettura di file CDR crittografati o protetti da password?**  
-R: Attualmente Aspose.Imaging non gestisce file CorelDRAW criptati; è necessario decrittarli prima del caricamento.
+A6: Attualmente Aspose.Imaging non gestisce file CorelDRAW criptati; è necessario decrittarli prima del caricamento.
 
-**D: Posso convertire direttamente un'immagine CDR caricata in PNG?**  
-R: Sì—una volta caricato il CDR, puoi chiamare `image.Save("output.png", new PngOptions());`.
+### Q7: Posso convertire direttamente un'immagine CDR caricata in PNG?
 
-**D: Esiste un modo per elencare tutti i livelli all'interno di un file CDR?**  
-R: Aspose.Imaging espone i dati vettoriali tramite la classe `VectorImage`, consentendo di enumerare livelli e forme.
+A7: Sì—una volta caricato il CDR, puoi chiamare `image.Save("output.png", new PngOptions());`.
 
-**D: Come scala l'uso della memoria con file CDR di grandi dimensioni?**  
-R: La libreria carica solo i dati raster necessari; tuttavia, file molto grandi possono richiedere un aumento della dimensione dell'heap. Usa le istruzioni `using` per garantire il corretto rilascio delle risorse.
+### Q8: Esiste un modo per elencare tutti i livelli all'interno di un file CDR?
 
-**D: Sono disponibili benchmark di prestazioni per il caricamento di file CDR?**  
-R: I tempi di caricamento sono tipicamente inferiori a 200 ms per file fino a 10 MB su hardware moderno. Le prestazioni possono variare in base alla complessità del file.
+A8: Aspose.Imaging espone i dati vettoriali tramite la classe `VectorImage`, consentendo di enumerare livelli e forme.
+
+### Q9: Come scala l'uso della memoria con file CDR di grandi dimensioni?
+
+A9: La libreria carica solo i dati raster necessari; tuttavia, file molto grandi possono richiedere un aumento della dimensione dell'heap. Usa le istruzioni `using` per garantire il corretto rilascio delle risorse.
+
+### Q10: Sono disponibili benchmark di prestazioni per il caricamento di file CDR?
+
+A10: I tempi di caricamento sono tipicamente inferiori a 200 ms per file fino a 10 MB su hardware moderno. Le prestazioni possono variare in base alla complessità del file.
 
 **Ultimo aggiornamento:** 2026-02-12  
 **Testato con:** Aspose.Imaging 24.12 per .NET  

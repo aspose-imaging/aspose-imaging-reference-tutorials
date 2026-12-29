@@ -157,23 +157,6 @@ image.save(outFileName, new PngOptions() {
 | *License not applied* | Verify the license file path and that the `License` class is initialized before any imaging calls. |
 | *OutOfMemoryError* | Process files sequentially and consider increasing the JVM heap size (`-Xmx`). |
 
-## FAQ Section
-
-1. **How do I obtain a temporary license for Aspose.Imaging?**  
-   - Visit the [temporary license page](https://purchase.aspose.com/temporary-license/) to apply for one.
-
-2. **Can I convert images in bulk using Aspose.Imaging?**  
-   - Yes, you can loop through a directory of ODG files and apply the same conversion logic to each file.
-
-3. **What if my PNG output quality isn't as expected?**  
-   - Review the rasterization settings (page size, DPI) and ensure they match the source dimensions.
-
-4. **Is Aspose.Imaging for Java free to use?**  
-   - A trial version is available, but a license is required for full feature access and production use.
-
-5. **Where can I find more documentation on Aspose.Imaging?**  
-   - Comprehensive guides and API references are accessible at [Aspose Documentation](https://reference.aspose.com/imaging/java/).
-
 ## Additional Frequently Asked Questions
 
 **Q: Can I use this code in a Maven project without Gradle?**  
@@ -190,6 +173,21 @@ A: Wrap the loading, rasterization, and saving logic inside a loop that iterates
 
 **Q: What version was tested for this tutorial?**  
 A: The code was tested with Aspose.Imaging for Java 25.5.
+
+**Q: How do I obtain a temporary license for Aspose.Imaging?**  
+A: Visit the [temporary license page](https://purchase.aspose.com/temporary-license/) to apply for one.
+
+**Q: Can I convert images in bulk using Aspose.Imaging?**  
+A: Yes, you can loop through a directory of ODG files and apply the same conversion logic to each file.
+
+**Q: What if my PNG output quality isn't as expected?**  
+A: Review the rasterization settings (page size, DPI) and ensure they match the source dimensions.
+
+**Q: Is Aspose.Imaging for Java free to use?**  
+A: A trial version is available, but a license is required for full feature access and production use.
+
+**Q: Where can I find more documentation on Aspose.Imaging?**  
+A: Comprehensive guides and API references are accessible at [Aspose Documentation](https://reference.aspose.com/imaging/java/).
 
 ## Resources
 

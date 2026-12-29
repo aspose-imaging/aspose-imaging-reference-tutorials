@@ -154,20 +154,20 @@ Bereit zum Ausprobieren? Setzen Sie das Gelernte um und sehen Sie die Ergebnisse
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Imaging für Java verwendet?**
-   - Aspose.Imaging für Java ist eine vielseitige Bibliothek zur Verarbeitung von Bildern in verschiedenen Formaten, ideal für Entwickler, die robuste Bildbearbeitungsfunktionen benötigen.
+**Wofür wird Aspose.Imaging für Java verwendet?**  
+Aspose.Imaging für Java ist eine vielseitige Bibliothek zur Verarbeitung von Bildern in verschiedenen Formaten, ideal für Entwickler, die robuste Bildbearbeitungsfunktionen benötigen.
 
-2. **Kann ich mit Aspose.Imaging andere Bildformate konvertieren?**
-   - Ja, Aspose.Imaging unterstützt neben ICO und TIFF eine Vielzahl von Bildformaten.
+**Kann ich mit Aspose.Imaging andere Bildformate konvertieren?**  
+Ja, Aspose.Imaging unterstützt neben ICO und TIFF eine Vielzahl von Bildformaten.
 
-3. **Gibt es Unterstützung für die Stapelverarbeitung von Bildern?**
-   - Aspose.Imaging bietet Tools zur effizienten Handhabung mehrerer Dateien durch Stapelverarbeitungsfunktionen.
+**Gibt es Unterstützung für die Stapelverarbeitung von Bildern?**  
+Aspose.Imaging bietet Tools zur effizienten Handhabung mehrerer Dateien durch Stapelverarbeitungsfunktionen.
 
-4. **Wie verarbeite ich große Bilder mit Aspose.Imaging?**
-   - Nutzen Sie effiziente Speicherverwaltungstechniken, wie etwa das Streamen von Daten oder die Verwendung optimierter Bildgrößen.
+**Wie verarbeite ich große Bilder mit Aspose.Imaging?**  
+Nutzen Sie effiziente Speicherverwaltungstechniken, wie etwa das Streamen von Daten oder die Verwendung optimierter Bildgrößen.
 
-5. **Welche Einschränkungen gibt es bei der kostenlosen Testversion?**
-   - Die kostenlose Testversion kann Nutzungsbeschränkungen für bestimmte Funktionen mit sich bringen. Der Erwerb einer temporären Lizenz kann während der Testphase vollen Zugriff ermöglichen.
+**Welche Einschränkungen gibt es bei der kostenlosen Testversion?**  
+Die kostenlose Testversion kann Nutzungsbeschränkungen für bestimmte Funktionen mit sich bringen. Der Erwerb einer temporären Lizenz kann während der Testphase vollen Zugriff ermöglichen.
 
 ## Ressourcen
 

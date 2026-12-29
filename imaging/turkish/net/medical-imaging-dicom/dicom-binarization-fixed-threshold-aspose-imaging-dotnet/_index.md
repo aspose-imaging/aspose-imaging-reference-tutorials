@@ -150,20 +150,20 @@ Bu eğitimde, Aspose.Imaging for .NET ile sabit bir eşik kullanarak DICOM ikili
 
 ## SSS Bölümü
 
-1. **Sabit eşik değeri nedir?**
-   - Gri tonlamalı görüntüleri ikili formata dönüştürmek, belirli özellikleri geliştirmek veya analizi basitleştirmek için kullanılan önceden tanımlanmış bir düzey.
+**Sabit eşik değeri nedir?**  
+Gri tonlamalı görüntüleri ikili formata dönüştürmek, belirli özellikleri geliştirmek veya analizi basitleştirmek için kullanılan önceden tanımlanmış bir düzey.
 
-2. **Aspose.Imaging for .NET'i ticari uygulamalarda kullanabilir miyim?**
-   - Evet, ancak projeniz ücretsiz deneme kapsamını aşarsa bir lisans satın almanız gerekecektir.
+**Aspose.Imaging for .NET'i ticari uygulamalarda kullanabilir miyim?**  
+Evet, ancak projeniz ücretsiz deneme kapsamını aşarsa bir lisans satın almanız gerekecektir.
 
-3. **DICOM görüntü işlemede yaygın sorunlar nelerdir?**
-   - Yanlış dosya yolları ve eşik ayarları beklenmeyen sonuçlara yol açabilir; bunların doğru şekilde yapılandırıldığından emin olun.
+**DICOM görüntü işlemede yaygın sorunlar nelerdir?**  
+Yanlış dosya yolları ve eşik ayarları beklenmeyen sonuçlara yol açabilir; bunların doğru şekilde yapılandırıldığından emin olun.
 
-4. **Geliştirme sırasında lisanslama sorunlarını nasıl giderebilirim?**
-   - Ehliyetinizi doğru bir şekilde başvuruda bulunduğunuzu iki kez kontrol edin veya daha uzun süreli testler için geçici bir ehliyet edinmeyi düşünün.
+**Geliştirme sırasında lisanslama sorunlarını nasıl giderebilirim?**  
+Ehliyetinizi doğru bir şekilde başvuruda bulunduğunuzu iki kez kontrol edin veya daha uzun süreli testler için geçici bir ehliyet edinmeyi düşünün.
 
-5. **.NET için Aspose.Imaging'e alternatifler var mı?**
-   - Birçok kütüphane görüntü işlemeyi halledebilirken, Aspose.Imaging kapsamlı özellik seti ve .NET ortamında kullanım kolaylığı ile bilinir.
+**.NET için Aspose.Imaging'e alternatifler var mı?**  
+Birçok kütüphane görüntü işlemeyi halledebilirken, Aspose.Imaging kapsamlı özellik seti ve .NET ortamında kullanım kolaylığı ile bilinir.
 
 ## Kaynaklar
 - [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/)

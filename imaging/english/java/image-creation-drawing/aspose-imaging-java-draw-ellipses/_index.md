@@ -186,20 +186,20 @@ By following this guide, you've learned how to draw ellipses with both dotted an
 
 ## FAQ Section
 
-1. **What is Aspose.Imaging for Java?**
-   - A powerful library for image processing in Java applications.
-   
-2. **How do I get started with Aspose.Imaging?**
-   - Install the library using Maven, Gradle, or directly from their website.
+**What is Aspose.Imaging for Java?**  
+A powerful library for image processing in Java applications.
 
-3. **Can I draw other shapes with similar techniques?**
-   - Yes, Aspose.Imaging supports various shapes and lines.
+**How do I get started with Aspose.Imaging?**  
+Install the library using Maven, Gradle, or directly from their website.
 
-4. **What are some common issues when drawing ellipses?**
-   - Ensure correct pen configurations and image dimensions.
+**Can I draw other shapes with similar techniques?**  
+Yes, Aspose.Imaging supports various shapes and lines.
 
-5. **Where can I find more resources on Aspose.Imaging?**
-   - Visit [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/java/) for comprehensive guides.
+**What are some common issues when drawing ellipses?**  
+Ensure correct pen configurations and image dimensions.
+
+**Where can I find more resources on Aspose.Imaging?**  
+Visit [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/java/) for comprehensive guides.
 
 ## Resources
 

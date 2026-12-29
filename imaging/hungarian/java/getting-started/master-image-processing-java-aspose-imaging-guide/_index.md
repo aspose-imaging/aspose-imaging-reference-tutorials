@@ -200,20 +200,20 @@ Most már elsajátítottad az Aspose.Imaging for Java alapvető technikáit, az 
 
 ## GYIK szekció
 
-1. **Mi a minimális Java verzió, amire szüksége van az Aspose.Imaginghez?**
-   - A JDK 8 vagy újabb verzió ajánlott a kompatibilitás és az összes könyvtári funkcióhoz való hozzáférés biztosítása érdekében.
+**Mi a minimális Java verzió, amire szüksége van az Aspose.Imaginghez?**  
+A JDK 8 vagy újabb verzió ajánlott a kompatibilitás és az összes könyvtári funkcióhoz való hozzáférés biztosítása érdekében.
 
-2. **Hogyan igényelhetek licencet a kérelmemben?**
-   - Állítsa be a licencét a következővel: `License.setLicense("path/to/license")` mielőtt bármilyen képet feldolgozna.
+**Hogyan igényelhetek licencet a kérelmemben?**  
+Állítsa be a licencét a következővel: `License.setLicense("path/to/license")` mielőtt bármilyen képet feldolgozna.
 
-3. **Feldolgozhatom egyszerre a PNG és a JPEG formátumokat?**
-   - Igen, az Aspose.Imaging zökkenőmentesen támogatja a különféle formátumokat, beleértve a PNG-t és a JPEG-et is.
+**Feldolgozhatom egyszerre a PNG és a JPEG formátumokat?**  
+Igen, az Aspose.Imaging zökkenőmentesen támogatja a különféle formátumokat, beleértve a PNG-t és a JPEG-et is.
 
-4. **Milyen gyakori problémák merülhetnek fel a képek feltöltésekor?**
-   - Győződjön meg arról, hogy a kép elérési útja helyes, és hogy rendelkezik olvasási jogosultságokkal a könyvtárhoz.
+**Milyen gyakori problémák merülhetnek fel a képek feltöltésekor?**  
+Győződjön meg arról, hogy a kép elérési útja helyes, és hogy rendelkezik olvasási jogosultságokkal a könyvtárhoz.
 
-5. **Hogyan optimalizálhatom a teljesítményt nagy képek esetén?**
-   - Fontolja meg a képek átméretezését feldolgozás előtt, vagy használjon hatékony memóriakezelési technikákat.
+**Hogyan optimalizálhatom a teljesítményt nagy képek esetén?**  
+Fontolja meg a képek átméretezését feldolgozás előtt, vagy használjon hatékony memóriakezelési technikákat.
 
 ## Erőforrás
 

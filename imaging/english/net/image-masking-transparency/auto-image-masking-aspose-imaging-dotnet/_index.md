@@ -155,7 +155,9 @@ You've now mastered implementing auto image masking using Aspose.Imaging for .NE
 Explore more features of Aspose.Imaging, such as image conversion and manipulation. Consider integrating it into larger systems to unlock its full potential.
 Ready to try it out? Implement these steps in your projects and witness the power of automated image masking with Aspose.Imaging for .NET!
 ## FAQ Section
-1. **What is the primary use of auto image masking in .NET applications?**
-   Auto image masking helps separate foreground from background, ideal for e-commerce product images.
-2. **How do I optimize performance when using Aspose.Imaging for .NET?**
-   Manage resources efficiently and consider parallel processing to handle multiple tasks simultaneously.
+
+**What is the primary use of auto image masking in .NET applications?**  
+Auto image masking helps separate foreground from background, ideal for e-commerce product images.
+
+**How do I optimize performance when using Aspose.Imaging for .NET?**  
+Manage resources efficiently and consider parallel processing to handle multiple tasks simultaneously.

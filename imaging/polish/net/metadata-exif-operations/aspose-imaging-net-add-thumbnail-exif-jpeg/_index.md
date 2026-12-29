@@ -145,20 +145,20 @@ Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoim projekcie i zobacz,
 
 ## Sekcja FAQ
 
-1. **Jaki jest cel dodawania miniatury do danych EXIF?**
-   - Osadzanie miniatur bezpośrednio w EXIF usprawnia zarządzanie metadanymi, umożliwiając szybszy podgląd bez konieczności uzyskiwania dostępu do pełnowymiarowych obrazów.
+**Jaki jest cel dodawania miniatury do danych EXIF?**  
+Osadzanie miniatur bezpośrednio w EXIF usprawnia zarządzanie metadanymi, umożliwiając szybszy podgląd bez konieczności uzyskiwania dostępu do pełnowymiarowych obrazów.
 
-2. **Jak efektywnie zarządzać pamięcią podczas przetwarzania obrazów za pomocą Aspose.Imaging?**
-   - Używać `using` oświadczeń i pozbywaj się zasobów niezwłocznie po ich wykorzystaniu.
+**Jak efektywnie zarządzać pamięcią podczas przetwarzania obrazów za pomocą Aspose.Imaging?**  
+Używać `using` oświadczeń i pozbywaj się zasobów niezwłocznie po ich wykorzystaniu.
 
-3. **Czy mogę przetwarzać obrazy hurtowo przy użyciu Aspose.Imaging?**
-   - Tak, przetwarzanie wsadowe jest obsługiwane w celu wydajnej obsługi obrazów.
+**Czy mogę przetwarzać obrazy hurtowo przy użyciu Aspose.Imaging?**  
+Tak, przetwarzanie wsadowe jest obsługiwane w celu wydajnej obsługi obrazów.
 
-4. **Czy do korzystania z Aspose.Imaging wymagana jest licencja?**
-   - Dostępna jest bezpłatna wersja próbna lub tymczasowa licencja umożliwiająca ocenę, jednak do użytku produkcyjnego wymagany jest zakup pełnej licencji.
+**Czy do korzystania z Aspose.Imaging wymagana jest licencja?**  
+Dostępna jest bezpłatna wersja próbna lub tymczasowa licencja umożliwiająca ocenę, jednak do użytku produkcyjnego wymagany jest zakup pełnej licencji.
 
-5. **Jakie są korzyści ze stosowania MemoryStream do obsługi obrazów?**
-   - Umożliwia przetwarzanie w pamięci bez zapisywania plików na dysku, co zwiększa wydajność i bezpieczeństwo.
+**Jakie są korzyści ze stosowania MemoryStream do obsługi obrazów?**  
+Umożliwia przetwarzanie w pamięci bez zapisywania plików na dysku, co zwiększa wydajność i bezpieczeństwo.
 
 ## Zasoby
 

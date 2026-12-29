@@ -167,20 +167,20 @@ Entdecken Sie weitere Funktionen von Aspose.Imaging in ihrem [offizielle Dokumen
 
 ## FAQ-Bereich
 
-1. **Was ist der Vorteil der Cache-Optimierung?**
-   - Durch die Cache-Optimierung wird die Festplatten- und Speichernutzung reduziert und die Leistung bei Bildverarbeitungsaufgaben verbessert.
-   
-2. **Kann ich GIFs mit mehr als 256 Farben erstellen?**
-   - Während Sie in Aspose.Imaging für .NET eine benutzerdefinierte Palette mit bis zu 256 Farben definieren können, ist es wichtig, ein Gleichgewicht zwischen Qualität und Dateigröße zu finden.
+**Was ist der Vorteil der Cache-Optimierung?**  
+Durch die Cache-Optimierung wird die Festplatten- und Speichernutzung reduziert und die Leistung bei Bildverarbeitungsaufgaben verbessert.
 
-3. **Wie bewältige ich die Bildverarbeitung im großen Maßstab effizient?**
-   - Verwenden Sie Cache-Einstellungen, um die Ressourcenzuweisung effektiv zu verwalten, und ziehen Sie Stapelverarbeitungstechniken in Betracht.
+**Kann ich GIFs mit mehr als 256 Farben erstellen?**  
+Während Sie in Aspose.Imaging für .NET eine benutzerdefinierte Palette mit bis zu 256 Farben definieren können, ist es wichtig, ein Gleichgewicht zwischen Qualität und Dateigröße zu finden.
 
-4. **Gibt es Support, wenn ich Probleme mit Aspose.Imaging habe?**
-   - Ja, Sie finden Hilfe auf der [Aspose Support Forum](https://forum.aspose.com/c/imaging/14).
+**Wie bewältige ich die Bildverarbeitung im großen Maßstab effizient?**  
+Verwenden Sie Cache-Einstellungen, um die Ressourcenzuweisung effektiv zu verwalten, und ziehen Sie Stapelverarbeitungstechniken in Betracht.
 
-5. **Was sind bewährte Methoden für die Verwendung benutzerdefinierter Paletten in GIFs?**
-   - Wählen Sie Farben, die genau zu Ihren Designzielen passen, und testen Sie verschiedene Kombinationen, um optimale Ergebnisse zu erzielen.
+**Gibt es Support, wenn ich Probleme mit Aspose.Imaging habe?**  
+Ja, Sie finden Hilfe auf der [Aspose Support Forum](https://forum.aspose.com/c/imaging/14).
+
+**Was sind bewährte Methoden für die Verwendung benutzerdefinierter Paletten in GIFs?**  
+Wählen Sie Farben, die genau zu Ihren Designzielen passen, und testen Sie verschiedene Kombinationen, um optimale Ergebnisse zu erzielen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Imaging .NET Dokumentation](https://reference.aspose.com/imaging/net/)

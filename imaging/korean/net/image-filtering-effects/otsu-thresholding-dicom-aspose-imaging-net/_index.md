@@ -142,16 +142,21 @@ dicomImage.Save(outputPath, new BmpOptions());
 Aspose.Imaging의 추가 기능을 살펴보고 프로젝트를 더욱 향상시키거나 이 솔루션을 대규모 워크플로에 통합하세요.
 
 ## FAQ 섹션
-1. **Aspose.Imaging을 무료로 사용할 수 있나요?**
-   - 네, 무료 체험판을 이용하실 수 있습니다. 하지만 상업적으로 사용하려면 라이선스를 구매하셔야 합니다.
-2. **Aspose.Imaging은 어떤 이미지 형식을 지원하나요?**
-   - DICOM, BMP, PNG 등 20개 이상의 이미지 형식을 지원합니다.
-3. **.NET Core가 지원되나요?**
-   - 네, Aspose.Imaging은 .NET Framework와 .NET Core 모두와 호환됩니다.
-4. **메모리가 부족해지지 않고 큰 이미지를 처리하려면 어떻게 해야 하나요?**
-   - Aspose의 내장 메모리 관리 기술을 사용하여 성능을 최적화하세요.
-5. **이것을 기존 시스템에 통합할 수 있나요?**
-   - 물론입니다! Aspose.Imaging은 다양한 애플리케이션에 쉽게 통합되어 현재 이미지 처리 역량을 향상시켜 줍니다.
+
+**Aspose.Imaging을 무료로 사용할 수 있나요?**  
+네, 무료 체험판을 이용하실 수 있습니다. 하지만 상업적으로 사용하려면 라이선스를 구매하셔야 합니다.
+
+**Aspose.Imaging은 어떤 이미지 형식을 지원하나요?**  
+DICOM, BMP, PNG 등 20개 이상의 이미지 형식을 지원합니다.
+
+**.NET Core가 지원되나요?**  
+네, Aspose.Imaging은 .NET Framework와 .NET Core 모두와 호환됩니다.
+
+**메모리가 부족해지지 않고 큰 이미지를 처리하려면 어떻게 해야 하나요?**  
+Aspose의 내장 메모리 관리 기술을 사용하여 성능을 최적화하세요.
+
+**이것을 기존 시스템에 통합할 수 있나요?**  
+물론입니다! Aspose.Imaging은 다양한 애플리케이션에 쉽게 통합되어 현재 이미지 처리 역량을 향상시켜 줍니다.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/imaging/net/)

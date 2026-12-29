@@ -182,20 +182,20 @@ Sie beherrschen nun das Laden, Zuschneiden und Konvertieren von EMF-Dateien in P
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich am besten mit großen Bildern um?**
-   - Verwenden Sie effiziente Speicherverwaltungstechniken und optimieren Sie die Rasterungseinstellungen.
-   
-2. **Wie erhalte ich eine temporäre Lizenz für Aspose.Imaging Java?**
-   - Bewerben Sie sich über die Website [Hier](https://purchase.aspose.com/temporary-license/).
+**Wie gehe ich am besten mit großen Bildern um?**  
+Verwenden Sie effiziente Speicherverwaltungstechniken und optimieren Sie die Rasterungseinstellungen.
 
-3. **Kann Aspose.Imaging andere Formate als EMF und PNG verarbeiten?**
-   - Ja, es unterstützt eine Vielzahl von Bildformaten, darunter JPEG, TIFF, BMP und mehr.
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Imaging Java?**  
+Bewerben Sie sich über die Website [Hier](https://purchase.aspose.com/temporary-license/).
 
-4. **Welche häufigen Probleme treten beim Zuschneiden von Bildern mit Aspose.Imaging auf?**
-   - Stellen Sie sicher, dass die Verschiebungswerte die Bildabmessungen nicht überschreiten, um Fehler zu vermeiden.
+**Kann Aspose.Imaging andere Formate als EMF und PNG verarbeiten?**  
+Ja, es unterstützt eine Vielzahl von Bildformaten, darunter JPEG, TIFF, BMP und mehr.
 
-5. **Wie integriere ich Aspose.Imaging in ein bestehendes Java-Projekt?**
-   - Fügen Sie es als Abhängigkeit in Ihr Build-System (Maven oder Gradle) ein und initialisieren Sie es mit einer gültigen Lizenz.
+**Welche häufigen Probleme treten beim Zuschneiden von Bildern mit Aspose.Imaging auf?**  
+Stellen Sie sicher, dass die Verschiebungswerte die Bildabmessungen nicht überschreiten, um Fehler zu vermeiden.
+
+**Wie integriere ich Aspose.Imaging in ein bestehendes Java-Projekt?**  
+Fügen Sie es als Abhängigkeit in Ihr Build-System (Maven oder Gradle) ein und initialisieren Sie es mit einer gültigen Lizenz.
 
 ## Ressourcen
 

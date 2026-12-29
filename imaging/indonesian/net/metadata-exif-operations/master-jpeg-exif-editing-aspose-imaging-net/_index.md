@@ -132,16 +132,20 @@ Dalam panduan ini, Anda telah mempelajari cara memodifikasi data JPEG EXIF mengg
 
 ## Bagian FAQ
 
-1. **Apa itu data EXIF?**
-   - Exchangeable Image File Format (EXIF) adalah standar untuk menyimpan metadata dalam file gambar.
-2. **Bisakah saya memodifikasi gambar JPEG menggunakan metode ini?**
-   - Ya, selama gambar tersebut berisi data EXIF dan Anda memiliki izin yang sesuai untuk mengeditnya.
-3. **Apakah modifikasi data EXIF memengaruhi kualitas gambar?**
-   - Tidak, memodifikasi metadata tidak mengubah konten visual suatu gambar.
-4. **Dapatkah saya menggunakan Aspose.Imaging untuk format file lain?**
-   - Ya, Aspose.Imaging mendukung berbagai format gambar dan dokumen selain JPEG.
-5. **Apa yang harus saya lakukan jika modifikasi saya tidak tersimpan dengan benar?**
-   - Pastikan direktori keluaran Anda dapat ditulis dan verifikasi bahwa `Save()` jalur metode cocok dengan lokasi yang Anda inginkan.
+**Apa itu data EXIF?**  
+Exchangeable Image File Format (EXIF) adalah standar untuk menyimpan metadata dalam file gambar.
+
+**Bisakah saya memodifikasi gambar JPEG menggunakan metode ini?**  
+Ya, selama gambar tersebut berisi data EXIF dan Anda memiliki izin yang sesuai untuk mengeditnya.
+
+**Apakah modifikasi data EXIF memengaruhi kualitas gambar?**  
+Tidak, memodifikasi metadata tidak mengubah konten visual suatu gambar.
+
+**Dapatkah saya menggunakan Aspose.Imaging untuk format file lain?**  
+Ya, Aspose.Imaging mendukung berbagai format gambar dan dokumen selain JPEG.
+
+**Apa yang harus saya lakukan jika modifikasi saya tidak tersimpan dengan benar?**  
+Pastikan direktori keluaran Anda dapat ditulis dan verifikasi bahwa `Save()` jalur metode cocok dengan lokasi yang Anda inginkan.
 
 ## Sumber daya
 

@@ -189,20 +189,20 @@ Artık Aspose.Imaging .NET kullanarak TIFF görüntüleri içinde kırpma yollar
 
 ## SSS Bölümü
 
-1. **Kırpma yolu nedir ve neden önemlidir?**
-   - Bir kırpma yolu, bir görüntüdeki nesnenin şeklini hassas düzenleme veya kırpma için tanımlar. Grafik tasarım yazılımlarıyla kusursuz entegrasyon için önemlidir.
+**Kırpma yolu nedir ve neden önemlidir?**  
+Bir kırpma yolu, bir görüntüdeki nesnenin şeklini hassas düzenleme veya kırpma için tanımlar. Grafik tasarım yazılımlarıyla kusursuz entegrasyon için önemlidir.
 
-2. **Aspose.Imaging for .NET'i nasıl yüklerim?**
-   - Aspose.Imaging'i bağımlılık olarak eklemek için .NET CLI, Paket Yöneticisi Konsolu veya NuGet kullanıcı arayüzünü kullanabilirsiniz.
+**Aspose.Imaging for .NET'i nasıl yüklerim?**  
+Aspose.Imaging'i bağımlılık olarak eklemek için .NET CLI, Paket Yöneticisi Konsolu veya NuGet kullanıcı arayüzünü kullanabilirsiniz.
 
-3. **Herhangi bir TIFF görüntüsünden yolları çıkarabilir miyim?**
-   - Yollar, TIFF dosyasının yol kaynakları içinde mevcutsa çıkarılabilir. Tüm resimler varsayılan olarak bu kaynakları içermez.
+**Herhangi bir TIFF görüntüsünden yolları çıkarabilir miyim?**  
+Yollar, TIFF dosyasının yol kaynakları içinde mevcutsa çıkarılabilir. Tüm resimler varsayılan olarak bu kaynakları içermez.
 
-4. **Kırpma yolları oluştururken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yanlış koordinat değerleri veya yanlış yapılandırılmış yol kayıtları hatalara yol açabilir. Koordinatlarınızın geçerli bir yol oluşturduğundan emin olun.
+**Kırpma yolları oluştururken karşılaşılan yaygın sorunlar nelerdir?**  
+Yanlış koordinat değerleri veya yanlış yapılandırılmış yol kayıtları hatalara yol açabilir. Koordinatlarınızın geçerli bir yol oluşturduğundan emin olun.
 
-5. **Aspose.Imaging ile performansı nasıl optimize edebilirim?**
-   - Belleği etkili bir şekilde yönetin, mümkün olduğunda eşzamansız işlemeyi kullanın ve büyük veri kümeleri için toplu işlemleri göz önünde bulundurun.
+**Aspose.Imaging ile performansı nasıl optimize edebilirim?**  
+Belleği etkili bir şekilde yönetin, mümkün olduğunda eşzamansız işlemeyi kullanın ve büyük veri kümeleri için toplu işlemleri göz önünde bulundurun.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Imaging .NET Referansı](https://reference.aspose.com/imaging/net/)

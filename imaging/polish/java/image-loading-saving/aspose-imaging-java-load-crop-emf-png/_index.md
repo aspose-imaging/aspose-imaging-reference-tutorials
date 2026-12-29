@@ -182,20 +182,20 @@ Teraz opanowałeś ładowanie, przycinanie plików EMF i konwertowanie ich do fo
 
 ## Sekcja FAQ
 
-1. **Jaki jest najlepszy sposób radzenia sobie z dużymi obrazami?**
-   - Użyj efektywnych technik zarządzania pamięcią i zoptymalizuj ustawienia rasteryzacji.
-   
-2. **Jak uzyskać tymczasową licencję na Aspose.Imaging Java?**
-   - Złóż wniosek za pośrednictwem ich strony internetowej [Tutaj](https://purchase.aspose.com/temporary-license/).
+**Jaki jest najlepszy sposób radzenia sobie z dużymi obrazami?**  
+Użyj efektywnych technik zarządzania pamięcią i zoptymalizuj ustawienia rasteryzacji.
 
-3. **Czy Aspose.Imaging obsługuje formaty inne niż EMF i PNG?**
-   - Tak, obsługuje szeroką gamę formatów obrazów, w tym JPEG, TIFF, BMP i inne.
+**Jak uzyskać tymczasową licencję na Aspose.Imaging Java?**  
+Złóż wniosek za pośrednictwem ich strony internetowej [Tutaj](https://purchase.aspose.com/temporary-license/).
 
-4. **Jakie są najczęstsze problemy występujące przy przycinaniu obrazów za pomocą Aspose.Imaging?**
-   - Aby uniknąć błędów, upewnij się, że wartości przesunięcia nie przekraczają wymiarów obrazu.
+**Czy Aspose.Imaging obsługuje formaty inne niż EMF i PNG?**  
+Tak, obsługuje szeroką gamę formatów obrazów, w tym JPEG, TIFF, BMP i inne.
 
-5. **Jak zintegrować Aspose.Imaging z istniejącym projektem Java?**
-   - Dodaj go jako zależność w systemie kompilacji (Maven lub Gradle) i zainicjuj przy użyciu ważnej licencji.
+**Jakie są najczęstsze problemy występujące przy przycinaniu obrazów za pomocą Aspose.Imaging?**  
+Aby uniknąć błędów, upewnij się, że wartości przesunięcia nie przekraczają wymiarów obrazu.
+
+**Jak zintegrować Aspose.Imaging z istniejącym projektem Java?**  
+Dodaj go jako zależność w systemie kompilacji (Maven lub Gradle) i zainicjuj przy użyciu ważnej licencji.
 
 ## Zasoby
 

@@ -166,20 +166,20 @@ try {
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Imaging for Java？**
-   - 一个全面的图像处理库，支持各种格式，包括 PSD。
+**什么是 Aspose.Imaging for Java？**  
+一个全面的图像处理库，支持各种格式，包括 PSD。
 
-2. **如何使用 Maven 或 Gradle 设置 Aspose.Imaging？**
-   - 将指定的依赖项添加到您的 `pom.xml` 或者 `build。gradle`.
+**如何使用 Maven 或 Gradle 设置 Aspose.Imaging？**  
+将指定的依赖项添加到您的 `pom.xml` 或者 `build。gradle`.
 
-3. **我可以使用此方法保存 BMP 格式以外的图像吗？**
-   - 是的，Aspose.Imaging 支持多种图像格式的加载和保存。
+**我可以使用此方法保存 BMP 格式以外的图像吗？**  
+是的，Aspose.Imaging 支持多种图像格式的加载和保存。
 
-4. **如果我在保存时遇到 IOException 怎么办？**
-   - 确保您的输出目录是可写的并检查文件权限。
+**如果我在保存时遇到 IOException 怎么办？**  
+确保您的输出目录是可写的并检查文件权限。
 
-5. **我可以在哪里获得长期使用的许可证？**
-   - 购买自 [Aspose的网站](https://purchase.aspose.com/buy) 或申请临时试用许可证。
+**我可以在哪里获得长期使用的许可证？**  
+购买自 [Aspose的网站](https://purchase.aspose.com/buy) 或申请临时试用许可证。
 
 ## 资源
 

@@ -157,20 +157,20 @@ Sẵn sàng đón nhận thử thách tiếp theo? Áp dụng các kỹ thuật 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Imaging cho Java?**
-   - Làm theo hướng dẫn thiết lập Maven hoặc Gradle trong phần "Thiết lập".
+**Làm thế nào để cài đặt Aspose.Imaging cho Java?**  
+Làm theo hướng dẫn thiết lập Maven hoặc Gradle trong phần "Thiết lập".
 
-2. **Tôi có thể sử dụng Aspose.Imaging với các định dạng hình ảnh khác không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng khác nhau ngoài JPEG.
+**Tôi có thể sử dụng Aspose.Imaging với các định dạng hình ảnh khác không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng khác nhau ngoài JPEG.
 
-3. **Tôi phải làm gì nếu hình ảnh không tự động xoay đúng cách?**
-   - Xác minh dữ liệu hướng EXIF có sẵn và chính xác hay không; nếu cần, hãy đặt góc xoay theo cách thủ công.
+**Tôi phải làm gì nếu hình ảnh không tự động xoay đúng cách?**  
+Xác minh dữ liệu hướng EXIF có sẵn và chính xác hay không; nếu cần, hãy đặt góc xoay theo cách thủ công.
 
-4. **Có giới hạn số lượng hình ảnh có thể xử lý cùng lúc không?**
-   - Không có giới hạn cụ thể, nhưng hãy đảm bảo tài nguyên hệ thống của bạn đủ để xử lý đồng thời.
+**Có giới hạn số lượng hình ảnh có thể xử lý cùng lúc không?**  
+Không có giới hạn cụ thể, nhưng hãy đảm bảo tài nguyên hệ thống của bạn đủ để xử lý đồng thời.
 
-5. **Làm thế nào để tôi có thể xin được giấy phép tạm thời?**
-   - Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để biết hướng dẫn về cách lấy một cái.
+**Làm thế nào để tôi có thể xin được giấy phép tạm thời?**  
+Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để biết hướng dẫn về cách lấy một cái.
 
 ## Tài nguyên
 

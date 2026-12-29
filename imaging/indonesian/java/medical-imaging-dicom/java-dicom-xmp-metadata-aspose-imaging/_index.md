@@ -201,20 +201,20 @@ Dalam tutorial ini, Anda telah mempelajari cara memuat, memodifikasi, dan menyim
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging untuk Java?**
-   - Pustaka canggih yang memungkinkan manipulasi berbagai format gambar, termasuk DICOM, dalam aplikasi Java.
+**Apa itu Aspose.Imaging untuk Java?**  
+Pustaka canggih yang memungkinkan manipulasi berbagai format gambar, termasuk DICOM, dalam aplikasi Java.
 
-2. **Bagaimana cara memulai dengan Aspose.Imaging untuk Java?**
-   - Sertakan sebagai dependensi melalui Maven atau Gradle, unduh JAR dari mereka [halaman rilis](https://releases.aspose.com/imaging/java/), dan atur lingkungan pengembangan Anda sebagaimana mestinya.
+**Bagaimana cara memulai dengan Aspose.Imaging untuk Java?**  
+Sertakan sebagai dependensi melalui Maven atau Gradle, unduh JAR dari mereka [halaman rilis](https://releases.aspose.com/imaging/java/), dan atur lingkungan pengembangan Anda sebagaimana mestinya.
 
-3. **Dapatkah saya menambahkan jenis metadata apa pun ke gambar DICOM?**
-   - Ya, Anda dapat menyesuaikan dan menambahkan berbagai jenis metadata XMP menggunakan kelas DicomPackage.
+**Dapatkah saya menambahkan jenis metadata apa pun ke gambar DICOM?**  
+Ya, Anda dapat menyesuaikan dan menambahkan berbagai jenis metadata XMP menggunakan kelas DicomPackage.
 
-4. **Apa saja masalah umum saat bekerja dengan file DICOM di Java?**
-   - Kompatibilitas format file dan memastikan pembuangan objek gambar yang benar untuk menghindari kebocoran memori.
+**Apa saja masalah umum saat bekerja dengan file DICOM di Java?**  
+Kompatibilitas format file dan memastikan pembuangan objek gambar yang benar untuk menghindari kebocoran memori.
 
-5. **Apakah Aspose.Imaging untuk Java gratis untuk digunakan?**
-   - Ia menawarkan versi uji coba, tetapi Anda perlu membeli lisensi untuk penggunaan produksi. 
+**Apakah Aspose.Imaging untuk Java gratis untuk digunakan?**  
+Ia menawarkan versi uji coba, tetapi Anda perlu membeli lisensi untuk penggunaan produksi. 
 
 ## Sumber daya
 

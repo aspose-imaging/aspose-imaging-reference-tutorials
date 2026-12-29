@@ -126,20 +126,20 @@ Bereit, Ihre Fähigkeiten zu erweitern? Implementieren Sie diese Lösung in Ihre
 
 ## FAQ-Bereich
 
-1. **Was ist ein Medianfilter?**
-   Ein Medianfilter reduziert Rauschen, indem er den Wert jedes Pixels durch den Median seiner Nachbarschaft ersetzt.
+**Was ist ein Medianfilter?**  
+Ein Medianfilter reduziert Rauschen, indem er den Wert jedes Pixels durch den Median seiner Nachbarschaft ersetzt.
 
-2. **Wie beginne ich mit Aspose.Imaging für .NET?**
-   Installieren Sie es über NuGet und richten Sie Ihre Umgebung wie zuvor beschrieben ein.
+**Wie beginne ich mit Aspose.Imaging für .NET?**  
+Installieren Sie es über NuGet und richten Sie Ihre Umgebung wie zuvor beschrieben ein.
 
-3. **Kann ich mit Aspose.Imaging andere Filter anwenden?**
-   Ja, Aspose.Imaging unterstützt verschiedene Bildverarbeitungsvorgänge über die Medianfilterung hinaus.
+**Kann ich mit Aspose.Imaging andere Filter anwenden?**  
+Ja, Aspose.Imaging unterstützt verschiedene Bildverarbeitungsvorgänge über die Medianfilterung hinaus.
 
-4. **Ist diese Methode für alle DICOM-Bilder geeignet?**
-   Allgemein anwendbar, aber spezielle Kontexte können maßgeschneiderte Ansätze oder zusätzliche Vorverarbeitung erfordern.
+**Ist diese Methode für alle DICOM-Bilder geeignet?**  
+Allgemein anwendbar, aber spezielle Kontexte können maßgeschneiderte Ansätze oder zusätzliche Vorverarbeitung erfordern.
 
-5. **Welche Einschränkungen gibt es bei der Verwendung von Aspose.Imaging für .NET in großen Projekten?**
-   Sorgen Sie für ausreichend Speicher und Rechenleistung bei großen Dateien. Erwägen Sie gegebenenfalls die Modularisierung von Aufgaben.
+**Welche Einschränkungen gibt es bei der Verwendung von Aspose.Imaging für .NET in großen Projekten?**  
+Sorgen Sie für ausreichend Speicher und Rechenleistung bei großen Dateien. Erwägen Sie gegebenenfalls die Modularisierung von Aufgaben.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

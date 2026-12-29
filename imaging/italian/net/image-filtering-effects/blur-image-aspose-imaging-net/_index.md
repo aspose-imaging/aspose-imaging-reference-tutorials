@@ -127,20 +127,20 @@ Hai imparato come sfocare un'immagine utilizzando Aspose.Imaging per .NET, con i
 
 ## Sezione FAQ
 
-1. **Come posso risolvere gli errori di caricamento delle immagini?**
-   - Assicurarsi che il percorso del file sia corretto e accessibile e verificare che il file non sia danneggiato.
+**Come posso risolvere gli errori di caricamento delle immagini?**  
+Assicurarsi che il percorso del file sia corretto e accessibile e verificare che il file non sia danneggiato.
 
-2. **Posso regolare dinamicamente l'intensità della sfocatura?**
-   - Sì, modifica il `GaussianBlurFilterOptions` valori del raggio per ottenere effetti diversi.
+**Posso regolare dinamicamente l'intensità della sfocatura?**  
+Sì, modifica il `GaussianBlurFilterOptions` valori del raggio per ottenere effetti diversi.
 
-3. **Aspose.Imaging è adatto all'elaborazione di immagini su larga scala?**
-   - Assolutamente sì! È progettato per garantire prestazioni ed efficienza in ambienti professionali.
+**Aspose.Imaging è adatto all'elaborazione di immagini su larga scala?**  
+Assolutamente sì! È progettato per garantire prestazioni ed efficienza in ambienti professionali.
 
-4. **Cosa succede se la mia applicazione si blocca dopo aver applicato i filtri?**
-   - Controllare l'utilizzo della memoria e assicurarsi che tutte le risorse vengano smaltite correttamente dopo le operazioni.
+**Cosa succede se la mia applicazione si blocca dopo aver applicato i filtri?**  
+Controllare l'utilizzo della memoria e assicurarsi che tutte le risorse vengano smaltite correttamente dopo le operazioni.
 
-5. **Come posso saperne di più sulle altre funzionalità di Aspose.Imaging?**
-   - Esplora il [documentazione ufficiale](https://reference.aspose.com/imaging/net/) per guide complete sulle funzionalità aggiuntive.
+**Come posso saperne di più sulle altre funzionalità di Aspose.Imaging?**  
+Esplora il [documentazione ufficiale](https://reference.aspose.com/imaging/net/) per guide complete sulle funzionalità aggiuntive.
 
 ## Risorse
 - **Documentazione**: [Riferimento Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

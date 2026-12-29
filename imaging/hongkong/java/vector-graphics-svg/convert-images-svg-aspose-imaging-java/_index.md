@@ -174,20 +174,20 @@ finally {
 
 ## 常見問題部分
 
-1. **什麼是 SVG，為什麼我應該將影像轉換為 SVG？**
-   - SVG 代表可縮放向量圖形。它非常適合需要調整大小且不損失清晰度的高品質視覺效果。
+**什麼是 SVG，為什麼我應該將影像轉換為 SVG？**  
+SVG 代表可縮放向量圖形。它非常適合需要調整大小且不損失清晰度的高品質視覺效果。
 
-2. **Aspose.Imaging 可以處理所有圖像格式嗎？**
-   - 是的，Aspose.Imaging 支援多種光柵和向量格式。請查看 [文件](https://reference.aspose.com/imaging/java/) 了解詳情。
+**Aspose.Imaging 可以處理所有圖像格式嗎？**  
+是的，Aspose.Imaging 支援多種光柵和向量格式。請查看 [文件](https://reference.aspose.com/imaging/java/) 了解詳情。
 
-3. **如何獲得 Aspose.Imaging 的免費試用許可證？**
-   - 訪問 [Aspose 的發佈頁面](https://releases.aspose.com/imaging/java/) 下載試用版。
+**如何獲得 Aspose.Imaging 的免費試用許可證？**  
+訪問 [Aspose 的發佈頁面](https://releases.aspose.com/imaging/java/) 下載試用版。
 
-4. **如果我的 SVG 輸出不符合預期，我該怎麼辦？**
-   - 驗證光柵化設定並確保它們與您的影像尺寸相符。
+**如果我的 SVG 輸出不符合預期，我該怎麼辦？**  
+驗證光柵化設定並確保它們與您的影像尺寸相符。
 
-5. **Aspose.Imaging 適合批次處理影像嗎？**
-   - 當然！ Aspose.Imaging 已針對高效處理多幅影像進行了最佳化。
+**Aspose.Imaging 適合批次處理影像嗎？**  
+當然！ Aspose.Imaging 已針對高效處理多幅影像進行了最佳化。
 
 ## 資源
 

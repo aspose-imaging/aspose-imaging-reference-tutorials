@@ -146,20 +146,20 @@ Prêt à l'essayer ? Implémentez cette solution dans votre projet dès aujourd
 
 ## Section FAQ
 
-1. **Qu'est-ce que la binarisation DICOM ?**
-   - La binarisation convertit les images en niveaux de gris au format binaire (noir et blanc), souvent utilisé en imagerie médicale pour améliorer la clarté.
+**Qu'est-ce que la binarisation DICOM ?**  
+La binarisation convertit les images en niveaux de gris au format binaire (noir et blanc), souvent utilisé en imagerie médicale pour améliorer la clarté.
 
-2. **Pourquoi utiliser Aspose.Imaging pour Java ?**
-   - Il offre des capacités de traitement d'image robustes adaptées aux tâches complexes telles que la manipulation DICOM avec une configuration minimale.
+**Pourquoi utiliser Aspose.Imaging pour Java ?**  
+Il offre des capacités de traitement d'image robustes adaptées aux tâches complexes telles que la manipulation DICOM avec une configuration minimale.
 
-3. **Puis-je changer le format de sortie en JPEG ou PNG ?**
-   - Oui, vous pouvez ajuster le `image.save` paramètres de méthode pour spécifier d'autres formats pris en charge par Aspose.Imaging.
+**Puis-je changer le format de sortie en JPEG ou PNG ?**  
+Oui, vous pouvez ajuster le `image.save` paramètres de méthode pour spécifier d'autres formats pris en charge par Aspose.Imaging.
 
-4. **Comment gérer efficacement des fichiers DICOM très volumineux ?**
-   - Optimisez votre environnement et votre code pour la gestion de la mémoire, en utilisant efficacement le ramasse-miettes de Java.
+**Comment gérer efficacement des fichiers DICOM très volumineux ?**  
+Optimisez votre environnement et votre code pour la gestion de la mémoire, en utilisant efficacement le ramasse-miettes de Java.
 
-5. **Existe-t-il une assistance disponible si je rencontre des problèmes ?**
-   - Vous pouvez demander de l'aide sur le [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14).
+**Existe-t-il une assistance disponible si je rencontre des problèmes ?**  
+Vous pouvez demander de l'aide sur le [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14).
 
 ## Ressources
 

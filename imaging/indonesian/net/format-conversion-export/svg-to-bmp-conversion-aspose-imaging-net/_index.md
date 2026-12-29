@@ -120,16 +120,21 @@ Untuk lebih meningkatkan keterampilan Anda dengan Aspose.Imaging, jelajahi fungs
 **Langkah Berikutnya:** Cobalah menerapkan solusi ini dalam contoh proyek untuk memperkuat pemahaman Anda. Jangan lupa untuk memeriksa sumber daya kami untuk dokumentasi dan opsi dukungan yang lebih terperinci.
 
 ## Bagian FAQ
-1. **Apa perbedaan antara format SVG dan BMP?**
-   - SVG merupakan format vektor yang dapat diskalakan tanpa kehilangan kualitas, sedangkan BMP merupakan format raster yang cocok untuk gambar beresolusi tetap.
-2. **Bisakah saya mengonversi jenis gambar lain menggunakan Aspose.Imaging?**
-   - Ya, Aspose.Imaging mendukung berbagai format seperti JPEG, PNG, TIFF, dll., dengan teknik konversi yang serupa.
-3. **Apakah ada cara untuk memproses beberapa file SVG sekaligus?**
-   - Tentu saja! Anda dapat memperluas kode yang diberikan dengan mengulangi direktori file SVG dan menerapkan logika konversi yang sama.
-4. **Apa yang harus saya lakukan jika berkas BMP keluaran saya terdistorsi?**
-   - Verifikasi Anda `SvgRasterizationOptions` pengaturan, khususnya `PageWidth` Dan `PageHeight`, untuk memastikan mereka memenuhi persyaratan gambar Anda.
-5. **Bagaimana saya dapat meningkatkan kinerja untuk gambar beresolusi tinggi?**
-   - Pertimbangkan untuk mengoptimalkan penggunaan memori dengan memproses gambar dalam kelompok yang lebih kecil atau menyesuaikan parameter rasterisasi untuk menyeimbangkan kualitas dan kinerja.
+
+**Apa perbedaan antara format SVG dan BMP?**  
+SVG merupakan format vektor yang dapat diskalakan tanpa kehilangan kualitas, sedangkan BMP merupakan format raster yang cocok untuk gambar beresolusi tetap.
+
+**Bisakah saya mengonversi jenis gambar lain menggunakan Aspose.Imaging?**  
+Ya, Aspose.Imaging mendukung berbagai format seperti JPEG, PNG, TIFF, dll., dengan teknik konversi yang serupa.
+
+**Apakah ada cara untuk memproses beberapa file SVG sekaligus?**  
+Tentu saja! Anda dapat memperluas kode yang diberikan dengan mengulangi direktori file SVG dan menerapkan logika konversi yang sama.
+
+**Apa yang harus saya lakukan jika berkas BMP keluaran saya terdistorsi?**  
+Verifikasi Anda `SvgRasterizationOptions` pengaturan, khususnya `PageWidth` Dan `PageHeight`, untuk memastikan mereka memenuhi persyaratan gambar Anda.
+
+**Bagaimana saya dapat meningkatkan kinerja untuk gambar beresolusi tinggi?**  
+Pertimbangkan untuk mengoptimalkan penggunaan memori dengan memproses gambar dalam kelompok yang lebih kecil atau menyesuaikan parameter rasterisasi untuk menyeimbangkan kualitas dan kinerja.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/imaging/net/)

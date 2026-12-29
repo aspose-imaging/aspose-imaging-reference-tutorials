@@ -189,20 +189,20 @@ Ya domina la extracción y creación de trazados de recorte en imágenes TIFF co
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es una ruta de recorte y por qué es importante?**
-   - Un trazado de recorte define la forma de un objeto en una imagen para una edición o recorte precisos. Es crucial para una integración fluida con software de diseño gráfico.
+**¿Qué es una ruta de recorte y por qué es importante?**  
+Un trazado de recorte define la forma de un objeto en una imagen para una edición o recorte precisos. Es crucial para una integración fluida con software de diseño gráfico.
 
-2. **¿Cómo instalo Aspose.Imaging para .NET?**
-   - Puede utilizar la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario de NuGet para agregar Aspose.Imaging como una dependencia.
+**¿Cómo instalo Aspose.Imaging para .NET?**  
+Puede utilizar la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario de NuGet para agregar Aspose.Imaging como una dependencia.
 
-3. **¿Puedo extraer rutas de cualquier imagen TIFF?**
-   - Se pueden extraer las rutas si existen en los recursos de ruta del archivo TIFF. No todas las imágenes contienen estos recursos por defecto.
+**¿Puedo extraer rutas de cualquier imagen TIFF?**  
+Se pueden extraer las rutas si existen en los recursos de ruta del archivo TIFF. No todas las imágenes contienen estos recursos por defecto.
 
-4. **¿Cuáles son algunos problemas comunes al crear rutas de recorte?**
-   - Los valores de coordenadas incorrectos o los registros de ruta mal configurados pueden provocar errores. Asegúrese de que sus coordenadas formen una ruta válida.
+**¿Cuáles son algunos problemas comunes al crear rutas de recorte?**  
+Los valores de coordenadas incorrectos o los registros de ruta mal configurados pueden provocar errores. Asegúrese de que sus coordenadas formen una ruta válida.
 
-5. **¿Cómo optimizo el rendimiento con Aspose.Imaging?**
-   - Administre la memoria de manera eficaz, utilice el procesamiento asincrónico siempre que sea posible y considere operaciones por lotes para conjuntos de datos grandes.
+**¿Cómo optimizo el rendimiento con Aspose.Imaging?**  
+Administre la memoria de manera eficaz, utilice el procesamiento asincrónico siempre que sea posible y considere operaciones por lotes para conjuntos de datos grandes.
 
 ## Recursos
 - **Documentación:** [Referencia de Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

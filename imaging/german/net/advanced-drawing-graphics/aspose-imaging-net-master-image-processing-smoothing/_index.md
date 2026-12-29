@@ -147,16 +147,21 @@ Durch die Beherrschung dieser Techniken können Sie Ihre Bildverarbeitungs-Workf
 **Nächste Schritte**: Implementieren Sie diese Lösung in einem Beispielprojekt oder erkunden Sie zusätzliche Funktionen wie erweiterte Bildtransformationen.
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit nicht unterstützten Bildformaten um?**
-   - Verwenden Sie die `else` Block zum Auslösen von Ausnahmen für nicht unterstützte Typen.
-2. **Kann ich benutzerdefinierte Rasterungseinstellungen anwenden?**
-   - Ja, konfigurieren Sie die Eigenschaften innerhalb jedes spezifischen `RasterizationOptions`.
-3. **Was ist der Unterschied zwischen SmoothingMode.AntiAlias und SmoothingMode.None?**
-   - AntiAlias glättet Kanten und verbessert die visuelle Qualität, während „Keine“ die ursprüngliche Schärfe beibehält.
-4. **Wie aktualisiere ich Aspose.Imaging in meinem Projekt?**
-   - Verwenden Sie Paketmanagerbefehle, um auf die neueste Version zu aktualisieren.
-5. **Gibt es eine Möglichkeit, mehrere Verzeichnisse stapelweise zu verarbeiten?**
-   - Ja, durchlaufen Sie Verzeichnisse und wenden Sie die gleiche Logik rekursiv an.
+
+**Wie gehe ich mit nicht unterstützten Bildformaten um?**  
+Verwenden Sie die `else` Block zum Auslösen von Ausnahmen für nicht unterstützte Typen.
+
+**Kann ich benutzerdefinierte Rasterungseinstellungen anwenden?**  
+Ja, konfigurieren Sie die Eigenschaften innerhalb jedes spezifischen `RasterizationOptions`.
+
+**Was ist der Unterschied zwischen SmoothingMode.AntiAlias und SmoothingMode.None?**  
+AntiAlias glättet Kanten und verbessert die visuelle Qualität, während „Keine“ die ursprüngliche Schärfe beibehält.
+
+**Wie aktualisiere ich Aspose.Imaging in meinem Projekt?**  
+Verwenden Sie Paketmanagerbefehle, um auf die neueste Version zu aktualisieren.
+
+**Gibt es eine Möglichkeit, mehrere Verzeichnisse stapelweise zu verarbeiten?**  
+Ja, durchlaufen Sie Verzeichnisse und wenden Sie die gleiche Logik rekursiv an.
 
 ## Ressourcen
 - [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/net/)

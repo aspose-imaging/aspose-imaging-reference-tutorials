@@ -164,16 +164,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tải, cắt 
 Các bước tiếp theo có thể bao gồm thử nghiệm các định dạng hình ảnh khác nhau được Aspose.Imaging hỗ trợ hoặc tối ưu hóa quy trình làm việc cho các trường hợp sử dụng cụ thể như tạo báo cáo tự động.
 
 ## Phần Câu hỏi thường gặp
-1. **Tệp WMF là gì?**
-   - Windows Metafile (WMF) là định dạng đồ họa vector được sử dụng chủ yếu trong các ứng dụng Microsoft Windows.
-2. **Tôi có thể cắt các hình dạng không phải hình chữ nhật bằng Aspose.Imaging không?**
-   - Aspose.Imaging hỗ trợ cắt hình chữ nhật để đơn giản hóa, nhưng bạn có thể che hoặc chuyển đổi hình ảnh sau khi cắt.
-3. **Làm thế nào để xử lý hình ảnh lớn mà không hết bộ nhớ?**
-   - Chia nhỏ các hoạt động thành các nhiệm vụ nhỏ hơn và loại bỏ các đối tượng kịp thời để quản lý tài nguyên hiệu quả.
-4. **Aspose.Imaging có tương thích với tất cả các phiên bản .NET không?**
-   - Có, nó được hỗ trợ trên hầu hết các nền tảng .NET hiện đại, bao gồm .NET Core và .NET 5/6.
-5. **Tùy chọn rasterization trong chuyển đổi hình ảnh là gì?**
-   - Các thiết lập này kiểm soát cách hình ảnh vector được hiển thị thành các định dạng raster như PNG hoặc JPEG.
+
+**Tệp WMF là gì?**  
+Windows Metafile (WMF) là định dạng đồ họa vector được sử dụng chủ yếu trong các ứng dụng Microsoft Windows.
+
+**Tôi có thể cắt các hình dạng không phải hình chữ nhật bằng Aspose.Imaging không?**  
+Aspose.Imaging hỗ trợ cắt hình chữ nhật để đơn giản hóa, nhưng bạn có thể che hoặc chuyển đổi hình ảnh sau khi cắt.
+
+**Làm thế nào để xử lý hình ảnh lớn mà không hết bộ nhớ?**  
+Chia nhỏ các hoạt động thành các nhiệm vụ nhỏ hơn và loại bỏ các đối tượng kịp thời để quản lý tài nguyên hiệu quả.
+
+**Aspose.Imaging có tương thích với tất cả các phiên bản .NET không?**  
+Có, nó được hỗ trợ trên hầu hết các nền tảng .NET hiện đại, bao gồm .NET Core và .NET 5/6.
+
+**Tùy chọn rasterization trong chuyển đổi hình ảnh là gì?**  
+Các thiết lập này kiểm soát cách hình ảnh vector được hiển thị thành các định dạng raster như PNG hoặc JPEG.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Imaging cho .NET](https://reference.aspose.com/imaging/net/)

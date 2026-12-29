@@ -188,9 +188,11 @@ Aby jeszcze bardziej rozwinąć swoje umiejętności w zakresie Aspose.Imaging, 
 
 ## Sekcja FAQ
 
-1. **Jak skonfigurować Aspose.Imaging dla platformy .NET?**
-   - Zainstaluj go za pomocą Menedżera pakietów NuGet lub użyj interfejsu wiersza poleceń .NET `dotnet add package Aspose.Imaging`.
-2. **Czy mogę odzyskać dowolny rodzaj uszkodzonego pliku TIFF za pomocą Aspose.Imaging?**
-   - Chociaż Aspose.Imaging jest potężnym narzędziem, jego skuteczność może się różnić w zależności od rozmiaru i charakteru uszkodzenia.
-3. **Czy do korzystania z Aspose.Imaging wymagana jest licencja?**
-   - W przypadku funkcji innych niż ewaluacyjne wymagana jest licencja próbna lub zakup pełnej wersji.
+**Jak skonfigurować Aspose.Imaging dla platformy .NET?**  
+Zainstaluj go za pomocą Menedżera pakietów NuGet lub użyj interfejsu wiersza poleceń .NET `dotnet add package Aspose.Imaging`.
+
+**Czy mogę odzyskać dowolny rodzaj uszkodzonego pliku TIFF za pomocą Aspose.Imaging?**  
+Chociaż Aspose.Imaging jest potężnym narzędziem, jego skuteczność może się różnić w zależności od rozmiaru i charakteru uszkodzenia.
+
+**Czy do korzystania z Aspose.Imaging wymagana jest licencja?**  
+W przypadku funkcji innych niż ewaluacyjne wymagana jest licencja próbna lub zakup pełnej wersji.

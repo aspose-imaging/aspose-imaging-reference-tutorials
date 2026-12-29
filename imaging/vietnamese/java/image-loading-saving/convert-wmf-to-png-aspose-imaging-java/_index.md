@@ -167,20 +167,20 @@ Khám phá thêm nhiều tính năng khác do Aspose.Imaging cung cấp, chẳng
 
 ## Phần Câu hỏi thường gặp
 
-1. **Lợi ích của việc chuyển đổi WMF sang PNG là gì?**
-   - PNG cung cấp khả năng nén không mất dữ liệu và được hỗ trợ rộng rãi trên nhiều nền tảng, khiến nó trở nên lý tưởng để sử dụng trên web.
-   
-2. **Tôi có thể tùy chỉnh thêm cài đặt rasterization không?**
-   - Có, Aspose.Imaging cung cấp nhiều tùy chọn khác nhau để tinh chỉnh các thông số rasterization.
+**Lợi ích của việc chuyển đổi WMF sang PNG là gì?**  
+PNG cung cấp khả năng nén không mất dữ liệu và được hỗ trợ rộng rãi trên nhiều nền tảng, khiến nó trở nên lý tưởng để sử dụng trên web.
 
-3. **Có giới hạn về kích thước hoặc độ phân giải hình ảnh trong quá trình chuyển đổi không?**
-   - Trong khi Aspose.Imaging xử lý hình ảnh lớn một cách hiệu quả, hãy đảm bảo hệ thống của bạn có đủ tài nguyên để chuyển đổi độ phân giải cao.
-   
-4. **Tôi phải xử lý những trường hợp ngoại lệ trong quá trình chuyển đổi như thế nào?**
-   - Triển khai các khối try-catch phù hợp để quản lý các IOException tiềm ẩn và các ngoại lệ khác.
+**Tôi có thể tùy chỉnh thêm cài đặt rasterization không?**  
+Có, Aspose.Imaging cung cấp nhiều tùy chọn khác nhau để tinh chỉnh các thông số rasterization.
 
-5. **Quá trình này có thể được tự động hóa ở chế độ hàng loạt không?**
-   - Hoàn toàn có thể! Bạn có thể tạo các tập lệnh hoặc ứng dụng lặp qua các thư mục để tự động hóa quá trình chuyển đổi.
+**Có giới hạn về kích thước hoặc độ phân giải hình ảnh trong quá trình chuyển đổi không?**  
+Trong khi Aspose.Imaging xử lý hình ảnh lớn một cách hiệu quả, hãy đảm bảo hệ thống của bạn có đủ tài nguyên để chuyển đổi độ phân giải cao.
+
+**Tôi phải xử lý những trường hợp ngoại lệ trong quá trình chuyển đổi như thế nào?**  
+Triển khai các khối try-catch phù hợp để quản lý các IOException tiềm ẩn và các ngoại lệ khác.
+
+**Quá trình này có thể được tự động hóa ở chế độ hàng loạt không?**  
+Hoàn toàn có thể! Bạn có thể tạo các tập lệnh hoặc ứng dụng lặp qua các thư mục để tự động hóa quá trình chuyển đổi.
 
 ## Tài nguyên
 

@@ -179,20 +179,20 @@ try (BmpOptions bmpCreateOptions = new BmpOptions()) {
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Imaging for Java？**
-   - Java 應用程式中用於影像處理的強大函式庫。
-   
-2. **如何開始使用 Aspose.Imaging？**
-   - 使用 Maven、Gradle 或直接從其網站安裝該程式庫。
+**什麼是 Aspose.Imaging for Java？**  
+Java 應用程式中用於影像處理的強大函式庫。
 
-3. **我可以用類似的技術繪製其他形狀嗎？**
-   - 是的，Aspose.Imaging 支援各種形狀和線條。
+**如何開始使用 Aspose.Imaging？**  
+使用 Maven、Gradle 或直接從其網站安裝該程式庫。
 
-4. **繪製橢圓時有哪些常見問題？**
-   - 確保筆的配置和影像尺寸正確。
+**我可以用類似的技術繪製其他形狀嗎？**  
+是的，Aspose.Imaging 支援各種形狀和線條。
 
-5. **在哪裡可以找到有關 Aspose.Imaging 的更多資源？**
-   - 訪問 [Aspose.Imaging 文檔](https://reference.aspose.com/imaging/java/) 以獲得全面的指南。
+**繪製橢圓時有哪些常見問題？**  
+確保筆的配置和影像尺寸正確。
+
+**在哪裡可以找到有關 Aspose.Imaging 的更多資源？**  
+訪問 [Aspose.Imaging 文檔](https://reference.aspose.com/imaging/java/) 以獲得全面的指南。
 
 ## 資源
 

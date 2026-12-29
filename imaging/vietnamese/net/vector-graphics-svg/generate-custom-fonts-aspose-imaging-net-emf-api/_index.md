@@ -155,20 +155,20 @@ Sẵn sàng nâng cao kỹ năng của bạn? Hãy triển khai các kỹ thuậ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Công dụng chính của việc chỉ định phông chữ tùy chỉnh trong hình ảnh EMF là gì?**
-   - Việc hiển thị phông chữ tùy chỉnh cho phép kiểm soát chính xác giao diện văn bản, rất quan trọng đối với tính nhất quán về thương hiệu và thiết kế trên nhiều phương tiện truyền thông khác nhau.
+**Công dụng chính của việc chỉ định phông chữ tùy chỉnh trong hình ảnh EMF là gì?**  
+Việc hiển thị phông chữ tùy chỉnh cho phép kiểm soát chính xác giao diện văn bản, rất quan trọng đối với tính nhất quán về thương hiệu và thiết kế trên nhiều phương tiện truyền thông khác nhau.
 
-2. **Tôi có thể sử dụng bất kỳ phông chữ nào với Aspose.Imaging không?**
-   - Có, miễn là tệp phông chữ có thể truy cập được trong thư mục phông chữ bạn đã xác định và tương thích với khả năng xử lý phông chữ của .NET.
+**Tôi có thể sử dụng bất kỳ phông chữ nào với Aspose.Imaging không?**  
+Có, miễn là tệp phông chữ có thể truy cập được trong thư mục phông chữ bạn đã xác định và tương thích với khả năng xử lý phông chữ của .NET.
 
-3. **Tôi phải làm gì nếu hình ảnh được hiển thị của tôi bị méo?**
-   - Kiểm tra các thuộc tính phông chữ như kích thước và chỉ mục ký tự để tìm sự không nhất quán hoặc lỗi trong cấu hình.
+**Tôi phải làm gì nếu hình ảnh được hiển thị của tôi bị méo?**  
+Kiểm tra các thuộc tính phông chữ như kích thước và chỉ mục ký tự để tìm sự không nhất quán hoặc lỗi trong cấu hình.
 
-4. **Làm thế nào để tối ưu hóa hiệu suất khi xử lý số lượng lớn hình ảnh?**
-   - Triển khai bộ nhớ đệm, sử dụng các kỹ thuật phát trực tuyến và đảm bảo phân bổ tài nguyên hợp lý để quản lý bộ nhớ hiệu quả.
+**Làm thế nào để tối ưu hóa hiệu suất khi xử lý số lượng lớn hình ảnh?**  
+Triển khai bộ nhớ đệm, sử dụng các kỹ thuật phát trực tuyến và đảm bảo phân bổ tài nguyên hợp lý để quản lý bộ nhớ hiệu quả.
 
-5. **Có giới hạn về số lượng phông chữ tôi có thể sử dụng không?**
-   - Không có giới hạn cố hữu nào, nhưng việc quản lý tài nguyên trở nên quan trọng khi bạn mở rộng quy mô sử dụng phông chữ.
+**Có giới hạn về số lượng phông chữ tôi có thể sử dụng không?**  
+Không có giới hạn cố hữu nào, nhưng việc quản lý tài nguyên trở nên quan trọng khi bạn mở rộng quy mô sử dụng phông chữ.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/imaging/net/)

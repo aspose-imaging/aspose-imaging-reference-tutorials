@@ -183,20 +183,20 @@ Siap untuk membawa proyek pencitraan Anda ke tingkat berikutnya? Cobalah menerap
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging untuk Java?**  
-   Ini adalah pustaka yang tangguh untuk memproses dan memanipulasi gambar dalam aplikasi Java, mendukung berbagai format dan operasi.
+**Apa itu Aspose.Imaging untuk Java?**  
+Ini adalah pustaka yang tangguh untuk memproses dan memanipulasi gambar dalam aplikasi Java, mendukung berbagai format dan operasi.
 
-2. **Bagaimana cara mengatur Aspose.Imaging di proyek saya?**  
-   Gunakan dependensi Maven atau Gradle seperti yang ditunjukkan sebelumnya untuk mengintegrasikannya dengan mulus ke dalam proses pembangunan Anda.
+**Bagaimana cara mengatur Aspose.Imaging di proyek saya?**  
+Gunakan dependensi Maven atau Gradle seperti yang ditunjukkan sebelumnya untuk mengintegrasikannya dengan mulus ke dalam proses pembangunan Anda.
 
-3. **Bisakah saya menggunakan Aspose.Imaging tanpa lisensi?**  
-   Ya, Anda dapat memulai dengan uji coba gratis, tetapi untuk fungsionalitas penuh, pertimbangkan untuk memperoleh lisensi sementara atau permanen.
+**Bisakah saya menggunakan Aspose.Imaging tanpa lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis, tetapi untuk fungsionalitas penuh, pertimbangkan untuk memperoleh lisensi sementara atau permanen.
 
-4. **Apa itu gambar vektor multihalaman?**  
-   Ini adalah berkas gambar yang berisi beberapa halaman grafik vektor, sering digunakan dalam dokumen dan ilustrasi yang memerlukan skalabilitas.
+**Apa itu gambar vektor multihalaman?**  
+Ini adalah berkas gambar yang berisi beberapa halaman grafik vektor, sering digunakan dalam dokumen dan ilustrasi yang memerlukan skalabilitas.
 
-5. **Bagaimana cara menangani pengecualian saat membuat opsi rasterisasi?**  
-   Gunakan blok try-catch untuk mengelola `InstantiationException` Dan `IllegalAccessException`, memastikan aplikasi Anda tetap kuat.
+**Bagaimana cara menangani pengecualian saat membuat opsi rasterisasi?**  
+Gunakan blok try-catch untuk mengelola `InstantiationException` Dan `IllegalAccessException`, memastikan aplikasi Anda tetap kuat.
 
 ## Sumber daya
 

@@ -226,18 +226,6 @@ Trong suốt bài hướng dẫn này, bạn đã khám phá cách **chuyển đ
 - Khám phá các tính năng bổ sung của Aspose.Imaging như thay đổi kích thước, cắt và lọc.
 - Thử nghiệm với các định dạng hình ảnh khác nhau được Aspose.Imaging hỗ trợ cho các ứng dụng đa dạng.
 
-## Phần Câu hỏi thường gặp
-1. **What is the best image format for lossless quality?**  
-   - TGA là lựa chọn tuyệt vời để duy trì chất lượng hình ảnh mà không có hiện tượng nén.
-2. **How do I handle large images in Java?**  
-   - Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và cân nhắc xử lý hình ảnh thành các đoạn nhỏ hơn.
-3. **Can Aspose.Imaging convert other formats besides JPEG and PNG to TGA?**  
-   - Có, nó hỗ trợ nhiều định dạng; tham khảo tài liệu để biết thêm chi tiết.
-4. **What are some common issues with image conversion?**  
-   - Đảm bảo đường dẫn tệp đúng và xử lý ngoại lệ trong quá trình tải/lưu.
-5. **How do I acquire a license for Aspose.Imaging Java?**  
-   - Truy cập [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để khám phá các tùy chọn cấp phép.
-
 ## Các Câu hỏi Thường gặp Bổ sung
 **Q: Does Aspose.Imaging support batch conversion of multiple PNG files to TGA?**  
 A: Có, bạn có thể lặp qua một thư mục, tải mỗi PNG và gọi `save` với `SaveFormat.Tga` trong cùng một khối try‑with‑resources.
@@ -247,6 +235,21 @@ A: Mặc dù TGA sử dụng các trường tiêu đề riêng, Aspose.Imaging c
 
 **Q: Is there a limit to the image size I can process?**  
 A: Aspose.Imaging có thể xử lý các hình ảnh hàng trăm megabyte bằng cách truyền dữ liệu, vì vậy bạn hiếm khi gặp giới hạn cứng trừ khi vượt quá dung lượng heap JVM có sẵn.
+
+**Q: What is the best image format for lossless quality?**  
+A: TGA là lựa chọn tuyệt vời để duy trì chất lượng hình ảnh mà không có hiện tượng nén.
+
+**Q: How do I handle large images in Java?**  
+A: Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và cân nhắc xử lý hình ảnh thành các đoạn nhỏ hơn.
+
+**Q: Can Aspose.Imaging convert other formats besides JPEG and PNG to TGA?**  
+A: Có, nó hỗ trợ nhiều định dạng; tham khảo tài liệu để biết thêm chi tiết.
+
+**Q: What are some common issues with image conversion?**  
+A: Đảm bảo đường dẫn tệp đúng và xử lý ngoại lệ trong quá trình tải/lưu.
+
+**Q: How do I acquire a license for Aspose.Imaging Java?**  
+A: Truy cập [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để khám phá các tùy chọn cấp phép.
 
 ## Tài nguyên
 - **Documentation**: Tìm hiểu thêm tại [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/).

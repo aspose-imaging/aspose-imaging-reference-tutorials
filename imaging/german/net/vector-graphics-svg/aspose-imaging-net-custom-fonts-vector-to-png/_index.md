@@ -194,17 +194,17 @@ Nächste Schritte? Versuchen Sie, diese Funktionen in ein Beispielprojekt zu int
 
 ## FAQ-Bereich
 
-**1. Wie gehe ich mit fehlenden Schriftarten in benutzerdefinierten Verzeichnissen um?**
-- Stellen Sie sicher, dass alle erforderlichen Schriftarten im angegebenen Ordner vorhanden sind. Andernfalls erfolgt die Textwiedergabe möglicherweise nicht wie erwartet.
+**1. Wie gehe ich mit fehlenden Schriftarten in benutzerdefinierten Verzeichnissen um?**  
+Stellen Sie sicher, dass alle erforderlichen Schriftarten im angegebenen Ordner vorhanden sind. Andernfalls erfolgt die Textwiedergabe möglicherweise nicht wie erwartet.
 
-**2. Kann ich SVG-Dateien direkt mit Aspose.Imaging exportieren?**
-- Ja, Aspose.Imaging unterstützt die direkte Konvertierung von SVG in PNG und andere Formate.
+**2. Kann ich SVG-Dateien direkt mit Aspose.Imaging exportieren?**  
+Ja, Aspose.Imaging unterstützt die direkte Konvertierung von SVG in PNG und andere Formate.
 
-**3. Was ist, wenn meine PNG-Ausgabe nach der Konvertierung verzerrt erscheint?**
-- Überprüfen Sie die Einstellungen der Vektorrasterung wie Seitenabmessungen und Auflösung und passen Sie sie an den Maßstab der Originaldatei an.
+**3. Was ist, wenn meine PNG-Ausgabe nach der Konvertierung verzerrt erscheint?**  
+Überprüfen Sie die Einstellungen der Vektorrasterung wie Seitenabmessungen und Auflösung und passen Sie sie an den Maßstab der Originaldatei an.
 
-**4. Ist es möglich, mehrere benutzerdefinierte Schriftarten in einem einzigen Projekt zu verwenden?**
-- Ja, Aspose.Imaging ermöglicht die Angabe verschiedener Schriftartenordner für unterschiedliche Anforderungen innerhalb Ihrer Anwendung.
+**4. Ist es möglich, mehrere benutzerdefinierte Schriftarten in einem einzigen Projekt zu verwenden?**  
+Ja, Aspose.Imaging ermöglicht die Angabe verschiedener Schriftartenordner für unterschiedliche Anforderungen innerhalb Ihrer Anwendung.
 
-**5. Was soll ich tun, wenn meine exportierten PNG-Dateien verschwommen oder verpixelt erscheinen?**
-- Erhöhen Sie die Auflösungseinstellungen in `PngOptions` um die Bildschärfe zu verbessern.
+**5. Was soll ich tun, wenn meine exportierten PNG-Dateien verschwommen oder verpixelt erscheinen?**  
+Erhöhen Sie die Auflösungseinstellungen in `PngOptions` um die Bildschärfe zu verbessern.

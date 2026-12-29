@@ -150,20 +150,20 @@ Uygulamaya başlamaya hazır mısınız? Görüntü işleme dünyasına güvenle
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Imaging nedir?**  
-   Java uygulamalarında görüntü düzenleme için güçlü bir kütüphane.
+**Java için Aspose.Imaging nedir?**  
+Java uygulamalarında görüntü düzenleme için güçlü bir kütüphane.
 
-2. **İkiden fazla resmi nasıl birleştirebilirim?**  
-   Gerektiğinde ek görseller yükleyip konumlandırarak çizim mantığını genişletin.
+**İkiden fazla resmi nasıl birleştirebilirim?**  
+Gerektiğinde ek görseller yükleyip konumlandırarak çizim mantığını genişletin.
 
-3. **Bunu diğer resim formatlarıyla birlikte kullanabilir miyim?**  
-   Evet, Aspose.Imaging JPEG'in ötesinde birçok formatı destekler.
+**Bunu diğer resim formatlarıyla birlikte kullanabilir miyim?**  
+Evet, Aspose.Imaging JPEG'in ötesinde birçok formatı destekler.
 
-4. **Uygulamam bellek sorunları nedeniyle çökerse ne yapmalıyım?**  
-   Tüm kaynakları kapatarak verimli kaynak yönetimini sağlayın `Image` işleme sonrası örnekler.
+**Uygulamam bellek sorunları nedeniyle çökerse ne yapmalıyım?**  
+Tüm kaynakları kapatarak verimli kaynak yönetimini sağlayın `Image` işleme sonrası örnekler.
 
-5. **Daha fazla dokümanı nerede bulabilirim?**  
-   Ziyaret edin [Java için Aspose.Imaging belgeleri](https://reference.aspose.com/imaging/java/) Detaylı bilgi ve örnekler için.
+**Daha fazla dokümanı nerede bulabilirim?**  
+Ziyaret edin [Java için Aspose.Imaging belgeleri](https://reference.aspose.com/imaging/java/) Detaylı bilgi ve örnekler için.
 
 ## Kaynaklar
 

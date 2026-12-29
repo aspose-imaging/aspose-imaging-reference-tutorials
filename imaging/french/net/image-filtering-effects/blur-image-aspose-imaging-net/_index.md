@@ -127,20 +127,20 @@ Vous avez appris à flouter une image avec Aspose.Imaging pour .NET, avec les é
 
 ## Section FAQ
 
-1. **Comment résoudre les erreurs de chargement d’image ?**
-   - Assurez-vous que le chemin du fichier est correct et accessible, et vérifiez que le fichier n'est pas corrompu.
+**Comment résoudre les erreurs de chargement d’image ?**  
+Assurez-vous que le chemin du fichier est correct et accessible, et vérifiez que le fichier n'est pas corrompu.
 
-2. **Puis-je régler l’intensité du flou de manière dynamique ?**
-   - Oui, modifiez le `GaussianBlurFilterOptions` valeurs de rayon pour obtenir différents effets.
+**Puis-je régler l’intensité du flou de manière dynamique ?**  
+Oui, modifiez le `GaussianBlurFilterOptions` valeurs de rayon pour obtenir différents effets.
 
-3. **Aspose.Imaging est-il adapté au traitement d’images à grande échelle ?**
-   - Absolument ! Il est conçu pour offrir performance et efficacité en milieu professionnel.
+**Aspose.Imaging est-il adapté au traitement d’images à grande échelle ?**  
+Absolument ! Il est conçu pour offrir performance et efficacité en milieu professionnel.
 
-4. **Que se passe-t-il si mon application plante après avoir appliqué des filtres ?**
-   - Vérifiez l’utilisation de la mémoire et assurez-vous que toutes les ressources sont correctement éliminées après les opérations.
+**Que se passe-t-il si mon application plante après avoir appliqué des filtres ?**  
+Vérifiez l’utilisation de la mémoire et assurez-vous que toutes les ressources sont correctement éliminées après les opérations.
 
-5. **Comment puis-je en savoir plus sur les autres fonctionnalités d'Aspose.Imaging ?**
-   - Explorez le [documentation officielle](https://reference.aspose.com/imaging/net/) pour des guides complets sur des fonctionnalités supplémentaires.
+**Comment puis-je en savoir plus sur les autres fonctionnalités d'Aspose.Imaging ?**  
+Explorez le [documentation officielle](https://reference.aspose.com/imaging/net/) pour des guides complets sur des fonctionnalités supplémentaires.
 
 ## Ressources
 - **Documentation**: [Référence Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

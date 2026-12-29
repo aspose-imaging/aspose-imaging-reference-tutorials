@@ -180,20 +180,20 @@ Kísérletezz különböző EXIF mezőkkel, és fedezd fel az Aspose.Imaging ál
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Imaging programot nem JPEG képekhez?**
-   - Igen, számos képformátumot támogat, beleértve a PNG-t, BMP-t, TIFF-et stb.
-   
-2. **Hogyan kezeljem a kivételeket fájlműveletek során?**
-   - Használjon try-catch blokkokat a kezeléshez `IOException` és egyéb lehetséges hibák.
+**Használhatom az Aspose.Imaging programot nem JPEG képekhez?**  
+Igen, számos képformátumot támogat, beleértve a PNG-t, BMP-t, TIFF-et stb.
 
-3. **Mire használják az EXIF adatokat a képekben?**
-   - Olyan metaadatokat tárol, mint a kamerabeállítások, GPS-adatok, időbélyegek stb., amelyek hasznosak a képfájlok rendszerezéséhez és feldolgozásához.
+**Hogyan kezeljem a kivételeket fájlműveletek során?**  
+Használjon try-catch blokkokat a kezeléshez `IOException` és egyéb lehetséges hibák.
 
-4. **Alkalmas az Aspose.Imaging nagyméretű alkalmazásokhoz?**
-   - Abszolút, úgy tervezték, hogy hatékonyan kezelje a nagy teljesítményű követelményeket.
+**Mire használják az EXIF adatokat a képekben?**  
+Olyan metaadatokat tárol, mint a kamerabeállítások, GPS-adatok, időbélyegek stb., amelyek hasznosak a képfájlok rendszerezéséhez és feldolgozásához.
 
-5. **Hogyan járulhatok hozzá a közösséghez, vagy hogyan kérhetek segítséget a problémáimmal kapcsolatban?**
-   - Csatlakozz a [Aspose fórum](https://forum.aspose.com/c/imaging/14) kérdéseket feltenni és meglátásokat megosztani.
+**Alkalmas az Aspose.Imaging nagyméretű alkalmazásokhoz?**  
+Abszolút, úgy tervezték, hogy hatékonyan kezelje a nagy teljesítményű követelményeket.
+
+**Hogyan járulhatok hozzá a közösséghez, vagy hogyan kérhetek segítséget a problémáimmal kapcsolatban?**  
+Csatlakozz a [Aspose fórum](https://forum.aspose.com/c/imaging/14) kérdéseket feltenni és meglátásokat megosztani.
 
 ## Erőforrás
 

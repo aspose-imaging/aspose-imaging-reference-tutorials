@@ -146,20 +146,20 @@ Pour une exploration plus approfondie, envisagez d'expérimenter d'autres format
 
 ## Section FAQ
 
-**Q1 : Quelle est la différence entre EMF et WMF ?**
-- **UN:** EMF prend en charge des fonctionnalités améliorées telles que la transparence, tandis que WMF est un format plus simple utilisé dans les anciens systèmes Windows.
+**Q1: Quelle est la différence entre EMF et WMF ?**  
+EMF prend en charge des fonctionnalités améliorées telles que la transparence, tandis que WMF est un format plus simple utilisé dans les anciens systèmes Windows.
 
-**Q2 : Puis-je convertir d’autres formats d’image à l’aide d’Aspose.Imaging ?**
-- **UN:** Oui, Aspose.Imaging prend en charge une large gamme de formats, notamment PNG, JPEG, BMP, etc.
+**Q2: Puis-je convertir d’autres formats d’image à l’aide d’Aspose.Imaging ?**  
+Oui, Aspose.Imaging prend en charge une large gamme de formats, notamment PNG, JPEG, BMP, etc.
 
-**Q3 : Comment gérer de grands lots d’images ?**
-- **UN:** Utilisez des méthodes asynchrones ou un traitement parallèle pour gérer efficacement de grands ensembles de données.
+**Q3: Comment gérer de grands lots d’images ?**  
+Utilisez des méthodes asynchrones ou un traitement parallèle pour gérer efficacement de grands ensembles de données.
 
-**Q4 : Existe-t-il des limitations de taille ou de résolution d'image lors de la conversion ?**
-- **UN:** Aspose.Imaging prend en charge différentes tailles et résolutions ; cependant, les fichiers très volumineux peuvent nécessiter une gestion de mémoire supplémentaire.
+**Q4: Existe-t-il des limitations de taille ou de résolution d'image lors de la conversion ?**  
+Aspose.Imaging prend en charge différentes tailles et résolutions ; cependant, les fichiers très volumineux peuvent nécessiter une gestion de mémoire supplémentaire.
 
-**Q5 : Que dois-je faire si ma conversion échoue ?**
-- **UN:** Consultez les journaux d'erreurs pour des messages spécifiques. Assurez-vous que les chemins d'accès aux fichiers sont corrects et que vous disposez des autorisations nécessaires pour lire et écrire les fichiers.
+**Q5: Que dois-je faire si ma conversion échoue ?**  
+Consultez les journaux d'erreurs pour des messages spécifiques. Assurez-vous que les chemins d'accès aux fichiers sont corrects et que vous disposez des autorisations nécessaires pour lire et écrire les fichiers.
 
 ## Ressources
 - **Documentation:** [Documentation d'Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

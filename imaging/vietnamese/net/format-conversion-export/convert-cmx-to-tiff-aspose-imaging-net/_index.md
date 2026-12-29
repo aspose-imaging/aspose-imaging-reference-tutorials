@@ -168,16 +168,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 Sẵn sàng áp dụng những kỹ năng này vào thực tế? Hãy khám phá sâu hơn về khả năng của Aspose.Imaging ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Định dạng TIFF là gì và tại sao lại sử dụng định dạng này để chuyển đổi hình ảnh?**
-   - TIFF (Định dạng tệp hình ảnh được gắn thẻ) được ưa chuộng vì hỗ trợ nhiều hình ảnh trong một tệp duy nhất và nén không mất dữ liệu.
-2. **Làm thế nào để xử lý các tệp CMX lớn bằng Aspose.Imaging?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả như `using` tuyên bố để đảm bảo nguồn lực được giải phóng kịp thời.
-3. **Tôi có thể chuyển đổi các định dạng khác bằng Aspose.Imaging không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh để chuyển đổi và xử lý.
-4. **Tôi phải làm gì nếu tệp TIFF của tôi bị hỏng sau khi chuyển đổi?**
-   - Xác minh rằng các tùy chọn rasterization phù hợp với yêu cầu của hình ảnh và kiểm tra đường dẫn tệp xem có lỗi không.
-5. **Có hỗ trợ nào không nếu tôi gặp sự cố với Aspose.Imaging?**
-   - Vâng, hãy ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14) để được cộng đồng hỗ trợ hoặc liên hệ trực tiếp với nhóm hỗ trợ của họ.
+
+**Định dạng TIFF là gì và tại sao lại sử dụng định dạng này để chuyển đổi hình ảnh?**  
+TIFF (Định dạng tệp hình ảnh được gắn thẻ) được ưa chuộng vì hỗ trợ nhiều hình ảnh trong một tệp duy nhất và nén không mất dữ liệu.
+
+**Làm thế nào để xử lý các tệp CMX lớn bằng Aspose.Imaging?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả như `using` tuyên bố để đảm bảo nguồn lực được giải phóng kịp thời.
+
+**Tôi có thể chuyển đổi các định dạng khác bằng Aspose.Imaging không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh để chuyển đổi và xử lý.
+
+**Tôi phải làm gì nếu tệp TIFF của tôi bị hỏng sau khi chuyển đổi?**  
+Xác minh rằng các tùy chọn rasterization phù hợp với yêu cầu của hình ảnh và kiểm tra đường dẫn tệp xem có lỗi không.
+
+**Có hỗ trợ nào không nếu tôi gặp sự cố với Aspose.Imaging?**  
+Vâng, hãy ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14) để được cộng đồng hỗ trợ hoặc liên hệ trực tiếp với nhóm hỗ trợ của họ.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)

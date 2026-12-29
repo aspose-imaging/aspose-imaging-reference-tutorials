@@ -152,25 +152,20 @@ Werden Sie noch heute aktiv und probieren Sie diese Techniken bei Ihren eigenen 
 
 ## FAQ-Bereich
 
-1. **Was ist Histogrammnormalisierung?**
+**Was ist Histogrammnormalisierung?**  
+Durch die Histogrammnormalisierung werden die Pixelintensitätswerte über den gesamten Bereich neu verteilt, wodurch Kontrast und Helligkeit in einem Bild verbessert werden.
 
-   Durch die Histogrammnormalisierung werden die Pixelintensitätswerte über den gesamten Bereich neu verteilt, wodurch Kontrast und Helligkeit in einem Bild verbessert werden.
+**Kann Aspose.Imaging Java zur Stapelverarbeitung von Bildern verwendet werden?**  
+Ja, es kann mehrere Bilder mithilfe von Schleifenstrukturen oder parallelen Verarbeitungsmethoden effizient verarbeiten.
 
-2. **Kann Aspose.Imaging Java zur Stapelverarbeitung von Bildern verwendet werden?**
+**Gibt es eine Begrenzung der Bildgröße bei der Verwendung von Aspose.Imaging Java?**  
+Die Bibliothek unterstützt große Bilder; die Leistung kann jedoch je nach verfügbaren Systemressourcen variieren.
 
-   Ja, es kann mehrere Bilder mithilfe von Schleifenstrukturen oder parallelen Verarbeitungsmethoden effizient verarbeiten.
+**Wie erhalte ich eine temporäre Lizenz zur Evaluierung aller Funktionen?**  
+Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) um eines anzufordern.
 
-3. **Gibt es eine Begrenzung der Bildgröße bei der Verwendung von Aspose.Imaging Java?**
-
-   Die Bibliothek unterstützt große Bilder; die Leistung kann jedoch je nach verfügbaren Systemressourcen variieren.
-
-4. **Wie erhalte ich eine temporäre Lizenz zur Evaluierung aller Funktionen?**
-
-   Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) um eines anzufordern.
-
-5. **Welche häufigen Probleme treten bei der Bildverarbeitung in Java auf?**
-
-   Zu den häufigsten Problemen zählen Speicherlecks aufgrund unsachgemäßer Ressourcenverwaltung und falsche Pfadkonfigurationen, die zu Dateizugriffsfehlern führen.
+**Welche häufigen Probleme treten bei der Bildverarbeitung in Java auf?**  
+Zu den häufigsten Problemen zählen Speicherlecks aufgrund unsachgemäßer Ressourcenverwaltung und falsche Pfadkonfigurationen, die zu Dateizugriffsfehlern führen.
 
 ## Ressourcen
 

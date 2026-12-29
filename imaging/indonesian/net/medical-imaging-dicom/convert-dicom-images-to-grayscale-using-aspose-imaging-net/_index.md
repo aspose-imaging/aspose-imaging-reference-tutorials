@@ -128,16 +128,21 @@ Dalam tutorial ini, Anda telah mempelajari cara menyiapkan dan menggunakan Aspos
 Jelajahi fitur tambahan Aspose.Imaging atau integrasikan teknik pemrosesan gambar lainnya untuk memperluas kemampuan aplikasi Anda.
 
 ## Bagian FAQ
-1. **Apa cara terbaik untuk menangani file DICOM besar dengan Aspose.Imaging?**
-   - Gunakan teknik streaming dan pemrosesan batch yang hemat memori.
-2. **Bisakah saya mengonversi gambar ke format selain BMP?**
-   - Ya, Aspose.Imaging mendukung berbagai format keluaran seperti JPEG dan PNG.
-3. **Bagaimana cara memecahkan masalah selama konversi gambar?**
-   - Periksa jalur file, pastikan versi pustaka yang benar digunakan, dan rujuk ke [Forum dukungan Aspose](https://forum.aspose.com/c/imaging/14).
-4. **Apakah Aspose.Imaging cocok untuk aplikasi waktu nyata?**
-   - Meskipun tangguh, pertimbangkan pengoptimalan kinerja untuk kebutuhan pemrosesan waktu nyata.
-5. **Apa saja kasus penggunaan umum untuk konversi skala abu-abu DICOM?**
-   - Penelitian medis, manajemen data pasien, dan platform telemedicine mendapat manfaat dari pemrosesan gambar yang disederhanakan.
+
+**Apa cara terbaik untuk menangani file DICOM besar dengan Aspose.Imaging?**  
+Gunakan teknik streaming dan pemrosesan batch yang hemat memori.
+
+**Bisakah saya mengonversi gambar ke format selain BMP?**  
+Ya, Aspose.Imaging mendukung berbagai format keluaran seperti JPEG dan PNG.
+
+**Bagaimana cara memecahkan masalah selama konversi gambar?**  
+Periksa jalur file, pastikan versi pustaka yang benar digunakan, dan rujuk ke [Forum dukungan Aspose](https://forum.aspose.com/c/imaging/14).
+
+**Apakah Aspose.Imaging cocok untuk aplikasi waktu nyata?**  
+Meskipun tangguh, pertimbangkan pengoptimalan kinerja untuk kebutuhan pemrosesan waktu nyata.
+
+**Apa saja kasus penggunaan umum untuk konversi skala abu-abu DICOM?**  
+Penelitian medis, manajemen data pasien, dan platform telemedicine mendapat manfaat dari pemrosesan gambar yang disederhanakan.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/imaging/net/)

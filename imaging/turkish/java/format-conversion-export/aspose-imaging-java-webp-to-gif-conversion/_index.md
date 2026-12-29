@@ -188,20 +188,20 @@ Uygulamaya geçmeye hazır mısınız? Aspose.Imaging for Java ile tanışın ve
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for Java nedir?**  
-   - WebP, GIF, JPEG ve daha fazlasını destekleyen güçlü bir Java görüntü işleme kütüphanesidir.  
+**Aspose.Imaging for Java nedir?**  
+WebP, GIF, JPEG ve daha fazlasını destekleyen güçlü bir Java görüntü işleme kütüphanesidir.  
 
-2. **Aspose.Imaging'i bir Mac üzerinde nasıl kurarım?**  
-   - Homebrew kullanın veya JAR dosyasını doğrudan [Aspose releases](https://releases.aspose.com/imaging/java/) adresinden indirin.  
+**Aspose.Imaging'i bir Mac üzerinde nasıl kurarım?**  
+Homebrew kullanın veya JAR dosyasını doğrudan [Aspose releases](https://releases.aspose.com/imaging/java/) adresinden indirin.  
 
-3. **Aspose.Imaging ile başka görüntü formatlarını da dönüştürebilir miyim?**  
-   - Evet, PNG, BMP, TIFF ve birçok başka formatı destekler.  
+**Aspose.Imaging ile başka görüntü formatlarını da dönüştürebilir miyim?**  
+Evet, PNG, BMP, TIFF ve birçok başka formatı destekler.  
 
-4. **Aspose.Imaging için sistem gereksinimleri nelerdir?**  
-   - Uyumlu bir JDK sürümü (8 veya üzeri) ve modern bir Java IDE.  
+**Aspose.Imaging için sistem gereksinimleri nelerdir?**  
+Uyumlu bir JDK sürümü (8 veya üzeri) ve modern bir Java IDE.  
 
-5. **Aspose.Imaging ücretsiz deneme sürümünü nasıl elde ederim?**  
-   - [Aspose'un ücretsiz deneme sayfası](https://releases.aspose.com/imaging/java/) üzerinden deneme paketini indirin.  
+**Aspose.Imaging ücretsiz deneme sürümünü nasıl elde ederim?**  
+[Aspose'un ücretsiz deneme sayfası](https://releases.aspose.com/imaging/java/) üzerinden deneme paketini indirin.  
 
 **Ek Sorular**
 

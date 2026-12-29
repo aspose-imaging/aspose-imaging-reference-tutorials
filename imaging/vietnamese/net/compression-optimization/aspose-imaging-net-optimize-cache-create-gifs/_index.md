@@ -167,20 +167,20 @@ Khám phá thêm nhiều tính năng được cung cấp bởi Aspose.Imaging tr
 
 ## Phần Câu hỏi thường gặp
 
-1. **Lợi ích của việc sử dụng tối ưu hóa bộ nhớ đệm là gì?**
-   - Tối ưu hóa bộ nhớ đệm giúp giảm dung lượng đĩa và bộ nhớ, cải thiện hiệu suất trong quá trình xử lý hình ảnh.
-   
-2. **Tôi có thể tạo ảnh GIF có hơn 256 màu không?**
-   - Mặc dù bạn có thể xác định bảng màu tùy chỉnh với tối đa 256 màu trong Aspose.Imaging cho .NET, nhưng điều quan trọng là phải cân bằng giữa chất lượng và kích thước tệp.
+**Lợi ích của việc sử dụng tối ưu hóa bộ nhớ đệm là gì?**  
+Tối ưu hóa bộ nhớ đệm giúp giảm dung lượng đĩa và bộ nhớ, cải thiện hiệu suất trong quá trình xử lý hình ảnh.
 
-3. **Làm thế nào để xử lý hình ảnh quy mô lớn một cách hiệu quả?**
-   - Sử dụng cài đặt bộ nhớ đệm để quản lý việc phân bổ tài nguyên hiệu quả và cân nhắc các kỹ thuật xử lý hàng loạt.
+**Tôi có thể tạo ảnh GIF có hơn 256 màu không?**  
+Mặc dù bạn có thể xác định bảng màu tùy chỉnh với tối đa 256 màu trong Aspose.Imaging cho .NET, nhưng điều quan trọng là phải cân bằng giữa chất lượng và kích thước tệp.
 
-4. **Có hỗ trợ nào không nếu tôi gặp sự cố với Aspose.Imaging?**
-   - Có, bạn có thể tìm thấy sự trợ giúp trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14).
+**Làm thế nào để xử lý hình ảnh quy mô lớn một cách hiệu quả?**  
+Sử dụng cài đặt bộ nhớ đệm để quản lý việc phân bổ tài nguyên hiệu quả và cân nhắc các kỹ thuật xử lý hàng loạt.
 
-5. **Một số cách thực hành tốt nhất khi sử dụng bảng màu tùy chỉnh trong GIF là gì?**
-   - Chọn màu sắc phù hợp nhất với mục tiêu thiết kế của bạn và thử nhiều cách kết hợp khác nhau để đạt được kết quả tối ưu.
+**Có hỗ trợ nào không nếu tôi gặp sự cố với Aspose.Imaging?**  
+Có, bạn có thể tìm thấy sự trợ giúp trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14).
+
+**Một số cách thực hành tốt nhất khi sử dụng bảng màu tùy chỉnh trong GIF là gì?**  
+Chọn màu sắc phù hợp nhất với mục tiêu thiết kế của bạn và thử nhiều cách kết hợp khác nhau để đạt được kết quả tối ưu.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

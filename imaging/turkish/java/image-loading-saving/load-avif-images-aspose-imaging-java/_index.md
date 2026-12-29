@@ -169,20 +169,20 @@ Java projelerinizi bir üst seviyeye taşımaya hazır mısınız? Hemen dalın 
 
 ## SSS Bölümü
 
-**S1: Aspose.Imaging ile bir AVIF görüntüsü yüklerken istisnaları nasıl ele alabilirim?**
-- Etrafınızda try-catch bloklarını kullanın `Image.load()` Dosya okuma sırasında oluşan hataları yakalama ve yönetme yöntemi.
+**S1: Aspose.Imaging ile bir AVIF görüntüsü yüklerken istisnaları nasıl ele alabilirim?**  
+Etrafınızda try-catch bloklarını kullanın `Image.load()` Dosya okuma sırasında oluşan hataları yakalama ve yönetme yöntemi.
 
-**S2: Aspose.Imaging AVIF dışında diğer görüntü formatlarını da işleyebilir mi?**
-- Evet, Aspose.Imaging JPEG, PNG, TIFF ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler. Her formatla ilgili özel ayrıntılar için belgelere bakın.
+**S2: Aspose.Imaging AVIF dışında diğer görüntü formatlarını da işleyebilir mi?**  
+Evet, Aspose.Imaging JPEG, PNG, TIFF ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler. Her formatla ilgili özel ayrıntılar için belgelere bakın.
 
-**S3: Aspose.Imaging ile görüntülerin toplu işlenmesi için destek var mı?**
-- Kesinlikle! Birden fazla görüntüyü bir döngüde işleyebilir, aynı mantığı her dosyaya ayrı ayrı uygulayabilirsiniz.
+**S3: Aspose.Imaging ile görüntülerin toplu işlenmesi için destek var mı?**  
+Kesinlikle! Birden fazla görüntüyü bir döngüde işleyebilir, aynı mantığı her dosyaya ayrı ayrı uygulayabilirsiniz.
 
-**S4: Aspose.Imaging kullanırken uygulamamın optimize edildiğinden nasıl emin olabilirim?**
-- Try-with-resources ifadeleri içinde arabellekli akışları kullanarak ve kaynakları etkili bir şekilde yöneterek bellek kullanımını izleyin ve kodunuzu optimize edin.
+**S4: Aspose.Imaging kullanırken uygulamamın optimize edildiğinden nasıl emin olabilirim?**  
+Try-with-resources ifadeleri içinde arabellekli akışları kullanarak ve kaynakları etkili bir şekilde yöneterek bellek kullanımını izleyin ve kodunuzu optimize edin.
 
-**S5: Aspose.Imaging for Java kullanımına ilişkin daha fazla örneği nerede bulabilirim?**
-- The [Aspose.Görüntüleme belgeleri](https://reference.aspose.com/imaging/java/) Çeşitli görüntü işleme görevlerine başlamanıza yardımcı olacak çok sayıda örnek ve kullanım durumu sunar.
+**S5: Aspose.Imaging for Java kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
+The [Aspose.Görüntüleme belgeleri](https://reference.aspose.com/imaging/java/) Çeşitli görüntü işleme görevlerine başlamanıza yardımcı olacak çok sayıda örnek ve kullanım durumu sunar.
 
 ## Kaynaklar
 

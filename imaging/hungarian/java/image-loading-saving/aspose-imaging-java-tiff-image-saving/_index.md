@@ -148,20 +148,20 @@ Fedezze fel az Aspose.Imaging további funkcióit, vagy integrálja meglévő pr
 
 ## GYIK szekció (H2)
 
-1. **Hogyan szerezhetek ideiglenes licencet az Aspose.Imaginghez?**
-   - Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Imaginghez?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
 
-2. **Használhatom ezt a könyvtárat más képformátumokkal is a TIFF-en kívül?**
-   - Igen, az Aspose.Imaging számos képformátumot támogat, beleértve a JPEG, PNG és BMP fájlokat.
+**Használhatom ezt a könyvtárat más képformátumokkal is a TIFF-en kívül?**  
+Igen, az Aspose.Imaging számos képformátumot támogat, beleértve a JPEG, PNG és BMP fájlokat.
 
-3. **Mit tegyek, ha az alkalmazásomnak elfogy a memóriája a képek feldolgozása közben?**
-   - Növeld a JVM heap méretét, vagy optimalizáld a kódodat a nagy fájlok hatékonyabb kezelése érdekében.
+**Mit tegyek, ha az alkalmazásomnak elfogy a memóriája a képek feldolgozása közben?**  
+Növeld a JVM heap méretét, vagy optimalizáld a kódodat a nagy fájlok hatékonyabb kezelése érdekében.
 
-4. **Van támogatás az egyidejű képfeldolgozáshoz?**
-   - Az Aspose.Imaging szálbiztos, így több kép egyidejű feldolgozását teszi lehetővé.
+**Van támogatás az egyidejű képfeldolgozáshoz?**  
+Az Aspose.Imaging szálbiztos, így több kép egyidejű feldolgozását teszi lehetővé.
 
-5. **Hogyan járulhatok hozzá az Aspose.Imaging projekthez?**
-   - Fedezze fel a [Aspose.Imaging GitHub Repository](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) a hozzájárulási lehetőségekért.
+**Hogyan járulhatok hozzá az Aspose.Imaging projekthez?**  
+Fedezze fel a [Aspose.Imaging GitHub Repository](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) a hozzájárulási lehetőségekért.
 
 ## Erőforrás
 

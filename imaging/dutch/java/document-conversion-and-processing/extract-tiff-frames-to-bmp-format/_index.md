@@ -138,22 +138,25 @@ A4: Ja, je kunt Aspose.Imaging voor Java uitproberen met een gratis proefversie 
 
 A5: Voor vragen, problemen of ondersteuning met betrekking tot Aspose.Imaging voor Java kun je het support‑forum **[here](https://forum.aspose.com/)** bezoeken.
 
-## Veelgestelde vragen
+### Q6: Kan ik een multi‑page TIFF naar andere formaten (bijv. PNG) converteren met dezelfde aanpak?
 
-**Q: Kan ik een multi‑page TIFF naar andere formaten (bijv. PNG) converteren met dezelfde aanpak?**  
-A: Absoluut. Vervang `BmpOptions` door de juiste opties‑klasse (bijv. `PngOptions`) en pas de bestandsextensie aan in het `FileCreateSource`‑pad.
+A6: Absoluut. Vervang `BmpOptions` door de juiste opties‑klasse (bijv. `PngOptions`) en pas de bestandsextensie aan in het `FileCreateSource`‑pad.
 
-**Q: Ondersteunt Aspose.Imaging gecomprimeerde TIFF‑bestanden (LZW, CCITT)?**  
-A: Ja, de bibliotheek decompresseert ondersteunde TIFF‑compressieschema's transparant tijdens het extraheren van frames.
+### Q7: Ondersteunt Aspose.Imaging gecomprimeerde TIFF‑bestanden (LZW, CCITT)?
 
-**Q: Is het mogelijk om EXIF‑metadata te behouden bij het converteren naar BMP?**  
-A: BMP ondersteunt geen EXIF‑metadata. Als je metadata wilt behouden, overweeg dan te converteren naar een formaat dat dat wel doet (bijv. PNG) of kopieer de metadata handmatig na de conversie.
+A7: Ja, de bibliotheek decompresseert ondersteunde TIFF‑compressieschema's transparant tijdens het extraheren van frames.
 
-**Q: Hoe verwerk ik meerdere TIFF‑bestanden in een map batch‑gewijs?**  
-A: Plaats de bovenstaande code in een lus die over `File`‑objecten in een directory iterereert, waarbij je `dataDir` en de bronbestandsnaam voor elk bestand bijwerkt.
+### Q8: Is het mogelijk om EXIF‑metadata te behouden bij het converteren naar BMP?
 
-**Q: Welke licentie heb ik nodig voor commerciële inzet?**  
-A: Een betaalde Aspose.Imaging for Java‑licentie is vereist voor productiegebruik. Een tijdelijke proeflicentie kan tijdens ontwikkeling worden gebruikt.
+A8: BMP ondersteunt geen EXIF‑metadata. Als je metadata wilt behouden, overweeg dan te converteren naar een formaat dat dat wel doet (bijv. PNG) of kopieer de metadata handmatig na de conversie.
+
+### Q9: Hoe verwerk ik meerdere TIFF‑bestanden in een map batch‑gewijs?
+
+A9: Plaats de bovenstaande code in een lus die over `File`‑objecten in een directory iterereert, waarbij je `dataDir` en de bronbestandsnaam voor elk bestand bijwerkt.
+
+### Q10: Welke licentie heb ik nodig voor commerciële inzet?
+
+A10: Een betaalde Aspose.Imaging for Java‑licentie is vereist voor productiegebruik. Een tijdelijke proeflicentie kan tijdens ontwikkeling worden gebruikt.
 
 **Laatst bijgewerkt:** 2026-05-03  
 **Getest met:** Aspose.Imaging for Java 24.12 (latest op het moment van schrijven)  

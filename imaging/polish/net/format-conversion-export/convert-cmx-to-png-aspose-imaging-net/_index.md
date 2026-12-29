@@ -129,16 +129,21 @@ Nauczyłeś się, jak konwertować obrazy CMX do PNG za pomocą Aspose.Imaging d
 Gotowy, aby spróbować samemu? Wdróż te kroki w swoim projekcie i zobacz rezultaty!
 
 ## Sekcja FAQ
-1. **Czy mogę konwertować inne formaty obrazów za pomocą Aspose.Imaging?**
-   - Tak, Aspose.Imaging obsługuje szeroką gamę formatów obrazów na potrzeby konwersji.
-2. **Jak radzić sobie z dużymi obrazami, nie wyczerpując przy tym pamięci?**
-   - Stosuj efektywne techniki zarządzania pamięcią i przetwarzaj obrazy w łatwych do opanowania partiach.
-3. **Jakie są korzyści z konwersji formatu CMX na PNG?**
-   - Format PNG zapewnia lepszą kompresję i przezroczystość, co czyni go idealnym do zastosowań w Internecie.
-4. **Czy mogę zautomatyzować zadania przetwarzania obrazu za pomocą Aspose.Imaging?**
-   - Oczywiście! Aspose.Imaging jest przeznaczony do automatyzacji złożonych przepływów pracy przetwarzania obrazu.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Imaging?**
-   - Odwiedź oficjalną dokumentację i fora pomocy, aby uzyskać kompleksowe przewodniki i pomoc społeczności.
+
+**Czy mogę konwertować inne formaty obrazów za pomocą Aspose.Imaging?**  
+Tak, Aspose.Imaging obsługuje szeroką gamę formatów obrazów na potrzeby konwersji.
+
+**Jak radzić sobie z dużymi obrazami, nie wyczerpując przy tym pamięci?**  
+Stosuj efektywne techniki zarządzania pamięcią i przetwarzaj obrazy w łatwych do opanowania partiach.
+
+**Jakie są korzyści z konwersji formatu CMX na PNG?**  
+Format PNG zapewnia lepszą kompresję i przezroczystość, co czyni go idealnym do zastosowań w Internecie.
+
+**Czy mogę zautomatyzować zadania przetwarzania obrazu za pomocą Aspose.Imaging?**  
+Oczywiście! Aspose.Imaging jest przeznaczony do automatyzacji złożonych przepływów pracy przetwarzania obrazu.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Imaging?**  
+Odwiedź oficjalną dokumentację i fora pomocy, aby uzyskać kompleksowe przewodniki i pomoc społeczności.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Imaging .NET Dokumentacja](https://reference.aspose.com/imaging/net/)

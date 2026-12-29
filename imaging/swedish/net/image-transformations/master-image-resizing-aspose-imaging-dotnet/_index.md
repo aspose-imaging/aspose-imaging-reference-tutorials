@@ -126,16 +126,21 @@ I den här guiden har du lärt dig hur du ändrar storlek på bilder med hjälp 
 Som nästa steg, överväg att utforska andra funktioner i Aspose.Imaging eller fördjupa dig i bildbehandlingstekniker. Redo att testa det? Börja med att implementera den här lösningen i ett litet projekt och expandera därifrån!
 
 ## FAQ-sektion
-1. **Vad är Lanczos resampling?**
-   - En sofistikerad algoritm för att ändra storlek på bilder som minimerar kvalitetsförlust.
-2. **Kan jag ändra storlek på icke-JPEG-format med Aspose.Imaging?**
-   - Ja, Aspose.Imaging stöder olika format som PNG, BMP och TIFF.
-3. **Finns det någon gräns för bilddimensioner när man ändrar storlek?**
-   - Ingen specifik gräns, men var uppmärksam på minnesanvändningen för mycket stora bilder.
-4. **Hur hanterar jag undantag i min kod?**
-   - Använd try-catch-block runt din bildbehandlingslogik för att hantera fel på ett smidigt sätt.
-5. **Var kan jag hitta fler resurser om Aspose.Imaging?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/imaging/net/) för omfattande guider och exempel.
+
+**Vad är Lanczos resampling?**  
+En sofistikerad algoritm för att ändra storlek på bilder som minimerar kvalitetsförlust.
+
+**Kan jag ändra storlek på icke-JPEG-format med Aspose.Imaging?**  
+Ja, Aspose.Imaging stöder olika format som PNG, BMP och TIFF.
+
+**Finns det någon gräns för bilddimensioner när man ändrar storlek?**  
+Ingen specifik gräns, men var uppmärksam på minnesanvändningen för mycket stora bilder.
+
+**Hur hanterar jag undantag i min kod?**  
+Använd try-catch-block runt din bildbehandlingslogik för att hantera fel på ett smidigt sätt.
+
+**Var kan jag hitta fler resurser om Aspose.Imaging?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/imaging/net/) för omfattande guider och exempel.
 
 ## Resurser
 - **Dokumentation**: https://reference.aspose.com/imaging/net/

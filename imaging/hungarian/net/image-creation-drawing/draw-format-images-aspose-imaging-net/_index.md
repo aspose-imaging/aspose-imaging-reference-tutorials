@@ -137,16 +137,20 @@ Ebben az útmutatóban azt vizsgáltuk meg, hogyan rajzolhatunk téglalapokat eg
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging?**
-   - Egy hatékony könyvtár képfeldolgozáshoz .NET alkalmazásokban.
-2. **Hogyan telepíthetem az Aspose.Imaging for .NET-et?**
-   - Használja a NuGet Package Managert, a .NET CLI-t vagy a Package Manager Console-t a fent látható módon.
-3. **Ingyenesen használhatom az Aspose.Imaging-et?**
-   - Igen, elérhető egy próbaverzió korlátozott funkciókkal.
-4. **Milyen képformátumokat támogat az Aspose.Imaging?**
-   - Számos formátumot támogat, beleértve a BMP-t, PNG-t, JPEG-et és egyebeket.
-5. **Hogyan optimalizálhatom a teljesítményt a képek feldolgozása során?**
-   - Kövesse a memóriakezelés legjobb gyakorlatait, és fontolja meg a párhuzamos programozási technikák használatát.
+**Mi az Aspose.Imaging?**  
+Egy hatékony könyvtár képfeldolgozáshoz .NET alkalmazásokban.
+
+**Hogyan telepíthetem az Aspose.Imaging for .NET-et?**  
+Használja a NuGet Package Managert, a .NET CLI-t vagy a Package Manager Console-t a fent látható módon.
+
+**Ingyenesen használhatom az Aspose.Imaging-et?**  
+Igen, elérhető egy próbaverzió korlátozott funkciókkal.
+
+**Milyen képformátumokat támogat az Aspose.Imaging?**  
+Számos formátumot támogat, beleértve a BMP-t, PNG-t, JPEG-et és egyebeket.
+
+**Hogyan optimalizálhatom a teljesítményt a képek feldolgozása során?**  
+Kövesse a memóriakezelés legjobb gyakorlatait, és fontolja meg a párhuzamos programozási technikák használatát.
 
 ## Erőforrás
 - [Aspose.Imaging .NET dokumentáció](https://reference.aspose.com/imaging/net/)

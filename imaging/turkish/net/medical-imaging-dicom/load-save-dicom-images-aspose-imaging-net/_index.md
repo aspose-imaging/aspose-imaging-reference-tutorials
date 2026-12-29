@@ -105,16 +105,22 @@ File.Delete(Path.Combine(dataDir, "output.png"));
 Bu öğreticiyi takip ederek, Aspose.Imaging for .NET kullanarak DICOM görüntülerini nasıl yükleyeceğinizi ve kaydedeceğinizi öğrendiniz. Bu yetenekler özellikle sağlık uygulamalarında kullanışlıdır ve daha esnek görüntü işleme olanağı sağlar.
 Daha fazla araştırma için Aspose.Imaging kütüphanesinin sunduğu görüntü düzenleme veya sıkıştırma teknikleri gibi ek özellikleri daha derinlemesine incelemeyi düşünebilirsiniz.
 ## SSS Bölümü
+
 **S1: Büyük DICOM dosyalarını verimli bir şekilde nasıl işlerim?**  
-A1: Kaynakları etkili bir şekilde yönetmek için bellek açısından verimli yöntemler ve akış işlemeyi kullanın.
+Kaynakları etkili bir şekilde yönetmek için bellek açısından verimli yöntemler ve akış işlemeyi kullanın.
+
 **S2: Aspose.Imaging kullanarak diğer tıbbi görüntü formatlarını dönüştürebilir miyim?**  
-C2: Evet, kütüphane DICOM'un ötesinde birden fazla görüntü formatını destekler.
+Evet, kütüphane DICOM'un ötesinde birden fazla görüntü formatını destekler.
+
 **S3: Görseller yüklenirken karşılaşılan yaygın hatalar nelerdir?**  
-A3: Tipik sorunlar arasında yanlış dosya yolları ve eksik bağımlılıklar bulunur. Kurulumunuzun doğru olduğundan emin olun.
+Tipik sorunlar arasında yanlış dosya yolları ve eksik bağımlılıklar bulunur. Kurulumunuzun doğru olduğundan emin olun.
+
 **S4: Büyük ölçekli uygulamalar için performansı nasıl daha da iyileştirebilirim?**  
-C4: Asenkron işlemeyi kullanmayı ve .NET çöp toplayıcı ayarlarını optimize etmeyi düşünün.
+Asenkron işlemeyi kullanmayı ve .NET çöp toplayıcı ayarlarını optimize etmeyi düşünün.
+
 **S5: Aspose.Imaging ile bulut tabanlı ortamlar için destek var mı?**  
-C5: Evet, Aspose.Imaging bulut ortamlarını destekler ve çeşitli SaaS platformlarıyla entegrasyona olanak tanır.
+Evet, Aspose.Imaging bulut ortamlarını destekler ve çeşitli SaaS platformlarıyla entegrasyona olanak tanır.
+
 ## Kaynaklar
 - [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/)
 - [Aspose.Imaging'i indirin](https://releases.aspose.com/imaging/net/)

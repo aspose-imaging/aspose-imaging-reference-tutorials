@@ -183,20 +183,20 @@ Görüntüleme projelerinizi bir üst seviyeye taşımaya hazır mısınız? Bu 
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Imaging nedir?**  
-   Java uygulamalarında görüntüleri işlemek ve düzenlemek için çeşitli formatları ve işlemleri destekleyen sağlam bir kütüphanedir.
+**Java için Aspose.Imaging nedir?**  
+Java uygulamalarında görüntüleri işlemek ve düzenlemek için çeşitli formatları ve işlemleri destekleyen sağlam bir kütüphanedir.
 
-2. **Projemde Aspose.Imaging'i nasıl kurarım?**  
-   Daha önce gösterildiği gibi Maven veya Gradle bağımlılıklarını kullanarak bunu sorunsuz bir şekilde derleme sürecinize entegre edebilirsiniz.
+**Projemde Aspose.Imaging'i nasıl kurarım?**  
+Daha önce gösterildiği gibi Maven veya Gradle bağımlılıklarını kullanarak bunu sorunsuz bir şekilde derleme sürecinize entegre edebilirsiniz.
 
-3. **Lisans olmadan Aspose.Imaging'i kullanabilir miyim?**  
-   Evet, ücretsiz denemeyle başlayabilirsiniz, ancak tüm işlevlerden yararlanmak için geçici veya kalıcı bir lisans edinmeyi düşünebilirsiniz.
+**Lisans olmadan Aspose.Imaging'i kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilirsiniz, ancak tüm işlevlerden yararlanmak için geçici veya kalıcı bir lisans edinmeyi düşünebilirsiniz.
 
-4. **Vektör çok sayfalı görseller nelerdir?**  
-   Bunlar, genellikle ölçeklenebilirlik gerektiren belgelerde ve çizimlerde kullanılan, birden fazla vektör grafik sayfası içeren görüntü dosyalarıdır.
+**Vektör çok sayfalı görseller nelerdir?**  
+Bunlar, genellikle ölçeklenebilirlik gerektiren belgelerde ve çizimlerde kullanılan, birden fazla vektör grafik sayfası içeren görüntü dosyalarıdır.
 
-5. **Rasterleştirme seçenekleri oluştururken istisnaları nasıl ele alırım?**  
-   Yönetmek için try-catch bloklarını kullanın `InstantiationException` Ve `IllegalAccessException`Uygulamanızın sağlam kalmasını sağlar.
+**Rasterleştirme seçenekleri oluştururken istisnaları nasıl ele alırım?**  
+Yönetmek için try-catch bloklarını kullanın `InstantiationException` Ve `IllegalAccessException`Uygulamanızın sağlam kalmasını sağlar.
 
 ## Kaynaklar
 

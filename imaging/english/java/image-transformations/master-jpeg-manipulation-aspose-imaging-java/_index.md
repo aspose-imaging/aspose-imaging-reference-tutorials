@@ -178,20 +178,20 @@ Ready for more? Implement these techniques in your next project!
 
 ## FAQ Section
 
-1. **How do I handle large JPEG files efficiently?**
-   - Use batch processing and ensure adequate memory allocation to manage resource usage effectively.
+**How do I handle large JPEG files efficiently?**  
+Use batch processing and ensure adequate memory allocation to manage resource usage effectively.
 
-2. **Can Aspose.Imaging be used for PNG images as well?**
-   - Yes, Aspose.Imaging supports various formats including PNG, allowing versatile image manipulation.
+**Can Aspose.Imaging be used for PNG images as well?**  
+Yes, Aspose.Imaging supports various formats including PNG, allowing versatile image manipulation.
 
-3. **What are common pitfalls when manipulating EXIF data?**
-   - Ensure the original EXIF data is backed up before overwriting to prevent loss of important information.
+**What are common pitfalls when manipulating EXIF data?**  
+Ensure the original EXIF data is backed up before overwriting to prevent loss of important information.
 
-4. **Is it possible to add multiple thumbnails in one go?**
-   - While Aspose.Imaging supports setting a single thumbnail, you can manage multiple images by iterating through them and saving sequentially.
+**Is it possible to add multiple thumbnails in one go?**  
+While Aspose.Imaging supports setting a single thumbnail, you can manage multiple images by iterating through them and saving sequentially.
 
-5. **Where can I find more examples of using Aspose.Imaging Java?**
-   - Explore the [Aspose.Imaging Examples](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) for comprehensive guides and code snippets.
+**Where can I find more examples of using Aspose.Imaging Java?**  
+Explore the [Aspose.Imaging Examples](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) for comprehensive guides and code snippets.
 
 ## Resources
 

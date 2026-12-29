@@ -128,20 +128,20 @@ tym samouczku nauczyłeś się, jak konwertować pojedyncze klatki z GIF-a do fo
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Imaging dla .NET?**
-   - To potężna biblioteka do przetwarzania obrazów, obsługująca różne formaty i oferująca zaawansowane możliwości manipulacji.
-   
-2. **Jak mogę przetestować Aspose.Imaging przed zakupem?**
-   - Darmową wersję próbną możesz pobrać ze strony [Strona internetowa Aspose](https://releases.aspose.com/imaging/net/).
+**Czym jest Aspose.Imaging dla .NET?**  
+To potężna biblioteka do przetwarzania obrazów, obsługująca różne formaty i oferująca zaawansowane możliwości manipulacji.
 
-3. **Czy za pomocą tej biblioteki mogę przetwarzać wiele plików GIF jednocześnie?**
-   - Tak, przetwarzanie wsadowe jest możliwe poprzez iterowanie po katalogach obrazów.
+**Jak mogę przetestować Aspose.Imaging przed zakupem?**  
+Darmową wersję próbną możesz pobrać ze strony [Strona internetowa Aspose](https://releases.aspose.com/imaging/net/).
 
-4. **Jakie formaty oprócz GIF i TIFF obsługuje Aspose.Imaging?**
-   - Obsługuje szeroką gamę formatów, w tym JPEG, PNG, BMP i inne.
+**Czy za pomocą tej biblioteki mogę przetwarzać wiele plików GIF jednocześnie?**  
+Tak, przetwarzanie wsadowe jest możliwe poprzez iterowanie po katalogach obrazów.
 
-5. **Jak radzić sobie z błędami podczas korzystania z Aspose.Imaging?**
-   - Użyj bloków try-catch do zarządzania wyjątkami i upewnij się, że masz najnowszą wersję biblioteki na potrzeby poprawek błędów.
+**Jakie formaty oprócz GIF i TIFF obsługuje Aspose.Imaging?**  
+Obsługuje szeroką gamę formatów, w tym JPEG, PNG, BMP i inne.
+
+**Jak radzić sobie z błędami podczas korzystania z Aspose.Imaging?**  
+Użyj bloków try-catch do zarządzania wyjątkami i upewnij się, że masz najnowszą wersję biblioteki na potrzeby poprawek błędów.
 
 ## Zasoby
 

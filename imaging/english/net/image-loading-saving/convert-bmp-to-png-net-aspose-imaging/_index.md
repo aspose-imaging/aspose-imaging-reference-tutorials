@@ -136,20 +136,20 @@ Ready to start converting images in your .NET applications? Give it a try today!
 
 ## FAQ Section
 
-**1. What is Aspose.Imaging for .NET?**
-- A library that allows developers to handle image processing tasks, including format conversions, within their .NET applications.
+**1. What is Aspose.Imaging for .NET?**  
+A library that allows developers to handle image processing tasks, including format conversions, within their .NET applications.
 
-**2. How do I install Aspose.Imaging?**
-- You can install it via NuGet Package Manager or using the .NET CLI with `dotnet add package Aspose.Imaging`.
+**2. How do I install Aspose.Imaging?**  
+You can install it via NuGet Package Manager or using the .NET CLI with `dotnet add package Aspose.Imaging`.
 
-**3. Can I convert images other than BMP to PNG?**
-- Yes, Aspose.Imaging supports a wide range of image formats for conversion.
+**3. Can I convert images other than BMP to PNG?**  
+Yes, Aspose.Imaging supports a wide range of image formats for conversion.
 
-**4. Do I need a license to use Aspose.Imaging in production?**
-- For commercial applications, you will require a purchased or temporary license.
+**4. Do I need a license to use Aspose.Imaging in production?**  
+For commercial applications, you will require a purchased or temporary license.
 
-**5. What are some common issues with using Aspose.Imaging?**
-- Common problems include incorrect file paths and licensing errors; ensure both are correctly set up for smooth operation.
+**5. What are some common issues with using Aspose.Imaging?**  
+Common problems include incorrect file paths and licensing errors; ensure both are correctly set up for smooth operation.
 
 ## Resources
 - **Documentation**: [Aspose.Imaging .NET Documentation](https://reference.aspose.com/imaging/net/)

@@ -155,20 +155,20 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách vẽ cung t
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging là gì?**
-   - Aspose.Imaging là một thư viện toàn diện để xử lý hình ảnh bằng Java và các ngôn ngữ khác.
-   
-2. **Tôi có thể sử dụng Aspose.Imaging mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng của nó.
+**Aspose.Imaging là gì?**  
+Aspose.Imaging là một thư viện toàn diện để xử lý hình ảnh bằng Java và các ngôn ngữ khác.
 
-3. **Làm thế nào để lưu hình ảnh đầu ra?**
-   - Sử dụng `save` phương thức trên đối tượng Hình ảnh của bạn, chỉ định đường dẫn tệp và định dạng.
+**Tôi có thể sử dụng Aspose.Imaging mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng của nó.
 
-4. **Những trường hợp sử dụng chính của việc vẽ cung tròn trong hình ảnh là gì?**
-   - Các ứng dụng bao gồm cải tiến thiết kế đồ họa, trực quan hóa dữ liệu và tạo thành phần UI.
+**Làm thế nào để lưu hình ảnh đầu ra?**  
+Sử dụng `save` phương thức trên đối tượng Hình ảnh của bạn, chỉ định đường dẫn tệp và định dạng.
 
-5. **Aspose.Imaging có phù hợp cho các tác vụ xử lý hình ảnh quy mô lớn không?**
-   - Có, nó được thiết kế để xử lý hiệu quả việc chỉnh sửa hình ảnh mở rộng.
+**Những trường hợp sử dụng chính của việc vẽ cung tròn trong hình ảnh là gì?**  
+Các ứng dụng bao gồm cải tiến thiết kế đồ họa, trực quan hóa dữ liệu và tạo thành phần UI.
+
+**Aspose.Imaging có phù hợp cho các tác vụ xử lý hình ảnh quy mô lớn không?**  
+Có, nó được thiết kế để xử lý hiệu quả việc chỉnh sửa hình ảnh mở rộng.
 
 ## Tài nguyên
 

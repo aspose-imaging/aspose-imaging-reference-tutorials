@@ -201,11 +201,14 @@ Ten samouczek poprowadził Cię przez implementację ładowania i zapisywania ob
 
 ## Sekcja FAQ
 
-1. **Jaka jest różnica pomiędzy ładowaniem obrazu a zapisywaniem postępu zdarzeń?**
-   - Zdarzenia postępu ładowania obrazu śledzą odczytywanie obrazu z dysku, natomiast zdarzenia postępu zapisywania monitorują zapis do pliku.
-2. **Jak mogę dostosować jakość pliku JPEG podczas operacji zapisu?**
-   - Modyfikuj `Quality` nieruchomość w `JpegOptions` podczas dzwonienia `Save` metoda.
-3. **Do czego służy Aspose.Imaging for .NET?**
-   - To potężna biblioteka przeznaczona do różnych zadań przetwarzania obrazu, w tym konwersji formatów, edycji i manipulowania metadanymi.
-4. **Czy mogę używać Aspose.Imaging w projekcie komercyjnym?**
-   - Tak, po zakupie licencji. Możesz poprosić o tymczasową licencję do oceny.
+**Jaka jest różnica pomiędzy ładowaniem obrazu a zapisywaniem postępu zdarzeń?**  
+Zdarzenia postępu ładowania obrazu śledzą odczytywanie obrazu z dysku, natomiast zdarzenia postępu zapisywania monitorują zapis do pliku.
+
+**Jak mogę dostosować jakość pliku JPEG podczas operacji zapisu?**  
+Modyfikuj `Quality` nieruchomość w `JpegOptions` podczas dzwonienia `Save` metoda.
+
+**Do czego służy Aspose.Imaging for .NET?**  
+To potężna biblioteka przeznaczona do różnych zadań przetwarzania obrazu, w tym konwersji formatów, edycji i manipulowania metadanymi.
+
+**Czy mogę używać Aspose.Imaging w projekcie komercyjnym?**  
+Tak, po zakupie licencji. Możesz poprosić o tymczasową licencję do oceny.

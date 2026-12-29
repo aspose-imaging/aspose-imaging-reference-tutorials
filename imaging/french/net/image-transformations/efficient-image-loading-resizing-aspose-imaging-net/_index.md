@@ -188,9 +188,12 @@ Dans ce guide, nous avons expliqué comment charger et redimensionner efficaceme
 Prêt à les essayer ? Commencez à implémenter ces solutions dans vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **À quoi sert Aspose.Imaging pour .NET ?**
-   - Il s'agit d'une bibliothèque permettant de charger, de traiter et d'enregistrer des images dans différents formats au sein d'applications .NET.
-2. **Puis-je redimensionner des images sans perte de qualité en utilisant Aspose.Imaging ?**
-   - Oui, en choisissant des méthodes de rééchantillonnage appropriées comme Lanczos ou Nearest Neighbor en fonction de vos besoins.
-3. **Y a-t-il des frais associés à l’utilisation d’Aspose.Imaging pour .NET ?**
-   - Bien qu'il propose un essai gratuit, une utilisation à long terme nécessite l'achat d'une licence sur leur site Web.
+
+**À quoi sert Aspose.Imaging pour .NET ?**  
+Il s'agit d'une bibliothèque permettant de charger, de traiter et d'enregistrer des images dans différents formats au sein d'applications .NET.
+
+**Puis-je redimensionner des images sans perte de qualité en utilisant Aspose.Imaging ?**  
+Oui, en choisissant des méthodes de rééchantillonnage appropriées comme Lanczos ou Nearest Neighbor en fonction de vos besoins.
+
+**Y a-t-il des frais associés à l’utilisation d’Aspose.Imaging pour .NET ?**  
+Bien qu'il propose un essai gratuit, une utilisation à long terme nécessite l'achat d'une licence sur leur site Web.

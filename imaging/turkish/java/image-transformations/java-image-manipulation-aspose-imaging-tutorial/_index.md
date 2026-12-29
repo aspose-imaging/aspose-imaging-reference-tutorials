@@ -186,20 +186,20 @@ Aspose.Imaging tarafından desteklenen farklı dosya formatlarını deneyin veya
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for Java'yı IDE'me nasıl yüklerim?**
-   - Maven/Gradle bağımlılıklarını kullanın veya JAR dosyasını doğrudan indirip projenizin kütüphane yoluna ekleyin.
+**Aspose.Imaging for Java'yı IDE'me nasıl yüklerim?**  
+Maven/Gradle bağımlılıklarını kullanın veya JAR dosyasını doğrudan indirip projenizin kütüphane yoluna ekleyin.
 
-2. **Aspose.Imaging kullanarak URL'lerden resim yükleyebilir miyim?**
-   - Evet, yerel bir dosya yolu yerine URL dizesini belirterek URL'den resim yükleyebilirsiniz.
+**Aspose.Imaging kullanarak URL'lerden resim yükleyebilir miyim?**  
+Evet, yerel bir dosya yolu yerine URL dizesini belirterek URL'den resim yükleyebilirsiniz.
 
-3. **Aspose.Imaging görüntüleri kaydetmek için hangi formatları destekliyor?**
-   - PNG, JPEG, BMP, TIFF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
+**Aspose.Imaging görüntüleri kaydetmek için hangi formatları destekliyor?**  
+PNG, JPEG, BMP, TIFF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
 
-4. **Aspose.Imaging'in ücretsiz deneme sürümünü kullanmada herhangi bir sınırlama var mı?**
-   - Ücretsiz deneme, işlenmiş görüntülere değerlendirme filigranları eklemeyi içerir ancak özelliklere tam erişim sunar.
+**Aspose.Imaging'in ücretsiz deneme sürümünü kullanmada herhangi bir sınırlama var mı?**  
+Ücretsiz deneme, işlenmiş görüntülere değerlendirme filigranları eklemeyi içerir ancak özelliklere tam erişim sunar.
 
-5. **Aspose.Imaging ile görüntü işleme performansını nasıl optimize edebilirim?**
-   - Nesneleri elden çıkarmak gibi verimli bellek yönetimi uygulamalarını kullanın ve büyük veri kümeleri için toplu işlemeyi göz önünde bulundurun.
+**Aspose.Imaging ile görüntü işleme performansını nasıl optimize edebilirim?**  
+Nesneleri elden çıkarmak gibi verimli bellek yönetimi uygulamalarını kullanın ve büyük veri kümeleri için toplu işlemeyi göz önünde bulundurun.
 
 ## Kaynaklar
 

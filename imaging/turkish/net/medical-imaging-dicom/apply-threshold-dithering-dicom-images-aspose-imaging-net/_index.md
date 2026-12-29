@@ -127,20 +127,20 @@ DICOM görüntü işleme becerilerinizi daha da ileri taşımaya hazır mısın�
 
 ## SSS Bölümü
 
-1. **Görüntü işlemede eşik ditheringi nedir?**
-   - Piksel dağılımını değiştirerek birden fazla gri tonunu simüle etmek için kullanılan bir tekniktir.
+**Görüntü işlemede eşik ditheringi nedir?**  
+Piksel dağılımını değiştirerek birden fazla gri tonunu simüle etmek için kullanılan bir tekniktir.
 
-2. **Aspose.Imaging for .NET'i nasıl yüklerim?**
-   - Yukarıda açıklandığı gibi NuGet Paket Yöneticisini veya .NET CLI'yi kullanın.
+**Aspose.Imaging for .NET'i nasıl yüklerim?**  
+Yukarıda açıklandığı gibi NuGet Paket Yöneticisini veya .NET CLI'yi kullanın.
 
-3. **Bunu diğer resim formatlarına da uygulayabilir miyim?**
-   - Evet, Aspose.Imaging DICOM'un ötesinde çeşitli görüntü formatlarını destekler.
+**Bunu diğer resim formatlarına da uygulayabilir miyim?**  
+Evet, Aspose.Imaging DICOM'un ötesinde çeşitli görüntü formatlarını destekler.
 
-4. **Büyük görselleri işlerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Bellek yönetimi çok önemlidir; akışları doğru şekilde imha ettiğinizden emin olun.
+**Büyük görselleri işlerken karşılaşılan yaygın sorunlar nelerdir?**  
+Bellek yönetimi çok önemlidir; akışları doğru şekilde imha ettiğinizden emin olun.
 
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Sorun giderme ipuçları için Aspose forumlarını ziyaret edin veya belgelerine göz atın.
+**Sorun yaşarsam nereden destek alabilirim?**  
+Sorun giderme ipuçları için Aspose forumlarını ziyaret edin veya belgelerine göz atın.
 
 ## Kaynaklar
 

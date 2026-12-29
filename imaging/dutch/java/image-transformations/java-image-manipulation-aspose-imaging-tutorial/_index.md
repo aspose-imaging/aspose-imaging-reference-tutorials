@@ -186,20 +186,20 @@ Klaar om wat je hebt geleerd in de praktijk te brengen? Probeer deze functies va
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Imaging voor Java in mijn IDE?**
-   - Gebruik Maven/Gradle-afhankelijkheden of download het JAR-bestand rechtstreeks en voeg het toe aan het bibliotheekpad van uw project.
+**Hoe installeer ik Aspose.Imaging voor Java in mijn IDE?**  
+Gebruik Maven/Gradle-afhankelijkheden of download het JAR-bestand rechtstreeks en voeg het toe aan het bibliotheekpad van uw project.
 
-2. **Kan ik afbeeldingen laden vanaf URL's met Aspose.Imaging?**
-   - Ja, u kunt afbeeldingen laden vanaf een URL door de URL-tekenreeks op te geven in plaats van een lokaal bestandspad.
+**Kan ik afbeeldingen laden vanaf URL's met Aspose.Imaging?**  
+Ja, u kunt afbeeldingen laden vanaf een URL door de URL-tekenreeks op te geven in plaats van een lokaal bestandspad.
 
-3. **Welke formaten ondersteunt Aspose.Imaging voor het opslaan van afbeeldingen?**
-   - Het ondersteunt verschillende formaten, waaronder PNG, JPEG, BMP, TIFF en meer.
+**Welke formaten ondersteunt Aspose.Imaging voor het opslaan van afbeeldingen?**  
+Het ondersteunt verschillende formaten, waaronder PNG, JPEG, BMP, TIFF en meer.
 
-4. **Zijn er beperkingen bij het gebruik van de gratis proefversie van Aspose.Imaging?**
-   - De gratis proefversie bevat evaluatiewatermerken op verwerkte afbeeldingen, maar biedt volledige toegang tot de functies.
+**Zijn er beperkingen bij het gebruik van de gratis proefversie van Aspose.Imaging?**  
+De gratis proefversie bevat evaluatiewatermerken op verwerkte afbeeldingen, maar biedt volledige toegang tot de functies.
 
-5. **Hoe kan ik de beeldverwerkingsprestaties met Aspose.Imaging optimaliseren?**
-   - Maak gebruik van efficiënte geheugenbeheerpraktijken, zoals het verwijderen van objecten, en overweeg batchverwerking voor grote datasets.
+**Hoe kan ik de beeldverwerkingsprestaties met Aspose.Imaging optimaliseren?**  
+Maak gebruik van efficiënte geheugenbeheerpraktijken, zoals het verwijderen van objecten, en overweeg batchverwerking voor grote datasets.
 
 ## Bronnen
 

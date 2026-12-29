@@ -144,20 +144,20 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi lebih banyak fitur 
 
 ## Bagian FAQ
 
-**Q1: Dapatkah saya menggunakan Aspose.Imaging dengan ASP.NET Core?**
-- Ya! Aspose.Imaging kompatibel dengan berbagai kerangka kerja .NET, termasuk ASP.NET Core.
+**Q1: Dapatkah saya menggunakan Aspose.Imaging dengan ASP.NET Core?**  
+Ya! Aspose.Imaging kompatibel dengan berbagai kerangka kerja .NET, termasuk ASP.NET Core.
 
-**Q2: Bagaimana cara menangani gambar tanpa data EXIF?**
-- Periksa untuk `null` pada `exif` objek untuk menghindari pengecualian saat mengakses metadata yang tidak ada.
+**Q2: Bagaimana cara menangani gambar tanpa data EXIF?**  
+Periksa untuk `null` pada `exif` objek untuk menghindari pengecualian saat mengakses metadata yang tidak ada.
 
-**Q3: Apakah ada batasan ukuran gambar yang dapat diproses Aspose.Imaging?**
-- Walaupun Aspose.Imaging menangani berkas besar secara efisien, pertimbangkan batas memori lingkungan Anda selama pemrosesan.
+**Q3: Apakah ada batasan ukuran gambar yang dapat diproses Aspose.Imaging?**  
+Walaupun Aspose.Imaging menangani berkas besar secara efisien, pertimbangkan batas memori lingkungan Anda selama pemrosesan.
 
-**Q4: Dapatkah saya mengubah data EXIF menggunakan Aspose.Imaging?**
-- Ya, Anda dapat membaca dan menulis data EXIF dengan Aspose.Imaging untuk .NET.
+**Q4: Dapatkah saya mengubah data EXIF menggunakan Aspose.Imaging?**  
+Ya, Anda dapat membaca dan menulis data EXIF dengan Aspose.Imaging untuk .NET.
 
-**Q5: Bagaimana cara memecahkan masalah instalasi?**
-- Pastikan Anda menggunakan versi Aspose.Imaging yang kompatibel dan lingkungan .NET Anda. Lihat dokumentasi resmi atau forum untuk pesan kesalahan tertentu.
+**Q5: Bagaimana cara memecahkan masalah instalasi?**  
+Pastikan Anda menggunakan versi Aspose.Imaging yang kompatibel dan lingkungan .NET Anda. Lihat dokumentasi resmi atau forum untuk pesan kesalahan tertentu.
 
 ## Sumber daya
 

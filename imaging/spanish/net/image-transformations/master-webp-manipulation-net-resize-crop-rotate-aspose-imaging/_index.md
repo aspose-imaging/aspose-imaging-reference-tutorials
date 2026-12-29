@@ -194,16 +194,20 @@ Ya dominas las técnicas esenciales para redimensionar, recortar y rotar imágen
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Imaging para .NET?**
-   - Utilice la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario del administrador de paquetes NuGet como se describe anteriormente.
-2. **¿Puedo cambiar el tamaño de las imágenes sin perder calidad?**
-   - Sí, el uso de métodos de remuestreo de alta calidad garantiza una pérdida mínima en la calidad de la imagen.
-3. **¿Qué formatos de archivos admite Aspose.Imaging?**
-   - Admite una amplia gama de formatos, incluidos WebP, JPEG, PNG y más.
-4. **¿Cómo puedo obtener una licencia de prueba gratuita para Aspose.Imaging?**
-   - Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal.
-5. **¿Es posible automatizar el procesamiento de imágenes en modo por lotes?**
-   - Sí, puedes procesar múltiples imágenes programáticamente iterando sobre los archivos y aplicando transformaciones.
+**¿Cómo instalo Aspose.Imaging para .NET?**  
+Utilice la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario del administrador de paquetes NuGet como se describe anteriormente.
+
+**¿Puedo cambiar el tamaño de las imágenes sin perder calidad?**  
+Sí, el uso de métodos de remuestreo de alta calidad garantiza una pérdida mínima en la calidad de la imagen.
+
+**¿Qué formatos de archivos admite Aspose.Imaging?**  
+Admite una amplia gama de formatos, incluidos WebP, JPEG, PNG y más.
+
+**¿Cómo puedo obtener una licencia de prueba gratuita para Aspose.Imaging?**  
+Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal.
+
+**¿Es posible automatizar el procesamiento de imágenes en modo por lotes?**  
+Sí, puedes procesar múltiples imágenes programáticamente iterando sobre los archivos y aplicando transformaciones.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/)

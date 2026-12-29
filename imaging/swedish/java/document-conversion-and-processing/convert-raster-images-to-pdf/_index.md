@@ -115,21 +115,19 @@ A4: Du kan anpassa PDF‑utdata genom att ställa in olika alternativ som bildkv
 ### Q5. Finns teknisk support tillgänglig för Aspose.Imaging för Java‑användare?
 A5: Ja, Aspose erbjuder teknisk support för sina produkter, inklusive Aspose.Imaging för Java. Du kan kontakta deras supportteam på deras [forum](https://forum.aspose.com/) för hjälp.
 
-## Vanliga frågor
-
-**Q: Hur konverterar jag en GIF till PDF utan att förlora animationen?**  
+### Hur konverterar jag en GIF till PDF utan att förlora animationen?
 A: Aspose.Imaging konverterar endast den första ramen av en animerad GIF. För att bevara varje ram, extrahera dem som separata bilder och kombinera sedan de resulterande PDF‑filerna.
 
-**Q: Kan jag ange en anpassad sidstorlek vid konvertering?**  
+### Kan jag ange en anpassad sidstorlek vid konvertering?
 A: Ja. Använd `PdfOptions.setPageSize()` för att specificera dimensioner såsom A4, Letter eller en egen storlek.
 
-**Q: Finns det ett sätt att batch‑processa en mapp med bilder?**  
+### Finns det ett sätt att batch‑processa en mapp med bilder?
 A: Absolut. Loopa igenom filerna i en katalog, tillämpa samma konverteringslogik och eventuellt slå ihop PDF‑filerna efteråt.
 
-**Q: Vad gör jag om jag behöver bädda in metadata i PDF‑filen?**  
+### Vad gör jag om jag behöver bädda in metadata i PDF‑filen?
 A: Efter sparande kan du använda Aspose.PDF för att öppna den genererade PDF‑filen och lägga till metadata såsom titel, författare och nyckelord.
 
-**Q: Stöder biblioteket högupplösta TIFF‑filer?**  
+### Stöder biblioteket högupplösta TIFF‑filer?
 A: Ja, Aspose.Imaging hanterar flersidiga TIFF‑filer och kan konvertera varje sida till en separat PDF‑sida.
 
 ---

@@ -126,17 +126,20 @@ Bạn đã học cách chuyển đổi tệp SVG sang định dạng SVGZ đư�
 
 ## Phần Câu hỏi thường gặp
 
-1. **SVGZ là gì?**
-   - SVGZ là phiên bản nén của tệp SVG, vẫn giữ nguyên chất lượng đồ họa vector trong khi giảm kích thước tệp.
-   
-2. **Tôi có thể sử dụng Aspose.Imaging miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để kiểm tra các tính năng cơ bản.
-3. **Tôi phải xử lý khối lượng hình ảnh lớn như thế nào?**
-   - Tối ưu hóa từng hình ảnh và đảm bảo áp dụng các biện pháp quản lý bộ nhớ hiệu quả.
-4. **SVGZ có được hỗ trợ rộng rãi trên nhiều trình duyệt không?**
-   - Hầu hết các trình duyệt hiện đại đều hỗ trợ SVGZ; tuy nhiên, hãy xác minh khả năng tương thích với thiết bị của đối tượng mục tiêu.
-5. **Tôi có thể nén các định dạng hình ảnh khác bằng Aspose.Imaging không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh khác nhau cho các tác vụ nén và chỉnh sửa.
+**SVGZ là gì?**  
+SVGZ là phiên bản nén của tệp SVG, vẫn giữ nguyên chất lượng đồ họa vector trong khi giảm kích thước tệp.
+
+**Tôi có thể sử dụng Aspose.Imaging miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để kiểm tra các tính năng cơ bản.
+
+**Tôi phải xử lý khối lượng hình ảnh lớn như thế nào?**  
+Tối ưu hóa từng hình ảnh và đảm bảo áp dụng các biện pháp quản lý bộ nhớ hiệu quả.
+
+**SVGZ có được hỗ trợ rộng rãi trên nhiều trình duyệt không?**  
+Hầu hết các trình duyệt hiện đại đều hỗ trợ SVGZ; tuy nhiên, hãy xác minh khả năng tương thích với thiết bị của đối tượng mục tiêu.
+
+**Tôi có thể nén các định dạng hình ảnh khác bằng Aspose.Imaging không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh khác nhau cho các tác vụ nén và chỉnh sửa.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)

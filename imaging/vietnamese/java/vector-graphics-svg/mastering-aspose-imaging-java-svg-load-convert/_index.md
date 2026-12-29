@@ -133,20 +133,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử áp dụng các giải pháp
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging cho Java là gì?**
-   - Aspose.Imaging for Java là một thư viện mạnh mẽ cung cấp khả năng xử lý hình ảnh toàn diện, bao gồm cả xử lý SVG.
+**Aspose.Imaging cho Java là gì?**  
+Aspose.Imaging for Java là một thư viện mạnh mẽ cung cấp khả năng xử lý hình ảnh toàn diện, bao gồm cả xử lý SVG.
 
-2. **Làm thế nào để bắt đầu sử dụng Aspose.Imaging?**
-   - Bắt đầu bằng cách thiết lập môi trường và thêm các phụ thuộc cần thiết thông qua Maven hoặc Gradle.
+**Làm thế nào để bắt đầu sử dụng Aspose.Imaging?**  
+Bắt đầu bằng cách thiết lập môi trường và thêm các phụ thuộc cần thiết thông qua Maven hoặc Gradle.
 
-3. **Tôi có thể chuyển đổi các định dạng hình ảnh khác bằng Aspose.Imaging không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng khác nhau ngoài SVG và PNG.
+**Tôi có thể chuyển đổi các định dạng hình ảnh khác bằng Aspose.Imaging không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng khác nhau ngoài SVG và PNG.
 
-4. **Một số vấn đề thường gặp khi tải hình ảnh là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng hoặc loại tệp không được hỗ trợ. Đảm bảo tệp của bạn nằm trong thư mục đã chỉ định.
+**Một số vấn đề thường gặp khi tải hình ảnh là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng hoặc loại tệp không được hỗ trợ. Đảm bảo tệp của bạn nằm trong thư mục đã chỉ định.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Imaging cho Java ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/imaging/java/) và khám phá các diễn đàn cộng đồng để được hỗ trợ.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Imaging cho Java ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/imaging/java/) và khám phá các diễn đàn cộng đồng để được hỗ trợ.
 
 ## Tài nguyên
 

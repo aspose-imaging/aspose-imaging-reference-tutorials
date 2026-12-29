@@ -165,23 +165,6 @@ Most már tudja, **hogyan használja az Aspose.Imaging for Java‑t** JPEG‑ek 
 
 Boldog kódolást!
 
-## GYIK szekció
-
-1. **Mi az ICC profil?**  
-   - Az ICC profil egy adatcsoport, amely egy színbemeneti vagy -kimeneti eszközt jellemez, biztosítva a színek konzisztens reprodukcióját különböző eszközökön.
-
-2. **Használhatom az Aspose.Imaging‑et kötegelt képfeldolgozáshoz?**  
-   - Igen, az Aspose.Imaging támogatja a kötegelt műveleteket, lehetővé téve több kép egyidejű feldolgozását.
-
-3. **Hogyan kezeljem a kivételeket képek betöltésekor?**  
-   - Használjon try‑catch blokkokat a specifikus kivételek, például a `FileNotFoundException` kezelésére, és biztosítsa, hogy a kód elegánsan hibázik.
-
-4. **Van-e teljesítménykülönbség az RGB és a CMYK profilok között?**  
-   - A különbség minimális; mindkettő a saját felhasználási esetére (megjelenítés vs. nyomtatás) van optimalizálva.
-
-5. **Egy képen több ICC profilt is kombinálhatok?**  
-   - Általában egy kép vagy RGB **vagy** CMYK profilt tartalmaz egyszerre, a színpontosság fenntartása érdekében.
-
 ## Gyakran Ismételt Kérdések
 
 **Q: Szükségem van fizetős licencre a termeléshez?**  
@@ -195,6 +178,21 @@ A: Használja az `ImageOptions`‑t csak a szükséges rétegek betöltéséhez,
 
 **Q: Beágyazhatok egy fájlba RGB és CMYK profilokat is?**  
 A: Nem – egy képnek egyetlen profilt kell tartalmaznia, amely megfelel a célkimenetnek.
+
+**Q: Mi az ICC profil?**  
+A: Az ICC profil egy adatcsoport, amely egy színbemeneti vagy -kimeneti eszközt jellemez, biztosítva a színek konzisztens reprodukcióját különböző eszközökön.
+
+**Q: Használhatom az Aspose.Imaging‑et kötegelt képfeldolgozáshoz?**  
+A: Igen, az Aspose.Imaging támogatja a kötegelt műveleteket, lehetővé téve több kép egyidejű feldolgozását.
+
+**Q: Hogyan kezeljem a kivételeket képek betöltésekor?**  
+A: Használjon try‑catch blokkokat a specifikus kivételek, például a `FileNotFoundException` kezelésére, és biztosítsa, hogy a kód elegánsan hibázik.
+
+**Q: Van-e teljesítménykülönbség az RGB és a CMYK profilok között?**  
+A: A különbség minimális; mindkettő a saját felhasználási esetére (megjelenítés vs. nyomtatás) van optimalizálva.
+
+**Q: Egy képen több ICC profilt is kombinálhatok?**  
+A: Általában egy kép vagy RGB **vagy** CMYK profilt tartalmaz egyszerre, a színpontosság fenntartása érdekében.
 
 ## Erőforrások
 

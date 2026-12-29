@@ -193,20 +193,20 @@ Dans ce tutoriel, nous avons découvert comment charger, recadrer et enregistrer
 
 ## Section FAQ
 
-1. **Quelle est l’utilisation principale des images DICOM en Java ?**
-   - Les images DICOM sont largement utilisées dans les applications d’imagerie médicale pour stocker et traiter les informations de diagnostic.
+**Quelle est l’utilisation principale des images DICOM en Java ?**  
+Les images DICOM sont largement utilisées dans les applications d’imagerie médicale pour stocker et traiter les informations de diagnostic.
 
-2. **Comment résoudre les erreurs lors du chargement de fichiers DICOM ?**
-   - Assurez-vous que le chemin de votre fichier est correct et vérifiez si le format de fichier est pris en charge par Aspose.Imaging.
+**Comment résoudre les erreurs lors du chargement de fichiers DICOM ?**  
+Assurez-vous que le chemin de votre fichier est correct et vérifiez si le format de fichier est pris en charge par Aspose.Imaging.
 
-3. **Puis-je utiliser Aspose.Imaging pour le traitement par lots d'images ?**
-   - Oui, vous pouvez traiter plusieurs images dans une boucle, en appliquant les mêmes opérations à chacune.
+**Puis-je utiliser Aspose.Imaging pour le traitement par lots d'images ?**  
+Oui, vous pouvez traiter plusieurs images dans une boucle, en appliquant les mêmes opérations à chacune.
 
-4. **Quelles sont les options de licence pour Aspose.Imaging ?**
-   - Vous pouvez commencer par un essai gratuit ou acheter une licence pour un accès complet aux fonctionnalités.
+**Quelles sont les options de licence pour Aspose.Imaging ?**  
+Vous pouvez commencer par un essai gratuit ou acheter une licence pour un accès complet aux fonctionnalités.
 
-5. **Où puis-je trouver plus de ressources sur Aspose.Imaging ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/imaging/java/) et leurs forums d'assistance pour des informations et une assistance supplémentaires.
+**Où puis-je trouver plus de ressources sur Aspose.Imaging ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/imaging/java/) et leurs forums d'assistance pour des informations et une assistance supplémentaires.
 
 ## Ressources
 

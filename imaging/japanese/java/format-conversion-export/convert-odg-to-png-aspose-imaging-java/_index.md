@@ -158,23 +158,6 @@ image.save(outFileName, new PngOptions() {
 | *License not applied* | ライセンスファイルのパスを確認し、画像処理呼び出しの前に `License` クラスが初期化されていることを確認してください。 |
 | *OutOfMemoryError* | ファイルを順次処理し、JVM ヒープサイズ（`-Xmx`）の増加を検討してください。 |
 
-## FAQ セクション
-
-1. **How do I obtain a temporary license for Aspose.Imaging?**  
-   - [temporary license page](https://purchase.aspose.com/temporary-license/) で申請してください。
-
-2. **Can I convert images in bulk using Aspose.Imaging?**  
-   - はい、ODG ファイルが格納されたディレクトリをループし、同じ変換ロジックを各ファイルに適用できます。
-
-3. **What if my PNG output quality isn't as expected?**  
-   - ラスター化設定（ページサイズ、DPI）を見直し、ソースの寸法と一致しているか確認してください。
-
-4. **Is Aspose.Imaging for Java free to use?**  
-   - トライアル版は利用可能ですが、フル機能と本番利用にはライセンスが必要です。
-
-5. **Where can I find more documentation on Aspose.Imaging?**  
-   - 詳細なガイドと API リファレンスは [Aspose Documentation](https://reference.aspose.com/imaging/java/) で入手できます。
-
 ## 追加のよくある質問
 
 **Q: Can I use this code in a Maven project without Gradle?**  
@@ -191,6 +174,21 @@ A: ディレクトリ内のファイルを反復処理するループで、読�
 
 **Q: What version was tested for this tutorial?**  
 A: 本チュートリアルは Aspose.Imaging for Java 25.5 でテストされています。
+
+**Q: How do I obtain a temporary license for Aspose.Imaging?**  
+A: [temporary license page](https://purchase.aspose.com/temporary-license/) で申請してください。
+
+**Q: Can I convert images in bulk using Aspose.Imaging?**  
+A: はい、ODG ファイルが格納されたディレクトリをループし、同じ変換ロジックを各ファイルに適用できます。
+
+**Q: What if my PNG output quality isn't as expected?**  
+A: ラスター化設定（ページサイズ、DPI）を見直し、ソースの寸法と一致しているか確認してください。
+
+**Q: Is Aspose.Imaging for Java free to use?**  
+A: トライアル版は利用可能ですが、フル機能と本番利用にはライセンスが必要です。
+
+**Q: Where can I find more documentation on Aspose.Imaging?**  
+A: 詳細なガイドと API リファレンスは [Aspose Documentation](https://reference.aspose.com/imaging/java/) で入手できます。
 
 ## リソース
 

@@ -177,20 +177,20 @@ Ebben az útmutatóban azt vizsgáltuk meg, hogyan lehet a DICOM képeket arány
 
 ## GYIK szekció
 
-1. **Mi a legjobb módja a kiváló minőségű képátméretezés biztosításának?**
-   - Használjon olyan módszereket, mint `AdaptiveResample` a jobb minőségmegőrzés érdekében.
-   
-2. **Hogyan kezelhetem hatékonyan a nagy DICOM fájlokat?**
-   - Gondosan kezelje a memóriát, használjon hatékony betöltési/mentési technikákat, és fontolja meg a kötegelt feldolgozást.
+**Mi a legjobb módja a kiváló minőségű képátméretezés biztosításának?**  
+Használjon olyan módszereket, mint `AdaptiveResample` a jobb minőségmegőrzés érdekében.
 
-3. **Az Aspose.Imaging átméretezheti a DICOM-tól eltérő képeket?**
-   - Igen, számos formátumot támogat, beleértve a JPEG, PNG, TIFF stb.
+**Hogyan kezelhetem hatékonyan a nagy DICOM fájlokat?**  
+Gondosan kezelje a memóriát, használjon hatékony betöltési/mentési technikákat, és fontolja meg a kötegelt feldolgozást.
 
-4. **Milyen licencelési lehetőségek vannak az Aspose.Imaginghez?**
-   - A lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licencek kiértékeléshez és a teljes vásárlási licencek.
+**Az Aspose.Imaging átméretezheti a DICOM-tól eltérő képeket?**  
+Igen, számos formátumot támogat, beleértve a JPEG, PNG, TIFF stb.
 
-5. **Hol találok részletes dokumentációt az Aspose.Imaging függvényekről?**
-   - Látogatás [Aspose.Imaging Java dokumentáció](https://reference.aspose.com/imaging/java/).
+**Milyen licencelési lehetőségek vannak az Aspose.Imaginghez?**  
+A lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licencek kiértékeléshez és a teljes vásárlási licencek.
+
+**Hol találok részletes dokumentációt az Aspose.Imaging függvényekről?**  
+Látogatás [Aspose.Imaging Java dokumentáció](https://reference.aspose.com/imaging/java/).
 
 ## Erőforrás
 

@@ -156,16 +156,20 @@ Sẵn sàng thử những kỹ thuật này chưa? Áp dụng chúng vào dự �
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging for .NET được sử dụng để làm gì?**
-   - Nó được sử dụng để tạo, chỉnh sửa và chuyển đổi hình ảnh theo chương trình trong các ứng dụng .NET.
-2. **Làm thế nào để cài đặt Aspose.Imaging vào dự án .NET của tôi?**
-   - Sử dụng .NET CLI hoặc Package Manager với `dotnet add package Aspose.Imaging` hoặc `Install-Package Aspose.Imaging`.
-3. **Tôi có thể tạo hình dạng tùy chỉnh trong hình ảnh bằng Aspose.Imaging không?**
-   - Có, bạn có thể vẽ nhiều hình dạng khác nhau như hình elip và hình đa giác bằng cách sử dụng đối tượng Đồ họa.
-4. **Lợi ích của việc sử dụng cọ gradient trong xử lý hình ảnh là gì?**
-   - Cọ chuyển màu tạo thêm chiều sâu và sự thú vị cho đồ họa bằng cách pha trộn màu sắc một cách mượt mà.
-5. **Tôi quản lý giấy phép cho Aspose.Imaging như thế nào?**
-   - Nhận bản dùng thử miễn phí, giấy phép tạm thời hoặc mua giấy phép đầy đủ tùy theo nhu cầu của bạn.
+**Aspose.Imaging for .NET được sử dụng để làm gì?**  
+Nó được sử dụng để tạo, chỉnh sửa và chuyển đổi hình ảnh theo chương trình trong các ứng dụng .NET.
+
+**Làm thế nào để cài đặt Aspose.Imaging vào dự án .NET của tôi?**  
+Sử dụng .NET CLI hoặc Package Manager với `dotnet add package Aspose.Imaging` hoặc `Install-Package Aspose.Imaging`.
+
+**Tôi có thể tạo hình dạng tùy chỉnh trong hình ảnh bằng Aspose.Imaging không?**  
+Có, bạn có thể vẽ nhiều hình dạng khác nhau như hình elip và hình đa giác bằng cách sử dụng đối tượng Đồ họa.
+
+**Lợi ích của việc sử dụng cọ gradient trong xử lý hình ảnh là gì?**  
+Cọ chuyển màu tạo thêm chiều sâu và sự thú vị cho đồ họa bằng cách pha trộn màu sắc một cách mượt mà.
+
+**Tôi quản lý giấy phép cho Aspose.Imaging như thế nào?**  
+Nhận bản dùng thử miễn phí, giấy phép tạm thời hoặc mua giấy phép đầy đủ tùy theo nhu cầu của bạn.
 
 ## Tài nguyên
 

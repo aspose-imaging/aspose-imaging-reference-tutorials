@@ -124,11 +124,21 @@ W tym samouczku nauczyłeś się, jak wyodrębniać obrazy rastrowe z plików SV
 Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoim kolejnym projekcie i zobacz, jak usprawnia ono Twój przepływ pracy!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Imaging dla .NET?** Jest to biblioteka zapewniająca zaawansowane możliwości przetwarzania obrazu, w tym pracę z plikami SVG.
-2. **Czy mogę używać Aspose.Imaging bez natychmiastowego zakupu licencji?** Tak, możesz zacząć od bezpłatnego okresu próbnego, aby ocenić jego funkcje.
-3. **Czy za pomocą tej metody można wyodrębnić obrazy nierastrowe z pliku SVG?** Ta konkretna implementacja skupia się na obrazach rastrowych; inne typy mogą wymagać innych podejść.
-4. **Jak wydajnie obsługiwać duże pliki SVG?** Przetwarzaj je partiami i upewnij się, że stosowane są praktyki efektywnego zarządzania pamięcią.
-5. **Czy Aspose.Imaging można bezproblemowo zintegrować z istniejącymi projektami .NET?** Tak, można go dodać za pomocą NuGet lub innych menedżerów pakietów i dobrze działa w ekosystemie .NET.
+
+**Czym jest Aspose.Imaging dla .NET?**  
+Jest to biblioteka zapewniająca zaawansowane możliwości przetwarzania obrazu, w tym pracę z plikami SVG.
+
+**Czy mogę używać Aspose.Imaging bez natychmiastowego zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby ocenić jego funkcje.
+
+**Czy za pomocą tej metody można wyodrębnić obrazy nierastrowe z pliku SVG?**  
+Ta konkretna implementacja skupia się na obrazach rastrowych; inne typy mogą wymagać innych podejść.
+
+**Jak wydajnie obsługiwać duże pliki SVG?**  
+Przetwarzaj je partiami i upewnij się, że stosowane są praktyki efektywnego zarządzania pamięcią.
+
+**Czy Aspose.Imaging można bezproblemowo zintegrować z istniejącymi projektami .NET?**  
+Tak, można go dodać za pomocą NuGet lub innych menedżerów pakietów i dobrze działa w ekosystemie .NET.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja obrazowania Aspose](https://reference.aspose.com/imaging/net/)

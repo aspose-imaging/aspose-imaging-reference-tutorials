@@ -144,16 +144,20 @@ To continue exploring, consider experimenting with other features provided by As
 
 ## FAQ Section
 
-1. **What file formats does Aspose.Imaging support?** 
-   It supports a wide range of image formats including TIFF, GIF, PNG, JPEG, BMP, etc.
-2. **How can I optimize performance with large images?**
-   Use efficient memory management practices and consider processing images in smaller sections if possible.
-3. **Is it possible to overlay text instead of an image?**
-   Yes, you can use the `Graphics.DrawString` method for adding text overlays.
-4. **Can Aspose.Imaging be used commercially?**
-   Absolutely! Obtain a commercial license from their website for long-term usage.
-5. **What should I do if my images fail to load?**
-   Verify file paths and ensure your application has permission to access those directories.
+**What file formats does Aspose.Imaging support?**  
+It supports a wide range of image formats including TIFF, GIF, PNG, JPEG, BMP, etc.
+
+**How can I optimize performance with large images?**  
+Use efficient memory management practices and consider processing images in smaller sections if possible.
+
+**Is it possible to overlay text instead of an image?**  
+Yes, you can use the `Graphics.DrawString` method for adding text overlays.
+
+**Can Aspose.Imaging be used commercially?**  
+Absolutely! Obtain a commercial license from their website for long-term usage.
+
+**What should I do if my images fail to load?**  
+Verify file paths and ensure your application has permission to access those directories.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/imaging/net/)

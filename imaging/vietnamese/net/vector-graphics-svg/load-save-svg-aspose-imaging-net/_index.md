@@ -163,20 +163,20 @@ Bạn đã sẵn sàng bắt đầu chưa? Hãy áp dụng những kỹ thuật 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Imaging cho các dự án thương mại không?**
-   Có, bạn có thể mua giấy phép để sử dụng cho mục đích thương mại.
+**Tôi có thể sử dụng Aspose.Imaging cho các dự án thương mại không?**  
+Có, bạn có thể mua giấy phép để sử dụng cho mục đích thương mại.
 
-2. **Có giới hạn kích thước hình ảnh với Aspose.Imaging không?**
-   Không có giới hạn cố hữu, nhưng hãy cân nhắc đến tác động về hiệu suất khi có các tệp rất lớn.
+**Có giới hạn kích thước hình ảnh với Aspose.Imaging không?**  
+Không có giới hạn cố hữu, nhưng hãy cân nhắc đến tác động về hiệu suất khi có các tệp rất lớn.
 
-3. **Làm thế nào để cập nhật lên phiên bản mới nhất của Aspose.Imaging?**
-   Sử dụng NuGet hoặc tải xuống thủ công từ trang web chính thức.
+**Làm thế nào để cập nhật lên phiên bản mới nhất của Aspose.Imaging?**  
+Sử dụng NuGet hoặc tải xuống thủ công từ trang web chính thức.
 
-4. **Tôi phải làm gì nếu SVG của tôi không tải đúng cách?**
-   Kiểm tra đường dẫn tệp và đảm bảo SVG của bạn hợp lệ.
+**Tôi phải làm gì nếu SVG của tôi không tải đúng cách?**  
+Kiểm tra đường dẫn tệp và đảm bảo SVG của bạn hợp lệ.
 
-5. **Tôi có thể thao tác hình ảnh trong bộ nhớ mà không cần lưu chúng không?**
-   Có, bạn có thể thực hiện nhiều thao tác khác nhau trực tiếp trên các đối tượng hình ảnh.
+**Tôi có thể thao tác hình ảnh trong bộ nhớ mà không cần lưu chúng không?**  
+Có, bạn có thể thực hiện nhiều thao tác khác nhau trực tiếp trên các đối tượng hình ảnh.
 
 ## Tài nguyên
 

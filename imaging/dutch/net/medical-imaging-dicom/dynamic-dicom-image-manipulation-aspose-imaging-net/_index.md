@@ -191,20 +191,20 @@ Klaar om je vaardigheden verder te ontwikkelen? Implementeer deze technieken in 
 
 ## FAQ-sectie
 
-1. **Hoe kan ik een gratis proeflicentie voor Aspose.Imaging verkrijgen?**
-   - Bezoek [Tijdelijke licentiepagina van Aspose](https://purchase.aspose.com/temporary-license/) om een gratis evaluatielicentie aan te vragen.
+**Hoe kan ik een gratis proeflicentie voor Aspose.Imaging verkrijgen?**  
+Bezoek [Tijdelijke licentiepagina van Aspose](https://purchase.aspose.com/temporary-license/) om een gratis evaluatielicentie aan te vragen.
 
-2. **Kan ik met Aspose.Imaging aangepaste vormen op DICOM-afbeeldingen tekenen?**
-   - Ja, u kunt aangepaste grafische objecten maken en uw eigen tekenlogica definiëren.
+**Kan ik met Aspose.Imaging aangepaste vormen op DICOM-afbeeldingen tekenen?**  
+Ja, u kunt aangepaste grafische objecten maken en uw eigen tekenlogica definiëren.
 
-3. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Imaging?**
-   - Voor effectief gebruik van Aspose.Imaging is een compatibele .NET-omgeving (versie 3.1 of hoger) nodig.
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Imaging?**  
+Voor effectief gebruik van Aspose.Imaging is een compatibele .NET-omgeving (versie 3.1 of hoger) nodig.
 
-4. **Hoe verwerk ik grote DICOM-bestanden efficiënt met Aspose.Imaging?**
-   - Gebruik streaming- en asynchrone verwerkingsmethoden om het geheugengebruik beter te beheren.
+**Hoe verwerk ik grote DICOM-bestanden efficiënt met Aspose.Imaging?**  
+Gebruik streaming- en asynchrone verwerkingsmethoden om het geheugengebruik beter te beheren.
 
-5. **Is het mogelijk om Aspose.Imaging te integreren met andere beeldbibliotheken?**
-   - Ja, Aspose.Imaging kan worden gecombineerd met andere .NET-compatibele imagingtools voor verbeterde functionaliteit.
+**Is het mogelijk om Aspose.Imaging te integreren met andere beeldbibliotheken?**  
+Ja, Aspose.Imaging kan worden gecombineerd met andere .NET-compatibele imagingtools voor verbeterde functionaliteit.
 
 ## Bronnen
 

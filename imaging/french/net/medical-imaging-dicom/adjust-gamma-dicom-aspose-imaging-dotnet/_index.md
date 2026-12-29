@@ -111,20 +111,20 @@ Pour approfondir vos connaissances, explorez d’autres fonctionnalités offerte
 
 ## Section FAQ
 
-1. **Qu'est-ce que la correction gamma ?**
-   - La correction gamma ajuste la luminosité et le contraste des images pour une meilleure clarté visuelle.
+**Qu'est-ce que la correction gamma ?**  
+La correction gamma ajuste la luminosité et le contraste des images pour une meilleure clarté visuelle.
 
-2. **Comment installer Aspose.Imaging ?**
-   - Utilisez .NET CLI, Package Manager ou NuGet UI comme décrit dans ce guide.
+**Comment installer Aspose.Imaging ?**  
+Utilisez .NET CLI, Package Manager ou NuGet UI comme décrit dans ce guide.
 
-3. **Puis-je ajuster d’autres propriétés de l’image en plus du gamma ?**
-   - Oui, Aspose.Imaging propose différentes méthodes pour manipuler les attributs de l'image.
+**Puis-je ajuster d’autres propriétés de l’image en plus du gamma ?**  
+Oui, Aspose.Imaging propose différentes méthodes pour manipuler les attributs de l'image.
 
-4. **Quelles sont les options de licence pour Aspose.Imaging ?**
-   - Les options incluent un essai gratuit, des licences temporaires et un achat complet.
+**Quelles sont les options de licence pour Aspose.Imaging ?**  
+Les options incluent un essai gratuit, des licences temporaires et un achat complet.
 
-5. **Comment puis-je optimiser les performances lors du traitement de plusieurs images ?**
-   - Envisagez d’utiliser des tâches parallèles et des pratiques efficaces de gestion des fichiers.
+**Comment puis-je optimiser les performances lors du traitement de plusieurs images ?**  
+Envisagez d’utiliser des tâches parallèles et des pratiques efficaces de gestion des fichiers.
 
 ## Ressources
 

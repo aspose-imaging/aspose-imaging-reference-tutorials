@@ -156,20 +156,20 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie używać Aspose.Imag
 
 ## Sekcja FAQ
 
-1. **Jak efektywnie obsługiwać duże obrazy?**
-   - Używaj buforowanych strumieni i ostrożnie zarządzaj pamięcią, aby uniknąć wąskich gardeł wydajnościowych.
+**Jak efektywnie obsługiwać duże obrazy?**  
+Używaj buforowanych strumieni i ostrożnie zarządzaj pamięcią, aby uniknąć wąskich gardeł wydajnościowych.
 
-2. **Czy mogę rysować inne kształty oprócz prostokątów?**
-   - Tak, zbadaj takie metody jak `drawEllipse()` Lub `drawLine()` aby uzyskać dodatkowe funkcjonalności.
+**Czy mogę rysować inne kształty oprócz prostokątów?**  
+Tak, zbadaj takie metody jak `drawEllipse()` Lub `drawLine()` aby uzyskać dodatkowe funkcjonalności.
 
-3. **Co się stanie, jeśli obraz nie zostanie zapisany prawidłowo?**
-   - Upewnij się, że katalog wyjściowy jest prawidłowy i dostępny, i sprawdź uprawnienia do pliku.
+**Co się stanie, jeśli obraz nie zostanie zapisany prawidłowo?**  
+Upewnij się, że katalog wyjściowy jest prawidłowy i dostępny, i sprawdź uprawnienia do pliku.
 
-4. **Jak dynamicznie zmieniać kolory prostokątów?**
-   - Przed rysowaniem należy zmodyfikować obiekty pióra lub pędzla, używając innych wartości kolorów.
+**Jak dynamicznie zmieniać kolory prostokątów?**  
+Przed rysowaniem należy zmodyfikować obiekty pióra lub pędzla, używając innych wartości kolorów.
 
-5. **Czy Aspose.Imaging można używać w aplikacjach internetowych?**
-   - Tak, można go zintegrować z usługami sieciowymi opartymi na Javie w celu realizacji zadań przetwarzania obrazu po stronie serwera.
+**Czy Aspose.Imaging można używać w aplikacjach internetowych?**  
+Tak, można go zintegrować z usługami sieciowymi opartymi na Javie w celu realizacji zadań przetwarzania obrazu po stronie serwera.
 
 ## Zasoby
 

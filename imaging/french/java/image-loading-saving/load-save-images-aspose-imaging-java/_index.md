@@ -168,20 +168,20 @@ Les prochaines étapes pourraient inclure l’exploration de fonctionnalités pl
 
 ## Section FAQ
 
-1. **Comment gérer différents formats d'image avec Aspose.Imaging ?**
-   - Aspose.Imaging prend en charge une large gamme de formats, vous permettant de charger et d'enregistrer des images dans des formats tels que JPEG, PNG, BMP, etc.
+**Comment gérer différents formats d'image avec Aspose.Imaging ?**  
+Aspose.Imaging prend en charge une large gamme de formats, vous permettant de charger et d'enregistrer des images dans des formats tels que JPEG, PNG, BMP, etc.
 
-2. **Puis-je utiliser Aspose.Imaging pour Java dans une application Web ?**
-   - Absolument ! Il s'intègre parfaitement aux applications Java côté serveur.
+**Puis-je utiliser Aspose.Imaging pour Java dans une application Web ?**  
+Absolument ! Il s'intègre parfaitement aux applications Java côté serveur.
 
-3. **Que dois-je faire si le chargement de mon image échoue ?**
-   - Vérifiez le chemin du fichier et assurez-vous que votre application dispose des autorisations nécessaires pour y accéder.
+**Que dois-je faire si le chargement de mon image échoue ?**  
+Vérifiez le chemin du fichier et assurez-vous que votre application dispose des autorisations nécessaires pour y accéder.
 
-4. **Existe-t-il un support pour le traitement par lots des images ?**
-   - Oui, vous pouvez parcourir plusieurs fichiers et appliquer des opérations en masse.
+**Existe-t-il un support pour le traitement par lots des images ?**  
+Oui, vous pouvez parcourir plusieurs fichiers et appliquer des opérations en masse.
 
-5. **Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Imaging ?**
-   - Visitez le [Dépôt GitHub Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) pour des exemples de code et des tutoriels.
+**Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Imaging ?**  
+Visitez le [Dépôt GitHub Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) pour des exemples de code et des tutoriels.
 
 ## Ressources
 

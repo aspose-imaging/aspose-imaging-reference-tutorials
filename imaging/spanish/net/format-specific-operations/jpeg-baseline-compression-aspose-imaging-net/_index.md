@@ -125,16 +125,20 @@ Ya aprendió a implementar la compresión de línea base JPEG con Aspose.Imaging
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Imaging para .NET?**
-   - Utilice NuGet o la CLI como se mostró anteriormente.
-2. **¿Se puede utilizar la compresión de línea base para todas las imágenes JPEG?**
-   - Sí, pero siempre haga pruebas para garantizar que la calidad cumpla con sus estándares.
-3. **¿Cuáles son los beneficios de utilizar sugerencias sobre el tamaño del búfer?**
-   - Ayudan a optimizar el uso de la memoria durante el procesamiento de imágenes.
-4. **¿Cómo puedo manejar grandes lotes de imágenes de manera eficiente?**
-   - Considere técnicas de procesamiento asincrónico y gestión de lotes.
-5. **¿Es posible automatizar la compresión JPEG en una canalización CI/CD?**
-   - Sí, integre Aspose.Imaging en sus scripts de compilación para tareas automatizadas.
+**¿Cómo instalo Aspose.Imaging para .NET?**  
+Utilice NuGet o la CLI como se mostró anteriormente.
+
+**¿Se puede utilizar la compresión de línea base para todas las imágenes JPEG?**  
+Sí, pero siempre haga pruebas para garantizar que la calidad cumpla con sus estándares.
+
+**¿Cuáles son los beneficios de utilizar sugerencias sobre el tamaño del búfer?**  
+Ayudan a optimizar el uso de la memoria durante el procesamiento de imágenes.
+
+**¿Cómo puedo manejar grandes lotes de imágenes de manera eficiente?**  
+Considere técnicas de procesamiento asincrónico y gestión de lotes.
+
+**¿Es posible automatizar la compresión JPEG en una canalización CI/CD?**  
+Sí, integre Aspose.Imaging en sus scripts de compilación para tareas automatizadas.
 
 ## Recursos
 - [Documentación de Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

@@ -143,16 +143,21 @@ Aspose.Imaging for .NET 功能多样，可应用于多种实际场景：
 尝试在您的下一个项目中实现这些功能，了解 Aspose.Imaging for .NET 如何简化图像处理任务。分享您的经验或提出问题 [Aspose 论坛](https://forum.aspose.com/c/imaging/14) 如果您遇到任何挑战。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Imaging for .NET？**
-   - 一个综合性的库，旨在处理各种图像处理任务，支持多种格式，包括具有透明度的 PNG。
-2. **我可以在商业项目中使用 Aspose.Imaging 吗？**
-   - 是的，但请确保您拥有适合生产使用的许可证。
-3. **如何通过 NuGet 包管理器 UI 安装 Aspose.Imaging？**
-   - 搜索“Aspose.Imaging”并单击“安装”按钮将其添加到您的项目中。
-4. **使用 Aspose.Imaging 的系统要求是什么？**
-   - 需要 .NET Framework 或 Core 版本 3.0+，具体取决于 Aspose 文档中的兼容性说明。
-5. **如何在 PNG 图像中应用透明度设置？**
-   - 使用 `PngImage` 设置透明颜色并根据调整后的设置进行保存。
+
+**什么是 Aspose.Imaging for .NET？**  
+一个综合性的库，旨在处理各种图像处理任务，支持多种格式，包括具有透明度的 PNG。
+
+**我可以在商业项目中使用 Aspose.Imaging 吗？**  
+是的，但请确保您拥有适合生产使用的许可证。
+
+**如何通过 NuGet 包管理器 UI 安装 Aspose.Imaging？**  
+搜索“Aspose.Imaging”并单击“安装”按钮将其添加到您的项目中。
+
+**使用 Aspose.Imaging 的系统要求是什么？**  
+需要 .NET Framework 或 Core 版本 3.0+，具体取决于 Aspose 文档中的兼容性说明。
+
+**如何在 PNG 图像中应用透明度设置？**  
+使用 `PngImage` 设置透明颜色并根据调整后的设置进行保存。
 
 ## 资源
 - [文档](https://reference.aspose.com/imaging/net/)

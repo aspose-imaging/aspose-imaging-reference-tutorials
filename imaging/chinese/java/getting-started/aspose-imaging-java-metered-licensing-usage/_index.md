@@ -182,20 +182,20 @@ Aspose.Imaging 的计量许可功能非常灵活。以下是一些实际应用�
 
 ## 常见问题解答部分
 
-1. **如何获得临时执照？**
-   - 访问 [临时执照](https://purchase.aspose.com/temporary-license/) 请求一个。
-   
-2. **计量许可有助于管理什么？**
-   - 它有助于跟踪和控制 API 的使用情况，确保具有成本效益的运营。
+**如何获得临时执照？**  
+访问 [临时执照](https://purchase.aspose.com/temporary-license/) 请求一个。
 
-3. **我可以将 Aspose.Imaging 与其他 Java 框架集成吗？**
-   - 是的，它与 Spring Boot 或 Jakarta EE 等流行框架无缝集成。
+**计量许可有助于管理什么？**  
+它有助于跟踪和控制 API 的使用情况，确保具有成本效益的运营。
 
-4. **如何有效监控 API 消耗？**
-   - 使用 `Metered.getConsumptionQuantity()` 处理图像之前和之后的方法来跟踪使用情况。
+**我可以将 Aspose.Imaging 与其他 Java 框架集成吗？**  
+是的，它与 Spring Boot 或 Jakarta EE 等流行框架无缝集成。
 
-5. **如果我遇到问题，可以获得支持吗？**
-   - 访问 [Aspose 论坛](https://forum.aspose.com/c/imaging/14) 寻求社区专家的帮助。
+**如何有效监控 API 消耗？**  
+使用 `Metered.getConsumptionQuantity()` 处理图像之前和之后的方法来跟踪使用情况。
+
+**如果我遇到问题，可以获得支持吗？**  
+访问 [Aspose 论坛](https://forum.aspose.com/c/imaging/14) 寻求社区专家的帮助。
 
 ## 资源
 

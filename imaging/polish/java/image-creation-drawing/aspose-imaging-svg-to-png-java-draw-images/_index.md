@@ -209,20 +209,20 @@ Rozważ eksplorację dalszych funkcji Aspose.Imaging, aby odblokować jeszcze wi
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Imaging dla Java?**
-   - Potężna biblioteka obrazów zapewniająca zaawansowane możliwości obróbki obrazów, w tym obsługę szerokiej gamy formatów.
+**Czym jest Aspose.Imaging dla Java?**  
+Potężna biblioteka obrazów zapewniająca zaawansowane możliwości obróbki obrazów, w tym obsługę szerokiej gamy formatów.
 
-2. **Czy za pomocą Aspose.Imaging mogę konwertować inne formaty wektorowe oprócz SVG?**
-   - Tak, obsługuje różne formaty obrazów wektorowych i rastrowych, takie jak EPS, EMF, BMP, TIFF i inne.
+**Czy za pomocą Aspose.Imaging mogę konwertować inne formaty wektorowe oprócz SVG?**  
+Tak, obsługuje różne formaty obrazów wektorowych i rastrowych, takie jak EPS, EMF, BMP, TIFF i inne.
 
-3. **Jak rozwiązać problemy z licencją Aspose.Imaging?**
-   - Możesz uzyskać tymczasową licencję na potrzeby ewaluacji lub zakupić subskrypcję bezpośrednio na stronie internetowej.
+**Jak rozwiązać problemy z licencją Aspose.Imaging?**  
+Możesz uzyskać tymczasową licencję na potrzeby ewaluacji lub zakupić subskrypcję bezpośrednio na stronie internetowej.
 
-4. **Jakie są najczęstsze pułapki przy konwersji obrazów?**
-   - Upewnij się, że ścieżki plików wejściowych są poprawne i efektywnie zarządzaj zasobami pamięci, aby zapobiec wyciekom.
+**Jakie są najczęstsze pułapki przy konwersji obrazów?**  
+Upewnij się, że ścieżki plików wejściowych są poprawne i efektywnie zarządzaj zasobami pamięci, aby zapobiec wyciekom.
 
-5. **Czy można dostosować jakość obrazu podczas konwersji?**
-   - Tak, poprzez dostosowanie opcji rasteryzacji, takich jak rozdzielczość i głębia kolorów, w celu uzyskania optymalnych rezultatów.
+**Czy można dostosować jakość obrazu podczas konwersji?**  
+Tak, poprzez dostosowanie opcji rasteryzacji, takich jak rozdzielczość i głębia kolorów, w celu uzyskania optymalnych rezultatów.
 
 ## Zasoby
 

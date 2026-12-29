@@ -143,16 +143,21 @@ In deze tutorial heb je geleerd hoe je een PNG-afbeelding laadt, de pixels extra
 Probeer deze functies in uw volgende project te implementeren om te zien hoe Aspose.Imaging voor .NET beeldverwerkingstaken kan stroomlijnen. Deel uw ervaringen of stel vragen in de [Aspose-forum](https://forum.aspose.com/c/imaging/14) als u uitdagingen tegenkomt.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Imaging voor .NET?**
-   - Een uitgebreide bibliotheek die is ontworpen om diverse beeldverwerkingstaken uit te voeren en die talloze formaten ondersteunt, waaronder PNG met transparantie.
-2. **Kan ik Aspose.Imaging gebruiken in commerciële projecten?**
-   - Ja, maar zorg ervoor dat u over de juiste licentie voor productiegebruik beschikt.
-3. **Hoe installeer ik Aspose.Imaging via de NuGet Package Manager-gebruikersinterface?**
-   - Zoek naar "Aspose.Imaging" en klik op de knop Installeren om het aan uw project toe te voegen.
-4. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Imaging?**
-   - .NET Framework of Core versie 3.0+ is vereist, afhankelijk van de compatibiliteitsopmerkingen in de documentatie van Aspose.
-5. **Hoe pas ik transparantie-instellingen toe op een PNG-afbeelding?**
-   - Gebruik `PngImage` om transparante kleuren in te stellen en deze met aangepaste instellingen op te slaan.
+
+**Wat is Aspose.Imaging voor .NET?**  
+Een uitgebreide bibliotheek die is ontworpen om diverse beeldverwerkingstaken uit te voeren en die talloze formaten ondersteunt, waaronder PNG met transparantie.
+
+**Kan ik Aspose.Imaging gebruiken in commerciële projecten?**  
+Ja, maar zorg ervoor dat u over de juiste licentie voor productiegebruik beschikt.
+
+**Hoe installeer ik Aspose.Imaging via de NuGet Package Manager-gebruikersinterface?**  
+Zoek naar "Aspose.Imaging" en klik op de knop Installeren om het aan uw project toe te voegen.
+
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Imaging?**  
+.NET Framework of Core versie 3.0+ is vereist, afhankelijk van de compatibiliteitsopmerkingen in de documentatie van Aspose.
+
+**Hoe pas ik transparantie-instellingen toe op een PNG-afbeelding?**  
+Gebruik `PngImage` om transparante kleuren in te stellen en deze met aangepaste instellingen op te slaan.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/imaging/net/)

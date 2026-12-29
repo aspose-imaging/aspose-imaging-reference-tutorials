@@ -153,20 +153,21 @@ Bu kılavuz, Aspose.Imaging for .NET ile Bezier eğrilerinin nasıl çizileceği
 Bu becerileri uygulamaya hazır mısınız? Bugün özel grafik öğeleri oluşturmaya başlayın!
 
 ## SSS Bölümü
-**S1: Aspose.Imaging for .NET'i nasıl yüklerim?**
-- NuGet Paket Yöneticisi veya CLI kullanarak yükleyin `dotnet add package Aspose.Imaging`.
 
-**S2: Bezier eğrisi nedir ve neden kullanılır?**
-- Bezier eğrisi noktalar arasında yumuşak geçişlere izin verir. Grafik tasarımda hassasiyet için yaygın olarak kullanılır.
+**S1: Aspose.Imaging for .NET'i nasıl yüklerim?**  
+NuGet Paket Yöneticisi veya CLI kullanarak yükleyin `dotnet add package Aspose.Imaging`.
 
-**S3: Bezier eğrisinin rengini değiştirebilir miyim?**
-- Evet, değiştirerek `Pen` farklı renklerde nesne.
+**S2: Bezier eğrisi nedir ve neden kullanılır?**  
+Bezier eğrisi noktalar arasında yumuşak geçişlere izin verir. Grafik tasarımda hassasiyet için yaygın olarak kullanılır.
 
-**S4: Eğri çizerken en sık yapılan hatalar nelerdir?**
-- Yaygın sorunlar arasında yanlış dosya yolları ve yanlış yapılandırılmış görüntü seçenekleri yer alır.
+**S3: Bezier eğrisinin rengini değiştirebilir miyim?**  
+Evet, değiştirerek `Pen` farklı renklerde nesne.
 
-**S5: Aspose.Imaging özellikleri hakkında daha fazla bilgi nasıl edinebilirim?**
-- Keşfedin [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/) Detaylı bilgi için.
+**S4: Eğri çizerken en sık yapılan hatalar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları ve yanlış yapılandırılmış görüntü seçenekleri yer alır.
+
+**S5: Aspose.Imaging özellikleri hakkında daha fazla bilgi nasıl edinebilirim?**  
+Keşfedin [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/) Detaylı bilgi için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Imaging .NET Referansı](https://reference.aspose.com/imaging/net/)

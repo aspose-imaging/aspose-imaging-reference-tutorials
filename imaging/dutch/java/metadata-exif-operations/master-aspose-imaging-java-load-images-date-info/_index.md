@@ -147,20 +147,20 @@ Je hebt nu geleerd hoe je afbeeldingen laadt en de datum van de laatste wijzigin
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Imaging voor Java?**
-   - Het is een krachtige bibliotheek voor het verwerken van afbeeldingen in Java-toepassingen, die verschillende afbeeldingsindelingen en -bewerkingen ondersteunt.
+**Wat is Aspose.Imaging voor Java?**  
+Het is een krachtige bibliotheek voor het verwerken van afbeeldingen in Java-toepassingen, die verschillende afbeeldingsindelingen en -bewerkingen ondersteunt.
 
-2. **Hoe begin ik met Aspose.Imaging?**
-   - Download het via Maven of Gradle, stel uw omgeving in en gebruik de meegeleverde voorbeelden om te beginnen met coderen.
+**Hoe begin ik met Aspose.Imaging?**  
+Download het via Maven of Gradle, stel uw omgeving in en gebruik de meegeleverde voorbeelden om te beginnen met coderen.
 
-3. **Kan ik meerdere afbeeldingsformaten verwerken met Aspose.Imaging?**
-   - Ja, Aspose.Imaging ondersteunt een breed scala aan afbeeldingsformaten, waaronder JPEG, PNG, GIF, BMP en meer.
+**Kan ik meerdere afbeeldingsformaten verwerken met Aspose.Imaging?**  
+Ja, Aspose.Imaging ondersteunt een breed scala aan afbeeldingsformaten, waaronder JPEG, PNG, GIF, BMP en meer.
 
-4. **Is het mogelijk om naast wijzigingsdata ook andere metadata op te halen?**
-   - Absoluut! Je hebt toegang tot verschillende soorten metadata, zoals EXIF-, IPTC- en XMP-gegevens.
+**Is het mogelijk om naast wijzigingsdata ook andere metadata op te halen?**  
+Absoluut! Je hebt toegang tot verschillende soorten metadata, zoals EXIF-, IPTC- en XMP-gegevens.
 
-5. **Wat moet ik doen als mijn toepassing geen geheugen meer heeft tijdens het verwerken van afbeeldingen?**
-   - Zorg ervoor dat u afbeeldingsobjecten op de juiste manier verwijdert, overweeg om afbeeldingen in kleinere batches te verwerken of vergroot de heapgrootte van uw JVM.
+**Wat moet ik doen als mijn toepassing geen geheugen meer heeft tijdens het verwerken van afbeeldingen?**  
+Zorg ervoor dat u afbeeldingsobjecten op de juiste manier verwijdert, overweeg om afbeeldingen in kleinere batches te verwerken of vergroot de heapgrootte van uw JVM.
 
 ## Bronnen
 

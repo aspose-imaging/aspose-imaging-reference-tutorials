@@ -207,20 +207,20 @@ I den här handledningen utforskade vi hur man konfigurerar bitmappsalternativ o
 
 ## FAQ-sektion
 
-1. **Vad är syftet med att ställa in bitar per pixel i bitmappsalternativ?**
-   - Den definierar färgdjup och kvalitet, vilket möjliggör rikare bilder med alfatransparens när den är inställd på 32.
+**Vad är syftet med att ställa in bitar per pixel i bitmappsalternativ?**  
+Den definierar färgdjup och kvalitet, vilket möjliggör rikare bilder med alfatransparens när den är inställd på 32.
 
-2. **Hur kan jag optimera prestandan när jag ritar flera linjer?**
-   - Använda `beginUpdate()` innan start och `endUpdate()` efter att du har slutfört dina ritningsoperationer.
+**Hur kan jag optimera prestandan när jag ritar flera linjer?**  
+Använda `beginUpdate()` innan start och `endUpdate()` efter att du har slutfört dina ritningsoperationer.
 
-3. **Vilken betydelse har det av att använda olika penslar i linjeteckningar?**
-   - Med penslar kan du anpassa stilen, till exempel med heltäckande eller mönstrade fyllningar för linjer.
+**Vilken betydelse har det av att använda olika penslar i linjeteckningar?**  
+Med penslar kan du anpassa stilen, till exempel med heltäckande eller mönstrade fyllningar för linjer.
 
-4. **Kan jag integrera Aspose.Imaging med andra Java-bibliotek?**
-   - Ja, det kan integreras sömlöst i projekt som använder populära Java-ramverk och bibliotek.
+**Kan jag integrera Aspose.Imaging med andra Java-bibliotek?**  
+Ja, det kan integreras sömlöst i projekt som använder populära Java-ramverk och bibliotek.
 
-5. **Hur felsöker jag fel när jag sparar en bild?**
-   - Se till att utdatakatalogen är korrekt angiven och skrivbar. Kontrollera om det finns några undantag under sparningen.
+**Hur felsöker jag fel när jag sparar en bild?**  
+Se till att utdatakatalogen är korrekt angiven och skrivbar. Kontrollera om det finns några undantag under sparningen.
 
 ## Resurser
 

@@ -167,20 +167,20 @@ Fedezze fel az Aspose.Imaging által kínált további funkciókat a ... oldalon
 
 ## GYIK szekció
 
-1. **Mi az előnye a gyorsítótár-optimalizálás használatának?**
-   - A gyorsítótár-optimalizálás csökkenti a lemez- és memóriahasználatot, javítva a teljesítményt a képfeldolgozási feladatok során.
-   
-2. **Létrehozhatok GIF-eket 256-nál több színnel?**
-   - Bár az Aspose.Imaging for .NET-ben akár 256 színű egyéni palettát is definiálhatsz, kulcsfontosságú a minőség és a fájlméret egyensúlyban tartása.
+**Mi az előnye a gyorsítótár-optimalizálás használatának?**  
+A gyorsítótár-optimalizálás csökkenti a lemez- és memóriahasználatot, javítva a teljesítményt a képfeldolgozási feladatok során.
 
-3. **Hogyan kezelhetem hatékonyan a nagyméretű képfeldolgozást?**
-   - Használja a gyorsítótár-beállításokat az erőforrás-elosztás hatékony kezeléséhez, és vegye figyelembe a kötegelt feldolgozási technikákat.
+**Létrehozhatok GIF-eket 256-nál több színnel?**  
+Bár az Aspose.Imaging for .NET-ben akár 256 színű egyéni palettát is definiálhatsz, kulcsfontosságú a minőség és a fájlméret egyensúlyban tartása.
 
-4. **Van-e elérhető támogatás, ha problémákba ütközöm az Aspose.Imaging használatával?**
-   - Igen, segítséget találhatsz a [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14).
+**Hogyan kezelhetem hatékonyan a nagyméretű képfeldolgozást?**  
+Használja a gyorsítótár-beállításokat az erőforrás-elosztás hatékony kezeléséhez, és vegye figyelembe a kötegelt feldolgozási technikákat.
 
-5. **Milyen bevált gyakorlatok vannak az egyéni paletták GIF-ekben való használatára?**
-   - Válasszon olyan színeket, amelyek szorosan illeszkednek a tervezési céljaihoz, és teszteljen különböző kombinációkat az optimális eredmény elérése érdekében.
+**Van-e elérhető támogatás, ha problémákba ütközöm az Aspose.Imaging használatával?**  
+Igen, segítséget találhatsz a [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14).
+
+**Milyen bevált gyakorlatok vannak az egyéni paletták GIF-ekben való használatára?**  
+Válasszon olyan színeket, amelyek szorosan illeszkednek a tervezési céljaihoz, és teszteljen különböző kombinációkat az optimális eredmény elérése érdekében.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Imaging .NET dokumentáció](https://reference.aspose.com/imaging/net/)

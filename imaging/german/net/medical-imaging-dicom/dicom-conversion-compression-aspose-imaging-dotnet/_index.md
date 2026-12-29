@@ -201,5 +201,6 @@ Sie haben nun gelernt, wie Sie Bilder mit Aspose.Imaging .NET und verschiedenen 
 Die nächsten Schritte könnten die Erkundung erweiterter Funktionen von Aspose.Imaging oder die Integration dieser Konvertierungen in größere Gesundheitslösungen umfassen.
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.Imaging kostenlos nutzen?**
-   - Ja, Sie können mit einem [kostenlose Testversion](https://purchase.aspose.com/temporary-license/), sodass Sie die Funktionen vor dem Kauf testen können.
+
+**Kann ich Aspose.Imaging kostenlos nutzen?**  
+Ja, Sie können mit einem [kostenlose Testversion](https://purchase.aspose.com/temporary-license/), sodass Sie die Funktionen vor dem Kauf testen können.

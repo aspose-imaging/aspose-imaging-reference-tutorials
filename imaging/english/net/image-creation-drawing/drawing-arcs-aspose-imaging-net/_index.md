@@ -159,20 +159,20 @@ As you grow more comfortable with Aspose.Imaging, consider exploring other funct
 
 ## FAQ Section
 
-1. **What is Aspose.Imaging for .NET?**
-   - It’s a comprehensive image processing library supporting various operations, including drawing arcs.
+**What is Aspose.Imaging for .NET?**  
+It’s a comprehensive image processing library supporting various operations, including drawing arcs.
 
-2. **Can I use Aspose.Imaging on Linux or macOS?**
-   - Yes, it's cross-platform and can be used with any environment supporting .NET Core.
+**Can I use Aspose.Imaging on Linux or macOS?**  
+Yes, it's cross-platform and can be used with any environment supporting .NET Core.
 
-3. **How do I manage licensing for Aspose.Imaging?**
-   - Start with a free trial and apply for a temporary license if needed. For commercial projects, purchase a license.
+**How do I manage licensing for Aspose.Imaging?**  
+Start with a free trial and apply for a temporary license if needed. For commercial projects, purchase a license.
 
-4. **What image formats are supported by Aspose.Imaging?**
-   - It supports BMP, PNG, JPEG, GIF, TIFF, and more.
+**What image formats are supported by Aspose.Imaging?**  
+It supports BMP, PNG, JPEG, GIF, TIFF, and more.
 
-5. **How can I optimize performance when using Aspose.Imaging?**
-   - Dispose of objects promptly and follow .NET memory management best practices.
+**How can I optimize performance when using Aspose.Imaging?**  
+Dispose of objects promptly and follow .NET memory management best practices.
 
 ## Resources
 

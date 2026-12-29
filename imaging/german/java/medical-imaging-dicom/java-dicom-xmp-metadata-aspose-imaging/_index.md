@@ -201,20 +201,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie DICOM-Bilder mit Aspose.Imaging f�
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Imaging für Java?**
-   - Eine leistungsstarke Bibliothek, die die Bearbeitung verschiedener Bildformate, einschließlich DICOM, in Java-Anwendungen ermöglicht.
+**Was ist Aspose.Imaging für Java?**  
+Eine leistungsstarke Bibliothek, die die Bearbeitung verschiedener Bildformate, einschließlich DICOM, in Java-Anwendungen ermöglicht.
 
-2. **Wie beginne ich mit Aspose.Imaging für Java?**
-   - Integrieren Sie es als Abhängigkeit über Maven oder Gradle, laden Sie das JAR von deren [Veröffentlichungsseite](https://releases.aspose.com/imaging/java/), und richten Sie Ihre Entwicklungsumgebung entsprechend ein.
+**Wie beginne ich mit Aspose.Imaging für Java?**  
+Integrieren Sie es als Abhängigkeit über Maven oder Gradle, laden Sie das JAR von deren [Veröffentlichungsseite](https://releases.aspose.com/imaging/java/), und richten Sie Ihre Entwicklungsumgebung entsprechend ein.
 
-3. **Kann ich DICOM-Bildern beliebige Metadaten hinzufügen?**
-   - Ja, Sie können mithilfe der DicomPackage-Klasse verschiedene Arten von XMP-Metadaten anpassen und hinzufügen.
+**Kann ich DICOM-Bildern beliebige Metadaten hinzufügen?**  
+Ja, Sie können mithilfe der DicomPackage-Klasse verschiedene Arten von XMP-Metadaten anpassen und hinzufügen.
 
-4. **Welche Probleme treten häufig bei der Arbeit mit DICOM-Dateien in Java auf?**
-   - Dateiformatkompatibilität und Sicherstellung der korrekten Entsorgung von Bildobjekten, um Speicherlecks zu vermeiden.
+**Welche Probleme treten häufig bei der Arbeit mit DICOM-Dateien in Java auf?**  
+Dateiformatkompatibilität und Sicherstellung der korrekten Entsorgung von Bildobjekten, um Speicherlecks zu vermeiden.
 
-5. **Ist die Nutzung von Aspose.Imaging für Java kostenlos?**
-   - Es ist eine Testversion verfügbar, für den produktiven Einsatz müssen Sie jedoch eine Lizenz erwerben. 
+**Ist die Nutzung von Aspose.Imaging für Java kostenlos?**  
+Es ist eine Testversion verfügbar, für den produktiven Einsatz müssen Sie jedoch eine Lizenz erwerben. 
 
 ## Ressourcen
 

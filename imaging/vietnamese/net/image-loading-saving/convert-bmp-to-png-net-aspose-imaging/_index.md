@@ -131,20 +131,20 @@ Sẵn sàng bắt đầu chuyển đổi hình ảnh trong ứng dụng .NET c�
 
 ## Phần Câu hỏi thường gặp
 
-**1. Aspose.Imaging dành cho .NET là gì?**
-- Một thư viện cho phép các nhà phát triển xử lý các tác vụ xử lý hình ảnh, bao gồm chuyển đổi định dạng, trong các ứng dụng .NET của họ.
+**1. Aspose.Imaging dành cho .NET là gì?**  
+Một thư viện cho phép các nhà phát triển xử lý các tác vụ xử lý hình ảnh, bao gồm chuyển đổi định dạng, trong các ứng dụng .NET của họ.
 
-**2. Làm thế nào để cài đặt Aspose.Imaging?**
-- Bạn có thể cài đặt nó thông qua NuGet Package Manager hoặc sử dụng .NET CLI với `dotnet add package Aspose.Imaging`.
+**2. Làm thế nào để cài đặt Aspose.Imaging?**  
+Bạn có thể cài đặt nó thông qua NuGet Package Manager hoặc sử dụng .NET CLI với `dotnet add package Aspose.Imaging`.
 
-**3. Tôi có thể chuyển đổi hình ảnh khác ngoài BMP sang PNG không?**
-- Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh để chuyển đổi.
+**3. Tôi có thể chuyển đổi hình ảnh khác ngoài BMP sang PNG không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh để chuyển đổi.
 
-**4. Tôi có cần giấy phép để sử dụng Aspose.Imaging trong sản xuất không?**
-- Đối với các ứng dụng thương mại, bạn sẽ cần phải mua giấy phép hoặc giấy phép tạm thời.
+**4. Tôi có cần giấy phép để sử dụng Aspose.Imaging trong sản xuất không?**  
+Đối với các ứng dụng thương mại, bạn sẽ cần phải mua giấy phép hoặc giấy phép tạm thời.
 
-**5. Một số vấn đề thường gặp khi sử dụng Aspose.Imaging là gì?**
-- Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng và lỗi cấp phép; hãy đảm bảo cả hai đều được thiết lập chính xác để hoạt động trơn tru.
+**5. Một số vấn đề thường gặp khi sử dụng Aspose.Imaging là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng và lỗi cấp phép; hãy đảm bảo cả hai đều được thiết lập chính xác để hoạt động trơn tru.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

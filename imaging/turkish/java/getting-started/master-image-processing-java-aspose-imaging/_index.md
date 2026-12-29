@@ -143,20 +143,20 @@ Görüntü işlemeyi bir üst seviyeye taşımaya hazır mısınız? Bu çözüm
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for Java'da arabellek boyutu ipucu nedir?**  
-   Bir görüntü yüklenirken bellek sınırını ayarlayarak kaynakların verimli kullanılmasını sağlar.
-   
-2. **Aspose.Imaging kullanarak farklı filtreleri nasıl uygularım?**  
-   Keşfedin `com.aspose.imaging.imagefilters` Medyan filtrelemenin ötesinde çeşitli filtre seçenekleri için paket.
+**Aspose.Imaging for Java'da arabellek boyutu ipucu nedir?**  
+Bir görüntü yüklenirken bellek sınırını ayarlayarak kaynakların verimli kullanılmasını sağlar.
 
-3. **Aspose.Imaging'i Spring Boot gibi diğer Java framework'leriyle birlikte kullanabilir miyim?**  
-   Evet, mevcut Java uygulamalarınızla kusursuz bir şekilde entegre edebilirsiniz.
+**Aspose.Imaging kullanarak farklı filtreleri nasıl uygularım?**  
+Keşfedin `com.aspose.imaging.imagefilters` Medyan filtrelemenin ötesinde çeşitli filtre seçenekleri için paket.
 
-4. **Görüntü işlemede medyan filtresinin kullanılmasının faydaları nelerdir?**  
-   Kenarları belirgin şekilde bulanıklaştırmadan gürültüyü etkili bir şekilde azaltır ve görüntüleri yumuşatır.
+**Aspose.Imaging'i Spring Boot gibi diğer Java framework'leriyle birlikte kullanabilir miyim?**  
+Evet, mevcut Java uygulamalarınızla kusursuz bir şekilde entegre edebilirsiniz.
 
-5. **Aspose.Imaging hakkında daha fazla dokümanı nerede bulabilirim?**  
-   Ziyaret etmek [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/java/) kapsamlı kılavuzlar ve API referansları için.
+**Görüntü işlemede medyan filtresinin kullanılmasının faydaları nelerdir?**  
+Kenarları belirgin şekilde bulanıklaştırmadan gürültüyü etkili bir şekilde azaltır ve görüntüleri yumuşatır.
+
+**Aspose.Imaging hakkında daha fazla dokümanı nerede bulabilirim?**  
+Ziyaret etmek [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/java/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 

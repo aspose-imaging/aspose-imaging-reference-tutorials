@@ -144,16 +144,20 @@ Next steps could include integrating this feature into a larger application or e
 
 ## FAQ Section
 
-1. **How do I install Aspose.Imaging for .NET?**
-   - Use .NET CLI, Package Manager Console, or NuGet UI to add it to your project.
-2. **Can I draw other shapes with Aspose.Imaging?**
-   - Yes, you can draw rectangles, lines, and more using the Graphics object.
-3. **What are common issues when drawing images?**
-   - Common issues include incorrect file paths and improper use of graphics objects.
-4. **Is it possible to customize ellipse styles further?**
-   - Absolutely! Customize pen settings for different dash styles or thicknesses.
-5. **How do I handle large image files efficiently?**
-   - Use efficient memory management techniques, such as disposing of unused resources promptly.
+**How do I install Aspose.Imaging for .NET?**  
+Use .NET CLI, Package Manager Console, or NuGet UI to add it to your project.
+
+**Can I draw other shapes with Aspose.Imaging?**  
+Yes, you can draw rectangles, lines, and more using the Graphics object.
+
+**What are common issues when drawing images?**  
+Common issues include incorrect file paths and improper use of graphics objects.
+
+**Is it possible to customize ellipse styles further?**  
+Absolutely! Customize pen settings for different dash styles or thicknesses.
+
+**How do I handle large image files efficiently?**  
+Use efficient memory management techniques, such as disposing of unused resources promptly.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/imaging/net/)

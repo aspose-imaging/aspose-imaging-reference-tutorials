@@ -199,16 +199,20 @@ Implement these solutions in your projects today!
 
 ## FAQ Section
 
-1. **How do I install Aspose.Imaging for .NET?**
-   - Use the .NET CLI, Package Manager Console, or NuGet Package Manager UI as outlined above.
-2. **Can I resize images without losing quality?**
-   - Yes, using high-quality resampling methods ensures minimal loss in image quality.
-3. **What file formats does Aspose.Imaging support?**
-   - It supports a wide range of formats including WebP, JPEG, PNG, and more.
-4. **How do I obtain a free trial license for Aspose.Imaging?**
-   - Visit the [Aspose website](https://purchase.aspose.com/temporary-license/) to apply for a temporary license.
-5. **Is it possible to automate image processing in batch mode?**
-   - Yes, you can process multiple images programmatically by iterating over files and applying transformations.
+**How do I install Aspose.Imaging for .NET?**  
+Use the .NET CLI, Package Manager Console, or NuGet Package Manager UI as outlined above.
+
+**Can I resize images without losing quality?**  
+Yes, using high-quality resampling methods ensures minimal loss in image quality.
+
+**What file formats does Aspose.Imaging support?**  
+It supports a wide range of formats including WebP, JPEG, PNG, and more.
+
+**How do I obtain a free trial license for Aspose.Imaging?**  
+Visit the [Aspose website](https://purchase.aspose.com/temporary-license/) to apply for a temporary license.
+
+**Is it possible to automate image processing in batch mode?**  
+Yes, you can process multiple images programmatically by iterating over files and applying transformations.
 
 ## Resources
 - **Documentation**: [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/net/)

@@ -153,20 +153,20 @@ Pronto para aprimorar suas habilidades? Experimente estas técnicas e veja como 
 
 ## Seção de perguntas frequentes
 
-1. **O que é DICOM e por que redimensioná-lo proporcionalmente?**
-   - DICOM significa Digital Imaging and Communications in Medicine (Imagem e Comunicação Digital em Medicina), um padrão para o tratamento de informações de imagens médicas. O redimensionamento proporcional preserva a proporção da imagem, crucial para manter a precisão do diagnóstico.
+**O que é DICOM e por que redimensioná-lo proporcionalmente?**  
+DICOM significa Digital Imaging and Communications in Medicine (Imagem e Comunicação Digital em Medicina), um padrão para o tratamento de informações de imagens médicas. O redimensionamento proporcional preserva a proporção da imagem, crucial para manter a precisão do diagnóstico.
 
-2. **Posso usar o Aspose.Imaging com outras estruturas Java?**
-   - Sim, ele pode ser integrado a vários projetos Java, incluindo aplicativos web e de desktop.
+**Posso usar o Aspose.Imaging com outras estruturas Java?**  
+Sim, ele pode ser integrado a vários projetos Java, incluindo aplicativos web e de desktop.
 
-3. **Quais são os problemas comuns ao carregar arquivos DICOM?**
-   - Problemas comuns incluem caminhos de arquivo incorretos ou formatos não suportados. Certifique-se de que seu ambiente esteja configurado corretamente para o processamento DICOM.
+**Quais são os problemas comuns ao carregar arquivos DICOM?**  
+Problemas comuns incluem caminhos de arquivo incorretos ou formatos não suportados. Certifique-se de que seu ambiente esteja configurado corretamente para o processamento DICOM.
 
-4. **Como lidar com imagens grandes de forma eficiente em Java com Aspose.Imaging?**
-   - Use práticas eficientes de gerenciamento de memória e considere dividir tarefas grandes em partes menores e mais fáceis de gerenciar.
+**Como lidar com imagens grandes de forma eficiente em Java com Aspose.Imaging?**  
+Use práticas eficientes de gerenciamento de memória e considere dividir tarefas grandes em partes menores e mais fáceis de gerenciar.
 
-5. **Há taxas de licenciamento para usar o Aspose.Imaging?**
-   - Um teste gratuito está disponível; no entanto, o uso contínuo exige a compra de uma licença ou a obtenção de uma temporária.
+**Há taxas de licenciamento para usar o Aspose.Imaging?**  
+Um teste gratuito está disponível; no entanto, o uso contínuo exige a compra de uma licença ou a obtenção de uma temporária.
 
 ## Recursos
 

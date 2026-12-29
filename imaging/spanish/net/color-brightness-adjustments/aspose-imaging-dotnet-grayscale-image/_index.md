@@ -132,20 +132,20 @@ En este tutorial, aprendiste a cargar y convertir una imagen a escala de grises 
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Cómo configuro Aspose.Imaging en una Mac?**
-- R: Puede utilizar .NET Core, que es multiplataforma, lo que le permite ejecutar Aspose.Imaging también en macOS.
+**P1: ¿Cómo configuro Aspose.Imaging en una Mac?**  
+Puede utilizar .NET Core, que es multiplataforma, lo que le permite ejecutar Aspose.Imaging también en macOS.
 
-**P2: ¿Puede Aspose.Imaging gestionar imágenes grandes de manera eficiente?**
-- R: Sí, con un almacenamiento en caché y una gestión de memoria adecuados, maneja imágenes grandes de manera eficaz.
+**P2: ¿Puede Aspose.Imaging gestionar imágenes grandes de manera eficiente?**  
+Sí, con un almacenamiento en caché y una gestión de memoria adecuados, maneja imágenes grandes de manera eficaz.
 
-**P3: ¿Existe un límite en la cantidad de transformaciones de imágenes que puedo realizar?**
-- R: No hay un límite establecido; sin embargo, el rendimiento puede variar según los recursos del sistema.
+**P3: ¿Existe un límite en la cantidad de transformaciones de imágenes que puedo realizar?**  
+No hay un límite establecido; sin embargo, el rendimiento puede variar según los recursos del sistema.
 
-**P4: ¿Cómo puedo obtener ayuda si tengo problemas con Aspose.Imaging?**
-- R: Puede comunicarse con ellos a través de su foro de soporte oficial para obtener ayuda.
+**P4: ¿Cómo puedo obtener ayuda si tengo problemas con Aspose.Imaging?**  
+Puede comunicarse con ellos a través de su foro de soporte oficial para obtener ayuda.
 
-**P5: ¿Cuáles son algunos errores comunes al utilizar Aspose.Imaging para .NET?**
-- R: No almacenar en caché las imágenes a las que se accede con frecuencia o no administrar la memoria correctamente puede generar problemas de rendimiento.
+**P5: ¿Cuáles son algunos errores comunes al utilizar Aspose.Imaging para .NET?**  
+No almacenar en caché las imágenes a las que se accede con frecuencia o no administrar la memoria correctamente puede generar problemas de rendimiento.
 
 ## Recursos
 Para obtener información y recursos más detallados, consulte lo siguiente:

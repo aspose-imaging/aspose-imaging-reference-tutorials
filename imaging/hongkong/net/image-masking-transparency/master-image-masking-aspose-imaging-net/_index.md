@@ -173,16 +173,21 @@ RasterImage image = (RasterImage)Image.Load(Path.Combine(dataDir, "src.png"));
 到目前為止，您應該已經對如何使用 Aspose.Imaging for .NET 建立和操作影像蒙版有了深入的了解。這款強大的工具提供了一系列功能，可顯著提升您的專案效率。請繼續閱讀文件並嘗試不同的設置，以進一步提升您的技能。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Imaging？**
-   - 用於 .NET 應用程式中影像處理的綜合庫。
-2. **如何開始使用 Aspose.Imaging？**
-   - 透過 NuGet 安裝，設定許可，並開始編碼，如上所示。
-3. **我可以在任何平台上使用 Aspose.Imaging 嗎？**
-   - 是的，它與各種.NET環境相容。
-4. **如果我的遮罩操作很慢怎麼辦？**
-   - 優化設定並確保高效率的資源管理。
-5. **在哪裡可以找到更多資訊？**
-   - 訪問 [Aspose.Imaging 文檔](https://reference。aspose.com/imaging/net/).
+
+**什麼是 Aspose.Imaging？**  
+用於 .NET 應用程式中影像處理的綜合庫。
+
+**如何開始使用 Aspose.Imaging？**  
+透過 NuGet 安裝，設定許可，並開始編碼，如上所示。
+
+**我可以在任何平台上使用 Aspose.Imaging 嗎？**  
+是的，它與各種.NET環境相容。
+
+**如果我的遮罩操作很慢怎麼辦？**  
+優化設定並確保高效率的資源管理。
+
+**在哪裡可以找到更多資訊？**  
+訪問 [Aspose.Imaging 文檔](https://reference。aspose.com/imaging/net/).
 
 ## 資源
 - **文件:** [Aspose.Imaging for .NET](https://reference.aspose.com/imaging/net/)

@@ -159,20 +159,20 @@ Arra biztatunk, hogy alkalmazd ezeket a technikákat a projektjeidben, és oszd 
 
 ## GYIK szekció
 
-1. **Mi az a JPEG-LS?**
-   - A JPEG-LS egy képtömörítési szabvány, amely veszteségmentes vagy közel veszteségmentes tömörítési képességeiről ismert, így ideális a kiváló minőségű képtároláshoz.
+**Mi az a JPEG-LS?**  
+A JPEG-LS egy képtömörítési szabvány, amely veszteségmentes vagy közel veszteségmentes tömörítési képességeiről ismert, így ideális a kiváló minőségű képtároláshoz.
 
-2. **Miért érdemes CMYK színmódot használni?**
-   - A CMYK elengedhetetlen a nyomtatási folyamatokban, mivel igazodik a nyomtatók által használt tinta színeihez, biztosítva a pontos színvisszaadást.
+**Miért érdemes CMYK színmódot használni?**  
+A CMYK elengedhetetlen a nyomtatási folyamatokban, mivel igazodik a nyomtatók által használt tinta színeihez, biztosítva a pontos színvisszaadást.
 
-3. **Az Aspose.Imaging tud más képformátumokat is kezelni?**
-   - Igen, az Aspose.Imaging számos képformátumot támogat, beleértve a PNG-t, TIFF-et, BMP-t és egyebeket.
+**Az Aspose.Imaging tud más képformátumokat is kezelni?**  
+Igen, az Aspose.Imaging számos képformátumot támogat, beleértve a PNG-t, TIFF-et, BMP-t és egyebeket.
 
-4. **Hogyan javíthatom ki az Aspose.Imaging konverziós hibáit?**
-   - Ellenőrizd a bemeneti fájlformátum kompatibilitását, gondoskodj a megfelelő licencelésről, és az adott problémákkal kapcsolatban fordulj az Aspose támogatási fórumaihoz.
+**Hogyan javíthatom ki az Aspose.Imaging konverziós hibáit?**  
+Ellenőrizd a bemeneti fájlformátum kompatibilitását, gondoskodj a megfelelő licencelésről, és az adott problémákkal kapcsolatban fordulj az Aspose támogatási fórumaihoz.
 
-5. **Milyen előnyei vannak az Aspose.Imaging használatának a natív .NET könyvtárakkal szemben?**
-   - Az Aspose.Imaging a szabványos .NET képkezelő könyvtárakhoz képest szélesebb körű funkciókat, jobb teljesítményt nyújt nagy fájlokkal, és több platformon is támogat.
+**Milyen előnyei vannak az Aspose.Imaging használatának a natív .NET könyvtárakkal szemben?**  
+Az Aspose.Imaging a szabványos .NET képkezelő könyvtárakhoz képest szélesebb körű funkciókat, jobb teljesítményt nyújt nagy fájlokkal, és több platformon is támogat.
 
 ## Erőforrás
 

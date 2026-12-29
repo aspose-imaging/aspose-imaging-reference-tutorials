@@ -152,16 +152,21 @@ Bu kılavuzu takip ederek, Aspose.Imaging for .NET kullanarak DjVu görüntüler
 Bu dönüşüm sürecini projelerinizde uygulamanızı ve Aspose.Imaging for .NET'in kapsamlı yeteneklerini keşfetmenizi öneririz!
 
 ## SSS Bölümü
-1. **DjVu dosyası nedir?**
-   - DjVu formatı, özellikle fotoğraf veya çizim gibi görseller içeren taranmış belgelerin depolanması için optimize edilmiştir.
-2. **Bu yöntemi kullanarak renkli DjVu dosyalarını TIFF'e dönüştürebilir miyim?**
-   - Evet, ayarlayın `TiffExpectedFormat` TiffOptions'da renkli çıktılar için seçenek.
-3. **Dönüştürme sırasında büyük DjVu dosyalarını nasıl işlerim?**
-   - Mümkünse bunları daha küçük bölümler halinde işleyin ve sisteminizde yeterli bellek olduğundan emin olun.
-4. **DjVu'yu TIFF'e dönüştürmenin faydaları nelerdir?**
-   - TIFF formatını destekleyen çeşitli platformlar ve uygulamalarla gelişmiş uyumluluk.
-5. **Aspose.Imaging'i kullanmak ücretsiz mi?**
-   - Ücretsiz deneme sürümü mevcuttur, ancak uzun süreli veya ticari kullanım için lisans gerekebilir.
+
+**DjVu dosyası nedir?**  
+DjVu formatı, özellikle fotoğraf veya çizim gibi görseller içeren taranmış belgelerin depolanması için optimize edilmiştir.
+
+**Bu yöntemi kullanarak renkli DjVu dosyalarını TIFF'e dönüştürebilir miyim?**  
+Evet, ayarlayın `TiffExpectedFormat` TiffOptions'da renkli çıktılar için seçenek.
+
+**Dönüştürme sırasında büyük DjVu dosyalarını nasıl işlerim?**  
+Mümkünse bunları daha küçük bölümler halinde işleyin ve sisteminizde yeterli bellek olduğundan emin olun.
+
+**DjVu'yu TIFF'e dönüştürmenin faydaları nelerdir?**  
+TIFF formatını destekleyen çeşitli platformlar ve uygulamalarla gelişmiş uyumluluk.
+
+**Aspose.Imaging'i kullanmak ücretsiz mi?**  
+Ücretsiz deneme sürümü mevcuttur, ancak uzun süreli veya ticari kullanım için lisans gerekebilir.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/)

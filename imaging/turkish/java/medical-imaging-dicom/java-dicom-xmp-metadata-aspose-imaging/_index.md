@@ -201,20 +201,20 @@ Bu eğitimde, Aspose.Imaging for Java kullanarak DICOM görüntülerini nasıl y
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Imaging nedir?**
-   - Java uygulamalarında DICOM dahil çeşitli görüntü formatlarının işlenmesine olanak sağlayan güçlü bir kütüphane.
+**Java için Aspose.Imaging nedir?**  
+Java uygulamalarında DICOM dahil çeşitli görüntü formatlarının işlenmesine olanak sağlayan güçlü bir kütüphane.
 
-2. **Aspose.Imaging for Java'yı kullanmaya nasıl başlarım?**
-   - Maven veya Gradle aracılığıyla bir bağımlılık olarak ekleyin, JAR'ı buradan indirin [yayın sayfası](https://releases.aspose.com/imaging/java/)ve geliştirme ortamınızı buna göre ayarlayın.
+**Aspose.Imaging for Java'yı kullanmaya nasıl başlarım?**  
+Maven veya Gradle aracılığıyla bir bağımlılık olarak ekleyin, JAR'ı buradan indirin [yayın sayfası](https://releases.aspose.com/imaging/java/)ve geliştirme ortamınızı buna göre ayarlayın.
 
-3. **DICOM görüntülerine her türlü meta veriyi ekleyebilir miyim?**
-   - Evet, DicomPackage sınıfını kullanarak çeşitli XMP meta verisi türlerini özelleştirebilir ve ekleyebilirsiniz.
+**DICOM görüntülerine her türlü meta veriyi ekleyebilir miyim?**  
+Evet, DicomPackage sınıfını kullanarak çeşitli XMP meta verisi türlerini özelleştirebilir ve ekleyebilirsiniz.
 
-4. **Java'da DICOM dosyalarıyla çalışırken karşılaşılan bazı yaygın sorunlar nelerdir?**
-   - Dosya formatı uyumluluğu ve bellek sızıntılarını önlemek için görüntü nesnelerinin doğru şekilde atılmasının sağlanması.
+**Java'da DICOM dosyalarıyla çalışırken karşılaşılan bazı yaygın sorunlar nelerdir?**  
+Dosya formatı uyumluluğu ve bellek sızıntılarını önlemek için görüntü nesnelerinin doğru şekilde atılmasının sağlanması.
 
-5. **Aspose.Imaging for Java'yı kullanmak ücretsiz mi?**
-   - Deneme sürümü mevcut ancak üretim amaçlı kullanım için lisans satın almanız gerekiyor. 
+**Aspose.Imaging for Java'yı kullanmak ücretsiz mi?**  
+Deneme sürümü mevcut ancak üretim amaçlı kullanım için lisans satın almanız gerekiyor. 
 
 ## Kaynaklar
 

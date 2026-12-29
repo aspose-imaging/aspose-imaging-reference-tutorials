@@ -143,16 +143,21 @@ Neste tutorial, você aprendeu a carregar uma imagem PNG, extrair e manipular se
 Experimente implementar esses recursos em seu próximo projeto para ver como o Aspose.Imaging para .NET pode otimizar as tarefas de processamento de imagens. Compartilhe suas experiências ou tire suas dúvidas no [Fórum Aspose](https://forum.aspose.com/c/imaging/14) se você encontrar algum desafio.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Imaging para .NET?**
-   - Uma biblioteca abrangente projetada para lidar com diversas tarefas de processamento de imagem, suportando vários formatos, incluindo PNG com transparência.
-2. **Posso usar o Aspose.Imaging em projetos comerciais?**
-   - Sim, mas certifique-se de ter a licença apropriada para uso em produção.
-3. **Como instalo o Aspose.Imaging por meio da interface do gerenciador de pacotes NuGet?**
-   - Procure por "Aspose.Imaging" e clique no botão Instalar para adicioná-lo ao seu projeto.
-4. **Quais são os requisitos de sistema para usar o Aspose.Imaging?**
-   - É necessário o .NET Framework ou Core versão 3.0+, dependendo das notas de compatibilidade da documentação do Aspose.
-5. **Como aplico configurações de transparência em uma imagem PNG?**
-   - Usar `PngImage` para definir cores transparentes e salvá-las de acordo com as configurações ajustadas.
+
+**O que é Aspose.Imaging para .NET?**  
+Uma biblioteca abrangente projetada para lidar com diversas tarefas de processamento de imagem, suportando vários formatos, incluindo PNG com transparência.
+
+**Posso usar o Aspose.Imaging em projetos comerciais?**  
+Sim, mas certifique-se de ter a licença apropriada para uso em produção.
+
+**Como instalo o Aspose.Imaging por meio da interface do gerenciador de pacotes NuGet?**  
+Procure por "Aspose.Imaging" e clique no botão Instalar para adicioná-lo ao seu projeto.
+
+**Quais são os requisitos de sistema para usar o Aspose.Imaging?**  
+É necessário o .NET Framework ou Core versão 3.0+, dependendo das notas de compatibilidade da documentação do Aspose.
+
+**Como aplico configurações de transparência em uma imagem PNG?**  
+Usar `PngImage` para definir cores transparentes e salvá-las de acordo com as configurações ajustadas.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/imaging/net/)

@@ -148,16 +148,21 @@ In this tutorial, you learned how to load a PNG image, extract and manipulate it
 Try implementing these features in your next project to see how Aspose.Imaging for .NET can streamline image processing tasks. Share your experiences or ask questions in the [Aspose forum](https://forum.aspose.com/c/imaging/14) if you encounter any challenges.
 
 ## FAQ Section
-1. **What is Aspose.Imaging for .NET?**
-   - A comprehensive library designed to handle various image processing tasks, supporting numerous formats including PNG with transparency.
-2. **Can I use Aspose.Imaging in commercial projects?**
-   - Yes, but ensure you have the appropriate license for production use.
-3. **How do I install Aspose.Imaging via NuGet Package Manager UI?**
-   - Search for "Aspose.Imaging" and click on the Install button to add it to your project.
-4. **What are the system requirements for using Aspose.Imaging?**
-   - .NET Framework or Core version 3.0+ is required, depending on compatibility notes from Aspose's documentation.
-5. **How do I apply transparency settings in a PNG image?**
-   - Use `PngImage` to set transparent colors and save it accordingly with adjusted settings.
+
+**What is Aspose.Imaging for .NET?**  
+A comprehensive library designed to handle various image processing tasks, supporting numerous formats including PNG with transparency.
+
+**Can I use Aspose.Imaging in commercial projects?**  
+Yes, but ensure you have the appropriate license for production use.
+
+**How do I install Aspose.Imaging via NuGet Package Manager UI?**  
+Search for "Aspose.Imaging" and click on the Install button to add it to your project.
+
+**What are the system requirements for using Aspose.Imaging?**  
+.NET Framework or Core version 3.0+ is required, depending on compatibility notes from Aspose's documentation.
+
+**How do I apply transparency settings in a PNG image?**  
+Use `PngImage` to set transparent colors and save it accordingly with adjusted settings.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/imaging/net/)

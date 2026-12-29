@@ -168,20 +168,20 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur Aspose.Imaging yang lebih 
 
 ## Bagian FAQ (H2)
 
-1. **Bagaimana cara memastikan font saya dimuat dengan benar?**
-   - Pastikan direktori font dapat diakses dan jalurnya benar.
-   
-2. **Apa yang terjadi jika font khusus tidak ditemukan?**
-   - Pustaka mungkin kembali ke font sistem default, yang mengakibatkan potensi ketidakkonsistenan.
+**Bagaimana cara memastikan font saya dimuat dengan benar?**  
+Pastikan direktori font dapat diakses dan jalurnya benar.
 
-3. **Bisakah fitur ini menangani berkas gambar besar secara efisien?**
-   - Ya, dengan manajemen sumber daya yang tepat, Aspose.Imaging menangani file besar dengan baik.
+**Apa yang terjadi jika font khusus tidak ditemukan?**  
+Pustaka mungkin kembali ke font sistem default, yang mengakibatkan potensi ketidakkonsistenan.
 
-4. **Apakah mungkin menggunakan format file lain selain EMF?**
-   - Tentu saja! Aspose.Imaging mendukung berbagai format vektor dan raster.
+**Bisakah fitur ini menangani berkas gambar besar secara efisien?**  
+Ya, dengan manajemen sumber daya yang tepat, Aspose.Imaging menangani file besar dengan baik.
 
-5. **Bagaimana cara memecahkan masalah pemuatan?**
-   - Periksa jalur font Anda dan pastikan font berada dalam format yang dapat dibaca (misalnya, TTF, OTF).
+**Apakah mungkin menggunakan format file lain selain EMF?**  
+Tentu saja! Aspose.Imaging mendukung berbagai format vektor dan raster.
+
+**Bagaimana cara memecahkan masalah pemuatan?**  
+Periksa jalur font Anda dan pastikan font berada dalam format yang dapat dibaca (misalnya, TTF, OTF).
 
 ## Sumber daya
 

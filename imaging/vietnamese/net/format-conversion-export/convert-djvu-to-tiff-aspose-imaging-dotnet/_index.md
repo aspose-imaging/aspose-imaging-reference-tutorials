@@ -152,16 +152,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 Chúng tôi khuyến khích bạn triển khai quy trình chuyển đổi này vào các dự án của mình và khám phá khả năng mở rộng của Aspose.Imaging dành cho .NET!
 
 ## Phần Câu hỏi thường gặp
-1. **Tệp DjVu là gì?**
-   - Định dạng DjVu được tối ưu hóa để lưu trữ các tài liệu được quét, đặc biệt là các tài liệu có chứa hình ảnh như ảnh chụp hoặc bản vẽ.
-2. **Tôi có thể chuyển đổi tệp DjVu màu sang TIFF bằng phương pháp này không?**
-   - Vâng, điều chỉnh `TiffExpectedFormat` tùy chọn trong TiffOptions cho đầu ra có màu.
-3. **Làm thế nào để xử lý các tệp DjVu lớn trong quá trình chuyển đổi?**
-   - Nếu có thể, hãy xử lý chúng thành các phần nhỏ hơn và đảm bảo hệ thống của bạn có đủ bộ nhớ.
-4. **Lợi ích của việc chuyển đổi DjVu sang TIFF là gì?**
-   - Khả năng tương thích được nâng cao với nhiều nền tảng và ứng dụng hỗ trợ định dạng TIFF.
-5. **Aspose.Imaging có miễn phí sử dụng không?**
-   - Có bản dùng thử miễn phí, nhưng có thể cần giấy phép để sử dụng lâu dài hoặc cho mục đích thương mại.
+
+**Tệp DjVu là gì?**  
+Định dạng DjVu được tối ưu hóa để lưu trữ các tài liệu được quét, đặc biệt là các tài liệu có chứa hình ảnh như ảnh chụp hoặc bản vẽ.
+
+**Tôi có thể chuyển đổi tệp DjVu màu sang TIFF bằng phương pháp này không?**  
+Vâng, điều chỉnh `TiffExpectedFormat` tùy chọn trong TiffOptions cho đầu ra có màu.
+
+**Làm thế nào để xử lý các tệp DjVu lớn trong quá trình chuyển đổi?**  
+Nếu có thể, hãy xử lý chúng thành các phần nhỏ hơn và đảm bảo hệ thống của bạn có đủ bộ nhớ.
+
+**Lợi ích của việc chuyển đổi DjVu sang TIFF là gì?**  
+Khả năng tương thích được nâng cao với nhiều nền tảng và ứng dụng hỗ trợ định dạng TIFF.
+
+**Aspose.Imaging có miễn phí sử dụng không?**  
+Có bản dùng thử miễn phí, nhưng có thể cần giấy phép để sử dụng lâu dài hoặc cho mục đích thương mại.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)

@@ -152,16 +152,21 @@ En suivant ce guide, vous avez appris à convertir des images DjVu au format TIF
 Nous vous encourageons à mettre en œuvre ce processus de conversion dans vos projets et à explorer les capacités étendues d'Aspose.Imaging pour .NET !
 
 ## Section FAQ
-1. **Qu'est-ce qu'un fichier DjVu ?**
-   - Un format DjVu est optimisé pour le stockage de documents numérisés, en particulier ceux contenant des images telles que des photographies ou des dessins.
-2. **Puis-je convertir des fichiers DjVu couleur en TIFF en utilisant cette méthode ?**
-   - Oui, ajustez le `TiffExpectedFormat` option dans TiffOptions pour les sorties colorées.
-3. **Comment gérer les fichiers DjVu volumineux lors de la conversion ?**
-   - Traitez-les en sections plus petites si possible et assurez-vous que votre système dispose de suffisamment de mémoire disponible.
-4. **Quels sont les avantages de la conversion de DjVu en TIFF ?**
-   - Compatibilité améliorée avec diverses plates-formes et applications prenant en charge le format TIFF.
-5. **Aspose.Imaging est-il gratuit à utiliser ?**
-   - Un essai gratuit est disponible, mais une licence peut être nécessaire pour une utilisation étendue ou commerciale.
+
+**Qu'est-ce qu'un fichier DjVu ?**  
+Un format DjVu est optimisé pour le stockage de documents numérisés, en particulier ceux contenant des images telles que des photographies ou des dessins.
+
+**Puis-je convertir des fichiers DjVu couleur en TIFF en utilisant cette méthode ?**  
+Oui, ajustez le `TiffExpectedFormat` option dans TiffOptions pour les sorties colorées.
+
+**Comment gérer les fichiers DjVu volumineux lors de la conversion ?**  
+Traitez-les en sections plus petites si possible et assurez-vous que votre système dispose de suffisamment de mémoire disponible.
+
+**Quels sont les avantages de la conversion de DjVu en TIFF ?**  
+Compatibilité améliorée avec diverses plates-formes et applications prenant en charge le format TIFF.
+
+**Aspose.Imaging est-il gratuit à utiliser ?**  
+Un essai gratuit est disponible, mais une licence peut être nécessaire pour une utilisation étendue ou commerciale.
 
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/)

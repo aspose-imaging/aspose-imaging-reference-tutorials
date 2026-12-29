@@ -168,23 +168,6 @@ Du vet nu **how to use Aspose.Imaging for Java** för att ladda JPEG‑filer och
 
 Lycka till med kodandet!
 
-## FAQ Section
-
-1. **What is an ICC profile?**  
-   - En ICC‑profil är en uppsättning data som karakteriserar en färg‑in‑ eller utmatningsenhet, vilket säkerställer konsekvent färgåtergivning över olika enheter.
-
-2. **Can I use Aspose.Imaging for batch processing images?**  
-   - Ja, Aspose.Imaging stödjer batch‑operationer, vilket låter dig bearbeta flera bilder samtidigt.
-
-3. **How do I handle exceptions when loading images?**  
-   - Använd try‑catch‑block för att hantera specifika undantag som `FileNotFoundException` och säkerställ att din kod misslyckas på ett kontrollerat sätt.
-
-4. **Is there a performance difference between RGB and CMYK profiles?**  
-   - Skillnaden är minimal; båda är optimerade för sina respektive användningsfall (visning vs. utskrift).
-
-5. **Can I combine multiple ICC profiles in one image?**  
-   - Vanligtvis innehåller en bild antingen en RGB **or** en CMYK‑profil åt gången för att bibehålla färgprecision.
-
 ## Frequently Asked Questions
 
 **Q: Do I need a paid license for production use?**  
@@ -198,6 +181,21 @@ A: Använd `ImageOptions` för att ladda endast nödvändiga lager, och alltid d
 
 **Q: Can I embed both RGB and CMYK profiles in the same file?**  
 A: Nej—en bild bör innehålla en enda profil som matchar dess avsedda utskriftsmedium.
+
+**Q: What is an ICC profile?**  
+A: En ICC‑profil är en uppsättning data som karakteriserar en färg‑in‑ eller utmatningsenhet, vilket säkerställer konsekvent färgåtergivning över olika enheter.
+
+**Q: Can I use Aspose.Imaging for batch processing images?**  
+A: Ja, Aspose.Imaging stödjer batch‑operationer, vilket låter dig bearbeta flera bilder samtidigt.
+
+**Q: How do I handle exceptions when loading images?**  
+A: Använd try‑catch‑block för att hantera specifika undantag som `FileNotFoundException` och säkerställ att din kod misslyckas på ett kontrollerat sätt.
+
+**Q: Is there a performance difference between RGB and CMYK profiles?**  
+A: Skillnaden är minimal; båda är optimerade för sina respektive användningsfall (visning vs. utskrift).
+
+**Q: Can I combine multiple ICC profiles in one image?**  
+A: Vanligtvis innehåller en bild antingen en RGB **or** en CMYK‑profil åt gången för att bibehålla färgprecision.
 
 ## Resources
 

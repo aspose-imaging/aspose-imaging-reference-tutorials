@@ -168,16 +168,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengonversi gambar CMX
 Siap untuk mempraktikkan keterampilan ini? Pelajari lebih dalam kemampuan Aspose.Imaging hari ini!
 
 ## Bagian FAQ
-1. **Apa format TIFF, dan mengapa menggunakannya untuk konversi gambar?**
-   - TIFF (Tagged Image File Format) lebih disukai karena mendukung banyak gambar dalam satu berkas dan kompresi tanpa kehilangan apa pun.
-2. **Bagaimana cara menangani file CMX besar dengan Aspose.Imaging?**
-   - Gunakan teknik manajemen memori yang efisien seperti `using` pernyataan untuk memastikan sumber daya dilepaskan dengan segera.
-3. **Bisakah saya mengonversi format lain menggunakan Aspose.Imaging?**
-   - Ya, Aspose.Imaging mendukung berbagai format gambar untuk konversi dan pemrosesan.
-4. **Apa yang harus saya lakukan jika file TIFF saya tampak rusak setelah dikonversi?**
-   - Verifikasi bahwa opsi rasterisasi sesuai dengan persyaratan gambar Anda dan periksa jalur file untuk menemukan kesalahan.
-5. **Apakah ada dukungan yang tersedia jika saya mengalami masalah dengan Aspose.Imaging?**
-   - Ya, kunjungi [Forum Aspose](https://forum.aspose.com/c/imaging/14) untuk dukungan komunitas atau hubungi tim dukungan mereka secara langsung.
+
+**Apa format TIFF, dan mengapa menggunakannya untuk konversi gambar?**  
+TIFF (Tagged Image File Format) lebih disukai karena mendukung banyak gambar dalam satu berkas dan kompresi tanpa kehilangan apa pun.
+
+**Bagaimana cara menangani file CMX besar dengan Aspose.Imaging?**  
+Gunakan teknik manajemen memori yang efisien seperti `using` pernyataan untuk memastikan sumber daya dilepaskan dengan segera.
+
+**Bisakah saya mengonversi format lain menggunakan Aspose.Imaging?**  
+Ya, Aspose.Imaging mendukung berbagai format gambar untuk konversi dan pemrosesan.
+
+**Apa yang harus saya lakukan jika file TIFF saya tampak rusak setelah dikonversi?**  
+Verifikasi bahwa opsi rasterisasi sesuai dengan persyaratan gambar Anda dan periksa jalur file untuk menemukan kesalahan.
+
+**Apakah ada dukungan yang tersedia jika saya mengalami masalah dengan Aspose.Imaging?**  
+Ya, kunjungi [Forum Aspose](https://forum.aspose.com/c/imaging/14) untuk dukungan komunitas atau hubungi tim dukungan mereka secara langsung.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/)

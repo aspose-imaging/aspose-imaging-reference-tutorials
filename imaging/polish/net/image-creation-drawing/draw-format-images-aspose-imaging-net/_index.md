@@ -137,16 +137,20 @@ W tym przewodniku dowiesz się, jak rysować prostokąty na obrazie za pomocą *
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Imaging?**
-   - Potężna biblioteka do przetwarzania obrazów w aplikacjach .NET.
-2. **Jak zainstalować Aspose.Imaging dla .NET?**
-   - Użyj Menedżera pakietów NuGet, .NET CLI lub konsoli Menedżera pakietów, jak pokazano powyżej.
-3. **Czy mogę używać Aspose.Imaging za darmo?**
-   - Tak, dostępna jest wersja próbna z ograniczonymi funkcjami.
-4. **Jakie formaty obrazów obsługuje Aspose.Imaging?**
-   - Obsługuje szeroką gamę formatów, m.in. BMP, PNG, JPEG i inne.
-5. **Jak mogę zoptymalizować wydajność przetwarzania obrazów?**
-   - Stosuj najlepsze praktyki zarządzania pamięcią i rozważ wykorzystanie technik programowania równoległego.
+**Czym jest Aspose.Imaging?**  
+Potężna biblioteka do przetwarzania obrazów w aplikacjach .NET.
+
+**Jak zainstalować Aspose.Imaging dla .NET?**  
+Użyj Menedżera pakietów NuGet, .NET CLI lub konsoli Menedżera pakietów, jak pokazano powyżej.
+
+**Czy mogę używać Aspose.Imaging za darmo?**  
+Tak, dostępna jest wersja próbna z ograniczonymi funkcjami.
+
+**Jakie formaty obrazów obsługuje Aspose.Imaging?**  
+Obsługuje szeroką gamę formatów, m.in. BMP, PNG, JPEG i inne.
+
+**Jak mogę zoptymalizować wydajność przetwarzania obrazów?**  
+Stosuj najlepsze praktyki zarządzania pamięcią i rozważ wykorzystanie technik programowania równoległego.
 
 ## Zasoby
 - [Dokumentacja Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

@@ -155,16 +155,21 @@ Anda kini telah mempelajari cara menutupi gambar secara manual menggunakan bentu
 Untuk terus mengeksplorasi kemampuan Aspose.Imaging, pertimbangkan untuk mempelajari lebih dalam dokumentasinya atau bereksperimen dengan berbagai fitur pemrosesan gambar.
 
 ## Bagian FAQ
-1. **Apa itu masking manual?**
-   - Penyamaran manual memungkinkan Anda menentukan area tertentu pada gambar yang akan terlihat atau disembunyikan menggunakan bentuk khusus.
-2. **Bagaimana cara menginstal Aspose.Imaging untuk .NET?**
-   - Gunakan .NET CLI, Konsol Manajer Paket, atau UI Manajer Paket NuGet seperti yang diuraikan dalam tutorial ini.
-3. **Bisakah saya menggunakan Aspose.Imaging dengan bahasa pemrograman lain?**
-   - Ya, Aspose menyediakan pustaka untuk berbagai platform dan bahasa termasuk Java, C++, dan banyak lagi.
-4. **Apa saja masalah umum saat menutupi gambar?**
-   - Masalah umum meliputi definisi jalur yang salah, pengecualian yang tidak tertangani, atau kemacetan kinerja karena ukuran gambar yang besar.
-5. **Di mana saya dapat menemukan dukungan jika saya memiliki pertanyaan lebih lanjut?**
-   - Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14) untuk bantuan dari pakar komunitas dan staf Aspose.
+
+**Apa itu masking manual?**  
+Penyamaran manual memungkinkan Anda menentukan area tertentu pada gambar yang akan terlihat atau disembunyikan menggunakan bentuk khusus.
+
+**Bagaimana cara menginstal Aspose.Imaging untuk .NET?**  
+Gunakan .NET CLI, Konsol Manajer Paket, atau UI Manajer Paket NuGet seperti yang diuraikan dalam tutorial ini.
+
+**Bisakah saya menggunakan Aspose.Imaging dengan bahasa pemrograman lain?**  
+Ya, Aspose menyediakan pustaka untuk berbagai platform dan bahasa termasuk Java, C++, dan banyak lagi.
+
+**Apa saja masalah umum saat menutupi gambar?**  
+Masalah umum meliputi definisi jalur yang salah, pengecualian yang tidak tertangani, atau kemacetan kinerja karena ukuran gambar yang besar.
+
+**Di mana saya dapat menemukan dukungan jika saya memiliki pertanyaan lebih lanjut?**  
+Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14) untuk bantuan dari pakar komunitas dan staf Aspose.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

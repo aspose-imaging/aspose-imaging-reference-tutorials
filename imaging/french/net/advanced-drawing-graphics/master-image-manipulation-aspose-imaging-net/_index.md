@@ -140,16 +140,21 @@ image.Save(jpegOutputPath, options);
 En suivant ce guide, vous avez appris à gérer efficacement la transparence PNG, à personnaliser les options d'enregistrement des images et à convertir les formats d'image avec Aspose.Imaging pour .NET. Ces compétences peuvent améliorer considérablement les performances de votre application et l'expérience utilisateur. Les prochaines étapes pourraient consister à explorer des fonctionnalités plus avancées d'Aspose.Imaging ou à les intégrer à un projet plus vaste.
 
 ## Section FAQ
-1. **Comment gérer différents formats d'image avec Aspose.Imaging ?**
-   - Aspose.Imaging prend en charge divers formats, permettant une gestion polyvalente grâce à son API complète.
-2. **Puis-je intégrer Aspose.Imaging avec des solutions de stockage cloud ?**
-   - Oui, il peut être intégré aux services cloud pour gérer les images stockées à distance.
-3. **Quels sont les avantages de l’utilisation de niveaux de compression élevés pour les PNG ?**
-   - La compression élevée réduit la taille des fichiers sans affecter de manière significative la qualité de l'image, idéale pour une utilisation sur le Web.
-4. **Comment Aspose.Imaging gère-t-il les licences ?**
-   - Les licences peuvent être acquises via des essais temporaires ou des achats permanents pour débloquer toutes les fonctionnalités.
-5. **Est-il possible d'automatiser le traitement par lots d'images avec Aspose.Imaging ?**
-   - Oui, son API robuste prend en charge les opérations par lots, améliorant ainsi l’efficacité des projets à grande échelle.
+
+**Comment gérer différents formats d'image avec Aspose.Imaging ?**  
+Aspose.Imaging prend en charge divers formats, permettant une gestion polyvalente grâce à son API complète.
+
+**Puis-je intégrer Aspose.Imaging avec des solutions de stockage cloud ?**  
+Oui, il peut être intégré aux services cloud pour gérer les images stockées à distance.
+
+**Quels sont les avantages de l’utilisation de niveaux de compression élevés pour les PNG ?**  
+La compression élevée réduit la taille des fichiers sans affecter de manière significative la qualité de l'image, idéale pour une utilisation sur le Web.
+
+**Comment Aspose.Imaging gère-t-il les licences ?**  
+Les licences peuvent être acquises via des essais temporaires ou des achats permanents pour débloquer toutes les fonctionnalités.
+
+**Est-il possible d'automatiser le traitement par lots d'images avec Aspose.Imaging ?**  
+Oui, son API robuste prend en charge les opérations par lots, améliorant ainsi l’efficacité des projets à grande échelle.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/imaging/net/)

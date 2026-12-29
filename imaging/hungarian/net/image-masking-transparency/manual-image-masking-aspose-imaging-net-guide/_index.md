@@ -155,16 +155,21 @@ Most már megtanultad, hogyan maszkolhatsz manuálisan egy képet egyéni alakza
 Az Aspose.Imaging képességeinek további felfedezéséhez érdemes alaposabban áttanulmányozni a dokumentációját, vagy kísérletezni a különböző képfeldolgozási funkciókkal.
 
 ## GYIK szekció
-1. **Mi a manuális maszkolás?**
-   - A kézi maszkolás lehetővé teszi a kép bizonyos területeinek láthatóvá vagy rejtetté tételét egyéni alakzatok segítségével.
-2. **Hogyan telepíthetem az Aspose.Imaging for .NET-et?**
-   - Használja a .NET CLI-t, a Package Manager konzolt vagy a NuGet Package Manager felhasználói felületét az ebben az oktatóanyagban leírtak szerint.
-3. **Használhatom az Aspose.Imaging-et más programozási nyelvekkel?**
-   - Igen, az Aspose több platformhoz és nyelvhez biztosít könyvtárakat, beleértve a Java-t, a C++-t és egyebeket.
-4. **Milyen gyakori problémák merülhetnek fel a képek maszkolásakor?**
-   - Gyakori problémák lehetnek a helytelen elérési út definíciók, a kezeletlen kivételek vagy a nagy képméret miatti teljesítménybeli szűk keresztmetszetek.
-5. **Hol találok támogatást, ha további kérdéseim vannak?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14) közösségi szakértők és az Aspose munkatársainak segítségét kérem.
+
+**Mi a manuális maszkolás?**  
+A kézi maszkolás lehetővé teszi a kép bizonyos területeinek láthatóvá vagy rejtetté tételét egyéni alakzatok segítségével.
+
+**Hogyan telepíthetem az Aspose.Imaging for .NET-et?**  
+Használja a .NET CLI-t, a Package Manager konzolt vagy a NuGet Package Manager felhasználói felületét az ebben az oktatóanyagban leírtak szerint.
+
+**Használhatom az Aspose.Imaging-et más programozási nyelvekkel?**  
+Igen, az Aspose több platformhoz és nyelvhez biztosít könyvtárakat, beleértve a Java-t, a C++-t és egyebeket.
+
+**Milyen gyakori problémák merülhetnek fel a képek maszkolásakor?**  
+Gyakori problémák lehetnek a helytelen elérési út definíciók, a kezeletlen kivételek vagy a nagy képméret miatti teljesítménybeli szűk keresztmetszetek.
+
+**Hol találok támogatást, ha további kérdéseim vannak?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14) közösségi szakértők és az Aspose munkatársainak segítségét kérem.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Imaging .NET dokumentáció](https://reference.aspose.com/imaging/net/)

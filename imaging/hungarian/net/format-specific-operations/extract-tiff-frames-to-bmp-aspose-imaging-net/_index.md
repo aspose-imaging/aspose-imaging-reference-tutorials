@@ -148,16 +148,21 @@ Most már megtanultad, hogyan kinyerhetsz képkockákat egy TIFF képből, és h
 **Következő lépések**Próbálja meg integrálni ezt a funkciót egy meglévő projektbe, vagy fedezze fel az Aspose.Imaging további lehetőségeit a fejlettebb képfeldolgozási feladatokhoz.
 
 ## GYIK szekció
-1. **Mi a legjobb módja a nagy TIFF fájlok kezelésének?**
-   - Bontsd le a fájlt képkocka-kivonással, és dolgozd fel a képkockákat egyenként a memóriahasználat hatékony kezelése érdekében.
-2. **Kivonhatok nem szabványos TIFF formátumokat?**
-   - Igen, az Aspose.Imaging a TIFF formátumok széles skáláját támogatja; a konkrét eseteket a dokumentációban találja.
-3. **Hogyan szerezhetek ideiglenes jogosítványt?**
-   - Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
-4. **Milyen rendszerkövetelmények szükségesek az Aspose.Imaging használatához?**
-   - Győződjön meg róla, hogy a .NET Framework vagy a .NET Core/5+ telepítve van a rendszerén.
-5. **Van-e korlátozás a kinyerhető képkockák számára?**
-   - Nincsenek inherens korlátok, de a teljesítmény a képmérettől és a rendszer erőforrásaitól függően változhat.
+
+**Mi a legjobb módja a nagy TIFF fájlok kezelésének?**  
+Bontsd le a fájlt képkocka-kivonással, és dolgozd fel a képkockákat egyenként a memóriahasználat hatékony kezelése érdekében.
+
+**Kivonhatok nem szabványos TIFF formátumokat?**  
+Igen, az Aspose.Imaging a TIFF formátumok széles skáláját támogatja; a konkrét eseteket a dokumentációban találja.
+
+**Hogyan szerezhetek ideiglenes jogosítványt?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+
+**Milyen rendszerkövetelmények szükségesek az Aspose.Imaging használatához?**  
+Győződjön meg róla, hogy a .NET Framework vagy a .NET Core/5+ telepítve van a rendszerén.
+
+**Van-e korlátozás a kinyerhető képkockák számára?**  
+Nincsenek inherens korlátok, de a teljesítmény a képmérettől és a rendszer erőforrásaitól függően változhat.
 
 ## Erőforrás
 - [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/)

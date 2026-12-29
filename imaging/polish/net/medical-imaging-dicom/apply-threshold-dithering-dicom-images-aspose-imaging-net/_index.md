@@ -127,20 +127,20 @@ Gotowy, aby rozwinąć swoje umiejętności przetwarzania obrazu DICOM? Wdróż 
 
 ## Sekcja FAQ
 
-1. **Czym jest dithering progowy w przetwarzaniu obrazu?**
-   - Technika ta polega na symulowaniu wielu odcieni szarości poprzez zmianę rozmieszczenia pikseli.
+**Czym jest dithering progowy w przetwarzaniu obrazu?**  
+Technika ta polega na symulowaniu wielu odcieni szarości poprzez zmianę rozmieszczenia pikseli.
 
-2. **Jak zainstalować Aspose.Imaging dla .NET?**
-   - Użyj Menedżera pakietów NuGet lub .NET CLI, jak opisano powyżej.
+**Jak zainstalować Aspose.Imaging dla .NET?**  
+Użyj Menedżera pakietów NuGet lub .NET CLI, jak opisano powyżej.
 
-3. **Czy mogę zastosować tę funkcję do innych formatów obrazów?**
-   - Tak, Aspose.Imaging obsługuje wiele formatów obrazów poza DICOM.
+**Czy mogę zastosować tę funkcję do innych formatów obrazów?**  
+Tak, Aspose.Imaging obsługuje wiele formatów obrazów poza DICOM.
 
-4. **Jakie są najczęstsze problemy występujące przy przetwarzaniu dużych obrazów?**
-   - Zarządzanie pamięcią ma kluczowe znaczenie; upewnij się, że prawidłowo pozbywasz się strumieni.
+**Jakie są najczęstsze problemy występujące przy przetwarzaniu dużych obrazów?**  
+Zarządzanie pamięcią ma kluczowe znaczenie; upewnij się, że prawidłowo pozbywasz się strumieni.
 
-5. **Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**
-   - Odwiedź fora Aspose lub zapoznaj się z ich dokumentacją, aby uzyskać wskazówki dotyczące rozwiązywania problemów.
+**Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Odwiedź fora Aspose lub zapoznaj się z ich dokumentacją, aby uzyskać wskazówki dotyczące rozwiązywania problemów.
 
 ## Zasoby
 

@@ -163,20 +163,20 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur tambahan sepe
 
 ## Bagian FAQ
 
-**Q1: Bagaimana cara memulai dengan Aspose.Imaging untuk Java?**
-- Mulailah dengan menambahkannya sebagai dependensi menggunakan Maven atau Gradle dan unduh file lisensi yang diperlukan dari situs resmi mereka.
+**Q1: Bagaimana cara memulai dengan Aspose.Imaging untuk Java?**  
+Mulailah dengan menambahkannya sebagai dependensi menggunakan Maven atau Gradle dan unduh file lisensi yang diperlukan dari situs resmi mereka.
 
-**Q2: Apa saja masalah umum saat menyimpan gambar dalam cache?**
-- Pastikan Anda memiliki cukup memori yang tersedia, terutama saat menangani gambar beresolusi tinggi. Caching dapat meningkatkan penggunaan memori secara signifikan.
+**Q2: Apa saja masalah umum saat menyimpan gambar dalam cache?**  
+Pastikan Anda memiliki cukup memori yang tersedia, terutama saat menangani gambar beresolusi tinggi. Caching dapat meningkatkan penggunaan memori secara signifikan.
 
-**Q3: Dapatkah saya menggunakan Aspose.Imaging untuk pemrosesan batch beberapa gambar?**
-- Ya, pustaka mendukung operasi batch dengan melakukan iterasi pada koleksi gambar dan menerapkan transformasi atau strategi caching yang diinginkan.
+**Q3: Dapatkah saya menggunakan Aspose.Imaging untuk pemrosesan batch beberapa gambar?**  
+Ya, pustaka mendukung operasi batch dengan melakukan iterasi pada koleksi gambar dan menerapkan transformasi atau strategi caching yang diinginkan.
 
-**Q4: Apakah Aspose.Imaging gratis untuk digunakan?**
-- Anda dapat mengunduh versi uji coba dengan kemampuan terbatas. Untuk fungsionalitas penuh, Anda perlu memperoleh lisensi.
+**Q4: Apakah Aspose.Imaging gratis untuk digunakan?**  
+Anda dapat mengunduh versi uji coba dengan kemampuan terbatas. Untuk fungsionalitas penuh, Anda perlu memperoleh lisensi.
 
-**Q5: Bagaimana cara menangani gambar dalam format berbeda menggunakan Aspose.Imaging?**
-- Pustaka ini mendukung banyak format siap pakai, yang memungkinkan konversi dan manipulasi lancar apa pun format sumbernya.
+**Q5: Bagaimana cara menangani gambar dalam format berbeda menggunakan Aspose.Imaging?**  
+Pustaka ini mendukung banyak format siap pakai, yang memungkinkan konversi dan manipulasi lancar apa pun format sumbernya.
 
 ## Sumber daya
 

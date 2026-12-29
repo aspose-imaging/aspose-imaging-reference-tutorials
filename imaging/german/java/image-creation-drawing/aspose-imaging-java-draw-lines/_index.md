@@ -207,20 +207,20 @@ In diesem Tutorial haben wir gezeigt, wie Sie Bitmap-Optionen konfigurieren und 
 
 ## FAQ-Bereich
 
-1. **Welchen Zweck hat die Festlegung von Bits pro Pixel in den Bitmap-Optionen?**
-   - Es definiert Farbtiefe und -qualität und ermöglicht bei einer Einstellung auf 32 sattere Bilder mit Alpha-Transparenz.
+**Welchen Zweck hat die Festlegung von Bits pro Pixel in den Bitmap-Optionen?**  
+Es definiert Farbtiefe und -qualität und ermöglicht bei einer Einstellung auf 32 sattere Bilder mit Alpha-Transparenz.
 
-2. **Wie kann ich die Leistung beim Zeichnen mehrerer Linien optimieren?**
-   - Verwenden `beginUpdate()` vor dem Start und `endUpdate()` nachdem Sie Ihre Zeichenvorgänge abgeschlossen haben.
+**Wie kann ich die Leistung beim Zeichnen mehrerer Linien optimieren?**  
+Verwenden `beginUpdate()` vor dem Start und `endUpdate()` nachdem Sie Ihre Zeichenvorgänge abgeschlossen haben.
 
-3. **Welche Bedeutung hat die Verwendung unterschiedlicher Pinsel in Strichzeichnungen?**
-   - Mit Pinseln können Sie den Stil anpassen, beispielsweise durch einfarbige oder gemusterte Füllungen für Linien.
+**Welche Bedeutung hat die Verwendung unterschiedlicher Pinsel in Strichzeichnungen?**  
+Mit Pinseln können Sie den Stil anpassen, beispielsweise durch einfarbige oder gemusterte Füllungen für Linien.
 
-4. **Kann ich Aspose.Imaging in andere Java-Bibliotheken integrieren?**
-   - Ja, es kann nahtlos in Projekte integriert werden, die gängige Java-Frameworks und -Bibliotheken verwenden.
+**Kann ich Aspose.Imaging in andere Java-Bibliotheken integrieren?**  
+Ja, es kann nahtlos in Projekte integriert werden, die gängige Java-Frameworks und -Bibliotheken verwenden.
 
-5. **Wie behebe ich Fehler beim Speichern eines Bildes?**
-   - Stellen Sie sicher, dass das Ausgabeverzeichnis korrekt angegeben und beschreibbar ist. Überprüfen Sie, ob während des Speichervorgangs Ausnahmen auftreten.
+**Wie behebe ich Fehler beim Speichern eines Bildes?**  
+Stellen Sie sicher, dass das Ausgabeverzeichnis korrekt angegeben und beschreibbar ist. Überprüfen Sie, ob während des Speichervorgangs Ausnahmen auftreten.
 
 ## Ressourcen
 

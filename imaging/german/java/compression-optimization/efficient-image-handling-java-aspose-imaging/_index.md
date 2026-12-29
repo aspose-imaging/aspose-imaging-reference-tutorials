@@ -239,19 +239,17 @@ A4: Verwenden Sie spezifische Options‑Klassen wie `PngOptions`, `JpegOptions` 
 **Q5: Was soll ich tun, wenn meine Bildverarbeitungs‑Anwendung langsam ist?**  
 A5: Stellen Sie sicher, dass Sie Bilder nach dem Laden cachen, effizient mit proportionalen Methoden skalieren und den Speicher effektiv verwalten, indem Sie Ressourcen zeitnah freigeben.
 
-## Frequently Asked Questions
+**Q6: Ist Aspose.Imaging für groß angelegte Batch‑Verarbeitung geeignet?**  
+A6: Absolut. Durch die Kombination von Caching mit Streaming‑APIs können Sie Tausende von Bildern mit minimalem Speicheraufwand verarbeiten.
 
-**Q: Ist Aspose.Imaging für groß angelegte Batch‑Verarbeitung geeignet?**  
-A: Absolut. Durch die Kombination von Caching mit Streaming‑APIs können Sie Tausende von Bildern mit minimalem Speicheraufwand verarbeiten.
+**Q7: Unterstützt die Bibliothek das Skalieren von animierten GIFs?**  
+A7: Ja, Aspose.Imaging kann animierte Formate verarbeiten und dabei Frame‑Daten während der Skalierung erhalten.
 
-**Q: Unterstützt die Bibliothek das Skalieren von animierten GIFs?**  
-A: Ja, Aspose.Imaging kann animierte Formate verarbeiten und dabei Frame‑Daten während der Skalierung erhalten.
+**Q8: Kann ich diesen Workflow in einen Spring‑Boot‑Service integrieren?**  
+A8: Sicherlich. Integrieren Sie den Bildverarbeitungscode einfach in ein Service‑Bean und stellen Sie REST‑Endpoints für die Optimierung on‑the‑fly bereit.
 
-**Q: Kann ich diesen Workflow in einen Spring‑Boot‑Service integrieren?**  
-A: Sicherlich. Integrieren Sie den Bildverarbeitungscode einfach in ein Service‑Bean und stellen Sie REST‑Endpoints für die Optimierung on‑the‑fly bereit.
-
-**Q: Gibt es Lizenzbeschränkungen für Entwicklung vs. Produktion?**  
-A: Die kostenlose Testversion ist uneingeschränkt für Entwicklung und Tests. Für Produktion benötigen Sie eine gekaufte Lizenz oder eine temporäre Lizenz für Kurzzeitevaluation.
+**Q9: Gibt es Lizenzbeschränkungen für Entwicklung vs. Produktion?**  
+A9: Die kostenlose Testversion ist uneingeschränkt für Entwicklung und Tests. Für Produktion benötigen Sie eine gekaufte Lizenz oder eine temporäre Lizenz für Kurzzeitevaluation.
 
 ## Conclusion
 

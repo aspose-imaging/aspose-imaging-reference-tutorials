@@ -140,16 +140,21 @@ image.Save(jpegOutputPath, options);
 Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie zarządzać przezroczystością PNG, dostosowywać opcje zapisywania obrazu i konwertować formaty obrazu za pomocą Aspose.Imaging dla .NET. Te umiejętności mogą znacznie poprawić wydajność aplikacji i komfort użytkowania. Kolejne kroki mogą obejmować eksplorację bardziej zaawansowanych funkcji Aspose.Imaging lub integrację tych możliwości z większym projektem.
 
 ## Sekcja FAQ
-1. **Jak obsługiwać różne formaty obrazów za pomocą Aspose.Imaging?**
-   - Aspose.Imaging obsługuje różne formaty, co pozwala na wszechstronną obsługę za pośrednictwem kompleksowego interfejsu API.
-2. **Czy mogę zintegrować Aspose.Imaging z rozwiązaniami do przechowywania danych w chmurze?**
-   - Tak, można ją zintegrować z usługami w chmurze w celu zarządzania obrazami przechowywanymi zdalnie.
-3. **Jakie są korzyści ze stosowania wysokiego poziomu kompresji plików PNG?**
-   - Wysoki poziom kompresji zmniejsza rozmiar plików bez znaczącego wpływu na jakość obrazu, co jest idealne do wykorzystania w Internecie.
-4. **W jaki sposób Aspose.Imaging obsługuje licencjonowanie?**
-   - Licencje można nabyć w ramach okresowych okresów próbnych lub dokonać stałego zakupu w celu odblokowania pełnego zakresu funkcji.
-5. **Czy możliwe jest zautomatyzowanie przetwarzania wsadowego obrazów za pomocą Aspose.Imaging?**
-   - Tak, jego rozbudowany interfejs API obsługuje operacje wsadowe, zwiększając wydajność w przypadku projektów na dużą skalę.
+
+**Jak obsługiwać różne formaty obrazów za pomocą Aspose.Imaging?**  
+Aspose.Imaging obsługuje różne formaty, co pozwala na wszechstronną obsługę za pośrednictwem kompleksowego interfejsu API.
+
+**Czy mogę zintegrować Aspose.Imaging z rozwiązaniami do przechowywania danych w chmurze?**  
+Tak, można ją zintegrować z usługami w chmurze w celu zarządzania obrazami przechowywanymi zdalnie.
+
+**Jakie są korzyści ze stosowania wysokiego poziomu kompresji plików PNG?**  
+Wysoki poziom kompresji zmniejsza rozmiar plików bez znaczącego wpływu na jakość obrazu, co jest idealne do wykorzystania w Internecie.
+
+**W jaki sposób Aspose.Imaging obsługuje licencjonowanie?**  
+Licencje można nabyć w ramach okresowych okresów próbnych lub dokonać stałego zakupu w celu odblokowania pełnego zakresu funkcji.
+
+**Czy możliwe jest zautomatyzowanie przetwarzania wsadowego obrazów za pomocą Aspose.Imaging?**  
+Tak, jego rozbudowany interfejs API obsługuje operacje wsadowe, zwiększając wydajność w przypadku projektów na dużą skalę.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/imaging/net/)

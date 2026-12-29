@@ -120,16 +120,21 @@ Fedezze fel az Aspose.Imaging további funkcióit a következő címen: [dokumen
 **Cselekvésre való felhívás:** Próbálja meg megvalósítani ezt a megoldást a következő projektjében a képfeldolgozási feladatok egyszerűsítése érdekében!
 
 ## GYIK szekció
-1. **Mi az Aspose.Imaging .NET-hez?**
-   - Egy olyan könyvtár, amely fejlett képfeldolgozási képességeket biztosít.
-2. **Hogyan telepíthetem az Aspose.Imaging-et?**
-   - Telepítse a NuGet csomagkezelőn vagy a .NET parancssori felületén keresztül a fent látható módon.
-3. **Használhatom az Aspose.Imaging-et kereskedelmi projektekben?**
-   - Igen, a megfelelő engedély megszerzése után.
-4. **Milyen gyakori problémák merülhetnek fel a BMP fájlok létrehozásával kapcsolatban?**
-   - Gyakori problémák közé tartoznak a helytelen könyvtárelérési utak és a nem megfelelő jogosultságok.
-5. **Hogyan optimalizálhatom a teljesítményt az Aspose.Imaging használatával?**
-   - Használjon memóriakezelési gyakorlatokat, és vegye figyelembe az aszinkron feldolgozást.
+
+**Mi az Aspose.Imaging .NET-hez?**  
+Egy olyan könyvtár, amely fejlett képfeldolgozási képességeket biztosít.
+
+**Hogyan telepíthetem az Aspose.Imaging-et?**  
+Telepítse a NuGet csomagkezelőn vagy a .NET parancssori felületén keresztül a fent látható módon.
+
+**Használhatom az Aspose.Imaging-et kereskedelmi projektekben?**  
+Igen, a megfelelő engedély megszerzése után.
+
+**Milyen gyakori problémák merülhetnek fel a BMP fájlok létrehozásával kapcsolatban?**  
+Gyakori problémák közé tartoznak a helytelen könyvtárelérési utak és a nem megfelelő jogosultságok.
+
+**Hogyan optimalizálhatom a teljesítményt az Aspose.Imaging használatával?**  
+Használjon memóriakezelési gyakorlatokat, és vegye figyelembe az aszinkron feldolgozást.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/imaging/net/)

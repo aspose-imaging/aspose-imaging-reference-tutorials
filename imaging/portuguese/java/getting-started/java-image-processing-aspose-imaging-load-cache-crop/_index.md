@@ -163,20 +163,20 @@ Como próximos passos, considere explorar recursos adicionais, como redimensiona
 
 ## Seção de perguntas frequentes
 
-**T1: Como começo a usar o Aspose.Imaging para Java?**
-- Comece adicionando-o como uma dependência usando Maven ou Gradle e baixe o arquivo de licença necessário do site oficial.
+**Como começo a usar o Aspose.Imaging para Java?**  
+Comece adicionando-o como uma dependência usando Maven ou Gradle e baixe o arquivo de licença necessário do site oficial.
 
-**P2: Quais são alguns problemas comuns ao armazenar imagens em cache?**
-- Certifique-se de ter memória suficiente disponível, especialmente ao lidar com imagens de alta resolução. O cache pode aumentar significativamente o uso de memória.
+**Quais são alguns problemas comuns ao armazenar imagens em cache?**  
+Certifique-se de ter memória suficiente disponível, especialmente ao lidar com imagens de alta resolução. O cache pode aumentar significativamente o uso de memória.
 
-**P3: Posso usar o Aspose.Imaging para processamento em lote de várias imagens?**
-- Sim, a biblioteca suporta operações em lote iterando sobre coleções de imagens e aplicando transformações desejadas ou estratégias de cache.
+**Posso usar o Aspose.Imaging para processamento em lote de várias imagens?**  
+Sim, a biblioteca suporta operações em lote iterando sobre coleções de imagens e aplicando transformações desejadas ou estratégias de cache.
 
-**Q4: O Aspose.Imaging é gratuito?**
-- Você pode baixar uma versão de teste com recursos limitados. Para obter a funcionalidade completa, você precisará adquirir uma licença.
+**O Aspose.Imaging é gratuito?**  
+Você pode baixar uma versão de teste com recursos limitados. Para obter a funcionalidade completa, você precisará adquirir uma licença.
 
-**P5: Como lidar com imagens em diferentes formatos usando o Aspose.Imaging?**
-- A biblioteca oferece suporte a vários formatos prontos para uso, permitindo conversão e manipulação perfeitas, independentemente do formato de origem.
+**Como lidar com imagens em diferentes formatos usando o Aspose.Imaging?**  
+A biblioteca oferece suporte a vários formatos prontos para uso, permitindo conversão e manipulação perfeitas, independentemente do formato de origem.
 
 ## Recursos
 

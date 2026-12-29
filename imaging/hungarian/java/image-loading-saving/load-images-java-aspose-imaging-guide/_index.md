@@ -136,20 +136,20 @@ Készen állsz, hogy a Java fejlesztésedet a következő szintre emeld? Próbá
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging Java-hoz?**
-   - Egy átfogó könyvtár, amely lehetővé teszi a robusztus képfeldolgozást és -manipulációt Java alkalmazásokban.
+**Mi az Aspose.Imaging Java-hoz?**  
+Egy átfogó könyvtár, amely lehetővé teszi a robusztus képfeldolgozást és -manipulációt Java alkalmazásokban.
 
-2. **Használhatom az Aspose.Imaging-et bármilyen IDE-vel?**
-   - Igen, zökkenőmentesen működik olyan népszerű IDE-kkel, mint az IntelliJ IDEA és az Eclipse.
+**Használhatom az Aspose.Imaging-et bármilyen IDE-vel?**  
+Igen, zökkenőmentesen működik olyan népszerű IDE-kkel, mint az IntelliJ IDEA és az Eclipse.
 
-3. **Van az Aspose.Imaging ingyenes verziója?**
-   - Ingyenes próbaverzióval kezdheted, hogy felfedezd a funkcióit.
+**Van az Aspose.Imaging ingyenes verziója?**  
+Ingyenes próbaverzióval kezdheted, hogy felfedezd a funkcióit.
 
-4. **Hogyan kezeljem a nem támogatott képformátumokat?**
-   - Győződjön meg arról, hogy a formátum támogatott, a hivatalos dokumentáció ellenőrzésével vagy a képek előzetes konvertálásával.
+**Hogyan kezeljem a nem támogatott képformátumokat?**  
+Győződjön meg arról, hogy a formátum támogatott, a hivatalos dokumentáció ellenőrzésével vagy a képek előzetes konvertálásával.
 
-5. **Melyek a legjobb gyakorlatok nagyméretű képek kezelésére?**
-   - Méretezze át és optimalizálja a képeket, használjon hatékony memóriakezelési technikákat, és fontolja meg a kötegelt feldolgozást.
+**Melyek a legjobb gyakorlatok nagyméretű képek kezelésére?**  
+Méretezze át és optimalizálja a képeket, használjon hatékony memóriakezelési technikákat, és fontolja meg a kötegelt feldolgozást.
 
 ## Erőforrás
 

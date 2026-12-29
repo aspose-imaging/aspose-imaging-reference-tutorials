@@ -189,16 +189,20 @@ Pertimbangkan untuk menjelajahi fitur-fitur Aspose.Imaging lainnya untuk lebih m
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging .NET?**
-   - Pustaka yang canggih untuk menangani berbagai tugas pemrosesan gambar dalam aplikasi .NET.
-2. **Bagaimana cara menangani kesalahan selama konversi gambar?**
-   - Terapkan blok try-catch di sekitar bagian kritis untuk menangkap dan mengelola pengecualian secara efektif.
-3. **Bisakah saya mengonversi beberapa gambar secara bersamaan?**
-   - Ya, dengan mengelola untaian terpisah atau menggunakan metode asinkron, Anda dapat memproses beberapa gambar secara serentak.
-4. **Apa persyaratan sistem untuk menjalankan Aspose.Imaging?**
-   - Pastikan .NET Framework 4.6.1+ terinstal di komputer Anda untuk kompatibilitas dengan Aspose.Imaging.
-5. **Bagaimana cara memperbarui Aspose.Imaging ke versi terbaru?**
-   - Gunakan NuGet Package Manager di Visual Studio untuk memperbarui ke rilis terbaru.
+**Apa itu Aspose.Imaging .NET?**  
+Pustaka yang canggih untuk menangani berbagai tugas pemrosesan gambar dalam aplikasi .NET.
+
+**Bagaimana cara menangani kesalahan selama konversi gambar?**  
+Terapkan blok try-catch di sekitar bagian kritis untuk menangkap dan mengelola pengecualian secara efektif.
+
+**Bisakah saya mengonversi beberapa gambar secara bersamaan?**  
+Ya, dengan mengelola untaian terpisah atau menggunakan metode asinkron, Anda dapat memproses beberapa gambar secara serentak.
+
+**Apa persyaratan sistem untuk menjalankan Aspose.Imaging?**  
+Pastikan .NET Framework 4.6.1+ terinstal di komputer Anda untuk kompatibilitas dengan Aspose.Imaging.
+
+**Bagaimana cara memperbarui Aspose.Imaging ke versi terbaru?**  
+Gunakan NuGet Package Manager di Visual Studio untuk memperbarui ke rilis terbaru.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/imaging/net/)

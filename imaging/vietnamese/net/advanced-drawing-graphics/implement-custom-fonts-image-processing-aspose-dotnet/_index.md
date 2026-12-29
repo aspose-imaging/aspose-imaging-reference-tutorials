@@ -138,16 +138,20 @@ Bây giờ bạn đã khám phá cách tận dụng Aspose.Imaging cho .NET đ�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để bắt đầu sử dụng Aspose.Imaging?**
-   - Cài đặt qua NuGet và thiết lập giấy phép như mô tả trong hướng dẫn này.
-2. **Tôi có thể sử dụng Aspose.Imaging để xử lý hàng loạt hình ảnh không?**
-   - Có, nó hỗ trợ các hoạt động hàng loạt một cách hiệu quả.
-3. **Những định dạng hình ảnh nào được hỗ trợ?**
-   - Nhiều định dạng bao gồm JPEG, PNG, GIF, TIFF và nhiều định dạng khác.
-4. **Có phiên bản miễn phí của Aspose.Imaging không?**
-   - Bạn có thể bắt đầu dùng thử miễn phí 30 ngày để kiểm tra các tính năng.
-5. **Làm thế nào để xử lý các tệp hình ảnh lớn mà không gặp phải vấn đề về bộ nhớ?**
-   - Sử dụng `using` tuyên bố về việc xử lý đúng cách và xem xét xử lý theo từng phần.
+**Làm thế nào để bắt đầu sử dụng Aspose.Imaging?**  
+Cài đặt qua NuGet và thiết lập giấy phép như mô tả trong hướng dẫn này.
+
+**Tôi có thể sử dụng Aspose.Imaging để xử lý hàng loạt hình ảnh không?**  
+Có, nó hỗ trợ các hoạt động hàng loạt một cách hiệu quả.
+
+**Những định dạng hình ảnh nào được hỗ trợ?**  
+Nhiều định dạng bao gồm JPEG, PNG, GIF, TIFF và nhiều định dạng khác.
+
+**Có phiên bản miễn phí của Aspose.Imaging không?**  
+Bạn có thể bắt đầu dùng thử miễn phí 30 ngày để kiểm tra các tính năng.
+
+**Làm thế nào để xử lý các tệp hình ảnh lớn mà không gặp phải vấn đề về bộ nhớ?**  
+Sử dụng `using` tuyên bố về việc xử lý đúng cách và xem xét xử lý theo từng phần.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)

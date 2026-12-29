@@ -168,20 +168,20 @@ Sonraki adımlar arasında Aspose.Imaging'in daha gelişmiş özelliklerini keş
 
 ## SSS Bölümü (H2)
 
-1. **Yazı tiplerinin doğru şekilde yüklendiğinden nasıl emin olabilirim?**
-   - Font dizininin erişilebilir olduğundan ve yolların doğru olduğundan emin olun.
-   
-2. **Özel bir yazı tipi bulunamazsa ne olur?**
-   - Kütüphane varsayılan sistem yazı tiplerine geri dönebilir ve bu da olası tutarsızlıklara yol açabilir.
+**Yazı tiplerinin doğru şekilde yüklendiğinden nasıl emin olabilirim?**  
+Font dizininin erişilebilir olduğundan ve yolların doğru olduğundan emin olun.
 
-3. **Bu özellik büyük resim dosyalarını verimli bir şekilde işleyebilir mi?**
-   - Evet, uygun kaynak yönetimiyle Aspose.Imaging büyük dosyaları iyi yönetir.
+**Özel bir yazı tipi bulunamazsa ne olur?**  
+Kütüphane varsayılan sistem yazı tiplerine geri dönebilir ve bu da olası tutarsızlıklara yol açabilir.
 
-4. **EMF dışında başka dosya formatları kullanmak mümkün müdür?**
-   - Kesinlikle! Aspose.Imaging çeşitli vektör ve raster formatlarını destekler.
+**Bu özellik büyük resim dosyalarını verimli bir şekilde işleyebilir mi?**  
+Evet, uygun kaynak yönetimiyle Aspose.Imaging büyük dosyaları iyi yönetir.
 
-5. **Yükleme sorunlarını nasıl giderebilirim?**
-   - Yazı tipi yollarınızı kontrol edin ve yazı tiplerinin okunabilir biçimde olduğundan emin olun (örneğin TTF, OTF).
+**EMF dışında başka dosya formatları kullanmak mümkün müdür?**  
+Kesinlikle! Aspose.Imaging çeşitli vektör ve raster formatlarını destekler.
+
+**Yükleme sorunlarını nasıl giderebilirim?**  
+Yazı tipi yollarınızı kontrol edin ve yazı tiplerinin okunabilir biçimde olduğundan emin olun (örneğin TTF, OTF).
 
 ## Kaynaklar
 

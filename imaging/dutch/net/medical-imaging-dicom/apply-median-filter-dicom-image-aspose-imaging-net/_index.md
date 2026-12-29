@@ -126,20 +126,20 @@ Klaar om je vaardigheden verder te ontwikkelen? Implementeer deze oplossing in j
 
 ## FAQ-sectie
 
-1. **Wat is een mediaanfilter?**
-   Een mediaanfilter vermindert ruis door de waarde van elke pixel te vervangen door de mediaan van zijn omgeving.
+**Wat is een mediaanfilter?**  
+Een mediaanfilter vermindert ruis door de waarde van elke pixel te vervangen door de mediaan van zijn omgeving.
 
-2. **Hoe ga ik aan de slag met Aspose.Imaging voor .NET?**
-   Installeer het via NuGet en stel uw omgeving in zoals eerder beschreven.
+**Hoe ga ik aan de slag met Aspose.Imaging voor .NET?**  
+Installeer het via NuGet en stel uw omgeving in zoals eerder beschreven.
 
-3. **Kan ik andere filters toepassen met Aspose.Imaging?**
-   Ja, Aspose.Imaging ondersteunt verschillende beeldverwerkingsbewerkingen die verder gaan dan mediaanfiltering.
+**Kan ik andere filters toepassen met Aspose.Imaging?**  
+Ja, Aspose.Imaging ondersteunt verschillende beeldverwerkingsbewerkingen die verder gaan dan mediaanfiltering.
 
-4. **Is deze methode geschikt voor alle DICOM-afbeeldingen?**
-   Algemeen toepasbaar, maar specifieke contexten kunnen een aangepaste aanpak of aanvullende voorverwerking vereisen.
+**Is deze methode geschikt voor alle DICOM-afbeeldingen?**  
+Algemeen toepasbaar, maar specifieke contexten kunnen een aangepaste aanpak of aanvullende voorverwerking vereisen.
 
-5. **Wat zijn de beperkingen bij het gebruik van Aspose.Imaging voor .NET in grote projecten?**
-   Zorg voor voldoende geheugen en verwerkingskracht voor grote bestanden. Overweeg indien nodig om taken te modulariseren.
+**Wat zijn de beperkingen bij het gebruik van Aspose.Imaging voor .NET in grote projecten?**  
+Zorg voor voldoende geheugen en verwerkingskracht voor grote bestanden. Overweeg indien nodig om taken te modulariseren.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/imaging/net/)

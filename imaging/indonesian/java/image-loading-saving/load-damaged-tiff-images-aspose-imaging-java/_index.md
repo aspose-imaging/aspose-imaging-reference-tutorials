@@ -128,20 +128,20 @@ Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
 
-1. **Apa itu Mode Pemulihan Data?**
-   - Ini adalah opsi untuk menentukan bagaimana Aspose.Imaging mencoba memulihkan data gambar yang rusak.
+**Apa itu Mode Pemulihan Data?**  
+Ini adalah opsi untuk menentukan bagaimana Aspose.Imaging mencoba memulihkan data gambar yang rusak.
 
-2. **Bisakah saya menggunakan warna latar belakang lainnya?**
-   - Ya, warna apa pun dari `Color` kelas dapat digunakan sebagai `DataBackgroundColor`.
+**Bisakah saya menggunakan warna latar belakang lainnya?**  
+Ya, warna apa pun dari `Color` kelas dapat digunakan sebagai `DataBackgroundColor`.
 
-3. **Bagaimana Aspose.Imaging menangani berkas yang rusak parah?**
-   - Ia berusaha semaksimal mungkin tetapi mungkin tidak dapat memulihkan semua rincian jika kerusakannya parah.
+**Bagaimana Aspose.Imaging menangani berkas yang rusak parah?**  
+Ia berusaha semaksimal mungkin tetapi mungkin tidak dapat memulihkan semua rincian jika kerusakannya parah.
 
-4. **Apakah ada dukungan untuk format gambar lainnya?**
-   - Ya, Aspose.Imaging mendukung berbagai format seperti JPEG, PNG, dan banyak lagi.
+**Apakah ada dukungan untuk format gambar lainnya?**  
+Ya, Aspose.Imaging mendukung berbagai format seperti JPEG, PNG, dan banyak lagi.
 
-5. **Di mana saya dapat menemukan sumber daya tambahan tentang Aspose.Imaging?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/imaging/java/) atau jelajahi bagian unduhan di [Halaman Rilis Aspose](https://releases.aspose.com/imaging/java/).
+**Di mana saya dapat menemukan sumber daya tambahan tentang Aspose.Imaging?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/imaging/java/) atau jelajahi bagian unduhan di [Halaman Rilis Aspose](https://releases.aspose.com/imaging/java/).
 
 ## Sumber daya
 

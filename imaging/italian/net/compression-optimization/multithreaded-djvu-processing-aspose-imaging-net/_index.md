@@ -163,20 +163,20 @@ Implementando l'elaborazione DJVU multithread con Aspose.Imaging .NET, è possib
 
 ## Sezione FAQ
 
-1. **Che cos'è il multithreading e perché utilizzarlo con i file DJVU?**
-   - Il multithreading consente l'esecuzione simultanea di attività, velocizzando notevolmente l'elaborazione delle immagini mediante l'utilizzo di più core della CPU.
+**Che cos'è il multithreading e perché utilizzarlo con i file DJVU?**  
+Il multithreading consente l'esecuzione simultanea di attività, velocizzando notevolmente l'elaborazione delle immagini mediante l'utilizzo di più core della CPU.
 
-2. **Come gestire le eccezioni durante l'elaborazione multithread?**
-   - Utilizzare blocchi try-catch all'interno di ogni attività per gestire in modo efficiente gli errori senza influire sugli altri thread.
+**Come gestire le eccezioni durante l'elaborazione multithread?**  
+Utilizzare blocchi try-catch all'interno di ogni attività per gestire in modo efficiente gli errori senza influire sugli altri thread.
 
-3. **Posso elaborare immagini non-DJVU utilizzando questo metodo?**
-   - Sì, Aspose.Imaging supporta vari formati; adattare il codice ai diversi tipi di input in base alle esigenze.
+**Posso elaborare immagini non-DJVU utilizzando questo metodo?**  
+Sì, Aspose.Imaging supporta vari formati; adattare il codice ai diversi tipi di input in base alle esigenze.
 
-4. **Quali sono i requisiti di sistema per prestazioni ottimali?**
-   - Si consiglia un processore multi-core e una quantità di RAM sufficiente per gestire più attività contemporaneamente.
+**Quali sono i requisiti di sistema per prestazioni ottimali?**  
+Si consiglia un processore multi-core e una quantità di RAM sufficiente per gestire più attività contemporaneamente.
 
-5. **Come posso risolvere i problemi se la mia applicazione si blocca durante l'elaborazione?**
-   - Controllare il numero di thread, garantire una corretta gestione delle risorse e implementare una registrazione dettagliata all'interno di ogni attività per il debug.
+**Come posso risolvere i problemi se la mia applicazione si blocca durante l'elaborazione?**  
+Controllare il numero di thread, garantire una corretta gestione delle risorse e implementare una registrazione dettagliata all'interno di ogni attività per il debug.
 
 ## Risorse
 - [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/net/)

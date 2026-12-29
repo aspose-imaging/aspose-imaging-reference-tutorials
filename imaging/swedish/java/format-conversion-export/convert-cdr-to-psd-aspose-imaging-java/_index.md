@@ -178,8 +178,6 @@ A: Ja, Aspose.Imaging stödjer ett brett spektrum av bildformat. Se [dokumentati
 **Q: Var kan jag hitta hjälp om jag stöter på problem?**  
 A: Besök [Aspose support‑forum](https://forum.aspose.com/c/imaging/14) för hjälp från communityn och Aspose‑experter.
 
-## Vanliga frågor
-
 **Q: Behåller konverteringen texten redigerbar?**  
 A: När den ursprungliga CDR‑filen innehåller text som separata objekt kan Aspose.Imaging bevara dem som redigerbara textlager i PSD‑filen.
 

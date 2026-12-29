@@ -167,20 +167,20 @@ Wypróbuj te rozwiązania w swoich projektach już dziś!
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Imaging dla .NET?**
-   - To potężna biblioteka do przetwarzania obrazów w aplikacjach .NET, obsługująca wiele formatów, w tym TIFF.
+**Czym jest Aspose.Imaging dla .NET?**  
+To potężna biblioteka do przetwarzania obrazów w aplikacjach .NET, obsługująca wiele formatów, w tym TIFF.
 
-2. **Jak ustawić wskazówkę dotyczącą rozmiaru bufora podczas ładowania obrazu?**
-   - Używać `LoadOptions { BufferSizeHint = <size> }` podczas dzwonienia `Image.Load`.
+**Jak ustawić wskazówkę dotyczącą rozmiaru bufora podczas ładowania obrazu?**  
+Używać `LoadOptions { BufferSizeHint = <size> }` podczas dzwonienia `Image.Load`.
 
-3. **Czy Aspose.Imaging obsługuje inne formaty obrazów niż TIFF?**
-   - Tak, obsługuje szeroką gamę formatów obrazów, w tym JPEG, PNG, BMP i inne.
+**Czy Aspose.Imaging obsługuje inne formaty obrazów niż TIFF?**  
+Tak, obsługuje szeroką gamę formatów obrazów, w tym JPEG, PNG, BMP i inne.
 
-4. **Czy korzystanie z Aspose.Imaging wiąże się z jakimiś kosztami?**
-   - Możesz zacząć od bezpłatnego okresu próbnego, ale aby korzystać ze wszystkich funkcji, może być konieczny zakup licencji.
+**Czy korzystanie z Aspose.Imaging wiąże się z jakimiś kosztami?**  
+Możesz zacząć od bezpłatnego okresu próbnego, ale aby korzystać ze wszystkich funkcji, może być konieczny zakup licencji.
 
-5. **Jakie są korzyści z zapisywania obrazów TIFF z domyślnymi opcjami?**
-   - Gwarantuje, że Twoje obrazy zachowają kompatybilność i jakość bez konieczności przeprowadzania rozległej konfiguracji.
+**Jakie są korzyści z zapisywania obrazów TIFF z domyślnymi opcjami?**  
+Gwarantuje, że Twoje obrazy zachowają kompatybilność i jakość bez konieczności przeprowadzania rozległej konfiguracji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/)

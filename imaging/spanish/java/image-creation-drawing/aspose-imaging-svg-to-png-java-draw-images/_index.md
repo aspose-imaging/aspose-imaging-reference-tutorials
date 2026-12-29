@@ -209,20 +209,20 @@ Considere explorar más funciones de Aspose.Imaging para liberar aún más poten
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Imaging para Java?**
-   - Una potente biblioteca de imágenes que proporciona capacidades avanzadas de manipulación de imágenes, incluido soporte para una amplia gama de formatos.
+**¿Qué es Aspose.Imaging para Java?**  
+Una potente biblioteca de imágenes que proporciona capacidades avanzadas de manipulación de imágenes, incluido soporte para una amplia gama de formatos.
 
-2. **¿Puedo convertir otros formatos vectoriales además de SVG usando Aspose.Imaging?**
-   - Sí, admite varios formatos de imágenes vectoriales y rasterizadas como EPS, EMF, BMP, TIFF y más.
+**¿Puedo convertir otros formatos vectoriales además de SVG usando Aspose.Imaging?**  
+Sí, admite varios formatos de imágenes vectoriales y rasterizadas como EPS, EMF, BMP, TIFF y más.
 
-3. **¿Cómo manejo los problemas de licencia con Aspose.Imaging?**
-   - Puede obtener una licencia temporal para evaluación o comprar una suscripción directamente desde su sitio web.
+**¿Cómo manejo los problemas de licencia con Aspose.Imaging?**  
+Puede obtener una licencia temporal para evaluación o comprar una suscripción directamente desde su sitio web.
 
-4. **¿Cuáles son los errores más comunes al convertir imágenes?**
-   - Asegúrese de que las rutas de los archivos de entrada sean correctas y administre los recursos de memoria de manera eficiente para evitar fugas.
+**¿Cuáles son los errores más comunes al convertir imágenes?**  
+Asegúrese de que las rutas de los archivos de entrada sean correctas y administre los recursos de memoria de manera eficiente para evitar fugas.
 
-5. **¿Es posible personalizar la calidad de la imagen durante la conversión?**
-   - Sí, ajustando las opciones de rasterización, como la resolución y la profundidad de color, para obtener resultados óptimos.
+**¿Es posible personalizar la calidad de la imagen durante la conversión?**  
+Sí, ajustando las opciones de rasterización, como la resolución y la profundidad de color, para obtener resultados óptimos.
 
 ## Recursos
 

@@ -153,20 +153,21 @@ Panduan ini telah menunjukkan kepada Anda cara menggambar kurva Bezier dengan As
 Siap menerapkan keterampilan ini? Mulailah membuat elemen grafis khusus hari ini!
 
 ## Bagian FAQ
-**Q1: Bagaimana cara menginstal Aspose.Imaging untuk .NET?**
-- Instal melalui NuGet Package Manager atau CLI menggunakan `dotnet add package Aspose.Imaging`.
 
-**Q2: Apa itu kurva Bezier, dan mengapa menggunakannya?**
-- Kurva Bezier memungkinkan transisi yang halus antar titik. Kurva ini banyak digunakan dalam desain grafis untuk presisi.
+**Q1: Bagaimana cara menginstal Aspose.Imaging untuk .NET?**  
+Instal melalui NuGet Package Manager atau CLI menggunakan `dotnet add package Aspose.Imaging`.
 
-**Q3: Dapatkah saya mengubah warna kurva Bezier?**
-- Ya, dengan memodifikasi `Pen` objek dengan warna yang berbeda.
+**Q2: Apa itu kurva Bezier, dan mengapa menggunakannya?**  
+Kurva Bezier memungkinkan transisi yang halus antar titik. Kurva ini banyak digunakan dalam desain grafis untuk presisi.
 
-**Q4: Apa saja kesalahan umum saat menggambar kurva?**
-- Masalah yang umum terjadi meliputi jalur berkas yang salah dan opsi gambar yang salah dikonfigurasi.
+**Q3: Dapatkah saya mengubah warna kurva Bezier?**  
+Ya, dengan memodifikasi `Pen` objek dengan warna yang berbeda.
 
-**Q5: Bagaimana saya dapat mempelajari lebih lanjut tentang fitur Aspose.Imaging?**
-- Jelajahi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/) untuk wawasan mendetail.
+**Q4: Apa saja kesalahan umum saat menggambar kurva?**  
+Masalah yang umum terjadi meliputi jalur berkas yang salah dan opsi gambar yang salah dikonfigurasi.
+
+**Q5: Bagaimana saya dapat mempelajari lebih lanjut tentang fitur Aspose.Imaging?**  
+Jelajahi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/) untuk wawasan mendetail.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

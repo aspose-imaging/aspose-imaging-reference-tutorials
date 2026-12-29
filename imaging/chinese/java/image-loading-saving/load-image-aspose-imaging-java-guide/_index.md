@@ -152,20 +152,20 @@ Aspose.Imaging for Java 功能多样，可用于各种场景：
 
 ## 常见问题解答部分（H2）
 
-**1. Aspose.Imaging 所需的最低 Java 版本是多少？**
-- 您至少需要 Java 8 才能有效地使用 Aspose.Imaging for Java。
+**1. Aspose.Imaging 所需的最低 Java 版本是多少？**  
+您至少需要 Java 8 才能有效地使用 Aspose.Imaging for Java。
 
-**2. 加载图片失败时如何处理异常？**
-- 在图像加载代码周围使用 try-catch 块来捕获和响应任何异常。
+**2. 加载图片失败时如何处理异常？**  
+在图像加载代码周围使用 try-catch 块来捕获和响应任何异常。
 
-**3. 我可以使用 Aspose.Imaging 从 URL 加载图像吗？**
-- 是的，但是您需要先下载图像，因为 Aspose.Imaging 对文件路径进行操作。
+**3. 我可以使用 Aspose.Imaging 从 URL 加载图像吗？**  
+是的，但是您需要先下载图像，因为 Aspose.Imaging 对文件路径进行操作。
 
-**4. 是否支持一次批量处理多张图片？**
-- 虽然单独加载很简单，但请考虑使用自定义脚本或循环来有效地处理多个文件。
+**4. 是否支持一次批量处理多张图片？**  
+虽然单独加载很简单，但请考虑使用自定义脚本或循环来有效地处理多个文件。
 
-**5. 在哪里可以找到有关 Aspose.Imaging 的更多高级教程？**
-- 访问 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/java/) 以获得全面的指南和示例。
+**5. 在哪里可以找到有关 Aspose.Imaging 的更多高级教程？**  
+访问 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/java/) 以获得全面的指南和示例。
 
 ## 资源
 

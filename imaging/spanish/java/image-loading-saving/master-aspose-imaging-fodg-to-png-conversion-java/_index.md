@@ -186,20 +186,20 @@ Próximos pasos:
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Imaging para Java?**
-   - Una biblioteca completa que admite varios formatos de imagen, lo que permite a los desarrolladores procesar imágenes mediante programación en aplicaciones Java.
+**¿Qué es Aspose.Imaging para Java?**  
+Una biblioteca completa que admite varios formatos de imagen, lo que permite a los desarrolladores procesar imágenes mediante programación en aplicaciones Java.
 
-2. **¿Puedo convertir otros tipos de archivos usando Aspose.Imaging?**
-   - Sí, Aspose.Imaging admite una amplia gama de formatos, incluidos JPEG, TIFF, BMP y más.
+**¿Puedo convertir otros tipos de archivos usando Aspose.Imaging?**  
+Sí, Aspose.Imaging admite una amplia gama de formatos, incluidos JPEG, TIFF, BMP y más.
 
-3. **¿Es Aspose.Imaging adecuado para proyectos a gran escala?**
-   - ¡Por supuesto! Está diseñado para gestionar tareas complejas de procesamiento de imágenes con eficiencia.
+**¿Es Aspose.Imaging adecuado para proyectos a gran escala?**  
+¡Por supuesto! Está diseñado para gestionar tareas complejas de procesamiento de imágenes con eficiencia.
 
-4. **¿Cómo manejo las excepciones en el procesamiento de imágenes con Aspose.Imaging?**
-   - Utilice bloques try-catch alrededor de sus operaciones de imagen para administrar las excepciones con elegancia.
+**¿Cómo manejo las excepciones en el procesamiento de imágenes con Aspose.Imaging?**  
+Utilice bloques try-catch alrededor de sus operaciones de imagen para administrar las excepciones con elegancia.
 
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Imaging para Java?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/imaging/java/) y su foro de soporte para guías completas y asistencia comunitaria.
+**¿Dónde puedo encontrar más recursos sobre Aspose.Imaging para Java?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/imaging/java/) y su foro de soporte para guías completas y asistencia comunitaria.
 
 ## Recursos
 

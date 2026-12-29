@@ -162,20 +162,20 @@ Bereit, Ihre Fähigkeiten zu erweitern? Setzen Sie diese Techniken noch heute in
 
 ## FAQ-Bereich
 
-1. **Was ist WebP und warum sollte man es verwenden?**
-   - WebP ist ein modernes Bildformat, das eine hervorragende Komprimierung für Bilder im Web ohne Qualitätseinbußen bietet.
+**Was ist WebP und warum sollte man es verwenden?**  
+WebP ist ein modernes Bildformat, das eine hervorragende Komprimierung für Bilder im Web ohne Qualitätseinbußen bietet.
 
-2. **Wie installiere ich Aspose.Imaging für .NET?**
-   - Verwenden Sie die .NET-CLI oder die Package Manager-Konsole, um das Paket zu Ihrem Projekt hinzuzufügen.
+**Wie installiere ich Aspose.Imaging für .NET?**  
+Verwenden Sie die .NET-CLI oder die Package Manager-Konsole, um das Paket zu Ihrem Projekt hinzuzufügen.
 
-3. **Kann ich Aspose.Imaging kostenlos nutzen?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen und die Funktionen erkunden.
+**Kann ich Aspose.Imaging kostenlos nutzen?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen und die Funktionen erkunden.
 
-4. **Was ist ein Hinweis zur Puffergröße in den WebP-Optionen?**
-   - Es steuert die Speichernutzung während der Bildverarbeitung und trägt so zur Leistungsoptimierung bei.
+**Was ist ein Hinweis zur Puffergröße in den WebP-Optionen?**  
+Es steuert die Speichernutzung während der Bildverarbeitung und trägt so zur Leistungsoptimierung bei.
 
-5. **Wie behebe ich Probleme bei der Bild-Erstellung?**
-   - Überprüfen Sie die Verzeichnispfade, stellen Sie sicher, dass ausreichend Speicher vorhanden ist, und passen Sie die Puffergrößen nach Bedarf an.
+**Wie behebe ich Probleme bei der Bild-Erstellung?**  
+Überprüfen Sie die Verzeichnispfade, stellen Sie sicher, dass ausreichend Speicher vorhanden ist, und passen Sie die Puffergrößen nach Bedarf an.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Imaging .NET Dokumentation](https://reference.aspose.com/imaging/net/)

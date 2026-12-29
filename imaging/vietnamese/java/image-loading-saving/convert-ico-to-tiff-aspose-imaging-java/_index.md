@@ -154,20 +154,20 @@ Bạn đã sẵn sàng thử chưa? Hãy áp dụng những gì bạn đã học
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging for Java được sử dụng để làm gì?**
-   - Aspose.Imaging for Java là một thư viện đa năng để xử lý hình ảnh ở nhiều định dạng khác nhau, lý tưởng cho các nhà phát triển cần các tính năng chỉnh sửa hình ảnh mạnh mẽ.
+**Aspose.Imaging for Java được sử dụng để làm gì?**  
+Aspose.Imaging for Java là một thư viện đa năng để xử lý hình ảnh ở nhiều định dạng khác nhau, lý tưởng cho các nhà phát triển cần các tính năng chỉnh sửa hình ảnh mạnh mẽ.
 
-2. **Tôi có thể chuyển đổi các định dạng hình ảnh khác bằng Aspose.Imaging không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh khác nhau ngoài ICO và TIFF.
+**Tôi có thể chuyển đổi các định dạng hình ảnh khác bằng Aspose.Imaging không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh khác nhau ngoài ICO và TIFF.
 
-3. **Có hỗ trợ xử lý hình ảnh hàng loạt không?**
-   - Aspose.Imaging cung cấp các công cụ để xử lý nhiều tệp hiệu quả thông qua khả năng xử lý hàng loạt.
+**Có hỗ trợ xử lý hình ảnh hàng loạt không?**  
+Aspose.Imaging cung cấp các công cụ để xử lý nhiều tệp hiệu quả thông qua khả năng xử lý hàng loạt.
 
-4. **Làm thế nào để xử lý hình ảnh lớn bằng Aspose.Imaging?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả, chẳng hạn như truyền dữ liệu hoặc sử dụng kích thước hình ảnh được tối ưu hóa.
+**Làm thế nào để xử lý hình ảnh lớn bằng Aspose.Imaging?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả, chẳng hạn như truyền dữ liệu hoặc sử dụng kích thước hình ảnh được tối ưu hóa.
 
-5. **Phiên bản dùng thử miễn phí có một số hạn chế nào?**
-   - Bản dùng thử miễn phí có thể áp dụng giới hạn sử dụng đối với một số tính năng nhất định; việc mua giấy phép tạm thời có thể cung cấp quyền truy cập đầy đủ trong quá trình thử nghiệm.
+**Phiên bản dùng thử miễn phí có một số hạn chế nào?**  
+Bản dùng thử miễn phí có thể áp dụng giới hạn sử dụng đối với một số tính năng nhất định; việc mua giấy phép tạm thời có thể cung cấp quyền truy cập đầy đủ trong quá trình thử nghiệm.
 
 ## Tài nguyên
 

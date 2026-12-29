@@ -132,20 +132,20 @@ Gotowy do wdrożenia tych rozwiązań w swoim własnym projekcie? Zacznij eksper
 
 ## Sekcja FAQ
 
-**P1: Jak skonfigurować Aspose.Imaging na komputerze Mac?**
-- O: Możesz użyć platformy .NET Core, która jest wieloplatformowa, co pozwala na uruchomienie Aspose.Imaging również w systemie macOS.
+**P1: Jak skonfigurować Aspose.Imaging na komputerze Mac?**  
+Możesz użyć platformy .NET Core, która jest wieloplatformowa, co pozwala na uruchomienie Aspose.Imaging również w systemie macOS.
 
-**P2: Czy Aspose.Imaging radzi sobie wydajnie z dużymi obrazami?**
-- O: Tak, przy odpowiednim buforowaniu i zarządzaniu pamięcią, radzi sobie efektywnie z dużymi obrazami.
+**P2: Czy Aspose.Imaging radzi sobie wydajnie z dużymi obrazami?**  
+Tak, przy odpowiednim buforowaniu i zarządzaniu pamięcią, radzi sobie efektywnie z dużymi obrazami.
 
-**P3: Czy istnieje ograniczenie liczby transformacji obrazu, jakie mogę wykonać?**
-- O: Nie ma ustalonego limitu, jednak wydajność może się różnić w zależności od zasobów systemowych.
+**P3: Czy istnieje ograniczenie liczby transformacji obrazu, jakie mogę wykonać?**  
+Nie ma ustalonego limitu, jednak wydajność może się różnić w zależności od zasobów systemowych.
 
-**P4: Gdzie mogę uzyskać pomoc, jeśli wystąpią problemy z Aspose.Imaging?**
-- A: Aby uzyskać pomoc, możesz skontaktować się z nami za pośrednictwem oficjalnego forum wsparcia.
+**P4: Gdzie mogę uzyskać pomoc, jeśli wystąpią problemy z Aspose.Imaging?**  
+Aby uzyskać pomoc, możesz skontaktować się z nami za pośrednictwem oficjalnego forum wsparcia.
 
-**P5: Jakie typowe pułapki można napotkać podczas korzystania z Aspose.Imaging dla .NET?**
-- A: Brak buforowania często używanych obrazów lub niewłaściwe zarządzanie pamięcią może prowadzić do problemów z wydajnością.
+**P5: Jakie typowe pułapki można napotkać podczas korzystania z Aspose.Imaging dla .NET?**  
+Brak buforowania często używanych obrazów lub niewłaściwe zarządzanie pamięcią może prowadzić do problemów z wydajnością.
 
 ## Zasoby
 Aby uzyskać bardziej szczegółowe informacje i zasoby, sprawdź następujące informacje:

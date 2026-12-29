@@ -128,16 +128,21 @@ Ebben az oktatóanyagban megtanultad, hogyan állíthatod be és használhatod a
 Fedezze fel az Aspose.Imaging további funkcióit, vagy integráljon más képfeldolgozási technikákat az alkalmazás képességeinek bővítéséhez.
 
 ## GYIK szekció
-1. **Mi a legjobb módja a nagy DICOM fájlok kezelésének az Aspose.Imaging segítségével?**
-   - Használjon memóriahatékony streamelési és kötegelt feldolgozási technikákat.
-2. **Átalakíthatok képeket BMP-től eltérő formátumba?**
-   - Igen, az Aspose.Imaging különféle kimeneti formátumokat támogat, például a JPEG-et és a PNG-t.
-3. **Hogyan oldhatom meg a képkonvertálás során felmerülő problémákat?**
-   - Ellenőrizze a fájlelérési utakat, győződjön meg arról, hogy a megfelelő könyvtárverziót használja, és tekintse meg a következőt: [Aspose támogatói fóruma](https://forum.aspose.com/c/imaging/14).
-4. **Alkalmas az Aspose.Imaging valós idejű alkalmazásokhoz?**
-   - Bár robusztus, érdemes megfontolni a teljesítményoptimalizálást a valós idejű feldolgozási igények kielégítése érdekében.
-5. **Milyen gyakori felhasználási esetei vannak a DICOM szürkeárnyalatos konverziónak?**
-   - Az orvostudományi kutatás, a betegadat-kezelés és a telemedicinális platformok egyaránt profitálnak az egyszerűsített képfeldolgozásból.
+
+**Mi a legjobb módja a nagy DICOM fájlok kezelésének az Aspose.Imaging segítségével?**  
+Használjon memóriahatékony streamelési és kötegelt feldolgozási technikákat.
+
+**Átalakíthatok képeket BMP-től eltérő formátumba?**  
+Igen, az Aspose.Imaging különféle kimeneti formátumokat támogat, például a JPEG-et és a PNG-t.
+
+**Hogyan oldhatom meg a képkonvertálás során felmerülő problémákat?**  
+Ellenőrizze a fájlelérési utakat, győződjön meg arról, hogy a megfelelő könyvtárverziót használja, és tekintse meg a következőt: [Aspose támogatói fóruma](https://forum.aspose.com/c/imaging/14).
+
+**Alkalmas az Aspose.Imaging valós idejű alkalmazásokhoz?**  
+Bár robusztus, érdemes megfontolni a teljesítményoptimalizálást a valós idejű feldolgozási igények kielégítése érdekében.
+
+**Milyen gyakori felhasználási esetei vannak a DICOM szürkeárnyalatos konverziónak?**  
+Az orvostudományi kutatás, a betegadat-kezelés és a telemedicinális platformok egyaránt profitálnak az egyszerűsített képfeldolgozásból.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/imaging/net/)

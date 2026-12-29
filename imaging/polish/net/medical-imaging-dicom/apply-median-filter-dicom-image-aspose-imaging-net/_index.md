@@ -126,20 +126,20 @@ Gotowy, aby rozwinąć swoje umiejętności? Wdróż to rozwiązanie w swoich pr
 
 ## Sekcja FAQ
 
-1. **Czym jest filtr medianowy?**
-   Filtr medianowy redukuje szum poprzez zastąpienie wartości każdego piksela medianą wartości z sąsiedztwa.
+**Czym jest filtr medianowy?**  
+Filtr medianowy redukuje szum poprzez zastąpienie wartości każdego piksela medianą wartości z sąsiedztwa.
 
-2. **Jak rozpocząć korzystanie z Aspose.Imaging dla .NET?**
-   Zainstaluj go za pomocą NuGet i skonfiguruj środowisko tak, jak opisano wcześniej.
+**Jak rozpocząć korzystanie z Aspose.Imaging dla .NET?**  
+Zainstaluj go za pomocą NuGet i skonfiguruj środowisko tak, jak opisano wcześniej.
 
-3. **Czy mogę stosować inne filtry za pomocą Aspose.Imaging?**
-   Tak, Aspose.Imaging obsługuje różne operacje przetwarzania obrazu wykraczające poza filtrowanie medianowe.
+**Czy mogę stosować inne filtry za pomocą Aspose.Imaging?**  
+Tak, Aspose.Imaging obsługuje różne operacje przetwarzania obrazu wykraczające poza filtrowanie medianowe.
 
-4. **Czy ta metoda nadaje się do wszystkich obrazów DICOM?**
-   Zastosowanie ogólne, jednak w konkretnych kontekstach może być konieczne zastosowanie specjalnego podejścia lub dodatkowego przetwarzania wstępnego.
+**Czy ta metoda nadaje się do wszystkich obrazów DICOM?**  
+Zastosowanie ogólne, jednak w konkretnych kontekstach może być konieczne zastosowanie specjalnego podejścia lub dodatkowego przetwarzania wstępnego.
 
-5. **Jakie są ograniczenia stosowania Aspose.Imaging dla .NET w dużych projektach?**
-   Zapewnij odpowiednią pamięć i moc przetwarzania dla dużych plików. Rozważ modułowanie zadań, jeśli to konieczne.
+**Jakie są ograniczenia stosowania Aspose.Imaging dla .NET w dużych projektach?**  
+Zapewnij odpowiednią pamięć i moc przetwarzania dla dużych plików. Rozważ modułowanie zadań, jeśli to konieczne.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/imaging/net/)

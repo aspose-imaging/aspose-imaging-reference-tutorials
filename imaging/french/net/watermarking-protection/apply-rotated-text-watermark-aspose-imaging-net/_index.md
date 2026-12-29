@@ -137,16 +137,21 @@ Vous avez appris à appliquer un filigrane textuel pivoté à une image avec Asp
 **Prochaines étapes**Essayez différentes polices, couleurs ou angles de rotation pour voir leur impact sur le rendu final. Explorez les autres fonctionnalités d'Aspose.Imaging pour enrichir vos applications.
 
 ## Section FAQ
-1. **Qu'est-ce qu'un filigrane de texte pivoté ?**
-   - Un filigrane qui apparaît sous un angle sur une image, souvent utilisé pour la marque ou la protection.
-2. **Puis-je appliquer cette méthode à d’autres types d’images ?**
-   - Oui, cela fonctionne avec différents formats pris en charge par Aspose.Imaging.
-3. **Comment changer la couleur de la police dans mon filigrane ?**
-   - Modifier le `Color` propriété de votre `SolidBrush`.
-4. **Que faire si le chemin de mon image est incorrect ?**
-   - Assurez-vous que vos chemins de fichiers sont corrects et accessibles depuis votre application.
-5. **Puis-je utiliser cette méthode pour le traitement par lots d’images ?**
-   - Oui, vous pouvez parcourir plusieurs fichiers et appliquer le filigrane à chacun d'eux.
+
+**Qu'est-ce qu'un filigrane de texte pivoté ?**  
+Un filigrane qui apparaît sous un angle sur une image, souvent utilisé pour la marque ou la protection.
+
+**Puis-je appliquer cette méthode à d’autres types d’images ?**  
+Oui, cela fonctionne avec différents formats pris en charge par Aspose.Imaging.
+
+**Comment changer la couleur de la police dans mon filigrane ?**  
+Modifier le `Color` propriété de votre `SolidBrush`.
+
+**Que faire si le chemin de mon image est incorrect ?**  
+Assurez-vous que vos chemins de fichiers sont corrects et accessibles depuis votre application.
+
+**Puis-je utiliser cette méthode pour le traitement par lots d’images ?**  
+Oui, vous pouvez parcourir plusieurs fichiers et appliquer le filigrane à chacun d'eux.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/imaging/net/)

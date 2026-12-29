@@ -128,16 +128,21 @@ Artık Aspose.Imaging for .NET ile dizinli PSD dosyaları oluşturmanın temelle
 Daha fazlasını keşfetmeye hazır mısınız? Çözümü gerçek dünya senaryosunda uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Imaging for .NET nedir?**
-   - Geliştiricilerin PSD dosyaları da dahil olmak üzere görüntü formatlarını düzenlemelerine olanak tanıyan güçlü bir kütüphane.
-2. **Aspose.Imaging'i ticari projelerde kullanabilir miyim?**
-   - Evet, ancak uygun lisansı almanız gerekecektir. [Aspose](https://purchase.aspose.com/buy).
-3. **Aspose.Imaging kullanarak PSD dosya boyutunu nasıl küçültebilirim?**
-   - Dosya boyutlarını etkili bir şekilde en aza indirmek için RLE sıkıştırmasını ve dizinli renkleri kullanın.
-4. **.NET için Aspose.Imaging'e alternatifler nelerdir?**
-   - Özel ihtiyaçlarınıza bağlı olarak ImageMagick veya Magick.NET gibi kütüphaneleri göz önünde bulundurun.
-5. **Aspose.Imaging ile büyük görselleri nasıl işleyebilirim?**
-   - Nesneleri doğru şekilde imha ederek ve etkili sıkıştırma yöntemlerini kullanarak bellek kullanımını optimize edin.
+
+**Aspose.Imaging for .NET nedir?**  
+Geliştiricilerin PSD dosyaları da dahil olmak üzere görüntü formatlarını düzenlemelerine olanak tanıyan güçlü bir kütüphane.
+
+**Aspose.Imaging'i ticari projelerde kullanabilir miyim?**  
+Evet, ancak uygun lisansı almanız gerekecektir. [Aspose](https://purchase.aspose.com/buy).
+
+**Aspose.Imaging kullanarak PSD dosya boyutunu nasıl küçültebilirim?**  
+Dosya boyutlarını etkili bir şekilde en aza indirmek için RLE sıkıştırmasını ve dizinli renkleri kullanın.
+
+**.NET için Aspose.Imaging'e alternatifler nelerdir?**  
+Özel ihtiyaçlarınıza bağlı olarak ImageMagick veya Magick.NET gibi kütüphaneleri göz önünde bulundurun.
+
+**Aspose.Imaging ile büyük görselleri nasıl işleyebilirim?**  
+Nesneleri doğru şekilde imha ederek ve etkili sıkıştırma yöntemlerini kullanarak bellek kullanımını optimize edin.
 
 ## Kaynaklar
 - **Belgeler:** [.NET için Aspose.Görüntüleme](https://reference.aspose.com/imaging/net/)

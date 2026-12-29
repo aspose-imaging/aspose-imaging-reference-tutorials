@@ -214,20 +214,20 @@ Vous avez appris à utiliser la bibliothèque Aspose.Imaging pour dessiner des l
 
 ## Section FAQ
 
-1. **Comment démarrer avec Aspose.Imaging pour Java ?**
-   - Commencez par configurer votre environnement avec les bibliothèques nécessaires et obtenez une licence pour toutes les fonctionnalités.
+**Comment démarrer avec Aspose.Imaging pour Java ?**  
+Commencez par configurer votre environnement avec les bibliothèques nécessaires et obtenez une licence pour toutes les fonctionnalités.
 
-2. **Puis-je dessiner des formes complexes à l’aide d’Aspose.Imaging ?**
-   - Oui, vous pouvez utiliser `EmfRecorderGraphics2D` pour créer des motifs complexes avec des styles et des motifs variés.
+**Puis-je dessiner des formes complexes à l’aide d’Aspose.Imaging ?**  
+Oui, vous pouvez utiliser `EmfRecorderGraphics2D` pour créer des motifs complexes avec des styles et des motifs variés.
 
-3. **Quels sont les problèmes courants lors du dessin de graphiques ?**
-   - Les problèmes courants incluent des réglages de stylet incorrects ou des dimensions de toile mal configurées. Assurez-vous que tous les paramètres correspondent à vos spécifications de conception.
+**Quels sont les problèmes courants lors du dessin de graphiques ?**  
+Les problèmes courants incluent des réglages de stylet incorrects ou des dimensions de toile mal configurées. Assurez-vous que tous les paramètres correspondent à vos spécifications de conception.
 
-4. **Comment enregistrer mes graphiques au format PDF ?**
-   - Utilisez le `EmfImage.save()` méthode avec des options appropriées pour exporter vos illustrations dans différents formats.
+**Comment enregistrer mes graphiques au format PDF ?**  
+Utilisez le `EmfImage.save()` méthode avec des options appropriées pour exporter vos illustrations dans différents formats.
 
-5. **Aspose.Imaging est-il adapté aux applications hautes performances ?**
-   - Oui, il est optimisé pour les performances ; cependant, assurez-vous de suivre les meilleures pratiques en matière de gestion de la mémoire et des ressources.
+**Aspose.Imaging est-il adapté aux applications hautes performances ?**  
+Oui, il est optimisé pour les performances ; cependant, assurez-vous de suivre les meilleures pratiques en matière de gestion de la mémoire et des ressources.
 
 ## Ressources
 

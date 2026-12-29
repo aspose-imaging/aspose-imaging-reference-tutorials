@@ -155,20 +155,20 @@ Aby dalej odkrywać możliwości Aspose.Imaging, rozważ wypróbowanie innych fu
 
 ## Sekcja FAQ
 
-1. **Czym jest plik DICOM?**
-   - Plik DICOM (Digital Imaging and Communications in Medicine) służy do przechowywania informacji z zakresu obrazowania medycznego oraz danych pacjenta.
+**Czym jest plik DICOM?**  
+Plik DICOM (Digital Imaging and Communications in Medicine) służy do przechowywania informacji z zakresu obrazowania medycznego oraz danych pacjenta.
 
-2. **Dlaczego warto stosować metodę Otsu do binaryzacji?**
-   - Funkcja progowania Otsu automatycznie oblicza optymalną globalną wartość progową, idealną do oddzielenia pierwszego planu od tła.
+**Dlaczego warto stosować metodę Otsu do binaryzacji?**  
+Funkcja progowania Otsu automatycznie oblicza optymalną globalną wartość progową, idealną do oddzielenia pierwszego planu od tła.
 
-3. **Czy mogę przetwarzać wiele obrazów jednocześnie?**
-   - Tak, można przechodzić przez katalogi i stosować te metody do przetwarzania wsadowego obrazów.
+**Czy mogę przetwarzać wiele obrazów jednocześnie?**  
+Tak, można przechodzić przez katalogi i stosować te metody do przetwarzania wsadowego obrazów.
 
-4. **Jak radzić sobie z błędami podczas przetwarzania obrazu?**
-   - Zaimplementuj w kodzie bloki try-catch, aby sprawnie zarządzać wyjątkami.
+**Jak radzić sobie z błędami podczas przetwarzania obrazu?**  
+Zaimplementuj w kodzie bloki try-catch, aby sprawnie zarządzać wyjątkami.
 
-5. **Czy Aspose.Imaging for Java nadaje się do zastosowań w obrazowaniu medycznym o dużej objętości?**
-   - Oczywiście! Jest zoptymalizowany pod kątem wydajności, co czyni go idealnym do wydajnego przetwarzania dużych ilości obrazów.
+**Czy Aspose.Imaging for Java nadaje się do zastosowań w obrazowaniu medycznym o dużej objętości?**  
+Oczywiście! Jest zoptymalizowany pod kątem wydajności, co czyni go idealnym do wydajnego przetwarzania dużych ilości obrazów.
 
 ## Zasoby
 

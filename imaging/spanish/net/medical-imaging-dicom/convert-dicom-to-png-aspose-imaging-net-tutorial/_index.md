@@ -125,20 +125,20 @@ Explore características adicionales de Aspose.Imaging, como la transformación 
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Cuál es la mejor manera de manejar archivos DICOM grandes?**
-- Utilice técnicas de gestión de memoria eficientes y considere procesar las imágenes en fragmentos si es necesario.
+**¿Cuál es la mejor manera de manejar archivos DICOM grandes?**  
+Utilice técnicas de gestión de memoria eficientes y considere procesar las imágenes en fragmentos si es necesario.
 
-**P2: ¿Puedo convertir varias páginas DICOM a la vez?**
-- Sí, Aspose.Imaging admite archivos DICOM multifotograma. Puede iterar sobre los fotogramas y guardarlos individualmente o como parte de un conjunto de imágenes más grande.
+**¿Puedo convertir varias páginas DICOM a la vez?**  
+Sí, Aspose.Imaging admite archivos DICOM multifotograma. Puede iterar sobre los fotogramas y guardarlos individualmente o como parte de un conjunto de imágenes más grande.
 
-**P3: ¿Qué debo hacer si falla la conversión?**
-- Verifique si hay errores al cargar y guardar archivos. Asegúrese de que sus archivos DICOM sean accesibles y no estén dañados.
+**¿Qué debo hacer si falla la conversión?**  
+Verifique si hay errores al cargar y guardar archivos. Asegúrese de que sus archivos DICOM sean accesibles y no estén dañados.
 
-**P4: ¿Cómo puedo optimizar aún más la calidad de salida PNG?**
-- Ajustar `PngOptions` configuraciones como profundidad de color, nivel de compresión y resolución para adaptarse a sus necesidades.
+**¿Cómo puedo optimizar aún más la calidad de salida PNG?**  
+Ajustar `PngOptions` configuraciones como profundidad de color, nivel de compresión y resolución para adaptarse a sus necesidades.
 
-**Q5: ¿Es posible integrar esta conversión en una aplicación web?**
-- Por supuesto. Aspose.Imaging para .NET funciona bien en entornos ASP.NET, lo que permite el procesamiento de imágenes del lado del servidor.
+**¿Es posible integrar esta conversión en una aplicación web?**  
+Por supuesto. Aspose.Imaging para .NET funciona bien en entornos ASP.NET, lo que permite el procesamiento de imágenes del lado del servidor.
 
 ## Recursos
 

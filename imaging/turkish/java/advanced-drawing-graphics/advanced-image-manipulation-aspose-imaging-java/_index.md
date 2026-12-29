@@ -267,8 +267,6 @@ C: Kütüphanenin renk dönüşüm yardımcılarını kullanın—`convertToGray
 **S: Şeffaf PNG'ler kaydederken dikkat edilmesi gereken tuzaklar var mı?**  
 C: `PngOptions` kullandığınızdan ve hedef dosya uzantısının `.png` olduğundan emin olun. JPEG'e kaydetmek alfa kanalını yok sayar.
 
-## SSS
-
 **S: Bu kodu bir Spring Boot mikro hizmetinde kullanabilir miyim?**  
 C: Evet, Aspose.Imaging saf Java olduğundan Spring Boot içinde sorunsuz çalışır; sadece Maven/Gradle bağımlılığını ve geçerli bir lisansı eklemeniz yeterlidir.
 

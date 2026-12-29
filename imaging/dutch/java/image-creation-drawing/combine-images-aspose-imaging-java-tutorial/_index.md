@@ -150,20 +150,20 @@ Klaar om te beginnen met implementeren? Duik vol vertrouwen in de wereld van bee
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Imaging voor Java?**  
-   Een krachtige bibliotheek voor beeldmanipulatie in Java-toepassingen.
+**Wat is Aspose.Imaging voor Java?**  
+Een krachtige bibliotheek voor beeldmanipulatie in Java-toepassingen.
 
-2. **Hoe combineer ik meer dan twee afbeeldingen?**  
-   Breid de tekenlogica uit door indien nodig extra afbeeldingen te laden en te positioneren.
+**Hoe combineer ik meer dan twee afbeeldingen?**  
+Breid de tekenlogica uit door indien nodig extra afbeeldingen te laden en te positioneren.
 
-3. **Kan ik dit met andere afbeeldingsformaten gebruiken?**  
-   Ja, Aspose.Imaging ondersteunt verschillende formaten naast JPEG.
+**Kan ik dit met andere afbeeldingsformaten gebruiken?**  
+Ja, Aspose.Imaging ondersteunt verschillende formaten naast JPEG.
 
-4. **Wat moet ik doen als mijn applicatie crasht vanwege geheugenproblemen?**  
-   Zorg voor efficiënt beheer van de middelen door alle `Image` instanties na verwerking.
+**Wat moet ik doen als mijn applicatie crasht vanwege geheugenproblemen?**  
+Zorg voor efficiënt beheer van de middelen door alle `Image` instanties na verwerking.
 
-5. **Waar kan ik meer documentatie vinden?**  
-   Bezoek de [Aspose.Imaging voor Java-documentatie](https://reference.aspose.com/imaging/java/) voor gedetailleerde informatie en voorbeelden.
+**Waar kan ik meer documentatie vinden?**  
+Bezoek de [Aspose.Imaging voor Java-documentatie](https://reference.aspose.com/imaging/java/) voor gedetailleerde informatie en voorbeelden.
 
 ## Bronnen
 

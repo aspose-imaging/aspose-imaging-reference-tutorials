@@ -110,16 +110,22 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak mierzyć wymiary
 - Eksperymentuj z różnymi czcionkami i rozmiarami.
 - Zintegruj pomiar tekstu z większym projektem obejmującym manipulację obrazem lub dynamiczne generowanie treści.
 ## Sekcja FAQ
-1. **Jaki jest najlepszy sposób radzenia sobie z błędami ładowania czcionek?**
-   - Sprawdź, czy wszystkie niestandardowe czcionki są prawidłowo zainstalowane w systemie.
-2. **Jak mogę dokładnie zmierzyć ciągi wieloliniowe?**
-   - Wykorzystać `StringFormat` ustawienia, takie jak odstępy między wierszami i wyrównanie, umożliwiają precyzyjny pomiar.
-3. **Czy Aspose.Imaging nadaje się do obrazów o wysokiej rozdzielczości?**
-   - Tak, obsługuje różne formaty obrazów i rozdzielczości.
-4. **Czy mogę użyć tej metody w aplikacji internetowej?**
-   - Oczywiście! Upewnij się, że środowisko serwera jest poprawnie skonfigurowane do obsługi bibliotek .NET.
-5. **Jakie są najczęstsze pułapki przy pomiarze wymiarów tekstu?**
-   - Zapomnienie o usunięciu obiektów graficznych może doprowadzić do wycieków pamięci, dlatego zawsze czyść zasoby.
+
+**Jaki jest najlepszy sposób radzenia sobie z błędami ładowania czcionek?**  
+Sprawdź, czy wszystkie niestandardowe czcionki są prawidłowo zainstalowane w systemie.
+
+**Jak mogę dokładnie zmierzyć ciągi wieloliniowe?**  
+Wykorzystać `StringFormat` ustawienia, takie jak odstępy między wierszami i wyrównanie, umożliwiają precyzyjny pomiar.
+
+**Czy Aspose.Imaging nadaje się do obrazów o wysokiej rozdzielczości?**  
+Tak, obsługuje różne formaty obrazów i rozdzielczości.
+
+**Czy mogę użyć tej metody w aplikacji internetowej?**  
+Oczywiście! Upewnij się, że środowisko serwera jest poprawnie skonfigurowane do obsługi bibliotek .NET.
+
+**Jakie są najczęstsze pułapki przy pomiarze wymiarów tekstu?**  
+Zapomnienie o usunięciu obiektów graficznych może doprowadzić do wycieków pamięci, dlatego zawsze czyść zasoby.
+
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/imaging/net/)
 - [Pobierz Aspose.Imaging dla .NET](https://releases.aspose.com/imaging/net/)

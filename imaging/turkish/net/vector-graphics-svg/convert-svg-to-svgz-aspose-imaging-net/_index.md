@@ -126,17 +126,20 @@ Aspose.Imaging for .NET kullanarak bir SVG dosyasını sıkıştırılmış SVGZ
 
 ## SSS Bölümü
 
-1. **SVGZ nedir?**
-   - SVGZ, vektörel grafiklerin kalitesini korurken dosya boyutunu küçülten SVG dosyalarının sıkıştırılmış halidir.
-   
-2. **Aspose.Imaging'i ücretsiz kullanabilir miyim?**
-   - Evet, temel özellikleri test etmek için ücretsiz denemeye başlayabilirsiniz.
-3. **Büyük miktardaki görselleri nasıl idare edebilirim?**
-   - Her görüntüyü optimize edin ve verimli bellek yönetimi uygulamalarının yerinde olduğundan emin olun.
-4. **SVGZ tüm tarayıcılarda yaygın olarak destekleniyor mu?**
-   - Çoğu modern tarayıcı SVGZ'yi destekler; ancak hedef kitlenizin cihazlarıyla uyumluluğunu doğrulayın.
-5. **Aspose.Imaging'i kullanarak diğer görüntü formatlarını sıkıştırabilir miyim?**
-   - Evet, Aspose.Imaging sıkıştırma ve düzenleme görevleri için çeşitli görüntü formatlarını destekler.
+**SVGZ nedir?**  
+SVGZ, vektörel grafiklerin kalitesini korurken dosya boyutunu küçülten SVG dosyalarının sıkıştırılmış halidir.
+
+**Aspose.Imaging'i ücretsiz kullanabilir miyim?**  
+Evet, temel özellikleri test etmek için ücretsiz denemeye başlayabilirsiniz.
+
+**Büyük miktardaki görselleri nasıl idare edebilirim?**  
+Her görüntüyü optimize edin ve verimli bellek yönetimi uygulamalarının yerinde olduğundan emin olun.
+
+**SVGZ tüm tarayıcılarda yaygın olarak destekleniyor mu?**  
+Çoğu modern tarayıcı SVGZ'yi destekler; ancak hedef kitlenizin cihazlarıyla uyumluluğunu doğrulayın.
+
+**Aspose.Imaging'i kullanarak diğer görüntü formatlarını sıkıştırabilir miyim?**  
+Evet, Aspose.Imaging sıkıştırma ve düzenleme görevleri için çeşitli görüntü formatlarını destekler.
 
 ## Kaynaklar
 - [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/)

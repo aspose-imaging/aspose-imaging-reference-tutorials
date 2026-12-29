@@ -122,20 +122,21 @@ Ontdek de extra functies van de Aspose.Imaging-bibliotheek of breid deze tutoria
 Klaar om te beginnen met converteren? Ga naar [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/) voor meer gedetailleerde informatie!
 
 ## FAQ-sectie
-1. **Kan ik andere afbeeldingformaten converteren met Aspose.Imaging?**
-   - Ja, Aspose.Imaging ondersteunt verschillende raster- en vectorformaten naast GIF's.
 
-2. **Zit er een limiet aan het aantal afbeeldingen dat ik tegelijk kan converteren?**
-   - Er bestaat geen specifieke limiet, maar de prestaties kunnen variëren afhankelijk van de systeembronnen.
+**Kan ik andere afbeeldingformaten converteren met Aspose.Imaging?**  
+Ja, Aspose.Imaging ondersteunt verschillende raster- en vectorformaten naast GIF's.
 
-3. **Hoe ga ik om met licenties voor commerciële projecten?**
-   - Vraag een commerciële licentie aan via de aankooppagina van Aspose om eventuele evaluatiebeperkingen te verwijderen.
+**Zit er een limiet aan het aantal afbeeldingen dat ik tegelijk kan converteren?**  
+Er bestaat geen specifieke limiet, maar de prestaties kunnen variëren afhankelijk van de systeembronnen.
 
-4. **Wat moet ik doen als mijn PDF-uitvoer niet aan mijn verwachtingen voldoet?**
-   - Controleer uw `PdfOptions` instellingen en zorg ervoor dat de kwaliteit van de invoerafbeelding aan uw vereisten voldoet.
+**Hoe ga ik om met licenties voor commerciële projecten?**  
+Vraag een commerciële licentie aan via de aankooppagina van Aspose om eventuele evaluatiebeperkingen te verwijderen.
 
-5. **Kan ik dit proces automatiseren voor batchconversies?**
-   - Jazeker, u kunt door meerdere afbeeldingen in een map heen loopen om batchverwerking uit te voeren.
+**Wat moet ik doen als mijn PDF-uitvoer niet aan mijn verwachtingen voldoet?**  
+Controleer uw `PdfOptions` instellingen en zorg ervoor dat de kwaliteit van de invoerafbeelding aan uw vereisten voldoet.
+
+**Kan ik dit proces automatiseren voor batchconversies?**  
+Jazeker, u kunt door meerdere afbeeldingen in een map heen loopen om batchverwerking uit te voeren.
 
 ## Bronnen
 - [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/)

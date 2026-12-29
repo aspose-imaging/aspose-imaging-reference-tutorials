@@ -141,20 +141,20 @@ Khám phá các khả năng bổ sung bằng cách tìm hiểu sâu hơn [Tài l
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để xử lý hình ảnh trong các ứng dụng .NET, hỗ trợ nhiều định dạng và thao tác khác nhau.
+**Aspose.Imaging dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để xử lý hình ảnh trong các ứng dụng .NET, hỗ trợ nhiều định dạng và thao tác khác nhau.
 
-2. **Làm thế nào để cài đặt Aspose.Imaging?**
-   - Sử dụng .NET CLI hoặc Package Manager để thêm nó vào dự án của bạn như đã nêu chi tiết ở trên.
+**Làm thế nào để cài đặt Aspose.Imaging?**  
+Sử dụng .NET CLI hoặc Package Manager để thêm nó vào dự án của bạn như đã nêu chi tiết ở trên.
 
-3. **Tôi có thể sử dụng Aspose.Imaging mà không cần mua giấy phép không?**
-   - Có, nhưng có hạn chế trong quá trình đánh giá.
+**Tôi có thể sử dụng Aspose.Imaging mà không cần mua giấy phép không?**  
+Có, nhưng có hạn chế trong quá trình đánh giá.
 
-4. **Aspose.Imaging hỗ trợ những định dạng hình ảnh nào?**
-   - Nó hỗ trợ nhiều định dạng bao gồm JPEG, PNG, BMP và nhiều định dạng khác.
+**Aspose.Imaging hỗ trợ những định dạng hình ảnh nào?**  
+Nó hỗ trợ nhiều định dạng bao gồm JPEG, PNG, BMP và nhiều định dạng khác.
 
-5. **Làm thế nào để xử lý hình ảnh lớn một cách hiệu quả?**
-   - Sử dụng các biện pháp quản lý bộ nhớ tốt nhất như `using` tuyên bố về việc xử lý tài nguyên.
+**Làm thế nào để xử lý hình ảnh lớn một cách hiệu quả?**  
+Sử dụng các biện pháp quản lý bộ nhớ tốt nhất như `using` tuyên bố về việc xử lý tài nguyên.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)

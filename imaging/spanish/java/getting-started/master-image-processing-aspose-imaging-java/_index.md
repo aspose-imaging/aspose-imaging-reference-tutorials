@@ -189,19 +189,19 @@ Ya dominas el redimensionamiento de imágenes JPG y la creación de archivos TIF
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Imaging?**  
-   Una potente biblioteca para gestionar diversas tareas de procesamiento de imágenes en aplicaciones Java.
+**¿Qué es Aspose.Imaging?**  
+Una potente biblioteca para gestionar diversas tareas de procesamiento de imágenes en aplicaciones Java.
 
-2. **¿Cómo instalo Aspose.Imaging para Java usando Maven?**  
-   Agregue el fragmento de dependencia proporcionado anteriormente a su `pom.xml`.
+**¿Cómo instalo Aspose.Imaging para Java usando Maven?**  
+Agregue el fragmento de dependencia proporcionado anteriormente a su `pom.xml`.
 
-3. **¿Puedo cambiar el tamaño de imágenes que no sean JPG?**  
-   Sí, Aspose.Imaging admite múltiples formatos, incluidos PNG y BMP.
+**¿Puedo cambiar el tamaño de imágenes que no sean JPG?**  
+Sí, Aspose.Imaging admite múltiples formatos, incluidos PNG y BMP.
 
-4. **¿Qué es el remuestreo del vecino más cercano?**  
-   Un método que conserva los bordes duros al seleccionar el valor de píxel más cercano durante el cambio de tamaño.
+**¿Qué es el remuestreo del vecino más cercano?**  
+Un método que conserva los bordes duros al seleccionar el valor de píxel más cercano durante el cambio de tamaño.
 
-5. **¿Cómo mejoran los marcos TIFF la gestión de imágenes?**  
-   Al consolidar varias imágenes en un solo archivo, se facilita el manejo y la distribución de grandes colecciones de imágenes relacionadas.
+**¿Cómo mejoran los marcos TIFF la gestión de imágenes?**  
+Al consolidar varias imágenes en un solo archivo, se facilita el manejo y la distribución de grandes colecciones de imágenes relacionadas.
 
 Para obtener más recursos, consulte Aspose.Imaging. [documentación](https://reference.aspose.com/imaging/java/) y explorar sus [página de descarga](https://releases.aspose.com/imaging/java/) Para obtener las últimas actualizaciones. Para cualquier consulta de soporte, visite [Foro de Aspose](https://forum.aspose.com/c/imaging/14).

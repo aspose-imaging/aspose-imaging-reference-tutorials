@@ -188,16 +188,14 @@ vectorRasterizationOptions.setPageHeight(768);
 **问：如果遇到问题，在哪里可以获取帮助？**  
 答：访问 [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14)，获取社区和 Aspose 专家的帮助。
 
-## 常见问题
+**问: 转换后文本是否保持可编辑？**  
+答: 当原始 CDR 中的文本以独立对象存在时，Aspose.Imaging 可以将其保留为 PSD 中的可编辑文本图层。
 
-**问：转换后文本是否保持可编辑？**  
-答：当原始 CDR 中的文本以独立对象存在时，Aspose.Imaging 可以将其保留为 PSD 中的可编辑文本图层。
+**问: 可以为输出的 PSD 指定不同的色彩配置文件吗？**  
+答: 可以，在保存文件前通过 `PsdOptions` 设置色彩配置文件。
 
-**问：可以为输出的 PSD 指定不同的色彩配置文件吗？**  
-答：可以，在保存文件前通过 `PsdOptions` 设置色彩配置文件。
-
-**问：是否可以将 CDR 转换为其他 Adobe 格式，如 PDF？**  
-答：完全可以 —— Aspose.Imaging 还支持转换为 PDF、PNG、JPEG 等多种格式。
+**问: 是否可以将 CDR 转换为其他 Adobe 格式，如 PDF？**  
+答: 完全可以 —— Aspose.Imaging 还支持转换为 PDF、PNG、JPEG 等多种格式。
 
 ## 资源
 

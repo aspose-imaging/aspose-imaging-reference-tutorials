@@ -160,20 +160,20 @@ Prêt à l'essayer ? Implémentez la solution dans votre projet dès aujourd'hu
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Imaging pour .NET ?**
-   Vous pouvez utiliser le gestionnaire de packages NuGet ou les commandes CLI .NET comme indiqué précédemment.
+**Comment installer Aspose.Imaging pour .NET ?**  
+Vous pouvez utiliser le gestionnaire de packages NuGet ou les commandes CLI .NET comme indiqué précédemment.
 
-2. **Quels formats de fichiers Aspose.Imaging prend-il en charge ?**
-   Il prend en charge plus de 100 formats de fichiers, y compris les plus populaires comme PNG, JPEG, SVG, etc.
+**Quels formats de fichiers Aspose.Imaging prend-il en charge ?**  
+Il prend en charge plus de 100 formats de fichiers, y compris les plus populaires comme PNG, JPEG, SVG, etc.
 
-3. **Puis-je modifier des fichiers SVG existants avec des images raster en utilisant cette méthode ?**
-   Oui, vous pouvez charger un SVG existant et dessiner des images raster dessus comme démontré.
+**Puis-je modifier des fichiers SVG existants avec des images raster en utilisant cette méthode ?**  
+Oui, vous pouvez charger un SVG existant et dessiner des images raster dessus comme démontré.
 
-4. **Existe-t-il une limite à la taille des images que je peux traiter ?**
-   Bien qu'Aspose.Imaging gère efficacement les fichiers volumineux, tenez toujours compte des limites de la mémoire système lorsque vous travaillez avec des images à très haute résolution.
+**Existe-t-il une limite à la taille des images que je peux traiter ?**  
+Bien qu'Aspose.Imaging gère efficacement les fichiers volumineux, tenez toujours compte des limites de la mémoire système lorsque vous travaillez avec des images à très haute résolution.
 
-5. **Comment gérer les erreurs lors du traitement d’image ?**
-   Utilisez des blocs try-catch autour de votre code pour gérer les exceptions et garantir une élimination appropriée des ressources.
+**Comment gérer les erreurs lors du traitement d’image ?**  
+Utilisez des blocs try-catch autour de votre code pour gérer les exceptions et garantir une élimination appropriée des ressources.
 
 ## Ressources
 

@@ -176,20 +176,20 @@ try (Image image = Image.load("YOUR_DOCUMENT_DIRECTORY/input.wmf")) {
 
 ## 常見問題部分
 
-1. **如果 PDF 輸出看起來扭曲了怎麼辦？**
-   - 確保光柵化尺寸與 WMF 檔案的縱橫比相符。
-   
-2. **我可以使用 Aspose.Imaging 轉換其他向量格式嗎？**
-   - 是的，Aspose.Imaging 支援多種圖像和向量格式。
+**如果 PDF 輸出看起來扭曲了怎麼辦？**  
+確保光柵化尺寸與 WMF 檔案的縱橫比相符。
 
-3. **如何更改 PDF 輸出中的背景顏色？**
-   - 使用 `wmfRasterizationOptions.setBackgroundColor(Color.YOUR_CHOICE)` 進行客製化。
+**我可以使用 Aspose.Imaging 轉換其他向量格式嗎？**  
+是的，Aspose.Imaging 支援多種圖像和向量格式。
 
-4. **是否可以批次轉換多個 WMF 檔案？**
-   - 是的，您可以循環遍歷 WMF 檔案目錄並套用相同的轉換過程。
+**如何更改 PDF 輸出中的背景顏色？**  
+使用 `wmfRasterizationOptions.setBackgroundColor(Color.YOUR_CHOICE)` 進行客製化。
 
-5. **如何處理圖像載入或儲存期間的錯誤？**
-   - 圍繞檔案操作實作 try-catch 區塊以優雅地管理異常。
+**是否可以批次轉換多個 WMF 檔案？**  
+是的，您可以循環遍歷 WMF 檔案目錄並套用相同的轉換過程。
+
+**如何處理圖像載入或儲存期間的錯誤？**  
+圍繞檔案操作實作 try-catch 區塊以優雅地管理異常。
 
 ## 資源
 

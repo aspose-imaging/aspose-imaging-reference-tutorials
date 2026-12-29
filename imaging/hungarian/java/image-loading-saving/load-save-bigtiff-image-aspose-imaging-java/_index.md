@@ -164,20 +164,20 @@ A képességeid további bővítéséhez fedezd fel az Aspose.Imaging további f
 
 ## GYIK szekció
 
-1. **Mi az a BigTIFF fájl?**
-   - A BigTIFF fájl a TIFF formátum kiterjesztése, amely nagyobb fájlméreteket tesz lehetővé a 64 bites eltolások támogatásával.
+**Mi az a BigTIFF fájl?**  
+A BigTIFF fájl a TIFF formátum kiterjesztése, amely nagyobb fájlméreteket tesz lehetővé a 64 bites eltolások támogatásával.
 
-2. **Hogyan telepíthetem az Aspose.Imaging programot Java-hoz Maven vagy Gradle használatával?**
-   - Adja hozzá a függőséget a `pom.xml` vagy `build.gradle` ahogy a beállítási részben látható.
+**Hogyan telepíthetem az Aspose.Imaging programot Java-hoz Maven vagy Gradle használatával?**  
+Adja hozzá a függőséget a `pom.xml` vagy `build.gradle` ahogy a beállítási részben látható.
 
-3. **Használhatom az Aspose.Imaging-et licenc nélkül?**
-   - Ingyenes próbaverzióval kezdheted, de egyes funkciók korlátozottak lehetnek, amíg be nem szerzed a teljes licencet.
+**Használhatom az Aspose.Imaging-et licenc nélkül?**  
+Ingyenes próbaverzióval kezdheted, de egyes funkciók korlátozottak lehetnek, amíg be nem szerzed a teljes licencet.
 
-4. **Milyen formátumokba menthetek BigTIFF képeket az Aspose.Imaging használatával?**
-   - A BigTIFF képeket különféle TIFF alformátumokba, például TiffLzwRgba, valamint az Aspose.Imaging által támogatott egyéb képformátumokba konvertálhatja és mentheti.
+**Milyen formátumokba menthetek BigTIFF képeket az Aspose.Imaging használatával?**  
+A BigTIFF képeket különféle TIFF alformátumokba, például TiffLzwRgba, valamint az Aspose.Imaging által támogatott egyéb képformátumokba konvertálhatja és mentheti.
 
-5. **Hogyan kezeljem a hibákat képek Aspose.Imaging segítségével történő betöltésekor vagy mentésekor?**
-   - A try-catch blokkok segítségével hatékonyan kezelheted a kivételeket, biztosítva, hogy az alkalmazásod szabályosan kezelje a fájlokkal kapcsolatos problémákat.
+**Hogyan kezeljem a hibákat képek Aspose.Imaging segítségével történő betöltésekor vagy mentésekor?**  
+A try-catch blokkok segítségével hatékonyan kezelheted a kivételeket, biztosítva, hogy az alkalmazásod szabályosan kezelje a fájlokkal kapcsolatos problémákat.
 
 ## Erőforrás
 

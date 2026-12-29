@@ -160,16 +160,20 @@ Sind Sie bereit, diese Lösungen zu implementieren? Experimentieren Sie mit vers
 
 ## FAQ-Bereich
 
-1. **Wie stelle ich die Framedauer nur für bestimmte Frames ein?**
-   - Verwenden `((GifFrameBlock)image.Pages[frameIndex]).FrameTime = milliseconds;` um einzelne Frames anzusprechen.
-2. **Kann ich Aspose.Imaging zunächst ohne Lizenz verwenden?**
-   - Ja, beginnen Sie mit einer kostenlosen Testversion und erwerben Sie später je nach Bedarf eine temporäre oder Volllizenz.
-3. **Welche Vorteile bietet das Festlegen einer Schleifenanzahl in GIFs?**
-   - Es ermöglicht eine präzise Steuerung der Wiedergabedauer von Animationen, was bei sich wiederholenden visuellen Hinweisen nützlich ist.
-4. **Ist es möglich, Dateien nach der Verarbeitung programmgesteuert zu löschen?**
-   - Ja, Dateiexistenz prüfen und verwenden `File.Delete()` um sie automatisch zu entfernen.
-5. **Was muss ich hinsichtlich der Leistung beachten, wenn ich Aspose.Imaging in großen Projekten verwende?**
-   - Optimieren Sie die Ressourcennutzung, indem Sie den Speicher effektiv verwalten und die .NET-Richtlinien befolgen.
+**Wie stelle ich die Framedauer nur für bestimmte Frames ein?**  
+Verwenden `((GifFrameBlock)image.Pages[frameIndex]).FrameTime = milliseconds;` um einzelne Frames anzusprechen.
+
+**Kann ich Aspose.Imaging zunächst ohne Lizenz verwenden?**  
+Ja, beginnen Sie mit einer kostenlosen Testversion und erwerben Sie später je nach Bedarf eine temporäre oder Volllizenz.
+
+**Welche Vorteile bietet das Festlegen einer Schleifenanzahl in GIFs?**  
+Es ermöglicht eine präzise Steuerung der Wiedergabedauer von Animationen, was bei sich wiederholenden visuellen Hinweisen nützlich ist.
+
+**Ist es möglich, Dateien nach der Verarbeitung programmgesteuert zu löschen?**  
+Ja, Dateiexistenz prüfen und verwenden `File.Delete()` um sie automatisch zu entfernen.
+
+**Was muss ich hinsichtlich der Leistung beachten, wenn ich Aspose.Imaging in großen Projekten verwende?**  
+Optimieren Sie die Ressourcennutzung, indem Sie den Speicher effektiv verwalten und die .NET-Richtlinien befolgen.
 
 ## Ressourcen
 

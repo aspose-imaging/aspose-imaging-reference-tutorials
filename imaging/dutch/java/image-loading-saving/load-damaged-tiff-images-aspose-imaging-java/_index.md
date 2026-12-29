@@ -128,20 +128,20 @@ Probeer deze oplossing vandaag nog in uw projecten te implementeren!
 
 ## FAQ-sectie
 
-1. **Wat is de gegevensherstelmodus?**
-   - Dit is een optie waarmee u kunt aangeven hoe Aspose.Imaging probeert beschadigde afbeeldingsgegevens te herstellen.
+**Wat is de gegevensherstelmodus?**  
+Dit is een optie waarmee u kunt aangeven hoe Aspose.Imaging probeert beschadigde afbeeldingsgegevens te herstellen.
 
-2. **Kan ik andere achtergrondkleuren gebruiken?**
-   - Ja, elke kleur van de `Color` klasse kan worden gebruikt als een `DataBackgroundColor`.
+**Kan ik andere achtergrondkleuren gebruiken?**  
+Ja, elke kleur van de `Color` klasse kan worden gebruikt als een `DataBackgroundColor`.
 
-3. **Hoe gaat Aspose.Imaging om met onherstelbaar beschadigde bestanden?**
-   - Ze doen hun best, maar het kan zijn dat niet alle gegevens kunnen worden hersteld als de corruptie ernstig is.
+**Hoe gaat Aspose.Imaging om met onherstelbaar beschadigde bestanden?**  
+Ze doen hun best, maar het kan zijn dat niet alle gegevens kunnen worden hersteld als de corruptie ernstig is.
 
-4. **Wordt er ondersteuning geboden voor andere afbeeldingformaten?**
-   - Ja, Aspose.Imaging ondersteunt meerdere formaten, zoals JPEG, PNG en meer.
+**Wordt er ondersteuning geboden voor andere afbeeldingformaten?**  
+Ja, Aspose.Imaging ondersteunt meerdere formaten, zoals JPEG, PNG en meer.
 
-5. **Waar kan ik aanvullende informatie over Aspose.Imaging vinden?**
-   - Bezoek [Aspose-documentatie](https://reference.aspose.com/imaging/java/) of verken de downloadsectie op [Aspose-vrijgavepagina](https://releases.aspose.com/imaging/java/).
+**Waar kan ik aanvullende informatie over Aspose.Imaging vinden?**  
+Bezoek [Aspose-documentatie](https://reference.aspose.com/imaging/java/) of verken de downloadsectie op [Aspose-vrijgavepagina](https://releases.aspose.com/imaging/java/).
 
 ## Bronnen
 

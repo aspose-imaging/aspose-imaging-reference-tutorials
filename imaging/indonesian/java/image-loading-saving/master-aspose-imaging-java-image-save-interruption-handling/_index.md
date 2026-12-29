@@ -213,20 +213,20 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara mengimplementasikan J
 
 ## Bagian FAQ
 
-1. **Apa itu OperationInterruptedException?**
-   - Pengecualian ini terjadi saat interupsi terjadi selama operasi yang berjalan lama, sehingga Anda dapat menangani kejadian tersebut dengan baik.
+**Apa itu OperationInterruptedException?**  
+Pengecualian ini terjadi saat interupsi terjadi selama operasi yang berjalan lama, sehingga Anda dapat menangani kejadian tersebut dengan baik.
 
-2. **Bagaimana cara memastikan tugas pemrosesan gambar saya aman terhadap thread?**
-   - Menggunakan `InterruptMonitor` dan mengelola instansi thread-lokal dengan tepat untuk memastikan keamanan thread dalam operasi Anda.
+**Bagaimana cara memastikan tugas pemrosesan gambar saya aman terhadap thread?**  
+Menggunakan `InterruptMonitor` dan mengelola instansi thread-lokal dengan tepat untuk memastikan keamanan thread dalam operasi Anda.
 
-3. **Bisakah Aspose.Imaging menangani format gambar lain selain PNG?**
-   - Ya, ia mendukung berbagai format seperti JPEG, BMP, GIF, TIFF, dan banyak lagi, masing-masing dengan kelas opsi spesifiknya.
+**Bisakah Aspose.Imaging menangani format gambar lain selain PNG?**  
+Ya, ia mendukung berbagai format seperti JPEG, BMP, GIF, TIFF, dan banyak lagi, masing-masing dengan kelas opsi spesifiknya.
 
-4. **Apa yang harus saya lakukan jika aplikasi saya perlu memproses sejumlah besar gambar secara bersamaan?**
-   - Pertimbangkan penerapan kumpulan utas dan praktik manajemen sumber daya yang efisien untuk menangani konkurensi yang tinggi.
+**Apa yang harus saya lakukan jika aplikasi saya perlu memproses sejumlah besar gambar secara bersamaan?**  
+Pertimbangkan penerapan kumpulan utas dan praktik manajemen sumber daya yang efisien untuk menangani konkurensi yang tinggi.
 
-5. **Bagaimana saya dapat memecahkan masalah umum saat menggunakan Aspose.Imaging?**
-   - Periksa resminya [dokumentasi](https://reference.aspose.com/imaging/java/) untuk panduan terperinci, atau kunjungi [Forum Aspose](https://forum.aspose.com/c/imaging/14) untuk dukungan komunitas.
+**Bagaimana saya dapat memecahkan masalah umum saat menggunakan Aspose.Imaging?**  
+Periksa resminya [dokumentasi](https://reference.aspose.com/imaging/java/) untuk panduan terperinci, atau kunjungi [Forum Aspose](https://forum.aspose.com/c/imaging/14) untuk dukungan komunitas.
 
 ## Sumber daya
 

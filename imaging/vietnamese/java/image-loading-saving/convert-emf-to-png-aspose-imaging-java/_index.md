@@ -159,20 +159,20 @@ Khám phá thêm nhiều tính năng của Aspose.Imaging hoặc thử chuyển 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging là gì?**
-   - Một thư viện toàn diện để xử lý hình ảnh, hỗ trợ nhiều định dạng tệp.
+**Aspose.Imaging là gì?**  
+Một thư viện toàn diện để xử lý hình ảnh, hỗ trợ nhiều định dạng tệp.
 
-2. **Làm thế nào để quản lý việc sử dụng bộ nhớ với hình ảnh lớn trong Java?**
-   - Sử dụng luồng đệm và điều chỉnh cài đặt JVM để xử lý khối lượng công việc lớn một cách hiệu quả.
+**Làm thế nào để quản lý việc sử dụng bộ nhớ với hình ảnh lớn trong Java?**  
+Sử dụng luồng đệm và điều chỉnh cài đặt JVM để xử lý khối lượng công việc lớn một cách hiệu quả.
 
-3. **Tôi có thể chuyển đổi các định dạng tệp khác bằng Aspose.Imaging không?**
-   - Có, nó hỗ trợ nhiều định dạng hình ảnh khác nhau ngoài EMF và PNG.
+**Tôi có thể chuyển đổi các định dạng tệp khác bằng Aspose.Imaging không?**  
+Có, nó hỗ trợ nhiều định dạng hình ảnh khác nhau ngoài EMF và PNG.
 
-4. **Có hỗ trợ xử lý hàng loạt với Aspose.Imaging không?**
-   - Chắc chắn rồi! Nó cung cấp các phương pháp xử lý nhiều tệp một cách hiệu quả.
+**Có hỗ trợ xử lý hàng loạt với Aspose.Imaging không?**  
+Chắc chắn rồi! Nó cung cấp các phương pháp xử lý nhiều tệp một cách hiệu quả.
 
-5. **Tôi có thể tìm thấy các tính năng nâng cao hơn trong Aspose.Imaging ở đâu?**
-   - Ghé thăm chính thức [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
+**Tôi có thể tìm thấy các tính năng nâng cao hơn trong Aspose.Imaging ở đâu?**  
+Ghé thăm chính thức [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
 
 ## Tài nguyên
 

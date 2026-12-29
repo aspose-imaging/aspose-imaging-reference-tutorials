@@ -157,20 +157,20 @@ Klaar voor de volgende uitdaging? Implementeer deze technieken en zie je product
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Imaging voor Java?**
-   - Volg de installatie-instructies van Maven of Gradle in het gedeelte 'Instellen'.
+**Hoe installeer ik Aspose.Imaging voor Java?**  
+Volg de installatie-instructies van Maven of Gradle in het gedeelte 'Instellen'.
 
-2. **Kan ik Aspose.Imaging gebruiken met andere afbeeldingsformaten?**
-   - Ja, Aspose.Imaging ondersteunt een breed scala aan formaten naast JPEG.
+**Kan ik Aspose.Imaging gebruiken met andere afbeeldingsformaten?**  
+Ja, Aspose.Imaging ondersteunt een breed scala aan formaten naast JPEG.
 
-3. **Wat moet ik doen als een afbeelding niet correct automatisch wordt gedraaid?**
-   - Controleer of de EXIF-oriëntatiegegevens aanwezig en correct zijn. Stel indien nodig de rotatiehoek handmatig in.
+**Wat moet ik doen als een afbeelding niet correct automatisch wordt gedraaid?**  
+Controleer of de EXIF-oriëntatiegegevens aanwezig en correct zijn. Stel indien nodig de rotatiehoek handmatig in.
 
-4. **Bestaat er een limiet aan het aantal afbeeldingen dat tegelijkertijd verwerkt kan worden?**
-   - Er is geen specifieke limiet, maar zorg ervoor dat uw systeembronnen voldoende zijn voor gelijktijdige verwerking.
+**Bestaat er een limiet aan het aantal afbeeldingen dat tegelijkertijd verwerkt kan worden?**  
+Er is geen specifieke limiet, maar zorg ervoor dat uw systeembronnen voldoende zijn voor gelijktijdige verwerking.
 
-5. **Hoe verkrijg ik een tijdelijk rijbewijs?**
-   - Bezoek [Tijdelijke licentiepagina van Aspose](https://purchase.aspose.com/temporary-license/) voor instructies over hoe u er een kunt verkrijgen.
+**Hoe verkrijg ik een tijdelijk rijbewijs?**  
+Bezoek [Tijdelijke licentiepagina van Aspose](https://purchase.aspose.com/temporary-license/) voor instructies over hoe u er een kunt verkrijgen.
 
 ## Bronnen
 

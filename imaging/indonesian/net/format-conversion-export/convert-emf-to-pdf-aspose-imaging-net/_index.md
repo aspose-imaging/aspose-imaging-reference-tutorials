@@ -144,16 +144,21 @@ Kini Anda memiliki panduan lengkap untuk mengonversi file EMF ke PDF menggunakan
 Untuk penjelajahan lebih lanjut, pertimbangkan untuk mempelajari fitur lain Aspose.Imaging atau mengintegrasikan fungsi ini dengan arsitektur sistem yang lebih luas.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Imaging untuk .NET?**
-   - Pustaka canggih yang memungkinkan pengembang untuk memanipulasi format gambar dalam aplikasi .NET.
-2. **Bisakah saya menggunakan Aspose.Imaging tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis dan kemudian memperoleh lisensi sementara atau permanen sesuai kebutuhan.
-3. **Format file apa yang didukung Aspose.Imaging untuk konversi?**
-   - Mendukung berbagai format termasuk JPEG, PNG, TIFF, BMP, dan EMF.
-4. **Bagaimana cara menangani berkas EMF besar selama konversi?**
-   - Gunakan praktik manajemen memori yang efisien untuk memastikan pemrosesan yang lancar.
-5. **Apakah ada batasan dalam mengonversi EMF ke PDF?**
-   - Pastikan sumber EMF valid; jika tidak, perpustakaan mungkin akan memunculkan pengecualian.
+
+**Apa itu Aspose.Imaging untuk .NET?**  
+Pustaka canggih yang memungkinkan pengembang untuk memanipulasi format gambar dalam aplikasi .NET.
+
+**Bisakah saya menggunakan Aspose.Imaging tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis dan kemudian memperoleh lisensi sementara atau permanen sesuai kebutuhan.
+
+**Format file apa yang didukung Aspose.Imaging untuk konversi?**  
+Mendukung berbagai format termasuk JPEG, PNG, TIFF, BMP, dan EMF.
+
+**Bagaimana cara menangani berkas EMF besar selama konversi?**  
+Gunakan praktik manajemen memori yang efisien untuk memastikan pemrosesan yang lancar.
+
+**Apakah ada batasan dalam mengonversi EMF ke PDF?**  
+Pastikan sumber EMF valid; jika tidak, perpustakaan mungkin akan memunculkan pengecualian.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/imaging/net/)

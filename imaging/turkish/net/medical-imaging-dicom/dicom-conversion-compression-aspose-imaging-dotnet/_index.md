@@ -201,5 +201,6 @@ Artık Aspose.Imaging .NET'i çeşitli sıkıştırma seçenekleriyle kullanarak
 Sonraki adımlar arasında Aspose.Imaging'in gelişmiş özelliklerini keşfetmek veya bu dönüşümleri daha büyük sağlık çözümlerine entegre etmek yer alabilir.
 
 ## SSS Bölümü
-1. **Aspose.Imaging'i ücretsiz kullanabilir miyim?**
-   - Evet, bir ile başlayabilirsiniz [ücretsiz deneme](https://purchase.aspose.com/temporary-license/), satın almadan önce özelliklerini değerlendirmenize olanak tanır.
+
+**Aspose.Imaging'i ücretsiz kullanabilir miyim?**  
+Evet, bir ile başlayabilirsiniz [ücretsiz deneme](https://purchase.aspose.com/temporary-license/), satın almadan önce özelliklerini değerlendirmenize olanak tanır.

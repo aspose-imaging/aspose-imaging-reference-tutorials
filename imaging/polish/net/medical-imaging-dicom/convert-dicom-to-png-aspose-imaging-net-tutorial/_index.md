@@ -125,20 +125,20 @@ Poznaj dodatkowe funkcje pakietu Aspose.Imaging, takie jak transformacja obrazó
 
 ## Sekcja FAQ
 
-**P1: Jaki jest najlepszy sposób obsługi dużych plików DICOM?**
-- Stosuj efektywne techniki zarządzania pamięcią i, jeśli to konieczne, rozważ przetwarzanie obrazów w blokach.
+**P1: Jaki jest najlepszy sposób obsługi dużych plików DICOM?**  
+Stosuj efektywne techniki zarządzania pamięcią i, jeśli to konieczne, rozważ przetwarzanie obrazów w blokach.
 
-**P2: Czy mogę konwertować wiele stron DICOM jednocześnie?**
-- Tak, Aspose.Imaging obsługuje wieloklatkowe pliki DICOM. Możesz iterować po klatkach i zapisywać je pojedynczo lub jako część większego zestawu obrazów.
+**P2: Czy mogę konwertować wiele stron DICOM jednocześnie?**  
+Tak, Aspose.Imaging obsługuje wieloklatkowe pliki DICOM. Możesz iterować po klatkach i zapisywać je pojedynczo lub jako część większego zestawu obrazów.
 
-**P3: Co powinienem zrobić, jeśli konwersja się nie powiedzie?**
-- Sprawdź błędy podczas ładowania i zapisywania pliku. Upewnij się, że pliki DICOM są dostępne i nieuszkodzone.
+**P3: Co powinienem zrobić, jeśli konwersja się nie powiedzie?**  
+Sprawdź błędy podczas ładowania i zapisywania pliku. Upewnij się, że pliki DICOM są dostępne i nieuszkodzone.
 
-**P4: W jaki sposób mogę jeszcze bardziej zoptymalizować jakość wyjściową PNG?**
-- Regulować `PngOptions` ustawienia, takie jak głębia kolorów, poziom kompresji i rozdzielczość, dostosowane do Twoich potrzeb.
+**P4: W jaki sposób mogę jeszcze bardziej zoptymalizować jakość wyjściową PNG?**  
+Regulować `PngOptions` ustawienia, takie jak głębia kolorów, poziom kompresji i rozdzielczość, dostosowane do Twoich potrzeb.
 
-**P5: Czy możliwe jest zintegrowanie tej konwersji z aplikacją internetową?**
-- Oczywiście. Aspose.Imaging dla .NET działa dobrze w środowiskach ASP.NET, umożliwiając przetwarzanie obrazów po stronie serwera.
+**P5: Czy możliwe jest zintegrowanie tej konwersji z aplikacją internetową?**  
+Oczywiście. Aspose.Imaging dla .NET działa dobrze w środowiskach ASP.NET, umożliwiając przetwarzanie obrazów po stronie serwera.
 
 ## Zasoby
 

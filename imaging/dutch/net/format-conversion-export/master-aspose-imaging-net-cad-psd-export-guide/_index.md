@@ -154,16 +154,21 @@ Met deze handleiding hebt u het laden en exporteren van CAD-bestanden met Aspose
 **Volgende stappen**: Experimenteer met verschillende configuraties of integreer deze functionaliteiten in grotere toepassingen.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Imaging?**
-   - Gebruik de .NET CLI, Package Manager Console of NuGet UI zoals hierboven beschreven.
-2. **Kan ik CAD-bestanden exporteren naar andere formaten dan PSD?**
-   - Ja, Aspose.Imaging ondersteunt verschillende uitvoerformaten; controleer [Aspose-documentatie](https://reference.aspose.com/imaging/net/) voor meer informatie.
-3. **Wat moet ik doen als mijn applicatie geen geheugen meer heeft?**
-   - Zorg ervoor dat u voorwerpen weggooit met behulp van `.Dispose()` en overweeg om afbeeldingen in kleinere batches te verwerken.
-4. **Zit er een limiet aan de grootte van de CAD-bestanden die ik kan verwerken?**
-   - Voor de verwerking van grote bestanden is mogelijk meer geheugen nodig. Optimaliseer indien nodig op basis van de mogelijkheden van uw systeem.
-5. **Waar kan ik ondersteuning vinden als ik problemen ondervind?**
-   - Bezoek [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14) voor hulp en advies aan de gemeenschap.
+
+**Hoe installeer ik Aspose.Imaging?**  
+Gebruik de .NET CLI, Package Manager Console of NuGet UI zoals hierboven beschreven.
+
+**Kan ik CAD-bestanden exporteren naar andere formaten dan PSD?**  
+Ja, Aspose.Imaging ondersteunt verschillende uitvoerformaten; controleer [Aspose-documentatie](https://reference.aspose.com/imaging/net/) voor meer informatie.
+
+**Wat moet ik doen als mijn applicatie geen geheugen meer heeft?**  
+Zorg ervoor dat u voorwerpen weggooit met behulp van `.Dispose()` en overweeg om afbeeldingen in kleinere batches te verwerken.
+
+**Zit er een limiet aan de grootte van de CAD-bestanden die ik kan verwerken?**  
+Voor de verwerking van grote bestanden is mogelijk meer geheugen nodig. Optimaliseer indien nodig op basis van de mogelijkheden van uw systeem.
+
+**Waar kan ik ondersteuning vinden als ik problemen ondervind?**  
+Bezoek [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14) voor hulp en advies aan de gemeenschap.
 
 ## Bronnen
 - **Documentatie**: Ontdek de volledige [Aspose.Imaging .NET-documentatie](https://reference.aspose.com/imaging/net/)

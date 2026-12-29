@@ -84,7 +84,23 @@ weight: 1
 
 在深入代码之前，让我们确保您的开发环境已准备就绪。
 
-## 常见问题快速解答
+## 常见问题
+
+**Q: 我可以预览除 EPS 之外的其他矢量格式吗？**  
+A: 是的，Aspose.Imaging 支持使用相同的 `getPreviewImage` 方法生成 AI、SVG 和 WMF 的预览。
+
+**Q: aspose imaging java 能处理的最大文件大小是多少？**  
+A: 由于其流式架构，SDK 能在不将整个文档加载到内存的情况下处理高达 **2 GB** 的文件。
+
+**Q: `deleteOnExit()` 在所有操作系统上都有效吗？**  
+A: 它在 Windows、Linux 和 macOS 上受支持。JVM 在每个平台的关闭过程中注册路径并删除文件。
+
+**Q: 每个服务器实例都需要单独的许可证吗？**  
+A: 只要遵守许可协议，单个许可证密钥即可在多台服务器上重复使用。
+
+**Q: 如何调试看起来失真的预览？**  
+A: 启用 `LoadOptions.setUseEmbeddedColorManagement(true)` 以遵循 EPS 色彩配置，并确认源文件未损坏。
+
 - **aspose imaging java 能预览 EPS 文件吗？** 是的 – 使用 `EpsImage.getPreviewImage(EpsPreviewFormat.TIFF)` 获取 TIFF 流。  
 - **是否有内置的安全删除方法？** 将 `File.delete()` 与 `File.deleteOnExit()` 结合使用，以实现双层保证。  
 - **推荐使用哪种构建工具？** Maven 是最常用的，但 Gradle 同样适用。  
@@ -263,23 +279,6 @@ private static void deleteFile(String name) {
 - 通过更改 `EpsPreviewFormat`，探索 PNG 或 JPEG 等其他预览格式。  
 - 将安全删除助手集成到文件上传服务中，以自动清除过期数据。  
 - 查看完整的 API 参考，了解多页 EPS 处理等高级功能。  
-
-## 常见问题
-
-**Q: 我可以预览除 EPS 之外的其他矢量格式吗？**  
-A: 是的，Aspose.Imaging 支持使用相同的 `getPreviewImage` 方法生成 AI、SVG 和 WMF 的预览。
-
-**Q: aspose imaging java 能处理的最大文件大小是多少？**  
-A: 由于其流式架构，SDK 能在不将整个文档加载到内存的情况下处理高达 **2 GB** 的文件。
-
-**Q: `deleteOnExit()` 在所有操作系统上都有效吗？**  
-A: 它在 Windows、Linux 和 macOS 上受支持。JVM 在每个平台的关闭过程中注册路径并删除文件。
-
-**Q: 每个服务器实例都需要单独的许可证吗？**  
-A: 只要遵守许可协议，单个许可证密钥即可在多台服务器上重复使用。
-
-**Q: 如何调试看起来失真的预览？**  
-A: 启用 `LoadOptions.setUseEmbeddedColorManagement(true)` 以遵循 EPS 色彩配置，并确认源文件未损坏。
 
 ---
 

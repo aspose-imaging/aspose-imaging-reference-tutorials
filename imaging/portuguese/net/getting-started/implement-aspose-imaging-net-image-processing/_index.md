@@ -105,16 +105,22 @@ Esses recursos podem ser integrados perfeitamente a vários sistemas, como plata
 Neste tutorial, você aprendeu a utilizar o Aspose.Imaging for .NET para carregar e armazenar imagens em cache de forma eficiente, aplicando a binarização de limiar Otsu. Essas técnicas melhoram o desempenho e a clareza das imagens em seus aplicativos.
 Para explorar mais, consulte a extensa documentação do Aspose.Imaging ou experimente outros recursos de processamento de imagem disponíveis na biblioteca.
 ## Seção de perguntas frequentes
-**1. O que é Aspose.Imaging para .NET?**
+
+**1. O que é Aspose.Imaging para .NET?**  
 Aspose.Imaging for .NET é uma biblioteca robusta projetada para lidar com diversas tarefas de processamento de imagens de forma eficiente em aplicativos .NET.
-**2. Como faço para armazenar em cache uma imagem usando o Aspose.Imaging?**
+
+**2. Como faço para armazenar em cache uma imagem usando o Aspose.Imaging?**  
 Verifique se uma imagem está armazenada em cache com `IsCached` e usar `CacheData()` para armazená-lo temporariamente.
-**3. O que o limiar Otsu faz?**
+
+**3. O que o limiar Otsu faz?**  
 O limiar Otsu converte imagens em tons de cinza em formato binário, melhorando o contraste para uma melhor análise.
-**4. Posso aplicar binarização a imagens que não sejam em tons de cinza?**
+
+**4. Posso aplicar binarização a imagens que não sejam em tons de cinza?**  
 Sim, mas eles devem ser convertidos para tons de cinza primeiro usando as funcionalidades de conversão do Aspose.Imaging.
-**5. Quais são os benefícios de usar imagens em cache em aplicativos .NET?**
+
+**5. Quais são os benefícios de usar imagens em cache em aplicativos .NET?**  
 O armazenamento em cache reduz os tempos de carregamento e o uso de recursos, melhorando significativamente o desempenho do aplicativo.
+
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Imaging para .NET](https://reference.aspose.com/imaging/net/)
 - **Download**: [Lançamentos Aspose.Imaging para .NET](https://releases.aspose.com/imaging/net/)

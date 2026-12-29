@@ -176,20 +176,20 @@ Bu eğitimde, Java'da Aspose.Imaging kullanarak WMF dosyalarını PDF'ye nasıl 
 
 ## SSS Bölümü
 
-1. **PDF çıktısı bozuk görünüyorsa ne olur?**
-   - Rasterleştirme boyutlarının WMF dosyanızın en boy oranıyla eşleştiğinden emin olun.
-   
-2. **Aspose.Imaging'i kullanarak diğer vektör formatlarını dönüştürebilir miyim?**
-   - Evet, Aspose.Imaging çeşitli görüntü ve vektör formatlarını destekler.
+**PDF çıktısı bozuk görünüyorsa ne olur?**  
+Rasterleştirme boyutlarının WMF dosyanızın en boy oranıyla eşleştiğinden emin olun.
 
-3. **PDF çıktısında arka plan rengini nasıl değiştirebilirim?**
-   - Kullanmak `wmfRasterizationOptions.setBackgroundColor(Color.YOUR_CHOICE)` özelleştirmek için.
+**Aspose.Imaging'i kullanarak diğer vektör formatlarını dönüştürebilir miyim?**  
+Evet, Aspose.Imaging çeşitli görüntü ve vektör formatlarını destekler.
 
-4. **Birden fazla WMF dosyasını toplu olarak dönüştürmek mümkün müdür?**
-   - Evet, WMF dosyalarının bulunduğu bir dizinde dolaşıp aynı dönüştürme işlemini uygulayabilirsiniz.
+**PDF çıktısında arka plan rengini nasıl değiştirebilirim?**  
+Kullanmak `wmfRasterizationOptions.setBackgroundColor(Color.YOUR_CHOICE)` özelleştirmek için.
 
-5. **Resim yükleme veya kaydetme sırasında oluşan hataları nasıl çözebilirim?**
-   - İstisnaları zarif bir şekilde yönetmek için dosya işlemleriniz etrafında try-catch blokları uygulayın.
+**Birden fazla WMF dosyasını toplu olarak dönüştürmek mümkün müdür?**  
+Evet, WMF dosyalarının bulunduğu bir dizinde dolaşıp aynı dönüştürme işlemini uygulayabilirsiniz.
+
+**Resim yükleme veya kaydetme sırasında oluşan hataları nasıl çözebilirim?**  
+İstisnaları zarif bir şekilde yönetmek için dosya işlemleriniz etrafında try-catch blokları uygulayın.
 
 ## Kaynaklar
 

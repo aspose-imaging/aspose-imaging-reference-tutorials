@@ -135,20 +135,20 @@ Sẵn sàng thử chưa? Thực hiện các bước này và nâng cao khả nă
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging dành cho .NET là gì?** 
-   Đây là thư viện cho phép các nhà phát triển làm việc với nhiều định dạng hình ảnh khác nhau, bao gồm cả WebP, trong các ứng dụng .NET.
+**Aspose.Imaging dành cho .NET là gì?**  
+Đây là thư viện cho phép các nhà phát triển làm việc với nhiều định dạng hình ảnh khác nhau, bao gồm cả WebP, trong các ứng dụng .NET.
 
-2. **Làm thế nào để cài đặt Aspose.Imaging?**
-   Sử dụng .NET CLI hoặc Package Manager Console như được trình bày trong hướng dẫn này.
+**Làm thế nào để cài đặt Aspose.Imaging?**  
+Sử dụng .NET CLI hoặc Package Manager Console như được trình bày trong hướng dẫn này.
 
-3. **Tôi có thể sử dụng Aspose.Imaging miễn phí không?**
-   Có, bạn có thể bắt đầu với giấy phép dùng thử miễn phí và đánh giá các tính năng của nó.
+**Tôi có thể sử dụng Aspose.Imaging miễn phí không?**  
+Có, bạn có thể bắt đầu với giấy phép dùng thử miễn phí và đánh giá các tính năng của nó.
 
-4. **Một số vấn đề thường gặp khi tải ảnh WebP là gì?**
-   Đảm bảo đường dẫn hình ảnh là chính xác và dự án của bạn tham chiếu đến phiên bản mới nhất của Aspose.Imaging.
+**Một số vấn đề thường gặp khi tải ảnh WebP là gì?**  
+Đảm bảo đường dẫn hình ảnh là chính xác và dự án của bạn tham chiếu đến phiên bản mới nhất của Aspose.Imaging.
 
-5. **Làm thế nào để tối ưu hóa hiệu suất khi xử lý hình ảnh?**
-   Quản lý bộ nhớ hiệu quả, xử lý theo từng đợt và sử dụng cài đặt tối ưu cho các hoạt động cụ thể.
+**Làm thế nào để tối ưu hóa hiệu suất khi xử lý hình ảnh?**  
+Quản lý bộ nhớ hiệu quả, xử lý theo từng đợt và sử dụng cài đặt tối ưu cho các hoạt động cụ thể.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/imaging/net/)

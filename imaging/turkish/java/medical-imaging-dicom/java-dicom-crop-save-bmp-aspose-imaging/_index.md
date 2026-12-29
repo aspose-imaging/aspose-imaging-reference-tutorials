@@ -193,20 +193,20 @@ Bu eğitimde, Aspose.Imaging for Java kullanarak DICOM görüntülerini nasıl y
 
 ## SSS Bölümü
 
-1. **Java'da DICOM görüntülerinin birincil kullanımı nedir?**
-   - DICOM görüntüleri, tıbbi görüntüleme uygulamalarında tanısal bilgilerin depolanması ve işlenmesi amacıyla yaygın olarak kullanılmaktadır.
+**Java'da DICOM görüntülerinin birincil kullanımı nedir?**  
+DICOM görüntüleri, tıbbi görüntüleme uygulamalarında tanısal bilgilerin depolanması ve işlenmesi amacıyla yaygın olarak kullanılmaktadır.
 
-2. **DICOM dosyalarını yüklerken oluşan hataları nasıl giderebilirim?**
-   - Dosya yolunuzun doğru olduğundan emin olun ve dosya formatının Aspose.Imaging tarafından desteklenip desteklenmediğini kontrol edin.
+**DICOM dosyalarını yüklerken oluşan hataları nasıl giderebilirim?**  
+Dosya yolunuzun doğru olduğundan emin olun ve dosya formatının Aspose.Imaging tarafından desteklenip desteklenmediğini kontrol edin.
 
-3. **Görüntülerin toplu işlenmesi için Aspose.Imaging'i kullanabilir miyim?**
-   - Evet, birden fazla görüntüyü bir döngü içerisinde işleyebilir, her birine aynı işlemleri uygulayabilirsiniz.
+**Görüntülerin toplu işlenmesi için Aspose.Imaging'i kullanabilir miyim?**  
+Evet, birden fazla görüntüyü bir döngü içerisinde işleyebilir, her birine aynı işlemleri uygulayabilirsiniz.
 
-4. **Aspose.Imaging için lisanslama seçenekleri nelerdir?**
-   - Ücretsiz denemeyle başlayabilir veya tüm özelliklere erişim için lisans satın alabilirsiniz.
+**Aspose.Imaging için lisanslama seçenekleri nelerdir?**  
+Ücretsiz denemeyle başlayabilir veya tüm özelliklere erişim için lisans satın alabilirsiniz.
 
-5. **Aspose.Imaging hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/imaging/java/) ve ek bilgi ve yardım için destek forumlarına başvurun.
+**Aspose.Imaging hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/imaging/java/) ve ek bilgi ve yardım için destek forumlarına başvurun.
 
 ## Kaynaklar
 

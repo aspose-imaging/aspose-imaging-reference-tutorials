@@ -128,20 +128,20 @@ Wypróbuj to rozwiązanie w swoich projektach już dziś!
 
 ## Sekcja FAQ
 
-1. **Czym jest tryb odzyskiwania danych?**
-   - Opcja ta pozwala określić sposób, w jaki Aspose.Imaging próbuje odzyskać uszkodzone dane obrazu.
+**Czym jest tryb odzyskiwania danych?**  
+Opcja ta pozwala określić sposób, w jaki Aspose.Imaging próbuje odzyskać uszkodzone dane obrazu.
 
-2. **Czy mogę użyć innych kolorów tła?**
-   - Tak, dowolny kolor z `Color` Klasa może być używana jako `DataBackgroundColor`.
+**Czy mogę użyć innych kolorów tła?**  
+Tak, dowolny kolor z `Color` Klasa może być używana jako `DataBackgroundColor`.
 
-3. **W jaki sposób Aspose.Imaging radzi sobie z nieodwracalnie uszkodzonymi plikami?**
-   - Program stara się jak może, ale może nie odzyskać wszystkich szczegółów, jeśli uszkodzenie jest poważne.
+**W jaki sposób Aspose.Imaging radzi sobie z nieodwracalnie uszkodzonymi plikami?**  
+Program stara się jak może, ale może nie odzyskać wszystkich szczegółów, jeśli uszkodzenie jest poważne.
 
-4. **Czy są obsługiwane inne formaty obrazów?**
-   - Tak, Aspose.Imaging obsługuje wiele formatów, takich jak JPEG, PNG i inne.
+**Czy są obsługiwane inne formaty obrazów?**  
+Tak, Aspose.Imaging obsługuje wiele formatów, takich jak JPEG, PNG i inne.
 
-5. **Gdzie mogę znaleźć dodatkowe materiały na temat Aspose.Imaging?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/imaging/java/) lub przejrzyj sekcję pobierania na [Strona wydania Aspose](https://releases.aspose.com/imaging/java/).
+**Gdzie mogę znaleźć dodatkowe materiały na temat Aspose.Imaging?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/imaging/java/) lub przejrzyj sekcję pobierania na [Strona wydania Aspose](https://releases.aspose.com/imaging/java/).
 
 ## Zasoby
 

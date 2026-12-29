@@ -193,20 +193,20 @@ In diesem Tutorial haben wir das Laden, Zuschneiden und Speichern von DICOM-Bild
 
 ## FAQ-Bereich
 
-1. **Was ist die Hauptverwendung von DICOM-Bildern in Java?**
-   - DICOM-Bilder werden in medizinischen Bildgebungsanwendungen häufig zum Speichern und Verarbeiten diagnostischer Informationen verwendet.
+**Was ist die Hauptverwendung von DICOM-Bildern in Java?**  
+DICOM-Bilder werden in medizinischen Bildgebungsanwendungen häufig zum Speichern und Verarbeiten diagnostischer Informationen verwendet.
 
-2. **Wie behebe ich Fehler beim Laden von DICOM-Dateien?**
-   - Stellen Sie sicher, dass Ihr Dateipfad korrekt ist, und prüfen Sie, ob das Dateiformat von Aspose.Imaging unterstützt wird.
+**Wie behebe ich Fehler beim Laden von DICOM-Dateien?**  
+Stellen Sie sicher, dass Ihr Dateipfad korrekt ist, und prüfen Sie, ob das Dateiformat von Aspose.Imaging unterstützt wird.
 
-3. **Kann ich Aspose.Imaging für die Stapelverarbeitung von Bildern verwenden?**
-   - Ja, Sie können mehrere Bilder in einer Schleife verarbeiten und auf jedes dieselben Vorgänge anwenden.
+**Kann ich Aspose.Imaging für die Stapelverarbeitung von Bildern verwenden?**  
+Ja, Sie können mehrere Bilder in einer Schleife verarbeiten und auf jedes dieselben Vorgänge anwenden.
 
-4. **Welche Lizenzierungsoptionen gibt es für Aspose.Imaging?**
-   - Sie können mit einer kostenlosen Testversion beginnen oder eine Lizenz für den vollständigen Zugriff auf die Funktionen erwerben.
+**Welche Lizenzierungsoptionen gibt es für Aspose.Imaging?**  
+Sie können mit einer kostenlosen Testversion beginnen oder eine Lizenz für den vollständigen Zugriff auf die Funktionen erwerben.
 
-5. **Wo finde ich weitere Ressourcen zu Aspose.Imaging?**
-   - Besuchen [Aspose-Dokumentation](https://reference.aspose.com/imaging/java/) und deren Support-Foren für zusätzliche Informationen und Hilfe.
+**Wo finde ich weitere Ressourcen zu Aspose.Imaging?**  
+Besuchen [Aspose-Dokumentation](https://reference.aspose.com/imaging/java/) und deren Support-Foren für zusätzliche Informationen und Hilfe.
 
 ## Ressourcen
 

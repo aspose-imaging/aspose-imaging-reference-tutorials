@@ -155,16 +155,21 @@ W tym samouczku omówiliśmy, jak konwertować pliki CDR do PDF-ów za pomocą A
 **Następne kroki**: Rozważ zbadanie innych funkcji Aspose.Imaging, takich jak manipulacja obrazami lub konwersje formatów, aby jeszcze bardziej udoskonalić swoje aplikacje. Aby uzyskać pełną dokumentację, odwiedź [Dokumentacja Aspose](https://reference.aspose.com/imaging/net/).
 
 ## Sekcja FAQ
-1. **Jak rozwiązywać problemy ze ścieżką pliku?**
-   - Sprawdź uprawnienia, aby upewnić się, że ścieżki są poprawne i dostępne.
-2. **Czy Aspose.Imaging sprawnie obsługuje duże pliki CDR?**
-   - Tak, przy zastosowaniu odpowiednich technik zarządzania pamięcią, może on efektywnie przetwarzać duże pliki.
-3. **Czy istnieje limit liczby stron, które mogę konwertować jednocześnie?**
-   - Biblioteka obsługuje konwersję wielostronicową, ale jej wydajność może się różnić w zależności od zasobów systemowych.
-4. **Co zrobić, jeśli mój przekonwertowany plik PDF wygląda inaczej niż oryginalny plik CDR?**
-   - Sprawdź ustawienia rasteryzacji i upewnij się, że odpowiadają one Twoim wymaganiom dotyczącym profili kolorów i wymiarów.
-5. **Czy mogę używać Aspose.Imaging w aplikacji komercyjnej?**
-   - Oczywiście! Uzyskaj licencję, aby móc z niej korzystać w pełni, bez ograniczeń.
+
+**Jak rozwiązywać problemy ze ścieżką pliku?**  
+Sprawdź uprawnienia, aby upewnić się, że ścieżki są poprawne i dostępne.
+
+**Czy Aspose.Imaging sprawnie obsługuje duże pliki CDR?**  
+Tak, przy zastosowaniu odpowiednich technik zarządzania pamięcią, może on efektywnie przetwarzać duże pliki.
+
+**Czy istnieje limit liczby stron, które mogę konwertować jednocześnie?**  
+Biblioteka obsługuje konwersję wielostronicową, ale jej wydajność może się różnić w zależności od zasobów systemowych.
+
+**Co zrobić, jeśli mój przekonwertowany plik PDF wygląda inaczej niż oryginalny plik CDR?**  
+Sprawdź ustawienia rasteryzacji i upewnij się, że odpowiadają one Twoim wymaganiom dotyczącym profili kolorów i wymiarów.
+
+**Czy mogę używać Aspose.Imaging w aplikacji komercyjnej?**  
+Oczywiście! Uzyskaj licencję, aby móc z niej korzystać w pełni, bez ograniczeń.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose Imaging .NET](https://reference.aspose.com/imaging/net/)

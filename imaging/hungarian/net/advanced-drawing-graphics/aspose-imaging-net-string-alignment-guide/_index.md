@@ -176,7 +176,9 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan használható az Aspose.Ima
 Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő projektedben, és nézd meg a különbséget!
 
 ## GYIK szekció
-1. **Mi az Aspose.Imaging .NET-hez?**
-   - Hatékony könyvtár képek feldolgozásához, beleértve a szöveg rajzolását különböző igazításokkal.
-2. **Hogyan tudom beállítani az Aspose.Imaging-et .NET-hez?**
-   - Telepítse a NuGet csomagkezelőn vagy a parancssori felületen keresztül a beállítási részben leírtak szerint.
+
+**Mi az Aspose.Imaging .NET-hez?**  
+Hatékony könyvtár képek feldolgozásához, beleértve a szöveg rajzolását különböző igazításokkal.
+
+**Hogyan tudom beállítani az Aspose.Imaging-et .NET-hez?**  
+Telepítse a NuGet csomagkezelőn vagy a parancssori felületen keresztül a beállítási részben leírtak szerint.

@@ -212,20 +212,20 @@ A következő lépések közé tartozik az Aspose.Imaging további funkcióinak 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging?**
-   - Robusztus könyvtár képszerkesztéshez különféle formátumokban, beleértve a BMP-t, PNG-t és JPEG-et.
+**Mi az Aspose.Imaging?**  
+Robusztus könyvtár képszerkesztéshez különféle formátumokban, beleértve a BMP-t, PNG-t és JPEG-et.
 
-2. **Hogyan kezelhetem az ideiglenes fájlokat Java-ban az Aspose.Imaging segítségével?**
-   - Használat `File.createTempFile` létrehozni és `deleteOnExit()` a törlés ütemezéséhez.
+**Hogyan kezelhetem az ideiglenes fájlokat Java-ban az Aspose.Imaging segítségével?**  
+Használat `File.createTempFile` létrehozni és `deleteOnExit()` a törlés ütemezéséhez.
 
-3. **Az Aspose.Imaging hatékonyan tudja kezelni a nagy képeket?**
-   - Igen, optimalizált memóriakezelés és adatfolyam-kezelés révén.
+**Az Aspose.Imaging hatékonyan tudja kezelni a nagy képeket?**  
+Igen, optimalizált memóriakezelés és adatfolyam-kezelés révén.
 
-4. **Milyen előnyei vannak az Aspose.Imaging használatának más könyvtárakkal szemben?**
-   - Átfogó formátumtámogatás, kiváló minőségű kimenet és egyszerű integráció a Java alkalmazásokkal.
+**Milyen előnyei vannak az Aspose.Imaging használatának más könyvtárakkal szemben?**  
+Átfogó formátumtámogatás, kiváló minőségű kimenet és egyszerű integráció a Java alkalmazásokkal.
 
-5. **Hol találok további forrásokat az Aspose.Imaging for Java-hoz?**
-   - Látogatás [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/) részletes útmutatókért és példákért.
+**Hol találok további forrásokat az Aspose.Imaging for Java-hoz?**  
+Látogatás [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/) részletes útmutatókért és példákért.
 
 ## Erőforrás
 

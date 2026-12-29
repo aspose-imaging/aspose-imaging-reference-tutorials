@@ -167,20 +167,20 @@ jpegImage.Save(outputPngFileName, pngOptions);
 
 ## 常见问题解答部分
 
-1. **什么是 JPEG-LS 压缩？**
-   - JPEG-LS 是一种用于高质量图像存储的无损和近无损压缩标准。
+**什么是 JPEG-LS 压缩？**  
+JPEG-LS 是一种用于高质量图像存储的无损和近无损压缩标准。
 
-2. **减少每通道位数如何影响图像质量？**
-   - 减少每通道的位数会减小文件大小，但可能会导致图像细节的下降，具体取决于减少的程度。
+**减少每通道位数如何影响图像质量？**  
+减少每通道的位数会减小文件大小，但可能会导致图像细节的下降，具体取决于减少的程度。
 
-3. **我可以将 Aspose.Imaging .NET 与任何版本的 .NET Framework 一起使用吗？**
-   - 是的，只要您使用 .NET Core 或 .NET Framework 4.6 及以上版本。
+**我可以将 Aspose.Imaging .NET 与任何版本的 .NET Framework 一起使用吗？**  
+是的，只要您使用 .NET Core 或 .NET Framework 4.6 及以上版本。
 
-4. **如果我的图像压缩不正确怎么办？**
-   - 检查图像路径，确保库引用正确，并验证 JPEG-LS 压缩的配置设置。
+**如果我的图像压缩不正确怎么办？**  
+检查图像路径，确保库引用正确，并验证 JPEG-LS 压缩的配置设置。
 
-5. **在哪里可以找到有关 Aspose.Imaging 的更多资源？**
-   - 访问 [官方文档](https://reference.aspose.com/imaging/net/) 或论坛以获得进一步的指导。
+**在哪里可以找到有关 Aspose.Imaging 的更多资源？**  
+访问 [官方文档](https://reference.aspose.com/imaging/net/) 或论坛以获得进一步的指导。
 
 ## 资源
 

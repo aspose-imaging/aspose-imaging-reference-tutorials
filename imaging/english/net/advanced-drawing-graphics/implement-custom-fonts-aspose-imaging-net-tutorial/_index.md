@@ -131,16 +131,21 @@ You now have a solid understanding of how to load images using custom fonts with
 Ready to implement these solutions in your projects? Give it a try!
 
 ## FAQ Section
-1. **How do I install Aspose.Imaging for .NET?**
-   - You can install it using the .NET CLI, Package Manager Console, or NuGet UI.
-2. **What are the benefits of using custom fonts with images?**
-   - Custom fonts provide unique typography and branding opportunities in image processing.
-3. **Can I use this feature for large batch processing?**
-   - Yes, ensure optimal memory management to handle bulk operations efficiently.
-4. **How do I manage licenses for Aspose.Imaging?**
-   - You can start with a free trial or obtain a temporary license for extended usage.
-5. **What are the rendering options available in Aspose.Imaging?**
-   - Options include text rendering hints and smoothing modes, which affect output quality.
+
+**How do I install Aspose.Imaging for .NET?**  
+You can install it using the .NET CLI, Package Manager Console, or NuGet UI.
+
+**What are the benefits of using custom fonts with images?**  
+Custom fonts provide unique typography and branding opportunities in image processing.
+
+**Can I use this feature for large batch processing?**  
+Yes, ensure optimal memory management to handle bulk operations efficiently.
+
+**How do I manage licenses for Aspose.Imaging?**  
+You can start with a free trial or obtain a temporary license for extended usage.
+
+**What are the rendering options available in Aspose.Imaging?**  
+Options include text rendering hints and smoothing modes, which affect output quality.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/imaging/net/)

@@ -125,20 +125,20 @@ Uygulamanızın yeteneklerini genişletmek için görüntü dönüştürme veya 
 
 ## SSS Bölümü
 
-**S1: Büyük DICOM dosyaları en iyi şekilde nasıl işlenir?**
-- Verimli bellek yönetimi tekniklerini kullanın ve gerekirse görüntüleri parçalar halinde işlemeyi düşünün.
+**S1: Büyük DICOM dosyaları en iyi şekilde nasıl işlenir?**  
+Verimli bellek yönetimi tekniklerini kullanın ve gerekirse görüntüleri parçalar halinde işlemeyi düşünün.
 
-**S2: Birden fazla DICOM sayfasını aynı anda dönüştürebilir miyim?**
-- Evet, Aspose.Imaging çok çerçeveli DICOM dosyalarını destekler. Çerçeveler üzerinde yineleme yapabilir ve bunları tek tek veya daha büyük bir görüntü setinin parçası olarak kaydedebilirsiniz.
+**S2: Birden fazla DICOM sayfasını aynı anda dönüştürebilir miyim?**  
+Evet, Aspose.Imaging çok çerçeveli DICOM dosyalarını destekler. Çerçeveler üzerinde yineleme yapabilir ve bunları tek tek veya daha büyük bir görüntü setinin parçası olarak kaydedebilirsiniz.
 
-**S3: Dönüştürme başarısız olursa ne yapmalıyım?**
-- Dosya yükleme ve kaydetme sırasında hataları kontrol edin. DICOM dosyalarınızın erişilebilir olduğundan ve bozulmadığından emin olun.
+**S3: Dönüştürme başarısız olursa ne yapmalıyım?**  
+Dosya yükleme ve kaydetme sırasında hataları kontrol edin. DICOM dosyalarınızın erişilebilir olduğundan ve bozulmadığından emin olun.
 
-**S4: PNG çıktı kalitesini nasıl daha da iyileştirebilirim?**
-- Ayarlamak `PngOptions` Renk derinliği, sıkıştırma seviyesi ve çözünürlük gibi ayarları ihtiyaçlarınıza göre ayarlayın.
+**S4: PNG çıktı kalitesini nasıl daha da iyileştirebilirim?**  
+Ayarlamak `PngOptions` Renk derinliği, sıkıştırma seviyesi ve çözünürlük gibi ayarları ihtiyaçlarınıza göre ayarlayın.
 
-**S5: Bu dönüşümü bir web uygulamasına entegre etmek mümkün müdür?**
-- Kesinlikle. Aspose.Imaging for .NET, ASP.NET ortamlarında iyi çalışır ve sunucu taraflı görüntü işleme olanağı sağlar.
+**S5: Bu dönüşümü bir web uygulamasına entegre etmek mümkün müdür?**  
+Kesinlikle. Aspose.Imaging for .NET, ASP.NET ortamlarında iyi çalışır ve sunucu taraflı görüntü işleme olanağı sağlar.
 
 ## Kaynaklar
 

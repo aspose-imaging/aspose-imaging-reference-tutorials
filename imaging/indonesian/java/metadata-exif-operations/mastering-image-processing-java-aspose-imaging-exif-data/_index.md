@@ -190,20 +190,20 @@ Langkah selanjutnya? Cobalah menerapkan teknik ini dalam proyek Anda dan jelajah
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging untuk Java?**
-   - Ini adalah pustaka komprehensif yang dirancang untuk menangani tugas pemrosesan gambar dalam aplikasi Java.
+**Apa itu Aspose.Imaging untuk Java?**  
+Ini adalah pustaka komprehensif yang dirancang untuk menangani tugas pemrosesan gambar dalam aplikasi Java.
 
-2. **Bisakah saya menggunakan Aspose.Imaging tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis atau lisensi sementara untuk tujuan evaluasi.
+**Bisakah saya menggunakan Aspose.Imaging tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis atau lisensi sementara untuk tujuan evaluasi.
 
-3. **Bagaimana cara memecahkan masalah saat memuat gambar?**
-   - Pastikan jalur berkas Anda benar dan Anda memiliki izin yang diperlukan.
+**Bagaimana cara memecahkan masalah saat memuat gambar?**  
+Pastikan jalur berkas Anda benar dan Anda memiliki izin yang diperlukan.
 
-4. **Jenis data EXIF apa yang dapat diakses?**
-   - Data EXIF umum mencakup pengaturan kamera, stempel waktu, koordinat GPS, dll.
+**Jenis data EXIF apa yang dapat diakses?**  
+Data EXIF umum mencakup pengaturan kamera, stempel waktu, koordinat GPS, dll.
 
-5. **Apakah Aspose.Imaging cocok untuk aplikasi berkinerja tinggi?**
-   - Ya, dengan teknik pengoptimalan yang tepat, ia dapat menangani pemrosesan gambar berskala besar secara efisien.
+**Apakah Aspose.Imaging cocok untuk aplikasi berkinerja tinggi?**  
+Ya, dengan teknik pengoptimalan yang tepat, ia dapat menangani pemrosesan gambar berskala besar secara efisien.
 
 ## Sumber daya
 

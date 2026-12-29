@@ -148,20 +148,20 @@ Franchissez le pas et essayez de mettre en œuvre cette solution dès aujourd’
 
 ## Section FAQ
 
-1. **Qu'est-ce que DICOM ?**
-   - DICOM signifie Digital Imaging and Communications in Medicine, une norme pour la gestion, le stockage, l'impression et la transmission d'informations en imagerie médicale.
+**Qu'est-ce que DICOM ?**  
+DICOM signifie Digital Imaging and Communications in Medicine, une norme pour la gestion, le stockage, l'impression et la transmission d'informations en imagerie médicale.
 
-2. **Comment démarrer avec Aspose.Imaging pour Java ?**
-   - Commencez par télécharger la bibliothèque à partir du site officiel [Page des versions d'Aspose.Imaging](https://releases.aspose.com/imaging/java/) et suivez les instructions de configuration fournies ci-dessus.
+**Comment démarrer avec Aspose.Imaging pour Java ?**  
+Commencez par télécharger la bibliothèque à partir du site officiel [Page des versions d'Aspose.Imaging](https://releases.aspose.com/imaging/java/) et suivez les instructions de configuration fournies ci-dessus.
 
-3. **Puis-je traiter d’autres formats d’image à l’aide d’Aspose.Imaging ?**
-   - Oui, Aspose.Imaging prend en charge une large gamme de formats d'image au-delà de DICOM, notamment JPEG, PNG, GIF, TIFF, etc.
+**Puis-je traiter d’autres formats d’image à l’aide d’Aspose.Imaging ?**  
+Oui, Aspose.Imaging prend en charge une large gamme de formats d'image au-delà de DICOM, notamment JPEG, PNG, GIF, TIFF, etc.
 
-4. **Quels sont les problèmes courants lors du chargement d’images DICOM ?**
-   - Assurez-vous que le chemin du fichier est correct et que vous disposez des autorisations de lecture appropriées pour les fichiers DICOM.
+**Quels sont les problèmes courants lors du chargement d’images DICOM ?**  
+Assurez-vous que le chemin du fichier est correct et que vous disposez des autorisations de lecture appropriées pour les fichiers DICOM.
 
-5. **Comment optimiser les performances dans Aspose.Imaging ?**
-   - Utilisez des pratiques efficaces de gestion de la mémoire et envisagez de traiter les tâches simultanément pour améliorer les performances.
+**Comment optimiser les performances dans Aspose.Imaging ?**  
+Utilisez des pratiques efficaces de gestion de la mémoire et envisagez de traiter les tâches simultanément pour améliorer les performances.
 
 ## Ressources
 

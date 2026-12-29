@@ -159,20 +159,20 @@ Sẵn sàng áp dụng những gì bạn đã học vào thực tế? Hãy tìm 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Imaging miễn phí không?**
-   - Có, bạn có thể dùng thử miễn phí, cho phép truy cập đầy đủ tính năng tạm thời.
+**Tôi có thể sử dụng Aspose.Imaging miễn phí không?**  
+Có, bạn có thể dùng thử miễn phí, cho phép truy cập đầy đủ tính năng tạm thời.
 
-2. **Aspose.Imaging hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ nhiều định dạng bao gồm EMF, BMP, JPEG, PNG và nhiều định dạng khác.
+**Aspose.Imaging hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng bao gồm EMF, BMP, JPEG, PNG và nhiều định dạng khác.
 
-3. **Tôi phải xử lý vấn đề cấp phép như thế nào?**
-   - Yêu cầu giấy phép tạm thời để đánh giá hoặc mua đăng ký để sử dụng lâu dài.
+**Tôi phải xử lý vấn đề cấp phép như thế nào?**  
+Yêu cầu giấy phép tạm thời để đánh giá hoặc mua đăng ký để sử dụng lâu dài.
 
-4. **Aspose.Imaging có tương thích với .NET Core không?**
-   - Có, nó hoàn toàn tương thích với cả môi trường .NET Framework và .NET Core.
+**Aspose.Imaging có tương thích với .NET Core không?**  
+Có, nó hoàn toàn tương thích với cả môi trường .NET Framework và .NET Core.
 
-5. **Hiệu suất khi sử dụng Aspose.Imaging có tác động gì?**
-   - Mặc dù hiệu quả, hãy cân nhắc tối ưu hóa việc sử dụng tài nguyên bằng cách chỉ xử lý các phần hình ảnh cần thiết.
+**Hiệu suất khi sử dụng Aspose.Imaging có tác động gì?**  
+Mặc dù hiệu quả, hãy cân nhắc tối ưu hóa việc sử dụng tài nguyên bằng cách chỉ xử lý các phần hình ảnh cần thiết.
 
 ## Tài nguyên
 

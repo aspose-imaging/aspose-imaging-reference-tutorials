@@ -122,20 +122,21 @@ Explorez les fonctionnalités supplémentaires de la bibliothèque Aspose.Imagin
 Prêt à vous convertir ? Rendez-vous sur [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/) pour des informations plus détaillées !
 
 ## Section FAQ
-1. **Puis-je convertir d’autres formats d’image à l’aide d’Aspose.Imaging ?**
-   - Oui, Aspose.Imaging prend en charge divers formats raster et vectoriels au-delà des GIF.
 
-2. **Y a-t-il une limite au nombre d’images que je peux convertir à la fois ?**
-   - Il n'existe pas de limite spécifique, mais les performances peuvent varier en fonction des ressources système.
+**Puis-je convertir d’autres formats d’image à l’aide d’Aspose.Imaging ?**  
+Oui, Aspose.Imaging prend en charge divers formats raster et vectoriels au-delà des GIF.
 
-3. **Comment gérer les licences pour les projets commerciaux ?**
-   - Obtenez une licence commerciale à partir de la page d'achat d'Aspose pour supprimer toutes les limitations d'évaluation.
+**Y a-t-il une limite au nombre d’images que je peux convertir à la fois ?**  
+Il n'existe pas de limite spécifique, mais les performances peuvent varier en fonction des ressources système.
 
-4. **Que faire si ma sortie PDF n’est pas celle attendue ?**
-   - Vérifiez votre `PdfOptions` paramètres et assurez-vous que la qualité de l'image d'entrée répond à vos exigences.
+**Comment gérer les licences pour les projets commerciaux ?**  
+Obtenez une licence commerciale à partir de la page d'achat d'Aspose pour supprimer toutes les limitations d'évaluation.
 
-5. **Puis-je automatiser ce processus pour les conversions par lots ?**
-   - Absolument, vous pouvez parcourir plusieurs images dans un répertoire pour effectuer un traitement par lots.
+**Que faire si ma sortie PDF n’est pas celle attendue ?**  
+Vérifiez votre `PdfOptions` paramètres et assurez-vous que la qualité de l'image d'entrée répond à vos exigences.
+
+**Puis-je automatiser ce processus pour les conversions par lots ?**  
+Absolument, vous pouvez parcourir plusieurs images dans un répertoire pour effectuer un traitement par lots.
 
 ## Ressources
 - [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/)

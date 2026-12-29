@@ -209,20 +209,20 @@ Entdecken Sie weitere Funktionen von Aspose.Imaging, um das Potenzial Ihrer Anwe
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Imaging für Java?**
-   - Eine leistungsstarke Bildbibliothek, die erweiterte Bildbearbeitungsfunktionen bietet, einschließlich Unterstützung für eine breite Palette von Formaten.
+**Was ist Aspose.Imaging für Java?**  
+Eine leistungsstarke Bildbibliothek, die erweiterte Bildbearbeitungsfunktionen bietet, einschließlich Unterstützung für eine breite Palette von Formaten.
 
-2. **Kann ich mit Aspose.Imaging neben SVG auch andere Vektorformate konvertieren?**
-   - Ja, es unterstützt verschiedene Vektor- und Rasterbildformate wie EPS, EMF, BMP, TIFF und mehr.
+**Kann ich mit Aspose.Imaging neben SVG auch andere Vektorformate konvertieren?**  
+Ja, es unterstützt verschiedene Vektor- und Rasterbildformate wie EPS, EMF, BMP, TIFF und mehr.
 
-3. **Wie gehe ich mit Lizenzierungsproblemen mit Aspose.Imaging um?**
-   - Sie können eine temporäre Lizenz zur Evaluierung erhalten oder direkt von der Website ein Abonnement erwerben.
+**Wie gehe ich mit Lizenzierungsproblemen mit Aspose.Imaging um?**  
+Sie können eine temporäre Lizenz zur Evaluierung erhalten oder direkt von der Website ein Abonnement erwerben.
 
-4. **Welche Fehler treten häufig beim Konvertieren von Bildern auf?**
-   - Stellen Sie sicher, dass die Eingabedateipfade korrekt sind, und verwalten Sie die Speicherressourcen effizient, um Lecks zu vermeiden.
+**Welche Fehler treten häufig beim Konvertieren von Bildern auf?**  
+Stellen Sie sicher, dass die Eingabedateipfade korrekt sind, und verwalten Sie die Speicherressourcen effizient, um Lecks zu vermeiden.
 
-5. **Ist es möglich, die Bildqualität während der Konvertierung anzupassen?**
-   - Ja, indem Sie Rasterungsoptionen wie Auflösung und Farbtiefe anpassen, um optimale Ergebnisse zu erzielen.
+**Ist es möglich, die Bildqualität während der Konvertierung anzupassen?**  
+Ja, indem Sie Rasterungsoptionen wie Auflösung und Farbtiefe anpassen, um optimale Ergebnisse zu erzielen.
 
 ## Ressourcen
 

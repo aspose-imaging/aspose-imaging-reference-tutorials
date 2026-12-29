@@ -194,17 +194,17 @@ Próximos passos? Experimente integrar esses recursos em um projeto de exemplo o
 
 ## Seção de perguntas frequentes
 
-**1. Como lidar com fontes ausentes em diretórios personalizados?**
-- Certifique-se de que todas as fontes necessárias estejam presentes na pasta especificada; caso contrário, a renderização do texto pode não ocorrer conforme o esperado.
+**1. Como lidar com fontes ausentes em diretórios personalizados?**  
+Certifique-se de que todas as fontes necessárias estejam presentes na pasta especificada; caso contrário, a renderização do texto pode não ocorrer conforme o esperado.
 
-**2. Posso exportar arquivos SVG diretamente usando o Aspose.Imaging?**
-- Sim, o Aspose.Imaging suporta conversão direta de SVG para PNG e outros formatos.
+**2. Posso exportar arquivos SVG diretamente usando o Aspose.Imaging?**  
+Sim, o Aspose.Imaging suporta conversão direta de SVG para PNG e outros formatos.
 
-**3. E se a saída do meu PNG parecer distorcida após a conversão?**
-- Verifique as configurações de rasterização vetorial, como dimensões e resolução da página; ajuste-as para corresponder à escala do arquivo original.
+**3. E se a saída do meu PNG parecer distorcida após a conversão?**  
+Verifique as configurações de rasterização vetorial, como dimensões e resolução da página; ajuste-as para corresponder à escala do arquivo original.
 
-**4. É possível usar várias fontes personalizadas em um único projeto?**
-- Sim, o Aspose.Imaging permite especificar diferentes pastas de fontes para diversas necessidades dentro do seu aplicativo.
+**4. É possível usar várias fontes personalizadas em um único projeto?**  
+Sim, o Aspose.Imaging permite especificar diferentes pastas de fontes para diversas necessidades dentro do seu aplicativo.
 
-**5. O que devo fazer se meus arquivos PNG exportados parecerem borrados ou pixelados?**
-- Aumente as configurações de resolução em `PngOptions` para melhorar a nitidez da imagem.
+**5. O que devo fazer se meus arquivos PNG exportados parecerem borrados ou pixelados?**  
+Aumente as configurações de resolução em `PngOptions` para melhorar a nitidez da imagem.

@@ -146,20 +146,20 @@ image.Save(outputDir + "/ConvertWMFToPDF_out.pdf", pdfOptions);
 
 ## 常見問題部分
 
-1. **Aspose.Imaging for .NET 用於什麼？**
-   - 它是一個多功能的影像處理庫，可讓您在包括 WMF 和 PDF 在內的不同格式之間轉換影像。
+**Aspose.Imaging for .NET 用於什麼？**  
+它是一個多功能的影像處理庫，可讓您在包括 WMF 和 PDF 在內的不同格式之間轉換影像。
 
-2. **轉換過程中如何處理大型 WMF 檔案？**
-   - 使用批次和記憶體管理技術來有效地處理更大的檔案。
+**轉換過程中如何處理大型 WMF 檔案？**  
+使用批次和記憶體管理技術來有效地處理更大的檔案。
 
-3. **我可以自訂輸出 PDF 格式嗎？**
-   - 是的，透過調整 `PdfOptions` 和 `WmfRasterizationOptions`，您可以控制輸出檔案的各個方面。
+**我可以自訂輸出 PDF 格式嗎？**  
+是的，透過調整 `PdfOptions` 和 `WmfRasterizationOptions`，您可以控制輸出檔案的各個方面。
 
-4. **WMF 到 PDF 轉換常見的錯誤有哪些？**
-   - 常見問題包括檔案路徑不正確、檔案損壞或儲存操作期間權限不足。
+**WMF 到 PDF 轉換常見的錯誤有哪些？**  
+常見問題包括檔案路徑不正確、檔案損壞或儲存操作期間權限不足。
 
-5. **Aspose.Imaging 可以免費用於商業用途嗎？**
-   - 有試用版可用，但對於商業項目，必須購買許可證。
+**Aspose.Imaging 可以免費用於商業用途嗎？**  
+有試用版可用，但對於商業項目，必須購買許可證。
 
 ## 資源
 - [Aspose.Imaging 文檔](https://reference.aspose.com/imaging/net/)

@@ -156,20 +156,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách sử
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý hình ảnh lớn một cách hiệu quả?**
-   - Sử dụng luồng đệm và quản lý bộ nhớ cẩn thận để tránh tình trạng tắc nghẽn hiệu suất.
+**Làm thế nào để xử lý hình ảnh lớn một cách hiệu quả?**  
+Sử dụng luồng đệm và quản lý bộ nhớ cẩn thận để tránh tình trạng tắc nghẽn hiệu suất.
 
-2. **Tôi có thể vẽ các hình dạng khác ngoài hình chữ nhật không?**
-   - Vâng, hãy khám phá các phương pháp như `drawEllipse()` hoặc `drawLine()` để có thêm chức năng.
+**Tôi có thể vẽ các hình dạng khác ngoài hình chữ nhật không?**  
+Vâng, hãy khám phá các phương pháp như `drawEllipse()` hoặc `drawLine()` để có thêm chức năng.
 
-3. **Nếu hình ảnh không được lưu đúng cách thì sao?**
-   - Đảm bảo rằng thư mục đầu ra của bạn hợp lệ và có thể truy cập được, đồng thời kiểm tra quyền của tệp.
+**Nếu hình ảnh không được lưu đúng cách thì sao?**  
+Đảm bảo rằng thư mục đầu ra của bạn hợp lệ và có thể truy cập được, đồng thời kiểm tra quyền của tệp.
 
-4. **Làm thế nào để thay đổi màu hình chữ nhật một cách linh hoạt?**
-   - Sửa đổi các đối tượng bằng bút hoặc cọ với các giá trị màu khác nhau trước khi vẽ.
+**Làm thế nào để thay đổi màu hình chữ nhật một cách linh hoạt?**  
+Sửa đổi các đối tượng bằng bút hoặc cọ với các giá trị màu khác nhau trước khi vẽ.
 
-5. **Aspose.Imaging có thể được sử dụng trong các ứng dụng web không?**
-   - Có, tích hợp nó vào các dịch vụ web dựa trên Java cho các tác vụ xử lý hình ảnh phía máy chủ.
+**Aspose.Imaging có thể được sử dụng trong các ứng dụng web không?**  
+Có, tích hợp nó vào các dịch vụ web dựa trên Java cho các tác vụ xử lý hình ảnh phía máy chủ.
 
 ## Tài nguyên
 

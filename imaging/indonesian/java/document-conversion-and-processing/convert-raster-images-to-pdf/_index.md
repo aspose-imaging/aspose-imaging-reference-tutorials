@@ -120,22 +120,20 @@ A4: Anda dapat menyesuaikan output PDF dengan mengatur berbagai opsi seperti kua
 ### Q5: Apakah dukungan teknis tersedia untuk pengguna Aspose.Imaging untuk Java?
 A5: Ya, Aspose menyediakan dukungan teknis untuk produknya, termasuk Aspose.Imaging untuk Java. Anda dapat menghubungi tim dukungan mereka di [forum](https://forum.aspose.com/) untuk bantuan.
 
-## Pertanyaan yang Sering Diajukan
+### Q6: Bagaimana cara mengonversi GIF ke PDF tanpa kehilangan animasi?
+A6: Aspose.Imaging hanya mengonversi frame pertama dari GIF animasi. Untuk mempertahankan setiap frame, ekstrak menjadi gambar terpisah lalu gabungkan PDF yang dihasilkan.
 
-**Q: Bagaimana cara mengonversi GIF ke PDF tanpa kehilangan animasi?**  
-A: Aspose.Imaging hanya mengonversi frame pertama dari GIF animasi. Untuk mempertahankan setiap frame, ekstrak menjadi gambar terpisah lalu gabungkan PDF yang dihasilkan.
+### Q7: Bisakah saya mengatur ukuran halaman khusus saat mengonversi?
+A7: Ya. Gunakan `PdfOptions.setPageSize()` untuk menentukan dimensi seperti A4, Letter, atau ukuran khusus.
 
-**Q: Bisakah saya mengatur ukuran halaman khusus saat mengonversi?**  
-A: Ya. Gunakan `PdfOptions.setPageSize()` untuk menentukan dimensi seperti A4, Letter, atau ukuran khusus.
+### Q8: Apakah ada cara untuk memproses batch folder gambar?
+A8: Tentu saja. Loop melalui berkas dalam direktori, terapkan logika konversi yang sama, dan opsional menggabungkan PDF setelahnya.
 
-**Q: Apakah ada cara untuk memproses batch folder gambar?**  
-A: Tentu saja. Loop melalui berkas dalam direktori, terapkan logika konversi yang sama, dan opsional menggabungkan PDF setelahnya.
+### Q9: Bagaimana jika saya perlu menyematkan metadata dalam PDF?
+A9: Setelah menyimpan, Anda dapat menggunakan Aspose.PDF untuk membuka PDF yang dihasilkan dan menambahkan metadata seperti judul, penulis, dan kata kunci.
 
-**Q: Bagaimana jika saya perlu menyematkan metadata dalam PDF?**  
-A: Setelah menyimpan, Anda dapat menggunakan Aspose.PDF untuk membuka PDF yang dihasilkan dan menambahkan metadata seperti judul, penulis, dan kata kunci.
-
-**Q: Apakah perpustakaan ini mendukung file TIFF resolusi tinggi?**  
-A: Ya, Aspose.Imaging menangani TIFF multi‑halaman dan dapat mengonversi setiap halaman menjadi halaman PDF terpisah.
+### Q10: Apakah perpustakaan ini mendukung file TIFF resolusi tinggi?
+A10: Ya, Aspose.Imaging menangani TIFF multi‑halaman dan dapat mengonversi setiap halaman menjadi halaman PDF terpisah.
 
 ---
 

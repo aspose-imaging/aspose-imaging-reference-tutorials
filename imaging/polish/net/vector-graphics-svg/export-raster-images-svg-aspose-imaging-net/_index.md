@@ -141,20 +141,21 @@ Nauczyłeś się, jak konwertować obrazy rastrowe do SVG za pomocą Aspose.Imag
 Gotowy do wdrożenia? Zacznij konwertować swoje obrazy już dziś!
 
 ## Sekcja FAQ (H2)
-1. **Jakie formaty plików można konwertować za pomocą Aspose.Imaging dla .NET?**
-   - Różne formaty, w tym JPEG, PNG, GIF i inne.
 
-2. **Czy mogę konwertować wiele obrazów jednocześnie?**
-   - Tak, poprzez iterowanie po tablicy ścieżek obrazów, jak pokazano w przewodniku.
+**Jakie formaty plików można konwertować za pomocą Aspose.Imaging dla .NET?**  
+Różne formaty, w tym JPEG, PNG, GIF i inne.
 
-3. **Czy istnieje ograniczenie rozmiaru lub wymiarów obrazu przy konwersji do formatu SVG?**
-   - Zazwyczaj nie; jednak w przypadku bardzo dużych plików wydajność może być obniżona.
+**Czy mogę konwertować wiele obrazów jednocześnie?**  
+Tak, poprzez iterowanie po tablicy ścieżek obrazów, jak pokazano w przewodniku.
 
-4. **Jak radzić sobie z błędami podczas konwersji?**
-   - Użyj bloków try-catch do wychwytywania wyjątków i rejestruj szczegółowe komunikaty o błędach w celu rozwiązywania problemów.
+**Czy istnieje ograniczenie rozmiaru lub wymiarów obrazu przy konwersji do formatu SVG?**  
+Zazwyczaj nie; jednak w przypadku bardzo dużych plików wydajność może być obniżona.
 
-5. **Czy Aspose.Imaging obsługuje przetwarzanie wsadowe w przypadku większych projektów?**
-   - Tak, może wydajnie obsługiwać wiele obrazów w pętli lub wsadowo.
+**Jak radzić sobie z błędami podczas konwersji?**  
+Użyj bloków try-catch do wychwytywania wyjątków i rejestruj szczegółowe komunikaty o błędach w celu rozwiązywania problemów.
+
+**Czy Aspose.Imaging obsługuje przetwarzanie wsadowe w przypadku większych projektów?**  
+Tak, może wydajnie obsługiwać wiele obrazów w pętli lub wsadowo.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/imaging/net/)

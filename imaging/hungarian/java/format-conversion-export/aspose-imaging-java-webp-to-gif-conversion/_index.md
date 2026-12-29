@@ -188,20 +188,20 @@ Készen állsz a megvalósításra? Merülj el az Aspose.Imaging for Java‑ban,
 
 ## Gyakran Ismételt Kérdések
 
-1. **Mi az Aspose.Imaging for Java?**  
-   - Egy erőteljes Java könyvtár képfeldolgozáshoz, amely támogatja a WebP, GIF, JPEG és sok más formátumot.  
+**Mi az Aspose.Imaging for Java?**  
+Egy erőteljes Java könyvtár képfeldolgozáshoz, amely támogatja a WebP, GIF, JPEG és sok más formátumot.  
 
-2. **Hogyan telepíthetem az Aspose.Imaging‑et Mac‑en?**  
-   - Használd a Homebrew‑t vagy töltsd le a JAR‑t közvetlenül a [Aspose releases](https://releases.aspose.com/imaging/java/) oldalról.  
+**Hogyan telepíthetem az Aspose.Imaging‑et Mac‑en?**  
+Használd a Homebrew‑t vagy töltsd le a JAR‑t közvetlenül a [Aspose releases](https://releases.aspose.com/imaging/java/) oldalról.  
 
-3. **Konvertálhatok más képformátumokat az Aspose.Imaging‑el?**  
-   - Igen, támogatja a PNG, BMP, TIFF és még sok más formátumot.  
+**Konvertálhatok más képformátumokat az Aspose.Imaging‑el?**  
+Igen, támogatja a PNG, BMP, TIFF és még sok más formátumot.  
 
-4. **Mik a rendszerkövetelmények az Aspose.Imaging futtatásához?**  
-   - Kompatibilis JDK verzió (8 vagy újabb) és egy modern Java IDE.  
+**Mik a rendszerkövetelmények az Aspose.Imaging futtatásához?**  
+Kompatibilis JDK verzió (8 vagy újabb) és egy modern Java IDE.  
 
-5. **Hogyan szerezhetek ingyenes próbaverziót az Aspose.Imaging‑hez?**  
-   - Látogasd meg az [Aspose ingyenes próba oldalát](https://releases.aspose.com/imaging/java/) a próbacsomag letöltéséhez.  
+**Hogyan szerezhetek ingyenes próbaverziót az Aspose.Imaging‑hez?**  
+Látogasd meg az [Aspose ingyenes próba oldalát](https://releases.aspose.com/imaging/java/) a próbacsomag letöltéséhez.  
 
 **További kérdések**
 

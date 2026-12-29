@@ -156,20 +156,20 @@ Ready to put this knowledge into practice? Try implementing the solution in your
 
 ## FAQ Section
 
-1. **What is Aspose.Imaging for .NET?**  
-   A library that simplifies image processing tasks, including loading and saving images in various formats like SVG and HTML5 canvas.
+**What is Aspose.Imaging for .NET?**  
+A library that simplifies image processing tasks, including loading and saving images in various formats like SVG and HTML5 canvas.
 
-2. **Can I use Aspose.Imaging on different platforms?**  
-   Yes, it supports multiple .NET environments such as .NET Framework and .NET Core.
+**Can I use Aspose.Imaging on different platforms?**  
+Yes, it supports multiple .NET environments such as .NET Framework and .NET Core.
 
-3. **How do I handle licensing for Aspose.Imaging?**  
-   Start with a free trial or temporary license from their website before purchasing a full license.
+**How do I handle licensing for Aspose.Imaging?**  
+Start with a free trial or temporary license from their website before purchasing a full license.
 
-4. **What are the main benefits of using HTML5 canvas for images?**  
-   It offers scalability, interactivity, and compatibility across modern web browsers.
+**What are the main benefits of using HTML5 canvas for images?**  
+It offers scalability, interactivity, and compatibility across modern web browsers.
 
-5. **Are there limitations to SVG conversion in Aspose.Imaging?**  
-   While powerful, it’s essential to ensure your SVG files are well-formed and compatible with standard specifications.
+**Are there limitations to SVG conversion in Aspose.Imaging?**  
+While powerful, it’s essential to ensure your SVG files are well-formed and compatible with standard specifications.
 
 ## Resources
 

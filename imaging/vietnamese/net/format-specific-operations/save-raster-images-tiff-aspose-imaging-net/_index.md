@@ -148,16 +148,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách lưu ảnh r
 Sẵn sàng áp dụng những kỹ thuật này chưa? Hãy thử áp dụng chúng vào các dự án của bạn và tận mắt chứng kiến những lợi ích!
 
 ## Phần Câu hỏi thường gặp
-1. **AdobeDeflate Compression là gì?**
-   - Một phương pháp giảm kích thước tệp TIFF trong khi vẫn giữ nguyên chất lượng, sử dụng kết hợp nén Lempel-Ziv-Welch (LZW) và mã hóa độ dài chạy.
-2. **Tôi có thể sử dụng Aspose.Imaging với các định dạng hình ảnh khác không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh bao gồm JPEG, PNG, BMP, GIF, v.v.
-3. **Làm thế nào để bắt đầu dùng thử Aspose.Imaging miễn phí?**
-   - Tải xuống phiên bản miễn phí từ [Trang phát hành Aspose](https://releases.aspose.com/imaging/net/).
-4. **Một số biện pháp tốt nhất để sử dụng Aspose.Imaging trong các ứng dụng .NET là gì?**
-   - Luôn loại bỏ các đối tượng hình ảnh để quản lý bộ nhớ hiệu quả và tận dụng khả năng xử lý không đồng bộ của .NET.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Imaging ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/imaging/net/) để biết hướng dẫn chi tiết và ví dụ.
+
+**AdobeDeflate Compression là gì?**  
+Một phương pháp giảm kích thước tệp TIFF trong khi vẫn giữ nguyên chất lượng, sử dụng kết hợp nén Lempel-Ziv-Welch (LZW) và mã hóa độ dài chạy.
+
+**Tôi có thể sử dụng Aspose.Imaging với các định dạng hình ảnh khác không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh bao gồm JPEG, PNG, BMP, GIF, v.v.
+
+**Làm thế nào để bắt đầu dùng thử Aspose.Imaging miễn phí?**  
+Tải xuống phiên bản miễn phí từ [Trang phát hành Aspose](https://releases.aspose.com/imaging/net/).
+
+**Một số biện pháp tốt nhất để sử dụng Aspose.Imaging trong các ứng dụng .NET là gì?**  
+Luôn loại bỏ các đối tượng hình ảnh để quản lý bộ nhớ hiệu quả và tận dụng khả năng xử lý không đồng bộ của .NET.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Imaging ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/imaging/net/) để biết hướng dẫn chi tiết và ví dụ.
 
 ## Tài nguyên
 - **Tài liệu:** [Tìm hiểu thêm](https://reference.aspose.com/imaging/net/)

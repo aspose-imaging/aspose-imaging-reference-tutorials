@@ -132,16 +132,20 @@ In deze handleiding heb je geleerd hoe je JPEG EXIF-gegevens kunt aanpassen met 
 
 ## FAQ-sectie
 
-1. **Wat zijn EXIF-gegevens?**
-   - Exchangeable Image File Format (EXIF) is een standaard voor het opslaan van metagegevens in afbeeldingsbestanden.
-2. **Kan ik elke JPEG-afbeelding met deze methode wijzigen?**
-   - Ja, zolang de afbeelding EXIF-gegevens bevat en u over de juiste rechten beschikt om deze te bewerken.
-3. **Heeft het wijzigen van EXIF-gegevens invloed op de beeldkwaliteit?**
-   - Nee, het wijzigen van metagegevens verandert de visuele inhoud van een afbeelding niet.
-4. **Kan ik Aspose.Imaging gebruiken voor andere bestandsformaten?**
-   - Ja, Aspose.Imaging ondersteunt een groot aantal andere afbeelding- en documentformaten dan JPEG.
-5. **Wat moet ik doen als mijn wijzigingen niet correct worden opgeslagen?**
-   - Zorg ervoor dat uw uitvoermap schrijfbaar is en controleer of de `Save()` methode pad komt overeen met uw gewenste locatie.
+**Wat zijn EXIF-gegevens?**  
+Exchangeable Image File Format (EXIF) is een standaard voor het opslaan van metagegevens in afbeeldingsbestanden.
+
+**Kan ik elke JPEG-afbeelding met deze methode wijzigen?**  
+Ja, zolang de afbeelding EXIF-gegevens bevat en u over de juiste rechten beschikt om deze te bewerken.
+
+**Heeft het wijzigen van EXIF-gegevens invloed op de beeldkwaliteit?**  
+Nee, het wijzigen van metagegevens verandert de visuele inhoud van een afbeelding niet.
+
+**Kan ik Aspose.Imaging gebruiken voor andere bestandsformaten?**  
+Ja, Aspose.Imaging ondersteunt een groot aantal andere afbeelding- en documentformaten dan JPEG.
+
+**Wat moet ik doen als mijn wijzigingen niet correct worden opgeslagen?**  
+Zorg ervoor dat uw uitvoermap schrijfbaar is en controleer of de `Save()` methode pad komt overeen met uw gewenste locatie.
 
 ## Bronnen
 

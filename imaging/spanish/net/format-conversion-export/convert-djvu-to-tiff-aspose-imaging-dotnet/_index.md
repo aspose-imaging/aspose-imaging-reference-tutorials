@@ -152,16 +152,21 @@ Siguiendo esta guía, ha aprendido a convertir imágenes DjVu a formato TIFF con
 ¡Le recomendamos implementar este proceso de conversión en sus proyectos y explorar las amplias capacidades de Aspose.Imaging para .NET!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un archivo DjVu?**
-   - Un formato DjVu está optimizado para almacenar documentos escaneados, especialmente aquellos que contienen imágenes como fotografías o dibujos.
-2. **¿Puedo convertir archivos DjVu en color a TIFF usando este método?**
-   - Sí, ajusta el `TiffExpectedFormat` Opción en TiffOptions para salidas en color.
-3. **¿Cómo manejo archivos DjVu grandes durante la conversión?**
-   - Si es posible, proceselos en secciones más pequeñas y asegúrese de que su sistema tenga suficiente memoria disponible.
-4. **¿Cuáles son los beneficios de convertir DjVu a TIFF?**
-   - Compatibilidad mejorada con varias plataformas y aplicaciones que admiten el formato TIFF.
-5. **¿Aspose.Imaging es de uso gratuito?**
-   - Hay una prueba gratuita disponible, pero es posible que se necesite una licencia para uso extendido o comercial.
+
+**¿Qué es un archivo DjVu?**  
+Un formato DjVu está optimizado para almacenar documentos escaneados, especialmente aquellos que contienen imágenes como fotografías o dibujos.
+
+**¿Puedo convertir archivos DjVu en color a TIFF usando este método?**  
+Sí, ajusta el `TiffExpectedFormat` Opción en TiffOptions para salidas en color.
+
+**¿Cómo manejo archivos DjVu grandes durante la conversión?**  
+Si es posible, proceselos en secciones más pequeñas y asegúrese de que su sistema tenga suficiente memoria disponible.
+
+**¿Cuáles son los beneficios de convertir DjVu a TIFF?**  
+Compatibilidad mejorada con varias plataformas y aplicaciones que admiten el formato TIFF.
+
+**¿Aspose.Imaging es de uso gratuito?**  
+Hay una prueba gratuita disponible, pero es posible que se necesite una licencia para uso extendido o comercial.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/)

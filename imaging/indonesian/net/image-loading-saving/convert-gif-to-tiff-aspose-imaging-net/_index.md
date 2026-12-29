@@ -128,20 +128,20 @@ Dalam tutorial ini, Anda telah mempelajari cara mengonversi bingkai individual d
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging untuk .NET?**
-   - Ini adalah pustaka pemrosesan gambar canggih yang mendukung berbagai format dan menawarkan kemampuan manipulasi tingkat lanjut.
-   
-2. **Bagaimana saya bisa menguji Aspose.Imaging sebelum membeli?**
-   - Anda dapat mengunduh uji coba gratis dari [Situs web Aspose](https://releases.aspose.com/imaging/net/).
+**Apa itu Aspose.Imaging untuk .NET?**  
+Ini adalah pustaka pemrosesan gambar canggih yang mendukung berbagai format dan menawarkan kemampuan manipulasi tingkat lanjut.
 
-3. **Bisakah saya memproses beberapa GIF sekaligus dengan perpustakaan ini?**
-   - Ya, pemrosesan batch dimungkinkan dengan mengulangi direktori gambar.
+**Bagaimana saya bisa menguji Aspose.Imaging sebelum membeli?**  
+Anda dapat mengunduh uji coba gratis dari [Situs web Aspose](https://releases.aspose.com/imaging/net/).
 
-4. **Format apa yang didukung Aspose.Imaging selain GIF dan TIFF?**
-   - Mendukung berbagai format termasuk JPEG, PNG, BMP, dan banyak lagi.
+**Bisakah saya memproses beberapa GIF sekaligus dengan perpustakaan ini?**  
+Ya, pemrosesan batch dimungkinkan dengan mengulangi direktori gambar.
 
-5. **Bagaimana cara menangani kesalahan saat menggunakan Aspose.Imaging?**
-   - Gunakan blok try-catch untuk mengelola pengecualian dan pastikan Anda memiliki versi pustaka terbaru untuk perbaikan bug.
+**Format apa yang didukung Aspose.Imaging selain GIF dan TIFF?**  
+Mendukung berbagai format termasuk JPEG, PNG, BMP, dan banyak lagi.
+
+**Bagaimana cara menangani kesalahan saat menggunakan Aspose.Imaging?**  
+Gunakan blok try-catch untuk mengelola pengecualian dan pastikan Anda memiliki versi pustaka terbaru untuk perbaikan bug.
 
 ## Sumber daya
 

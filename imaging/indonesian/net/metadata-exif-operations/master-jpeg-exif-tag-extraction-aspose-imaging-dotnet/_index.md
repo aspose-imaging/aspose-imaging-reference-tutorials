@@ -161,16 +161,20 @@ Anda kini telah menguasai cara memuat gambar JPEG dan mengekstrak tag EXIF mengg
 
 ## Bagian FAQ
 
-1. **Bagaimana saya dapat menangani gambar tanpa data EXIF?**
-   - Pastikan Anda memeriksa apakah `exif` adalah null sebelum mengakses propertinya untuk menghindari pengecualian.
-2. **Bisakah saya mengekstrak jenis metadata lain menggunakan Aspose.Imaging?**
-   - Ya, Aspose.Imaging mendukung berbagai format metadata selain EXIF.
-3. **Apakah mungkin untuk mengubah data EXIF dalam gambar JPEG?**
-   - Tentu saja! Anda dapat mengedit dan menyimpan perubahan kembali ke berkas gambar.
-4. **Apa saja kesalahan umum saat bekerja dengan Aspose.Imaging untuk .NET?**
-   - Masalah umum meliputi lisensi yang hilang, jalur yang salah, atau penggunaan versi pustaka yang sudah ketinggalan zaman.
-5. **Bagaimana cara memastikan kompatibilitas di berbagai format gambar?**
-   - Memanfaatkan kelas-kelas tertentu seperti `JpegImage` untuk operasi khusus JPEG dan menjelajahi kelas serupa untuk format lain yang didukung oleh Aspose.Imaging.
+**Bagaimana saya dapat menangani gambar tanpa data EXIF?**  
+Pastikan Anda memeriksa apakah `exif` adalah null sebelum mengakses propertinya untuk menghindari pengecualian.
+
+**Bisakah saya mengekstrak jenis metadata lain menggunakan Aspose.Imaging?**  
+Ya, Aspose.Imaging mendukung berbagai format metadata selain EXIF.
+
+**Apakah mungkin untuk mengubah data EXIF dalam gambar JPEG?**  
+Tentu saja! Anda dapat mengedit dan menyimpan perubahan kembali ke berkas gambar.
+
+**Apa saja kesalahan umum saat bekerja dengan Aspose.Imaging untuk .NET?**  
+Masalah umum meliputi lisensi yang hilang, jalur yang salah, atau penggunaan versi pustaka yang sudah ketinggalan zaman.
+
+**Bagaimana cara memastikan kompatibilitas di berbagai format gambar?**  
+Memanfaatkan kelas-kelas tertentu seperti `JpegImage` untuk operasi khusus JPEG dan menjelajahi kelas serupa untuk format lain yang didukung oleh Aspose.Imaging.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/)

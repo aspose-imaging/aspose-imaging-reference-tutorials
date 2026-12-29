@@ -125,20 +125,20 @@ Khám phá các tính năng bổ sung của Aspose.Imaging, chẳng hạn như c
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Cách tốt nhất để xử lý các tệp DICOM lớn là gì?**
-- Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và cân nhắc xử lý hình ảnh thành từng phần nếu cần thiết.
+**Câu hỏi 1: Cách tốt nhất để xử lý các tệp DICOM lớn là gì?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và cân nhắc xử lý hình ảnh thành từng phần nếu cần thiết.
 
-**Câu hỏi 2: Tôi có thể chuyển đổi nhiều trang DICOM cùng lúc không?**
-- Có, Aspose.Imaging hỗ trợ các tệp DICOM nhiều khung hình. Bạn có thể lặp lại các khung hình và lưu chúng riêng lẻ hoặc như một phần của bộ ảnh lớn hơn.
+**Câu hỏi 2: Tôi có thể chuyển đổi nhiều trang DICOM cùng lúc không?**  
+Có, Aspose.Imaging hỗ trợ các tệp DICOM nhiều khung hình. Bạn có thể lặp lại các khung hình và lưu chúng riêng lẻ hoặc như một phần của bộ ảnh lớn hơn.
 
-**Câu hỏi 3: Tôi phải làm gì nếu chuyển đổi không thành công?**
-- Kiểm tra lỗi trong quá trình tải và lưu tệp. Đảm bảo tệp DICOM của bạn có thể truy cập được và không bị hỏng.
+**Câu hỏi 3: Tôi phải làm gì nếu chuyển đổi không thành công?**  
+Kiểm tra lỗi trong quá trình tải và lưu tệp. Đảm bảo tệp DICOM của bạn có thể truy cập được và không bị hỏng.
 
-**Câu hỏi 4: Làm thế nào tôi có thể tối ưu hóa chất lượng đầu ra PNG?**
-- Điều chỉnh `PngOptions` các thiết lập như độ sâu màu, mức độ nén và độ phân giải để phù hợp với nhu cầu của bạn.
+**Câu hỏi 4: Làm thế nào tôi có thể tối ưu hóa chất lượng đầu ra PNG?**  
+Điều chỉnh `PngOptions` các thiết lập như độ sâu màu, mức độ nén và độ phân giải để phù hợp với nhu cầu của bạn.
 
-**Câu hỏi 5: Có thể tích hợp chuyển đổi này vào ứng dụng web không?**
-- Hoàn toàn đúng. Aspose.Imaging cho .NET hoạt động tốt trong môi trường ASP.NET, cho phép xử lý hình ảnh phía máy chủ.
+**Câu hỏi 5: Có thể tích hợp chuyển đổi này vào ứng dụng web không?**  
+Hoàn toàn đúng. Aspose.Imaging cho .NET hoạt động tốt trong môi trường ASP.NET, cho phép xử lý hình ảnh phía máy chủ.
 
 ## Tài nguyên
 

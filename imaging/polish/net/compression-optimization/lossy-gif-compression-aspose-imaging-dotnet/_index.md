@@ -123,16 +123,21 @@ W tym samouczku nauczyłeś się, jak stosować stratną kompresję GIF przy uż
 **Wezwanie do działania**Spróbuj wdrożyć to rozwiązanie w swoim kolejnym projekcie! Korzyści z zoptymalizowanych obrazów są znaczące, szczególnie w przypadku aplikacji internetowych.
 
 ## Sekcja FAQ
-1. **Czym jest stratna kompresja GIF?**
-   - Jest to metoda zmniejszania rozmiarów plików GIF poprzez umożliwienie niewielkiej degradacji jakości poprzez kontrolowane różnice w pikselach.
-2. **W jaki sposób Aspose.Imaging efektywnie obsługuje duże pliki obrazów?**
-   - Biblioteka udostępnia metody oszczędzania pamięci i obsługuje przetwarzanie wsadowe w celu uzyskania optymalnej wydajności.
-3. **Czy mogę dostosować poziom stratności kompresji?**
-   - Tak, poprzez modyfikację `MaxDiff` parametr w ramach `GifOptions`.
-4. **Jakie są korzyści ze stosowania Aspose.Imaging dla .NET?**
-   - Oferuje rozbudowane możliwości obróbki obrazu i łatwo integruje się z różnymi środowiskami programistycznymi.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Imaging?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/imaging/net/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
+
+**Czym jest stratna kompresja GIF?**  
+Jest to metoda zmniejszania rozmiarów plików GIF poprzez umożliwienie niewielkiej degradacji jakości poprzez kontrolowane różnice w pikselach.
+
+**W jaki sposób Aspose.Imaging efektywnie obsługuje duże pliki obrazów?**  
+Biblioteka udostępnia metody oszczędzania pamięci i obsługuje przetwarzanie wsadowe w celu uzyskania optymalnej wydajności.
+
+**Czy mogę dostosować poziom stratności kompresji?**  
+Tak, poprzez modyfikację `MaxDiff` parametr w ramach `GifOptions`.
+
+**Jakie są korzyści ze stosowania Aspose.Imaging dla .NET?**  
+Oferuje rozbudowane możliwości obróbki obrazu i łatwo integruje się z różnymi środowiskami programistycznymi.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Imaging?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/imaging/net/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - **Dokumentacja**: [Dowiedz się więcej](https://reference.aspose.com/imaging/net/)

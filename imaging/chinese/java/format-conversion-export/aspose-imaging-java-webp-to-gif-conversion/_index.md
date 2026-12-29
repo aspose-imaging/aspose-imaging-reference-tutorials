@@ -187,20 +187,20 @@ When processing high‑resolution images, memory consumption can become a bottle
 
 ## FAQ Section
 
-1. **什么是 Aspose.Imaging for Java？**  
-   - 一个强大的 Java 图像处理库，支持 WebP、GIF、JPEG 等多种格式。
+**什么是 Aspose.Imaging for Java？**  
+一个强大的 Java 图像处理库，支持 WebP、GIF、JPEG 等多种格式。
 
-2. **如何在 Mac 上安装 Aspose.Imaging？**  
-   - 使用 Homebrew 或直接从 [Aspose releases](https://releases.aspose.com/imaging/java/) 下载 JAR。
+**如何在 Mac 上安装 Aspose.Imaging？**  
+使用 Homebrew 或直接从 [Aspose releases](https://releases.aspose.com/imaging/java/) 下载 JAR。
 
-3. **我可以使用 Aspose.Imaging 转换其他图像格式吗？**  
-   - 可以，它支持 PNG、BMP、TIFF 等多种格式。
+**我可以使用 Aspose.Imaging 转换其他图像格式吗？**  
+可以，它支持 PNG、BMP、TIFF 等多种格式。
 
-4. **运行 Aspose.Imaging 的系统要求是什么？**  
-   - 兼容的 JDK 版本（8 或更高）以及现代的 Java IDE。
+**运行 Aspose.Imaging 的系统要求是什么？**  
+兼容的 JDK 版本（8 或更高）以及现代的 Java IDE。
 
-5. **如何获取 Aspose.Imaging 的免费试用？**  
-   - 访问 [Aspose 的免费试用页面](https://releases.aspose.com/imaging/java/) 下载试用包。
+**如何获取 Aspose.Imaging 的免费试用？**  
+访问 [Aspose 的免费试用页面](https://releases.aspose.com/imaging/java/) 下载试用包。
 
 **Additional Questions**
 

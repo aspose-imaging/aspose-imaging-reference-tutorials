@@ -105,16 +105,22 @@ rasterCachedImage.Save(outputPath + "/BinarizationWithOtsuThreshold_out.jpg");
 在本教程中，您学习了如何利用 Aspose.Imaging for .NET 在应用 Otsu 阈值二值化的同时高效地加载和缓存图像。这些技术可以提升应用程序的性能和图像清晰度。
 为了进一步探索，请深入了解 Aspose.Imaging 的大量文档或试验库中其他可用的图像处理功能。
 ## 常见问题解答部分
-**1.什么是Aspose.Imaging for .NET？**
+
+**1.什么是Aspose.Imaging for .NET？**  
 Aspose.Imaging for .NET 是一个强大的库，旨在高效地处理 .NET 应用程序中的各种图像处理任务。
-**2. 如何使用 Aspose.Imaging 缓存图像？**
+
+**2. 如何使用 Aspose.Imaging 缓存图像？**  
 检查图像是否已缓存 `IsCached` 并使用 `CacheData()` 暂时保存它。
-**3. Otsu阈值处理起什么作用？**
+
+**3. Otsu阈值处理起什么作用？**  
 Otsu 阈值将灰度图像转换为二进制格式，增强对比度以便更好地进行分析。
-**4. 我可以对非灰度图像应用二值化吗？**
+
+**4. 我可以对非灰度图像应用二值化吗？**  
 是的，但必须先使用 Aspose.Imaging 的转换功能将它们转换为灰度。
-**5. 在.NET应用程序中使用缓存图像有什么好处？**
+
+**5. 在.NET应用程序中使用缓存图像有什么好处？**  
 缓存减少了加载时间和资源使用，显著提高了应用程序的性能。
+
 ## 资源
 - **文档**： [Aspose.Imaging for .NET 文档](https://reference.aspose.com/imaging/net/)
 - **下载**： [发布 Aspose.Imaging for .NET](https://releases.aspose.com/imaging/net/)

@@ -132,20 +132,20 @@ Bu öğreticiyi takip ederek, Aspose.Imaging for Java kullanarak WMF tuvaline ra
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Imaging nedir?**
-   - Görüntü işleme için tasarlanmış, WMF dahil çeşitli formatlara kapsamlı destek sunan sağlam bir kütüphane.
+**Java için Aspose.Imaging nedir?**  
+Görüntü işleme için tasarlanmış, WMF dahil çeşitli formatlara kapsamlı destek sunan sağlam bir kütüphane.
 
-2. **Büyük görselleri nasıl verimli bir şekilde kullanabilirim?**
-   - Yüklemeden önce görüntü boyutlarını optimize edin ve bellek sızıntılarını önlemek için kaynakları dikkatli yönetin.
+**Büyük görselleri nasıl verimli bir şekilde kullanabilirim?**  
+Yüklemeden önce görüntü boyutlarını optimize edin ve bellek sızıntılarını önlemek için kaynakları dikkatli yönetin.
 
-3. **Aspose.Imaging'i diğer kütüphanelerle entegre edebilir miyim?**
-   - Evet, işlevselliği artırmak için diğer Java kütüphaneleriyle sorunsuz bir şekilde entegre edilebilir.
+**Aspose.Imaging'i diğer kütüphanelerle entegre edebilir miyim?**  
+Evet, işlevselliği artırmak için diğer Java kütüphaneleriyle sorunsuz bir şekilde entegre edilebilir.
 
-4. **WMF'de çizim yaparken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yolların doğru olduğundan emin olun ve tüm bağımlılıkların düzgün şekilde yapılandırıldığını doğrulayın.
+**WMF'de çizim yaparken karşılaşılan yaygın sorunlar nelerdir?**  
+Yolların doğru olduğundan emin olun ve tüm bağımlılıkların düzgün şekilde yapılandırıldığını doğrulayın.
 
-5. **Daha fazla kaynak veya desteği nerede bulabilirim?**
-   - Ziyaret edin [Aspose.Görüntüleme belgeleri](https://reference.aspose.com/imaging/java/) Ayrıntılı kılavuzlar ve destek için topluluk forumlarına göz atın.
+**Daha fazla kaynak veya desteği nerede bulabilirim?**  
+Ziyaret edin [Aspose.Görüntüleme belgeleri](https://reference.aspose.com/imaging/java/) Ayrıntılı kılavuzlar ve destek için topluluk forumlarına göz atın.
 
 ## Kaynaklar
 

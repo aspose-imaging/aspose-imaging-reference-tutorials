@@ -207,20 +207,20 @@ Tout au long de ce tutoriel, nous avons exploré comment configurer les options 
 
 ## Section FAQ
 
-1. **Quel est le but de définir des bits par pixel dans les options bitmap ?**
-   - Il définit la profondeur et la qualité des couleurs, permettant des images plus riches avec une transparence alpha lorsqu'il est réglé sur 32.
+**Quel est le but de définir des bits par pixel dans les options bitmap ?**  
+Il définit la profondeur et la qualité des couleurs, permettant des images plus riches avec une transparence alpha lorsqu'il est réglé sur 32.
 
-2. **Comment puis-je optimiser les performances lors du dessin de plusieurs lignes ?**
-   - Utiliser `beginUpdate()` avant de commencer et `endUpdate()` après avoir terminé vos opérations de dessin.
+**Comment puis-je optimiser les performances lors du dessin de plusieurs lignes ?**  
+Utiliser `beginUpdate()` avant de commencer et `endUpdate()` après avoir terminé vos opérations de dessin.
 
-3. **Quelle est l’importance d’utiliser différents pinceaux dans les dessins au trait ?**
-   - Les pinceaux vous permettent de personnaliser le style, comme les remplissages unis ou à motifs pour les lignes.
+**Quelle est l’importance d’utiliser différents pinceaux dans les dessins au trait ?**  
+Les pinceaux vous permettent de personnaliser le style, comme les remplissages unis ou à motifs pour les lignes.
 
-4. **Puis-je intégrer Aspose.Imaging avec d’autres bibliothèques Java ?**
-   - Oui, il peut être intégré de manière transparente dans des projets qui utilisent des frameworks et des bibliothèques Java populaires.
+**Puis-je intégrer Aspose.Imaging avec d’autres bibliothèques Java ?**  
+Oui, il peut être intégré de manière transparente dans des projets qui utilisent des frameworks et des bibliothèques Java populaires.
 
-5. **Comment résoudre les erreurs lors de l’enregistrement d’une image ?**
-   - Assurez-vous que le répertoire de sortie est correctement spécifié et accessible en écriture. Vérifiez l'absence d'exceptions lors de l'enregistrement.
+**Comment résoudre les erreurs lors de l’enregistrement d’une image ?**  
+Assurez-vous que le répertoire de sortie est correctement spécifié et accessible en écriture. Vérifiez l'absence d'exceptions lors de l'enregistrement.
 
 ## Ressources
 

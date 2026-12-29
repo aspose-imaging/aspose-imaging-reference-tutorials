@@ -179,16 +179,21 @@ En maîtrisant ces techniques, vous pourrez exploiter Aspose.Imaging pour .NET p
 - Intégrez ces techniques dans des projets plus vastes.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Imaging pour .NET ?**
-   - Une bibliothèque puissante pour gérer divers formats d'image, notamment PNG, JPEG et GIF.
-2. **Comment configurer Aspose.Imaging dans mon projet ?**
-   - Installez via le gestionnaire de packages NuGet ou l'interface de ligne de commande .NET comme indiqué ci-dessus.
-3. **Puis-je utiliser Aspose.Imaging gratuitement ?**
-   - Oui, un essai gratuit est disponible avec des limitations d'utilisation.
-4. **Que sont les couleurs indexées dans les PNG ?**
-   - Les palettes de couleurs indexées réduisent la taille du fichier en limitant le nombre de couleurs uniques.
-5. **Comment les niveaux de compression affectent-ils la qualité de l’image ?**
-   - Des niveaux de compression plus élevés réduisent la taille du fichier mais peuvent diminuer la clarté de l'image.
+
+**Qu'est-ce qu'Aspose.Imaging pour .NET ?**  
+Une bibliothèque puissante pour gérer divers formats d'image, notamment PNG, JPEG et GIF.
+
+**Comment configurer Aspose.Imaging dans mon projet ?**  
+Installez via le gestionnaire de packages NuGet ou l'interface de ligne de commande .NET comme indiqué ci-dessus.
+
+**Puis-je utiliser Aspose.Imaging gratuitement ?**  
+Oui, un essai gratuit est disponible avec des limitations d'utilisation.
+
+**Que sont les couleurs indexées dans les PNG ?**  
+Les palettes de couleurs indexées réduisent la taille du fichier en limitant le nombre de couleurs uniques.
+
+**Comment les niveaux de compression affectent-ils la qualité de l’image ?**  
+Des niveaux de compression plus élevés réduisent la taille du fichier mais peuvent diminuer la clarté de l'image.
 
 ## Ressources
 - [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/)

@@ -152,16 +152,21 @@ Az útmutató követésével megtanultad, hogyan konvertálhatsz DjVu képeket T
 Javasoljuk, hogy alkalmazza ezt az átalakítási folyamatot a projektjeiben, és fedezze fel az Aspose.Imaging for .NET széleskörű lehetőségeit!
 
 ## GYIK szekció
-1. **Mi az a DjVu fájl?**
-   - A DjVu formátumot a szkennelt dokumentumok, különösen a képeket, például fényképeket vagy rajzokat tartalmazó dokumentumok tárolására optimalizálták.
-2. **Ezzel a módszerrel konvertálhatok színes DjVu fájlokat TIFF formátumba?**
-   - Igen, állítsa be a `TiffExpectedFormat` opció a TiffOptionsben színes kimenetekhez.
-3. **Hogyan kezeljem a nagy DjVu fájlokat konvertálás közben?**
-   - Ha lehetséges, kisebb részekbe bontva dolgozd fel őket, és győződj meg róla, hogy a rendszeredben elegendő memória áll rendelkezésre.
-4. **Milyen előnyei vannak a DjVu TIFF-be konvertálásának?**
-   - Fokozott kompatibilitás a TIFF formátumot támogató különféle platformokkal és alkalmazásokkal.
-5. **Ingyenesen használható az Aspose.Imaging?**
-   - Ingyenes próbaverzió érhető el, de kiterjesztett vagy kereskedelmi használathoz licencre lehet szükség.
+
+**Mi az a DjVu fájl?**  
+A DjVu formátumot a szkennelt dokumentumok, különösen a képeket, például fényképeket vagy rajzokat tartalmazó dokumentumok tárolására optimalizálták.
+
+**Ezzel a módszerrel konvertálhatok színes DjVu fájlokat TIFF formátumba?**  
+Igen, állítsa be a `TiffExpectedFormat` opció a TiffOptionsben színes kimenetekhez.
+
+**Hogyan kezeljem a nagy DjVu fájlokat konvertálás közben?**  
+Ha lehetséges, kisebb részekbe bontva dolgozd fel őket, és győződj meg róla, hogy a rendszeredben elegendő memória áll rendelkezésre.
+
+**Milyen előnyei vannak a DjVu TIFF-be konvertálásának?**  
+Fokozott kompatibilitás a TIFF formátumot támogató különféle platformokkal és alkalmazásokkal.
+
+**Ingyenesen használható az Aspose.Imaging?**  
+Ingyenes próbaverzió érhető el, de kiterjesztett vagy kereskedelmi használathoz licencre lehet szükség.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/)

@@ -148,20 +148,20 @@ Ya ha aprendido a cargar, procesar y guardar imágenes DICOM con Aspose.Imaging 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es DICOM?**
-   - DICOM significa Imágenes digitales y comunicaciones en medicina, un estándar para el manejo, almacenamiento, impresión y transmisión de información en imágenes médicas.
+**¿Qué es DICOM?**  
+DICOM significa Imágenes digitales y comunicaciones en medicina, un estándar para el manejo, almacenamiento, impresión y transmisión de información en imágenes médicas.
 
-2. **¿Cómo puedo empezar a utilizar Aspose.Imaging para Java?**
-   - Comience descargando la biblioteca desde el sitio oficial [Página de lanzamiento de Aspose.Imaging](https://releases.aspose.com/imaging/java/) y siga las instrucciones de configuración proporcionadas anteriormente.
+**¿Cómo puedo empezar a utilizar Aspose.Imaging para Java?**  
+Comience descargando la biblioteca desde el sitio oficial [Página de lanzamiento de Aspose.Imaging](https://releases.aspose.com/imaging/java/) y siga las instrucciones de configuración proporcionadas anteriormente.
 
-3. **¿Puedo procesar otros formatos de imagen utilizando Aspose.Imaging?**
-   - Sí, Aspose.Imaging admite una amplia gama de formatos de imagen más allá de DICOM, incluidos JPEG, PNG, GIF, TIFF y más.
+**¿Puedo procesar otros formatos de imagen utilizando Aspose.Imaging?**  
+Sí, Aspose.Imaging admite una amplia gama de formatos de imagen más allá de DICOM, incluidos JPEG, PNG, GIF, TIFF y más.
 
-4. **¿Cuáles son algunos problemas comunes al cargar imágenes DICOM?**
-   - Asegúrese de que la ruta del archivo sea correcta y de que tenga los permisos de lectura adecuados para los archivos DICOM.
+**¿Cuáles son algunos problemas comunes al cargar imágenes DICOM?**  
+Asegúrese de que la ruta del archivo sea correcta y de que tenga los permisos de lectura adecuados para los archivos DICOM.
 
-5. **¿Cómo optimizo el rendimiento en Aspose.Imaging?**
-   - Utilice prácticas de gestión de memoria eficientes y considere procesar tareas simultáneamente para mejorar el rendimiento.
+**¿Cómo optimizo el rendimiento en Aspose.Imaging?**  
+Utilice prácticas de gestión de memoria eficientes y considere procesar tareas simultáneamente para mejorar el rendimiento.
 
 ## Recursos
 

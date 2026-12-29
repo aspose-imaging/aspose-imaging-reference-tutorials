@@ -152,25 +152,20 @@ Cselekedj még ma, és próbáld ki ezeket a technikákat a saját képalkotási
 
 ## GYIK szekció
 
-1. **Mi a hisztogram normalizálása?**
+**Mi a hisztogram normalizálása?**  
+A hisztogram normalizálása a pixelintenzitás-értékeket a teljes tartományban újraelosztja, javítva a kép kontrasztját és fényerejét.
 
-   A hisztogram normalizálása a pixelintenzitás-értékeket a teljes tartományban újraelosztja, javítva a kép kontrasztját és fényerejét.
+**Használható az Aspose.Imaging Java kötegelt képek feldolgozására?**  
+Igen, hatékonyan képes több képet kezelni ciklusos struktúrák vagy párhuzamos feldolgozási módszerek használatával.
 
-2. **Használható az Aspose.Imaging Java kötegelt képek feldolgozására?**
+**Van képméret-korlátozás az Aspose.Imaging Java használatakor?**  
+A könyvtár nagyméretű képeket támogat; a teljesítmény azonban a rendelkezésre álló rendszererőforrásoktól függően változhat.
 
-   Igen, hatékonyan képes több képet kezelni ciklusos struktúrák vagy párhuzamos feldolgozási módszerek használatával.
+**Hogyan szerezhetek ideiglenes licencet teljes funkcionalitású tesztelésre?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
 
-3. **Van képméret-korlátozás az Aspose.Imaging Java használatakor?**
-
-   A könyvtár nagyméretű képeket támogat; a teljesítmény azonban a rendelkezésre álló rendszererőforrásoktól függően változhat.
-
-4. **Hogyan szerezhetek ideiglenes licencet teljes funkcionalitású tesztelésre?**
-
-   Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
-
-5. **Milyen gyakori problémák merülnek fel a Java képfeldolgozásával kapcsolatban?**
-
-   Gyakori problémák közé tartoznak a nem megfelelő erőforrás-kezelés és a helytelen elérési út konfiguráció miatti memóriaszivárgások, amelyek fájlhozzáférési hibákhoz vezetnek.
+**Milyen gyakori problémák merülnek fel a Java képfeldolgozásával kapcsolatban?**  
+Gyakori problémák közé tartoznak a nem megfelelő erőforrás-kezelés és a helytelen elérési út konfiguráció miatti memóriaszivárgások, amelyek fájlhozzáférési hibákhoz vezetnek.
 
 ## Erőforrás
 

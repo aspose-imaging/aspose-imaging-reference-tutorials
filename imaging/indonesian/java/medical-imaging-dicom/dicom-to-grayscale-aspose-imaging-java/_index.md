@@ -126,20 +126,20 @@ Grayscaling gambar DICOM dengan Aspose.Imaging Java adalah proses mudah yang mem
 
 ## Bagian FAQ
 
-**Q1: Apa saja persyaratan sistem untuk menggunakan Aspose.Imaging Java?**
-- Memerlukan JDK 8 atau lebih tinggi dan dapat berjalan pada platform apa pun yang didukung oleh Java.
+**Q1: Apa saja persyaratan sistem untuk menggunakan Aspose.Imaging Java?**  
+Memerlukan JDK 8 atau lebih tinggi dan dapat berjalan pada platform apa pun yang didukung oleh Java.
 
-**Q2: Dapatkah saya memproses gambar non-DICOM dengan pengaturan ini?**
-- Ya, Aspose.Imaging mendukung berbagai format gambar selain DICOM.
+**Q2: Dapatkah saya memproses gambar non-DICOM dengan pengaturan ini?**  
+Ya, Aspose.Imaging mendukung berbagai format gambar selain DICOM.
 
-**Q3: Bagaimana cara menangani berkas gambar besar secara efisien?**
-- Memanfaatkan pemrosesan batch dan mengoptimalkan penggunaan memori seperti yang dibahas di bagian kinerja.
+**Q3: Bagaimana cara menangani berkas gambar besar secara efisien?**  
+Memanfaatkan pemrosesan batch dan mengoptimalkan penggunaan memori seperti yang dibahas di bagian kinerja.
 
-**Q4: Pilihan lisensi apa yang tersedia untuk Aspose.Imaging Java?**
-- Pilihannya meliputi uji coba gratis, lisensi sementara untuk evaluasi, atau pembelian lisensi penuh.
+**Q4: Pilihan lisensi apa yang tersedia untuk Aspose.Imaging Java?**  
+Pilihannya meliputi uji coba gratis, lisensi sementara untuk evaluasi, atau pembelian lisensi penuh.
 
-**Q5: Apakah ada batasan pada fitur skala abu-abu?**
-- Fitur ini secara umum kuat tetapi selalu uji dengan jenis gambar dan data spesifik Anda.
+**Q5: Apakah ada batasan pada fitur skala abu-abu?**  
+Fitur ini secara umum kuat tetapi selalu uji dengan jenis gambar dan data spesifik Anda.
 
 ## Sumber daya
 

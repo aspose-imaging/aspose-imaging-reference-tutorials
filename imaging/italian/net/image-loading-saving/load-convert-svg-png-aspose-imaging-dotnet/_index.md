@@ -135,16 +135,21 @@ Ora hai acquisito le basi del caricamento e della conversione di immagini SVG ut
 Prova a implementare questa soluzione nei tuoi progetti oggi stesso e scopri come semplifica la gestione delle immagini SVG!
 
 ## Sezione FAQ
-1. **Come posso gestire file SVG di grandi dimensioni con Aspose.Imaging?**
-   - Utilizzare pratiche efficienti di gestione della memoria, ad esempio smaltire gli oggetti subito dopo l'uso.
-2. **Aspose.Imaging può convertire altri formati vettoriali?**
-   - Sì, supporta vari formati, tra cui EMF e WMF.
-3. **Quali sono le restrizioni di licenza per Aspose.Imaging?**
-   - La versione di prova gratuita presenta delle limitazioni; una licenza acquistata o temporanea rimuove tali restrizioni.
-4. **Come posso ottimizzare la qualità dell'output PNG?**
-   - Regolare `PngOptions` impostazioni quali risoluzione e profondità del colore, a seconda delle esigenze.
-5. **È supportato l'elaborazione batch delle immagini?**
-   - Sì, è possibile automatizzare le conversioni utilizzando cicli e parallelismo delle attività in .NET.
+
+**Come posso gestire file SVG di grandi dimensioni con Aspose.Imaging?**  
+Utilizzare pratiche efficienti di gestione della memoria, ad esempio smaltire gli oggetti subito dopo l'uso.
+
+**Aspose.Imaging può convertire altri formati vettoriali?**  
+Sì, supporta vari formati, tra cui EMF e WMF.
+
+**Quali sono le restrizioni di licenza per Aspose.Imaging?**  
+La versione di prova gratuita presenta delle limitazioni; una licenza acquistata o temporanea rimuove tali restrizioni.
+
+**Come posso ottimizzare la qualità dell'output PNG?**  
+Regolare `PngOptions` impostazioni quali risoluzione e profondità del colore, a seconda delle esigenze.
+
+**È supportato l'elaborazione batch delle immagini?**  
+Sì, è possibile automatizzare le conversioni utilizzando cicli e parallelismo delle attività in .NET.
 
 ## Risorse
 - [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/net/)

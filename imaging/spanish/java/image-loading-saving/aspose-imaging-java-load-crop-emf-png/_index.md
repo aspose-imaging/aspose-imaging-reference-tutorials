@@ -182,20 +182,20 @@ Ya dominas la carga, el recorte y la conversión de archivos EMF a PNG con Aspos
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la mejor manera de manejar imágenes grandes?**
-   - Utilice técnicas de gestión de memoria eficientes y optimice la configuración de rasterización.
-   
-2. **¿Cómo obtengo una licencia temporal para Aspose.Imaging Java?**
-   - Aplicar a través de su sitio web [aquí](https://purchase.aspose.com/temporary-license/).
+**¿Cuál es la mejor manera de manejar imágenes grandes?**  
+Utilice técnicas de gestión de memoria eficientes y optimice la configuración de rasterización.
 
-3. **¿Puede Aspose.Imaging manejar formatos distintos a EMF y PNG?**
-   - Sí, admite una amplia gama de formatos de imagen, incluidos JPEG, TIFF, BMP y más.
+**¿Cómo obtengo una licencia temporal para Aspose.Imaging Java?**  
+Aplicar a través de su sitio web [aquí](https://purchase.aspose.com/temporary-license/).
 
-4. **¿Cuáles son algunos problemas comunes al recortar imágenes usando Aspose.Imaging?**
-   - Asegúrese de que los valores de desplazamiento no excedan las dimensiones de la imagen para evitar errores.
+**¿Puede Aspose.Imaging manejar formatos distintos a EMF y PNG?**  
+Sí, admite una amplia gama de formatos de imagen, incluidos JPEG, TIFF, BMP y más.
 
-5. **¿Cómo integro Aspose.Imaging en un proyecto Java existente?**
-   - Inclúyalo como una dependencia en su sistema de compilación (Maven o Gradle) e inicialícelo con una licencia válida.
+**¿Cuáles son algunos problemas comunes al recortar imágenes usando Aspose.Imaging?**  
+Asegúrese de que los valores de desplazamiento no excedan las dimensiones de la imagen para evitar errores.
+
+**¿Cómo integro Aspose.Imaging en un proyecto Java existente?**  
+Inclúyalo como una dependencia en su sistema de compilación (Maven o Gradle) e inicialícelo con una licencia válida.
 
 ## Recursos
 

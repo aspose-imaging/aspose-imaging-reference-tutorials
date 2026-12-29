@@ -229,20 +229,20 @@ Agora você possui um método completo e pronto para produção para converter a
 
 ## Seção de Perguntas Frequentes
 
-1. **Para que serve o Aspose.Imaging para Java?**  
-   É uma biblioteca projetada para tarefas avançadas de processamento e conversão de imagens em múltiplos formatos de arquivo.
+**Para que serve o Aspose.Imaging para Java?**  
+É uma biblioteca projetada para tarefas avançadas de processamento e conversão de imagens em múltiplos formatos de arquivo.
 
-2. **Como obter uma licença de teste gratuito para o Aspose.Imaging?**  
-   Visite o [Aspose website](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária.
+**Como obter uma licença de teste gratuito para o Aspose.Imaging?**  
+Visite o [Aspose website](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária.
 
-3. **Quais são alguns problemas comuns ao converter imagens com Aspose.Imaging?**  
-   Desafios frequentes incluem gerenciamento de uso de memória e garantia de instalação correta das dependências.
+**Quais são alguns problemas comuns ao converter imagens com Aspose.Imaging?**  
+Desafios frequentes incluem gerenciamento de uso de memória e garantia de instalação correta das dependências.
 
-4. **Posso converter outros formatos de imagem usando Aspose.Imaging?**  
-   Sim, ele suporta uma ampla gama de formatos de arquivo de imagem além de DjVu e GIF.
+**Posso converter outros formatos de imagem usando Aspose.Imaging?**  
+Sim, ele suporta uma ampla gama de formatos de arquivo de imagem além de DjVu e GIF.
 
-5. **Onde encontrar documentação mais detalhada sobre os recursos do Aspose.Imaging?**  
-   Informações detalhadas estão disponíveis na [Aspose.Imaging for Java Documentation](https://reference.aspose.com/imaging/java/).
+**Onde encontrar documentação mais detalhada sobre os recursos do Aspose.Imaging?**  
+Informações detalhadas estão disponíveis na [Aspose.Imaging for Java Documentation](https://reference.aspose.com/imaging/java/).
 
 **Perguntas Adicionais**
 

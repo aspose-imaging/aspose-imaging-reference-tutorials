@@ -155,20 +155,20 @@ Tedd meg a következő lépést, és kezdd el megvalósítani ezt a megoldást a
 
 ## GYIK szekció
 
-1. **Menthetek kereteket más formátumokba?**
-   - Igen, az Aspose.Imaging számos formátumot támogat, például JPEG, BMP, GIF stb., a megfelelő formátumok használatával. `ImageOptions`.
+**Menthetek kereteket más formátumokba?**  
+Igen, az Aspose.Imaging számos formátumot támogat, például JPEG, BMP, GIF stb., a megfelelő formátumok használatával. `ImageOptions`.
 
-2. **Mi van, ha a TIFF fájlom túl nagy?**
-   - Fontolja meg a kép kisebb részletekben történő feldolgozását, vagy a környezet memóriabeállításainak optimalizálását.
+**Mi van, ha a TIFF fájlom túl nagy?**  
+Fontolja meg a kép kisebb részletekben történő feldolgozását, vagy a környezet memóriabeállításainak optimalizálását.
 
-3. **Van-e teljesítménybeli különbség a különböző .NET verziók között az Aspose.Imaging használatakor?**
-   - A teljesítmény változhat; a legjobb konfiguráció meghatározásához ajánlott az adott beállításon tesztelni.
+**Van-e teljesítménybeli különbség a különböző .NET verziók között az Aspose.Imaging használatakor?**  
+A teljesítmény változhat; a legjobb konfiguráció meghatározásához ajánlott az adott beállításon tesztelni.
 
-4. **Hogyan kezelhetem a beágyazott színprofilokat tartalmazó TIFF fájlokat?**
-   - Az Aspose.Imaging megőrzi a színprofilokat a feldolgozás során, így azoknak érintetlennek kell maradniuk a mentett PNG-kben.
+**Hogyan kezelhetem a beágyazott színprofilokat tartalmazó TIFF fájlokat?**  
+Az Aspose.Imaging megőrzi a színprofilokat a feldolgozás során, így azoknak érintetlennek kell maradniuk a mentett PNG-kben.
 
-5. **Használhatom ezt a könyvtárat webes alkalmazásokhoz?**
-   - Igen, az Aspose.Imaging használható ASP.NET projektekben, biztosítva a képadatok megfelelő szerveroldali kezelését.
+**Használhatom ezt a könyvtárat webes alkalmazásokhoz?**  
+Igen, az Aspose.Imaging használható ASP.NET projektekben, biztosítva a képadatok megfelelő szerveroldali kezelését.
 
 ## Erőforrás
 

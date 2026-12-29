@@ -148,16 +148,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.Imaging .NET Einzelbilder aus einem TI
 **Nächste Schritte**: Versuchen Sie, diese Funktion in ein bestehendes Projekt zu integrieren, oder erkunden Sie zusätzliche Aspose.Imaging-Funktionen für fortgeschrittenere Bildverarbeitungsaufgaben.
 
 ## FAQ-Bereich
-1. **Wie gehe ich am besten mit großen TIFF-Dateien um?**
-   - Zerlegen Sie die Datei mithilfe der Frame-Extraktion und verarbeiten Sie die Frames einzeln, um die Speichernutzung effektiv zu verwalten.
-2. **Kann ich nicht standardmäßige TIFF-Formate extrahieren?**
-   - Ja, Aspose.Imaging unterstützt eine Vielzahl von TIFF-Formaten. Überprüfen Sie die Dokumentation für bestimmte Fälle.
-3. **Wie erhalte ich eine vorläufige Lizenz?**
-   - Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) um eines anzufordern.
-4. **Was sind die Systemanforderungen für die Verwendung von Aspose.Imaging?**
-   - Stellen Sie sicher, dass .NET Framework oder .NET Core/5+ auf Ihrem System installiert ist.
-5. **Gibt es eine Begrenzung für die Anzahl der Frames, die ich extrahieren kann?**
-   - Keine inhärente Begrenzung, aber die Leistung kann je nach Bildgröße und Systemressourcen variieren.
+
+**Wie gehe ich am besten mit großen TIFF-Dateien um?**  
+Zerlegen Sie die Datei mithilfe der Frame-Extraktion und verarbeiten Sie die Frames einzeln, um die Speichernutzung effektiv zu verwalten.
+
+**Kann ich nicht standardmäßige TIFF-Formate extrahieren?**  
+Ja, Aspose.Imaging unterstützt eine Vielzahl von TIFF-Formaten. Überprüfen Sie die Dokumentation für bestimmte Fälle.
+
+**Wie erhalte ich eine vorläufige Lizenz?**  
+Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) um eines anzufordern.
+
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Imaging?**  
+Stellen Sie sicher, dass .NET Framework oder .NET Core/5+ auf Ihrem System installiert ist.
+
+**Gibt es eine Begrenzung für die Anzahl der Frames, die ich extrahieren kann?**  
+Keine inhärente Begrenzung, aber die Leistung kann je nach Bildgröße und Systemressourcen variieren.
 
 ## Ressourcen
 - [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/net/)

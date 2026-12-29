@@ -184,20 +184,20 @@ Nästa steg inkluderar att utforska mer avancerade funktioner som att hantera ol
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Imaging för Java?**
-   - Ett kraftfullt bibliotek för att manipulera bilder programmatiskt, med stöd för olika format.
-   
-2. **Hur konfigurerar jag Aspose.Imaging i mitt projekt?**
-   - Använd Maven, Gradle eller direkt nedladdning enligt beskrivningen ovan.
+**Vad är Aspose.Imaging för Java?**  
+Ett kraftfullt bibliotek för att manipulera bilder programmatiskt, med stöd för olika format.
 
-3. **Kan jag rita andra former än linjer med det här biblioteket?**
-   - Ja, Aspose.Imaging stöder ritning av rektanglar, cirklar och mer komplexa banor.
+**Hur konfigurerar jag Aspose.Imaging i mitt projekt?**  
+Använd Maven, Gradle eller direkt nedladdning enligt beskrivningen ovan.
 
-4. **Finns det en gräns för bildstorleken när man använder Aspose.Imaging?**
-   - Gränsen begränsas främst av systemets minneskapacitet.
+**Kan jag rita andra former än linjer med det här biblioteket?**  
+Ja, Aspose.Imaging stöder ritning av rektanglar, cirklar och mer komplexa banor.
 
-5. **Vilka är några bästa metoder för att optimera prestanda med Aspose.Imaging?**
-   - Minimera åtgärder på avbildningar, använd effektiva datastrukturer och hantera resurser korrekt med try-with-resources.
+**Finns det en gräns för bildstorleken när man använder Aspose.Imaging?**  
+Gränsen begränsas främst av systemets minneskapacitet.
+
+**Vilka är några bästa metoder för att optimera prestanda med Aspose.Imaging?**  
+Minimera åtgärder på avbildningar, använd effektiva datastrukturer och hantera resurser korrekt med try-with-resources.
 
 ## Resurser
 

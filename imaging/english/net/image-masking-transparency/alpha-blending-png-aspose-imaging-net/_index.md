@@ -135,16 +135,21 @@ You've now mastered alpha blending using Aspose.Imaging for .NET! This powerful 
 - Explore other Aspose.Imaging functionalities such as cropping or resizing images.
 
 ## FAQ Section
-1. **What is Aspose.Imaging?** 
-   A comprehensive .NET library for image processing, including format conversion and manipulation.
-2. **Can I use this code in a commercial project?**
-   Yes, but ensure you have an appropriate license from Aspose.
-3. **How do I handle images of different sizes during blending?**
-   Resize the overlay or background to match dimensions before blending.
-4. **What file formats does Aspose.Imaging support?**
-   It supports a wide range, including JPEG, PNG, BMP, and many more.
-5. **Is alpha blending resource-intensive?**
-   It depends on image size; optimize by resizing images when possible.
+
+**What is Aspose.Imaging?**  
+A comprehensive .NET library for image processing, including format conversion and manipulation.
+
+**Can I use this code in a commercial project?**  
+Yes, but ensure you have an appropriate license from Aspose.
+
+**How do I handle images of different sizes during blending?**  
+Resize the overlay or background to match dimensions before blending.
+
+**What file formats does Aspose.Imaging support?**  
+It supports a wide range, including JPEG, PNG, BMP, and many more.
+
+**Is alpha blending resource-intensive?**  
+It depends on image size; optimize by resizing images when possible.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/imaging/net/)

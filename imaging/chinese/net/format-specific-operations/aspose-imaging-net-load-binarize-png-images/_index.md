@@ -130,16 +130,21 @@ image.Save(dataDir + outputFile);
 
 ## 常见问题解答部分
 ### 常见问题
-1. **什么是二值阈值？**
-   - 二进制阈值根据像素强度值将图像转换为黑白色。
-2. **如何调整图像的阈值？**
-   - 使用不同的低阈值和高阈值进行实验 `BinarizeBradley` 直到达到预期结果。
-3. **Aspose.Imaging 可以处理其他图像格式吗？**
-   - 是的，它支持多种图像格式，包括 JPEG、BMP、GIF 等。
-4. **如果我在处理过程中遇到内存问题怎么办？**
-   - 确保正确处理图像对象并考虑以较小的批次处理图像。
-5. **在哪里可以找到有关 Aspose.Imaging 功能的更多信息？**
-   - 访问 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/net/) 以获得全面的指南和示例。
+
+**什么是二值阈值？**  
+二进制阈值根据像素强度值将图像转换为黑白色。
+
+**如何调整图像的阈值？**  
+使用不同的低阈值和高阈值进行实验 `BinarizeBradley` 直到达到预期结果。
+
+**Aspose.Imaging 可以处理其他图像格式吗？**  
+是的，它支持多种图像格式，包括 JPEG、BMP、GIF 等。
+
+**如果我在处理过程中遇到内存问题怎么办？**  
+确保正确处理图像对象并考虑以较小的批次处理图像。
+
+**在哪里可以找到有关 Aspose.Imaging 功能的更多信息？**  
+访问 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/net/) 以获得全面的指南和示例。
 
 ## 资源
 - **文档：** [Aspose.Imaging .NET参考](https://reference.aspose.com/imaging/net/)

@@ -266,8 +266,6 @@ A: Sử dụng các tiện ích chuyển đổi màu của thư viện — tham 
 **Q: Có bất kỳ cạm bẫy nào khi lưu PNG với độ trong suốt không?**  
 A: Đảm bảo bạn sử dụng `PngOptions` và phần mở rộng tệp đích là `.png`. Lưu dưới định dạng JPEG sẽ loại bỏ kênh alpha.
 
-## FAQ
-
 **Q: Có thể sử dụng đoạn mã này trong một microservice Spring Boot không?**  
 A: Có, Aspose.Imaging là thuần Java và hoạt động liền mạch trong Spring Boot, với điều kiện bạn đã thêm phụ thuộc Maven/Gradle và có giấy phép hợp lệ.
 

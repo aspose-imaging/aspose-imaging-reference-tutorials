@@ -189,19 +189,19 @@ Bây giờ bạn đã thành thạo cách thay đổi kích thước hình ảnh
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging là gì?**  
-   Một thư viện mạnh mẽ để xử lý nhiều tác vụ xử lý hình ảnh khác nhau trong các ứng dụng Java.
+**Aspose.Imaging là gì?**  
+Một thư viện mạnh mẽ để xử lý nhiều tác vụ xử lý hình ảnh khác nhau trong các ứng dụng Java.
 
-2. **Làm thế nào để cài đặt Aspose.Imaging cho Java bằng Maven?**  
-   Thêm đoạn mã phụ thuộc được cung cấp ở trên vào `pom.xml`.
+**Làm thế nào để cài đặt Aspose.Imaging cho Java bằng Maven?**  
+Thêm đoạn mã phụ thuộc được cung cấp ở trên vào `pom.xml`.
 
-3. **Tôi có thể thay đổi kích thước hình ảnh ngoài JPG không?**  
-   Có, Aspose.Imaging hỗ trợ nhiều định dạng bao gồm PNG và BMP.
+**Tôi có thể thay đổi kích thước hình ảnh ngoài JPG không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng bao gồm PNG và BMP.
 
-4. **Lấy mẫu lại hàng xóm gần nhất là gì?**  
-   Một phương pháp giữ nguyên các cạnh cứng bằng cách chọn giá trị pixel gần nhất trong quá trình thay đổi kích thước.
+**Lấy mẫu lại hàng xóm gần nhất là gì?**  
+Một phương pháp giữ nguyên các cạnh cứng bằng cách chọn giá trị pixel gần nhất trong quá trình thay đổi kích thước.
 
-5. **Khung TIFF cải thiện việc quản lý hình ảnh như thế nào?**  
-   Bằng cách hợp nhất nhiều hình ảnh thành một tệp duy nhất, giúp xử lý và phân phối nhiều bộ sưu tập hình ảnh liên quan dễ dàng hơn.
+**Khung TIFF cải thiện việc quản lý hình ảnh như thế nào?**  
+Bằng cách hợp nhất nhiều hình ảnh thành một tệp duy nhất, giúp xử lý và phân phối nhiều bộ sưu tập hình ảnh liên quan dễ dàng hơn.
 
 Để biết thêm tài nguyên, hãy tham khảo Aspose.Imaging [tài liệu](https://reference.aspose.com/imaging/java/) và khám phá chúng [trang tải xuống](https://releases.aspose.com/imaging/java/) để biết thông tin cập nhật mới nhất. Đối với bất kỳ thắc mắc hỗ trợ nào, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14).

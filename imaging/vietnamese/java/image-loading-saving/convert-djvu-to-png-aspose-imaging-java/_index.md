@@ -186,20 +186,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai các giải ph�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Cách tốt nhất để xử lý các tệp DJVU lớn bằng Aspose.Imaging Java là gì?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách điều chỉnh gợi ý về kích thước bộ đệm và đảm bảo không gian heap JVM đủ.
+**Cách tốt nhất để xử lý các tệp DJVU lớn bằng Aspose.Imaging Java là gì?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách điều chỉnh gợi ý về kích thước bộ đệm và đảm bảo không gian heap JVM đủ.
 
-2. **Tôi có thể sử dụng Aspose.Imaging Java trên nền tảng đám mây không?**
-   - Có, bạn có thể triển khai các ứng dụng Java sử dụng Aspose.Imaging trên bất kỳ dịch vụ đám mây nào hỗ trợ JVM.
+**Tôi có thể sử dụng Aspose.Imaging Java trên nền tảng đám mây không?**  
+Có, bạn có thể triển khai các ứng dụng Java sử dụng Aspose.Imaging trên bất kỳ dịch vụ đám mây nào hỗ trợ JVM.
 
-3. **Làm thế nào để khắc phục lỗi tải hình ảnh trong Aspose.Imaging?**
-   - Xác minh đường dẫn tệp và quyền, đồng thời đảm bảo thư viện được cấu hình đúng trong phần phụ thuộc của dự án.
+**Làm thế nào để khắc phục lỗi tải hình ảnh trong Aspose.Imaging?**  
+Xác minh đường dẫn tệp và quyền, đồng thời đảm bảo thư viện được cấu hình đúng trong phần phụ thuộc của dự án.
 
-4. **Có thể chuyển đổi các định dạng khác bằng Aspose.Imaging Java không?**
-   - Chắc chắn rồi! Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh ngoài DJVU và PNG.
+**Có thể chuyển đổi các định dạng khác bằng Aspose.Imaging Java không?**  
+Chắc chắn rồi! Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh ngoài DJVU và PNG.
 
-5. **Làm thế nào để tôi có được giấy phép dùng thử miễn phí cho Aspose.Imaging?**
-   - Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu cấp giấy phép tạm thời.
+**Làm thế nào để tôi có được giấy phép dùng thử miễn phí cho Aspose.Imaging?**  
+Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu cấp giấy phép tạm thời.
 
 ## Tài nguyên
 

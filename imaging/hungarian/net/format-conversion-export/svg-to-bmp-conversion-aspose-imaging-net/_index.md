@@ -120,16 +120,21 @@ Az Aspose.Imaging használatában szerzett készségeid további fejlesztéséhe
 **Következő lépések:** Próbáld meg megvalósítani ezt a megoldást egy mintaprojektben, hogy megerősítsd a tudásodat. Ne felejtsd el megtekinteni az anyagainkat a részletesebb dokumentációért és a támogatási lehetőségekért.
 
 ## GYIK szekció
-1. **Mi a különbség az SVG és a BMP formátumok között?**
-   - Az SVG egy vektoros formátum, amely minőségromlás nélkül skálázható, míg a BMP egy raszteres formátum, amely fix felbontású képekhez alkalmas.
-2. **Konvertálhatok más képtípusokat az Aspose.Imaging segítségével?**
-   - Igen, az Aspose.Imaging különféle formátumokat támogat, például JPEG, PNG, TIFF stb., hasonló konverziós technikákkal.
-3. **Van mód több SVG fájl egyidejű kötegelt feldolgozására?**
-   - Természetesen! A megadott kódot kiterjesztheted egy SVG fájlokból álló könyvtáron keresztüli iterációval, és ugyanazon konverziós logika alkalmazásával.
-4. **Mit tegyek, ha a kimeneti BMP fájlom torz?**
-   - Ellenőrizze a `SvgRasterizationOptions` beállítások, különösen `PageWidth` és `PageHeight`, hogy biztosan megfeleljenek a képkövetelményeidnek.
-5. **Hogyan javíthatom a nagy felbontású képek teljesítményét?**
-   - Fontolja meg a memóriahasználat optimalizálását a képek kisebb kötegekben történő feldolgozásával, vagy a raszterezési paraméterek módosításával a minőség és a teljesítmény egyensúlyban tartása érdekében.
+
+**Mi a különbség az SVG és a BMP formátumok között?**  
+Az SVG egy vektoros formátum, amely minőségromlás nélkül skálázható, míg a BMP egy raszteres formátum, amely fix felbontású képekhez alkalmas.
+
+**Konvertálhatok más képtípusokat az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging különféle formátumokat támogat, például JPEG, PNG, TIFF stb., hasonló konverziós technikákkal.
+
+**Van mód több SVG fájl egyidejű kötegelt feldolgozására?**  
+Természetesen! A megadott kódot kiterjesztheted egy SVG fájlokból álló könyvtáron keresztüli iterációval, és ugyanazon konverziós logika alkalmazásával.
+
+**Mit tegyek, ha a kimeneti BMP fájlom torz?**  
+Ellenőrizze a `SvgRasterizationOptions` beállítások, különösen `PageWidth` és `PageHeight`, hogy biztosan megfeleljenek a képkövetelményeidnek.
+
+**Hogyan javíthatom a nagy felbontású képek teljesítményét?**  
+Fontolja meg a memóriahasználat optimalizálását a képek kisebb kötegekben történő feldolgozásával, vagy a raszterezési paraméterek módosításával a minőség és a teljesítmény egyensúlyban tartása érdekében.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/imaging/net/)

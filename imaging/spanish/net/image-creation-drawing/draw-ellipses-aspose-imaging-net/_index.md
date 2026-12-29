@@ -139,16 +139,20 @@ Los próximos pasos podrían incluir la integración de esta función en una apl
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Imaging para .NET?**
-   - Utilice .NET CLI, la consola del administrador de paquetes o la interfaz de usuario NuGet para agregarlo a su proyecto.
-2. **¿Puedo dibujar otras formas con Aspose.Imaging?**
-   - Sí, puedes dibujar rectángulos, líneas y más utilizando el objeto Gráficos.
-3. **¿Cuáles son los problemas comunes al dibujar imágenes?**
-   - Los problemas comunes incluyen rutas de archivos incorrectas y uso inadecuado de objetos gráficos.
-4. **¿Es posible personalizar aún más los estilos de elipse?**
-   - ¡Por supuesto! Personaliza la configuración del lápiz para diferentes estilos o grosores de trazo.
-5. **¿Cómo puedo manejar archivos de imágenes grandes de manera eficiente?**
-   - Utilice técnicas de gestión de memoria eficientes, como eliminar rápidamente los recursos no utilizados.
+**¿Cómo instalo Aspose.Imaging para .NET?**  
+Utilice .NET CLI, la consola del administrador de paquetes o la interfaz de usuario NuGet para agregarlo a su proyecto.
+
+**¿Puedo dibujar otras formas con Aspose.Imaging?**  
+Sí, puedes dibujar rectángulos, líneas y más utilizando el objeto Gráficos.
+
+**¿Cuáles son los problemas comunes al dibujar imágenes?**  
+Los problemas comunes incluyen rutas de archivos incorrectas y uso inadecuado de objetos gráficos.
+
+**¿Es posible personalizar aún más los estilos de elipse?**  
+¡Por supuesto! Personaliza la configuración del lápiz para diferentes estilos o grosores de trazo.
+
+**¿Cómo puedo manejar archivos de imágenes grandes de manera eficiente?**  
+Utilice técnicas de gestión de memoria eficientes, como eliminar rápidamente los recursos no utilizados.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/imaging/net/)

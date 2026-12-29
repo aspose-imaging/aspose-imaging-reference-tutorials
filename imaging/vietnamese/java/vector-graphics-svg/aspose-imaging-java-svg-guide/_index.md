@@ -172,20 +172,20 @@ Sẵn sàng đưa các dự án Java của bạn lên tầm cao mới? Hãy bắ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để giải quyết lỗi "Không tìm thấy hình ảnh"?**
-   - Đảm bảo đường dẫn tệp được chỉ định chính xác và có thể truy cập được.
-  
-2. **Aspose.Imaging có thể xử lý các định dạng hình ảnh khác ngoài SVG không?**
-   - Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm JPEG, PNG, BMP, v.v.
+**Làm thế nào để giải quyết lỗi "Không tìm thấy hình ảnh"?**  
+Đảm bảo đường dẫn tệp được chỉ định chính xác và có thể truy cập được.
 
-3. **Tôi phải làm gì nếu thư viện không tải đúng cách trong dự án của tôi?**
-   - Xác minh rằng cấu hình công cụ xây dựng của bạn (Maven/Gradle) là chính xác và các phụ thuộc đã được giải quyết.
+**Aspose.Imaging có thể xử lý các định dạng hình ảnh khác ngoài SVG không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm JPEG, PNG, BMP, v.v.
 
-4. **Làm thế nào để tối ưu hóa hiệu suất khi xử lý hình ảnh lớn?**
-   - Hãy cân nhắc sử dụng tính năng nén hình ảnh, xử lý khối hoặc khả năng đa luồng của Java.
+**Tôi phải làm gì nếu thư viện không tải đúng cách trong dự án của tôi?**  
+Xác minh rằng cấu hình công cụ xây dựng của bạn (Maven/Gradle) là chính xác và các phụ thuộc đã được giải quyết.
 
-5. **Sử dụng Aspose.Imaging cho Java có mất phí không?**
-   - Có bản dùng thử miễn phí. Để sử dụng lâu dài, có thể cần phải mua giấy phép.
+**Làm thế nào để tối ưu hóa hiệu suất khi xử lý hình ảnh lớn?**  
+Hãy cân nhắc sử dụng tính năng nén hình ảnh, xử lý khối hoặc khả năng đa luồng của Java.
+
+**Sử dụng Aspose.Imaging cho Java có mất phí không?**  
+Có bản dùng thử miễn phí. Để sử dụng lâu dài, có thể cần phải mua giấy phép.
 
 ## Tài nguyên
 

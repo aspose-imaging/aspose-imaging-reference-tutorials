@@ -134,16 +134,21 @@ W tym samouczku nauczyłeś się, jak implementować funkcjonalności odczytu i 
 Zbadaj tę tajniki, integrując te techniki ze swoimi projektami lub eksperymentując z innymi produktami Aspose, np. Aspose.Cells, w przypadku bardziej złożonych zadań związanych z manipulacją danymi.
 
 ## Sekcja FAQ
-1. **Jak obsługiwać wyjątki w operacjach wejścia/wyjścia na plikach?**
-   - Użyj bloków try-catch, aby płynnie zarządzać `IOExceptions`.
-2. **Czy mogę używać bibliotek Aspose w aplikacjach na dużą skalę?**
-   - Tak, biblioteki Aspose są przeznaczone dla aplikacji klasy korporacyjnej i oferują wysoką wydajność.
-3. **Jakiego kodowania powinienem używać do odczytu plików?**
-   - UTF-8 jest powszechnie obsługiwanym i zalecanym wyborem.
-4. **Jak mogę mieć pewność, że ścieżki plików będą poprawne w różnych systemach operacyjnych?**
-   - Używać `Paths.get()` do obsługi różnic ścieżek plików pomiędzy systemami operacyjnymi.
-5. **Gdzie mogę znaleźć więcej materiałów na temat bibliotek Aspose?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/imaging/net/) aby uzyskać kompleksowe przewodniki i przykłady.
+
+**Jak obsługiwać wyjątki w operacjach wejścia/wyjścia na plikach?**  
+Użyj bloków try-catch, aby płynnie zarządzać `IOExceptions`.
+
+**Czy mogę używać bibliotek Aspose w aplikacjach na dużą skalę?**  
+Tak, biblioteki Aspose są przeznaczone dla aplikacji klasy korporacyjnej i oferują wysoką wydajność.
+
+**Jakiego kodowania powinienem używać do odczytu plików?**  
+UTF-8 jest powszechnie obsługiwanym i zalecanym wyborem.
+
+**Jak mogę mieć pewność, że ścieżki plików będą poprawne w różnych systemach operacyjnych?**  
+Używać `Paths.get()` do obsługi różnic ścieżek plików pomiędzy systemami operacyjnymi.
+
+**Gdzie mogę znaleźć więcej materiałów na temat bibliotek Aspose?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/imaging/net/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/imaging/net/)

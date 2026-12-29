@@ -151,20 +151,20 @@ Készen állsz a megoldások megvalósítására? Próbáld ki a következő pro
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Imaging programot Java-hoz Maven használatával?**
-   - Adja hozzá a függőséget a `pom.xml` ahogy korábban látható volt.
-   
-2. **Menthetek képeket különböző formátumokban az Aspose.Imaging segítségével?**
-   - Igen, az Aspose.Imaging több képformátumot is támogat; további részletekért tekintse meg a dokumentációt.
+**Hogyan telepíthetem az Aspose.Imaging programot Java-hoz Maven használatával?**  
+Adja hozzá a függőséget a `pom.xml` ahogy korábban látható volt.
 
-3. **Mi van, ha a fájl elérési útja helytelen a kép betöltésekor?**
-   - Győződjön meg arról, hogy a könyvtár elérési utak helyesen vannak megadva és elérhetők.
+**Menthetek képeket különböző formátumokban az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging több képformátumot is támogat; további részletekért tekintse meg a dokumentációt.
 
-4. **Hogyan kezeljem a kivételeket fájlműveletek során?**
-   - Használj try-catch blokkokat a potenciális hibák hatékony kezelésére.
+**Mi van, ha a fájl elérési útja helytelen a kép betöltésekor?**  
+Győződjön meg arról, hogy a könyvtár elérési utak helyesen vannak megadva és elérhetők.
 
-5. **Van-e méretkorlátozás az Aspose.Imaging által feldolgozható képre vonatkozóan?**
-   - A könyvtár hatékonyan kezeli a nagyméretű képeket; biztosítson megfelelő rendszererőforrásokat az optimális teljesítmény érdekében.
+**Hogyan kezeljem a kivételeket fájlműveletek során?**  
+Használj try-catch blokkokat a potenciális hibák hatékony kezelésére.
+
+**Van-e méretkorlátozás az Aspose.Imaging által feldolgozható képre vonatkozóan?**  
+A könyvtár hatékonyan kezeli a nagyméretű képeket; biztosítson megfelelő rendszererőforrásokat az optimális teljesítmény érdekében.
 
 ## Erőforrás
 

@@ -155,20 +155,20 @@ Passez à l’étape suivante et commencez à mettre en œuvre cette solution da
 
 ## Section FAQ
 
-1. **Puis-je enregistrer des cadres dans d’autres formats ?**
-   - Oui, Aspose.Imaging prend en charge une large gamme de formats tels que JPEG, BMP, GIF, etc., en utilisant leurs formats respectifs. `ImageOptions`.
+**Puis-je enregistrer des cadres dans d’autres formats ?**  
+Oui, Aspose.Imaging prend en charge une large gamme de formats tels que JPEG, BMP, GIF, etc., en utilisant leurs formats respectifs. `ImageOptions`.
 
-2. **Que faire si mon fichier TIFF est trop volumineux ?**
-   - Envisagez de traiter l'image en morceaux plus petits ou d'optimiser les paramètres de mémoire de votre environnement.
+**Que faire si mon fichier TIFF est trop volumineux ?**  
+Envisagez de traiter l'image en morceaux plus petits ou d'optimiser les paramètres de mémoire de votre environnement.
 
-3. **Existe-t-il une différence de performances entre les différentes versions de .NET lors de l’utilisation d’Aspose.Imaging ?**
-   - Les performances peuvent varier ; il est recommandé de tester votre configuration spécifique pour déterminer la meilleure configuration.
+**Existe-t-il une différence de performances entre les différentes versions de .NET lors de l’utilisation d’Aspose.Imaging ?**  
+Les performances peuvent varier ; il est recommandé de tester votre configuration spécifique pour déterminer la meilleure configuration.
 
-4. **Comment gérer les fichiers TIFF avec des profils de couleurs intégrés ?**
-   - Aspose.Imaging conserve les profils de couleurs pendant le traitement, ils doivent donc rester intacts dans les fichiers PNG enregistrés.
+**Comment gérer les fichiers TIFF avec des profils de couleurs intégrés ?**  
+Aspose.Imaging conserve les profils de couleurs pendant le traitement, ils doivent donc rester intacts dans les fichiers PNG enregistrés.
 
-5. **Puis-je utiliser cette bibliothèque pour des applications Web ?**
-   - Oui, Aspose.Imaging peut être utilisé dans les projets ASP.NET, garantissant une gestion appropriée côté serveur des données d'image.
+**Puis-je utiliser cette bibliothèque pour des applications Web ?**  
+Oui, Aspose.Imaging peut être utilisé dans les projets ASP.NET, garantissant une gestion appropriée côté serveur des données d'image.
 
 ## Ressources
 

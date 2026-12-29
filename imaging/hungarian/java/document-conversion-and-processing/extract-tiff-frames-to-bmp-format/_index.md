@@ -138,22 +138,25 @@ A4: Igen, az Aspose.Imaging for Java ingyenes próbaverzióját **[itt](https://
 
 A5: Bármilyen kérdés, probléma vagy támogatás esetén az Aspose.Imaging for Java-hoz a támogatási fórumot **[itt](https://forum.aspose.com/)** látogathatja meg.
 
-## Gyakran Ismételt Kérdések
+### Q6: Átkonvertálhatom a többoldalas TIFF-et más formátumokra (pl. PNG) ugyanazzal a megközelítéssel?
 
-**Q: Átkonvertálhatom a többoldalas TIFF-et más formátumokra (pl. PNG) ugyanazzal a megközelítéssel?**  
-A: Természetesen. Cserélje le a `BmpOptions`-t a megfelelő opció osztályra (pl. `PngOptions`), és módosítsa a fájl kiterjesztését a `FileCreateSource` útvonalában.
+A6: Természetesen. Cserélje le a `BmpOptions`-t a megfelelő opció osztályra (pl. `PngOptions`), és módosítsa a fájl kiterjesztését a `FileCreateSource` útvonalában.
 
-**Q: Kezeli az Aspose.Imaging a tömörített TIFF-eket (LZW, CCITT)?**  
-A: Igen, a könyvtár átlátszóan kitömöríti a támogatott TIFF tömörítési sémákat a keret kinyerése során.
+### Q7: Kezeli az Aspose.Imaging a tömörített TIFF-eket (LZW, CCITT)?
 
-**Q: Lehetséges megőrizni az EXIF metaadatokat BMP-re konvertáláskor?**  
-A: A BMP nem támogatja az EXIF metaadatokat. Ha meg kell tartani a metaadatokat, fontolja meg egy olyan formátumra való konvertálást, amely támogatja (pl. PNG), vagy manuálisan másolja át a metaadatokat a konvertálás után.
+A7: Igen, a könyvtár átlátszóan kitömöríti a támogatott TIFF tömörítési sémákat a keret kinyerése során.
 
-**Q: Hogyan tudok kötegelt módon több TIFF fájlt feldolgozni egy mappában?**  
-A: A fenti kódot egy ciklusba kell ágyazni, amely egy könyvtár `File` objektumain iterál, frissítve a `dataDir`-t és a forrás fájlnevet minden egyes fájlhoz.
+### Q8: Lehetséges megőrizni az EXIF metaadatokat BMP-re konvertáláskor?
 
-**Q: Milyen licencre van szükség a kereskedelmi üzembe helyezéshez?**  
-A: A termelésben való használathoz fizetős Aspose.Imaging for Java licenc szükséges. Fejlesztés közben egy ideiglenes próbaverzió licenc használható.
+A8: A BMP nem támogatja az EXIF metaadatokat. Ha meg kell tartani a metaadatokat, fontolja meg egy olyan formátumra való konvertálást, amely támogatja (pl. PNG), vagy manuálisan másolja át a metaadatokat a konvertálás után.
+
+### Q9: Hogyan tudok kötegelt módon több TIFF fájlt feldolgozni egy mappában?
+
+A9: A fenti kódot egy ciklusba kell ágyazni, amely egy könyvtár `File` objektumain iterál, frissítve a `dataDir`-t és a forrás fájlnevet minden egyes fájlhoz.
+
+### Q10: Milyen licencre van szükség a kereskedelmi üzembe helyezéshez?
+
+A10: A termelésben való használathoz fizetős Aspose.Imaging for Java licenc szükséges. Fejlesztés közben egy ideiglenes próbaverzió licenc használható.
 
 ---
 

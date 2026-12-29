@@ -147,16 +147,21 @@ Opanowując te techniki, możesz znacznie usprawnić przepływy pracy przetwarza
 **Następne kroki**:Wdróż to rozwiązanie w przykładowym projekcie lub zapoznaj się z dodatkowymi funkcjami, takimi jak zaawansowane transformacje obrazu.
 
 ## Sekcja FAQ
-1. **Jak postępować w przypadku nieobsługiwanych formatów obrazów?**
-   - Użyj `else` blok, aby zgłaszać wyjątki dla nieobsługiwanych typów.
-2. **Czy mogę zastosować niestandardowe ustawienia rasteryzacji?**
-   - Tak, skonfiguruj właściwości w ramach każdego konkretnego `RasterizationOptions`.
-3. **Jaka jest różnica pomiędzy SmoothingMode.AntiAlias i SmoothingMode.None?**
-   - Opcja AntiAlias wygładza krawędzie, poprawiając jakość obrazu, podczas gdy opcja None zachowuje oryginalną ostrość.
-4. **Jak zaktualizować Aspose.Imaging w moim projekcie?**
-   - Użyj poleceń menedżera pakietów, aby uaktualnić do najnowszej wersji.
-5. **Czy istnieje sposób na przetwarzanie wsadowe wielu katalogów?**
-   - Tak, przejrzyj katalogi i zastosuj tę samą logikę rekurencyjnie.
+
+**Jak postępować w przypadku nieobsługiwanych formatów obrazów?**  
+Użyj `else` blok, aby zgłaszać wyjątki dla nieobsługiwanych typów.
+
+**Czy mogę zastosować niestandardowe ustawienia rasteryzacji?**  
+Tak, skonfiguruj właściwości w ramach każdego konkretnego `RasterizationOptions`.
+
+**Jaka jest różnica pomiędzy SmoothingMode.AntiAlias i SmoothingMode.None?**  
+Opcja AntiAlias wygładza krawędzie, poprawiając jakość obrazu, podczas gdy opcja None zachowuje oryginalną ostrość.
+
+**Jak zaktualizować Aspose.Imaging w moim projekcie?**  
+Użyj poleceń menedżera pakietów, aby uaktualnić do najnowszej wersji.
+
+**Czy istnieje sposób na przetwarzanie wsadowe wielu katalogów?**  
+Tak, przejrzyj katalogi i zastosuj tę samą logikę rekurencyjnie.
 
 ## Zasoby
 - [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/)

@@ -115,16 +115,22 @@ Al utilizar Aspose.Imaging en .NET, tenga en cuenta estos consejos de rendimient
 ## Conclusión
 En este tutorial, aprendiste a guardar imágenes JPEG en formato CMYK sin pérdida y a convertirlas a PNG con Aspose.Imaging para .NET. Estas habilidades son fundamentales para mantener la calidad de la imagen en diferentes plataformas y aplicaciones. Explora otras funciones avanzadas de Aspose.Imaging o intégralo con otros sistemas para optimizar tus proyectos.
 ## Sección de preguntas frecuentes
-**1. ¿Cuál es el beneficio de convertir JPEG a CMYK?**
+
+**1. ¿Cuál es el beneficio de convertir JPEG a CMYK?**  
 La conversión de imágenes JPEG al formato CMYK es esencial para los medios impresos, ya que garantiza la precisión del color y una salida de alta calidad.
-**2. ¿Cómo afecta la compresión sin pérdida a la calidad de la imagen?**
+
+**2. ¿Cómo afecta la compresión sin pérdida a la calidad de la imagen?**  
 La compresión sin pérdida conserva todos los datos originales, evitando cualquier degradación en la calidad de la imagen durante la reducción del tamaño del archivo.
-**3. ¿Puede Aspose.Imaging manejar otros formatos de imagen además de JPEG y PNG?**
+
+**3. ¿Puede Aspose.Imaging manejar otros formatos de imagen además de JPEG y PNG?**  
 Sí, Aspose.Imaging admite una amplia gama de formatos, incluidos TIFF, BMP, GIF y más.
-**4. ¿Existe algún costo asociado con el uso de Aspose.Imaging para .NET?**
+
+**4. ¿Existe algún costo asociado con el uso de Aspose.Imaging para .NET?**  
 Si bien hay una prueba gratuita disponible, para su uso prolongado es posible que sea necesario comprar una licencia u obtener una temporal.
-**5. ¿Dónde puedo encontrar más recursos sobre Aspose.Imaging?**
+
+**5. ¿Dónde puedo encontrar más recursos sobre Aspose.Imaging?**  
 Consulte la documentación oficial y los enlaces de descarga en la sección Recursos para obtener una guía completa.
+
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)
 - **Descargar**: [Descargas de Aspose.Imaging](https://releases.aspose.com/imaging/net/)

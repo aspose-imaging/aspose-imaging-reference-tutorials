@@ -128,20 +128,20 @@ Próbálja meg ezt a megoldást megvalósítani a projektjeiben még ma!
 
 ## GYIK szekció
 
-1. **Mi az az adat-helyreállítási mód?**
-   - Ez egy beállítás, amellyel meghatározható, hogy az Aspose.Imaging hogyan próbálja meg helyreállítani a sérült képadatokat.
+**Mi az az adat-helyreállítási mód?**  
+Ez egy beállítás, amellyel meghatározható, hogy az Aspose.Imaging hogyan próbálja meg helyreállítani a sérült képadatokat.
 
-2. **Használhatok más háttérszíneket?**
-   - Igen, bármilyen szín a `Color` az osztály használható például `DataBackgroundColor`.
+**Használhatok más háttérszíneket?**  
+Igen, bármilyen szín a `Color` az osztály használható például `DataBackgroundColor`.
 
-3. **Hogyan kezeli az Aspose.Imaging a helyrehozhatatlanul sérült fájlokat?**
-   - Mindent megtesz, de súlyos sérülés esetén előfordulhat, hogy nem tudja helyreállítani az összes részletet.
+**Hogyan kezeli az Aspose.Imaging a helyrehozhatatlanul sérült fájlokat?**  
+Mindent megtesz, de súlyos sérülés esetén előfordulhat, hogy nem tudja helyreállítani az összes részletet.
 
-4. **Van támogatás más képformátumokhoz?**
-   - Igen, az Aspose.Imaging több formátumot is támogat, például JPEG-et, PNG-t és egyebeket.
+**Van támogatás más képformátumokhoz?**  
+Igen, az Aspose.Imaging több formátumot is támogat, például JPEG-et, PNG-t és egyebeket.
 
-5. **Hol találok további forrásokat az Aspose.Imaging oldalon?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/imaging/java/) vagy tekintse meg a letöltési részt a következő címen: [Aspose kiadási oldal](https://releases.aspose.com/imaging/java/).
+**Hol találok további forrásokat az Aspose.Imaging oldalon?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/imaging/java/) vagy tekintse meg a letöltési részt a következő címen: [Aspose kiadási oldal](https://releases.aspose.com/imaging/java/).
 
 ## Erőforrás
 

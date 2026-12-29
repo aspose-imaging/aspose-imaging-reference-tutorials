@@ -141,20 +141,20 @@ Ek yetenekleri keşfetmek için derinlemesine inceleme yapın [Aspose belgeleri]
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for .NET nedir?**
-   - .NET uygulamalarında görüntüleri işlemek için geniş bir format ve işlem yelpazesini destekleyen güçlü bir kütüphane.
+**Aspose.Imaging for .NET nedir?**  
+.NET uygulamalarında görüntüleri işlemek için geniş bir format ve işlem yelpazesini destekleyen güçlü bir kütüphane.
 
-2. **Aspose.Imaging'i nasıl kurarım?**
-   - Yukarıda ayrıntılı olarak açıklandığı gibi .NET CLI veya Paket Yöneticisini kullanarak projenize ekleyin.
+**Aspose.Imaging'i nasıl kurarım?**  
+Yukarıda ayrıntılı olarak açıklandığı gibi .NET CLI veya Paket Yöneticisini kullanarak projenize ekleyin.
 
-3. **Lisans satın almadan Aspose.Imaging'i kullanabilir miyim?**
-   - Evet, ancak değerlendirme sırasında kısıtlamalar var.
+**Lisans satın almadan Aspose.Imaging'i kullanabilir miyim?**  
+Evet, ancak değerlendirme sırasında kısıtlamalar var.
 
-4. **Aspose.Imaging hangi görüntü formatlarını destekliyor?**
-   - JPEG, PNG, BMP ve daha fazlası dahil olmak üzere çok sayıda formatı destekler.
+**Aspose.Imaging hangi görüntü formatlarını destekliyor?**  
+JPEG, PNG, BMP ve daha fazlası dahil olmak üzere çok sayıda formatı destekler.
 
-5. **Büyük görselleri nasıl verimli bir şekilde kullanabilirim?**
-   - Bellek yönetiminin en iyi uygulamalarını kullanın: `using` kaynak bertarafına ilişkin ifadeler.
+**Büyük görselleri nasıl verimli bir şekilde kullanabilirim?**  
+Bellek yönetiminin en iyi uygulamalarını kullanın: `using` kaynak bertarafına ilişkin ifadeler.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/)

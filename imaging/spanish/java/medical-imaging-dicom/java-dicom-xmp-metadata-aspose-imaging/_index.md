@@ -201,20 +201,20 @@ En este tutorial, aprendió a cargar, modificar y guardar imágenes DICOM con As
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Imaging para Java?**
-   - Una potente biblioteca que permite la manipulación de varios formatos de imagen, incluido DICOM, en aplicaciones Java.
+**¿Qué es Aspose.Imaging para Java?**  
+Una potente biblioteca que permite la manipulación de varios formatos de imagen, incluido DICOM, en aplicaciones Java.
 
-2. **¿Cómo puedo empezar a utilizar Aspose.Imaging para Java?**
-   - Inclúyalo como una dependencia a través de Maven o Gradle, descargue el JAR desde su [página de lanzamiento](https://releases.aspose.com/imaging/java/)y configure su entorno de desarrollo en consecuencia.
+**¿Cómo puedo empezar a utilizar Aspose.Imaging para Java?**  
+Inclúyalo como una dependencia a través de Maven o Gradle, descargue el JAR desde su [página de lanzamiento](https://releases.aspose.com/imaging/java/)y configure su entorno de desarrollo en consecuencia.
 
-3. **¿Puedo agregar algún tipo de metadatos a las imágenes DICOM?**
-   - Sí, puede personalizar y agregar varios tipos de metadatos XMP utilizando la clase DicomPackage.
+**¿Puedo agregar algún tipo de metadatos a las imágenes DICOM?**  
+Sí, puede personalizar y agregar varios tipos de metadatos XMP utilizando la clase DicomPackage.
 
-4. **¿Cuáles son algunos problemas comunes al trabajar con archivos DICOM en Java?**
-   - Compatibilidad de formatos de archivo y garantía de la correcta eliminación de los objetos de imagen para evitar pérdidas de memoria.
+**¿Cuáles son algunos problemas comunes al trabajar con archivos DICOM en Java?**  
+Compatibilidad de formatos de archivo y garantía de la correcta eliminación de los objetos de imagen para evitar pérdidas de memoria.
 
-5. **¿Aspose.Imaging para Java es de uso gratuito?**
-   - Ofrece una versión de prueba, pero es necesario adquirir una licencia para uso en producción. 
+**¿Aspose.Imaging para Java es de uso gratuito?**  
+Ofrece una versión de prueba, pero es necesario adquirir una licencia para uso en producción. 
 
 ## Recursos
 

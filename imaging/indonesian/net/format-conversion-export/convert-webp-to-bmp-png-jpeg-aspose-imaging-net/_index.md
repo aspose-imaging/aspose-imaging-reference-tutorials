@@ -147,20 +147,20 @@ Siap untuk mencobanya? Terapkan solusi ini dan lihat bagaimana solusi ini dapat 
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Imaging .NET digunakan?**
-   - Ini adalah pustaka yang hebat untuk mengelola dan memanipulasi gambar dalam aplikasi .NET, menawarkan dukungan format yang luas termasuk konversi.
+**Untuk apa Aspose.Imaging .NET digunakan?**  
+Ini adalah pustaka yang hebat untuk mengelola dan memanipulasi gambar dalam aplikasi .NET, menawarkan dukungan format yang luas termasuk konversi.
 
-2. **Bisakah saya mengonversi sejumlah besar file WebP menggunakan metode ini?**
-   - Ya, Anda dapat mengotomatiskan proses dalam loop untuk menangani banyak berkas secara efisien.
+**Bisakah saya mengonversi sejumlah besar file WebP menggunakan metode ini?**  
+Ya, Anda dapat mengotomatiskan proses dalam loop untuk menangani banyak berkas secara efisien.
 
-3. **Apakah Aspose.Imaging kompatibel dengan semua versi .NET?**
-   - Mendukung .NET Framework dan .NET Core/5+, membuatnya serbaguna untuk berbagai lingkungan proyek.
+**Apakah Aspose.Imaging kompatibel dengan semua versi .NET?**  
+Mendukung .NET Framework dan .NET Core/5+, membuatnya serbaguna untuk berbagai lingkungan proyek.
 
-4. **Apa saja keuntungan mengonversi WebP ke JPEG atau PNG?**
-   - Format ini menawarkan kompatibilitas yang lebih luas di seluruh platform dan aplikasi, sehingga meningkatkan aksesibilitas.
+**Apa saja keuntungan mengonversi WebP ke JPEG atau PNG?**  
+Format ini menawarkan kompatibilitas yang lebih luas di seluruh platform dan aplikasi, sehingga meningkatkan aksesibilitas.
 
-5. **Bagaimana saya dapat menangani kesalahan selama konversi gambar?**
-   - Terapkan blok try-catch di sekitar kode konversi Anda untuk mengelola pengecualian dan memecahkan masalah secara efektif.
+**Bagaimana saya dapat menangani kesalahan selama konversi gambar?**  
+Terapkan blok try-catch di sekitar kode konversi Anda untuk mengelola pengecualian dan memecahkan masalah secara efektif.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

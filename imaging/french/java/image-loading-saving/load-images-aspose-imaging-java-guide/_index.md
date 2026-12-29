@@ -150,20 +150,20 @@ Essayez de mettre en œuvre ces techniques dans votre prochain projet pour voir 
 
 ## Section FAQ
 
-1. **Quel est le principal avantage de l’utilisation d’Aspose.Imaging pour Java ?**
-   - Il offre une large gamme de capacités de traitement d'image en toute simplicité.
+**Quel est le principal avantage de l’utilisation d’Aspose.Imaging pour Java ?**  
+Il offre une large gamme de capacités de traitement d'image en toute simplicité.
 
-2. **Puis-je charger des images directement à partir d'URL ?**
-   - Oui, mais assurez-vous de gérer les exceptions liées au réseau de manière appropriée.
+**Puis-je charger des images directement à partir d'URL ?**  
+Oui, mais assurez-vous de gérer les exceptions liées au réseau de manière appropriée.
 
-3. **Comment gérer les différents formats d’image ?**
-   - Aspose.Imaging prend en charge de nombreux formats ; reportez-vous à la documentation pour plus de détails.
+**Comment gérer les différents formats d’image ?**  
+Aspose.Imaging prend en charge de nombreux formats ; reportez-vous à la documentation pour plus de détails.
 
-4. **Que dois-je faire si mon application manque de mémoire lors du traitement d’images volumineuses ?**
-   - Pensez à optimiser votre code et à utiliser des techniques efficaces de gestion de la mémoire.
+**Que dois-je faire si mon application manque de mémoire lors du traitement d’images volumineuses ?**  
+Pensez à optimiser votre code et à utiliser des techniques efficaces de gestion de la mémoire.
 
-5. **Existe-t-il un moyen d’appliquer des filtres ou des transformations aux images après leur chargement ?**
-   - Absolument, Aspose.Imaging fournit des méthodes pour diverses manipulations d'images.
+**Existe-t-il un moyen d’appliquer des filtres ou des transformations aux images après leur chargement ?**  
+Absolument, Aspose.Imaging fournit des méthodes pour diverses manipulations d'images.
 
 ## Ressources
 

@@ -229,20 +229,20 @@ license.setLicense("path_to_your_license.lic");
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Imaging for Java？**  
-   它是一个综合性的库，专为 Java 应用程序中强大的图像处理而设计，支持多种格式，包括 TIFF 和 JPEG。
+**什么是 Aspose.Imaging for Java？**  
+它是一个综合性的库，专为 Java 应用程序中强大的图像处理而设计，支持多种格式，包括 TIFF 和 JPEG。
 
-2. **我可以使用 Aspose.Imaging 转换其他图像格式吗？**  
-   是的，Aspose.Imaging 除了支持 TIFF 和 JPEG 之外，还支持多种格式，例如 PNG、BMP、GIF 等。
+**我可以使用 Aspose.Imaging 转换其他图像格式吗？**  
+是的，Aspose.Imaging 除了支持 TIFF 和 JPEG 之外，还支持多种格式，例如 PNG、BMP、GIF 等。
 
-3. **在 Java 中使用 Aspose.Imaging 的系统要求是什么？**  
-   该库需要 Java 8 或更高版本才能有效运行。
+**在 Java 中使用 Aspose.Imaging 的系统要求是什么？**  
+该库需要 Java 8 或更高版本才能有效运行。
 
-4. **如何处理大型 TIFF 文件而不遇到内存问题？**  
-   一次处理一帧并确保您的 JVM 具有足够的堆空间，以有效地管理更大的图像。
+**如何处理大型 TIFF 文件而不遇到内存问题？**  
+一次处理一帧并确保您的 JVM 具有足够的堆空间，以有效地管理更大的图像。
 
-5. **是否支持批量处理多个 TIFF 文件？**  
-   当然！您可以循环遍历包含多个 TIFF 文件的目录，并按顺序对每个文件应用相同的转换逻辑。
+**是否支持批量处理多个 TIFF 文件？**  
+当然！您可以循环遍历包含多个 TIFF 文件的目录，并按顺序对每个文件应用相同的转换逻辑。
 
 ## 资源
 

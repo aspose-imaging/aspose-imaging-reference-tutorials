@@ -141,20 +141,20 @@ Langkah selanjutnya dapat mencakup penjelajahan format gambar lain yang didukung
 
 ## Bagian FAQ
 
-1. **Apa kegunaan utama gambar WMF?**
-   - File WMF sering digunakan untuk grafik vektor pada sistem berbasis Windows.
+**Apa kegunaan utama gambar WMF?**  
+File WMF sering digunakan untuk grafik vektor pada sistem berbasis Windows.
 
-2. **Bagaimana cara menangani kumpulan gambar yang besar secara efisien?**
-   - Memprosesnya dalam kelompok yang lebih kecil dan memastikan sumber daya dilepaskan segera.
+**Bagaimana cara menangani kumpulan gambar yang besar secara efisien?**  
+Memprosesnya dalam kelompok yang lebih kecil dan memastikan sumber daya dilepaskan segera.
 
-3. **Bisakah Aspose.Imaging menangani format gambar lain?**
-   - Ya, ia mendukung berbagai format seperti PNG, JPEG, BMP, dan banyak lagi.
+**Bisakah Aspose.Imaging menangani format gambar lain?**  
+Ya, ia mendukung berbagai format seperti PNG, JPEG, BMP, dan banyak lagi.
 
-4. **Apa yang harus saya lakukan jika area yang dipotong tidak sesuai harapan?**
-   - Periksa kembali koordinat persegi panjang Anda untuk memastikan koordinat tersebut menargetkan bagian gambar yang benar.
+**Apa yang harus saya lakukan jika area yang dipotong tidak sesuai harapan?**  
+Periksa kembali koordinat persegi panjang Anda untuk memastikan koordinat tersebut menargetkan bagian gambar yang benar.
 
-5. **Di mana saya dapat menemukan sumber daya tambahan tentang Aspose.Imaging?**
-   - Mengunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/java/) untuk panduan lengkap dan referensi API.
+**Di mana saya dapat menemukan sumber daya tambahan tentang Aspose.Imaging?**  
+Mengunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/java/) untuk panduan lengkap dan referensi API.
 
 ## Sumber daya
 

@@ -193,20 +193,20 @@ In deze tutorial hebben we uitgelegd hoe je DICOM-afbeeldingen kunt laden, bijsn
 
 ## FAQ-sectie
 
-1. **Waarvoor worden DICOM-afbeeldingen in Java voornamelijk gebruikt?**
-   - DICOM-beelden worden veelvuldig gebruikt in medische beeldvormingstoepassingen voor het opslaan en verwerken van diagnostische informatie.
+**Waarvoor worden DICOM-afbeeldingen in Java voornamelijk gebruikt?**  
+DICOM-beelden worden veelvuldig gebruikt in medische beeldvormingstoepassingen voor het opslaan en verwerken van diagnostische informatie.
 
-2. **Hoe los ik fouten op bij het laden van DICOM-bestanden?**
-   - Zorg ervoor dat het bestandspad correct is en controleer of de bestandsindeling door Aspose.Imaging wordt ondersteund.
+**Hoe los ik fouten op bij het laden van DICOM-bestanden?**  
+Zorg ervoor dat het bestandspad correct is en controleer of de bestandsindeling door Aspose.Imaging wordt ondersteund.
 
-3. **Kan ik Aspose.Imaging gebruiken voor batchverwerking van afbeeldingen?**
-   - Ja, u kunt meerdere afbeeldingen in een lus verwerken en op elke afbeelding dezelfde bewerkingen toepassen.
+**Kan ik Aspose.Imaging gebruiken voor batchverwerking van afbeeldingen?**  
+Ja, u kunt meerdere afbeeldingen in een lus verwerken en op elke afbeelding dezelfde bewerkingen toepassen.
 
-4. **Wat zijn de licentieopties voor Aspose.Imaging?**
-   - U kunt beginnen met een gratis proefversie of een licentie kopen voor volledige toegang tot de functies.
+**Wat zijn de licentieopties voor Aspose.Imaging?**  
+U kunt beginnen met een gratis proefversie of een licentie kopen voor volledige toegang tot de functies.
 
-5. **Waar kan ik meer informatie over Aspose.Imaging vinden?**
-   - Bezoek [Aspose-documentatie](https://reference.aspose.com/imaging/java/) en hun ondersteuningsforums voor aanvullende informatie en assistentie.
+**Waar kan ik meer informatie over Aspose.Imaging vinden?**  
+Bezoek [Aspose-documentatie](https://reference.aspose.com/imaging/java/) en hun ondersteuningsforums voor aanvullende informatie en assistentie.
 
 ## Bronnen
 

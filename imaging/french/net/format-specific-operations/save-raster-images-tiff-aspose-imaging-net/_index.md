@@ -148,16 +148,21 @@ En suivant ce guide, vous avez appris à enregistrer une image raster au format 
 Prêt à mettre en œuvre ces techniques ? Essayez de les appliquer à vos projets et constatez leurs bénéfices !
 
 ## Section FAQ
-1. **Qu'est-ce que la compression AdobeDeflate ?**
-   - Une méthode permettant de réduire la taille des fichiers TIFF tout en préservant la qualité, en utilisant une combinaison de compression Lempel-Ziv-Welch (LZW) et de codage de longueur d'exécution.
-2. **Puis-je utiliser Aspose.Imaging avec d’autres formats d’image ?**
-   - Oui, Aspose.Imaging prend en charge une large gamme de formats d'image, notamment JPEG, PNG, BMP, GIF, etc.
-3. **Comment démarrer avec un essai gratuit d'Aspose.Imaging ?**
-   - Téléchargez la version gratuite à partir de [Page de publication d'Aspose](https://releases.aspose.com/imaging/net/).
-4. **Quelles sont les meilleures pratiques pour utiliser Aspose.Imaging dans les applications .NET ?**
-   - Supprimez toujours les objets d'image pour gérer efficacement la mémoire et exploiter les capacités de traitement asynchrone de .NET.
-5. **Où puis-je trouver plus de ressources sur Aspose.Imaging ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/imaging/net/) pour des guides détaillés et des exemples.
+
+**Qu'est-ce que la compression AdobeDeflate ?**  
+Une méthode permettant de réduire la taille des fichiers TIFF tout en préservant la qualité, en utilisant une combinaison de compression Lempel-Ziv-Welch (LZW) et de codage de longueur d'exécution.
+
+**Puis-je utiliser Aspose.Imaging avec d’autres formats d’image ?**  
+Oui, Aspose.Imaging prend en charge une large gamme de formats d'image, notamment JPEG, PNG, BMP, GIF, etc.
+
+**Comment démarrer avec un essai gratuit d'Aspose.Imaging ?**  
+Téléchargez la version gratuite à partir de [Page de publication d'Aspose](https://releases.aspose.com/imaging/net/).
+
+**Quelles sont les meilleures pratiques pour utiliser Aspose.Imaging dans les applications .NET ?**  
+Supprimez toujours les objets d'image pour gérer efficacement la mémoire et exploiter les capacités de traitement asynchrone de .NET.
+
+**Où puis-je trouver plus de ressources sur Aspose.Imaging ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/imaging/net/) pour des guides détaillés et des exemples.
 
 ## Ressources
 - **Documentation:** [Apprendre encore plus](https://reference.aspose.com/imaging/net/)

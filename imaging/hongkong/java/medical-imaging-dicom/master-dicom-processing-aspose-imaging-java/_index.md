@@ -148,20 +148,20 @@ try (DicomImage image = new DicomImage(inputFile)) {
 
 ## 常見問題部分
 
-1. **什麼是 DICOM？**
-   - DICOM 代表醫學數位影像和通信，是處理、儲存、列印和傳輸醫學影像資訊的標準。
+**什麼是 DICOM？**  
+DICOM 代表醫學數位影像和通信，是處理、儲存、列印和傳輸醫學影像資訊的標準。
 
-2. **如何開始使用 Aspose.Imaging for Java？**
-   - 首先從官方下載庫 [Aspose.Imaging 發布頁面](https://releases.aspose.com/imaging/java/) 並按照上面提供的設定說明進行操作。
+**如何開始使用 Aspose.Imaging for Java？**  
+首先從官方下載庫 [Aspose.Imaging 發布頁面](https://releases.aspose.com/imaging/java/) 並按照上面提供的設定說明進行操作。
 
-3. **我可以使用 Aspose.Imaging 處理其他圖像格式嗎？**
-   - 是的，Aspose.Imaging 支援 DICOM 以外的多種影像格式，包括 JPEG、PNG、GIF、TIFF 等。
+**我可以使用 Aspose.Imaging 處理其他圖像格式嗎？**  
+是的，Aspose.Imaging 支援 DICOM 以外的多種影像格式，包括 JPEG、PNG、GIF、TIFF 等。
 
-4. **載入 DICOM 映像時有哪些常見問題？**
-   - 確保檔案路徑正確且您對 DICOM 檔案具有適當的讀取權限。
+**載入 DICOM 映像時有哪些常見問題？**  
+確保檔案路徑正確且您對 DICOM 檔案具有適當的讀取權限。
 
-5. **如何優化 Aspose.Imaging 的效能？**
-   - 利用高效的記憶體管理實踐並考慮同時處理任務以提高效能。
+**如何優化 Aspose.Imaging 的效能？**  
+利用高效的記憶體管理實踐並考慮同時處理任務以提高效能。
 
 ## 資源
 

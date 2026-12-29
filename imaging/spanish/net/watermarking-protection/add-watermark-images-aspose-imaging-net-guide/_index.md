@@ -136,16 +136,21 @@ Siguiendo esta guía, ha aprendido a añadir marcas de agua a imágenes con Aspo
 - Integre la marca de agua en un flujo de trabajo automatizado.
 
 ## Sección de preguntas frecuentes (H2)
-1. **¿Puedo utilizar una fuente personalizada para las marcas de agua?**
-   - Sí, asegúrese de que la fuente personalizada esté instalada en su máquina para evitar errores durante la renderización.
-2. **¿Cómo cambio la opacidad de mi marca de agua?**
-   - Ajustar el `Opacity` propiedad de la `SolidBrush` objeto utilizado para dibujar texto.
-3. **¿Es posible agregar un logotipo como marca de agua en lugar de texto?**
-   - Por supuesto, usa una imagen como marca de agua cargándola y usando operaciones gráficas para colocarla en tu imagen principal.
-4. **¿Puedo aplicar marcas de agua a varias imágenes a la vez?**
-   - Sí, recorra un directorio de imágenes y aplique la misma lógica dentro de cada iteración.
-5. **¿Qué debo hacer si mi marca de agua aparece distorsionada?**
-   - Verifique la configuración de DPI o utilice fuentes basadas en vectores para una representación más clara en diferentes tamaños de imagen.
+
+**¿Puedo utilizar una fuente personalizada para las marcas de agua?**  
+Sí, asegúrese de que la fuente personalizada esté instalada en su máquina para evitar errores durante la renderización.
+
+**¿Cómo cambio la opacidad de mi marca de agua?**  
+Ajustar el `Opacity` propiedad de la `SolidBrush` objeto utilizado para dibujar texto.
+
+**¿Es posible agregar un logotipo como marca de agua en lugar de texto?**  
+Por supuesto, usa una imagen como marca de agua cargándola y usando operaciones gráficas para colocarla en tu imagen principal.
+
+**¿Puedo aplicar marcas de agua a varias imágenes a la vez?**  
+Sí, recorra un directorio de imágenes y aplique la misma lógica dentro de cada iteración.
+
+**¿Qué debo hacer si mi marca de agua aparece distorsionada?**  
+Verifique la configuración de DPI o utilice fuentes basadas en vectores para una representación más clara en diferentes tamaños de imagen.
 
 ## Recursos
 - [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/)

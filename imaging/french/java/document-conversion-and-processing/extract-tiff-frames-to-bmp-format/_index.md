@@ -117,42 +117,45 @@ try (TiffImage multiImage = (TiffImage) Image.load(dataDir + "sample.tiff"))
 
 ## FAQ
 
-### Q1 : Qu’est‑ce qu’Aspose.Imaging pour Java ?
+### Q1: Qu’est‑ce qu’Aspose.Imaging pour Java ?
 
-R1 : Aspose.Imaging pour Java est une bibliothèque Java qui offre de vastes capacités de traitement d’images, vous permettant de travailler avec divers formats d’image et d’effectuer des tâches telles que la conversion, l’édition et la manipulation.
+R1: Aspose.Imaging pour Java est une bibliothèque Java qui offre de vastes capacités de traitement d’images, vous permettant de travailler avec divers formats d’image et d’effectuer des tâches telles que la conversion, l’édition et la manipulation.
 
-### Q2 : Puis‑je utiliser Aspose.Imaging pour Java avec différents formats d’image ?
+### Q2: Puis‑je utiliser Aspose.Imaging pour Java avec différents formats d’image ?
 
-R2 : Oui, Aspose.Imaging pour Java prend en charge un large éventail de formats d’image, dont TIFF, BMP, JPEG, PNG et bien d’autres, ce qui en fait un outil polyvalent pour les tâches liées aux images.
+R2: Oui, Aspose.Imaging pour Java prend en charge un large éventail de formats d’image, dont TIFF, BMP, JPEG, PNG et bien d’autres, ce qui en fait un outil polyvalent pour les tâches liées aux images.
 
-### Q3 : Où puis‑je trouver la documentation d’Aspose.Imaging pour Java ?
+### Q3: Où puis‑je trouver la documentation d’Aspose.Imaging pour Java ?
 
-R3 : Vous pouvez consulter la documentation détaillée d’Aspose.Imaging pour Java **[ici](https://reference.aspose.com/imaging/java/)**.
+R3: Vous pouvez consulter la documentation détaillée d’Aspose.Imaging pour Java **[ici](https://reference.aspose.com/imaging/java/)**.
 
-### Q4 : Existe‑t‑il un essai gratuit pour Aspose.Imaging pour Java ?
+### Q4: Existe‑t‑il un essai gratuit pour Aspose.Imaging pour Java ?
 
-R4 : Oui, vous pouvez explorer Aspose.Imaging pour Java avec un essai gratuit disponible **[ici](https://releases.aspose.com/)**.
+R4: Oui, vous pouvez explorer Aspose.Imaging pour Java avec un essai gratuit disponible **[ici](https://releases.aspose.com/)**.
 
-### Q5 : Comment obtenir du support pour Aspose.Imaging pour Java ?
+### Q5: Comment obtenir du support pour Aspose.Imaging pour Java ?
 
-R5 : Pour toute question, problème ou demande d’assistance concernant Aspose.Imaging pour Java, vous pouvez visiter le forum de support **[ici](https://forum.aspose.com/)**.
+R5: Pour toute question, problème ou demande d’assistance concernant Aspose.Imaging pour Java, vous pouvez visiter le forum de support **[ici](https://forum.aspose.com/)**.
 
-## Questions fréquemment posées
+### Q6: Puis‑je convertir un TIFF multi‑page vers d’autres formats (par ex., PNG) avec la même approche ?
 
-**Q : Puis‑je convertir un TIFF multi‑page vers d’autres formats (par ex., PNG) avec la même approche ?**  
-R : Absolument. Remplacez `BmpOptions` par la classe d’options appropriée (par ex., `PngOptions`) et ajustez l’extension du fichier dans le chemin `FileCreateSource`.
+R6: Absolument. Remplacez `BmpOptions` par la classe d’options appropriée (par ex., `PngOptions`) et ajustez l’extension du fichier dans le chemin `FileCreateSource`.
 
-**Q : Aspose.Imaging gère‑t‑il les TIFF compressés (LZW, CCITT) ?**  
-R : Oui, la bibliothèque décompresse automatiquement les schémas de compression TIFF pris en charge lors de l’extraction des trames.
+### Q7: Aspose.Imaging gère‑t‑il les TIFF compressés (LZW, CCITT) ?
 
-**Q : Est‑il possible de préserver les métadonnées EXIF lors de la conversion en BMP ?**  
-R : BMP ne prend pas en charge les métadonnées EXIF. Si vous devez conserver les métadonnées, envisagez de convertir vers un format qui le supporte (par ex., PNG) ou copiez manuellement les métadonnées après la conversion.
+R7: Oui, la bibliothèque décompresse automatiquement les schémas de compression TIFF pris en charge lors de l’extraction des trames.
 
-**Q : Comment traiter par lots plusieurs fichiers TIFF dans un dossier ?**  
-R : Enveloppez le code ci‑dessus dans une boucle qui parcourt les objets `File` d’un répertoire, en mettant à jour `dataDir` et le nom de fichier source pour chaque fichier.
+### Q8: Est‑il possible de préserver les métadonnées EXIF lors de la conversion en BMP ?
 
-**Q : Quelle licence est nécessaire pour un déploiement commercial ?**  
-R : Une licence payante d’Aspose.Imaging pour Java est requise pour une utilisation en production. Une licence d’essai temporaire peut être utilisée pendant le développement.
+R8: BMP ne prend pas en charge les métadonnées EXIF. Si vous devez conserver les métadonnées, envisagez de convertir vers un format qui le supporte (par ex., PNG) ou copiez manuellement les métadonnées après la conversion.
+
+### Q9: Comment traiter par lots plusieurs fichiers TIFF dans un dossier ?
+
+R9: Enveloppez le code ci‑dessus dans une boucle qui parcourt les objets `File` d’un répertoire, en mettant à jour `dataDir` et le nom de fichier source pour chaque fichier.
+
+### Q10: Quelle licence est nécessaire pour un déploiement commercial ?
+
+R10: Une licence payante d’Aspose.Imaging pour Java est requise pour une utilisation en production. Une licence d’essai temporaire peut être utilisée pendant le développement.
 
 ---
 

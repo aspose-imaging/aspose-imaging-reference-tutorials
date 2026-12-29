@@ -158,20 +158,21 @@ This guide has shown you how to draw Bezier curves with Aspose.Imaging for .NET.
 Ready to apply these skills? Start creating custom graphic elements today!
 
 ## FAQ Section
-**Q1: How do I install Aspose.Imaging for .NET?**
-- Install via NuGet Package Manager or CLI using `dotnet add package Aspose.Imaging`.
 
-**Q2: What is a Bezier curve, and why use it?**
-- A Bezier curve allows smooth transitions between points. It's widely used in graphic design for precision.
+**Q1: How do I install Aspose.Imaging for .NET?**  
+Install via NuGet Package Manager or CLI using `dotnet add package Aspose.Imaging`.
 
-**Q3: Can I change the color of the Bezier curve?**
-- Yes, by modifying the `Pen` object with different colors.
+**Q2: What is a Bezier curve, and why use it?**  
+A Bezier curve allows smooth transitions between points. It's widely used in graphic design for precision.
 
-**Q4: What are common errors when drawing curves?**
-- Common issues include incorrect file paths and misconfigured image options.
+**Q3: Can I change the color of the Bezier curve?**  
+Yes, by modifying the `Pen` object with different colors.
 
-**Q5: How can I learn more about Aspose.Imaging features?**
-- Explore the [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/net/) for detailed insights.
+**Q4: What are common errors when drawing curves?**  
+Common issues include incorrect file paths and misconfigured image options.
+
+**Q5: How can I learn more about Aspose.Imaging features?**  
+Explore the [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/net/) for detailed insights.
 
 ## Resources
 - **Documentation**: [Aspose.Imaging .NET Reference](https://reference.aspose.com/imaging/net/)

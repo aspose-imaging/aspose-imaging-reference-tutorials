@@ -239,19 +239,17 @@ R4: Utiliza clases de opciones específicas como `PngOptions`, `JpegOptions`, et
 **P5: ¿Qué debo hacer si mi aplicación de procesamiento de imágenes es lenta?**  
 R5: Asegúrate de almacenar en caché las imágenes después de cargarlas, redimensiona de forma eficiente usando los métodos proporcionales y gestiona la memoria liberando recursos de forma oportuna.
 
-## Preguntas frecuentes adicionales
+**P6: ¿Aspose.Imaging es adecuado para procesamiento por lotes a gran escala?**  
+R6: Absolutamente. Combinando el caché con las API de streaming, puedes procesar miles de imágenes con un consumo mínimo de memoria.
 
-**P: ¿Aspose.Imaging es adecuado para procesamiento por lotes a gran escala?**  
-R: Absolutamente. Combinando el caché con las API de streaming, puedes procesar miles de imágenes con un consumo mínimo de memoria.
+**P7: ¿La biblioteca soporta redimensionado de GIF animados?**  
+R7: Sí, Aspose.Imaging puede manejar formatos animados preservando los datos de los fotogramas durante la operación de redimensionado.
 
-**P: ¿La biblioteca soporta redimensionado de GIF animados?**  
-R: Sí, Aspose.Imaging puede manejar formatos animados preservando los datos de los fotogramas durante la operación de redimensionado.
+**P8: ¿Puedo integrar este flujo de trabajo en un servicio Spring Boot?**  
+R8: Por supuesto. Simplemente inyecta el código de manejo de imágenes en un bean de servicio y expón endpoints REST para la optimización bajo demanda.
 
-**P: ¿Puedo integrar este flujo de trabajo en un servicio Spring Boot?**  
-R: Por supuesto. Simplemente inyecta el código de manejo de imágenes en un bean de servicio y expón endpoints REST para la optimización bajo demanda.
-
-**P: ¿Existen restricciones de licencia para desarrollo vs. producción?**  
-R: La prueba gratuita es ilimitada para desarrollo y pruebas. Las implementaciones en producción requieren una licencia comprada o una licencia temporal para evaluaciones a corto plazo.
+**P9: ¿Existen restricciones de licencia para desarrollo vs. producción?**  
+R9: La prueba gratuita es ilimitada para desarrollo y pruebas. Las implementaciones en producción requieren una licencia comprada o una licencia temporal para evaluaciones a corto plazo.
 
 ## Conclusión
 

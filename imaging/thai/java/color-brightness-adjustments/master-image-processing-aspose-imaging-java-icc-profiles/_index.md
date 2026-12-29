@@ -165,23 +165,6 @@ try (JpegImage image = (JpegImage) Image.load(dataDir + "aspose-logo_tn.jpg")) {
 
 Happy coding!
 
-## FAQ Section
-
-1. **What is an ICC profile?**  
-   - ICC profile คือชุดข้อมูลที่บรรยายลักษณะของอุปกรณ์รับหรือส่งสี เพื่อให้การทำซ้ำสีเป็นไปอย่างสม่ำเสมอระหว่างอุปกรณ์ต่าง ๆ  
-
-2. **Can I use Aspose.Imaging for batch processing images?**  
-   - ใช่, Aspose.Imaging รองรับการทำงานแบบแบช ทำให้คุณประมวลผลหลายภาพพร้อมกันได้  
-
-3. **How do I handle exceptions when loading images?**  
-   - ใช้บล็อก try‑catch เพื่อจัดการข้อยกเว้นเฉพาะเช่น `FileNotFoundException` และทำให้โค้ดล้มเหลวอย่างเป็นระเบียบ  
-
-4. **Is there a performance difference between RGB and CMYK profiles?**  
-   - ความแตกต่างค่อนข้างเล็ก; ทั้งสองได้รับการปรับให้เหมาะสมกับการใช้งานของตน (แสดงผล vs พิมพ์)  
-
-5. **Can I combine multiple ICC profiles in one image?**  
-   - โดยทั่วไปภาพจะบรรจุ **either** โปรไฟล์ RGB **or** โปรไฟล์ CMYK เพียงหนึ่งโปรไฟล์เพื่อรักษาความแม่นยำของสี  
-
 ## Frequently Asked Questions
 
 **Q: Do I need a paid license for production use?**  
@@ -195,6 +178,21 @@ A: ใช้ `ImageOptions` เพื่อโหลดเฉพาะเลเ�
 
 **Q: Can I embed both RGB and CMYK profiles in the same file?**  
 A: ไม่ได้—ภาพควรมีโปรไฟล์เดียวที่สอดคล้องกับสื่อเป้าหมายของมัน  
+
+**Q: What is an ICC profile?**  
+A: ICC profile คือชุดข้อมูลที่บรรยายลักษณะของอุปกรณ์รับหรือส่งสี เพื่อให้การทำซ้ำสีเป็นไปอย่างสม่ำเสมอระหว่างอุปกรณ์ต่าง ๆ  
+
+**Q: Can I use Aspose.Imaging for batch processing images?**  
+A: ใช่, Aspose.Imaging รองรับการทำงานแบบแบช ทำให้คุณประมวลผลหลายภาพพร้อมกันได้  
+
+**Q: How do I handle exceptions when loading images?**  
+A: ใช้บล็อก try‑catch เพื่อจัดการข้อยกเว้นเฉพาะเช่น `FileNotFoundException` และทำให้โค้ดล้มเหลวอย่างเป็นระเบียบ  
+
+**Q: Is there a performance difference between RGB and CMYK profiles?**  
+A: ความแตกต่างค่อนข้างเล็ก; ทั้งสองได้รับการปรับให้เหมาะสมกับการใช้งานของตน (แสดงผล vs พิมพ์)  
+
+**Q: Can I combine multiple ICC profiles in one image?**  
+A: โดยทั่วไปภาพจะบรรจุ **either** โปรไฟล์ RGB **or** โปรไฟล์ CMYK เพียงหนึ่งโปรไฟล์เพื่อรักษาความแม่นยำของสี  
 
 ## Resources
 

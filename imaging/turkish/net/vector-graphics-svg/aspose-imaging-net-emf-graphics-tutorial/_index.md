@@ -127,16 +127,21 @@ Bu eğitimde, Aspose.Imaging for .NET kullanılarak EMF grafikleri üzerine meti
 Başlamaya hazır mısınız? Bu çözümü bir sonraki projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Imaging for .NET'i nasıl yüklerim?**
-   - Yukarıda açıklandığı gibi .NET CLI, Paket Yöneticisi veya NuGet UI'yi kullanarak kurulum yapın.
-2. **Lisans olmadan Aspose.Imaging'i kullanabilir miyim?**
-   - Evet, sınırlamalarla. Genişletilmiş özellikler için geçici veya tam lisansı göz önünde bulundurun.
-3. **EMF dosyaları ne için kullanılır?**
-   - EMF dosyaları, Windows ortamlarında yüksek kaliteli görüntüler ve belge yazdırma için yaygın olarak kullanılan vektör grafik biçimleridir.
-4. **EMF grafiği üzerinde çizim yaparken yazı rengini nasıl değiştirebilirim?**
-   - Kullanın `Color` parametre içinde `DrawString()` İstediğiniz rengi belirtme yöntemi.
-5. **Aspose.Imaging'i kullanırken performans ipuçları nelerdir?**
-   - Çözünürlük ayarlarını optimize edin, nesneleri doğru şekilde düzenleyerek belleği yönetin ve büyük görevler için toplu işlemeyi göz önünde bulundurun.
+
+**Aspose.Imaging for .NET'i nasıl yüklerim?**  
+Yukarıda açıklandığı gibi .NET CLI, Paket Yöneticisi veya NuGet UI'yi kullanarak kurulum yapın.
+
+**Lisans olmadan Aspose.Imaging'i kullanabilir miyim?**  
+Evet, sınırlamalarla. Genişletilmiş özellikler için geçici veya tam lisansı göz önünde bulundurun.
+
+**EMF dosyaları ne için kullanılır?**  
+EMF dosyaları, Windows ortamlarında yüksek kaliteli görüntüler ve belge yazdırma için yaygın olarak kullanılan vektör grafik biçimleridir.
+
+**EMF grafiği üzerinde çizim yaparken yazı rengini nasıl değiştirebilirim?**  
+Kullanın `Color` parametre içinde `DrawString()` İstediğiniz rengi belirtme yöntemi.
+
+**Aspose.Imaging'i kullanırken performans ipuçları nelerdir?**  
+Çözünürlük ayarlarını optimize edin, nesneleri doğru şekilde düzenleyerek belleği yönetin ve büyük görevler için toplu işlemeyi göz önünde bulundurun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/imaging/net/)

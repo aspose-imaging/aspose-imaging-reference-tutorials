@@ -189,16 +189,20 @@ private void ThreadProc()
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Imaging .NET？**
-   - 一個強大的庫，用於處理 .NET 應用程式中的各種影像處理任務。
-2. **如何處理影像轉換過程中的錯誤？**
-   - 在關鍵部分周圍實作 try-catch 區塊以有效地擷取和管理異常。
-3. **我可以同時轉換多幅影像嗎？**
-   - 是的，透過管理單獨的線程或使用非同步方法，您可以同時處理多個映像。
-4. **運行 Aspose.Imaging 的系統需求是什麼？**
-   - 確保您的機器上安裝了 .NET Framework 4.6.1+，以便與 Aspose.Imaging 相容。
-5. **如何升級到 Aspose.Imaging 的較新版本？**
-   - 使用 Visual Studio 中的 NuGet 套件管理器更新至最新版本。
+**什麼是 Aspose.Imaging .NET？**  
+一個強大的庫，用於處理 .NET 應用程式中的各種影像處理任務。
+
+**如何處理影像轉換過程中的錯誤？**  
+在關鍵部分周圍實作 try-catch 區塊以有效地擷取和管理異常。
+
+**我可以同時轉換多幅影像嗎？**  
+是的，透過管理單獨的線程或使用非同步方法，您可以同時處理多個映像。
+
+**運行 Aspose.Imaging 的系統需求是什麼？**  
+確保您的機器上安裝了 .NET Framework 4.6.1+，以便與 Aspose.Imaging 相容。
+
+**如何升級到 Aspose.Imaging 的較新版本？**  
+使用 Visual Studio 中的 NuGet 套件管理器更新至最新版本。
 
 ## 資源
 - [文件](https://reference.aspose.com/imaging/net/)

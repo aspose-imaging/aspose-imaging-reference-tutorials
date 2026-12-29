@@ -160,20 +160,20 @@ Tutorial ini memandu Anda dalam memuat, memodifikasi, menyimpan, dan memverifika
 
 ## Bagian FAQ
 
-1. **Apa itu DICOM?**
-   - DICOM adalah singkatan dari Digital Imaging and Communications in Medicine, sebuah standar untuk menangani, menyimpan, mencetak, dan mengirimkan informasi dalam pencitraan medis.
+**Apa itu DICOM?**  
+DICOM adalah singkatan dari Digital Imaging and Communications in Medicine, sebuah standar untuk menangani, menyimpan, mencetak, dan mengirimkan informasi dalam pencitraan medis.
 
-2. **Bisakah saya memodifikasi beberapa file DICOM secara bersamaan dengan Aspose.Imaging?**
-   - Ya, kemampuan pemrosesan batch memungkinkan Anda menangani banyak berkas secara efisien.
+**Bisakah saya memodifikasi beberapa file DICOM secara bersamaan dengan Aspose.Imaging?**  
+Ya, kemampuan pemrosesan batch memungkinkan Anda menangani banyak berkas secara efisien.
 
-3. **Bagaimana cara mendapatkan lisensi untuk Aspose.Imaging?**
-   - Kunjungi [Halaman lisensi Aspose](https://purchase.aspose.com/buy) untuk membeli atau meminta lisensi sementara.
+**Bagaimana cara mendapatkan lisensi untuk Aspose.Imaging?**  
+Kunjungi [Halaman lisensi Aspose](https://purchase.aspose.com/buy) untuk membeli atau meminta lisensi sementara.
 
-4. **Apa saja masalah umum saat bekerja dengan metadata DICOM?**
-   - Masalah umum meliputi jalur file yang salah, format data yang tidak cocok, dan izin yang tidak memadai.
+**Apa saja masalah umum saat bekerja dengan metadata DICOM?**  
+Masalah umum meliputi jalur file yang salah, format data yang tidak cocok, dan izin yang tidak memadai.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Imaging?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/imaging/net/) untuk panduan terperinci dan referensi API.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Imaging?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/imaging/net/) untuk panduan terperinci dan referensi API.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Imaging untuk .NET](https://reference.aspose.com/imaging/net/)

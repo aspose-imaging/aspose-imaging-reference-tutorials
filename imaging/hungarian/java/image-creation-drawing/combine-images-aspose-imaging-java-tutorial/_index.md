@@ -150,20 +150,20 @@ Készen állsz a megvalósításra? Merülj el magabiztosan a képfeldolgozás v
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging Java-hoz?**  
-   Egy hatékony könyvtár a Java alkalmazások képszerkesztéséhez.
+**Mi az Aspose.Imaging Java-hoz?**  
+Egy hatékony könyvtár a Java alkalmazások képszerkesztéséhez.
 
-2. **Hogyan tudok kettőnél több képet egyesíteni?**  
-   Bővítse a rajzolási logikát további képek betöltésével és elhelyezésével, szükség szerint.
+**Hogyan tudok kettőnél több képet egyesíteni?**  
+Bővítse a rajzolási logikát további képek betöltésével és elhelyezésével, szükség szerint.
 
-3. **Használhatom ezt más képformátumokkal?**  
-   Igen, az Aspose.Imaging a JPEG-en kívül számos más formátumot is támogat.
+**Használhatom ezt más képformátumokkal?**  
+Igen, az Aspose.Imaging a JPEG-en kívül számos más formátumot is támogat.
 
-4. **Mit tegyek, ha az alkalmazásom memóriaproblémák miatt összeomlik?**  
-   Hatékony erőforrás-gazdálkodás biztosítása az összes bezárásával `Image` példányok a feldolgozás után.
+**Mit tegyek, ha az alkalmazásom memóriaproblémák miatt összeomlik?**  
+Hatékony erőforrás-gazdálkodás biztosítása az összes bezárásával `Image` példányok a feldolgozás után.
 
-5. **Hol találok további dokumentációt?**  
-   Látogassa meg a [Aspose.Imaging Java dokumentációhoz](https://reference.aspose.com/imaging/java/) részletes információkért és példákért.
+**Hol találok további dokumentációt?**  
+Látogassa meg a [Aspose.Imaging Java dokumentációhoz](https://reference.aspose.com/imaging/java/) részletes információkért és példákért.
 
 ## Erőforrás
 

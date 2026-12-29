@@ -150,25 +150,20 @@ Aspose.Imaging for Java 可用于各种场景：
 
 ## 常见问题解答部分
 
-1. **使用 Aspose.Imaging for Java 的系统要求是什么？**
+**使用 Aspose.Imaging for Java 的系统要求是什么？**  
+确保您的机器上安装了 JDK 8 或更高版本以及兼容的 IDE。
 
-   确保您的机器上安装了 JDK 8 或更高版本以及兼容的 IDE。
+**我可以使用 Aspose.Imaging 加载不同格式的图像吗？**  
+是的，Aspose.Imaging 支持各种图像格式，例如 BMP、JPEG、PNG、GIF 等。
 
-2. **我可以使用 Aspose.Imaging 加载不同格式的图像吗？**
+**加载图片失败时如何处理异常？**  
+使用 try-catch 块来优雅地管理文件未找到错误或其他 IO 问题。
 
-   是的，Aspose.Imaging 支持各种图像格式，例如 BMP、JPEG、PNG、GIF 等。
+**可以将 Aspose.Imaging 与云服务集成吗？**  
+是的，您可以将 Aspose.Imaging API 与云存储解决方案结合使用以增强可扩展性。
 
-3. **加载图片失败时如何处理异常？**
-
-   使用 try-catch 块来优雅地管理文件未找到错误或其他 IO 问题。
-
-4. **可以将 Aspose.Imaging 与云服务集成吗？**
-
-   是的，您可以将 Aspose.Imaging API 与云存储解决方案结合使用以增强可扩展性。
-
-5. **使用 Aspose.Imaging 临时许可证有哪些好处？**
-
-   临时许可证允许访问所有无水印的功能，允许在购买前进行彻底的测试。
+**使用 Aspose.Imaging 临时许可证有哪些好处？**  
+临时许可证允许访问所有无水印的功能，允许在购买前进行彻底的测试。
 
 ## 资源
 

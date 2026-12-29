@@ -110,16 +110,21 @@ Bạn đã học thành công cách chuyển đổi tệp WMF sang PNG bằng As
 **Kêu gọi hành động:** Hãy thử triển khai giải pháp này trong dự án tiếp theo của bạn! Chia sẻ kết quả và câu hỏi của bạn trên [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14).
 
 ## Phần Câu hỏi thường gặp
-1. **Tệp WMF là gì?**
-   - Windows Metafile (WMF) là định dạng đồ họa để lưu trữ dữ liệu vectơ, thường được sử dụng trong các ứng dụng cũ.
-2. **Tôi có thể chuyển đổi các định dạng hình ảnh khác bằng Aspose.Imaging không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng bao gồm JPEG, TIFF và BMP.
-3. **Có giới hạn về kích thước hình ảnh tôi có thể xử lý không?**
-   - Mặc dù không có giới hạn nghiêm ngặt, nhưng hình ảnh lớn có thể yêu cầu quản lý bộ nhớ cẩn thận.
-4. **Nếu tệp PNG đã chuyển đổi của tôi trông khác với tệp WMF gốc thì sao?**
-   - Kiểm tra cài đặt rasterization; đảm bảo màu nền và kích thước được cấu hình chính xác.
-5. **Tôi phải xử lý việc cấp phép sử dụng cho mục đích thương mại như thế nào?**
-   - Mua giấy phép thông qua [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để được hỗ trợ và tiếp cận đầy đủ.
+
+**Tệp WMF là gì?**  
+Windows Metafile (WMF) là định dạng đồ họa để lưu trữ dữ liệu vectơ, thường được sử dụng trong các ứng dụng cũ.
+
+**Tôi có thể chuyển đổi các định dạng hình ảnh khác bằng Aspose.Imaging không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng bao gồm JPEG, TIFF và BMP.
+
+**Có giới hạn về kích thước hình ảnh tôi có thể xử lý không?**  
+Mặc dù không có giới hạn nghiêm ngặt, nhưng hình ảnh lớn có thể yêu cầu quản lý bộ nhớ cẩn thận.
+
+**Nếu tệp PNG đã chuyển đổi của tôi trông khác với tệp WMF gốc thì sao?**  
+Kiểm tra cài đặt rasterization; đảm bảo màu nền và kích thước được cấu hình chính xác.
+
+**Tôi phải xử lý việc cấp phép sử dụng cho mục đích thương mại như thế nào?**  
+Mua giấy phép thông qua [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để được hỗ trợ và tiếp cận đầy đủ.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá hướng dẫn toàn diện tại [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/).

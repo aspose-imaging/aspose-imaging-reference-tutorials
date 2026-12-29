@@ -156,20 +156,20 @@ Pour les prochaines étapes, envisagez d'explorer les fonctionnalités de manipu
 
 ## Section FAQ
 
-**Q1 : Puis-je régler d’autres propriétés de l’image en plus de la luminosité ?**
-- Oui, Aspose.Imaging pour .NET prend en charge une gamme de manipulations d’images, notamment les réglages de contraste et le redimensionnement.
+**Q1: Puis-je régler d’autres propriétés de l’image en plus de la luminosité ?**  
+Oui, Aspose.Imaging pour .NET prend en charge une gamme de manipulations d’images, notamment les réglages de contraste et le redimensionnement.
 
-**Q2 : Comment gérer efficacement les fichiers DICOM volumineux ?**
-- Utilisez des pratiques efficaces de gestion de la mémoire, telles que l’élimination des objets et des flux après utilisation, et envisagez de traiter les images par morceaux si nécessaire.
+**Q2: Comment gérer efficacement les fichiers DICOM volumineux ?**  
+Utilisez des pratiques efficaces de gestion de la mémoire, telles que l’élimination des objets et des flux après utilisation, et envisagez de traiter les images par morceaux si nécessaire.
 
-**Q3 : Quelles sont les implications en matière de licence pour les projets commerciaux utilisant Aspose.Imaging ?**
-- Pour une utilisation commerciale, vous devrez acheter une licence. Les licences d'essai permettent une évaluation, mais comportent des limitations.
+**Q3: Quelles sont les implications en matière de licence pour les projets commerciaux utilisant Aspose.Imaging ?**  
+Pour une utilisation commerciale, vous devrez acheter une licence. Les licences d'essai permettent une évaluation, mais comportent des limitations.
 
-**Q4 : Une assistance est-elle disponible si je rencontre des problèmes ?**
-- Oui, Aspose propose des forums communautaires et des options d'assistance professionnelle. Visitez leur site. [page d'assistance](https://forum.aspose.com/c/imaging/14) pour plus d'informations.
+**Q4: Une assistance est-elle disponible si je rencontre des problèmes ?**  
+Oui, Aspose propose des forums communautaires et des options d'assistance professionnelle. Visitez leur site. [page d'assistance](https://forum.aspose.com/c/imaging/14) pour plus d'informations.
 
-**Q5 : Puis-je intégrer cette fonctionnalité dans une application Web ?**
-- Absolument ! La bibliothèque est compatible avec les frameworks .NET utilisés dans les applications web, permettant une intégration transparente.
+**Q5: Puis-je intégrer cette fonctionnalité dans une application Web ?**  
+Absolument ! La bibliothèque est compatible avec les frameworks .NET utilisés dans les applications web, permettant une intégration transparente.
 
 ## Ressources
 

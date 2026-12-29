@@ -95,36 +95,35 @@ Dans ce tutoriel, nous avons exploré le processus de conversion d'images raster
 Si vous rencontrez des problèmes ou avez des questions, n’hésitez pas à demander de l’aide à la communauté Aspose sur leur [forum d’assistance](https://forum.aspose.com/). Vous êtes maintenant bien équipé pour améliorer vos capacités de gestion de documents avec la conversion d’image en PDF à l’aide d'Aspose.Imaging pour Java.
 
 ## FAQ
-### Q1 : Aspose.Imaging pour Java est‑il gratuit à utiliser ?
-R1 : Aspose.Imaging pour Java est une bibliothèque commerciale. Vous pouvez obtenir un [essai gratuit](https://releases.aspose.com/) pour évaluer ses capacités, mais pour une utilisation continue, une licence valide est requise.
+### Q1: Aspose.Imaging pour Java est‑il gratuit à utiliser ?
+R1: Aspose.Imaging pour Java est une bibliothèque commerciale. Vous pouvez obtenir un [essai gratuit](https://releases.aspose.com/) pour évaluer ses capacités, mais pour une utilisation continue, une licence valide est requise.
 
-### Q2 : Puis‑je convertir plusieurs images en un seul document PDF à l’aide d’Aspose.Imaging pour Java ?
-R2 : Oui, vous pouvez facilement convertir plusieurs images en un seul document PDF en répétant le processus de conversion pour chaque image puis en fusionnant les PDFs résultants.
+### Q2: Puis‑je convertir plusieurs images en un seul document PDF à l’aide d’Aspose.Imaging pour Java ?
+R2: Oui, vous pouvez facilement convertir plusieurs images en un seul document PDF en répétant le processus de conversion pour chaque image puis en fusionnant les PDFs résultants.
 
-### Q3 : Quels formats d’image sont pris en charge pour la conversion en PDF ?
-R3 : Aspose.Imaging pour Java prend en charge divers formats d’image, notamment PNG, JPEG, GIF, BMP et TIFF, entre autres, pour la conversion en PDF.
+### Q3: Quels formats d’image sont pris en charge pour la conversion en PDF ?
+R3: Aspose.Imaging pour Java prend en charge divers formats d’image, notamment PNG, JPEG, GIF, BMP et TIFF, entre autres, pour la conversion en PDF.
 
-### Q4 : Comment puis‑je personnaliser la sortie PDF à l’aide d’Aspose.Imaging pour Java ?
-R4 : Vous pouvez personnaliser la sortie PDF en définissant diverses options telles que la qualité de l’image, la taille de page, etc., via la classe `PdfOptions`.
+### Q4: Comment puis‑je personnaliser la sortie PDF à l’aide d’Aspose.Imaging pour Java ?
+R4: Vous pouvez personnaliser la sortie PDF en définissant diverses options telles que la qualité de l’image, la taille de page, etc., via la classe `PdfOptions`.
 
-### Q5 : Un support technique est‑il disponible pour les utilisateurs d’Aspose.Imaging pour Java ?
-R5 : Oui, Aspose fournit un support technique pour ses produits, y compris Aspose.Imaging pour Java. Vous pouvez contacter leur équipe de support sur leur [forum](https://forum.aspose.com/) pour obtenir de l’aide.
+### Q5: Un support technique est‑il disponible pour les utilisateurs d’Aspose.Imaging pour Java ?
+R5: Oui, Aspose fournit un support technique pour ses produits, y compris Aspose.Imaging pour Java. Vous pouvez contacter leur équipe de support sur leur [forum](https://forum.aspose.com/) pour obtenir de l’aide.
 
-## Questions fréquemment posées
-**Q : Comment convertir un GIF en PDF sans perdre l’animation ?**  
-R : Aspose.Imaging ne convertit que la première image d’un GIF animé. Pour conserver chaque image, extrayez‑les comme images séparées puis combinez les PDFs résultants.
+### Q6: Comment convertir un GIF en PDF sans perdre l’animation ?
+R6: Aspose.Imaging ne convertit que la première image d’un GIF animé. Pour conserver chaque image, extrayez‑les comme images séparées puis combinez les PDFs résultants.
 
-**Q : Puis‑je définir une taille de page personnalisée lors de la conversion ?**  
-R : Oui. Utilisez `PdfOptions.setPageSize()` pour spécifier des dimensions telles que A4, Letter ou une taille personnalisée.
+### Q7: Puis‑je définir une taille de page personnalisée lors de la conversion ?
+R7: Oui. Utilisez `PdfOptions.setPageSize()` pour spécifier des dimensions telles que A4, Letter ou une taille personnalisée.
 
-**Q : Existe‑t‑il un moyen de traiter par lots un dossier d’images ?**  
-R : Absolument. Parcourez les fichiers d’un répertoire, appliquez la même logique de conversion et, éventuellement, fusionnez les PDFs ensuite.
+### Q8: Existe‑t‑il un moyen de traiter par lots un dossier d’images ?
+R8: Absolument. Parcourez les fichiers d’un répertoire, appliquez la même logique de conversion et, éventuellement, fusionnez les PDFs ensuite.
 
-**Q : Que faire si je dois intégrer des métadonnées dans le PDF ?**  
-R : Après l’enregistrement, vous pouvez utiliser Aspose.PDF pour ouvrir le PDF généré et ajouter des métadonnées telles que le titre, l’auteur et les mots‑clés.
+### Q9: Que faire si je dois intégrer des métadonnées dans le PDF ?
+R9: Après l’enregistrement, vous pouvez utiliser Aspose.PDF pour ouvrir le PDF généré et ajouter des métadonnées telles que le titre, l’auteur et les mots‑clés.
 
-**Q : La bibliothèque prend‑elle en charge les fichiers TIFF haute résolution ?**  
-R : Oui, Aspose.Imaging gère les TIFF multi‑pages et peut convertir chaque page en une page PDF séparée.
+### Q10: La bibliothèque prend‑elle en charge les fichiers TIFF haute résolution ?
+R10: Oui, Aspose.Imaging gère les TIFF multi‑pages et peut convertir chaque page en une page PDF séparée.
 
 ---
 **Dernière mise à jour:** 2026-05-03  

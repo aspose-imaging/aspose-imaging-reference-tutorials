@@ -175,20 +175,20 @@ Has aprendido a usar Aspose.Imaging para Java para realizar operaciones esencial
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Imaging para Java?**
-   - Proporciona un conjunto completo de herramientas de procesamiento de imágenes, que incluye conversión de formato, edición y marca de agua.
+**¿Para qué se utiliza Aspose.Imaging para Java?**  
+Proporciona un conjunto completo de herramientas de procesamiento de imágenes, que incluye conversión de formato, edición y marca de agua.
 
-2. **¿Cómo puedo obtener una licencia de prueba gratuita para Aspose.Imaging?**
-   - Visita el [Sitio de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal para fines de evaluación.
+**¿Cómo puedo obtener una licencia de prueba gratuita para Aspose.Imaging?**  
+Visita el [Sitio de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal para fines de evaluación.
 
-3. **¿Puede Aspose.Imaging manejar formatos distintos a PNG?**
-   - Sí, admite una amplia gama de formatos de imagen, incluidos JPEG, TIFF, GIF y BMP.
+**¿Puede Aspose.Imaging manejar formatos distintos a PNG?**  
+Sí, admite una amplia gama de formatos de imagen, incluidos JPEG, TIFF, GIF y BMP.
 
-4. **¿Cuáles son algunos problemas comunes al cargar imágenes con Aspose.Imaging?**
-   - Asegúrese de que la ruta del archivo sea correcta y de que tenga los permisos de lectura necesarios para el directorio.
+**¿Cuáles son algunos problemas comunes al cargar imágenes con Aspose.Imaging?**  
+Asegúrese de que la ruta del archivo sea correcta y de que tenga los permisos de lectura necesarios para el directorio.
 
-5. **¿Cómo puedo optimizar el rendimiento al procesar imágenes grandes?**
-   - Considere utilizar prácticas de gestión de memoria eficientes y aprovechar el uso de múltiples subprocesos siempre que sea posible.
+**¿Cómo puedo optimizar el rendimiento al procesar imágenes grandes?**  
+Considere utilizar prácticas de gestión de memoria eficientes y aprovechar el uso de múltiples subprocesos siempre que sea posible.
 
 ## Recursos
 

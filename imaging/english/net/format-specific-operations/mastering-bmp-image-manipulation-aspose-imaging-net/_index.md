@@ -192,20 +192,20 @@ As a next step, explore more advanced features in the [official documentation](h
 
 ## FAQ Section
 
-1. **How can I change the color depth of my BMP images?**
-   - Adjust the `BitsPerPixel` property of your `BmpOptions`.
+**How can I change the color depth of my BMP images?**  
+Adjust the `BitsPerPixel` property of your `BmpOptions`.
 
-2. **Can I draw complex shapes using Aspose.Imaging?**
-   - Yes, use `GraphicsPath` to combine multiple shapes into complex figures.
+**Can I draw complex shapes using Aspose.Imaging?**  
+Yes, use `GraphicsPath` to combine multiple shapes into complex figures.
 
-3. **What are some common issues when using HatchBrush?**
-   - Ensure brush styles and colors are correctly set to avoid unexpected results.
+**What are some common issues when using HatchBrush?**  
+Ensure brush styles and colors are correctly set to avoid unexpected results.
 
-4. **How do I manage memory efficiently with large images?**
-   - Dispose of image objects promptly after processing to free resources.
+**How do I manage memory efficiently with large images?**  
+Dispose of image objects promptly after processing to free resources.
 
-5. **Is Aspose.Imaging suitable for real-time applications?**
-   - While it's powerful, performance depends on system capabilities and image complexity.
+**Is Aspose.Imaging suitable for real-time applications?**  
+While it's powerful, performance depends on system capabilities and image complexity.
 
 ## Resources
 

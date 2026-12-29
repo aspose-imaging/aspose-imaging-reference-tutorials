@@ -156,20 +156,20 @@ Sonraki adımlar olarak, yeteneklerinizi daha da genişletmek için Aspose.Imagi
 
 ## SSS Bölümü
 
-**S1: Parlaklığın yanı sıra diğer görüntü özelliklerini de ayarlayabilir miyim?**
-- Evet, Aspose.Imaging for .NET kontrast ayarlamaları ve yeniden boyutlandırma gibi çeşitli görüntü düzenlemelerini destekler.
+**S1: Parlaklığın yanı sıra diğer görüntü özelliklerini de ayarlayabilir miyim?**  
+Evet, Aspose.Imaging for .NET kontrast ayarlamaları ve yeniden boyutlandırma gibi çeşitli görüntü düzenlemelerini destekler.
 
-**S2: Büyük DICOM dosyalarını verimli bir şekilde nasıl işlerim?**
-- Nesneleri ve akışları kullandıktan sonra atmak gibi verimli bellek yönetimi uygulamalarını kullanın ve mümkünse görüntüleri parçalar halinde işlemeyi düşünün.
+**S2: Büyük DICOM dosyalarını verimli bir şekilde nasıl işlerim?**  
+Nesneleri ve akışları kullandıktan sonra atmak gibi verimli bellek yönetimi uygulamalarını kullanın ve mümkünse görüntüleri parçalar halinde işlemeyi düşünün.
 
-**S3: Aspose.Imaging kullanan ticari projeler için lisanslama etkileri nelerdir?**
-- Ticari kullanım için bir lisans satın almanız gerekecektir. Deneme lisansları değerlendirmeye izin verir ancak sınırlamalarla birlikte gelir.
+**S3: Aspose.Imaging kullanan ticari projeler için lisanslama etkileri nelerdir?**  
+Ticari kullanım için bir lisans satın almanız gerekecektir. Deneme lisansları değerlendirmeye izin verir ancak sınırlamalarla birlikte gelir.
 
-**S4: Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-- Evet, Aspose topluluk forumları ve profesyonel destek seçenekleri sunar. Ziyaret edin [destek sayfası](https://forum.aspose.com/c/imaging/14) Daha fazla bilgi için.
+**S4: Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Evet, Aspose topluluk forumları ve profesyonel destek seçenekleri sunar. Ziyaret edin [destek sayfası](https://forum.aspose.com/c/imaging/14) Daha fazla bilgi için.
 
-**S5: Bu işlevselliği bir web uygulamasına entegre edebilir miyim?**
-- Kesinlikle! Kütüphane web uygulamalarında kullanılan .NET framework'leriyle uyumludur ve sorunsuz entegrasyona olanak tanır.
+**S5: Bu işlevselliği bir web uygulamasına entegre edebilir miyim?**  
+Kesinlikle! Kütüphane web uygulamalarında kullanılan .NET framework'leriyle uyumludur ve sorunsuz entegrasyona olanak tanır.
 
 ## Kaynaklar
 

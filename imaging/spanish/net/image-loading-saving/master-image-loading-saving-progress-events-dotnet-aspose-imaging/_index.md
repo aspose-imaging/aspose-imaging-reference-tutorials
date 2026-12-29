@@ -201,11 +201,14 @@ Este tutorial le ha guiado en la implementación de la carga y el guardado de im
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la diferencia entre cargar imágenes y guardar eventos de progreso?**
-   - Los eventos de progreso de carga de imágenes rastrean la lectura de una imagen desde el disco, mientras que los eventos de progreso de guardado monitorean la escritura en un archivo.
-2. **¿Cómo puedo personalizar la calidad JPEG durante las operaciones de guardado?**
-   - Modificar el `Quality` propiedad en `JpegOptions` Al llamar al `Save` método.
-3. **¿Para qué se utiliza Aspose.Imaging para .NET?**
-   - Es una potente biblioteca para diversas tareas de procesamiento de imágenes, incluida la conversión de formato, la edición y la manipulación de metadatos.
-4. **¿Puedo utilizar Aspose.Imaging en un proyecto comercial?**
-   - Sí, después de adquirir una licencia, puede solicitar una licencia temporal para evaluación.
+**¿Cuál es la diferencia entre cargar imágenes y guardar eventos de progreso?**  
+Los eventos de progreso de carga de imágenes rastrean la lectura de una imagen desde el disco, mientras que los eventos de progreso de guardado monitorean la escritura en un archivo.
+
+**¿Cómo puedo personalizar la calidad JPEG durante las operaciones de guardado?**  
+Modificar el `Quality` propiedad en `JpegOptions` Al llamar al `Save` método.
+
+**¿Para qué se utiliza Aspose.Imaging para .NET?**  
+Es una potente biblioteca para diversas tareas de procesamiento de imágenes, incluida la conversión de formato, la edición y la manipulación de metadatos.
+
+**¿Puedo utilizar Aspose.Imaging en un proyecto comercial?**  
+Sí, después de adquirir una licencia, puede solicitar una licencia temporal para evaluación.

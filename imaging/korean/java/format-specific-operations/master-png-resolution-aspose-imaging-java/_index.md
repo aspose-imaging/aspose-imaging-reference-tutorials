@@ -245,14 +245,6 @@ Aspose.Imaging for Java를 사용해 **how to set png** 해상도를 설정하�
 
 **다음 단계** – 다양한 DPI 값을 실험하고, 이 방법을 색 공간 변환과 결합하거나, 사용자 업로드 이미지를 실시간으로 처리하는 마이크로서비스에 통합하십시오.
 
-## FAQ 섹션
-
-1. **Aspose.Imaging으로 다양한 이미지 형식을 어떻게 처리하나요?** `PngImage`, `JpegImage`와 같은 형식별 클래스를 사용하거나 대부분의 래스터 형식에 대해 일반 `RasterImage`를 사용하십시오.
-2. **저장 후 이미지 해상도가 올바르게 설정되지 않았다면?** `setResolutionSettings()`에 원하는 DPI 값이 전달되었는지, 동일한 `PngOptions` 인스턴스로 이미지를 저장했는지 확인하십시오.
-3. **이미지를 메모리에 완전히 로드하지 않고 조작할 수 있나요?** 예 — Aspose.Imaging은 `ImageLoadOptions`를 통해 스트리밍 옵션을 제공하여 대용량 파일을 효율적으로 처리할 수 있습니다.
-4. **Java 외에 다른 프로그래밍 언어를 지원하나요?** Aspose.Imaging은 .NET, C++ 및 기타 플랫폼용 라이브러리도 제공합니다.
-5. **Aspose.Imaging을 클라우드 서비스와 어떻게 통합하나요?** 클라우드에서 RESTful 이미지 처리를 위해 [Aspose Cloud APIs](https://products.aspose.cloud/imaging/family/)를 살펴보십시오.
-
 ## 자주 묻는 질문
 
 **Q: DPI를 설정하면 이미지 크기에 영향을 줍니까?**  
@@ -269,6 +261,21 @@ A: 물론입니다 — Aspose.Imaging은 순수 Java이며 그래픽 환경에 �
 
 **Q: 동시에 몇 개의 PNG 파일을 처리할 수 있나요?**  
 A: 라이브러리는 스레드 안전하므로 서버의 CPU와 메모리만 허용한다면 수십 개를 동시에 처리할 수 있습니다.
+
+**Q: Aspose.Imaging으로 다양한 이미지 형식을 어떻게 처리하나요?**  
+A: `PngImage`, `JpegImage`와 같은 형식별 클래스를 사용하거나 대부분의 래스터 형식에 대해 일반 `RasterImage`를 사용하십시오.
+
+**Q: 저장 후 이미지 해상도가 올바르게 설정되지 않았다면?**  
+A: `setResolutionSettings()`에 원하는 DPI 값이 전달되었는지, 동일한 `PngOptions` 인스턴스로 이미지를 저장했는지 확인하십시오.
+
+**Q: 이미지를 메모리에 완전히 로드하지 않고 조작할 수 있나요?**  
+A: 예 — Aspose.Imaging은 `ImageLoadOptions`를 통해 스트리밍 옵션을 제공하여 대용량 파일을 효율적으로 처리할 수 있습니다.
+
+**Q: Java 외에 다른 프로그래밍 언어를 지원하나요?**  
+A: Aspose.Imaging은 .NET, C++ 및 기타 플랫폼용 라이브러리도 제공합니다.
+
+**Q: Aspose.Imaging을 클라우드 서비스와 어떻게 통합하나요?**  
+A: 클라우드에서 RESTful 이미지 처리를 위해 [Aspose Cloud APIs](https://products.aspose.cloud/imaging/family/)를 살펴보십시오.
 
 ## 리소스
 

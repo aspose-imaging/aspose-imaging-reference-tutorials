@@ -136,16 +136,21 @@ Cobalah menerapkan solusi ini pada proyek Anda berikutnya untuk melihat peningka
 
 ## Bagian FAQ (H2)
 Berikut beberapa pertanyaan umum yang mungkin Anda miliki:
-1. **Bagaimana cara menangani sejumlah besar gambar?**
-   - Gunakan pemrosesan batch dan kelola memori secara efektif dengan melepaskan sumber daya setelah digunakan.
-2. **Bisakah Aspose.Imaging bekerja dengan format non-TIFF?**
-   - Ya, ia mendukung berbagai format gambar termasuk JPEG, PNG, BMP, GIF, dan banyak lagi.
-3. **Apa keuntungan menggunakan TIFF multihalaman?**
-   - Mereka menyederhanakan pengelolaan dokumen dengan menggabungkan beberapa gambar menjadi satu berkas.
-4. **Apakah Aspose.Imaging cocok untuk proyek komersial?**
-   - Tentu saja! Cukup tangguh untuk aplikasi tingkat perusahaan dengan opsi pembelian lisensi.
-5. **Bagaimana saya dapat memecahkan masalah kesalahan pemuatan gambar?**
-   - Periksa jalur berkas, izin, dan pastikan berkas tidak rusak sebelum dimuat.
+
+**Bagaimana cara menangani sejumlah besar gambar?**  
+Gunakan pemrosesan batch dan kelola memori secara efektif dengan melepaskan sumber daya setelah digunakan.
+
+**Bisakah Aspose.Imaging bekerja dengan format non-TIFF?**  
+Ya, ia mendukung berbagai format gambar termasuk JPEG, PNG, BMP, GIF, dan banyak lagi.
+
+**Apa keuntungan menggunakan TIFF multihalaman?**  
+Mereka menyederhanakan pengelolaan dokumen dengan menggabungkan beberapa gambar menjadi satu berkas.
+
+**Apakah Aspose.Imaging cocok untuk proyek komersial?**  
+Tentu saja! Cukup tangguh untuk aplikasi tingkat perusahaan dengan opsi pembelian lisensi.
+
+**Bagaimana saya dapat memecahkan masalah kesalahan pemuatan gambar?**  
+Periksa jalur berkas, izin, dan pastikan berkas tidak rusak sebelum dimuat.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/imaging/net/)

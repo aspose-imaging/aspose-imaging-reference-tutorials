@@ -187,20 +187,20 @@ Bước tiếp theo, hãy khám phá các tính năng nâng cao hơn trong [tài
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thay đổi độ sâu màu của ảnh BMP?**
-   - Điều chỉnh `BitsPerPixel` tài sản của bạn `BmpOptions`.
+**Làm thế nào để thay đổi độ sâu màu của ảnh BMP?**  
+Điều chỉnh `BitsPerPixel` tài sản của bạn `BmpOptions`.
 
-2. **Tôi có thể vẽ các hình dạng phức tạp bằng Aspose.Imaging không?**
-   - Có, sử dụng `GraphicsPath` kết hợp nhiều hình dạng thành những hình phức tạp.
+**Tôi có thể vẽ các hình dạng phức tạp bằng Aspose.Imaging không?**  
+Có, sử dụng `GraphicsPath` kết hợp nhiều hình dạng thành những hình phức tạp.
 
-3. **Một số vấn đề thường gặp khi sử dụng HatchBrush là gì?**
-   - Đảm bảo kiểu cọ và màu sắc được thiết lập chính xác để tránh những kết quả không mong muốn.
+**Một số vấn đề thường gặp khi sử dụng HatchBrush là gì?**  
+Đảm bảo kiểu cọ và màu sắc được thiết lập chính xác để tránh những kết quả không mong muốn.
 
-4. **Làm thế nào để quản lý bộ nhớ hiệu quả với hình ảnh lớn?**
-   - Loại bỏ các đối tượng hình ảnh ngay sau khi xử lý để giải phóng tài nguyên.
+**Làm thế nào để quản lý bộ nhớ hiệu quả với hình ảnh lớn?**  
+Loại bỏ các đối tượng hình ảnh ngay sau khi xử lý để giải phóng tài nguyên.
 
-5. **Aspose.Imaging có phù hợp cho các ứng dụng thời gian thực không?**
-   - Mặc dù mạnh mẽ nhưng hiệu suất phụ thuộc vào khả năng của hệ thống và độ phức tạp của hình ảnh.
+**Aspose.Imaging có phù hợp cho các ứng dụng thời gian thực không?**  
+Mặc dù mạnh mẽ nhưng hiệu suất phụ thuộc vào khả năng của hệ thống và độ phức tạp của hình ảnh.
 
 ## Tài nguyên
 

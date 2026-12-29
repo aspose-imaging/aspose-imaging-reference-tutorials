@@ -141,20 +141,20 @@ Los próximos pasos podrían incluir explorar otros formatos de imagen compatibl
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el uso principal de las imágenes WMF?**
-   - Los archivos WMF se utilizan a menudo para gráficos vectoriales en sistemas basados en Windows.
+**¿Cuál es el uso principal de las imágenes WMF?**  
+Los archivos WMF se utilizan a menudo para gráficos vectoriales en sistemas basados en Windows.
 
-2. **¿Cómo puedo manejar grandes lotes de imágenes de manera eficiente?**
-   - Procesarlos en grupos más pequeños y garantizar que los recursos se liberen rápidamente.
+**¿Cómo puedo manejar grandes lotes de imágenes de manera eficiente?**  
+Procesarlos en grupos más pequeños y garantizar que los recursos se liberen rápidamente.
 
-3. **¿Puede Aspose.Imaging manejar otros formatos de imagen?**
-   - Sí, admite varios formatos como PNG, JPEG, BMP y más.
+**¿Puede Aspose.Imaging manejar otros formatos de imagen?**  
+Sí, admite varios formatos como PNG, JPEG, BMP y más.
 
-4. **¿Qué debo hacer si el área recortada no es la esperada?**
-   - Verifique nuevamente las coordenadas de su rectángulo para asegurarse de que apunten a la parte correcta de la imagen.
+**¿Qué debo hacer si el área recortada no es la esperada?**  
+Verifique nuevamente las coordenadas de su rectángulo para asegurarse de que apunten a la parte correcta de la imagen.
 
-5. **¿Dónde puedo encontrar recursos adicionales sobre Aspose.Imaging?**
-   - Visita [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/java/) para guías completas y referencias API.
+**¿Dónde puedo encontrar recursos adicionales sobre Aspose.Imaging?**  
+Visita [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/java/) para guías completas y referencias API.
 
 ## Recursos
 

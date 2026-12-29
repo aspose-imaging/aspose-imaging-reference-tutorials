@@ -136,16 +136,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u watermerken aan afbeelding
 - Integreer watermerken in een geautomatiseerde workflow.
 
 ## FAQ-sectie (H2)
-1. **Kan ik een aangepast lettertype gebruiken voor watermerken?**
-   - Ja, zorg ervoor dat het aangepaste lettertype op uw computer is geïnstalleerd om fouten tijdens het renderen te voorkomen.
-2. **Hoe verander ik de dekking van mijn watermerk?**
-   - Pas de `Opacity` eigendom van de `SolidBrush` object dat gebruikt wordt in tekentekst.
-3. **Is het mogelijk om een logo als watermerk toe te voegen in plaats van tekst?**
-   - Jazeker, gebruik een afbeelding voor uw watermerk door deze te laden en grafische bewerkingen uit te voeren om deze op uw hoofdafbeelding te plaatsen.
-4. **Kan ik watermerken op meerdere afbeeldingen tegelijk toepassen?**
-   - Ja, u kunt door een map met afbeeldingen heen loopen en dezelfde logica bij elke iteratie toepassen.
-5. **Wat moet ik doen als mijn watermerk vervormd lijkt?**
-   - Controleer de DPI-instellingen of gebruik vectorgebaseerde lettertypen voor een duidelijkere weergave op verschillende afbeeldingsformaten.
+
+**Kan ik een aangepast lettertype gebruiken voor watermerken?**  
+Ja, zorg ervoor dat het aangepaste lettertype op uw computer is geïnstalleerd om fouten tijdens het renderen te voorkomen.
+
+**Hoe verander ik de dekking van mijn watermerk?**  
+Pas de `Opacity` eigendom van de `SolidBrush` object dat gebruikt wordt in tekentekst.
+
+**Is het mogelijk om een logo als watermerk toe te voegen in plaats van tekst?**  
+Jazeker, gebruik een afbeelding voor uw watermerk door deze te laden en grafische bewerkingen uit te voeren om deze op uw hoofdafbeelding te plaatsen.
+
+**Kan ik watermerken op meerdere afbeeldingen tegelijk toepassen?**  
+Ja, u kunt door een map met afbeeldingen heen loopen en dezelfde logica bij elke iteratie toepassen.
+
+**Wat moet ik doen als mijn watermerk vervormd lijkt?**  
+Controleer de DPI-instellingen of gebruik vectorgebaseerde lettertypen voor een duidelijkere weergave op verschillende afbeeldingsformaten.
 
 ## Bronnen
 - [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/)

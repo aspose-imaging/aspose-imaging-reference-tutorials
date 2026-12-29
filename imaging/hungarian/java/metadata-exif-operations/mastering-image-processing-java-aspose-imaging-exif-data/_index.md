@@ -190,20 +190,20 @@ Következő lépések? Próbálja meg alkalmazni ezeket a technikákat a projekt
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging Java-hoz?**
-   - Ez egy átfogó könyvtár, amelyet Java alkalmazások képfeldolgozási feladatainak kezelésére terveztek.
+**Mi az Aspose.Imaging Java-hoz?**  
+Ez egy átfogó könyvtár, amelyet Java alkalmazások képfeldolgozási feladatainak kezelésére terveztek.
 
-2. **Használhatom az Aspose.Imaging programot licenc vásárlása nélkül?**
-   - Igen, elkezdheti egy ingyenes próbaverzióval vagy ideiglenes licenccel kiértékelési célokra.
+**Használhatom az Aspose.Imaging programot licenc vásárlása nélkül?**  
+Igen, elkezdheti egy ingyenes próbaverzióval vagy ideiglenes licenccel kiértékelési célokra.
 
-3. **Hogyan oldhatom meg a képek betöltésével kapcsolatos problémákat?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy rendelkezik a szükséges jogosultságokkal.
+**Hogyan oldhatom meg a képek betöltésével kapcsolatos problémákat?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy rendelkezik a szükséges jogosultságokkal.
 
-4. **Milyen EXIF adatokhoz lehet hozzáférni?**
-   - Az általános EXIF-adatok közé tartoznak a kamerabeállítások, az időbélyegek, a GPS-koordináták stb.
+**Milyen EXIF adatokhoz lehet hozzáférni?**  
+Az általános EXIF-adatok közé tartoznak a kamerabeállítások, az időbélyegek, a GPS-koordináták stb.
 
-5. **Alkalmas az Aspose.Imaging nagy teljesítményű alkalmazásokhoz?**
-   - Igen, megfelelő optimalizálási technikákkal hatékonyan képes kezelni a nagyméretű képfeldolgozást.
+**Alkalmas az Aspose.Imaging nagy teljesítményű alkalmazásokhoz?**  
+Igen, megfelelő optimalizálási technikákkal hatékonyan képes kezelni a nagyméretű képfeldolgozást.
 
 ## Erőforrás
 

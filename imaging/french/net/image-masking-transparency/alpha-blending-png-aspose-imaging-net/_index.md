@@ -130,16 +130,21 @@ Vous maîtrisez désormais la fusion alpha avec Aspose.Imaging pour .NET ! Cett
 - Découvrez d'autres fonctionnalités d'Aspose.Imaging telles que le recadrage ou le redimensionnement des images.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Imaging ?** 
-   Une bibliothèque .NET complète pour le traitement d'images, y compris la conversion et la manipulation de formats.
-2. **Puis-je utiliser ce code dans un projet commercial ?**
-   Oui, mais assurez-vous d'avoir une licence appropriée d'Aspose.
-3. **Comment gérer des images de différentes tailles lors du mélange ?**
-   Redimensionnez la superposition ou l'arrière-plan pour qu'il corresponde aux dimensions avant le mélange.
-4. **Quels formats de fichiers Aspose.Imaging prend-il en charge ?**
-   Il prend en charge une large gamme, notamment JPEG, PNG, BMP et bien d'autres.
-5. **Le mélange alpha est-il gourmand en ressources ?**
-   Cela dépend de la taille de l'image ; optimisez en redimensionnant les images lorsque cela est possible.
+
+**Qu'est-ce qu'Aspose.Imaging ?**  
+Une bibliothèque .NET complète pour le traitement d'images, y compris la conversion et la manipulation de formats.
+
+**Puis-je utiliser ce code dans un projet commercial ?**  
+Oui, mais assurez-vous d'avoir une licence appropriée d'Aspose.
+
+**Comment gérer des images de différentes tailles lors du mélange ?**  
+Redimensionnez la superposition ou l'arrière-plan pour qu'il corresponde aux dimensions avant le mélange.
+
+**Quels formats de fichiers Aspose.Imaging prend-il en charge ?**  
+Il prend en charge une large gamme, notamment JPEG, PNG, BMP et bien d'autres.
+
+**Le mélange alpha est-il gourmand en ressources ?**  
+Cela dépend de la taille de l'image ; optimisez en redimensionnant les images lorsque cela est possible.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/imaging/net/)

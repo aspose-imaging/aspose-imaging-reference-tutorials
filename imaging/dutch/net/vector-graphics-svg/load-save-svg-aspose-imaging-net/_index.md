@@ -163,20 +163,20 @@ Klaar om te beginnen? Implementeer deze technieken in je volgende project en zie
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Imaging gebruiken voor commerciële projecten?**
-   Ja, u kunt een licentie kopen voor commercieel gebruik.
+**Kan ik Aspose.Imaging gebruiken voor commerciële projecten?**  
+Ja, u kunt een licentie kopen voor commercieel gebruik.
 
-2. **Is er een limiet aan de afbeeldingsgrootte met Aspose.Imaging?**
-   Er zijn geen inherente limieten, maar houd rekening met de invloed op de prestaties bij zeer grote bestanden.
+**Is er een limiet aan de afbeeldingsgrootte met Aspose.Imaging?**  
+Er zijn geen inherente limieten, maar houd rekening met de invloed op de prestaties bij zeer grote bestanden.
 
-3. **Hoe kan ik Aspose.Imaging updaten naar de nieuwste versie?**
-   Gebruik NuGet of download handmatig vanaf de officiële website.
+**Hoe kan ik Aspose.Imaging updaten naar de nieuwste versie?**  
+Gebruik NuGet of download handmatig vanaf de officiële website.
 
-4. **Wat moet ik doen als mijn SVG niet correct wordt geladen?**
-   Controleer de bestandspaden en zorg dat uw SVG geldig is.
+**Wat moet ik doen als mijn SVG niet correct wordt geladen?**  
+Controleer de bestandspaden en zorg dat uw SVG geldig is.
 
-5. **Kan ik afbeeldingen in het geheugen bewerken zonder ze op te slaan?**
-   Ja, u kunt verschillende bewerkingen rechtstreeks op afbeeldingen uitvoeren.
+**Kan ik afbeeldingen in het geheugen bewerken zonder ze op te slaan?**  
+Ja, u kunt verschillende bewerkingen rechtstreeks op afbeeldingen uitvoeren.
 
 ## Bronnen
 

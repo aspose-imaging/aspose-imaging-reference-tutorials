@@ -155,20 +155,20 @@ Zrób kolejny krok i zacznij wdrażać to rozwiązanie w swoich projektach już 
 
 ## Sekcja FAQ
 
-1. **Czy mogę zapisać klatki w innych formatach?**
-   - Tak, Aspose.Imaging obsługuje szeroką gamę formatów, takich jak JPEG, BMP, GIF itp., korzystając z ich odpowiednich `ImageOptions`.
+**Czy mogę zapisać klatki w innych formatach?**  
+Tak, Aspose.Imaging obsługuje szeroką gamę formatów, takich jak JPEG, BMP, GIF itp., korzystając z ich odpowiednich `ImageOptions`.
 
-2. **Co zrobić, jeśli mój plik TIFF jest za duży?**
-   - Rozważ przetwarzanie obrazu w mniejszych fragmentach lub optymalizację ustawień pamięci swojego środowiska.
+**Co zrobić, jeśli mój plik TIFF jest za duży?**  
+Rozważ przetwarzanie obrazu w mniejszych fragmentach lub optymalizację ustawień pamięci swojego środowiska.
 
-3. **Czy istnieje różnica w wydajności pomiędzy różnymi wersjami .NET podczas korzystania z Aspose.Imaging?**
-   - Wydajność może się różnić; zaleca się przetestowanie konkretnej konfiguracji w celu określenia najlepszej konfiguracji.
+**Czy istnieje różnica w wydajności pomiędzy różnymi wersjami .NET podczas korzystania z Aspose.Imaging?**  
+Wydajność może się różnić; zaleca się przetestowanie konkretnej konfiguracji w celu określenia najlepszej konfiguracji.
 
-4. **Jak obsługiwać pliki TIFF z osadzonymi profilami kolorów?**
-   - Aspose.Imaging zachowuje profile kolorów podczas przetwarzania, więc powinny one pozostać nienaruszone w zapisanych plikach PNG.
+**Jak obsługiwać pliki TIFF z osadzonymi profilami kolorów?**  
+Aspose.Imaging zachowuje profile kolorów podczas przetwarzania, więc powinny one pozostać nienaruszone w zapisanych plikach PNG.
 
-5. **Czy mogę używać tej biblioteki w aplikacjach internetowych?**
-   - Tak, Aspose.Imaging można używać w projektach ASP.NET, co zapewnia prawidłową obsługę danych obrazu po stronie serwera.
+**Czy mogę używać tej biblioteki w aplikacjach internetowych?**  
+Tak, Aspose.Imaging można używać w projektach ASP.NET, co zapewnia prawidłową obsługę danych obrazu po stronie serwera.
 
 ## Zasoby
 

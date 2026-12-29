@@ -110,16 +110,21 @@ image.Save(outputFileNamePng, new PngOptions() { VectorRasterizationOptions = ra
 **號召性用語：** 嘗試在你的下一個專案中實施這個解決方案！分享你的成果和問題 [Aspose 論壇](https://forum。aspose.com/c/imaging/10).
 
 ## 常見問題部分
-1. **什麼是 WMF 檔？**
-   - Windows 圖元檔案 (WMF) 是一種用於儲存向量資料的圖形格式，通常用於舊版應用程式。
-2. **我可以使用 Aspose.Imaging 轉換其他圖像格式嗎？**
-   - 是的，Aspose.Imaging 支援多種格式，包括 JPEG、TIFF 和 BMP。
-3. **我可以處理的圖像大小有限制嗎？**
-   - 雖然沒有嚴格的限制，但大圖像可能需要仔細的記憶體管理。
-4. **如果我轉換後的 PNG 看起來與原始 WMF 不同呢？**
-   - 檢查光柵化設定；確保背景顏色和尺寸配置正確。
-5. **我如何處理商業用途的授權？**
-   - 透過購買許可證 [Aspose的購買頁面](https://purchase.aspose.com/buy) 以獲得完全訪問和支援。
+
+**什麼是 WMF 檔？**  
+Windows 圖元檔案 (WMF) 是一種用於儲存向量資料的圖形格式，通常用於舊版應用程式。
+
+**我可以使用 Aspose.Imaging 轉換其他圖像格式嗎？**  
+是的，Aspose.Imaging 支援多種格式，包括 JPEG、TIFF 和 BMP。
+
+**我可以處理的圖像大小有限制嗎？**  
+雖然沒有嚴格的限制，但大圖像可能需要仔細的記憶體管理。
+
+**如果我轉換後的 PNG 看起來與原始 WMF 不同呢？**  
+檢查光柵化設定；確保背景顏色和尺寸配置正確。
+
+**我如何處理商業用途的授權？**  
+透過購買許可證 [Aspose的購買頁面](https://purchase.aspose.com/buy) 以獲得完全訪問和支援。
 
 ## 資源
 - **文件:** 探索綜合指南 [Aspose.Imaging 文檔](https://reference。aspose.com/imaging/net/).

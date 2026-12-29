@@ -160,16 +160,20 @@ Sẵn sàng triển khai các giải pháp này? Khám phá thêm bằng cách t
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi thiết lập thời lượng khung hình chỉ cho những khung hình cụ thể?**
-   - Sử dụng `((GifFrameBlock)image.Pages[frameIndex]).FrameTime = milliseconds;` để nhắm vào từng khung hình riêng lẻ.
-2. **Tôi có thể sử dụng Aspose.Imaging mà không cần giấy phép ngay từ đầu không?**
-   - Có, hãy bắt đầu bằng bản dùng thử miễn phí và sau đó lấy giấy phép tạm thời hoặc đầy đủ nếu cần.
-3. **Lợi ích của việc thiết lập số vòng lặp trong GIF là gì?**
-   - Nó cho phép kiểm soát chính xác thời lượng phát hoạt ảnh, hữu ích cho các tín hiệu trực quan lặp đi lặp lại.
-4. **Có thể xóa file theo chương trình sau khi xử lý không?**
-   - Có, kiểm tra sự tồn tại và sử dụng tệp `File.Delete()` để tự động xóa chúng.
-5. **Tôi nên cân nhắc điều gì về hiệu suất khi sử dụng Aspose.Imaging trong các dự án lớn?**
-   - Tối ưu hóa việc sử dụng tài nguyên bằng cách quản lý bộ nhớ hiệu quả và tuân theo các hướng dẫn .NET.
+**Làm thế nào để tôi thiết lập thời lượng khung hình chỉ cho những khung hình cụ thể?**  
+Sử dụng `((GifFrameBlock)image.Pages[frameIndex]).FrameTime = milliseconds;` để nhắm vào từng khung hình riêng lẻ.
+
+**Tôi có thể sử dụng Aspose.Imaging mà không cần giấy phép ngay từ đầu không?**  
+Có, hãy bắt đầu bằng bản dùng thử miễn phí và sau đó lấy giấy phép tạm thời hoặc đầy đủ nếu cần.
+
+**Lợi ích của việc thiết lập số vòng lặp trong GIF là gì?**  
+Nó cho phép kiểm soát chính xác thời lượng phát hoạt ảnh, hữu ích cho các tín hiệu trực quan lặp đi lặp lại.
+
+**Có thể xóa file theo chương trình sau khi xử lý không?**  
+Có, kiểm tra sự tồn tại và sử dụng tệp `File.Delete()` để tự động xóa chúng.
+
+**Tôi nên cân nhắc điều gì về hiệu suất khi sử dụng Aspose.Imaging trong các dự án lớn?**  
+Tối ưu hóa việc sử dụng tài nguyên bằng cách quản lý bộ nhớ hiệu quả và tuân theo các hướng dẫn .NET.
 
 ## Tài nguyên
 

@@ -143,20 +143,20 @@ Gotowy, aby przenieść przetwarzanie obrazu na wyższy poziom? Spróbuj wdroży
 
 ## Sekcja FAQ
 
-1. **Czym jest wskazówka dotycząca rozmiaru bufora w Aspose.Imaging dla Java?**  
-   Ustawia limit pamięci podczas ładowania obrazu, zapewniając efektywne wykorzystanie zasobów.
-   
-2. **Jak stosować różne filtry za pomocą Aspose.Imaging?**  
-   Odkryj `com.aspose.imaging.imagefilters` pakiet różnych opcji filtrowania wykraczających poza filtrowanie medianowe.
+**Czym jest wskazówka dotycząca rozmiaru bufora w Aspose.Imaging dla Java?**  
+Ustawia limit pamięci podczas ładowania obrazu, zapewniając efektywne wykorzystanie zasobów.
 
-3. **Czy mogę używać Aspose.Imaging z innymi frameworkami Java, np. Spring Boot?**  
-   Tak, można go bezproblemowo zintegrować z istniejącymi aplikacjami Java.
+**Jak stosować różne filtry za pomocą Aspose.Imaging?**  
+Odkryj `com.aspose.imaging.imagefilters` pakiet różnych opcji filtrowania wykraczających poza filtrowanie medianowe.
 
-4. **Jakie są korzyści ze stosowania filtra medianowego w przetwarzaniu obrazu?**  
-   Skutecznie redukuje szumy i wygładza obrazy bez znacznego rozmycia krawędzi.
+**Czy mogę używać Aspose.Imaging z innymi frameworkami Java, np. Spring Boot?**  
+Tak, można go bezproblemowo zintegrować z istniejącymi aplikacjami Java.
 
-5. **Gdzie mogę znaleźć więcej dokumentacji dla Aspose.Imaging?**  
-   Odwiedzać [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/java/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+**Jakie są korzyści ze stosowania filtra medianowego w przetwarzaniu obrazu?**  
+Skutecznie redukuje szumy i wygładza obrazy bez znacznego rozmycia krawędzi.
+
+**Gdzie mogę znaleźć więcej dokumentacji dla Aspose.Imaging?**  
+Odwiedzać [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/java/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 

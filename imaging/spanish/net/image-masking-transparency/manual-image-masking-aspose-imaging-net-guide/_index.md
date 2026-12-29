@@ -155,16 +155,21 @@ Ya aprendiste a enmascarar manualmente una imagen usando formas personalizadas c
 Para continuar explorando las capacidades de Aspose.Imaging, considere profundizar en su documentación o experimentar con diferentes funciones de procesamiento de imágenes.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es el enmascaramiento manual?**
-   - El enmascaramiento manual le permite definir áreas específicas de una imagen para que sean visibles u ocultas mediante formas personalizadas.
-2. **¿Cómo instalo Aspose.Imaging para .NET?**
-   - Utilice la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario del administrador de paquetes NuGet como se describe en este tutorial.
-3. **¿Puedo utilizar Aspose.Imaging con otros lenguajes de programación?**
-   - Sí, Aspose proporciona bibliotecas para múltiples plataformas e idiomas, incluidos Java, C++ y más.
-4. **¿Cuáles son algunos problemas comunes al enmascarar imágenes?**
-   - Los problemas comunes incluyen definiciones de rutas incorrectas, excepciones no controladas o cuellos de botella en el rendimiento debido a tamaños de imagen grandes.
-5. **¿Dónde puedo encontrar ayuda si tengo más preguntas?**
-   - Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/imaging/14) para obtener ayuda de expertos de la comunidad y del personal de Aspose.
+
+**¿Qué es el enmascaramiento manual?**  
+El enmascaramiento manual le permite definir áreas específicas de una imagen para que sean visibles u ocultas mediante formas personalizadas.
+
+**¿Cómo instalo Aspose.Imaging para .NET?**  
+Utilice la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario del administrador de paquetes NuGet como se describe en este tutorial.
+
+**¿Puedo utilizar Aspose.Imaging con otros lenguajes de programación?**  
+Sí, Aspose proporciona bibliotecas para múltiples plataformas e idiomas, incluidos Java, C++ y más.
+
+**¿Cuáles son algunos problemas comunes al enmascarar imágenes?**  
+Los problemas comunes incluyen definiciones de rutas incorrectas, excepciones no controladas o cuellos de botella en el rendimiento debido a tamaños de imagen grandes.
+
+**¿Dónde puedo encontrar ayuda si tengo más preguntas?**  
+Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/imaging/14) para obtener ayuda de expertos de la comunidad y del personal de Aspose.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

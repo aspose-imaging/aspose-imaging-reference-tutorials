@@ -185,20 +185,20 @@ Aby jeszcze bardziej rozwinąć swoje umiejętności, rozważ eksplorację innyc
 
 ## Sekcja FAQ
 
-1. **Jaka jest różnica pomiędzy maskowaniem ręcznym i automatycznym?**
-   - Funkcja automatycznego maskowania automatyzuje usuwanie tła za pomocą algorytmów, takich jak Graph Cut, oszczędzając czas i zapewniając spójność na wszystkich obrazach.
+**Jaka jest różnica pomiędzy maskowaniem ręcznym i automatycznym?**  
+Funkcja automatycznego maskowania automatyzuje usuwanie tła za pomocą algorytmów, takich jak Graph Cut, oszczędzając czas i zapewniając spójność na wszystkich obrazach.
 
-2. **Czy Aspose.Imaging obsługuje formaty obrazów inne niż RGB?**
-   - Tak, obsługuje wiele formatów, w tym PNG, JPEG, BMP, TIFF i inne.
+**Czy Aspose.Imaging obsługuje formaty obrazów inne niż RGB?**  
+Tak, obsługuje wiele formatów, w tym PNG, JPEG, BMP, TIFF i inne.
 
-3. **Jak rozwiązywać typowe problemy z ładowaniem obrazu?**
-   - Upewnij się, że ścieżki do plików są poprawne, sprawdź uprawnienia plików i zweryfikuj, czy obrazy są obsługiwane przez Aspose.Imaging.
+**Jak rozwiązywać typowe problemy z ładowaniem obrazu?**  
+Upewnij się, że ścieżki do plików są poprawne, sprawdź uprawnienia plików i zweryfikuj, czy obrazy są obsługiwane przez Aspose.Imaging.
 
-4. **Jakie opcje licencjonowania oferuje Aspose.Imaging do użytku komercyjnego?**
-   - Możesz zakupić licencję lub rozpocząć od bezpłatnego okresu próbnego, aby ocenić możliwości programu przed podjęciem decyzji.
+**Jakie opcje licencjonowania oferuje Aspose.Imaging do użytku komercyjnego?**  
+Możesz zakupić licencję lub rozpocząć od bezpłatnego okresu próbnego, aby ocenić możliwości programu przed podjęciem decyzji.
 
-5. **Jak zintegrować Aspose.Imaging z innymi frameworkami Java?**
-   - Bezproblemowo integruje się między innymi z projektami Spring Boot, Apache Maven i Gradle.
+**Jak zintegrować Aspose.Imaging z innymi frameworkami Java?**  
+Bezproblemowo integruje się między innymi z projektami Spring Boot, Apache Maven i Gradle.
 
 ## Zasoby
 

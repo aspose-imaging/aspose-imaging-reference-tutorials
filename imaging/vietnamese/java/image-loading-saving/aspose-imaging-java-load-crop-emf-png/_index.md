@@ -182,20 +182,20 @@ Bây giờ bạn đã thành thạo cách tải, cắt các tệp EMF và chuy�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Cách tốt nhất để xử lý hình ảnh lớn là gì?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và tối ưu hóa cài đặt rasterization.
-   
-2. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Imaging Java?**
-   - Nộp đơn qua trang web của họ [đây](https://purchase.aspose.com/temporary-license/).
+**Cách tốt nhất để xử lý hình ảnh lớn là gì?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và tối ưu hóa cài đặt rasterization.
 
-3. **Aspose.Imaging có thể xử lý các định dạng khác ngoài EMF và PNG không?**
-   - Có, nó hỗ trợ nhiều định dạng hình ảnh, bao gồm JPEG, TIFF, BMP, v.v.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Imaging Java?**  
+Nộp đơn qua trang web của họ [đây](https://purchase.aspose.com/temporary-license/).
 
-4. **Một số vấn đề thường gặp khi cắt ảnh bằng Aspose.Imaging là gì?**
-   - Đảm bảo giá trị dịch chuyển không vượt quá kích thước hình ảnh để tránh lỗi.
+**Aspose.Imaging có thể xử lý các định dạng khác ngoài EMF và PNG không?**  
+Có, nó hỗ trợ nhiều định dạng hình ảnh, bao gồm JPEG, TIFF, BMP, v.v.
 
-5. **Làm thế nào để tích hợp Aspose.Imaging vào một dự án Java hiện có?**
-   - Bao gồm nó như một phần phụ thuộc trong hệ thống xây dựng của bạn (Maven hoặc Gradle) và khởi tạo nó bằng một giấy phép hợp lệ.
+**Một số vấn đề thường gặp khi cắt ảnh bằng Aspose.Imaging là gì?**  
+Đảm bảo giá trị dịch chuyển không vượt quá kích thước hình ảnh để tránh lỗi.
+
+**Làm thế nào để tích hợp Aspose.Imaging vào một dự án Java hiện có?**  
+Bao gồm nó như một phần phụ thuộc trong hệ thống xây dựng của bạn (Maven hoặc Gradle) và khởi tạo nó bằng một giấy phép hợp lệ.
 
 ## Tài nguyên
 

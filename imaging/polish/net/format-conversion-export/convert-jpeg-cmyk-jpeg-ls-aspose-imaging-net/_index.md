@@ -159,20 +159,20 @@ Zachęcamy Was do stosowania tych technik w swoich projektach i dzielenia się s
 
 ## Sekcja FAQ
 
-1. **Czym jest JPEG-LS?**
-   - JPEG-LS to standard kompresji obrazu, który charakteryzuje się bezstratną lub prawie bezstratną kompresją, dzięki czemu idealnie nadaje się do przechowywania obrazów wysokiej jakości.
+**Czym jest JPEG-LS?**  
+JPEG-LS to standard kompresji obrazu, który charakteryzuje się bezstratną lub prawie bezstratną kompresją, dzięki czemu idealnie nadaje się do przechowywania obrazów wysokiej jakości.
 
-2. **Dlaczego warto używać trybu kolorów CMYK?**
-   - Standard CMYK odgrywa kluczową rolę w procesach drukowania, gdyż odpowiada kolorom tuszu używanym w drukarkach, gwarantując dokładne odwzorowanie kolorów.
+**Dlaczego warto używać trybu kolorów CMYK?**  
+Standard CMYK odgrywa kluczową rolę w procesach drukowania, gdyż odpowiada kolorom tuszu używanym w drukarkach, gwarantując dokładne odwzorowanie kolorów.
 
-3. **Czy Aspose.Imaging obsługuje inne formaty obrazów?**
-   - Tak, Aspose.Imaging obsługuje szeroką gamę formatów obrazów, w tym PNG, TIFF, BMP i inne.
+**Czy Aspose.Imaging obsługuje inne formaty obrazów?**  
+Tak, Aspose.Imaging obsługuje szeroką gamę formatów obrazów, w tym PNG, TIFF, BMP i inne.
 
-4. **Jak rozwiązywać problemy z błędami konwersji w Aspose.Imaging?**
-   - Sprawdź zgodność formatu pliku wejściowego, upewnij się, że licencja jest prawidłowa, a w przypadku konkretnych problemów zapoznaj się z forami wsparcia Aspose.
+**Jak rozwiązywać problemy z błędami konwersji w Aspose.Imaging?**  
+Sprawdź zgodność formatu pliku wejściowego, upewnij się, że licencja jest prawidłowa, a w przypadku konkretnych problemów zapoznaj się z forami wsparcia Aspose.
 
-5. **Jakie są korzyści ze stosowania Aspose.Imaging zamiast natywnych bibliotek .NET?**
-   - W porównaniu ze standardowymi bibliotekami do obsługi obrazów .NET Aspose.Imaging oferuje szerszy zestaw funkcji, lepszą wydajność w przypadku dużych plików i obsługę wielu platform.
+**Jakie są korzyści ze stosowania Aspose.Imaging zamiast natywnych bibliotek .NET?**  
+W porównaniu ze standardowymi bibliotekami do obsługi obrazów .NET Aspose.Imaging oferuje szerszy zestaw funkcji, lepszą wydajność w przypadku dużych plików i obsługę wielu platform.
 
 ## Zasoby
 

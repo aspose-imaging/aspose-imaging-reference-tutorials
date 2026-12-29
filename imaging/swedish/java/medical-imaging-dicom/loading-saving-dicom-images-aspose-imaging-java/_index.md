@@ -181,20 +181,20 @@ I den här guiden har vi gått igenom hur man laddar och sparar DICOM-bilder med
 
 ## FAQ-sektion
 
-**F1: Kan jag använda Aspose.Imaging för andra bildformat?**
-- Ja, Aspose.Imaging stöder ett brett utbud av bildformat utöver DICOM och PNG.
+**F1: Kan jag använda Aspose.Imaging för andra bildformat?**  
+Ja, Aspose.Imaging stöder ett brett utbud av bildformat utöver DICOM och PNG.
 
-**F2: Hur hanterar jag fel när jag laddar bilder?**
-- Använd try-catch-block för att hantera undantag effektivt under bildinläsningsprocessen.
+**F2: Hur hanterar jag fel när jag laddar bilder?**  
+Använd try-catch-block för att hantera undantag effektivt under bildinläsningsprocessen.
 
-**F3: Finns det stöd för batchbehandling av DICOM-filer?**
-- Batchbehandling kan implementeras genom att iterera över en katalog med DICOM-filer med hjälp av standard Java-filhanteringstekniker.
+**F3: Finns det stöd för batchbehandling av DICOM-filer?**  
+Batchbehandling kan implementeras genom att iterera över en katalog med DICOM-filer med hjälp av standard Java-filhanteringstekniker.
 
-**F4: Vilka är licenskostnaderna för Aspose.Imaging?**
-- Licensinformation och prisinformation finns på [Aspose köpsida](https://purchase.aspose.com/buy).
+**F4: Vilka är licenskostnaderna för Aspose.Imaging?**  
+Licensinformation och prisinformation finns på [Aspose köpsida](https://purchase.aspose.com/buy).
 
-**F5: Finns det några systemkrav för att köra Aspose.Imaging?**
-- Se till att du har en kompatibel JDK installerad. Inga specifika operativsystembegränsningar finns, vilket gör den flexibel över olika plattformar.
+**F5: Finns det några systemkrav för att köra Aspose.Imaging?**  
+Se till att du har en kompatibel JDK installerad. Inga specifika operativsystembegränsningar finns, vilket gör den flexibel över olika plattformar.
 
 ## Resurser
 

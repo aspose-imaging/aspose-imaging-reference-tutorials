@@ -122,20 +122,21 @@ Explore recursos adicionais da biblioteca Aspose.Imaging ou amplie este tutorial
 Pronto para começar a converter? Acesse [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/net/) para informações mais detalhadas!
 
 ## Seção de perguntas frequentes
-1. **Posso converter outros formatos de imagem usando o Aspose.Imaging?**
-   - Sim, o Aspose.Imaging suporta vários formatos raster e vetoriais além de GIFs.
 
-2. **Existe um limite para o número de imagens que posso converter de uma vez?**
-   - Não há limite específico, mas o desempenho pode variar com base nos recursos do sistema.
+**Posso converter outros formatos de imagem usando o Aspose.Imaging?**  
+Sim, o Aspose.Imaging suporta vários formatos raster e vetoriais além de GIFs.
 
-3. **Como lidar com o licenciamento de projetos comerciais?**
-   - Obtenha uma licença comercial na página de compras da Aspose para remover quaisquer limitações de avaliação.
+**Existe um limite para o número de imagens que posso converter de uma vez?**  
+Não há limite específico, mas o desempenho pode variar com base nos recursos do sistema.
 
-4. **E se o resultado do meu PDF não for como esperado?**
-   - Verifique novamente o seu `PdfOptions` configurações e garantir que a qualidade da imagem de entrada atenda às suas necessidades.
+**Como lidar com o licenciamento de projetos comerciais?**  
+Obtenha uma licença comercial na página de compras da Aspose para remover quaisquer limitações de avaliação.
 
-5. **Posso automatizar esse processo para conversões em lote?**
-   - Claro, você pode percorrer várias imagens em um diretório para executar o processamento em lote.
+**E se o resultado do meu PDF não for como esperado?**  
+Verifique novamente o seu `PdfOptions` configurações e garantir que a qualidade da imagem de entrada atenda às suas necessidades.
+
+**Posso automatizar esse processo para conversões em lote?**  
+Claro, você pode percorrer várias imagens em um diretório para executar o processamento em lote.
 
 ## Recursos
 - [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/net/)

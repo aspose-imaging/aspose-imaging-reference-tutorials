@@ -164,20 +164,20 @@ Para mejorar aún más sus capacidades, explore las características adicionales
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un archivo BigTIFF?**
-   - Un archivo BigTIFF es una extensión del formato TIFF que permite tamaños de archivo más grandes al admitir desplazamientos de 64 bits.
+**¿Qué es un archivo BigTIFF?**  
+Un archivo BigTIFF es una extensión del formato TIFF que permite tamaños de archivo más grandes al admitir desplazamientos de 64 bits.
 
-2. **¿Cómo instalo Aspose.Imaging para Java usando Maven o Gradle?**
-   - Añade la dependencia a tu `pom.xml` o `build.gradle` como se muestra en la sección de configuración.
+**¿Cómo instalo Aspose.Imaging para Java usando Maven o Gradle?**  
+Añade la dependencia a tu `pom.xml` o `build.gradle` como se muestra en la sección de configuración.
 
-3. **¿Puedo utilizar Aspose.Imaging sin una licencia?**
-   - Puedes comenzar con una prueba gratuita, pero algunas funciones pueden estar restringidas hasta que adquieras una licencia completa.
+**¿Puedo utilizar Aspose.Imaging sin una licencia?**  
+Puedes comenzar con una prueba gratuita, pero algunas funciones pueden estar restringidas hasta que adquieras una licencia completa.
 
-4. **¿En qué formatos puedo guardar imágenes BigTIFF usando Aspose.Imaging?**
-   - Puede convertir y guardar imágenes BigTIFF en varios subformatos TIFF como TiffLzwRgba, así como otros formatos de imagen compatibles con Aspose.Imaging.
+**¿En qué formatos puedo guardar imágenes BigTIFF usando Aspose.Imaging?**  
+Puede convertir y guardar imágenes BigTIFF en varios subformatos TIFF como TiffLzwRgba, así como otros formatos de imagen compatibles con Aspose.Imaging.
 
-5. **¿Cómo manejo los errores al cargar o guardar imágenes con Aspose.Imaging?**
-   - Utilice bloques try-catch para gestionar excepciones de manera efectiva, garantizando así que su aplicación maneje los problemas relacionados con los archivos sin problemas.
+**¿Cómo manejo los errores al cargar o guardar imágenes con Aspose.Imaging?**  
+Utilice bloques try-catch para gestionar excepciones de manera efectiva, garantizando así que su aplicación maneje los problemas relacionados con los archivos sin problemas.
 
 ## Recursos
 

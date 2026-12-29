@@ -152,25 +152,20 @@ Ambil tindakan hari ini dengan mencoba teknik ini pada proyek gambar Anda sendir
 
 ## Bagian FAQ
 
-1. **Apa itu normalisasi histogram?**
+**Apa itu normalisasi histogram?**  
+Normalisasi histogram mendistribusikan ulang nilai intensitas piksel di seluruh rentang, meningkatkan kontras dan kecerahan dalam gambar.
 
-   Normalisasi histogram mendistribusikan ulang nilai intensitas piksel di seluruh rentang, meningkatkan kontras dan kecerahan dalam gambar.
+**Bisakah Aspose.Imaging Java digunakan untuk memproses gambar secara batch?**  
+Ya, ia dapat menangani banyak gambar secara efisien menggunakan struktur perulangan atau metode pemrosesan paralel.
 
-2. **Bisakah Aspose.Imaging Java digunakan untuk memproses gambar secara batch?**
+**Apakah ada batasan ukuran gambar saat menggunakan Aspose.Imaging Java?**  
+Pustaka mendukung gambar berukuran besar; namun, kinerjanya dapat bervariasi berdasarkan sumber daya sistem yang tersedia.
 
-   Ya, ia dapat menangani banyak gambar secara efisien menggunakan struktur perulangan atau metode pemrosesan paralel.
+**Bagaimana cara memperoleh lisensi sementara untuk evaluasi fitur lengkap?**  
+Mengunjungi [Halaman lisensi sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
 
-3. **Apakah ada batasan ukuran gambar saat menggunakan Aspose.Imaging Java?**
-
-   Pustaka mendukung gambar berukuran besar; namun, kinerjanya dapat bervariasi berdasarkan sumber daya sistem yang tersedia.
-
-4. **Bagaimana cara memperoleh lisensi sementara untuk evaluasi fitur lengkap?**
-
-   Mengunjungi [Halaman lisensi sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
-
-5. **Apa saja masalah umum dengan pemrosesan gambar di Java?**
-
-   Masalah umum meliputi kebocoran memori karena penanganan sumber daya yang tidak tepat dan konfigurasi jalur yang salah yang menyebabkan kesalahan akses file.
+**Apa saja masalah umum dengan pemrosesan gambar di Java?**  
+Masalah umum meliputi kebocoran memori karena penanganan sumber daya yang tidak tepat dan konfigurasi jalur yang salah yang menyebabkan kesalahan akses file.
 
 ## Sumber daya
 

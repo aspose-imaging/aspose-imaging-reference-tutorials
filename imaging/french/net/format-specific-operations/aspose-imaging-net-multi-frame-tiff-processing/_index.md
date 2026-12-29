@@ -145,16 +145,20 @@ Vous maîtrisez désormais le chargement et l'enregistrement d'images TIFF avec 
 
 ## Section FAQ
 
-1. **Comment gérer les fichiers TIFF volumineux ?**
-   - Décomposez la charge de travail de traitement à l’aide de techniques efficaces de gestion de la mémoire et envisagez le multithreading si nécessaire.
-2. **Puis-je utiliser cette méthode pour convertir des images TIFF dans d’autres formats ?**
-   - Oui, Aspose.Imaging prend en charge différents formats d'image pour la conversion.
-3. **Quelles sont les erreurs courantes lors du chargement d’un fichier TIFF ?**
-   - Vérifiez le chemin du fichier et assurez-vous que le fichier n’est pas corrompu ou dans un format non pris en charge.
-4. **Comment puis-je optimiser davantage les performances ?**
-   - Utilisez des flux mis en mémoire tampon et traitez les images en parallèle si cela s'applique à votre cas d'utilisation.
-5. **Existe-t-il un support pour d’autres formats d’image au-delà du TIFF ?**
-   - Absolument, Aspose.Imaging prend en charge de nombreux formats comme PNG, JPEG, BMP, etc.
+**Comment gérer les fichiers TIFF volumineux ?**  
+Décomposez la charge de travail de traitement à l’aide de techniques efficaces de gestion de la mémoire et envisagez le multithreading si nécessaire.
+
+**Puis-je utiliser cette méthode pour convertir des images TIFF dans d’autres formats ?**  
+Oui, Aspose.Imaging prend en charge différents formats d'image pour la conversion.
+
+**Quelles sont les erreurs courantes lors du chargement d’un fichier TIFF ?**  
+Vérifiez le chemin du fichier et assurez-vous que le fichier n’est pas corrompu ou dans un format non pris en charge.
+
+**Comment puis-je optimiser davantage les performances ?**  
+Utilisez des flux mis en mémoire tampon et traitez les images en parallèle si cela s'applique à votre cas d'utilisation.
+
+**Existe-t-il un support pour d’autres formats d’image au-delà du TIFF ?**  
+Absolument, Aspose.Imaging prend en charge de nombreux formats comme PNG, JPEG, BMP, etc.
 
 ## Ressources
 - **Documentation**: [Référence Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

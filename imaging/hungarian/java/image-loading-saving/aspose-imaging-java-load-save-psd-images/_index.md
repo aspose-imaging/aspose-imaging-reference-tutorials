@@ -166,20 +166,20 @@ Készen állsz ennek a hatékony megoldásnak a megvalósítására? Merülj el 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging Java-hoz?**
-   - Egy átfogó képfeldolgozó könyvtár, amely különféle formátumokat támogat, beleértve a PSD-t is.
+**Mi az Aspose.Imaging Java-hoz?**  
+Egy átfogó képfeldolgozó könyvtár, amely különféle formátumokat támogat, beleértve a PSD-t is.
 
-2. **Hogyan tudom beállítani az Aspose.Imaging-et Maven vagy Gradle használatával?**
-   - Adja hozzá a megadott függőséget a `pom.xml` vagy `build.gradle`.
+**Hogyan tudom beállítani az Aspose.Imaging-et Maven vagy Gradle használatával?**  
+Adja hozzá a megadott függőséget a `pom.xml` vagy `build.gradle`.
 
-3. **Menthetek ezzel a módszerrel nem BMP formátumú képeket?**
-   - Igen, az Aspose.Imaging több képformátumot támogat a betöltéshez és mentéshez.
+**Menthetek ezzel a módszerrel nem BMP formátumú képeket?**  
+Igen, az Aspose.Imaging több képformátumot támogat a betöltéshez és mentéshez.
 
-4. **Mi van, ha IOException hibába ütközöm mentés közben?**
-   - Győződjön meg arról, hogy a kimeneti könyvtár írható, és ellenőrizze a fájlengedélyeket.
+**Mi van, ha IOException hibába ütközöm mentés közben?**  
+Győződjön meg arról, hogy a kimeneti könyvtár írható, és ellenőrizze a fájlengedélyeket.
 
-5. **Hol tudok hosszú távú használatra jogosító engedélyt szerezni?**
-   - Vásárlás innen [Aspose weboldala](https://purchase.aspose.com/buy) vagy kérjen ideiglenes próbaengedélyt.
+**Hol tudok hosszú távú használatra jogosító engedélyt szerezni?**  
+Vásárlás innen [Aspose weboldala](https://purchase.aspose.com/buy) vagy kérjen ideiglenes próbaengedélyt.
 
 ## Erőforrás
 

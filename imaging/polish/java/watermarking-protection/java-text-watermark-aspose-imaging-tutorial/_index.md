@@ -218,20 +218,20 @@ W tym przewodniku omówiliśmy, jak skutecznie załadować obraz, rysować na ni
 
 ## Sekcja FAQ
 
-1. **Czym jest tekstowy znak wodny?**
-   - Znak wodny to tekst nałożony na obraz, używany w celu wzmocnienia marki lub ochrony przed nieautoryzowanym użyciem.
-   
-2. **Jak zmienić rozmiar czcionki znaku wodnego?**
-   - Dostosuj `Font` parametr konstruktora obiektu służący do zwiększania lub zmniejszania rozmiaru.
+**Czym jest tekstowy znak wodny?**  
+Znak wodny to tekst nałożony na obraz, używany w celu wzmocnienia marki lub ochrony przed nieautoryzowanym użyciem.
 
-3. **Czy mogę dodać wiele znaków wodnych do jednego obrazu?**
-   - Tak, poprzez powtarzanie operacji rysowania z różnymi pozycjami i stylami dla każdego znaku wodnego.
+**Jak zmienić rozmiar czcionki znaku wodnego?**  
+Dostosuj `Font` parametr konstruktora obiektu służący do zwiększania lub zmniejszania rozmiaru.
 
-4. **Jaki jest najlepszy poziom krycia znaku wodnego?**
-   - Poziom krycia zależy od preferencji, jednak zazwyczaj 50–100 jest wystarczające, aby zapewnić widoczność bez przyćmiewania głównej treści.
+**Czy mogę dodać wiele znaków wodnych do jednego obrazu?**  
+Tak, poprzez powtarzanie operacji rysowania z różnymi pozycjami i stylami dla każdego znaku wodnego.
 
-5. **Gdzie mogę znaleźć więcej informacji o funkcjach Aspose.Imaging?**
-   - Odwiedzać [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/java/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
+**Jaki jest najlepszy poziom krycia znaku wodnego?**  
+Poziom krycia zależy od preferencji, jednak zazwyczaj 50–100 jest wystarczające, aby zapewnić widoczność bez przyćmiewania głównej treści.
+
+**Gdzie mogę znaleźć więcej informacji o funkcjach Aspose.Imaging?**  
+Odwiedzać [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/java/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
 
 ## Zasoby
 

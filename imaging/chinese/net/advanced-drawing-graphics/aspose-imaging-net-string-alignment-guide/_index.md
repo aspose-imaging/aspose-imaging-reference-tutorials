@@ -176,7 +176,9 @@ File.Delete(outputFileName);
 准备好尝试了吗？在您的下一个项目中实施此解决方案，看看它会带来什么变化！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Imaging for .NET？**
-   - 一个强大的图像处理库，包括绘制具有各种对齐方式的文本。
-2. **如何设置 Aspose.Imaging for .NET？**
-   - 按照安装部分所述，通过 NuGet 包管理器或 CLI 安装。
+
+**什么是 Aspose.Imaging for .NET？**  
+一个强大的图像处理库，包括绘制具有各种对齐方式的文本。
+
+**如何设置 Aspose.Imaging for .NET？**  
+按照安装部分所述，通过 NuGet 包管理器或 CLI 安装。

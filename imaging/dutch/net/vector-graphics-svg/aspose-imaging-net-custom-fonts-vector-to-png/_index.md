@@ -194,17 +194,17 @@ Volgende stappen? Probeer deze functies te integreren in een voorbeeldproject of
 
 ## FAQ-sectie
 
-**1. Hoe ga ik om met ontbrekende lettertypen in aangepaste mappen?**
-- Zorg ervoor dat alle vereiste lettertypen in de opgegeven map aanwezig zijn. Anders wordt de tekst mogelijk niet zoals verwacht weergegeven.
+**1. Hoe ga ik om met ontbrekende lettertypen in aangepaste mappen?**  
+Zorg ervoor dat alle vereiste lettertypen in de opgegeven map aanwezig zijn. Anders wordt de tekst mogelijk niet zoals verwacht weergegeven.
 
-**2. Kan ik SVG-bestanden rechtstreeks exporteren met Aspose.Imaging?**
-- Ja, Aspose.Imaging ondersteunt directe conversie van SVG naar PNG en andere formaten.
+**2. Kan ik SVG-bestanden rechtstreeks exporteren met Aspose.Imaging?**  
+Ja, Aspose.Imaging ondersteunt directe conversie van SVG naar PNG en andere formaten.
 
-**3. Wat moet ik doen als mijn PNG-uitvoer er na de conversie vervormd uitziet?**
-- Controleer de rasterinstellingen voor vectoren, zoals pagina-afmetingen en resolutie, en pas deze aan zodat ze overeenkomen met de schaal van het originele bestand.
+**3. Wat moet ik doen als mijn PNG-uitvoer er na de conversie vervormd uitziet?**  
+Controleer de rasterinstellingen voor vectoren, zoals pagina-afmetingen en resolutie, en pas deze aan zodat ze overeenkomen met de schaal van het originele bestand.
 
-**4. Is het mogelijk om meerdere aangepaste lettertypen in één project te gebruiken?**
-- Ja, met Aspose.Imaging kunt u verschillende lettertypemappen opgeven voor verschillende behoeften binnen uw toepassing.
+**4. Is het mogelijk om meerdere aangepaste lettertypen in één project te gebruiken?**  
+Ja, met Aspose.Imaging kunt u verschillende lettertypemappen opgeven voor verschillende behoeften binnen uw toepassing.
 
-**5. Wat moet ik doen als mijn geëxporteerde PNG-bestanden wazig of gepixeld zijn?**
-- Verhoog de resolutie-instellingen in `PngOptions` om de helderheid van het beeld te verbeteren.
+**5. Wat moet ik doen als mijn geëxporteerde PNG-bestanden wazig of gepixeld zijn?**  
+Verhoog de resolutie-instellingen in `PngOptions` om de helderheid van het beeld te verbeteren.

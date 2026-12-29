@@ -155,16 +155,21 @@ Vous savez maintenant comment masquer manuellement une image à l'aide de formes
 Pour continuer à explorer les capacités d'Aspose.Imaging, envisagez d'approfondir sa documentation ou d'expérimenter différentes fonctionnalités de traitement d'image.
 
 ## Section FAQ
-1. **Qu'est-ce que le masquage manuel ?**
-   - Le masquage manuel vous permet de définir des zones spécifiques d'une image à voir ou à masquer à l'aide de formes personnalisées.
-2. **Comment installer Aspose.Imaging pour .NET ?**
-   - Utilisez l’interface de ligne de commande .NET, la console du gestionnaire de packages ou l’interface utilisateur du gestionnaire de packages NuGet comme indiqué dans ce didacticiel.
-3. **Puis-je utiliser Aspose.Imaging avec d’autres langages de programmation ?**
-   - Oui, Aspose fournit des bibliothèques pour plusieurs plates-formes et langages, notamment Java, C++, etc.
-4. **Quels sont les problèmes courants lors du masquage d’images ?**
-   - Les problèmes courants incluent des définitions de chemin incorrectes, des exceptions non gérées ou des goulots d’étranglement des performances en raison de tailles d’image importantes.
-5. **Où puis-je trouver de l’aide si j’ai d’autres questions ?**
-   - Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14) pour obtenir l'aide des experts de la communauté et du personnel d'Aspose.
+
+**Qu'est-ce que le masquage manuel ?**  
+Le masquage manuel vous permet de définir des zones spécifiques d'une image à voir ou à masquer à l'aide de formes personnalisées.
+
+**Comment installer Aspose.Imaging pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET, la console du gestionnaire de packages ou l’interface utilisateur du gestionnaire de packages NuGet comme indiqué dans ce didacticiel.
+
+**Puis-je utiliser Aspose.Imaging avec d’autres langages de programmation ?**  
+Oui, Aspose fournit des bibliothèques pour plusieurs plates-formes et langages, notamment Java, C++, etc.
+
+**Quels sont les problèmes courants lors du masquage d’images ?**  
+Les problèmes courants incluent des définitions de chemin incorrectes, des exceptions non gérées ou des goulots d’étranglement des performances en raison de tailles d’image importantes.
+
+**Où puis-je trouver de l’aide si j’ai d’autres questions ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14) pour obtenir l'aide des experts de la communauté et du personnel d'Aspose.
 
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

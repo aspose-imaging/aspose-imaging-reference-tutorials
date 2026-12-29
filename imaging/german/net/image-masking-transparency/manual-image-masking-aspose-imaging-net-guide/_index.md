@@ -155,16 +155,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.Imaging .NET ein Bild manuell mit benu
 Um die Funktionen von Aspose.Imaging weiter zu erkunden, sollten Sie tiefer in die Dokumentation eintauchen oder mit verschiedenen Bildverarbeitungsfunktionen experimentieren.
 
 ## FAQ-Bereich
-1. **Was ist manuelles Maskieren?**
-   - Durch manuelles Maskieren können Sie mithilfe benutzerdefinierter Formen bestimmte Bereiche eines Bildes sichtbar oder ausgeblendet machen.
-2. **Wie installiere ich Aspose.Imaging für .NET?**
-   - Verwenden Sie die .NET-CLI, die Paket-Manager-Konsole oder die NuGet-Paket-Manager-Benutzeroberfläche, wie in diesem Lernprogramm beschrieben.
-3. **Kann ich Aspose.Imaging mit anderen Programmiersprachen verwenden?**
-   - Ja, Aspose bietet Bibliotheken für mehrere Plattformen und Sprachen, darunter Java, C++ und mehr.
-4. **Welche Probleme treten häufig beim Maskieren von Bildern auf?**
-   - Zu den häufigsten Problemen zählen falsche Pfaddefinitionen, nicht behandelte Ausnahmen oder Leistungsengpässe aufgrund großer Bildgrößen.
-5. **Wo finde ich Unterstützung, wenn ich weitere Fragen habe?**
-   - Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/imaging/14) für Unterstützung durch Community-Experten und Aspose-Mitarbeiter.
+
+**Was ist manuelles Maskieren?**  
+Durch manuelles Maskieren können Sie mithilfe benutzerdefinierter Formen bestimmte Bereiche eines Bildes sichtbar oder ausgeblendet machen.
+
+**Wie installiere ich Aspose.Imaging für .NET?**  
+Verwenden Sie die .NET-CLI, die Paket-Manager-Konsole oder die NuGet-Paket-Manager-Benutzeroberfläche, wie in diesem Lernprogramm beschrieben.
+
+**Kann ich Aspose.Imaging mit anderen Programmiersprachen verwenden?**  
+Ja, Aspose bietet Bibliotheken für mehrere Plattformen und Sprachen, darunter Java, C++ und mehr.
+
+**Welche Probleme treten häufig beim Maskieren von Bildern auf?**  
+Zu den häufigsten Problemen zählen falsche Pfaddefinitionen, nicht behandelte Ausnahmen oder Leistungsengpässe aufgrund großer Bildgrößen.
+
+**Wo finde ich Unterstützung, wenn ich weitere Fragen habe?**  
+Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/imaging/14) für Unterstützung durch Community-Experten und Aspose-Mitarbeiter.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Imaging .NET Dokumentation](https://reference.aspose.com/imaging/net/)

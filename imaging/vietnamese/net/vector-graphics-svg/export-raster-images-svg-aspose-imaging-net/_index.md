@@ -141,20 +141,21 @@ Bạn đã học cách chuyển đổi hình ảnh raster sang SVG bằng Aspose
 Sẵn sàng triển khai? Hãy bắt đầu chuyển đổi hình ảnh của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Có thể chuyển đổi những định dạng tệp nào bằng Aspose.Imaging cho .NET?**
-   - Nhiều định dạng khác nhau bao gồm JPEG, PNG, GIF, v.v.
 
-2. **Tôi có thể chuyển đổi nhiều hình ảnh cùng lúc không?**
-   - Có, bằng cách lặp lại một mảng đường dẫn hình ảnh như được trình bày trong hướng dẫn.
+**Có thể chuyển đổi những định dạng tệp nào bằng Aspose.Imaging cho .NET?**  
+Nhiều định dạng khác nhau bao gồm JPEG, PNG, GIF, v.v.
 
-3. **Có giới hạn về kích thước hoặc số chiều hình ảnh khi chuyển đổi sang SVG không?**
-   - Thông thường là không; tuy nhiên, hiệu suất có thể bị ảnh hưởng với các tệp rất lớn.
+**Tôi có thể chuyển đổi nhiều hình ảnh cùng lúc không?**  
+Có, bằng cách lặp lại một mảng đường dẫn hình ảnh như được trình bày trong hướng dẫn.
 
-4. **Tôi phải xử lý lỗi trong quá trình chuyển đổi như thế nào?**
-   - Sử dụng khối try-catch để phát hiện ngoại lệ và ghi lại thông báo lỗi chi tiết để khắc phục sự cố.
+**Có giới hạn về kích thước hoặc số chiều hình ảnh khi chuyển đổi sang SVG không?**  
+Thông thường là không; tuy nhiên, hiệu suất có thể bị ảnh hưởng với các tệp rất lớn.
 
-5. **Aspose.Imaging có hỗ trợ xử lý hàng loạt cho các dự án lớn hơn không?**
-   - Có, nó có thể xử lý hiệu quả nhiều hình ảnh trong một quy trình lặp lại hoặc hàng loạt.
+**Tôi phải xử lý lỗi trong quá trình chuyển đổi như thế nào?**  
+Sử dụng khối try-catch để phát hiện ngoại lệ và ghi lại thông báo lỗi chi tiết để khắc phục sự cố.
+
+**Aspose.Imaging có hỗ trợ xử lý hàng loạt cho các dự án lớn hơn không?**  
+Có, nó có thể xử lý hiệu quả nhiều hình ảnh trong một quy trình lặp lại hoặc hàng loạt.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/imaging/net/)

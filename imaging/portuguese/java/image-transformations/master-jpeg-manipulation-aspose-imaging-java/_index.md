@@ -171,20 +171,20 @@ Pronto para mais? Implemente essas técnicas no seu próximo projeto!
 
 ## Seção de perguntas frequentes
 
-1. **Como posso lidar com arquivos JPEG grandes de forma eficiente?**
-   - Use o processamento em lote e garanta alocação de memória adequada para gerenciar o uso de recursos de forma eficaz.
+**Como posso lidar com arquivos JPEG grandes de forma eficiente?**  
+Use o processamento em lote e garanta alocação de memória adequada para gerenciar o uso de recursos de forma eficaz.
 
-2. **O Aspose.Imaging também pode ser usado para imagens PNG?**
-   - Sim, o Aspose.Imaging suporta vários formatos, incluindo PNG, permitindo manipulação versátil de imagens.
+**O Aspose.Imaging também pode ser usado para imagens PNG?**  
+Sim, o Aspose.Imaging suporta vários formatos, incluindo PNG, permitindo manipulação versátil de imagens.
 
-3. **Quais são as armadilhas comuns ao manipular dados EXIF?**
-   - Certifique-se de fazer backup dos dados EXIF originais antes de substituí-los para evitar perda de informações importantes.
+**Quais são as armadilhas comuns ao manipular dados EXIF?**  
+Certifique-se de fazer backup dos dados EXIF originais antes de substituí-los para evitar perda de informações importantes.
 
-4. **É possível adicionar várias miniaturas de uma só vez?**
-   - Embora o Aspose.Imaging suporte a definição de uma única miniatura, você pode gerenciar várias imagens iterando entre elas e salvando sequencialmente.
+**É possível adicionar várias miniaturas de uma só vez?**  
+Embora o Aspose.Imaging suporte a definição de uma única miniatura, você pode gerenciar várias imagens iterando entre elas e salvando sequencialmente.
 
-5. **Onde posso encontrar mais exemplos de uso do Aspose.Imaging Java?**
-   - Explorar o [Exemplos de Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) para guias abrangentes e trechos de código.
+**Onde posso encontrar mais exemplos de uso do Aspose.Imaging Java?**  
+Explorar o [Exemplos de Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) para guias abrangentes e trechos de código.
 
 ## Recursos
 

@@ -112,22 +112,25 @@ A4: Aspose.Imaging für .NET unterstützt eine breite Palette von Bildformaten, 
 
 A5: Natürlich! Sie können eine kostenlose Testversion von Aspose.Imaging für .NET über [diesen Link](https://releases.aspose.com/) erhalten. Probieren Sie es aus, um zu sehen, ob es Ihren Anforderungen entspricht.
 
-## Häufig gestellte Fragen
+### Q6: Unterstützt die Bibliothek das Lesen von verschlüsselten oder passwortgeschützten CDR-Dateien?
 
-**Q: Unterstützt die Bibliothek das Lesen von verschlüsselten oder passwortgeschützten CDR-Dateien?**  
-A: Derzeit unterstützt Aspose.Imaging keine verschlüsselten CorelDRAW‑Dateien; Sie müssen sie vor dem Laden entschlüsseln.
+A6: Derzeit unterstützt Aspose.Imaging keine verschlüsselten CorelDRAW‑Dateien; Sie müssen sie vor dem Laden entschlüsseln.
 
-**Q: Kann ich ein geladenes CDR‑Bild direkt in PNG konvertieren?**  
-A: Ja – sobald das CDR geladen ist, können Sie `image.Save("output.png", new PngOptions());` aufrufen.
+### Q7: Kann ich ein geladenes CDR‑Bild direkt in PNG konvertieren?
 
-**Q: Gibt es eine Möglichkeit, alle Ebenen in einer CDR-Datei aufzulisten?**  
-A: Aspose.Imaging stellt Vektordaten über die Klasse `VectorImage` bereit, sodass Sie Ebenen und Formen enumerieren können.
+A7: Ja – sobald das CDR geladen ist, können Sie `image.Save("output.png", new PngOptions());` aufrufen.
 
-**Q: Wie skaliert der Speicherverbrauch bei großen CDR-Dateien?**  
-A: Die Bibliothek lädt nur die notwendigen Rasterdaten; sehr große Dateien können jedoch einen erhöhten Heap‑Speicher benötigen. Verwenden Sie `using`‑Anweisungen, um eine ordnungsgemäße Entsorgung sicherzustellen.
+### Q8: Gibt es eine Möglichkeit, alle Ebenen in einer CDR-Datei aufzulisten?
 
-**Q: Gibt es Leistungsbenchmarks für das Laden von CDR-Dateien?**  
-A: Ladezeiten liegen typischerweise unter 200 ms für Dateien bis zu 10 MB auf moderner Hardware. Die Leistung kann je nach Dateikomplexität variieren.
+A8: Aspose.Imaging stellt Vektordaten über die Klasse `VectorImage` bereit, sodass Sie Ebenen und Formen enumerieren können.
+
+### Q9: Wie skaliert der Speicherverbrauch bei großen CDR-Dateien?
+
+A9: Die Bibliothek lädt nur die notwendigen Rasterdaten; sehr große Dateien können jedoch einen erhöhten Heap‑Speicher benötigen. Verwenden Sie `using`‑Anweisungen, um eine ordnungsgemäße Entsorgung sicherzustellen.
+
+### Q10: Gibt es Leistungsbenchmarks für das Laden von CDR-Dateien?
+
+A10: Ladezeiten liegen typischerweise unter 200 ms für Dateien bis zu 10 MB auf moderner Hardware. Die Leistung kann je nach Dateikomplexität variieren.
 
 ---
 

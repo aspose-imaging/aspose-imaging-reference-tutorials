@@ -156,16 +156,20 @@ Bu teknikleri denemeye hazır mısınız? Bir sonraki projenizde uygulayın ve p
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for .NET ne için kullanılır?**
-   - .NET uygulamaları içerisinde programlı olarak resim oluşturmak, düzenlemek ve dönüştürmek için kullanılır.
-2. **Aspose.Imaging'i .NET projeme nasıl yüklerim?**
-   - .NET CLI veya Paket Yöneticisini kullanın `dotnet add package Aspose.Imaging` veya `Install-Package Aspose.Imaging`.
-3. **Aspose.Imaging kullanarak görsellerde özel şekiller oluşturabilir miyim?**
-   - Evet, Graphics nesnesini kullanarak elips ve çokgen gibi çeşitli şekiller çizebilirsiniz.
-4. **Görüntü işlemede degrade fırçası kullanmanın faydaları nelerdir?**
-   - Degrade fırçalar, renkleri düzgün bir şekilde karıştırarak grafiklere görsel ilgi ve derinlik katar.
-5. **Aspose.Imaging için lisansları nasıl yönetebilirim?**
-   - İhtiyaçlarınıza bağlı olarak ücretsiz deneme, geçici lisans edinin veya tam lisans satın alın.
+**Aspose.Imaging for .NET ne için kullanılır?**  
+.NET uygulamaları içerisinde programlı olarak resim oluşturmak, düzenlemek ve dönüştürmek için kullanılır.
+
+**Aspose.Imaging'i .NET projeme nasıl yüklerim?**  
+.NET CLI veya Paket Yöneticisini kullanın `dotnet add package Aspose.Imaging` veya `Install-Package Aspose.Imaging`.
+
+**Aspose.Imaging kullanarak görsellerde özel şekiller oluşturabilir miyim?**  
+Evet, Graphics nesnesini kullanarak elips ve çokgen gibi çeşitli şekiller çizebilirsiniz.
+
+**Görüntü işlemede degrade fırçası kullanmanın faydaları nelerdir?**  
+Degrade fırçalar, renkleri düzgün bir şekilde karıştırarak grafiklere görsel ilgi ve derinlik katar.
+
+**Aspose.Imaging için lisansları nasıl yönetebilirim?**  
+İhtiyaçlarınıza bağlı olarak ücretsiz deneme, geçici lisans edinin veya tam lisans satın alın.
 
 ## Kaynaklar
 

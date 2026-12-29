@@ -181,20 +181,20 @@ Cobalah menerapkan solusi ini dalam proyek Anda hari ini dan lihat bagaimana sol
 
 ## Bagian FAQ (H2)
 
-1. **Bagaimana cara menangani kesalahan saat memuat berkas?**
-   - Pastikan jalur EMF benar dan dapat diakses.
+**Bagaimana cara menangani kesalahan saat memuat berkas?**  
+Pastikan jalur EMF benar dan dapat diakses.
 
-2. **Bisakah saya mengonversi beberapa berkas sekaligus?**
-   - Ya, terapkan pemrosesan batch untuk efisiensi.
+**Bisakah saya mengonversi beberapa berkas sekaligus?**  
+Ya, terapkan pemrosesan batch untuk efisiensi.
 
-3. **Apa kata kunci ekor panjang untuk Aspose.Imaging?**
-   - "Contoh konversi Java Aspose.Imaging" atau "Konversi EMF ke SVG di Java."
+**Apa kata kunci ekor panjang untuk Aspose.Imaging?**  
+"Contoh konversi Java Aspose.Imaging" atau "Konversi EMF ke SVG di Java."
 
-4. **Apakah Aspose.Imaging gratis?**
-   - Pustaka ini tersedia berdasarkan lisensi uji coba; fitur lengkap memerlukan pembelian.
+**Apakah Aspose.Imaging gratis?**  
+Pustaka ini tersedia berdasarkan lisensi uji coba; fitur lengkap memerlukan pembelian.
 
-5. **Di mana saya bisa mendapatkan dukungan jika diperlukan?**
-   - Mengunjungi [Forum dukungan Aspose](https://forum.aspose.com/c/imaging/14) untuk bantuan.
+**Di mana saya bisa mendapatkan dukungan jika diperlukan?**  
+Mengunjungi [Forum dukungan Aspose](https://forum.aspose.com/c/imaging/14) untuk bantuan.
 
 ## Sumber daya
 

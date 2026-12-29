@@ -148,16 +148,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie ein Rasterbild mit AdobeDeflate-K
 Bereit, diese Techniken umzusetzen? Probieren Sie sie in Ihren Projekten aus und überzeugen Sie sich selbst von den Vorteilen!
 
 ## FAQ-Bereich
-1. **Was ist AdobeDeflate-Komprimierung?**
-   - Eine Methode zur Reduzierung der TIFF-Dateigröße bei gleichbleibender Qualität durch eine Kombination aus Lempel-Ziv-Welch-Komprimierung (LZW) und Lauflängenkodierung.
-2. **Kann ich Aspose.Imaging mit anderen Bildformaten verwenden?**
-   - Ja, Aspose.Imaging unterstützt eine Vielzahl von Bildformaten, darunter JPEG, PNG, BMP, GIF und mehr.
-3. **Wie beginne ich mit einer kostenlosen Testversion von Aspose.Imaging?**
-   - Laden Sie die kostenlose Version herunter von [Aspose-Release-Seite](https://releases.aspose.com/imaging/net/).
-4. **Was sind einige Best Practices für die Verwendung von Aspose.Imaging in .NET-Anwendungen?**
-   - Entsorgen Sie Bildobjekte immer, um den Speicher effizient zu verwalten und die asynchronen Verarbeitungsfunktionen von .NET zu nutzen.
-5. **Wo finde ich weitere Ressourcen zu Aspose.Imaging?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/imaging/net/) für detaillierte Anleitungen und Beispiele.
+
+**Was ist AdobeDeflate-Komprimierung?**  
+Eine Methode zur Reduzierung der TIFF-Dateigröße bei gleichbleibender Qualität durch eine Kombination aus Lempel-Ziv-Welch-Komprimierung (LZW) und Lauflängenkodierung.
+
+**Kann ich Aspose.Imaging mit anderen Bildformaten verwenden?**  
+Ja, Aspose.Imaging unterstützt eine Vielzahl von Bildformaten, darunter JPEG, PNG, BMP, GIF und mehr.
+
+**Wie beginne ich mit einer kostenlosen Testversion von Aspose.Imaging?**  
+Laden Sie die kostenlose Version herunter von [Aspose-Release-Seite](https://releases.aspose.com/imaging/net/).
+
+**Was sind einige Best Practices für die Verwendung von Aspose.Imaging in .NET-Anwendungen?**  
+Entsorgen Sie Bildobjekte immer, um den Speicher effizient zu verwalten und die asynchronen Verarbeitungsfunktionen von .NET zu nutzen.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Imaging?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/imaging/net/) für detaillierte Anleitungen und Beispiele.
 
 ## Ressourcen
 - **Dokumentation:** [Mehr erfahren](https://reference.aspose.com/imaging/net/)

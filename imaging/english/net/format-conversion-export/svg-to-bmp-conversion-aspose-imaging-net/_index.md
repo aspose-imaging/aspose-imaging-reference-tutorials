@@ -125,16 +125,21 @@ To further enhance your skills with Aspose.Imaging, explore additional functiona
 **Next Steps:** Try implementing this solution in a sample project to reinforce your understanding. Don’t forget to check out our resources for more detailed documentation and support options.
 
 ## FAQ Section
-1. **What is the difference between SVG and BMP formats?**
-   - SVG is a vector format, scalable without loss of quality, while BMP is a raster format suited for fixed-resolution images.
-2. **Can I convert other image types using Aspose.Imaging?**
-   - Yes, Aspose.Imaging supports various formats like JPEG, PNG, TIFF, etc., with similar conversion techniques.
-3. **Is there a way to batch process multiple SVG files at once?**
-   - Absolutely! You can extend the provided code by iterating over a directory of SVG files and applying the same conversion logic.
-4. **What should I do if my output BMP file is distorted?**
-   - Verify your `SvgRasterizationOptions` settings, particularly `PageWidth` and `PageHeight`, to ensure they meet your image requirements.
-5. **How can I enhance performance for high-resolution images?**
-   - Consider optimizing memory usage by processing images in smaller batches or adjusting rasterization parameters to balance quality and performance.
+
+**What is the difference between SVG and BMP formats?**  
+SVG is a vector format, scalable without loss of quality, while BMP is a raster format suited for fixed-resolution images.
+
+**Can I convert other image types using Aspose.Imaging?**  
+Yes, Aspose.Imaging supports various formats like JPEG, PNG, TIFF, etc., with similar conversion techniques.
+
+**Is there a way to batch process multiple SVG files at once?**  
+Absolutely! You can extend the provided code by iterating over a directory of SVG files and applying the same conversion logic.
+
+**What should I do if my output BMP file is distorted?**  
+Verify your `SvgRasterizationOptions` settings, particularly `PageWidth` and `PageHeight`, to ensure they meet your image requirements.
+
+**How can I enhance performance for high-resolution images?**  
+Consider optimizing memory usage by processing images in smaller batches or adjusting rasterization parameters to balance quality and performance.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/imaging/net/)

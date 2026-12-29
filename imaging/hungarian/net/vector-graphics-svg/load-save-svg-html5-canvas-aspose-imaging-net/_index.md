@@ -151,20 +151,20 @@ Készen állsz arra, hogy ezt a tudást a gyakorlatba is átültesd? Próbáld m
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging .NET-hez?**  
-   Egy olyan könyvtár, amely leegyszerűsíti a képfeldolgozási feladatokat, beleértve a képek betöltését és mentését különböző formátumokban, például SVG és HTML5 canvas formátumban.
+**Mi az Aspose.Imaging .NET-hez?**  
+Egy olyan könyvtár, amely leegyszerűsíti a képfeldolgozási feladatokat, beleértve a képek betöltését és mentését különböző formátumokban, például SVG és HTML5 canvas formátumban.
 
-2. **Használhatom az Aspose.Imaging-et különböző platformokon?**  
-   Igen, több .NET környezetet is támogat, például a .NET Frameworköt és a .NET Core-t.
+**Használhatom az Aspose.Imaging-et különböző platformokon?**  
+Igen, több .NET környezetet is támogat, például a .NET Frameworköt és a .NET Core-t.
 
-3. **Hogyan kezelhetem az Aspose.Imaging licencelését?**  
-   Kezdj egy ingyenes próbaverzióval vagy ideiglenes licenccel a weboldalukról, mielőtt teljes licencet vásárolnál.
+**Hogyan kezelhetem az Aspose.Imaging licencelését?**  
+Kezdj egy ingyenes próbaverzióval vagy ideiglenes licenccel a weboldalukról, mielőtt teljes licencet vásárolnál.
 
-4. **Melyek a HTML5 canvas használatának fő előnyei képekhez?**  
-   Skálázhatóságot, interaktivitást és kompatibilitást kínál a modern webböngészők között.
+**Melyek a HTML5 canvas használatának fő előnyei képekhez?**  
+Skálázhatóságot, interaktivitást és kompatibilitást kínál a modern webböngészők között.
 
-5. **Vannak korlátozások az SVG konvertálásra az Aspose.Imagingben?**  
-   Bár hatékonyak, elengedhetetlen, hogy az SVG-fájlok jól formázottak és kompatibilisek legyenek a szabványos specifikációkkal.
+**Vannak korlátozások az SVG konvertálásra az Aspose.Imagingben?**  
+Bár hatékonyak, elengedhetetlen, hogy az SVG-fájlok jól formázottak és kompatibilisek legyenek a szabványos specifikációkkal.
 
 ## Erőforrás
 

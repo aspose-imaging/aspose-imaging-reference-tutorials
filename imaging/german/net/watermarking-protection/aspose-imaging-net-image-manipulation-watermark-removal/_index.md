@@ -141,20 +141,21 @@ In diesem Tutorial haben wir untersucht, wie Sie Aspose.Imaging für .NET nutzen
 Erwägen Sie als nächste Schritte, mit anderen erweiterten Funktionen von Aspose.Imaging zu experimentieren oder diese Funktionen in größere Anwendungen zu integrieren.
 
 ## FAQ-Bereich
-**1. Was ist Aspose.Imaging für .NET?**
-- Es handelt sich um eine Bibliothek, die umfassende Bildbearbeitungsfunktionen in der .NET-Umgebung bereitstellt.
 
-**2. Wie installiere ich Aspose.Imaging?**
-- Installieren Sie es wie oben gezeigt über .NET CLI, Package Manager oder NuGet UI.
+**1. Was ist Aspose.Imaging für .NET?**  
+Es handelt sich um eine Bibliothek, die umfassende Bildbearbeitungsfunktionen in der .NET-Umgebung bereitstellt.
 
-**3. Kann ich Aspose.Imaging für kommerzielle Projekte verwenden?**
-- Ja, aber Sie müssen nach Ablauf der kostenlosen Testphase eine Lizenz erwerben.
+**2. Wie installiere ich Aspose.Imaging?**  
+Installieren Sie es wie oben gezeigt über .NET CLI, Package Manager oder NuGet UI.
 
-**4. Welche Bildformate unterstützt Aspose.Imaging?**
-- Es unterstützt verschiedene Formate, darunter PNG, JPEG, BMP und mehr.
+**3. Kann ich Aspose.Imaging für kommerzielle Projekte verwenden?**  
+Ja, aber Sie müssen nach Ablauf der kostenlosen Testphase eine Lizenz erwerben.
 
-**5. Wie entferne ich mit Aspose.Imaging Wasserzeichen aus Bildern?**
-- Verwenden Sie die `ContentAwareFillWatermarkOptions` mit einer Grafikmaske, um unerwünschte Wasserzeichen gezielt zu entfernen.
+**4. Welche Bildformate unterstützt Aspose.Imaging?**  
+Es unterstützt verschiedene Formate, darunter PNG, JPEG, BMP und mehr.
+
+**5. Wie entferne ich mit Aspose.Imaging Wasserzeichen aus Bildern?**  
+Verwenden Sie die `ContentAwareFillWatermarkOptions` mit einer Grafikmaske, um unerwünschte Wasserzeichen gezielt zu entfernen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Imaging .NET-Referenz](https://reference.aspose.com/imaging/net/)

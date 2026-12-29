@@ -127,20 +127,20 @@ Aspose.Imaging for .NET kullanarak bir görüntüyü nasıl bulanıklaştıraca�
 
 ## SSS Bölümü
 
-1. **Resim yükleme hatalarını nasıl giderebilirim?**
-   - Dosya yolunun doğru ve erişilebilir olduğundan emin olun ve dosyanın bozuk olmadığını doğrulayın.
+**Resim yükleme hatalarını nasıl giderebilirim?**  
+Dosya yolunun doğru ve erişilebilir olduğundan emin olun ve dosyanın bozuk olmadığını doğrulayın.
 
-2. **Bulanıklık yoğunluğunu dinamik olarak ayarlayabilir miyim?**
-   - Evet, değiştirin `GaussianBlurFilterOptions` Farklı efektler elde etmek için yarıçap değerleri.
+**Bulanıklık yoğunluğunu dinamik olarak ayarlayabilir miyim?**  
+Evet, değiştirin `GaussianBlurFilterOptions` Farklı efektler elde etmek için yarıçap değerleri.
 
-3. **Aspose.Imaging büyük ölçekli görüntü işleme için uygun mudur?**
-   - Kesinlikle! Profesyonel ortamlarda performans ve verimlilik için tasarlanmıştır.
+**Aspose.Imaging büyük ölçekli görüntü işleme için uygun mudur?**  
+Kesinlikle! Profesyonel ortamlarda performans ve verimlilik için tasarlanmıştır.
 
-4. **Filtreleri uyguladıktan sonra uygulamam çökerse ne olur?**
-   - İşlemlerden sonra bellek kullanımını kontrol edin ve tüm kaynakların uygun şekilde atıldığından emin olun.
+**Filtreleri uyguladıktan sonra uygulamam çökerse ne olur?**  
+İşlemlerden sonra bellek kullanımını kontrol edin ve tüm kaynakların uygun şekilde atıldığından emin olun.
 
-5. **Aspose.Imaging'in diğer özellikleri hakkında daha fazla bilgi nasıl edinebilirim?**
-   - Keşfedin [resmi belgeler](https://reference.aspose.com/imaging/net/) Ek yetenekler hakkında kapsamlı kılavuzlar için.
+**Aspose.Imaging'in diğer özellikleri hakkında daha fazla bilgi nasıl edinebilirim?**  
+Keşfedin [resmi belgeler](https://reference.aspose.com/imaging/net/) Ek yetenekler hakkında kapsamlı kılavuzlar için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Imaging .NET Referansı](https://reference.aspose.com/imaging/net/)

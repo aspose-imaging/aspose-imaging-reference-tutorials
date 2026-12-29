@@ -182,20 +182,20 @@ Sonraki adımlar arasında Aspose.Imaging kütüphanesinin ek işlevlerinin keş
 
 ## SSS Bölümü
 
-1. **Geçici ehliyet nasıl alınır?**
-   - Ziyaret etmek [Geçici Lisans](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
-   
-2. **Ölçülü lisanslama neyi yönetmeye yardımcı olur?**
-   - API kullanımının izlenmesine ve kontrol edilmesine yardımcı olarak maliyet etkin operasyonlar sağlar.
+**Geçici ehliyet nasıl alınır?**  
+Ziyaret etmek [Geçici Lisans](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
 
-3. **Aspose.Imaging'i diğer Java framework'leriyle entegre edebilir miyim?**
-   - Evet, Spring Boot veya Jakarta EE gibi popüler çerçevelerle sorunsuz bir şekilde entegre olur.
+**Ölçülü lisanslama neyi yönetmeye yardımcı olur?**  
+API kullanımının izlenmesine ve kontrol edilmesine yardımcı olarak maliyet etkin operasyonlar sağlar.
 
-4. **API tüketimini etkili bir şekilde nasıl izlerim?**
-   - Kullanın `Metered.getConsumptionQuantity()` Kullanım takibi için görüntülerin işlenmesinden önce ve sonra uygulanan yöntem.
+**Aspose.Imaging'i diğer Java framework'leriyle entegre edebilir miyim?**  
+Evet, Spring Boot veya Jakarta EE gibi popüler çerçevelerle sorunsuz bir şekilde entegre olur.
 
-5. **Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Ziyaret etmek [Aspose Forum](https://forum.aspose.com/c/imaging/14) Topluluk uzmanlarından yardım isteyin.
+**API tüketimini etkili bir şekilde nasıl izlerim?**  
+Kullanın `Metered.getConsumptionQuantity()` Kullanım takibi için görüntülerin işlenmesinden önce ve sonra uygulanan yöntem.
+
+**Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Ziyaret etmek [Aspose Forum](https://forum.aspose.com/c/imaging/14) Topluluk uzmanlarından yardım isteyin.
 
 ## Kaynaklar
 

@@ -229,20 +229,20 @@ Pronto para implementar esta solução? Experimente e veja como ela aprimora sua
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Imaging para Java?**  
-   É uma biblioteca abrangente projetada para manipulação robusta de imagens em aplicativos Java, suportando vários formatos, incluindo TIFF e JPEG.
+**O que é Aspose.Imaging para Java?**  
+É uma biblioteca abrangente projetada para manipulação robusta de imagens em aplicativos Java, suportando vários formatos, incluindo TIFF e JPEG.
 
-2. **Posso converter outros formatos de imagem usando o Aspose.Imaging?**  
-   Sim, o Aspose.Imaging suporta uma ampla variedade de formatos além de TIFF e JPEG, como PNG, BMP, GIF e muito mais.
+**Posso converter outros formatos de imagem usando o Aspose.Imaging?**  
+Sim, o Aspose.Imaging suporta uma ampla variedade de formatos além de TIFF e JPEG, como PNG, BMP, GIF e muito mais.
 
-3. **Quais são os requisitos de sistema para usar o Aspose.Imaging em Java?**  
-   A biblioteca requer Java 8 ou posterior para funcionar com eficiência.
+**Quais são os requisitos de sistema para usar o Aspose.Imaging em Java?**  
+A biblioteca requer Java 8 ou posterior para funcionar com eficiência.
 
-4. **Como posso lidar com arquivos TIFF grandes sem ter problemas de memória?**  
-   Processe um quadro por vez e garanta que sua JVM tenha espaço de heap suficiente configurado para gerenciar imagens maiores com eficiência.
+**Como posso lidar com arquivos TIFF grandes sem ter problemas de memória?**  
+Processe um quadro por vez e garanta que sua JVM tenha espaço de heap suficiente configurado para gerenciar imagens maiores com eficiência.
 
-5. **Há suporte para processamento em lote de vários arquivos TIFF?**  
-   Com certeza! Você pode percorrer diretórios contendo vários arquivos TIFF e aplicar a mesma lógica de conversão a cada arquivo sequencialmente.
+**Há suporte para processamento em lote de vários arquivos TIFF?**  
+Com certeza! Você pode percorrer diretórios contendo vários arquivos TIFF e aplicar a mesma lógica de conversão a cada arquivo sequencialmente.
 
 ## Recursos
 

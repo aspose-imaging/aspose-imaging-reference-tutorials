@@ -149,16 +149,20 @@ objImage.Save(outputDir);
 
 ## 常见问题解答部分
 
-1. **什么是 Bradley 阈值算法？**
-   - 它是一种局部二值化技术，可根据像素邻域调整阈值以获得更好的结果。
-2. **我可以将 Aspose.Imaging 与其他 .NET 版本一起使用吗？**
-   - 是的，它支持多个 .NET Framework 和 .NET Core 版本。
-3. **如何有效地处理大型图像文件？**
-   - 考虑以更小的块处理图像或优化硬件资源。
-4. **Aspose.Imaging 有哪些许可选项？**
-   - 选项包括免费试用、临时许可证或购买完整许可证。
-5. **在哪里可以找到高级功能的文档？**
-   - 访问 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/net/) 以获得全面的指南和 API 参考。
+**什么是 Bradley 阈值算法？**  
+它是一种局部二值化技术，可根据像素邻域调整阈值以获得更好的结果。
+
+**我可以将 Aspose.Imaging 与其他 .NET 版本一起使用吗？**  
+是的，它支持多个 .NET Framework 和 .NET Core 版本。
+
+**如何有效地处理大型图像文件？**  
+考虑以更小的块处理图像或优化硬件资源。
+
+**Aspose.Imaging 有哪些许可选项？**  
+选项包括免费试用、临时许可证或购买完整许可证。
+
+**在哪里可以找到高级功能的文档？**  
+访问 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/net/) 以获得全面的指南和 API 参考。
 
 ## 资源
 - **文档：** [Aspose.Imaging .NET文档](https://reference.aspose.com/imaging/net/)

@@ -155,20 +155,20 @@ Ya domina la especificación y renderización de fuentes personalizadas mediante
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el uso principal de especificar fuentes personalizadas en imágenes EMF?**
-   - La representación de fuentes personalizadas permite un control preciso sobre la apariencia del texto, algo crucial para la coherencia de la marca y el diseño en distintos medios.
+**¿Cuál es el uso principal de especificar fuentes personalizadas en imágenes EMF?**  
+La representación de fuentes personalizadas permite un control preciso sobre la apariencia del texto, algo crucial para la coherencia de la marca y el diseño en distintos medios.
 
-2. **¿Puedo usar cualquier fuente con Aspose.Imaging?**
-   - Sí, siempre que el archivo de fuente sea accesible dentro de la carpeta de fuentes definida y sea compatible con las capacidades de manejo de fuentes de .NET.
+**¿Puedo usar cualquier fuente con Aspose.Imaging?**  
+Sí, siempre que el archivo de fuente sea accesible dentro de la carpeta de fuentes definida y sea compatible con las capacidades de manejo de fuentes de .NET.
 
-3. **¿Qué debo hacer si mi imagen renderizada se ve distorsionada?**
-   - Verifique las propiedades de la fuente, como el tamaño y los índices de glifos, para detectar inconsistencias o errores en la configuración.
+**¿Qué debo hacer si mi imagen renderizada se ve distorsionada?**  
+Verifique las propiedades de la fuente, como el tamaño y los índices de glifos, para detectar inconsistencias o errores en la configuración.
 
-4. **¿Cómo puedo optimizar el rendimiento al procesar grandes cantidades de imágenes?**
-   - Implemente el almacenamiento en caché, utilice técnicas de transmisión y garantice la eliminación adecuada de los recursos para administrar la memoria de manera eficiente.
+**¿Cómo puedo optimizar el rendimiento al procesar grandes cantidades de imágenes?**  
+Implemente el almacenamiento en caché, utilice técnicas de transmisión y garantice la eliminación adecuada de los recursos para administrar la memoria de manera eficiente.
 
-5. **¿Existen limitaciones en la cantidad de fuentes que puedo utilizar?**
-   - No existe un límite inherente, pero la gestión de recursos se vuelve crucial a medida que aumenta el uso de fuentes.
+**¿Existen limitaciones en la cantidad de fuentes que puedo utilizar?**  
+No existe un límite inherente, pero la gestión de recursos se vuelve crucial a medida que aumenta el uso de fuentes.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/imaging/net/)

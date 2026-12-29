@@ -267,22 +267,20 @@ R : Utilisez les utilitaires de conversion de couleur de la bibliothèque �
 **Q : Y a‑t‑il des pièges lors de l'enregistrement de PNG avec transparence ?**  
 R : Assurez‑vous d'utiliser `PngOptions` et que l'extension du fichier cible soit `.png`. L'enregistrement en JPEG supprimera le canal alpha.
 
-## FAQ
+**Q: Puis‑je utiliser ce code dans un micro‑service Spring Boot ?**  
+R: Oui, Aspose.Imaging est purement Java et fonctionne parfaitement dans Spring Boot, à condition d'inclure la dépendance Maven/Gradle et une licence valide.
 
-**Q : Puis‑je utiliser ce code dans un micro‑service Spring Boot ?**  
-R : Oui, Aspose.Imaging est purement Java et fonctionne parfaitement dans Spring Boot, à condition d'inclure la dépendance Maven/Gradle et une licence valide.
+**Q: La bibliothèque prend‑elle en charge le traitement par lots multi‑thread ?**  
+R: Bien que les instances individuelles de `RasterImage` ne soient pas thread‑safe, vous pouvez traiter les images en parallèle en créant une instance distincte par thread.
 
-**Q : La bibliothèque prend‑elle en charge le traitement par lots multi‑thread ?**  
-R : Bien que les instances individuelles de `RasterImage` ne soient pas thread‑safe, vous pouvez traiter les images en parallèle en créant une instance distincte par thread.
+**Q: Quelle est la taille maximale d'image qu'Aspose.Imaging peut gérer ?**  
+R: La bibliothèque peut diffuser et manipuler des images jusqu'à **500 Mo** sans charger le bitmap complet en mémoire, grâce à son moteur de traitement en tuiles.
 
-**Q : Quelle est la taille maximale d'image qu'Aspose.Imaging peut gérer ?**  
-R : La bibliothèque peut diffuser et manipuler des images jusqu'à **500 Mo** sans charger le bitmap complet en mémoire, grâce à son moteur de traitement en tuiles.
+**Q: Existe‑t‑il un moyen de préserver les métadonnées EXIF lors de l'enregistrement ?**  
+R: Oui, utilisez `image.getMetadata().setExifData(exifData)` avant l'enregistrement ; les métadonnées seront conservées dans le fichier de sortie.
 
-**Q : Existe‑t‑il un moyen de préserver les métadonnées EXIF lors de l'enregistrement ?**  
-R : Oui, utilisez `image.getMetadata().setExifData(exifData)` avant l'enregistrement ; les métadonnées seront conservées dans le fichier de sortie.
-
-**Q : Comment activer l'anti‑aliasing de haute qualité pour les remplissages d'arrière‑plan ?**  
-R : Appelez `image.getGraphics().setSmoothingMode(SmoothingMode.AntiAlias)` avant d'appliquer la couleur d'arrière‑plan.
+**Q: Comment activer l'anti‑aliasing de haute qualité pour les remplissages d'arrière‑plan ?**  
+R: Appelez `image.getGraphics().setSmoothingMode(SmoothingMode.AntiAlias)` avant d'appliquer la couleur d'arrière‑plan.
 
 ## Ressources
 

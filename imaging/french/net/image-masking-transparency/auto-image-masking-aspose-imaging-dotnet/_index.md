@@ -150,7 +150,9 @@ Vous maîtrisez désormais l'implémentation du masquage automatique d'images av
 Découvrez d'autres fonctionnalités d'Aspose.Imaging, comme la conversion et la manipulation d'images. Pensez à l'intégrer à des systèmes plus vastes pour exploiter tout son potentiel.
 Prêt à l'essayer ? Implémentez ces étapes dans vos projets et découvrez la puissance du masquage d'images automatisé avec Aspose.Imaging pour .NET !
 ## Section FAQ
-1. **Quelle est l’utilisation principale du masquage automatique des images dans les applications .NET ?**
-   Le masquage automatique des images permet de séparer le premier plan de l'arrière-plan, idéal pour les images de produits de commerce électronique.
-2. **Comment optimiser les performances lors de l’utilisation d’Aspose.Imaging pour .NET ?**
-   Gérez efficacement les ressources et envisagez un traitement parallèle pour gérer plusieurs tâches simultanément.
+
+**Quelle est l’utilisation principale du masquage automatique des images dans les applications .NET ?**  
+Le masquage automatique des images permet de séparer le premier plan de l'arrière-plan, idéal pour les images de produits de commerce électronique.
+
+**Comment optimiser les performances lors de l’utilisation d’Aspose.Imaging pour .NET ?**  
+Gérez efficacement les ressources et envisagez un traitement parallèle pour gérer plusieurs tâches simultanément.

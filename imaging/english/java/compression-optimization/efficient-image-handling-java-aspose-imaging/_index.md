@@ -236,19 +236,17 @@ A4: Use specific options classes such as `PngOptions`, `JpegOptions`, etc., to c
 **Q5: What should I do if my image processing application is slow?**  
 A5: Ensure you're caching images after loading, resize efficiently using proportional methods, and manage memory effectively by disposing of resources promptly.
 
-## Frequently asked questions
+**Q6: Is Aspose.Imaging suitable for large‑scale batch processing?**  
+A6: Absolutely. By combining caching with streaming APIs, you can process thousands of images with minimal memory overhead.
 
-**Q: Is Aspose.Imaging suitable for large‑scale batch processing?**  
-A: Absolutely. By combining caching with streaming APIs, you can process thousands of images with minimal memory overhead.
+**Q7: Does the library support animated GIF resizing?**  
+A7: Yes, Aspose.Imaging can handle animated formats while preserving frame data during resize operations.
 
-**Q: Does the library support animated GIF resizing?**  
-A: Yes, Aspose.Imaging can handle animated formats while preserving frame data during resize operations.
+**Q8: Can I integrate this workflow into a Spring Boot service?**  
+A8: Certainly. Simply inject the image‑handling code into a service bean and expose REST endpoints for on‑the‑fly optimization.
 
-**Q: Can I integrate this workflow into a Spring Boot service?**  
-A: Certainly. Simply inject the image‑handling code into a service bean and expose REST endpoints for on‑the‑fly optimization.
-
-**Q: Are there any licensing restrictions for development vs. production?**  
-A: The free trial is unrestricted for development and testing. Production deployments require a purchased license or a temporary license for short‑term evaluation.
+**Q9: Are there any licensing restrictions for development vs. production?**  
+A9: The free trial is unrestricted for development and testing. Production deployments require a purchased license or a temporary license for short‑term evaluation.
 
 ## Conclusion
 

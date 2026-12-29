@@ -112,16 +112,22 @@ Durch die Einhaltung dieser Best Practices stellen Sie sicher, dass Ihre Anwendu
 In diesem Tutorial haben wir das Lesen von Pixelwerten aus 16-Bit-TIFF-Bildern mit Aspose.Imaging für .NET erläutert. Sie haben gelernt, wie Sie die Bibliothek einrichten, Pixeldaten lesen und verarbeiten und sie in realen Szenarien anwenden. 
 Erwägen Sie als nächsten Schritt, zusätzliche Funktionen von Aspose.Imaging zu erkunden oder die Integration mit anderen von der Bibliothek unterstützten Bildformaten durchzuführen.
 ## FAQ-Bereich
-1. **Wie gehe ich mit unterschiedlichen TIFF-Bittiefen um?**
-   - Konfigurieren `LoadOptions` um den spezifischen Anforderungen jedes Bildtyps gerecht zu werden.
-2. **Kann ich mehrseitige TIFFs verarbeiten?**
-   - Ja, iterieren Sie durch die Seiten mit den Seitenverarbeitungsmethoden von Aspose.Imaging.
-3. **Was ist, wenn meine Anwendung eine Echtzeitverarbeitung erfordert?**
-   - Optimieren Sie durch die Verwendung asynchroner Vorgänge und effizienter Speicherverwaltungsstrategien.
-4. **Fallen bei gewerblicher Nutzung Lizenzkosten an?**
-   - Eine kostenlose Testversion ist verfügbar. Erwerben Sie eine Lizenz für kommerzielle Anwendungen, um alle Funktionen freizuschalten.
-5. **Wie behebe ich Bildladefehler?**
-   - Stellen Sie den richtigen Dateipfad, die Formatkompatibilität und ausreichende Berechtigungen sicher.
+
+**Wie gehe ich mit unterschiedlichen TIFF-Bittiefen um?**  
+Konfigurieren `LoadOptions` um den spezifischen Anforderungen jedes Bildtyps gerecht zu werden.
+
+**Kann ich mehrseitige TIFFs verarbeiten?**  
+Ja, iterieren Sie durch die Seiten mit den Seitenverarbeitungsmethoden von Aspose.Imaging.
+
+**Was ist, wenn meine Anwendung eine Echtzeitverarbeitung erfordert?**  
+Optimieren Sie durch die Verwendung asynchroner Vorgänge und effizienter Speicherverwaltungsstrategien.
+
+**Fallen bei gewerblicher Nutzung Lizenzkosten an?**  
+Eine kostenlose Testversion ist verfügbar. Erwerben Sie eine Lizenz für kommerzielle Anwendungen, um alle Funktionen freizuschalten.
+
+**Wie behebe ich Bildladefehler?**  
+Stellen Sie den richtigen Dateipfad, die Formatkompatibilität und ausreichende Berechtigungen sicher.
+
 ## Ressourcen
 - [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/net/)
 - [Laden Sie Aspose.Imaging für .NET herunter](https://releases.aspose.com/imaging/net/)

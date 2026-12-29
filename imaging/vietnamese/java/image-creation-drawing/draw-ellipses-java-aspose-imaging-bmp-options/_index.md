@@ -164,20 +164,20 @@ Bước tiếp theo, hãy cân nhắc khám phá các chức năng vẽ khác do
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging là gì?**
-   - Một thư viện Java mạnh mẽ cho các tác vụ xử lý hình ảnh nâng cao.
-   
-2. **Làm thế nào để cài đặt Aspose.Imaging cho dự án của tôi?**
-   - Sử dụng Maven, Gradle hoặc tải trực tiếp từ trang web chính thức.
-   
-3. **Tôi có thể sử dụng Aspose.Imaging cho các dự án thương mại không?**
-   - Có, cần phải có giấy phép nếu muốn sử dụng cho mục đích thương mại dài hạn.
+**Aspose.Imaging là gì?**  
+Một thư viện Java mạnh mẽ cho các tác vụ xử lý hình ảnh nâng cao.
 
-4. **Một số vấn đề phổ biến khi xử lý hình ảnh trong Java là gì?**
-   - Rò rỉ bộ nhớ và hiệu suất chậm có thể xảy ra nếu không quản lý tài nguyên hợp lý.
+**Làm thế nào để cài đặt Aspose.Imaging cho dự án của tôi?**  
+Sử dụng Maven, Gradle hoặc tải trực tiếp từ trang web chính thức.
 
-5. **Làm thế nào để tối ưu hóa hình ảnh khi sử dụng trên web?**
-   - Sử dụng Aspose.Imaging để điều chỉnh độ phân giải và nén hình ảnh hiệu quả.
+**Tôi có thể sử dụng Aspose.Imaging cho các dự án thương mại không?**  
+Có, cần phải có giấy phép nếu muốn sử dụng cho mục đích thương mại dài hạn.
+
+**Một số vấn đề phổ biến khi xử lý hình ảnh trong Java là gì?**  
+Rò rỉ bộ nhớ và hiệu suất chậm có thể xảy ra nếu không quản lý tài nguyên hợp lý.
+
+**Làm thế nào để tối ưu hóa hình ảnh khi sử dụng trên web?**  
+Sử dụng Aspose.Imaging để điều chỉnh độ phân giải và nén hình ảnh hiệu quả.
 
 ## Tài nguyên
 

@@ -169,20 +169,20 @@ Som nästa steg, försök att integrera den här funktionen i ett befintligt pro
 
 ## FAQ-sektion
 
-1. **Kan jag bearbeta TIFF-filer större än 4 GB med Aspose.Imaging?**
-   - Ja, Aspose.Imaging är utformat för att hantera stora filer effektivt.
+**Kan jag bearbeta TIFF-filer större än 4 GB med Aspose.Imaging?**  
+Ja, Aspose.Imaging är utformat för att hantera stora filer effektivt.
 
-2. **Kostar det något att använda Aspose.Imaging?**
-   - Även om biblioteket erbjuder en gratis provperiod kräver fortsatt användning efter provperioden att man köper en licens.
+**Kostar det något att använda Aspose.Imaging?**  
+Även om biblioteket erbjuder en gratis provperiod kräver fortsatt användning efter provperioden att man köper en licens.
 
-3. **Hur felsöker jag fel när jag laddar TIFF-bilder?**
-   - Se till att din sökväg till filen är korrekt och att du har installerat alla beroenden korrekt. Kontrollera om det finns några undantag som genereras under körningen.
+**Hur felsöker jag fel när jag laddar TIFF-bilder?**  
+Se till att din sökväg till filen är korrekt och att du har installerat alla beroenden korrekt. Kontrollera om det finns några undantag som genereras under körningen.
 
-4. **Kan Aspose.Imaging hantera andra bildformat förutom TIFF?**
-   - Absolut! Aspose.Imaging stöder ett brett utbud av bildformat, inklusive JPEG, PNG, BMP och mer.
+**Kan Aspose.Imaging hantera andra bildformat förutom TIFF?**  
+Absolut! Aspose.Imaging stöder ett brett utbud av bildformat, inklusive JPEG, PNG, BMP och mer.
 
-5. **Vilka systemkrav finns det för att använda Aspose.Imaging i Java?**
-   - En kompatibel JDK krävs, tillsammans med en IDE eller kommandoradsverktyg för att köra dina Java-applikationer.
+**Vilka systemkrav finns det för att använda Aspose.Imaging i Java?**  
+En kompatibel JDK krävs, tillsammans med en IDE eller kommandoradsverktyg för att köra dina Java-applikationer.
 
 ## Resurser
 

@@ -141,20 +141,21 @@ Sie haben gelernt, wie Sie Rasterbilder mit Aspose.Imaging für .NET in SVG konv
 Bereit zur Umsetzung? Beginnen Sie noch heute mit der Konvertierung Ihrer Bilder!
 
 ## FAQ-Bereich (H2)
-1. **Welche Dateiformate können mit Aspose.Imaging für .NET konvertiert werden?**
-   - Verschiedene Formate, darunter JPEG, PNG, GIF und mehr.
 
-2. **Kann ich mehrere Bilder gleichzeitig konvertieren?**
-   - Ja, indem Sie über ein Array von Bildpfaden iterieren, wie im Handbuch gezeigt.
+**Welche Dateiformate können mit Aspose.Imaging für .NET konvertiert werden?**  
+Verschiedene Formate, darunter JPEG, PNG, GIF und mehr.
 
-3. **Gibt es bei der Konvertierung in SVG eine Begrenzung der Bildgröße oder -abmessungen?**
-   - Normalerweise nicht. Bei sehr großen Dateien kann die Leistung jedoch beeinträchtigt sein.
+**Kann ich mehrere Bilder gleichzeitig konvertieren?**  
+Ja, indem Sie über ein Array von Bildpfaden iterieren, wie im Handbuch gezeigt.
 
-4. **Wie gehe ich mit Fehlern während der Konvertierung um?**
-   - Verwenden Sie Try-Catch-Blöcke, um Ausnahmen abzufangen und detaillierte Fehlermeldungen zur Fehlerbehebung zu protokollieren.
+**Gibt es bei der Konvertierung in SVG eine Begrenzung der Bildgröße oder -abmessungen?**  
+Normalerweise nicht. Bei sehr großen Dateien kann die Leistung jedoch beeinträchtigt sein.
 
-5. **Unterstützt Aspose.Imaging die Stapelverarbeitung für größere Projekte?**
-   - Ja, es kann mehrere Bilder in einer Schleife oder einem Stapelverarbeitungs-Setup effizient verarbeiten.
+**Wie gehe ich mit Fehlern während der Konvertierung um?**  
+Verwenden Sie Try-Catch-Blöcke, um Ausnahmen abzufangen und detaillierte Fehlermeldungen zur Fehlerbehebung zu protokollieren.
+
+**Unterstützt Aspose.Imaging die Stapelverarbeitung für größere Projekte?**  
+Ja, es kann mehrere Bilder in einer Schleife oder einem Stapelverarbeitungs-Setup effizient verarbeiten.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

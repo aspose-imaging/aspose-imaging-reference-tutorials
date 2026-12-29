@@ -147,16 +147,21 @@ Padroneggiando queste tecniche, è possibile semplificare significativamente i f
 **Prossimi passi**: Implementa questa soluzione in un progetto di esempio o esplora funzionalità aggiuntive come le trasformazioni avanzate delle immagini.
 
 ## Sezione FAQ
-1. **Come posso gestire i formati di immagine non supportati?**
-   - Utilizzare il `else` blocco per generare eccezioni per tipi non supportati.
-2. **Posso applicare impostazioni di rasterizzazione personalizzate?**
-   - Sì, configura le proprietà all'interno di ogni specifico `RasterizationOptions`.
-3. **Qual è la differenza tra SmoothingMode.AntiAlias e SmoothingMode.None?**
-   - AntiAlias attenua i bordi, migliorando la qualità visiva, mentre None mantiene la nitidezza originale.
-4. **Come posso aggiornare Aspose.Imaging nel mio progetto?**
-   - Utilizzare i comandi del gestore pacchetti per aggiornare alla versione più recente.
-5. **Esiste un modo per elaborare in batch più directory?**
-   - Sì, scorrere le directory e applicare la stessa logica in modo ricorsivo.
+
+**Come posso gestire i formati di immagine non supportati?**  
+Utilizzare il `else` blocco per generare eccezioni per tipi non supportati.
+
+**Posso applicare impostazioni di rasterizzazione personalizzate?**  
+Sì, configura le proprietà all'interno di ogni specifico `RasterizationOptions`.
+
+**Qual è la differenza tra SmoothingMode.AntiAlias e SmoothingMode.None?**  
+AntiAlias attenua i bordi, migliorando la qualità visiva, mentre None mantiene la nitidezza originale.
+
+**Come posso aggiornare Aspose.Imaging nel mio progetto?**  
+Utilizzare i comandi del gestore pacchetti per aggiornare alla versione più recente.
+
+**Esiste un modo per elaborare in batch più directory?**  
+Sì, scorrere le directory e applicare la stessa logica in modo ricorsivo.
 
 ## Risorse
 - [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/net/)

@@ -151,16 +151,20 @@ Dans ce tutoriel, vous avez appris à convertir des fichiers CDR en PNG avec Asp
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging ?**
-   - Une bibliothèque complète pour le traitement d'images dans .NET, prenant en charge une large gamme de formats, notamment CDR et PNG.
-2. **Est-il possible de convertir d’autres formats vectoriels en utilisant cette méthode ?**
-   - Oui, Aspose.Imaging prend en charge divers formats de fichiers vectoriels au-delà du CDR, tels que AI et SVG.
-3. **Puis-je utiliser Aspose.Imaging pour des projets commerciaux ?**
-   - Absolument ! Après avoir obtenu une licence, vous pouvez intégrer Aspose.Imaging à des applications open source et commerciales.
-4. **Comment gérer efficacement les conversions par lots volumineux ?**
-   - Tirez parti des méthodes multithreading ou asynchrones pour traiter les images en parallèle, réduisant ainsi le temps de conversion global.
-5. **Que faire si ma sortie PNG manque de transparence après la conversion ?**
-   - Assurer `PngOptions.ColorType` est réglé sur `TruecolorWithAlpha` pour maintenir la transparence du fichier CDR.
+**Qu'est-ce qu'Aspose.Imaging ?**  
+Une bibliothèque complète pour le traitement d'images dans .NET, prenant en charge une large gamme de formats, notamment CDR et PNG.
+
+**Est-il possible de convertir d’autres formats vectoriels en utilisant cette méthode ?**  
+Oui, Aspose.Imaging prend en charge divers formats de fichiers vectoriels au-delà du CDR, tels que AI et SVG.
+
+**Puis-je utiliser Aspose.Imaging pour des projets commerciaux ?**  
+Absolument ! Après avoir obtenu une licence, vous pouvez intégrer Aspose.Imaging à des applications open source et commerciales.
+
+**Comment gérer efficacement les conversions par lots volumineux ?**  
+Tirez parti des méthodes multithreading ou asynchrones pour traiter les images en parallèle, réduisant ainsi le temps de conversion global.
+
+**Que faire si ma sortie PNG manque de transparence après la conversion ?**  
+Assurer `PngOptions.ColorType` est réglé sur `TruecolorWithAlpha` pour maintenir la transparence du fichier CDR.
 
 ## Ressources
 

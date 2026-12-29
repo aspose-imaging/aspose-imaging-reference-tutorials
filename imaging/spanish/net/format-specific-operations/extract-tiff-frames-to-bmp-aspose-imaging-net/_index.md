@@ -148,16 +148,21 @@ Ya aprendió a extraer fotogramas de una imagen TIFF y guardarlos como archivos 
 **Próximos pasos**:Pruebe integrar esta función en un proyecto existente o explore capacidades adicionales de Aspose.Imaging para tareas de procesamiento de imágenes más avanzadas.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es la mejor manera de manejar archivos TIFF grandes?**
-   - Divida el archivo mediante la extracción de cuadros y procese los cuadros individualmente para administrar el uso de la memoria de manera efectiva.
-2. **¿Puedo extraer formatos TIFF no estándar?**
-   - Sí, Aspose.Imaging admite una amplia gama de formatos TIFF; consulte la documentación para casos específicos.
-3. **¿Cómo obtengo una licencia temporal?**
-   - Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno.
-4. **¿Cuáles son los requisitos del sistema para utilizar Aspose.Imaging?**
-   - Asegúrese de tener .NET Framework o .NET Core/5+ instalado en su sistema.
-5. **¿Existe un límite en la cantidad de fotogramas que puedo extraer?**
-   - No hay un límite inherente, pero el rendimiento puede variar según el tamaño de la imagen y los recursos del sistema.
+
+**¿Cuál es la mejor manera de manejar archivos TIFF grandes?**  
+Divida el archivo mediante la extracción de cuadros y procese los cuadros individualmente para administrar el uso de la memoria de manera efectiva.
+
+**¿Puedo extraer formatos TIFF no estándar?**  
+Sí, Aspose.Imaging admite una amplia gama de formatos TIFF; consulte la documentación para casos específicos.
+
+**¿Cómo obtengo una licencia temporal?**  
+Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno.
+
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.Imaging?**  
+Asegúrese de tener .NET Framework o .NET Core/5+ instalado en su sistema.
+
+**¿Existe un límite en la cantidad de fotogramas que puedo extraer?**  
+No hay un límite inherente, pero el rendimiento puede variar según el tamaño de la imagen y los recursos del sistema.
 
 ## Recursos
 - [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/)

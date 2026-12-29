@@ -160,16 +160,20 @@ Al aprovechar las funciones de Aspose.Imaging para .NET, puede tener control tot
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo configurar la duración del cuadro solo para cuadros específicos?**
-   - Usar `((GifFrameBlock)image.Pages[frameIndex]).FrameTime = milliseconds;` para apuntar a cuadros individuales.
-2. **¿Puedo utilizar Aspose.Imaging sin una licencia inicial?**
-   - Sí, comience con una prueba gratuita y luego obtenga una licencia temporal o completa según sea necesario.
-3. **¿Cuáles son los beneficios de configurar el número de bucles en los GIF?**
-   - Permite un control preciso sobre la duración de la reproducción de las animaciones, lo que resulta útil para señales visuales repetitivas.
-4. **¿Es posible eliminar archivos programáticamente después del procesamiento?**
-   - Sí, comprobar la existencia y el uso del archivo `File.Delete()` para eliminarlos automáticamente.
-5. **¿Qué debo tener en cuenta para el rendimiento al utilizar Aspose.Imaging en proyectos grandes?**
-   - Optimice el uso de recursos administrando la memoria de manera eficaz y siguiendo las pautas de .NET.
+**¿Cómo puedo configurar la duración del cuadro solo para cuadros específicos?**  
+Usar `((GifFrameBlock)image.Pages[frameIndex]).FrameTime = milliseconds;` para apuntar a cuadros individuales.
+
+**¿Puedo utilizar Aspose.Imaging sin una licencia inicial?**  
+Sí, comience con una prueba gratuita y luego obtenga una licencia temporal o completa según sea necesario.
+
+**¿Cuáles son los beneficios de configurar el número de bucles en los GIF?**  
+Permite un control preciso sobre la duración de la reproducción de las animaciones, lo que resulta útil para señales visuales repetitivas.
+
+**¿Es posible eliminar archivos programáticamente después del procesamiento?**  
+Sí, comprobar la existencia y el uso del archivo `File.Delete()` para eliminarlos automáticamente.
+
+**¿Qué debo tener en cuenta para el rendimiento al utilizar Aspose.Imaging en proyectos grandes?**  
+Optimice el uso de recursos administrando la memoria de manera eficaz y siguiendo las pautas de .NET.
 
 ## Recursos
 

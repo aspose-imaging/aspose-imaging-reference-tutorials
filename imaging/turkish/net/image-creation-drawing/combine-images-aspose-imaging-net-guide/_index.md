@@ -162,20 +162,20 @@ Artık Aspose.Imaging for .NET kullanarak birden fazla görüntüyü nasıl birl
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging hangi formatları destekliyor?**
-   - BMP, JPEG, PNG, TIFF, GIF ve daha fazlasını içeren geniş bir yelpazeyi destekler.
+**Aspose.Imaging hangi formatları destekliyor?**  
+BMP, JPEG, PNG, TIFF, GIF ve daha fazlasını içeren geniş bir yelpazeyi destekler.
 
-2. **İkiden fazla görseli aynı anda birleştirebilir miyim?**
-   - Evet, koordinatları ve boyutları buna göre ayarlayarak mantığı birden fazla görüntüye uyacak şekilde genişletebilirsiniz.
+**İkiden fazla görseli aynı anda birleştirebilir miyim?**  
+Evet, koordinatları ve boyutları buna göre ayarlayarak mantığı birden fazla görüntüye uyacak şekilde genişletebilirsiniz.
 
-3. **Görüntü işleme sırasında oluşan hataları nasıl düzeltebilirim?**
-   - Hata yönetimi ve günlük kaydı için try-catch bloklarını kullanın ve böylece sorunsuz yürütmeyi garantileyin.
+**Görüntü işleme sırasında oluşan hataları nasıl düzeltebilirim?**  
+Hata yönetimi ve günlük kaydı için try-catch bloklarını kullanın ve böylece sorunsuz yürütmeyi garantileyin.
 
-4. **Aspose.Imaging platformlar arası mı?**
-   - Kesinlikle! Windows, Linux ve macOS dahil olmak üzere .NET'in çalıştırılabileceği her platformu destekler.
+**Aspose.Imaging platformlar arası mı?**  
+Kesinlikle! Windows, Linux ve macOS dahil olmak üzere .NET'in çalıştırılabileceği her platformu destekler.
 
-5. **Lisanslama maliyetleri nelerdir?**
-   - Fiyatlandırma kullanıma göre değişir; bunların [satın alma sayfası](https://purchase.aspose.com/buy) Detaylı planlar için.
+**Lisanslama maliyetleri nelerdir?**  
+Fiyatlandırma kullanıma göre değişir; bunların [satın alma sayfası](https://purchase.aspose.com/buy) Detaylı planlar için.
 
 ## Kaynaklar
 

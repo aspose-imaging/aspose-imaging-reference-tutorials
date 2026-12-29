@@ -181,20 +181,20 @@ Si consiglia di sperimentare diversi formati di immagine ed esplorare librerie a
 
 ## Sezione FAQ
 
-**D1: Posso usare Aspose.Imaging per altri formati di immagine?**
-- Sì, Aspose.Imaging supporta un'ampia gamma di formati immagine oltre a DICOM e PNG.
+**D1: Posso usare Aspose.Imaging per altri formati di immagine?**  
+Sì, Aspose.Imaging supporta un'ampia gamma di formati immagine oltre a DICOM e PNG.
 
-**D2: Come gestisco gli errori durante il caricamento delle immagini?**
-- Utilizzare blocchi try-catch per gestire efficacemente le eccezioni durante il processo di caricamento delle immagini.
+**D2: Come gestisco gli errori durante il caricamento delle immagini?**  
+Utilizzare blocchi try-catch per gestire efficacemente le eccezioni durante il processo di caricamento delle immagini.
 
-**D3: È supportato l'elaborazione batch dei file DICOM?**
-- L'elaborazione batch può essere implementata eseguendo un'iterazione su una directory di file DICOM utilizzando le tecniche standard di gestione dei file Java.
+**D3: È supportato l'elaborazione batch dei file DICOM?**  
+L'elaborazione batch può essere implementata eseguendo un'iterazione su una directory di file DICOM utilizzando le tecniche standard di gestione dei file Java.
 
-**D4: Quali sono i costi di licenza per Aspose.Imaging?**
-- I dettagli sulle licenze e le informazioni sui prezzi possono essere trovati su [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy).
+**D4: Quali sono i costi di licenza per Aspose.Imaging?**  
+I dettagli sulle licenze e le informazioni sui prezzi possono essere trovati su [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy).
 
-**D5: Esistono requisiti di sistema per eseguire Aspose.Imaging?**
-- Assicurati di aver installato un JDK compatibile. Non ci sono vincoli specifici per il sistema operativo, il che lo rende versatile su diverse piattaforme.
+**D5: Esistono requisiti di sistema per eseguire Aspose.Imaging?**  
+Assicurati di aver installato un JDK compatibile. Non ci sono vincoli specifici per il sistema operativo, il che lo rende versatile su diverse piattaforme.
 
 ## Risorse
 

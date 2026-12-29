@@ -152,25 +152,20 @@ Onderneem vandaag nog actie en probeer deze technieken uit in uw eigen beeldproj
 
 ## FAQ-sectie
 
-1. **Wat is histogramnormalisatie?**
+**Wat is histogramnormalisatie?**  
+Met histogramnormalisatie worden de pixelintensiteitswaarden over het gehele bereik herverdeeld, waardoor het contrast en de helderheid van een afbeelding worden verbeterd.
 
-   Met histogramnormalisatie worden de pixelintensiteitswaarden over het gehele bereik herverdeeld, waardoor het contrast en de helderheid van een afbeelding worden verbeterd.
+**Kan Aspose.Imaging Java gebruikt worden voor batchverwerking van afbeeldingen?**  
+Ja, het kan meerdere afbeeldingen efficiënt verwerken met behulp van lusstructuren of parallelle verwerkingsmethoden.
 
-2. **Kan Aspose.Imaging Java gebruikt worden voor batchverwerking van afbeeldingen?**
+**Is er een limiet aan de afbeeldingsgrootte bij gebruik van Aspose.Imaging Java?**  
+De bibliotheek ondersteunt grote afbeeldingen; de prestaties kunnen echter variëren afhankelijk van de beschikbare systeembronnen.
 
-   Ja, het kan meerdere afbeeldingen efficiënt verwerken met behulp van lusstructuren of parallelle verwerkingsmethoden.
+**Hoe kan ik een tijdelijke licentie verkrijgen voor een volledige evaluatie van de functies?**  
+Bezoek [Tijdelijke licentiepagina van Aspose](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
 
-3. **Is er een limiet aan de afbeeldingsgrootte bij gebruik van Aspose.Imaging Java?**
-
-   De bibliotheek ondersteunt grote afbeeldingen; de prestaties kunnen echter variëren afhankelijk van de beschikbare systeembronnen.
-
-4. **Hoe kan ik een tijdelijke licentie verkrijgen voor een volledige evaluatie van de functies?**
-
-   Bezoek [Tijdelijke licentiepagina van Aspose](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
-
-5. **Wat zijn enkele veelvoorkomende problemen bij beeldverwerking in Java?**
-
-   Veelvoorkomende problemen zijn onder andere geheugenlekken als gevolg van onjuiste bronverwerking en onjuiste padconfiguraties, wat leidt tot fouten bij de toegang tot bestanden.
+**Wat zijn enkele veelvoorkomende problemen bij beeldverwerking in Java?**  
+Veelvoorkomende problemen zijn onder andere geheugenlekken als gevolg van onjuiste bronverwerking en onjuiste padconfiguraties, wat leidt tot fouten bij de toegang tot bestanden.
 
 ## Bronnen
 

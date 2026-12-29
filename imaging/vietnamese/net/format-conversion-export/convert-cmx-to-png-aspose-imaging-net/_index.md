@@ -129,16 +129,21 @@ Bạn đã học cách chuyển đổi hình ảnh CMX sang PNG bằng Aspose.Im
 Bạn đã sẵn sàng thử chưa? Hãy áp dụng các bước này vào dự án của bạn và xem kết quả nhé!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể chuyển đổi các định dạng hình ảnh khác bằng Aspose.Imaging không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh để chuyển đổi.
-2. **Làm thế nào để xử lý hình ảnh lớn mà không hết bộ nhớ?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và xử lý hình ảnh theo từng đợt có thể quản lý được.
-3. **Lợi ích của việc chuyển đổi CMX sang PNG là gì?**
-   - PNG cung cấp khả năng nén và hỗ trợ độ trong suốt tốt hơn, lý tưởng để sử dụng trên web.
-4. **Tôi có thể tự động hóa tác vụ xử lý hình ảnh bằng Aspose.Imaging không?**
-   - Hoàn toàn đúng! Aspose.Imaging được thiết kế để tự động hóa quy trình xử lý hình ảnh phức tạp.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Imaging ở đâu?**
-   - Truy cập tài liệu chính thức và diễn đàn hỗ trợ để biết hướng dẫn toàn diện và nhận được sự trợ giúp từ cộng đồng.
+
+**Tôi có thể chuyển đổi các định dạng hình ảnh khác bằng Aspose.Imaging không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh để chuyển đổi.
+
+**Làm thế nào để xử lý hình ảnh lớn mà không hết bộ nhớ?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và xử lý hình ảnh theo từng đợt có thể quản lý được.
+
+**Lợi ích của việc chuyển đổi CMX sang PNG là gì?**  
+PNG cung cấp khả năng nén và hỗ trợ độ trong suốt tốt hơn, lý tưởng để sử dụng trên web.
+
+**Tôi có thể tự động hóa tác vụ xử lý hình ảnh bằng Aspose.Imaging không?**  
+Hoàn toàn đúng! Aspose.Imaging được thiết kế để tự động hóa quy trình xử lý hình ảnh phức tạp.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Imaging ở đâu?**  
+Truy cập tài liệu chính thức và diễn đàn hỗ trợ để biết hướng dẫn toàn diện và nhận được sự trợ giúp từ cộng đồng.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

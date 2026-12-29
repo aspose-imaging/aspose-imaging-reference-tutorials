@@ -126,17 +126,20 @@ Anda telah mempelajari cara mengonversi file SVG ke format SVGZ terkompresi meng
 
 ## Bagian FAQ
 
-1. **Apa itu SVGZ?**
-   - SVGZ adalah versi terkompresi dari file SVG yang mempertahankan kualitas grafik vektor sambil mengurangi ukuran file.
-   
-2. **Dapatkah saya menggunakan Aspose.Imaging secara gratis?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk menguji fitur-fitur dasar.
-3. **Bagaimana cara menangani kumpulan gambar yang besar?**
-   - Optimalkan setiap gambar dan pastikan praktik manajemen memori yang efisien diterapkan.
-4. **Apakah SVGZ didukung secara luas di semua browser?**
-   - Sebagian besar peramban modern mendukung SVGZ; namun, verifikasi kompatibilitas dengan perangkat audiens target Anda.
-5. **Bisakah saya mengompres format gambar lain menggunakan Aspose.Imaging?**
-   - Ya, Aspose.Imaging mendukung berbagai format gambar untuk tugas kompresi dan manipulasi.
+**Apa itu SVGZ?**  
+SVGZ adalah versi terkompresi dari file SVG yang mempertahankan kualitas grafik vektor sambil mengurangi ukuran file.
+
+**Dapatkah saya menggunakan Aspose.Imaging secara gratis?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk menguji fitur-fitur dasar.
+
+**Bagaimana cara menangani kumpulan gambar yang besar?**  
+Optimalkan setiap gambar dan pastikan praktik manajemen memori yang efisien diterapkan.
+
+**Apakah SVGZ didukung secara luas di semua browser?**  
+Sebagian besar peramban modern mendukung SVGZ; namun, verifikasi kompatibilitas dengan perangkat audiens target Anda.
+
+**Bisakah saya mengompres format gambar lain menggunakan Aspose.Imaging?**  
+Ya, Aspose.Imaging mendukung berbagai format gambar untuk tugas kompresi dan manipulasi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/)

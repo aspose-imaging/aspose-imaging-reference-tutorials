@@ -137,16 +137,21 @@ Aspose.Imaging for .NET kullanarak bir görüntüye döndürülmüş metin filig
 **Sonraki Adımlar**Son çıktıyı nasıl etkilediklerini görmek için farklı yazı tipleri, renkler veya dönüş açıları deneyin. Uygulamalarınızı daha da zenginleştirmek için Aspose.Imaging tarafından sunulan diğer özellikleri keşfedin.
 
 ## SSS Bölümü
-1. **Döndürülmüş metin filigranı nedir?**
-   - Bir görselde açılı olarak görünen, genellikle markalama veya koruma amacıyla kullanılan filigran.
-2. **Bu yöntemi diğer görüntü türlerine de uygulayabilir miyim?**
-   - Evet, Aspose.Imaging tarafından desteklenen çeşitli formatlarla çalışır.
-3. **Filigranımın yazı rengini nasıl değiştirebilirim?**
-   - Değiştir `Color` senin mülkün `SolidBrush`.
-4. **Ya görüntü yolum yanlışsa?**
-   - Dosya yollarınızın doğru olduğundan ve uygulamanızdan erişilebilir olduğundan emin olun.
-5. **Bu yöntemi toplu görüntü işleme için kullanabilir miyim?**
-   - Evet, birden fazla dosya arasında geçiş yapabilir ve her birine filigran uygulayabilirsiniz.
+
+**Döndürülmüş metin filigranı nedir?**  
+Bir görselde açılı olarak görünen, genellikle markalama veya koruma amacıyla kullanılan filigran.
+
+**Bu yöntemi diğer görüntü türlerine de uygulayabilir miyim?**  
+Evet, Aspose.Imaging tarafından desteklenen çeşitli formatlarla çalışır.
+
+**Filigranımın yazı rengini nasıl değiştirebilirim?**  
+Değiştir `Color` senin mülkün `SolidBrush`.
+
+**Ya görüntü yolum yanlışsa?**  
+Dosya yollarınızın doğru olduğundan ve uygulamanızdan erişilebilir olduğundan emin olun.
+
+**Bu yöntemi toplu görüntü işleme için kullanabilir miyim?**  
+Evet, birden fazla dosya arasında geçiş yapabilir ve her birine filigran uygulayabilirsiniz.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/imaging/net/)

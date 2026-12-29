@@ -156,16 +156,20 @@ Siap mencoba teknik-teknik ini? Terapkan pada proyek Anda berikutnya dan rasakan
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Imaging for .NET digunakan?**
-   - Digunakan untuk membuat, mengedit, dan mengonversi gambar secara terprogram dalam aplikasi .NET.
-2. **Bagaimana cara menginstal Aspose.Imaging di proyek .NET saya?**
-   - Gunakan .NET CLI atau Package Manager dengan `dotnet add package Aspose.Imaging` atau `Install-Package Aspose.Imaging`.
-3. **Bisakah saya membuat bentuk khusus dalam gambar menggunakan Aspose.Imaging?**
-   - Ya, Anda dapat menggambar berbagai bentuk seperti elips dan poligon menggunakan objek Grafik.
-4. **Apa manfaat penggunaan kuas gradien dalam pemrosesan gambar?**
-   - Kuas gradien menambah daya tarik visual dan kedalaman pada grafis dengan memadukan warna secara halus.
-5. **Bagaimana cara mengelola lisensi untuk Aspose.Imaging?**
-   - Dapatkan uji coba gratis, lisensi sementara, atau beli lisensi penuh tergantung kebutuhan Anda.
+**Untuk apa Aspose.Imaging for .NET digunakan?**  
+Digunakan untuk membuat, mengedit, dan mengonversi gambar secara terprogram dalam aplikasi .NET.
+
+**Bagaimana cara menginstal Aspose.Imaging di proyek .NET saya?**  
+Gunakan .NET CLI atau Package Manager dengan `dotnet add package Aspose.Imaging` atau `Install-Package Aspose.Imaging`.
+
+**Bisakah saya membuat bentuk khusus dalam gambar menggunakan Aspose.Imaging?**  
+Ya, Anda dapat menggambar berbagai bentuk seperti elips dan poligon menggunakan objek Grafik.
+
+**Apa manfaat penggunaan kuas gradien dalam pemrosesan gambar?**  
+Kuas gradien menambah daya tarik visual dan kedalaman pada grafis dengan memadukan warna secara halus.
+
+**Bagaimana cara mengelola lisensi untuk Aspose.Imaging?**  
+Dapatkan uji coba gratis, lisensi sementara, atau beli lisensi penuh tergantung kebutuhan Anda.
 
 ## Sumber daya
 

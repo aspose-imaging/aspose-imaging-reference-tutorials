@@ -145,20 +145,20 @@ Bạn đã sẵn sàng thử chưa? Hãy triển khai giải pháp này vào d�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Mục đích của việc thêm hình thu nhỏ vào dữ liệu EXIF là gì?**
-   - Nhúng hình thu nhỏ trực tiếp vào EXIF giúp quản lý siêu dữ liệu tốt hơn, cho phép xem trước nhanh hơn mà không cần truy cập vào hình ảnh có kích thước đầy đủ.
+**Mục đích của việc thêm hình thu nhỏ vào dữ liệu EXIF là gì?**  
+Nhúng hình thu nhỏ trực tiếp vào EXIF giúp quản lý siêu dữ liệu tốt hơn, cho phép xem trước nhanh hơn mà không cần truy cập vào hình ảnh có kích thước đầy đủ.
 
-2. **Làm thế nào để xử lý bộ nhớ hiệu quả khi xử lý hình ảnh bằng Aspose.Imaging?**
-   - Sử dụng `using` tuyên bố và xử lý tài nguyên ngay sau khi sử dụng.
+**Làm thế nào để xử lý bộ nhớ hiệu quả khi xử lý hình ảnh bằng Aspose.Imaging?**  
+Sử dụng `using` tuyên bố và xử lý tài nguyên ngay sau khi sử dụng.
 
-3. **Tôi có thể xử lý hình ảnh hàng loạt bằng Aspose.Imaging không?**
-   - Có, xử lý hàng loạt được hỗ trợ để xử lý hình ảnh hiệu quả.
+**Tôi có thể xử lý hình ảnh hàng loạt bằng Aspose.Imaging không?**  
+Có, xử lý hàng loạt được hỗ trợ để xử lý hình ảnh hiệu quả.
 
-4. **Tôi có cần giấy phép để sử dụng Aspose.Imaging không?**
-   - Trong khi có bản dùng thử miễn phí hoặc giấy phép tạm thời để đánh giá thì việc sử dụng chính thức đòi hỏi phải mua giấy phép đầy đủ.
+**Tôi có cần giấy phép để sử dụng Aspose.Imaging không?**  
+Trong khi có bản dùng thử miễn phí hoặc giấy phép tạm thời để đánh giá thì việc sử dụng chính thức đòi hỏi phải mua giấy phép đầy đủ.
 
-5. **Lợi ích của việc sử dụng MemoryStream để xử lý hình ảnh là gì?**
-   - Nó cho phép xử lý trong bộ nhớ mà không cần ghi tệp vào đĩa, nâng cao hiệu suất và bảo mật.
+**Lợi ích của việc sử dụng MemoryStream để xử lý hình ảnh là gì?**  
+Nó cho phép xử lý trong bộ nhớ mà không cần ghi tệp vào đĩa, nâng cao hiệu suất và bảo mật.
 
 ## Tài nguyên
 

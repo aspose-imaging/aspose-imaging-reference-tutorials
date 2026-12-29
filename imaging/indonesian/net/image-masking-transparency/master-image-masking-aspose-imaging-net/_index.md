@@ -173,16 +173,21 @@ Saat bekerja dengan pemrosesan gambar, pertimbangkan hal berikut:
 Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara membuat dan memanipulasi topeng gambar menggunakan Aspose.Imaging for .NET. Alat canggih ini menyediakan berbagai fitur yang dapat meningkatkan proyek Anda secara signifikan. Teruslah menjelajahi dokumentasi dan bereksperimen dengan berbagai pengaturan untuk lebih menyempurnakan keterampilan Anda.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Imaging?**
-   - Pustaka lengkap untuk manipulasi gambar dalam aplikasi .NET.
-2. **Bagaimana cara memulai dengan Aspose.Imaging?**
-   - Instal melalui NuGet, atur lisensi, dan mulai coding seperti yang ditunjukkan di atas.
-3. **Bisakah saya menggunakan Aspose.Imaging pada platform apa pun?**
-   - Ya, ini kompatibel dengan berbagai lingkungan .NET.
-4. **Bagaimana jika operasi pemakaian masker saya lambat?**
-   - Mengoptimalkan pengaturan dan memastikan manajemen sumber daya yang efisien.
-5. **Di mana saya dapat menemukan informasi lebih lanjut?**
-   - Kunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/).
+
+**Apa itu Aspose.Imaging?**  
+Pustaka lengkap untuk manipulasi gambar dalam aplikasi .NET.
+
+**Bagaimana cara memulai dengan Aspose.Imaging?**  
+Instal melalui NuGet, atur lisensi, dan mulai coding seperti yang ditunjukkan di atas.
+
+**Bisakah saya menggunakan Aspose.Imaging pada platform apa pun?**  
+Ya, ini kompatibel dengan berbagai lingkungan .NET.
+
+**Bagaimana jika operasi pemakaian masker saya lambat?**  
+Mengoptimalkan pengaturan dan memastikan manajemen sumber daya yang efisien.
+
+**Di mana saya dapat menemukan informasi lebih lanjut?**  
+Kunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/).
 
 ## Sumber daya
 - **Dokumentasi:** [Aspose.Imaging untuk .NET](https://reference.aspose.com/imaging/net/)

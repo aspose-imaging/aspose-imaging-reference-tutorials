@@ -155,20 +155,20 @@ Dê o próximo passo e comece a implementar esta solução em seus projetos hoje
 
 ## Seção de perguntas frequentes
 
-1. **Posso salvar quadros em outros formatos?**
-   - Sim, o Aspose.Imaging oferece suporte a uma ampla variedade de formatos como JPEG, BMP, GIF, etc., usando seus respectivos `ImageOptions`.
+**Posso salvar quadros em outros formatos?**  
+Sim, o Aspose.Imaging oferece suporte a uma ampla variedade de formatos como JPEG, BMP, GIF, etc., usando seus respectivos `ImageOptions`.
 
-2. **se meu arquivo TIFF for muito grande?**
-   - Considere processar a imagem em pedaços menores ou otimizar as configurações de memória do seu ambiente.
+**se meu arquivo TIFF for muito grande?**  
+Considere processar a imagem em pedaços menores ou otimizar as configurações de memória do seu ambiente.
 
-3. **Existe alguma diferença de desempenho entre diferentes versões do .NET ao usar o Aspose.Imaging?**
-   - O desempenho pode variar; é recomendável testar sua configuração específica para determinar a melhor configuração.
+**Existe alguma diferença de desempenho entre diferentes versões do .NET ao usar o Aspose.Imaging?**  
+O desempenho pode variar; é recomendável testar sua configuração específica para determinar a melhor configuração.
 
-4. **Como lidar com arquivos TIFF com perfis de cores incorporados?**
-   - O Aspose.Imaging retém perfis de cores durante o processamento, portanto, eles devem permanecer intactos nos PNGs salvos.
+**Como lidar com arquivos TIFF com perfis de cores incorporados?**  
+O Aspose.Imaging retém perfis de cores durante o processamento, portanto, eles devem permanecer intactos nos PNGs salvos.
 
-5. **Posso usar esta biblioteca para aplicações web?**
-   - Sim, o Aspose.Imaging pode ser usado em projetos ASP.NET, garantindo o tratamento adequado dos dados de imagem no lado do servidor.
+**Posso usar esta biblioteca para aplicações web?**  
+Sim, o Aspose.Imaging pode ser usado em projetos ASP.NET, garantindo o tratamento adequado dos dados de imagem no lado do servidor.
 
 ## Recursos
 

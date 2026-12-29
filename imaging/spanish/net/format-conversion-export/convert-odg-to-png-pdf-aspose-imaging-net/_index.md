@@ -202,9 +202,11 @@ En este tutorial, hemos explorado cómo convertir archivos ODG en imágenes PNG 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un archivo ODG?**
-   - Un archivo OpenDocument Graphic (ODG) es un formato utilizado para gráficos vectoriales, similar a SVG.
-2. **¿Cómo puedo manejar archivos grandes de manera eficiente al convertirlos con Aspose.Imaging?**
-   - Considere procesar archivos en lotes y optimizar el uso de la memoria eliminando objetos rápidamente.
-3. **¿Puedo convertir varios archivos ODG a la vez?**
-   - Sí, puedes iterar sobre una colección de archivos ODG para procesar conversiones por lotes.
+**¿Qué es un archivo ODG?**  
+Un archivo OpenDocument Graphic (ODG) es un formato utilizado para gráficos vectoriales, similar a SVG.
+
+**¿Cómo puedo manejar archivos grandes de manera eficiente al convertirlos con Aspose.Imaging?**  
+Considere procesar archivos en lotes y optimizar el uso de la memoria eliminando objetos rápidamente.
+
+**¿Puedo convertir varios archivos ODG a la vez?**  
+Sí, puedes iterar sobre una colección de archivos ODG para procesar conversiones por lotes.

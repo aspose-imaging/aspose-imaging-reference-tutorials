@@ -126,16 +126,21 @@ Agora você tem um conhecimento sólido de como carregar imagens usando fontes p
 Pronto para implementar essas soluções em seus projetos? Experimente!
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Imaging para .NET?**
-   - Você pode instalá-lo usando o .NET CLI, o Package Manager Console ou a NuGet UI.
-2. **Quais são os benefícios de usar fontes personalizadas com imagens?**
-   - Fontes personalizadas oferecem oportunidades exclusivas de tipografia e branding no processamento de imagens.
-3. **Posso usar esse recurso para processamento em lotes grandes?**
-   - Sim, garanta o gerenciamento de memória ideal para lidar com operações em massa de forma eficiente.
-4. **Como gerencio licenças para o Aspose.Imaging?**
-   - Você pode começar com um teste gratuito ou obter uma licença temporária para uso prolongado.
-5. **Quais são as opções de renderização disponíveis no Aspose.Imaging?**
-   - As opções incluem dicas de renderização de texto e modos de suavização, que afetam a qualidade da saída.
+
+**Como instalo o Aspose.Imaging para .NET?**  
+Você pode instalá-lo usando o .NET CLI, o Package Manager Console ou a NuGet UI.
+
+**Quais são os benefícios de usar fontes personalizadas com imagens?**  
+Fontes personalizadas oferecem oportunidades exclusivas de tipografia e branding no processamento de imagens.
+
+**Posso usar esse recurso para processamento em lotes grandes?**  
+Sim, garanta o gerenciamento de memória ideal para lidar com operações em massa de forma eficiente.
+
+**Como gerencio licenças para o Aspose.Imaging?**  
+Você pode começar com um teste gratuito ou obter uma licença temporária para uso prolongado.
+
+**Quais são as opções de renderização disponíveis no Aspose.Imaging?**  
+As opções incluem dicas de renderização de texto e modos de suavização, que afetam a qualidade da saída.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/imaging/net/)

@@ -144,20 +144,20 @@ Dans les prochaines étapes, envisagez d’explorer davantage de fonctionnalité
 
 ## Section FAQ
 
-**Q1 : Puis-je utiliser Aspose.Imaging avec ASP.NET Core ?**
-- Oui ! Aspose.Imaging est compatible avec divers frameworks .NET, notamment ASP.NET Core.
+**Q1: Puis-je utiliser Aspose.Imaging avec ASP.NET Core ?**  
+Oui ! Aspose.Imaging est compatible avec divers frameworks .NET, notamment ASP.NET Core.
 
-**Q2 : Comment gérer les images sans données EXIF ?**
-- Vérifiez pour `null` sur le `exif` objet pour éviter les exceptions lors de l'accès à des métadonnées inexistantes.
+**Q2: Comment gérer les images sans données EXIF ?**  
+Vérifiez pour `null` sur le `exif` objet pour éviter les exceptions lors de l'accès à des métadonnées inexistantes.
 
-**Q3 : Existe-t-il une limite à la taille des images qu'Aspose.Imaging peut traiter ?**
-- Bien qu'Aspose.Imaging gère efficacement les fichiers volumineux, tenez compte des limites de mémoire de votre environnement pendant le traitement.
+**Q3: Existe-t-il une limite à la taille des images qu'Aspose.Imaging peut traiter ?**  
+Bien qu'Aspose.Imaging gère efficacement les fichiers volumineux, tenez compte des limites de mémoire de votre environnement pendant le traitement.
 
-**Q4 : Puis-je modifier les données EXIF à l’aide d’Aspose.Imaging ?**
-- Oui, vous pouvez à la fois lire et écrire des données EXIF avec Aspose.Imaging pour .NET.
+**Q4: Puis-je modifier les données EXIF à l’aide d’Aspose.Imaging ?**  
+Oui, vous pouvez à la fois lire et écrire des données EXIF avec Aspose.Imaging pour .NET.
 
-**Q5 : Comment résoudre les problèmes d’installation ?**
-- Assurez-vous d'utiliser des versions compatibles d'Aspose.Imaging et de votre environnement .NET. Consultez la documentation officielle ou les forums pour connaître les messages d'erreur spécifiques.
+**Q5: Comment résoudre les problèmes d’installation ?**  
+Assurez-vous d'utiliser des versions compatibles d'Aspose.Imaging et de votre environnement .NET. Consultez la documentation officielle ou les forums pour connaître les messages d'erreur spécifiques.
 
 ## Ressources
 

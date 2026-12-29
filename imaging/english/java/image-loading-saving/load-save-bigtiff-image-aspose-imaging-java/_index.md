@@ -171,20 +171,20 @@ To further enhance your capabilities, explore additional features of Aspose.Imag
 
 ## FAQ Section
 
-1. **What is a BigTIFF file?**
-   - A BigTIFF file is an extension of the TIFF format, allowing for larger file sizes by supporting 64-bit offsets.
+**What is a BigTIFF file?**  
+A BigTIFF file is an extension of the TIFF format, allowing for larger file sizes by supporting 64-bit offsets.
 
-2. **How do I install Aspose.Imaging for Java using Maven or Gradle?**
-   - Add the dependency to your `pom.xml` or `build.gradle` as shown in the setup section.
+**How do I install Aspose.Imaging for Java using Maven or Gradle?**  
+Add the dependency to your `pom.xml` or `build.gradle` as shown in the setup section.
 
-3. **Can I use Aspose.Imaging without a license?**
-   - You can start with a free trial, but some features may be restricted until you acquire a full license.
+**Can I use Aspose.Imaging without a license?**  
+You can start with a free trial, but some features may be restricted until you acquire a full license.
 
-4. **What formats can I save BigTIFF images to using Aspose.Imaging?**
-   - You can convert and save BigTIFF images into various TIFF sub-formats like TiffLzwRgba, as well as other supported image formats by Aspose.Imaging.
+**What formats can I save BigTIFF images to using Aspose.Imaging?**  
+You can convert and save BigTIFF images into various TIFF sub-formats like TiffLzwRgba, as well as other supported image formats by Aspose.Imaging.
 
-5. **How do I handle errors when loading or saving images with Aspose.Imaging?**
-   - Use try-catch blocks to manage exceptions effectively, ensuring your application handles file-related issues gracefully.
+**How do I handle errors when loading or saving images with Aspose.Imaging?**  
+Use try-catch blocks to manage exceptions effectively, ensuring your application handles file-related issues gracefully.
 
 ## Resources
 

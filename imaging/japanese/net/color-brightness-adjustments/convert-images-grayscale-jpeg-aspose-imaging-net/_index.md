@@ -137,20 +137,21 @@ Aspose.Imaging for .NET を使用して画像をグレースケール JPEG に�
 もっと深く掘り下げてみませんか？これらのテクニックを今すぐ実践してみましょう！
 
 ## FAQセクション
-1. **Aspose.Imaging を使用して画像を JPEG 以外の形式に変換できますか?**
-   はい、Aspose.Imaging は PNG、BMP、TIFF などのさまざまな画像形式をサポートしています。
 
-2. **画像変換中に例外を処理するにはどうすればよいですか?**
-   適切なエラー管理を行うには、画像処理コードの周囲に try-catch ブロックを使用します。
+**Aspose.Imaging を使用して画像を JPEG 以外の形式に変換できますか?**  
+はい、Aspose.Imaging は PNG、BMP、TIFF などのさまざまな画像形式をサポートしています。
 
-3. **Aspose.Imaging を実行するためのシステム要件は何ですか?**
-   十分なメモリ リソースを備えた .NET Framework または .NET Core がインストールされていることを確認します。
+**画像変換中に例外を処理するにはどうすればよいですか?**  
+適切なエラー管理を行うには、画像処理コードの周囲に try-catch ブロックを使用します。
 
-4. **Aspose.Imaging は商用環境で使用できますか?**
-   はい、ライセンスを購入すれば、あらゆる制作現場で活用できます。
+**Aspose.Imaging を実行するためのシステム要件は何ですか?**  
+十分なメモリ リソースを備えた .NET Framework または .NET Core がインストールされていることを確認します。
 
-5. **Aspose.Imaging の問題のトラブルシューティングに利用できるサポートはありますか?**
-   はい、助けを求めることができます [Asposeフォーラム](https://forum。aspose.com/c/imaging/10).
+**Aspose.Imaging は商用環境で使用できますか?**  
+はい、ライセンスを購入すれば、あらゆる制作現場で活用できます。
+
+**Aspose.Imaging の問題のトラブルシューティングに利用できるサポートはありますか?**  
+はい、助けを求めることができます [Asposeフォーラム](https://forum。aspose.com/c/imaging/10).
 
 ## リソース
 - **ドキュメント:** https://reference.aspose.com/imaging/net/

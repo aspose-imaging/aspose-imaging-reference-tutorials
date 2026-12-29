@@ -131,20 +131,20 @@ Becerilerinizi daha da geliştirmek için:
 
 ## SSS Bölümü
 
-**1. Aspose.Imaging for .NET nedir?**
-- Geliştiricilerin .NET uygulamaları içerisinde format dönüşümleri de dahil olmak üzere görüntü işleme görevlerini yönetmelerine olanak tanıyan bir kütüphane.
+**1. Aspose.Imaging for .NET nedir?**  
+Geliştiricilerin .NET uygulamaları içerisinde format dönüşümleri de dahil olmak üzere görüntü işleme görevlerini yönetmelerine olanak tanıyan bir kütüphane.
 
-**2. Aspose.Imaging'i nasıl kurarım?**
-- NuGet Paket Yöneticisi aracılığıyla veya .NET CLI kullanarak yükleyebilirsiniz. `dotnet add package Aspose.Imaging`.
+**2. Aspose.Imaging'i nasıl kurarım?**  
+NuGet Paket Yöneticisi aracılığıyla veya .NET CLI kullanarak yükleyebilirsiniz. `dotnet add package Aspose.Imaging`.
 
-**3. BMP dışındaki resimleri PNG'ye dönüştürebilir miyim?**
-- Evet, Aspose.Imaging dönüştürme için geniş yelpazede görüntü formatlarını destekler.
+**3. BMP dışındaki resimleri PNG'ye dönüştürebilir miyim?**  
+Evet, Aspose.Imaging dönüştürme için geniş yelpazede görüntü formatlarını destekler.
 
-**4. Aspose.Imaging'i üretimde kullanmak için lisansa ihtiyacım var mı?**
-- Ticari uygulamalar için satın alınmış veya geçici bir lisansa ihtiyacınız olacak.
+**4. Aspose.Imaging'i üretimde kullanmak için lisansa ihtiyacım var mı?**  
+Ticari uygulamalar için satın alınmış veya geçici bir lisansa ihtiyacınız olacak.
 
-**5. Aspose.Imaging kullanımında karşılaşılan yaygın sorunlar nelerdir?**
-- Yaygın sorunlar arasında yanlış dosya yolları ve lisans hataları yer alır; her ikisinin de sorunsuz çalışması için doğru şekilde ayarlandığından emin olun.
+**5. Aspose.Imaging kullanımında karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları ve lisans hataları yer alır; her ikisinin de sorunsuz çalışması için doğru şekilde ayarlandığından emin olun.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Imaging .NET Belgeleri](https://reference.aspose.com/imaging/net/)

@@ -167,20 +167,20 @@ Sẵn sàng nâng cao kỹ năng xử lý hình ảnh của bạn lên một t�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý hình ảnh lớn mà không hết bộ nhớ?**
-   - Sử dụng `setBufferSizeHint()` để quản lý việc sử dụng bộ nhớ một cách hiệu quả.
+**Làm thế nào để xử lý hình ảnh lớn mà không hết bộ nhớ?**  
+Sử dụng `setBufferSizeHint()` để quản lý việc sử dụng bộ nhớ một cách hiệu quả.
 
-2. **Có thể sử dụng Aspose.Imaging để xử lý hàng loạt không?**
-   - Có, bạn có thể lặp qua nhiều tệp và áp dụng các bước xử lý giống nhau.
+**Có thể sử dụng Aspose.Imaging để xử lý hàng loạt không?**  
+Có, bạn có thể lặp qua nhiều tệp và áp dụng các bước xử lý giống nhau.
 
-3. **Lợi ích của việc sử dụng phương pháp dithering FloydSteinberg là gì?**
-   - Nó làm giảm hiện tượng dải màu và tạo ra độ dốc mượt mà hơn trong hình ảnh.
+**Lợi ích của việc sử dụng phương pháp dithering FloydSteinberg là gì?**  
+Nó làm giảm hiện tượng dải màu và tạo ra độ dốc mượt mà hơn trong hình ảnh.
 
-4. **Aspose.Imaging có phù hợp cho các ứng dụng thời gian thực không?**
-   - Mặc dù được tối ưu hóa về hiệu suất, hãy cân nhắc đến những hạn chế về tài nguyên khi sử dụng trong các tình huống thời gian thực.
+**Aspose.Imaging có phù hợp cho các ứng dụng thời gian thực không?**  
+Mặc dù được tối ưu hóa về hiệu suất, hãy cân nhắc đến những hạn chế về tài nguyên khi sử dụng trong các tình huống thời gian thực.
 
-5. **Làm thế nào để tôi có được giấy phép thử nghiệm tạm thời?**
-   - Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu cấp giấy phép tạm thời.
+**Làm thế nào để tôi có được giấy phép thử nghiệm tạm thời?**  
+Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu cấp giấy phép tạm thời.
 
 ## Tài nguyên
 

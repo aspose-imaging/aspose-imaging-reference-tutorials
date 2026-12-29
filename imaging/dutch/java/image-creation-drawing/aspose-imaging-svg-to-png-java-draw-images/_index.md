@@ -209,20 +209,20 @@ Overweeg om de verdere functies van Aspose.Imaging te verkennen om nog meer moge
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Imaging voor Java?**
-   - Een krachtige beeldbibliotheek die geavanceerde mogelijkheden voor beeldmanipulatie biedt, inclusief ondersteuning voor een breed scala aan formaten.
+**Wat is Aspose.Imaging voor Java?**  
+Een krachtige beeldbibliotheek die geavanceerde mogelijkheden voor beeldmanipulatie biedt, inclusief ondersteuning voor een breed scala aan formaten.
 
-2. **Kan ik met Aspose.Imaging ook andere vectorformaten dan SVG converteren?**
-   - Ja, het ondersteunt verschillende vector- en rasterafbeeldingformaten, zoals EPS, EMF, BMP, TIFF en meer.
+**Kan ik met Aspose.Imaging ook andere vectorformaten dan SVG converteren?**  
+Ja, het ondersteunt verschillende vector- en rasterafbeeldingformaten, zoals EPS, EMF, BMP, TIFF en meer.
 
-3. **Hoe ga ik om met licentieproblemen met Aspose.Imaging?**
-   - kunt een tijdelijke licentie voor evaluatie verkrijgen of rechtstreeks via hun website een abonnement aanschaffen.
+**Hoe ga ik om met licentieproblemen met Aspose.Imaging?**  
+kunt een tijdelijke licentie voor evaluatie verkrijgen of rechtstreeks via hun website een abonnement aanschaffen.
 
-4. **Wat zijn veelvoorkomende valkuilen bij het converteren van afbeeldingen?**
-   - Zorg ervoor dat de invoerbestandspaden correct zijn en beheer geheugenbronnen efficiënt om lekken te voorkomen.
+**Wat zijn veelvoorkomende valkuilen bij het converteren van afbeeldingen?**  
+Zorg ervoor dat de invoerbestandspaden correct zijn en beheer geheugenbronnen efficiënt om lekken te voorkomen.
 
-5. **Is het mogelijk om de beeldkwaliteit aan te passen tijdens de conversie?**
-   - Ja, door rasteropties zoals resolutie en kleurdiepte aan te passen voor optimale resultaten.
+**Is het mogelijk om de beeldkwaliteit aan te passen tijdens de conversie?**  
+Ja, door rasteropties zoals resolutie en kleurdiepte aan te passen voor optimale resultaten.
 
 ## Bronnen
 

@@ -154,20 +154,20 @@ Gotowy, aby to wypróbować? Wdróż to, czego nauczyłeś się dzisiaj i zobacz
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Imaging for Java?**
-   - Aspose.Imaging for Java to wszechstronna biblioteka do przetwarzania obrazów w różnych formatach, idealna dla programistów potrzebujących zaawansowanych funkcji do obróbki obrazów.
+**Do czego służy Aspose.Imaging for Java?**  
+Aspose.Imaging for Java to wszechstronna biblioteka do przetwarzania obrazów w różnych formatach, idealna dla programistów potrzebujących zaawansowanych funkcji do obróbki obrazów.
 
-2. **Czy mogę konwertować inne formaty obrazów za pomocą Aspose.Imaging?**
-   - Tak, Aspose.Imaging obsługuje szeroką gamę formatów obrazów poza ICO i TIFF.
+**Czy mogę konwertować inne formaty obrazów za pomocą Aspose.Imaging?**  
+Tak, Aspose.Imaging obsługuje szeroką gamę formatów obrazów poza ICO i TIFF.
 
-3. **Czy istnieje wsparcie dla przetwarzania wsadowego obrazów?**
-   - Aspose.Imaging udostępnia narzędzia umożliwiające efektywną obsługę wielu plików dzięki możliwościom przetwarzania wsadowego.
+**Czy istnieje wsparcie dla przetwarzania wsadowego obrazów?**  
+Aspose.Imaging udostępnia narzędzia umożliwiające efektywną obsługę wielu plików dzięki możliwościom przetwarzania wsadowego.
 
-4. **Jak obsługiwać duże obrazy za pomocą Aspose.Imaging?**
-   - Wykorzystaj efektywne techniki zarządzania pamięcią, takie jak strumieniowe przesyłanie danych lub używanie zoptymalizowanych rozmiarów obrazów.
+**Jak obsługiwać duże obrazy za pomocą Aspose.Imaging?**  
+Wykorzystaj efektywne techniki zarządzania pamięcią, takie jak strumieniowe przesyłanie danych lub używanie zoptymalizowanych rozmiarów obrazów.
 
-5. **Jakie są ograniczenia bezpłatnej wersji próbnej?**
-   - Bezpłatny okres próbny może nakładać ograniczenia na niektóre funkcje; uzyskanie tymczasowej licencji może zapewnić pełny dostęp na czas testowania.
+**Jakie są ograniczenia bezpłatnej wersji próbnej?**  
+Bezpłatny okres próbny może nakładać ograniczenia na niektóre funkcje; uzyskanie tymczasowej licencji może zapewnić pełny dostęp na czas testowania.
 
 ## Zasoby
 

@@ -189,20 +189,20 @@ Prova a implementare questa soluzione nel tuo prossimo progetto per vedere come 
 
 ## Sezione FAQ
 
-1. **Che cosa è un tracciato di ritaglio e perché è importante?**
-   - Un tracciato di ritaglio definisce la forma di un oggetto in un'immagine per consentirne la modifica o il ritaglio precisi. È fondamentale per una perfetta integrazione con i software di grafica.
+**Che cosa è un tracciato di ritaglio e perché è importante?**  
+Un tracciato di ritaglio definisce la forma di un oggetto in un'immagine per consentirne la modifica o il ritaglio precisi. È fondamentale per una perfetta integrazione con i software di grafica.
 
-2. **Come faccio a installare Aspose.Imaging per .NET?**
-   - È possibile utilizzare .NET CLI, Package Manager Console o NuGet UI per aggiungere Aspose.Imaging come dipendenza.
+**Come faccio a installare Aspose.Imaging per .NET?**  
+È possibile utilizzare .NET CLI, Package Manager Console o NuGet UI per aggiungere Aspose.Imaging come dipendenza.
 
-3. **Posso estrarre i percorsi da qualsiasi immagine TIFF?**
-   - I percorsi possono essere estratti se presenti nelle risorse del file TIFF. Non tutte le immagini contengono queste risorse per impostazione predefinita.
+**Posso estrarre i percorsi da qualsiasi immagine TIFF?**  
+I percorsi possono essere estratti se presenti nelle risorse del file TIFF. Non tutte le immagini contengono queste risorse per impostazione predefinita.
 
-4. **Quali sono alcuni problemi comuni durante la creazione di tracciati di ritaglio?**
-   - Valori di coordinate errati o record di percorso non configurati correttamente possono causare errori. Assicurati che le tue coordinate formino un percorso valido.
+**Quali sono alcuni problemi comuni durante la creazione di tracciati di ritaglio?**  
+Valori di coordinate errati o record di percorso non configurati correttamente possono causare errori. Assicurati che le tue coordinate formino un percorso valido.
 
-5. **Come posso ottimizzare le prestazioni con Aspose.Imaging?**
-   - Gestire la memoria in modo efficace, utilizzare l'elaborazione asincrona ove possibile e prendere in considerazione le operazioni batch per set di dati di grandi dimensioni.
+**Come posso ottimizzare le prestazioni con Aspose.Imaging?**  
+Gestire la memoria in modo efficace, utilizzare l'elaborazione asincrona ove possibile e prendere in considerazione le operazioni batch per set di dati di grandi dimensioni.
 
 ## Risorse
 - **Documentazione:** [Riferimento Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

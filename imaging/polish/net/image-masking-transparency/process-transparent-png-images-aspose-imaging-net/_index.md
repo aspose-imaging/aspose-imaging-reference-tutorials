@@ -143,16 +143,21 @@ tym samouczku nauczyłeś się, jak załadować obraz PNG, wyodrębnić i manipu
 Spróbuj wdrożyć te funkcje w swoim kolejnym projekcie, aby zobaczyć, jak Aspose.Imaging dla .NET może usprawnić zadania przetwarzania obrazu. Podziel się swoimi doświadczeniami lub zadaj pytania w [Forum Aspose](https://forum.aspose.com/c/imaging/14) jeśli napotkasz jakiekolwiek trudności.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Imaging dla .NET?**
-   - Kompleksowa biblioteka przeznaczona do obsługi różnorodnych zadań przetwarzania obrazu, obsługująca wiele formatów, w tym PNG z przezroczystością.
-2. **Czy mogę używać Aspose.Imaging w projektach komercyjnych?**
-   - Tak, ale upewnij się, że posiadasz odpowiednią licencję na użytkowanie produkcyjne.
-3. **Jak zainstalować Aspose.Imaging za pomocą interfejsu użytkownika NuGet Package Manager?**
-   - Wyszukaj „Aspose.Imaging” i kliknij przycisk Instaluj, aby dodać go do swojego projektu.
-4. **Jakie są wymagania systemowe dla korzystania z Aspose.Imaging?**
-   - Wymagany jest .NET Framework lub Core w wersji 3.0 lub nowszej, w zależności od informacji o zgodności zamieszczonych w dokumentacji Aspose.
-5. **Jak zastosować ustawienia przezroczystości w obrazie PNG?**
-   - Używać `PngImage` aby ustawić przezroczyste kolory i zapisać je z dostosowanymi ustawieniami.
+
+**Czym jest Aspose.Imaging dla .NET?**  
+Kompleksowa biblioteka przeznaczona do obsługi różnorodnych zadań przetwarzania obrazu, obsługująca wiele formatów, w tym PNG z przezroczystością.
+
+**Czy mogę używać Aspose.Imaging w projektach komercyjnych?**  
+Tak, ale upewnij się, że posiadasz odpowiednią licencję na użytkowanie produkcyjne.
+
+**Jak zainstalować Aspose.Imaging za pomocą interfejsu użytkownika NuGet Package Manager?**  
+Wyszukaj „Aspose.Imaging” i kliknij przycisk Instaluj, aby dodać go do swojego projektu.
+
+**Jakie są wymagania systemowe dla korzystania z Aspose.Imaging?**  
+Wymagany jest .NET Framework lub Core w wersji 3.0 lub nowszej, w zależności od informacji o zgodności zamieszczonych w dokumentacji Aspose.
+
+**Jak zastosować ustawienia przezroczystości w obrazie PNG?**  
+Używać `PngImage` aby ustawić przezroczyste kolory i zapisać je z dostosowanymi ustawieniami.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/imaging/net/)

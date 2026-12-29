@@ -209,20 +209,20 @@ Ezután érdemes lehet az Aspose.Imaging fejlettebb funkcióit is felfedezni, va
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging Java-hoz?**
-   - Egy hatékony könyvtár Java alkalmazások képeinek kezeléséhez és manipulálásához.
+**Mi az Aspose.Imaging Java-hoz?**  
+Egy hatékony könyvtár Java alkalmazások képeinek kezeléséhez és manipulálásához.
 
-2. **Hogyan kezelhetem hatékonyan a nagy TIFF fájlokat?**
-   - Kisebb részletekben dolgozd fel őket, és gondosan kezeld az erőforrásokat a memóriaproblémák elkerülése érdekében.
+**Hogyan kezelhetem hatékonyan a nagy TIFF fájlokat?**  
+Kisebb részletekben dolgozd fel őket, és gondosan kezeld az erőforrásokat a memóriaproblémák elkerülése érdekében.
 
-3. **Vissza tudom állítani az összes adatot egy sérült TIFF képről?**
-   - Bár az Aspose.Imaging maximalizálja a helyreállítást, a mérték a sérülés szintjétől függ.
+**Vissza tudom állítani az összes adatot egy sérült TIFF képről?**  
+Bár az Aspose.Imaging maximalizálja a helyreállítást, a mérték a sérülés szintjétől függ.
 
-4. **Alkalmas az Aspose.Imaging kereskedelmi célú felhasználásra?**
-   - Igen, megfelelő licenceléssel ideális professzionális és vállalati alkalmazásokhoz.
+**Alkalmas az Aspose.Imaging kereskedelmi célú felhasználásra?**  
+Igen, megfelelő licenceléssel ideális professzionális és vállalati alkalmazásokhoz.
 
-5. **Hol találok további forrásokat az Aspose.Imagingről?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/imaging/java/) és a [támogatási fórum](https://forum.aspose.com/c/imaging/14) részletes útmutatókért és közösségi segítségért.
+**Hol találok további forrásokat az Aspose.Imagingről?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/imaging/java/) és a [támogatási fórum](https://forum.aspose.com/c/imaging/14) részletes útmutatókért és közösségi segítségért.
 
 ## Erőforrás
 

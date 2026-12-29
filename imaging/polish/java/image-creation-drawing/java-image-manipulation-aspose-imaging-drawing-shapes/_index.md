@@ -208,20 +208,20 @@ Gotowy na kolejny krok? Spróbuj wdrożyć te umiejętności we własnych projek
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Imaging for Java?**
-   - To potężna biblioteka do obróbki obrazów, obsługująca różne formaty i oferująca rozbudowane narzędzia do rysowania.
-   
-2. **Czy mogę dostosować głębię kolorów za pomocą Aspose.Imaging?**
-   - Tak! Ustawiając bity na piksel za pomocą `setBitsPerPixel()`, możesz określić jakość kolorów swoich obrazów.
+**Do czego służy Aspose.Imaging for Java?**  
+To potężna biblioteka do obróbki obrazów, obsługująca różne formaty i oferująca rozbudowane narzędzia do rysowania.
 
-3. **Jak radzić sobie z wieloma kształtami na jednym obrazie?**
-   - Używać `GraphicsPath` I `Figure` aby sprawnie organizować i zarządzać wieloma kształtami.
+**Czy mogę dostosować głębię kolorów za pomocą Aspose.Imaging?**  
+Tak! Ustawiając bity na piksel za pomocą `setBitsPerPixel()`, możesz określić jakość kolorów swoich obrazów.
 
-4. **Czy można wypełniać ścieżki różnymi wzorami?**
-   - Absolutnie! `HatchBrush` umożliwia różne tła, kolory pierwszego planu i style kreskowania.
+**Jak radzić sobie z wieloma kształtami na jednym obrazie?**  
+Używać `GraphicsPath` I `Figure` aby sprawnie organizować i zarządzać wieloma kształtami.
 
-5. **Jakie są najlepsze praktyki dotyczące zapisywania obrazów w Aspose.Imaging?**
-   - Upewnij się, że określono prawidłową ścieżkę pliku i efektywnie zarządzaj zasobami, korzystając z opcji try-with-resources.
+**Czy można wypełniać ścieżki różnymi wzorami?**  
+Absolutnie! `HatchBrush` umożliwia różne tła, kolory pierwszego planu i style kreskowania.
+
+**Jakie są najlepsze praktyki dotyczące zapisywania obrazów w Aspose.Imaging?**  
+Upewnij się, że określono prawidłową ścieżkę pliku i efektywnie zarządzaj zasobami, korzystając z opcji try-with-resources.
 
 ## Zasoby
 

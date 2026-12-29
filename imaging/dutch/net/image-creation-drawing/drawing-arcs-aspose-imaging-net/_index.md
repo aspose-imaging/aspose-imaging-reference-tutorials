@@ -154,20 +154,20 @@ Naarmate u meer vertrouwd raakt met Aspose.Imaging, kunt u overwegen om andere f
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Imaging voor .NET?**
-   - Het is een uitgebreide beeldverwerkingsbibliotheek die verschillende bewerkingen ondersteunt, waaronder het tekenen van bogen.
+**Wat is Aspose.Imaging voor .NET?**  
+Het is een uitgebreide beeldverwerkingsbibliotheek die verschillende bewerkingen ondersteunt, waaronder het tekenen van bogen.
 
-2. **Kan ik Aspose.Imaging gebruiken op Linux of macOS?**
-   - Ja, het is platformonafhankelijk en kan worden gebruikt met elke omgeving die .NET Core ondersteunt.
+**Kan ik Aspose.Imaging gebruiken op Linux of macOS?**  
+Ja, het is platformonafhankelijk en kan worden gebruikt met elke omgeving die .NET Core ondersteunt.
 
-3. **Hoe beheer ik de licenties voor Aspose.Imaging?**
-   - Begin met een gratis proefperiode en vraag indien nodig een tijdelijke licentie aan. Voor commerciële projecten kunt u een licentie aanschaffen.
+**Hoe beheer ik de licenties voor Aspose.Imaging?**  
+Begin met een gratis proefperiode en vraag indien nodig een tijdelijke licentie aan. Voor commerciële projecten kunt u een licentie aanschaffen.
 
-4. **Welke afbeeldingformaten worden ondersteund door Aspose.Imaging?**
-   - Het ondersteunt BMP, PNG, JPEG, GIF, TIFF en meer.
+**Welke afbeeldingformaten worden ondersteund door Aspose.Imaging?**  
+Het ondersteunt BMP, PNG, JPEG, GIF, TIFF en meer.
 
-5. **Hoe kan ik de prestaties optimaliseren bij het gebruik van Aspose.Imaging?**
-   - Gooi objecten zo snel mogelijk weg en volg de aanbevolen procedures voor .NET-geheugenbeheer.
+**Hoe kan ik de prestaties optimaliseren bij het gebruik van Aspose.Imaging?**  
+Gooi objecten zo snel mogelijk weg en volg de aanbevolen procedures voor .NET-geheugenbeheer.
 
 ## Bronnen
 

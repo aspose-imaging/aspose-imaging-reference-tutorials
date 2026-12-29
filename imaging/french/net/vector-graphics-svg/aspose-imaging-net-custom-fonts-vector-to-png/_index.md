@@ -194,17 +194,17 @@ Prochaines étapes ? Essayez d'intégrer ces fonctionnalités dans un exemple d
 
 ## Section FAQ
 
-**1. Comment gérer les polices manquantes dans les répertoires personnalisés ?**
-- Assurez-vous que toutes les polices requises sont présentes dans le dossier spécifié ; sinon, le rendu du texte risque de ne pas se produire comme prévu.
+**1. Comment gérer les polices manquantes dans les répertoires personnalisés ?**  
+Assurez-vous que toutes les polices requises sont présentes dans le dossier spécifié ; sinon, le rendu du texte risque de ne pas se produire comme prévu.
 
-**2. Puis-je exporter des fichiers SVG directement à l'aide d'Aspose.Imaging ?**
-- Oui, Aspose.Imaging prend en charge la conversion directe de SVG en PNG et d'autres formats.
+**2. Puis-je exporter des fichiers SVG directement à l'aide d'Aspose.Imaging ?**  
+Oui, Aspose.Imaging prend en charge la conversion directe de SVG en PNG et d'autres formats.
 
-**3. Que faire si ma sortie PNG apparaît déformée après la conversion ?**
-- Vérifiez les paramètres de rastérisation vectorielle tels que les dimensions de la page et la résolution ; ajustez-les pour qu'ils correspondent à l'échelle du fichier d'origine.
+**3. Que faire si ma sortie PNG apparaît déformée après la conversion ?**  
+Vérifiez les paramètres de rastérisation vectorielle tels que les dimensions de la page et la résolution ; ajustez-les pour qu'ils correspondent à l'échelle du fichier d'origine.
 
-**4. Est-il possible d’utiliser plusieurs polices personnalisées dans un seul projet ?**
-- Oui, Aspose.Imaging permet de spécifier différents dossiers de polices pour différents besoins au sein de votre application.
+**4. Est-il possible d’utiliser plusieurs polices personnalisées dans un seul projet ?**  
+Oui, Aspose.Imaging permet de spécifier différents dossiers de polices pour différents besoins au sein de votre application.
 
-**5. Que dois-je faire si mes fichiers PNG exportés apparaissent flous ou pixellisés ?**
-- Augmentez les paramètres de résolution dans `PngOptions` pour améliorer la clarté de l'image.
+**5. Que dois-je faire si mes fichiers PNG exportés apparaissent flous ou pixellisés ?**  
+Augmentez les paramètres de résolution dans `PngOptions` pour améliorer la clarté de l'image.

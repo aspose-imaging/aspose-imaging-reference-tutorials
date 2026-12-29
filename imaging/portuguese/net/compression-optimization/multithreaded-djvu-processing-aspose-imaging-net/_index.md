@@ -163,20 +163,20 @@ Ao implementar o processamento DJVU multithread com o Aspose.Imaging .NET, você
 
 ## Seção de perguntas frequentes
 
-1. **O que é multithreading e por que usá-lo com arquivos DJVU?**
-   - multithreading permite a execução simultânea de tarefas, acelerando significativamente o processamento de imagens ao utilizar vários núcleos de CPU.
+**O que é multithreading e por que usá-lo com arquivos DJVU?**  
+multithreading permite a execução simultânea de tarefas, acelerando significativamente o processamento de imagens ao utilizar vários núcleos de CPU.
 
-2. **Como lidar com exceções durante o processamento multithread?**
-   - Use blocos try-catch dentro de cada tarefa para lidar com quaisquer erros sem afetar outros threads.
+**Como lidar com exceções durante o processamento multithread?**  
+Use blocos try-catch dentro de cada tarefa para lidar com quaisquer erros sem afetar outros threads.
 
-3. **Posso processar imagens não DJVU usando este método?**
-   - Sim, o Aspose.Imaging suporta vários formatos; ajuste o código para diferentes tipos de entrada, conforme necessário.
+**Posso processar imagens não DJVU usando este método?**  
+Sim, o Aspose.Imaging suporta vários formatos; ajuste o código para diferentes tipos de entrada, conforme necessário.
 
-4. **Quais são os requisitos do sistema para um desempenho ideal?**
-   - É recomendado um processador multi-core e RAM suficiente para lidar com várias tarefas simultaneamente.
+**Quais são os requisitos do sistema para um desempenho ideal?**  
+É recomendado um processador multi-core e RAM suficiente para lidar com várias tarefas simultaneamente.
 
-5. **Como posso solucionar problemas se meu aplicativo travar durante o processamento?**
-   - Verifique as contagens de threads, garanta o gerenciamento adequado de recursos e implemente registros detalhados em cada tarefa para depuração.
+**Como posso solucionar problemas se meu aplicativo travar durante o processamento?**  
+Verifique as contagens de threads, garanta o gerenciamento adequado de recursos e implemente registros detalhados em cada tarefa para depuração.
 
 ## Recursos
 - [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/net/)

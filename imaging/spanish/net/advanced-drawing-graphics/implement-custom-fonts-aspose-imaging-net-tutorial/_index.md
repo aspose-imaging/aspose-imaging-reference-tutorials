@@ -126,16 +126,21 @@ Ahora comprende a fondo cómo cargar imágenes usando fuentes personalizadas con
 ¿Listo para implementar estas soluciones en tus proyectos? ¡Pruébalo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Imaging para .NET?**
-   - Puede instalarlo mediante la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario de NuGet.
-2. **¿Cuáles son los beneficios de utilizar fuentes personalizadas con imágenes?**
-   - Las fuentes personalizadas brindan oportunidades únicas de tipografía y marca en el procesamiento de imágenes.
-3. **¿Puedo utilizar esta función para el procesamiento de lotes grandes?**
-   - Sí, asegúrese de administrar la memoria de manera óptima para manejar operaciones masivas de manera eficiente.
-4. **¿Cómo administro las licencias de Aspose.Imaging?**
-   - Puede comenzar con una prueba gratuita u obtener una licencia temporal para un uso prolongado.
-5. **¿Cuáles son las opciones de renderizado disponibles en Aspose.Imaging?**
-   - Las opciones incluyen sugerencias de representación de texto y modos de suavizado, que afectan la calidad de salida.
+
+**¿Cómo instalo Aspose.Imaging para .NET?**  
+Puede instalarlo mediante la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario de NuGet.
+
+**¿Cuáles son los beneficios de utilizar fuentes personalizadas con imágenes?**  
+Las fuentes personalizadas brindan oportunidades únicas de tipografía y marca en el procesamiento de imágenes.
+
+**¿Puedo utilizar esta función para el procesamiento de lotes grandes?**  
+Sí, asegúrese de administrar la memoria de manera óptima para manejar operaciones masivas de manera eficiente.
+
+**¿Cómo administro las licencias de Aspose.Imaging?**  
+Puede comenzar con una prueba gratuita u obtener una licencia temporal para un uso prolongado.
+
+**¿Cuáles son las opciones de renderizado disponibles en Aspose.Imaging?**  
+Las opciones incluyen sugerencias de representación de texto y modos de suavizado, que afectan la calidad de salida.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/imaging/net/)

@@ -127,16 +127,21 @@ Bây giờ bạn đã có kiến thức để triển khai chuyển đổi TIFF 
 Sẵn sàng thử nghiệm các kỹ năng mới của bạn? Triển khai giải pháp này vào dự án tiếp theo của bạn và trải nghiệm sự khác biệt ngay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Imaging for .NET được sử dụng để làm gì?**
-   - Đây là thư viện được thiết kế cho các tác vụ xử lý hình ảnh, bao gồm chuyển đổi hàng loạt hình ảnh TIFF.
-2. **Tôi có thể xoay các trang TIFF theo góc khác ngoài 90 độ không?**
-   - Có, bạn có thể sửa đổi góc quay trong mã khi cần.
-3. **Có thể xử lý các định dạng không phải TIFF bằng Aspose.Imaging không?**
-   - Chắc chắn rồi! Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh khác nhau ngoài TIFF.
-4. **Làm thế nào để xử lý các tệp TIFF lớn một cách hiệu quả?**
-   - Triển khai xử lý hàng loạt và đảm bảo áp dụng các kỹ thuật quản lý bộ nhớ phù hợp.
-5. **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Imaging cho .NET ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/imaging/net/) và các liên kết khác cung cấp hướng dẫn và hỗ trợ toàn diện.
+
+**Aspose.Imaging for .NET được sử dụng để làm gì?**  
+Đây là thư viện được thiết kế cho các tác vụ xử lý hình ảnh, bao gồm chuyển đổi hàng loạt hình ảnh TIFF.
+
+**Tôi có thể xoay các trang TIFF theo góc khác ngoài 90 độ không?**  
+Có, bạn có thể sửa đổi góc quay trong mã khi cần.
+
+**Có thể xử lý các định dạng không phải TIFF bằng Aspose.Imaging không?**  
+Chắc chắn rồi! Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh khác nhau ngoài TIFF.
+
+**Làm thế nào để xử lý các tệp TIFF lớn một cách hiệu quả?**  
+Triển khai xử lý hàng loạt và đảm bảo áp dụng các kỹ thuật quản lý bộ nhớ phù hợp.
+
+**Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Imaging cho .NET ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/imaging/net/) và các liên kết khác cung cấp hướng dẫn và hỗ trợ toàn diện.
 
 ## Tài nguyên
 - Tài liệu: [Tài liệu tham khảo Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

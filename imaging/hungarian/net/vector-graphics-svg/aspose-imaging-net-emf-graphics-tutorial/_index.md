@@ -127,16 +127,21 @@ Ez az oktatóanyag azt vizsgálta, hogyan rajzolhat és menthet szöveget EMF gr
 Készen állsz a kezdésre? Próbáld ki ezt a megoldást a következő projektedben!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Imaging for .NET-et?**
-   - Telepítse a .NET CLI, a Package Manager vagy a NuGet felhasználói felületének használatával a fent részletezettek szerint.
-2. **Használhatom az Aspose.Imaging-et licenc nélkül?**
-   - Igen, korlátozásokkal. Fontolja meg egy ideiglenes vagy teljes licenc megszerzését a kibővített funkciókhoz.
-3. **Mire használják az EMF fájlokat?**
-   - Az EMF fájlok vektorgrafikus formátumok, amelyeket széles körben használnak Windows környezetekben kiváló minőségű képek és dokumentumok nyomtatásához.
-4. **Hogyan tudom megváltoztatni a szöveg színét, amikor EMF grafikára rajzolok?**
-   - Használd a `Color` paraméter a `DrawString()` módszer a kívánt szín megadására.
-5. **Milyen teljesítménybeli tippeket adhatsz az Aspose.Imaging használatához?**
-   - Optimalizálja a felbontási beállításokat, kezelje a memóriát az objektumok megfelelő eltávolításával, és fontolja meg a kötegelt feldolgozást nagy feladatok esetén.
+
+**Hogyan telepíthetem az Aspose.Imaging for .NET-et?**  
+Telepítse a .NET CLI, a Package Manager vagy a NuGet felhasználói felületének használatával a fent részletezettek szerint.
+
+**Használhatom az Aspose.Imaging-et licenc nélkül?**  
+Igen, korlátozásokkal. Fontolja meg egy ideiglenes vagy teljes licenc megszerzését a kibővített funkciókhoz.
+
+**Mire használják az EMF fájlokat?**  
+Az EMF fájlok vektorgrafikus formátumok, amelyeket széles körben használnak Windows környezetekben kiváló minőségű képek és dokumentumok nyomtatásához.
+
+**Hogyan tudom megváltoztatni a szöveg színét, amikor EMF grafikára rajzolok?**  
+Használd a `Color` paraméter a `DrawString()` módszer a kívánt szín megadására.
+
+**Milyen teljesítménybeli tippeket adhatsz az Aspose.Imaging használatához?**  
+Optimalizálja a felbontási beállításokat, kezelje a memóriát az objektumok megfelelő eltávolításával, és fontolja meg a kötegelt feldolgozást nagy feladatok esetén.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/imaging/net/)

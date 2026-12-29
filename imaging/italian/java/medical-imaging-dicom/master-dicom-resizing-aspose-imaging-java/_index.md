@@ -153,20 +153,20 @@ Pronti a migliorare le vostre competenze? Provate queste tecniche e scoprite com
 
 ## Sezione FAQ
 
-1. **Che cosa è DICOM e perché ridimensionarlo proporzionalmente?**
-   - DICOM è l'acronimo di Digital Imaging and Communications in Medicine (Imaging digitale e comunicazioni in medicina), uno standard per la gestione delle informazioni di imaging medico. Il ridimensionamento proporzionale preserva le proporzioni dell'immagine, fondamentale per mantenere l'accuratezza diagnostica.
+**Che cosa è DICOM e perché ridimensionarlo proporzionalmente?**  
+DICOM è l'acronimo di Digital Imaging and Communications in Medicine (Imaging digitale e comunicazioni in medicina), uno standard per la gestione delle informazioni di imaging medico. Il ridimensionamento proporzionale preserva le proporzioni dell'immagine, fondamentale per mantenere l'accuratezza diagnostica.
 
-2. **Posso usare Aspose.Imaging con altri framework Java?**
-   - Sì, può essere integrato in vari progetti Java, tra cui applicazioni web e desktop.
+**Posso usare Aspose.Imaging con altri framework Java?**  
+Sì, può essere integrato in vari progetti Java, tra cui applicazioni web e desktop.
 
-3. **Quali sono i problemi più comuni durante il caricamento dei file DICOM?**
-   - Problemi comuni includono percorsi di file errati o formati non supportati. Assicurati che il tuo ambiente sia configurato correttamente per l'elaborazione DICOM.
+**Quali sono i problemi più comuni durante il caricamento dei file DICOM?**  
+Problemi comuni includono percorsi di file errati o formati non supportati. Assicurati che il tuo ambiente sia configurato correttamente per l'elaborazione DICOM.
 
-4. **Come posso gestire in modo efficiente immagini di grandi dimensioni in Java con Aspose.Imaging?**
-   - Adottare pratiche di gestione efficiente della memoria e valutare la possibilità di suddividere le attività più grandi in parti più piccole e gestibili.
+**Come posso gestire in modo efficiente immagini di grandi dimensioni in Java con Aspose.Imaging?**  
+Adottare pratiche di gestione efficiente della memoria e valutare la possibilità di suddividere le attività più grandi in parti più piccole e gestibili.
 
-5. **Sono previsti costi di licenza per l'utilizzo di Aspose.Imaging?**
-   - È disponibile una prova gratuita; tuttavia, per continuare a utilizzare il prodotto è necessario acquistare una licenza o ottenerne una temporanea.
+**Sono previsti costi di licenza per l'utilizzo di Aspose.Imaging?**  
+È disponibile una prova gratuita; tuttavia, per continuare a utilizzare il prodotto è necessario acquistare una licenza o ottenerne una temporanea.
 
 ## Risorse
 

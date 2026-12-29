@@ -154,16 +154,21 @@ if (File.Exists(outputFilePath))
 **后续步骤**：尝试不同的配置或将这些功能集成到更大的应用程序中。
 
 ## 常见问题解答部分
-1. **如何安装 Aspose.Imaging？**
-   - 按照上面所述使用 .NET CLI、包管理器控制台或 NuGet UI。
-2. **我可以将 CAD 文件导出为 PSD 以外的格式吗？**
-   - 是的，Aspose.Imaging 支持多种输出格式；检查 [Aspose 文档](https://reference.aspose.com/imaging/net/) 了解详情。
-3. **如果我的应用程序内存不足，我该怎么办？**
-   - 确保使用 `.Dispose()` 并考虑以较小的批次处理图像。
-4. **我可以处理的 CAD 文件的大小有限制吗？**
-   - 处理大文件可能需要更多内存；请根据系统功能进行优化。
-5. **如果遇到问题，我可以在哪里找到支持？**
-   - 访问 [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14) 寻求帮助和社区建议。
+
+**如何安装 Aspose.Imaging？**  
+按照上面所述使用 .NET CLI、包管理器控制台或 NuGet UI。
+
+**我可以将 CAD 文件导出为 PSD 以外的格式吗？**  
+是的，Aspose.Imaging 支持多种输出格式；检查 [Aspose 文档](https://reference.aspose.com/imaging/net/) 了解详情。
+
+**如果我的应用程序内存不足，我该怎么办？**  
+确保使用 `.Dispose()` 并考虑以较小的批次处理图像。
+
+**我可以处理的 CAD 文件的大小有限制吗？**  
+处理大文件可能需要更多内存；请根据系统功能进行优化。
+
+**如果遇到问题，我可以在哪里找到支持？**  
+访问 [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14) 寻求帮助和社区建议。
 
 ## 资源
 - **文档**：探索完整 [Aspose.Imaging .NET文档](https://reference.aspose.com/imaging/net/)

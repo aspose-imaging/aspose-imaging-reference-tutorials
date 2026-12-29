@@ -147,20 +147,20 @@ Most már megtanultad, hogyan tölthetsz be képeket és hogyan kérhetsz le uto
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging Java-hoz?**
-   - Ez egy hatékony könyvtár Java alkalmazásokban található képek feldolgozásához, amely különféle képformátumokat és műveleteket támogat.
+**Mi az Aspose.Imaging Java-hoz?**  
+Ez egy hatékony könyvtár Java alkalmazásokban található képek feldolgozásához, amely különféle képformátumokat és műveleteket támogat.
 
-2. **Hogyan kezdjem el az Aspose.Imaging használatát?**
-   - Töltsd le Maven vagy Gradle segítségével, állítsd be a környezetedet, és a megadott példák segítségével kezdj el kódolni.
+**Hogyan kezdjem el az Aspose.Imaging használatát?**  
+Töltsd le Maven vagy Gradle segítségével, állítsd be a környezetedet, és a megadott példák segítségével kezdj el kódolni.
 
-3. **Feldolgozhatok több képformátumot az Aspose.Imaging segítségével?**
-   - Igen, az Aspose.Imaging számos képformátumot támogat, beleértve a JPEG, PNG, GIF, BMP és egyebeket.
+**Feldolgozhatok több képformátumot az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging számos képformátumot támogat, beleértve a JPEG, PNG, GIF, BMP és egyebeket.
 
-4. **Lehetséges a módosítási dátumokon kívül más metaadatokat is lekérni?**
-   - Természetesen! Különböző típusú metaadatokhoz férhetsz hozzá, például EXIF, IPTC és XMP adatokhoz.
+**Lehetséges a módosítási dátumokon kívül más metaadatokat is lekérni?**  
+Természetesen! Különböző típusú metaadatokhoz férhetsz hozzá, például EXIF, IPTC és XMP adatokhoz.
 
-5. **Mit tegyek, ha az alkalmazásomnak elfogy a memóriája a képek feldolgozása közben?**
-   - Győződjön meg arról, hogy megfelelően megsemmisíti a képfájlokat, fontolja meg a képek kisebb kötegekben történő feldolgozását, vagy növelje a JVM heap méretét.
+**Mit tegyek, ha az alkalmazásomnak elfogy a memóriája a képek feldolgozása közben?**  
+Győződjön meg arról, hogy megfelelően megsemmisíti a képfájlokat, fontolja meg a képek kisebb kötegekben történő feldolgozását, vagy növelje a JVM heap méretét.
 
 ## Erőforrás
 

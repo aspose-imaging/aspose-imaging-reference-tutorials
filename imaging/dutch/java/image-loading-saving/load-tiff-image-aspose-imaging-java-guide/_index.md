@@ -169,20 +169,20 @@ Probeer vervolgens deze mogelijkheid te integreren in een bestaand project of ve
 
 ## FAQ-sectie
 
-1. **Kan ik TIFF-bestanden groter dan 4 GB verwerken met Aspose.Imaging?**
-   - Ja, Aspose.Imaging is ontworpen om grote bestanden efficiënt te verwerken.
+**Kan ik TIFF-bestanden groter dan 4 GB verwerken met Aspose.Imaging?**  
+Ja, Aspose.Imaging is ontworpen om grote bestanden efficiënt te verwerken.
 
-2. **Zijn er kosten verbonden aan het gebruik van Aspose.Imaging?**
-   - De bibliotheek biedt een gratis proefperiode aan, maar als u de bibliotheek na de proefperiode wilt blijven gebruiken, moet u een licentie aanschaffen.
+**Zijn er kosten verbonden aan het gebruik van Aspose.Imaging?**  
+De bibliotheek biedt een gratis proefperiode aan, maar als u de bibliotheek na de proefperiode wilt blijven gebruiken, moet u een licentie aanschaffen.
 
-3. **Hoe los ik fouten op bij het laden van TIFF-afbeeldingen?**
-   - Zorg ervoor dat het bestandspad correct is en dat alle afhankelijkheden correct zijn geïnstalleerd. Controleer of er uitzonderingen zijn opgetreden tijdens de uitvoering.
+**Hoe los ik fouten op bij het laden van TIFF-afbeeldingen?**  
+Zorg ervoor dat het bestandspad correct is en dat alle afhankelijkheden correct zijn geïnstalleerd. Controleer of er uitzonderingen zijn opgetreden tijdens de uitvoering.
 
-4. **Kan Aspose.Imaging andere afbeeldingformaten dan TIFF verwerken?**
-   - Absoluut! Aspose.Imaging ondersteunt een breed scala aan afbeeldingsformaten, waaronder JPEG, PNG, BMP en meer.
+**Kan Aspose.Imaging andere afbeeldingformaten dan TIFF verwerken?**  
+Absoluut! Aspose.Imaging ondersteunt een breed scala aan afbeeldingsformaten, waaronder JPEG, PNG, BMP en meer.
 
-5. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Imaging in Java?**
-   - Om uw Java-toepassingen uit te voeren, hebt u een compatibele JDK nodig, samen met een IDE of opdrachtregelhulpprogramma's.
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Imaging in Java?**  
+Om uw Java-toepassingen uit te voeren, hebt u een compatibele JDK nodig, samen met een IDE of opdrachtregelhulpprogramma's.
 
 ## Bronnen
 

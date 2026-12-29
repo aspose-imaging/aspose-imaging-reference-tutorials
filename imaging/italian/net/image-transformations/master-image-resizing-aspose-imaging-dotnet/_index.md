@@ -126,16 +126,21 @@ In questa guida, hai imparato a ridimensionare le immagini utilizzando la potent
 Come passo successivo, valuta l'esplorazione di altre funzionalità di Aspose.Imaging o approfondisci le tecniche di elaborazione delle immagini. Pronto a provarlo? Inizia implementando questa soluzione in un piccolo progetto e poi espandilo ulteriormente!
 
 ## Sezione FAQ
-1. **Cos'è il ricampionamento di Lanczos?**
-   - Un sofisticato algoritmo per ridimensionare le immagini che riduce al minimo la perdita di qualità.
-2. **Posso ridimensionare i formati non JPEG con Aspose.Imaging?**
-   - Sì, Aspose.Imaging supporta vari formati come PNG, BMP e TIFF.
-3. **C'è un limite alle dimensioni delle immagini durante il ridimensionamento?**
-   - Non esiste un limite specifico, ma bisogna fare attenzione all'utilizzo della memoria per immagini molto grandi.
-4. **Come gestisco le eccezioni nel mio codice?**
-   - Utilizza blocchi try-catch nella logica di elaborazione delle immagini per gestire gli errori in modo efficiente.
-5. **Dove posso trovare altre risorse su Aspose.Imaging?**
-   - Visita il [Documentazione di Aspose](https://reference.aspose.com/imaging/net/) per guide ed esempi completi.
+
+**Cos'è il ricampionamento di Lanczos?**  
+Un sofisticato algoritmo per ridimensionare le immagini che riduce al minimo la perdita di qualità.
+
+**Posso ridimensionare i formati non JPEG con Aspose.Imaging?**  
+Sì, Aspose.Imaging supporta vari formati come PNG, BMP e TIFF.
+
+**C'è un limite alle dimensioni delle immagini durante il ridimensionamento?**  
+Non esiste un limite specifico, ma bisogna fare attenzione all'utilizzo della memoria per immagini molto grandi.
+
+**Come gestisco le eccezioni nel mio codice?**  
+Utilizza blocchi try-catch nella logica di elaborazione delle immagini per gestire gli errori in modo efficiente.
+
+**Dove posso trovare altre risorse su Aspose.Imaging?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/imaging/net/) per guide ed esempi completi.
 
 ## Risorse
 - **Documentazione**: https://reference.aspose.com/imaging/net/

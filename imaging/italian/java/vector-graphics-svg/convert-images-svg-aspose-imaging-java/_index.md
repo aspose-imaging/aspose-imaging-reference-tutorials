@@ -174,20 +174,20 @@ Questo tutorial ti ha fornito le conoscenze necessarie per caricare diversi form
 
 ## Sezione FAQ
 
-1. **Cos'è SVG e perché dovrei convertire le mie immagini in questo formato?**
-   - SVG sta per Scalable Vector Graphics (Grafica Vettoriale Scalabile). È ideale per immagini di alta qualità che necessitano di ridimensionamento senza perdere chiarezza.
+**Cos'è SVG e perché dovrei convertire le mie immagini in questo formato?**  
+SVG sta per Scalable Vector Graphics (Grafica Vettoriale Scalabile). È ideale per immagini di alta qualità che necessitano di ridimensionamento senza perdere chiarezza.
 
-2. **Aspose.Imaging può gestire tutti i formati di immagine?**
-   - Sì, Aspose.Imaging supporta un'ampia gamma di formati raster e vettoriali. Controlla [documentazione](https://reference.aspose.com/imaging/java/) per dettagli specifici.
+**Aspose.Imaging può gestire tutti i formati di immagine?**  
+Sì, Aspose.Imaging supporta un'ampia gamma di formati raster e vettoriali. Controlla [documentazione](https://reference.aspose.com/imaging/java/) per dettagli specifici.
 
-3. **Come posso ottenere una licenza di prova gratuita per Aspose.Imaging?**
-   - Visita [Pagina di rilascio di Aspose](https://releases.aspose.com/imaging/java/) per scaricare una versione di prova.
+**Come posso ottenere una licenza di prova gratuita per Aspose.Imaging?**  
+Visita [Pagina di rilascio di Aspose](https://releases.aspose.com/imaging/java/) per scaricare una versione di prova.
 
-4. **Cosa devo fare se l'output SVG non è quello previsto?**
-   - Verificare le impostazioni di rasterizzazione e assicurarsi che corrispondano alle dimensioni dell'immagine.
+**Cosa devo fare se l'output SVG non è quello previsto?**  
+Verificare le impostazioni di rasterizzazione e assicurarsi che corrispondano alle dimensioni dell'immagine.
 
-5. **Aspose.Imaging è adatto all'elaborazione batch di immagini?**
-   - Assolutamente sì! Aspose.Imaging è ottimizzato per gestire in modo efficiente più immagini.
+**Aspose.Imaging è adatto all'elaborazione batch di immagini?**  
+Assolutamente sì! Aspose.Imaging è ottimizzato per gestire in modo efficiente più immagini.
 
 ## Risorse
 

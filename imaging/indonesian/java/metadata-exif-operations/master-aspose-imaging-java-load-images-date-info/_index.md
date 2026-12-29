@@ -147,20 +147,20 @@ Anda kini telah mempelajari cara memuat gambar dan mengambil tanggal terakhir ya
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging untuk Java?**
-   - Ini adalah pustaka yang hebat untuk memproses gambar dalam aplikasi Java, mendukung berbagai format dan operasi gambar.
+**Apa itu Aspose.Imaging untuk Java?**  
+Ini adalah pustaka yang hebat untuk memproses gambar dalam aplikasi Java, mendukung berbagai format dan operasi gambar.
 
-2. **Bagaimana cara memulai dengan Aspose.Imaging?**
-   - Unduh melalui Maven atau Gradle, atur lingkungan Anda, dan gunakan contoh yang disediakan untuk memulai pengkodean.
+**Bagaimana cara memulai dengan Aspose.Imaging?**  
+Unduh melalui Maven atau Gradle, atur lingkungan Anda, dan gunakan contoh yang disediakan untuk memulai pengkodean.
 
-3. **Bisakah saya memproses beberapa format gambar dengan Aspose.Imaging?**
-   - Ya, Aspose.Imaging mendukung berbagai format gambar termasuk JPEG, PNG, GIF, BMP, dan banyak lagi.
+**Bisakah saya memproses beberapa format gambar dengan Aspose.Imaging?**  
+Ya, Aspose.Imaging mendukung berbagai format gambar termasuk JPEG, PNG, GIF, BMP, dan banyak lagi.
 
-4. **Apakah mungkin untuk mengambil metadata lain selain tanggal modifikasi?**
-   - Tentu saja! Anda dapat mengakses berbagai jenis metadata seperti data EXIF, IPTC, dan XMP.
+**Apakah mungkin untuk mengambil metadata lain selain tanggal modifikasi?**  
+Tentu saja! Anda dapat mengakses berbagai jenis metadata seperti data EXIF, IPTC, dan XMP.
 
-5. **Apa yang harus saya lakukan jika aplikasi saya kehabisan memori saat memproses gambar?**
-   - Pastikan Anda membuang objek gambar dengan benar, pertimbangkan untuk memproses gambar dalam kelompok yang lebih kecil, atau tingkatkan ukuran tumpukan JVM Anda.
+**Apa yang harus saya lakukan jika aplikasi saya kehabisan memori saat memproses gambar?**  
+Pastikan Anda membuang objek gambar dengan benar, pertimbangkan untuk memproses gambar dalam kelompok yang lebih kecil, atau tingkatkan ukuran tumpukan JVM Anda.
 
 ## Sumber daya
 

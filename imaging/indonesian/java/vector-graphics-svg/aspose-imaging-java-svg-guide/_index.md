@@ -172,20 +172,20 @@ Siap untuk membawa proyek Java Anda ke tingkat berikutnya? Mulailah menerapkan s
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengatasi kesalahan "Gambar tidak ditemukan"?**
-   - Pastikan jalur berkas ditentukan dengan benar dan dapat diakses.
-  
-2. **Bisakah Aspose.Imaging menangani format gambar lain selain SVG?**
-   - Ya, ia mendukung berbagai format termasuk JPEG, PNG, BMP, dan banyak lagi.
+**Bagaimana cara mengatasi kesalahan "Gambar tidak ditemukan"?**  
+Pastikan jalur berkas ditentukan dengan benar dan dapat diakses.
 
-3. **Apa yang harus saya lakukan jika pustaka tidak dimuat dengan benar dalam proyek saya?**
-   - Verifikasi bahwa konfigurasi alat pembangunan Anda (Maven/Gradle) sudah benar dan dependensi telah teratasi.
+**Bisakah Aspose.Imaging menangani format gambar lain selain SVG?**  
+Ya, ia mendukung berbagai format termasuk JPEG, PNG, BMP, dan banyak lagi.
 
-4. **Bagaimana saya dapat mengoptimalkan kinerja saat memproses gambar besar?**
-   - Pertimbangkan untuk menggunakan kompresi gambar, pemrosesan potongan, atau kemampuan multithreading Java.
+**Apa yang harus saya lakukan jika pustaka tidak dimuat dengan benar dalam proyek saya?**  
+Verifikasi bahwa konfigurasi alat pembangunan Anda (Maven/Gradle) sudah benar dan dependensi telah teratasi.
 
-5. **Apakah ada biaya untuk menggunakan Aspose.Imaging untuk Java?**
-   - Tersedia uji coba gratis. Untuk penggunaan lebih lama, mungkin perlu membeli lisensi.
+**Bagaimana saya dapat mengoptimalkan kinerja saat memproses gambar besar?**  
+Pertimbangkan untuk menggunakan kompresi gambar, pemrosesan potongan, atau kemampuan multithreading Java.
+
+**Apakah ada biaya untuk menggunakan Aspose.Imaging untuk Java?**  
+Tersedia uji coba gratis. Untuk penggunaan lebih lama, mungkin perlu membeli lisensi.
 
 ## Sumber daya
 

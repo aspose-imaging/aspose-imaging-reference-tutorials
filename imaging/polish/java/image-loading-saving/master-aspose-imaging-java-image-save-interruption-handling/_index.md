@@ -213,20 +213,20 @@ Dzięki temu samouczkowi nauczyłeś się implementować Aspose.Imaging Java do 
 
 ## Sekcja FAQ
 
-1. **Czym jest OperationInterruptedException?**
-   - Ten wyjątek jest zgłaszany, gdy przerwanie występuje w trakcie długotrwałej operacji, co pozwala na prawidłową obsługę takich zdarzeń.
+**Czym jest OperationInterruptedException?**  
+Ten wyjątek jest zgłaszany, gdy przerwanie występuje w trakcie długotrwałej operacji, co pozwala na prawidłową obsługę takich zdarzeń.
 
-2. **Jak mogę mieć pewność, że moje zadania przetwarzania obrazu są wątkowo bezpieczne?**
-   - Używać `InterruptMonitor` i prawidłowo zarządzać wystąpieniami lokalnymi dla wątków, aby zagwarantować bezpieczeństwo wątków w swoich operacjach.
+**Jak mogę mieć pewność, że moje zadania przetwarzania obrazu są wątkowo bezpieczne?**  
+Używać `InterruptMonitor` i prawidłowo zarządzać wystąpieniami lokalnymi dla wątków, aby zagwarantować bezpieczeństwo wątków w swoich operacjach.
 
-3. **Czy Aspose.Imaging obsługuje inne formaty obrazów niż PNG?**
-   - Tak, obsługuje różne formaty, takie jak JPEG, BMP, GIF, TIFF i inne, każdy z własnymi, specyficznymi klasami opcji.
+**Czy Aspose.Imaging obsługuje inne formaty obrazów niż PNG?**  
+Tak, obsługuje różne formaty, takie jak JPEG, BMP, GIF, TIFF i inne, każdy z własnymi, specyficznymi klasami opcji.
 
-4. **Co powinienem zrobić, jeśli moja aplikacja musi przetwarzać dużą liczbę obrazów jednocześnie?**
-   - Warto rozważyć wdrożenie pul wątków i efektywnych praktyk zarządzania zasobami, aby sprostać wysokiemu poziomowi współbieżności.
+**Co powinienem zrobić, jeśli moja aplikacja musi przetwarzać dużą liczbę obrazów jednocześnie?**  
+Warto rozważyć wdrożenie pul wątków i efektywnych praktyk zarządzania zasobami, aby sprostać wysokiemu poziomowi współbieżności.
 
-5. **Jak rozwiązywać typowe problemy występujące podczas korzystania z Aspose.Imaging?**
-   - Sprawdź oficjalne [dokumentacja](https://reference.aspose.com/imaging/java/) aby uzyskać szczegółowe przewodniki lub odwiedzić stronę [Fora Aspose](https://forum.aspose.com/c/imaging/14) o wsparcie społeczności.
+**Jak rozwiązywać typowe problemy występujące podczas korzystania z Aspose.Imaging?**  
+Sprawdź oficjalne [dokumentacja](https://reference.aspose.com/imaging/java/) aby uzyskać szczegółowe przewodniki lub odwiedzić stronę [Fora Aspose](https://forum.aspose.com/c/imaging/14) o wsparcie społeczności.
 
 ## Zasoby
 

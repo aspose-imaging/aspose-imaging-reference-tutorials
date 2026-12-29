@@ -172,22 +172,6 @@ Most már megtanulta, hogyan **konvertálja a TIFF-et JPEG-re** Java-ban, hogyan
 ### Következő lépések
 Fedezze fel a további lehetőségeket—például átméretezés, vágás vagy szűrők alkalmazása—az [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/) megtekintésével. Kísérletezzen más kimeneti formátumokkal (PNG, BMP), hogy bővítse eszköztárát.
 
-## GyIK szekció
-- **Mi az a többkeretes TIFF?**  
-  A többkeretes TIFF több képet tartalmaz egyetlen fájlban, gyakran szkennelések vagy animációk sorozatának tárolására használják.  
-
-- **Konvertálhatok más képformátumokat az Aspose.Imaging segítségével?**  
-  Igen, az Aspose.Imaging támogatja a PNG, BMP, GIF és még sok más formátumot.  
-
-- **Mik a rendszerkövetelmények az Aspose.Imaging futtatásához?**  
-  Győződjön meg róla, hogy a Java telepítve van, és az IDE-je megfelelően konfigurálva van a Maven vagy Gradle használatához.  
-
-- **Hogyan kezeljem a nagy TIFF fájlokat?**  
-  Használjon try‑with‑resources blokkot a memória kezeléséhez, és szükség esetén darabokban dolgozza fel a képeket.  
-
-- **Van támogatás további képmanipulációkra az Aspose.Imaging-ben?**  
-  Természetesen—átméretezhet, vághat, szűrhet és még sok mást.
-
 ## Gyakran feltett kérdések
 
 **Q: Tartalmazza a Maven függőség a natív könyvtárakat?**  
@@ -204,6 +188,21 @@ A: Minden `TiffFrame` rendelkezik egy `getMetadata()` metódussal, amely visszaa
 
 **Q: Mi van, ha a TIFF tömörítést használ (LZW, CCITT)?**  
 A: Az Aspose.Imaging automatikusan kitömöríti a támogatott TIFF tömörítési sémákat a betöltés során.
+
+- **Mi az a többkeretes TIFF?**  
+  A többkeretes TIFF több képet tartalmaz egyetlen fájlban, gyakran szkennelések vagy animációk sorozatának tárolására használják.  
+
+- **Konvertálhatok más képformátumokat az Aspose.Imaging segítségével?**  
+  Igen, az Aspose.Imaging támogatja a PNG, BMP, GIF és még sok más formátumot.  
+
+- **Mik a rendszerkövetelmények az Aspose.Imaging futtatásához?**  
+  Győződjön meg róla, hogy a Java telepítve van, és az IDE-je megfelelően konfigurálva van a Maven vagy Gradle használatához.  
+
+- **Hogyan kezeljem a nagy TIFF fájlokat?**  
+  Használjon try‑with‑resources blokkot a memória kezeléséhez, és szükség esetén darabokban dolgozza fel a képeket.  
+
+- **Van támogatás további képmanipulációkra az Aspose.Imaging-ben?**  
+  Természetesen—átméretezhet, vághat, szűrhet és még sok mást.
 
 ## Források
 - [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/)  

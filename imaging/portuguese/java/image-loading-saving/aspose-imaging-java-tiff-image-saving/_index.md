@@ -148,20 +148,20 @@ Explore outros recursos do Aspose.Imaging ou integre-o aos seus projetos existen
 
 ## Seção de perguntas frequentes (H2)
 
-1. **Como obtenho uma licença temporária para o Aspose.Imaging?**
-   - Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar um.
+**Como obtenho uma licença temporária para o Aspose.Imaging?**  
+Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar um.
 
-2. **Posso usar esta biblioteca com outros formatos de imagem além de TIFF?**
-   - Sim, o Aspose.Imaging suporta uma ampla variedade de formatos de imagem, incluindo JPEG, PNG e BMP.
+**Posso usar esta biblioteca com outros formatos de imagem além de TIFF?**  
+Sim, o Aspose.Imaging suporta uma ampla variedade de formatos de imagem, incluindo JPEG, PNG e BMP.
 
-3. **O que devo fazer se meu aplicativo ficar sem memória durante o processamento de imagens?**
-   - Aumente o tamanho do heap da sua JVM ou otimize seu código para lidar com arquivos grandes com mais eficiência.
+**O que devo fazer se meu aplicativo ficar sem memória durante o processamento de imagens?**  
+Aumente o tamanho do heap da sua JVM ou otimize seu código para lidar com arquivos grandes com mais eficiência.
 
-4. **Há suporte para processamento de imagens simultâneo?**
-   - Aspose.Imaging é thread-safe, permitindo que você processe várias imagens simultaneamente.
+**Há suporte para processamento de imagens simultâneo?**  
+Aspose.Imaging é thread-safe, permitindo que você processe várias imagens simultaneamente.
 
-5. **Como posso contribuir para o projeto Aspose.Imaging?**
-   - Explorar o [Repositório GitHub Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) para contribuir com oportunidades.
+**Como posso contribuir para o projeto Aspose.Imaging?**  
+Explorar o [Repositório GitHub Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) para contribuir com oportunidades.
 
 ## Recursos
 

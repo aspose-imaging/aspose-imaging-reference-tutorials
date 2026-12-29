@@ -229,20 +229,20 @@ Prêt à mettre en œuvre cette solution ? Essayez-la et découvrez comment ell
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging pour Java ?**  
-   Il s'agit d'une bibliothèque complète conçue pour une manipulation d'images robuste dans les applications Java, prenant en charge plusieurs formats, notamment TIFF et JPEG.
+**Qu'est-ce qu'Aspose.Imaging pour Java ?**  
+Il s'agit d'une bibliothèque complète conçue pour une manipulation d'images robuste dans les applications Java, prenant en charge plusieurs formats, notamment TIFF et JPEG.
 
-2. **Puis-je convertir d’autres formats d’image à l’aide d’Aspose.Imaging ?**  
-   Oui, Aspose.Imaging prend en charge une large gamme de formats au-delà de TIFF et JPEG, tels que PNG, BMP, GIF, etc.
+**Puis-je convertir d’autres formats d’image à l’aide d’Aspose.Imaging ?**  
+Oui, Aspose.Imaging prend en charge une large gamme de formats au-delà de TIFF et JPEG, tels que PNG, BMP, GIF, etc.
 
-3. **Quelle est la configuration système requise pour utiliser Aspose.Imaging en Java ?**  
-   La bibliothèque nécessite Java 8 ou une version ultérieure pour fonctionner efficacement.
+**Quelle est la configuration système requise pour utiliser Aspose.Imaging en Java ?**  
+La bibliothèque nécessite Java 8 ou une version ultérieure pour fonctionner efficacement.
 
-4. **Comment gérer des fichiers TIFF volumineux sans rencontrer de problèmes de mémoire ?**  
-   Traitez une image à la fois et assurez-vous que votre JVM dispose d'un espace de tas suffisant configuré pour gérer efficacement les images plus grandes.
+**Comment gérer des fichiers TIFF volumineux sans rencontrer de problèmes de mémoire ?**  
+Traitez une image à la fois et assurez-vous que votre JVM dispose d'un espace de tas suffisant configuré pour gérer efficacement les images plus grandes.
 
-5. **Existe-t-il un support pour le traitement par lots de plusieurs fichiers TIFF ?**  
-   Absolument ! Vous pouvez parcourir des répertoires contenant plusieurs fichiers TIFF et appliquer la même logique de conversion à chaque fichier séquentiellement.
+**Existe-t-il un support pour le traitement par lots de plusieurs fichiers TIFF ?**  
+Absolument ! Vous pouvez parcourir des répertoires contenant plusieurs fichiers TIFF et appliquer la même logique de conversion à chaque fichier séquentiellement.
 
 ## Ressources
 

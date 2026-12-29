@@ -167,20 +167,20 @@ Klaar om je beeldverwerkingsvaardigheden naar een hoger niveau te tillen? Probee
 
 ## FAQ-sectie
 
-1. **Hoe kan ik grote afbeeldingen verwerken zonder dat het geheugen vol raakt?**
-   - Gebruik `setBufferSizeHint()` om het geheugengebruik effectief te beheren.
+**Hoe kan ik grote afbeeldingen verwerken zonder dat het geheugen vol raakt?**  
+Gebruik `setBufferSizeHint()` om het geheugengebruik effectief te beheren.
 
-2. **Kan Aspose.Imaging gebruikt worden voor batchverwerking?**
-   - Ja, u kunt door meerdere bestanden heen lussen en dezelfde verwerkingsstappen toepassen.
+**Kan Aspose.Imaging gebruikt worden voor batchverwerking?**  
+Ja, u kunt door meerdere bestanden heen lussen en dezelfde verwerkingsstappen toepassen.
 
-3. **Wat zijn de voordelen van het gebruik van FloydSteinberg-dithering?**
-   - Het vermindert kleurbanden en zorgt voor vloeiendere kleurovergangen in afbeeldingen.
+**Wat zijn de voordelen van het gebruik van FloydSteinberg-dithering?**  
+Het vermindert kleurbanden en zorgt voor vloeiendere kleurovergangen in afbeeldingen.
 
-4. **Is Aspose.Imaging geschikt voor real-time toepassingen?**
-   - Hoewel geoptimaliseerd voor prestaties, moet u rekening houden met resourcebeperkingen bij gebruik in realtimescenario's.
+**Is Aspose.Imaging geschikt voor real-time toepassingen?**  
+Hoewel geoptimaliseerd voor prestaties, moet u rekening houden met resourcebeperkingen bij gebruik in realtimescenario's.
 
-5. **Hoe krijg ik een tijdelijke testlicentie?**
-   - Bezoek de [Aspose-website](https://purchase.aspose.com/temporary-license/) om een tijdelijke vergunning aan te vragen.
+**Hoe krijg ik een tijdelijke testlicentie?**  
+Bezoek de [Aspose-website](https://purchase.aspose.com/temporary-license/) om een tijdelijke vergunning aan te vragen.
 
 ## Bronnen
 

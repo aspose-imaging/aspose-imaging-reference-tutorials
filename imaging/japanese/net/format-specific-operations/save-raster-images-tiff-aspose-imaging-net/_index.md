@@ -148,16 +148,21 @@ Aspose.Imaging を使用する際のパフォーマンスを最適化するに�
 これらのテクニックを実装する準備はできましたか？プロジェクトに適用して、そのメリットを直接体験してみてください。
 
 ## FAQセクション
-1. **AdobeDeflate 圧縮とは何ですか?**
-   - Lempel-Ziv-Welch (LZW) 圧縮とランレングス エンコーディングを組み合わせて、品質を維持しながら TIFF ファイルのサイズを縮小する方法。
-2. **Aspose.Imaging を他の画像形式で使用できますか?**
-   - はい、Aspose.Imaging は JPEG、PNG、BMP、GIF など、幅広い画像形式をサポートしています。
-3. **Aspose.Imaging の無料トライアルを開始するにはどうすればよいですか?**
-   - 無料版をダウンロードするには [Aspose リリースページ](https://releases。aspose.com/imaging/net/).
-4. **.NET アプリケーションで Aspose.Imaging を使用する際のベスト プラクティスは何ですか?**
-   - メモリを効率的に管理し、.NET の非同期処理機能を活用するために、常にイメージ オブジェクトを破棄します。
-5. **Aspose.Imaging に関するその他のリソースはどこで見つかりますか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/imaging/net/) 詳細なガイドと例については、こちらをご覧ください。
+
+**AdobeDeflate 圧縮とは何ですか?**  
+Lempel-Ziv-Welch (LZW) 圧縮とランレングス エンコーディングを組み合わせて、品質を維持しながら TIFF ファイルのサイズを縮小する方法。
+
+**Aspose.Imaging を他の画像形式で使用できますか?**  
+はい、Aspose.Imaging は JPEG、PNG、BMP、GIF など、幅広い画像形式をサポートしています。
+
+**Aspose.Imaging の無料トライアルを開始するにはどうすればよいですか?**  
+無料版をダウンロードするには [Aspose リリースページ](https://releases。aspose.com/imaging/net/).
+
+**.NET アプリケーションで Aspose.Imaging を使用する際のベスト プラクティスは何ですか?**  
+メモリを効率的に管理し、.NET の非同期処理機能を活用するために、常にイメージ オブジェクトを破棄します。
+
+**Aspose.Imaging に関するその他のリソースはどこで見つかりますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/imaging/net/) 詳細なガイドと例については、こちらをご覧ください。
 
 ## リソース
 - **ドキュメント:** [もっと詳しく知る](https://reference.aspose.com/imaging/net/)

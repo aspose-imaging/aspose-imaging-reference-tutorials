@@ -153,20 +153,20 @@ Ready to try it out? Implement this solution in your project today!
 
 ## FAQ Section
 
-1. **What is DICOM binarization?**
-   - Binarization converts grayscale images into binary (black and white) format, often used in medical imaging for clarity enhancement.
+**What is DICOM binarization?**  
+Binarization converts grayscale images into binary (black and white) format, often used in medical imaging for clarity enhancement.
 
-2. **Why use Aspose.Imaging for Java?**
-   - It offers robust image processing capabilities suitable for complex tasks like DICOM manipulation with minimal setup.
+**Why use Aspose.Imaging for Java?**  
+It offers robust image processing capabilities suitable for complex tasks like DICOM manipulation with minimal setup.
 
-3. **Can I change the output format to JPEG or PNG?**
-   - Yes, you can adjust the `image.save` method parameters to specify other formats supported by Aspose.Imaging.
+**Can I change the output format to JPEG or PNG?**  
+Yes, you can adjust the `image.save` method parameters to specify other formats supported by Aspose.Imaging.
 
-4. **How do I handle very large DICOM files efficiently?**
-   - Optimize your environment and code for memory management, using Java's garbage collection effectively.
+**How do I handle very large DICOM files efficiently?**  
+Optimize your environment and code for memory management, using Java's garbage collection effectively.
 
-5. **Is there support available if I encounter issues?**
-   - You can seek assistance on the [Aspose Support Forum](https://forum.aspose.com/c/imaging/14).
+**Is there support available if I encounter issues?**  
+You can seek assistance on the [Aspose Support Forum](https://forum.aspose.com/c/imaging/14).
 
 ## Resources
 

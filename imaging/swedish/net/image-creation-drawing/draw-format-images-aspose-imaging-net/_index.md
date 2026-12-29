@@ -137,16 +137,20 @@ I den här guiden utforskade du hur man ritar rektanglar på en bild med hjälp 
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Imaging?**
-   - Ett kraftfullt bibliotek för bildbehandling i .NET-applikationer.
-2. **Hur installerar jag Aspose.Imaging för .NET?**
-   - Använd NuGet Package Manager, .NET CLI eller Package Manager-konsolen som visas ovan.
-3. **Kan jag använda Aspose.Imaging gratis?**
-   - Ja, en testversion finns tillgänglig med begränsade funktioner.
-4. **Vilka bildformat stöder Aspose.Imaging?**
-   - Den stöder ett brett utbud av format, inklusive BMP, PNG, JPEG och mer.
-5. **Hur kan jag optimera prestandan vid bildbearbetning?**
-   - Följ bästa praxis för minneshantering och överväg att använda parallella programmeringstekniker.
+**Vad är Aspose.Imaging?**  
+Ett kraftfullt bibliotek för bildbehandling i .NET-applikationer.
+
+**Hur installerar jag Aspose.Imaging för .NET?**  
+Använd NuGet Package Manager, .NET CLI eller Package Manager-konsolen som visas ovan.
+
+**Kan jag använda Aspose.Imaging gratis?**  
+Ja, en testversion finns tillgänglig med begränsade funktioner.
+
+**Vilka bildformat stöder Aspose.Imaging?**  
+Den stöder ett brett utbud av format, inklusive BMP, PNG, JPEG och mer.
+
+**Hur kan jag optimera prestandan vid bildbearbetning?**  
+Följ bästa praxis för minneshantering och överväg att använda parallella programmeringstekniker.
 
 ## Resurser
 - [Aspose.Imaging .NET-dokumentation](https://reference.aspose.com/imaging/net/)

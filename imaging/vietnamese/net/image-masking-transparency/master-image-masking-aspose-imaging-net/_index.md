@@ -173,16 +173,21 @@ Khi làm việc với xử lý hình ảnh, hãy cân nhắc những điều sau
 Bây giờ, bạn đã hiểu rõ cách tạo và thao tác mặt nạ hình ảnh bằng Aspose.Imaging for .NET. Công cụ mạnh mẽ này cung cấp nhiều tính năng có thể cải thiện đáng kể các dự án của bạn. Tiếp tục khám phá tài liệu và thử nghiệm với các cài đặt khác nhau để tinh chỉnh thêm các kỹ năng của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Imaging là gì?**
-   - Một thư viện toàn diện để xử lý hình ảnh trong các ứng dụng .NET.
-2. **Làm thế nào để bắt đầu sử dụng Aspose.Imaging?**
-   - Cài đặt qua NuGet, thiết lập cấp phép và bắt đầu viết mã như minh họa ở trên.
-3. **Tôi có thể sử dụng Aspose.Imaging trên mọi nền tảng không?**
-   - Có, nó tương thích với nhiều môi trường .NET khác nhau.
-4. **Nếu thao tác đeo khẩu trang của tôi chậm thì sao?**
-   - Tối ưu hóa cài đặt và đảm bảo quản lý tài nguyên hiệu quả.
-5. **Tôi có thể tìm thêm thông tin ở đâu?**
-   - Ghé thăm [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/).
+
+**Aspose.Imaging là gì?**  
+Một thư viện toàn diện để xử lý hình ảnh trong các ứng dụng .NET.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.Imaging?**  
+Cài đặt qua NuGet, thiết lập cấp phép và bắt đầu viết mã như minh họa ở trên.
+
+**Tôi có thể sử dụng Aspose.Imaging trên mọi nền tảng không?**  
+Có, nó tương thích với nhiều môi trường .NET khác nhau.
+
+**Nếu thao tác đeo khẩu trang của tôi chậm thì sao?**  
+Tối ưu hóa cài đặt và đảm bảo quản lý tài nguyên hiệu quả.
+
+**Tôi có thể tìm thêm thông tin ở đâu?**  
+Ghé thăm [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/).
 
 ## Tài nguyên
 - **Tài liệu:** [Aspose.Imaging cho .NET](https://reference.aspose.com/imaging/net/)

@@ -191,20 +191,20 @@ Sind Sie bereit, Ihre Fähigkeiten zu erweitern? Versuchen Sie, diese Techniken 
 
 ## FAQ-Bereich
 
-1. **Wie erhalte ich eine kostenlose Testlizenz für Aspose.Imaging?**
-   - Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) um eine kostenlose Testlizenz anzufordern.
+**Wie erhalte ich eine kostenlose Testlizenz für Aspose.Imaging?**  
+Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) um eine kostenlose Testlizenz anzufordern.
 
-2. **Kann ich mit Aspose.Imaging benutzerdefinierte Formen auf DICOM-Bilder zeichnen?**
-   - Ja, Sie können benutzerdefinierte Grafikobjekte erstellen und Ihre eigene Zeichenlogik definieren.
+**Kann ich mit Aspose.Imaging benutzerdefinierte Formen auf DICOM-Bilder zeichnen?**  
+Ja, Sie können benutzerdefinierte Grafikobjekte erstellen und Ihre eigene Zeichenlogik definieren.
 
-3. **Was sind die Systemanforderungen für die Verwendung von Aspose.Imaging?**
-   - Um Aspose.Imaging effektiv nutzen zu können, ist eine kompatible .NET-Umgebung (Version 3.1 oder höher) erforderlich.
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Imaging?**  
+Um Aspose.Imaging effektiv nutzen zu können, ist eine kompatible .NET-Umgebung (Version 3.1 oder höher) erforderlich.
 
-4. **Wie verarbeite ich große DICOM-Dateien effizient mit Aspose.Imaging?**
-   - Nutzen Sie Streaming- und asynchrone Verarbeitungsmethoden, um die Speichernutzung besser zu verwalten.
+**Wie verarbeite ich große DICOM-Dateien effizient mit Aspose.Imaging?**  
+Nutzen Sie Streaming- und asynchrone Verarbeitungsmethoden, um die Speichernutzung besser zu verwalten.
 
-5. **Ist es möglich, Aspose.Imaging in andere Bildbibliotheken zu integrieren?**
-   - Ja, Aspose.Imaging kann zur Erweiterung der Funktionalität mit anderen .NET-kompatiblen Imaging-Tools kombiniert werden.
+**Ist es möglich, Aspose.Imaging in andere Bildbibliotheken zu integrieren?**  
+Ja, Aspose.Imaging kann zur Erweiterung der Funktionalität mit anderen .NET-kompatiblen Imaging-Tools kombiniert werden.
 
 ## Ressourcen
 

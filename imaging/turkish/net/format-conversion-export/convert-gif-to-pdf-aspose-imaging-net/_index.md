@@ -122,20 +122,21 @@ Dönüştürmeden önce Aspose.Imaging kütüphanesinin ek özelliklerini keşfe
 Dönüştürmeye başlamaya hazır mısınız? Şuraya gidin: [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/) Daha detaylı bilgi için!
 
 ## SSS Bölümü
-1. **Aspose.Imaging'i kullanarak diğer görüntü formatlarını dönüştürebilir miyim?**
-   - Evet, Aspose.Imaging GIF'lerin ötesinde çeşitli raster ve vektör formatlarını destekler.
 
-2. **Aynı anda dönüştürebileceğim resim sayısında bir sınırlama var mı?**
-   - Belirli bir sınır yoktur, ancak performans sistem kaynaklarına bağlı olarak değişebilir.
+**Aspose.Imaging'i kullanarak diğer görüntü formatlarını dönüştürebilir miyim?**  
+Evet, Aspose.Imaging GIF'lerin ötesinde çeşitli raster ve vektör formatlarını destekler.
 
-3. **Ticari projeler için lisanslama işlemini nasıl yaparım?**
-   - Herhangi bir değerlendirme sınırlamasını kaldırmak için Aspose'un satın alma sayfasından ticari bir lisans edinin.
+**Aynı anda dönüştürebileceğim resim sayısında bir sınırlama var mı?**  
+Belirli bir sınır yoktur, ancak performans sistem kaynaklarına bağlı olarak değişebilir.
 
-4. **PDF çıktım beklediğim gibi olmazsa ne olur?**
-   - İki kez kontrol edin `PdfOptions` Ayarlarınızı yapın ve giriş görüntüsünün kalitesinin gereksinimlerinizi karşıladığından emin olun.
+**Ticari projeler için lisanslama işlemini nasıl yaparım?**  
+Herhangi bir değerlendirme sınırlamasını kaldırmak için Aspose'un satın alma sayfasından ticari bir lisans edinin.
 
-5. **Bu süreci toplu dönüştürmeler için otomatikleştirebilir miyim?**
-   - Kesinlikle, toplu işlem yapmak için bir dizindeki birden fazla görüntü arasında geçiş yapabilirsiniz.
+**PDF çıktım beklediğim gibi olmazsa ne olur?**  
+İki kez kontrol edin `PdfOptions` Ayarlarınızı yapın ve giriş görüntüsünün kalitesinin gereksinimlerinizi karşıladığından emin olun.
+
+**Bu süreci toplu dönüştürmeler için otomatikleştirebilir miyim?**  
+Kesinlikle, toplu işlem yapmak için bir dizindeki birden fazla görüntü arasında geçiş yapabilirsiniz.
 
 ## Kaynaklar
 - [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/)

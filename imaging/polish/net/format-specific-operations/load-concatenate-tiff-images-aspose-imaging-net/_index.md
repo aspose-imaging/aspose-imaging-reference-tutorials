@@ -151,20 +151,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak ładować i łączyć obrazy TI
 - Aby uzyskać dodatkową pomoc, przejrzyj obszerną dokumentację i fora społecznościowe Aspose.Imaging.
 
 ## Sekcja FAQ
-1. **Jaki jest najlepszy sposób obsługi dużych plików TIFF w środowisku .NET?**
-   - Użycie FileStreams z bibliotekami takimi jak Aspose.Imaging zapewnia efektywne zarządzanie pamięcią podczas pracy z dużymi plikami TIFF.
 
-2. **Czy mogę łączyć nieidentyczne klatki TIFF?**
-   - Tak, ale należy upewnić się, że ramki są kompatybilne pod kątem łączenia; w przeciwnym razie może być konieczne dodatkowe przetwarzanie w celu ich standaryzacji.
+**Jaki jest najlepszy sposób obsługi dużych plików TIFF w środowisku .NET?**  
+Użycie FileStreams z bibliotekami takimi jak Aspose.Imaging zapewnia efektywne zarządzanie pamięcią podczas pracy z dużymi plikami TIFF.
 
-3. **Czy korzystanie z Aspose.Imaging .NET jest bezpłatne?**
-   - Oferuje bezpłatny okres próbny z ograniczonymi funkcjami. Aby uzyskać pełną funkcjonalność, rozważ zakup lub uzyskanie tymczasowej licencji.
+**Czy mogę łączyć nieidentyczne klatki TIFF?**  
+Tak, ale należy upewnić się, że ramki są kompatybilne pod kątem łączenia; w przeciwnym razie może być konieczne dodatkowe przetwarzanie w celu ich standaryzacji.
 
-4. **Jak zintegrować obsługę plików TIFF z istniejącą aplikacją .NET?**
-   - Zainstaluj pakiet Aspose.Imaging i postępuj zgodnie z wytycznymi interfejsu API, aby zaimplementować ładowanie i przetwarzanie obrazów w logice swojej aplikacji.
+**Czy korzystanie z Aspose.Imaging .NET jest bezpłatne?**  
+Oferuje bezpłatny okres próbny z ograniczonymi funkcjami. Aby uzyskać pełną funkcjonalność, rozważ zakup lub uzyskanie tymczasowej licencji.
 
-5. **Jakie są najczęstsze błędy występujące podczas pracy z plikami TIFF za pomocą Aspose.Imaging?**
-   - Typowe problemy obejmują błędy ścieżki pliku, niezgodne formaty plików lub nieprawidłowe użycie metod bibliotecznych. Upewnij się, że wszystkie ścieżki są poprawne i że ściśle przestrzegasz oficjalnej dokumentacji.
+**Jak zintegrować obsługę plików TIFF z istniejącą aplikacją .NET?**  
+Zainstaluj pakiet Aspose.Imaging i postępuj zgodnie z wytycznymi interfejsu API, aby zaimplementować ładowanie i przetwarzanie obrazów w logice swojej aplikacji.
+
+**Jakie są najczęstsze błędy występujące podczas pracy z plikami TIFF za pomocą Aspose.Imaging?**  
+Typowe problemy obejmują błędy ścieżki pliku, niezgodne formaty plików lub nieprawidłowe użycie metod bibliotecznych. Upewnij się, że wszystkie ścieżki są poprawne i że ściśle przestrzegasz oficjalnej dokumentacji.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/imaging/net/)

@@ -146,20 +146,20 @@ Készen állsz kipróbálni? Alkalmazd ezt a megoldást a projektedben még ma!
 
 ## GYIK szekció
 
-1. **Mi a DICOM binarizáció?**
-   - A binarizálás a szürkeárnyalatos képeket bináris (fekete-fehér) formátumba konvertálja, amelyet gyakran használnak az orvosi képalkotásban az érthetőség javítása érdekében.
+**Mi a DICOM binarizáció?**  
+A binarizálás a szürkeárnyalatos képeket bináris (fekete-fehér) formátumba konvertálja, amelyet gyakran használnak az orvosi képalkotásban az érthetőség javítása érdekében.
 
-2. **Miért érdemes az Aspose.Imaging-et használni Java-hoz?**
-   - Robusztus képfeldolgozási képességeket kínál, amelyek minimális beállítással alkalmasak olyan összetett feladatokhoz, mint a DICOM-manipuláció.
+**Miért érdemes az Aspose.Imaging-et használni Java-hoz?**  
+Robusztus képfeldolgozási képességeket kínál, amelyek minimális beállítással alkalmasak olyan összetett feladatokhoz, mint a DICOM-manipuláció.
 
-3. **Megváltoztathatom a kimeneti formátumot JPEG-re vagy PNG-re?**
-   - Igen, beállíthatja a `image.save` metódusparaméterek az Aspose.Imaging által támogatott egyéb formátumok megadásához.
+**Megváltoztathatom a kimeneti formátumot JPEG-re vagy PNG-re?**  
+Igen, beállíthatja a `image.save` metódusparaméterek az Aspose.Imaging által támogatott egyéb formátumok megadásához.
 
-4. **Hogyan kezelhetem hatékonyan a nagyon nagy DICOM fájlokat?**
-   - Optimalizáld a környezetedet és a kódodat a memóriakezelés szempontjából, hatékonyan használva a Java szemétgyűjtését.
+**Hogyan kezelhetem hatékonyan a nagyon nagy DICOM fájlokat?**  
+Optimalizáld a környezetedet és a kódodat a memóriakezelés szempontjából, hatékonyan használva a Java szemétgyűjtését.
 
-5. **Van elérhető támogatás, ha problémákba ütközöm?**
-   - Segítséget kérhet a [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14).
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Segítséget kérhet a [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14).
 
 ## Erőforrás
 

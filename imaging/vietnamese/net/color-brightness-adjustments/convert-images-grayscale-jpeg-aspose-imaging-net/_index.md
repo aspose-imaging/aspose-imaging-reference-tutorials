@@ -137,20 +137,21 @@ Bạn đã học cách chuyển đổi hình ảnh thành JPEG thang độ xám 
 Bạn đã sẵn sàng để tìm hiểu sâu hơn chưa? Hãy thử áp dụng các kỹ thuật này ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể chuyển đổi hình ảnh sang định dạng khác ngoài JPEG bằng Aspose.Imaging không?**
-   Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh bao gồm PNG, BMP, TIFF, v.v.
 
-2. **Tôi phải xử lý những trường hợp ngoại lệ trong quá trình chuyển đổi hình ảnh như thế nào?**
-   Sử dụng các khối try-catch xung quanh mã xử lý hình ảnh của bạn để quản lý lỗi hiệu quả.
+**Tôi có thể chuyển đổi hình ảnh sang định dạng khác ngoài JPEG bằng Aspose.Imaging không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh bao gồm PNG, BMP, TIFF, v.v.
 
-3. **Yêu cầu hệ thống để chạy Aspose.Imaging là gì?**
-   Đảm bảo bạn đã cài đặt .NET Framework hoặc .NET Core với đủ tài nguyên bộ nhớ.
+**Tôi phải xử lý những trường hợp ngoại lệ trong quá trình chuyển đổi hình ảnh như thế nào?**  
+Sử dụng các khối try-catch xung quanh mã xử lý hình ảnh của bạn để quản lý lỗi hiệu quả.
 
-4. **Aspose.Imaging có thể được sử dụng trong môi trường thương mại không?**
-   Có, bạn có thể sử dụng nó trong bất kỳ bối cảnh sản xuất nào sau khi mua giấy phép.
+**Yêu cầu hệ thống để chạy Aspose.Imaging là gì?**  
+Đảm bảo bạn đã cài đặt .NET Framework hoặc .NET Core với đủ tài nguyên bộ nhớ.
 
-5. **Có hỗ trợ nào để khắc phục sự cố liên quan đến Aspose.Imaging không?**
-   Có, bạn có thể tìm kiếm sự giúp đỡ từ [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14).
+**Aspose.Imaging có thể được sử dụng trong môi trường thương mại không?**  
+Có, bạn có thể sử dụng nó trong bất kỳ bối cảnh sản xuất nào sau khi mua giấy phép.
+
+**Có hỗ trợ nào để khắc phục sự cố liên quan đến Aspose.Imaging không?**  
+Có, bạn có thể tìm kiếm sự giúp đỡ từ [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14).
 
 ## Tài nguyên
 - **Tài liệu:** https://reference.aspose.com/imaging/net/

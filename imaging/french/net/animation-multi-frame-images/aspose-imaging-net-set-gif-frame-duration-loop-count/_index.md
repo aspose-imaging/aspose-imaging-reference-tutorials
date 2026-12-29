@@ -160,16 +160,20 @@ Prêt à mettre en œuvre ces solutions ? Explorez-les plus en profondeur en ex
 
 ## Section FAQ
 
-1. **Comment définir la durée d'une image pour des images spécifiques uniquement ?**
-   - Utiliser `((GifFrameBlock)image.Pages[frameIndex]).FrameTime = milliseconds;` pour cibler des cadres individuels.
-2. **Puis-je utiliser Aspose.Imaging sans licence au départ ?**
-   - Oui, commencez par un essai gratuit et obtenez plus tard une licence temporaire ou complète selon vos besoins.
-3. **Quels sont les avantages de définir le nombre de boucles dans les GIF ?**
-   - Il permet un contrôle précis de la durée de lecture des animations, utile pour les repères visuels répétitifs.
-4. **Est-il possible de supprimer des fichiers par programmation après le traitement ?**
-   - Oui, vérifier l'existence et l'utilisation du fichier `File.Delete()` pour les supprimer automatiquement.
-5. **Que dois-je prendre en compte pour les performances lors de l’utilisation d’Aspose.Imaging dans de grands projets ?**
-   - Optimisez l’utilisation des ressources en gérant efficacement la mémoire et en suivant les directives .NET.
+**Comment définir la durée d'une image pour des images spécifiques uniquement ?**  
+Utiliser `((GifFrameBlock)image.Pages[frameIndex]).FrameTime = milliseconds;` pour cibler des cadres individuels.
+
+**Puis-je utiliser Aspose.Imaging sans licence au départ ?**  
+Oui, commencez par un essai gratuit et obtenez plus tard une licence temporaire ou complète selon vos besoins.
+
+**Quels sont les avantages de définir le nombre de boucles dans les GIF ?**  
+Il permet un contrôle précis de la durée de lecture des animations, utile pour les repères visuels répétitifs.
+
+**Est-il possible de supprimer des fichiers par programmation après le traitement ?**  
+Oui, vérifier l'existence et l'utilisation du fichier `File.Delete()` pour les supprimer automatiquement.
+
+**Que dois-je prendre en compte pour les performances lors de l’utilisation d’Aspose.Imaging dans de grands projets ?**  
+Optimisez l’utilisation des ressources en gérant efficacement la mémoire et en suivant les directives .NET.
 
 ## Ressources
 

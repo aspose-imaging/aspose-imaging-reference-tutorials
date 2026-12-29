@@ -201,5 +201,6 @@ Bây giờ bạn đã học cách chuyển đổi hình ảnh sang định dạn
 Các bước tiếp theo có thể bao gồm khám phá các tính năng nâng cao của Aspose.Imaging hoặc tích hợp các chuyển đổi này vào các giải pháp chăm sóc sức khỏe lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Imaging miễn phí không?**
-   - Vâng, bạn có thể bắt đầu với một [dùng thử miễn phí](https://purchase.aspose.com/temporary-license/), cho phép bạn đánh giá các tính năng trước khi mua.
+
+**Tôi có thể sử dụng Aspose.Imaging miễn phí không?**  
+Vâng, bạn có thể bắt đầu với một [dùng thử miễn phí](https://purchase.aspose.com/temporary-license/), cho phép bạn đánh giá các tính năng trước khi mua.

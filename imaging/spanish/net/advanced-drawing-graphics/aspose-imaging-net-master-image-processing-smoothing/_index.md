@@ -147,16 +147,21 @@ Al dominar estas técnicas, podrá optimizar significativamente sus flujos de tr
 **Próximos pasos**:Implemente esta solución en un proyecto de muestra o explore funciones adicionales como transformaciones de imágenes avanzadas.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo los formatos de imagen no compatibles?**
-   - Utilice el `else` Bloque para lanzar excepciones para tipos no admitidos.
-2. **¿Puedo aplicar configuraciones de rasterización personalizadas?**
-   - Sí, configure propiedades dentro de cada específico `RasterizationOptions`.
-3. **¿Cuál es la diferencia entre SmoothingMode.AntiAlias y SmoothingMode.None?**
-   - AntiAlias suaviza los bordes, mejorando la calidad visual, mientras que Ninguno conserva la nitidez original.
-4. **¿Cómo actualizo Aspose.Imaging en mi proyecto?**
-   - Utilice los comandos del administrador de paquetes para actualizar a la última versión.
-5. **¿Hay alguna forma de procesar por lotes varios directorios?**
-   - Sí, itere a través de directorios y aplique la misma lógica de forma recursiva.
+
+**¿Cómo manejo los formatos de imagen no compatibles?**  
+Utilice el `else` Bloque para lanzar excepciones para tipos no admitidos.
+
+**¿Puedo aplicar configuraciones de rasterización personalizadas?**  
+Sí, configure propiedades dentro de cada específico `RasterizationOptions`.
+
+**¿Cuál es la diferencia entre SmoothingMode.AntiAlias y SmoothingMode.None?**  
+AntiAlias suaviza los bordes, mejorando la calidad visual, mientras que Ninguno conserva la nitidez original.
+
+**¿Cómo actualizo Aspose.Imaging en mi proyecto?**  
+Utilice los comandos del administrador de paquetes para actualizar a la última versión.
+
+**¿Hay alguna forma de procesar por lotes varios directorios?**  
+Sí, itere a través de directorios y aplique la misma lógica de forma recursiva.
 
 ## Recursos
 - [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/)

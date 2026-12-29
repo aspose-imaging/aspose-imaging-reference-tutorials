@@ -110,16 +110,22 @@ Seguindo este guia, você aprendeu a medir dimensões de strings usando o Aspose
 - Experimente diferentes fontes e tamanhos.
 - Integre a medição de texto a um projeto maior envolvendo manipulação de imagens ou geração de conteúdo dinâmico.
 ## Seção de perguntas frequentes
-1. **Qual é a melhor maneira de lidar com erros de carregamento de fontes?**
-   - Certifique-se de que todas as fontes personalizadas estejam instaladas corretamente no sistema.
-2. **Como posso medir cordas multilinhas com precisão?**
-   - Utilizar `StringFormat` configurações como espaçamento e alinhamento de linhas para medições precisas.
-3. **Aspose.Imaging é adequado para imagens de alta resolução?**
-   - Sim, ele suporta vários formatos e resoluções de imagem de forma eficiente.
-4. **Posso usar esse método em uma aplicação web?**
-   - Com certeza! Certifique-se de que o ambiente do servidor esteja configurado corretamente para lidar com bibliotecas .NET.
-5. **Quais são algumas armadilhas comuns ao medir dimensões de texto?**
-   - Esquecer de descartar objetos gráficos pode causar vazamentos de memória; sempre limpe os recursos.
+
+**Qual é a melhor maneira de lidar com erros de carregamento de fontes?**  
+Certifique-se de que todas as fontes personalizadas estejam instaladas corretamente no sistema.
+
+**Como posso medir cordas multilinhas com precisão?**  
+Utilizar `StringFormat` configurações como espaçamento e alinhamento de linhas para medições precisas.
+
+**Aspose.Imaging é adequado para imagens de alta resolução?**  
+Sim, ele suporta vários formatos e resoluções de imagem de forma eficiente.
+
+**Posso usar esse método em uma aplicação web?**  
+Com certeza! Certifique-se de que o ambiente do servidor esteja configurado corretamente para lidar com bibliotecas .NET.
+
+**Quais são algumas armadilhas comuns ao medir dimensões de texto?**  
+Esquecer de descartar objetos gráficos pode causar vazamentos de memória; sempre limpe os recursos.
+
 ## Recursos
 - [Documentação](https://reference.aspose.com/imaging/net/)
 - [Baixe o Aspose.Imaging para .NET](https://releases.aspose.com/imaging/net/)

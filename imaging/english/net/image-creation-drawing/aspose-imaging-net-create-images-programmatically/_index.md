@@ -161,16 +161,20 @@ Ready to try out these techniques? Implement them in your next project and exper
 
 ## FAQ Section
 
-1. **What is Aspose.Imaging for .NET used for?**
-   - It's used for creating, editing, and converting images programmatically within .NET applications.
-2. **How do I install Aspose.Imaging in my .NET project?**
-   - Use the .NET CLI or Package Manager with `dotnet add package Aspose.Imaging` or `Install-Package Aspose.Imaging`.
-3. **Can I create custom shapes in images using Aspose.Imaging?**
-   - Yes, you can draw various shapes like ellipses and polygons using the Graphics object.
-4. **What are the benefits of using a gradient brush in image processing?**
-   - Gradient brushes add visual interest and depth to graphics by blending colors smoothly.
-5. **How do I manage licenses for Aspose.Imaging?**
-   - Obtain a free trial, temporary license, or purchase a full license depending on your needs.
+**What is Aspose.Imaging for .NET used for?**  
+It's used for creating, editing, and converting images programmatically within .NET applications.
+
+**How do I install Aspose.Imaging in my .NET project?**  
+Use the .NET CLI or Package Manager with `dotnet add package Aspose.Imaging` or `Install-Package Aspose.Imaging`.
+
+**Can I create custom shapes in images using Aspose.Imaging?**  
+Yes, you can draw various shapes like ellipses and polygons using the Graphics object.
+
+**What are the benefits of using a gradient brush in image processing?**  
+Gradient brushes add visual interest and depth to graphics by blending colors smoothly.
+
+**How do I manage licenses for Aspose.Imaging?**  
+Obtain a free trial, temporary license, or purchase a full license depending on your needs.
 
 ## Resources
 

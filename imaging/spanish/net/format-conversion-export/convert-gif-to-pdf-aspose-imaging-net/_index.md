@@ -122,20 +122,21 @@ Explore características adicionales de la biblioteca Aspose.Imaging o amplíe e
 ¿Listo para empezar a convertir? Visita [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/) ¡Para información más detallada!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo convertir otros formatos de imagen usando Aspose.Imaging?**
-   - Sí, Aspose.Imaging admite varios formatos raster y vectoriales además de GIF.
 
-2. **¿Existe un límite en la cantidad de imágenes que puedo convertir a la vez?**
-   - No existe un límite específico, pero el rendimiento puede variar según los recursos del sistema.
+**¿Puedo convertir otros formatos de imagen usando Aspose.Imaging?**  
+Sí, Aspose.Imaging admite varios formatos raster y vectoriales además de GIF.
 
-3. **¿Cómo gestionar las licencias para proyectos comerciales?**
-   - Obtenga una licencia comercial desde la página de compra de Aspose para eliminar cualquier limitación de evaluación.
+**¿Existe un límite en la cantidad de imágenes que puedo convertir a la vez?**  
+No existe un límite específico, pero el rendimiento puede variar según los recursos del sistema.
 
-4. **¿Qué pasa si mi salida PDF no es la esperada?**
-   - Vuelve a comprobar tu `PdfOptions` Configuración y asegúrese de que la calidad de la imagen de entrada cumpla con sus requisitos.
+**¿Cómo gestionar las licencias para proyectos comerciales?**  
+Obtenga una licencia comercial desde la página de compra de Aspose para eliminar cualquier limitación de evaluación.
 
-5. **¿Puedo automatizar este proceso para conversiones por lotes?**
-   - Por supuesto, puedes recorrer varias imágenes en un directorio para realizar el procesamiento por lotes.
+**¿Qué pasa si mi salida PDF no es la esperada?**  
+Vuelve a comprobar tu `PdfOptions` Configuración y asegúrese de que la calidad de la imagen de entrada cumpla con sus requisitos.
+
+**¿Puedo automatizar este proceso para conversiones por lotes?**  
+Por supuesto, puedes recorrer varias imágenes en un directorio para realizar el procesamiento por lotes.
 
 ## Recursos
 - [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/)

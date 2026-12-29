@@ -107,16 +107,22 @@ Je hebt nu geleerd hoe je afbeeldingen proportioneel kunt aanpassen met Aspose.I
 - Ontdek hoe u deze technieken kunt integreren in grotere projecten.
 Klaar om het uit te proberen? Implementeer deze oplossing in uw volgende project!
 ## FAQ-sectie
-1. **Wat is het beste afbeeldingsformaat voor proportioneel formaat wijzigen?**
-   - JPEG en PNG zijn veelgebruikte formaten vanwege hun balans tussen kwaliteit en bestandsgrootte.
-2. **Hoe kan ik de prestaties optimaliseren bij het formaat wijzigen van meerdere afbeeldingen?**
-   - Overweeg het gebruik van batchverwerkingstechnieken en cachestrategieën.
-3. **Ondersteunt Aspose.Imaging alle .NET-versies?**
-   - Ja, het ondersteunt een breed scala aan .NET-frameworks, waardoor compatibiliteit met de meeste projecten is gegarandeerd.
-4. **Kan Aspose.Imaging grote afbeeldingsbestanden efficiënt verwerken?**
-   - Ja, dankzij het efficiënte geheugenbeheer kunnen grote afbeeldingen probleemloos worden verwerkt.
-5. **Wat zijn enkele veelvoorkomende fouten bij het aanpassen van de proportionele beeldgrootte en hoe kan ik deze oplossen?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden of niet-ondersteunde formaten. Zorg ervoor dat uw instellingen correct zijn voor een soepele werking.
+
+**Wat is het beste afbeeldingsformaat voor proportioneel formaat wijzigen?**  
+JPEG en PNG zijn veelgebruikte formaten vanwege hun balans tussen kwaliteit en bestandsgrootte.
+
+**Hoe kan ik de prestaties optimaliseren bij het formaat wijzigen van meerdere afbeeldingen?**  
+Overweeg het gebruik van batchverwerkingstechnieken en cachestrategieën.
+
+**Ondersteunt Aspose.Imaging alle .NET-versies?**  
+Ja, het ondersteunt een breed scala aan .NET-frameworks, waardoor compatibiliteit met de meeste projecten is gegarandeerd.
+
+**Kan Aspose.Imaging grote afbeeldingsbestanden efficiënt verwerken?**  
+Ja, dankzij het efficiënte geheugenbeheer kunnen grote afbeeldingen probleemloos worden verwerkt.
+
+**Wat zijn enkele veelvoorkomende fouten bij het aanpassen van de proportionele beeldgrootte en hoe kan ik deze oplossen?**  
+Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden of niet-ondersteunde formaten. Zorg ervoor dat uw instellingen correct zijn voor een soepele werking.
+
 ## Bronnen
 - [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/)
 - [Download Aspose.Imaging](https://releases.aspose.com/imaging/net/)

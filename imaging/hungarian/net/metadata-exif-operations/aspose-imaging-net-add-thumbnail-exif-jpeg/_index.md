@@ -145,20 +145,20 @@ Készen állsz kipróbálni? Implementáld ezt a megoldást a projektedbe, és n
 
 ## GYIK szekció
 
-1. **Mi a célja az EXIF adatokhoz bélyegkép hozzáadásának?**
-   - A bélyegképek közvetlen EXIF-fájlba ágyazása javítja a metaadatok kezelését, lehetővé téve a gyorsabb előnézeteket a teljes méretű képek elérése nélkül.
+**Mi a célja az EXIF adatokhoz bélyegkép hozzáadásának?**  
+A bélyegképek közvetlen EXIF-fájlba ágyazása javítja a metaadatok kezelését, lehetővé téve a gyorsabb előnézeteket a teljes méretű képek elérése nélkül.
 
-2. **Hogyan kezelhetem hatékonyan a memóriát képek Aspose.Imaging segítségével történő feldolgozásakor?**
-   - Használat `using` nyilatkozatokat, és használat után haladéktalanul ártalmatlanítsa az erőforrásokat.
+**Hogyan kezelhetem hatékonyan a memóriát képek Aspose.Imaging segítségével történő feldolgozásakor?**  
+Használat `using` nyilatkozatokat, és használat után haladéktalanul ártalmatlanítsa az erőforrásokat.
 
-3. **Feldolgozhatok képeket tömegesen az Aspose.Imaging segítségével?**
-   - Igen, a kötegelt feldolgozás támogatott a hatékony képkezelés érdekében.
+**Feldolgozhatok képeket tömegesen az Aspose.Imaging segítségével?**  
+Igen, a kötegelt feldolgozás támogatott a hatékony képkezelés érdekében.
 
-4. **Szükséges licenc az Aspose.Imaging használatához?**
-   - Bár ingyenes próbaverzió vagy ideiglenes licenc áll rendelkezésre kiértékelésre, az éles használathoz teljes licenc megvásárlása szükséges.
+**Szükséges licenc az Aspose.Imaging használatához?**  
+Bár ingyenes próbaverzió vagy ideiglenes licenc áll rendelkezésre kiértékelésre, az éles használathoz teljes licenc megvásárlása szükséges.
 
-5. **Milyen előnyei vannak a MemoryStream használatának a képkezelésben?**
-   - Lehetővé teszi a memórián belüli feldolgozást anélkül, hogy fájlokat kellene lemezre írni, ezáltal növelve a teljesítményt és a biztonságot.
+**Milyen előnyei vannak a MemoryStream használatának a képkezelésben?**  
+Lehetővé teszi a memórián belüli feldolgozást anélkül, hogy fájlokat kellene lemezre írni, ezáltal növelve a teljesítményt és a biztonságot.
 
 ## Erőforrás
 

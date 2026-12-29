@@ -126,16 +126,21 @@ Ebben az útmutatóban megtanultad, hogyan méretezheted át a képeket a haték
 Következő lépésként érdemes lehet az Aspose.Imaging egyéb funkcióit is felfedezni, vagy mélyebben beleásni magunkat a képfeldolgozási technikákba. Készen állsz a kipróbálásra? Kezdd azzal, hogy egy kis projektben implementálod ezt a megoldást, és onnan bővíted ki a tudásod!
 
 ## GYIK szekció
-1. **Mi a Lanczos-féle újramintavételezés?**
-   - Kifinomult algoritmus a képek átméretezésére, amely minimalizálja a minőségromlást.
-2. **Átméretezhetem a nem JPEG formátumú képeket az Aspose.Imaging segítségével?**
-   - Igen, az Aspose.Imaging különféle formátumokat támogat, például PNG, BMP és TIFF.
-3. **Van-e korlát a kép méretére átméretezéskor?**
-   - Nincs konkrét korlát, de nagyon nagy képek esetén ügyeljen a memóriahasználatra.
-4. **Hogyan kezeljem a kivételeket a kódomban?**
-   - Használj try-catch blokkokat a képfeldolgozási logikád körül a hibák szabályos kezeléséhez.
-5. **Hol találok további forrásokat az Aspose.Imaging-ről?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/imaging/net/) átfogó útmutatókért és példákért.
+
+**Mi a Lanczos-féle újramintavételezés?**  
+Kifinomult algoritmus a képek átméretezésére, amely minimalizálja a minőségromlást.
+
+**Átméretezhetem a nem JPEG formátumú képeket az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging különféle formátumokat támogat, például PNG, BMP és TIFF.
+
+**Van-e korlát a kép méretére átméretezéskor?**  
+Nincs konkrét korlát, de nagyon nagy képek esetén ügyeljen a memóriahasználatra.
+
+**Hogyan kezeljem a kivételeket a kódomban?**  
+Használj try-catch blokkokat a képfeldolgozási logikád körül a hibák szabályos kezeléséhez.
+
+**Hol találok további forrásokat az Aspose.Imaging-ről?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/imaging/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**https://reference.aspose.com/imaging/net/

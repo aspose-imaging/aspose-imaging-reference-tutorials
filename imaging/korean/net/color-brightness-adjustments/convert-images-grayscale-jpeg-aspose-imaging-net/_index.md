@@ -137,20 +137,21 @@ Aspose.Imaging for .NET을 사용하여 이미지를 회색조 JPEG로 변환하
 더 깊이 파고들 준비가 되셨나요? 오늘 이 기술들을 직접 구현해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Imaging을 사용하여 JPEG 이외의 다른 형식으로 이미지를 변환할 수 있나요?**
-   네, Aspose.Imaging은 PNG, BMP, TIFF 등 다양한 이미지 형식을 지원합니다.
 
-2. **이미지 변환 중에 예외가 발생하면 어떻게 처리합니까?**
-   우아한 오류 관리를 위해 이미지 처리 코드 주변에 try-catch 블록을 사용하세요.
+**Aspose.Imaging을 사용하여 JPEG 이외의 다른 형식으로 이미지를 변환할 수 있나요?**  
+네, Aspose.Imaging은 PNG, BMP, TIFF 등 다양한 이미지 형식을 지원합니다.
 
-3. **Aspose.Imaging을 실행하기 위한 시스템 요구 사항은 무엇입니까?**
-   충분한 메모리 리소스와 함께 .NET Framework 또는 .NET Core가 설치되어 있는지 확인하세요.
+**이미지 변환 중에 예외가 발생하면 어떻게 처리합니까?**  
+우아한 오류 관리를 위해 이미지 처리 코드 주변에 try-catch 블록을 사용하세요.
 
-4. **Aspose.Imaging을 상업적 환경에서 사용할 수 있나요?**
-   네, 라이선스를 구매한 후에는 모든 프로덕션 환경에서 활용할 수 있습니다.
+**Aspose.Imaging을 실행하기 위한 시스템 요구 사항은 무엇입니까?**  
+충분한 메모리 리소스와 함께 .NET Framework 또는 .NET Core가 설치되어 있는지 확인하세요.
 
-5. **Aspose.Imaging 관련 문제 해결에 대한 지원이 있나요?**
-   네, 도움을 요청할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/imaging/14).
+**Aspose.Imaging을 상업적 환경에서 사용할 수 있나요?**  
+네, 라이선스를 구매한 후에는 모든 프로덕션 환경에서 활용할 수 있습니다.
+
+**Aspose.Imaging 관련 문제 해결에 대한 지원이 있나요?**  
+네, 도움을 요청할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/imaging/14).
 
 ## 자원
 - **선적 서류 비치:** https://reference.aspose.com/imaging/net/

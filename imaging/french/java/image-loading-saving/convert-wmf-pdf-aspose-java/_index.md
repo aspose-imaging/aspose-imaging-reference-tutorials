@@ -176,20 +176,20 @@ Dans ce tutoriel, vous avez appris à convertir des fichiers WMF en PDF avec Asp
 
 ## Section FAQ
 
-1. **Que faire si la sortie PDF semble déformée ?**
-   - Assurez-vous que les dimensions de rastérisation correspondent au rapport hauteur/largeur de votre fichier WMF.
-   
-2. **Puis-je convertir d’autres formats vectoriels à l’aide d’Aspose.Imaging ?**
-   - Oui, Aspose.Imaging prend en charge une variété de formats d’image et de vecteurs.
+**Que faire si la sortie PDF semble déformée ?**  
+Assurez-vous que les dimensions de rastérisation correspondent au rapport hauteur/largeur de votre fichier WMF.
 
-3. **Comment puis-je changer la couleur d'arrière-plan dans la sortie PDF ?**
-   - Utiliser `wmfRasterizationOptions.setBackgroundColor(Color.YOUR_CHOICE)` à personnaliser.
+**Puis-je convertir d’autres formats vectoriels à l’aide d’Aspose.Imaging ?**  
+Oui, Aspose.Imaging prend en charge une variété de formats d’image et de vecteurs.
 
-4. **Est-il possible de convertir par lots plusieurs fichiers WMF ?**
-   - Oui, vous pouvez parcourir un répertoire de fichiers WMF et appliquer le même processus de conversion.
+**Comment puis-je changer la couleur d'arrière-plan dans la sortie PDF ?**  
+Utiliser `wmfRasterizationOptions.setBackgroundColor(Color.YOUR_CHOICE)` à personnaliser.
 
-5. **Comment gérer les erreurs lors du chargement ou de l’enregistrement d’une image ?**
-   - Implémentez des blocs try-catch autour de vos opérations de fichiers pour gérer les exceptions avec élégance.
+**Est-il possible de convertir par lots plusieurs fichiers WMF ?**  
+Oui, vous pouvez parcourir un répertoire de fichiers WMF et appliquer le même processus de conversion.
+
+**Comment gérer les erreurs lors du chargement ou de l’enregistrement d’une image ?**  
+Implémentez des blocs try-catch autour de vos opérations de fichiers pour gérer les exceptions avec élégance.
 
 ## Ressources
 

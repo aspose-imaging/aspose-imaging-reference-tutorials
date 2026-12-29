@@ -142,20 +142,20 @@ Aspose.Imaging'in daha fazla özelliğini keşfedin veya bu yetenekleri mevcut p
 
 ## SSS Bölümü
 
-1. **TIFF dosyasını kopyalamak ile yeniden adlandırmak arasındaki fark nedir?**  
-   Kopyalama, tam bir kopya oluştururken, yeniden adlandırma, içeriği değiştirmeden daha iyi bir organizasyon için yeni bir ad sağlar.
+**TIFF dosyasını kopyalamak ile yeniden adlandırmak arasındaki fark nedir?**  
+Kopyalama, tam bir kopya oluştururken, yeniden adlandırma, içeriği değiştirmeden daha iyi bir organizasyon için yeni bir ad sağlar.
 
-2. **Aspose.Imaging .NET'i kullanarak diğer görüntü formatlarını değiştirebilir miyim?**  
-   Evet, JPEG, PNG, GIF, BMP ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
+**Aspose.Imaging .NET'i kullanarak diğer görüntü formatlarını değiştirebilir miyim?**  
+Evet, JPEG, PNG, GIF, BMP ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
 
-3. **Büyük TIFF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
-   Aşırı kaynak tüketmeden büyük görüntüleri işlemek için Aspose.Imaging'in bellek yönetimi özelliklerini kullanın.
+**Büyük TIFF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Aşırı kaynak tüketmeden büyük görüntüleri işlemek için Aspose.Imaging'in bellek yönetimi özelliklerini kullanın.
 
-4. **Birden fazla TIFF görüntüsünü toplu olarak işlemenin bir yolu var mı?**  
-   Evet, görüntü gruplarını işlemek için döngüler veya paralel işleme uygulayın.
+**Birden fazla TIFF görüntüsünü toplu olarak işlemenin bir yolu var mı?**  
+Evet, görüntü gruplarını işlemek için döngüler veya paralel işleme uygulayın.
 
-5. **Görüntü düzenleme sırasında hatalarla karşılaşırsam ne olur?**  
-   Dosya izinlerini kontrol edin ve tüm yolların doğru olduğundan emin olun. Sorun giderme ipuçları için Aspose'un belgelerine bakın.
+**Görüntü düzenleme sırasında hatalarla karşılaşırsam ne olur?**  
+Dosya izinlerini kontrol edin ve tüm yolların doğru olduğundan emin olun. Sorun giderme ipuçları için Aspose'un belgelerine bakın.
 
 ## Kaynaklar
 - [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/)

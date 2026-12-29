@@ -150,25 +150,20 @@ Prêt à développer vos compétences ? Essayez d'implémenter cette solution d
 
 ## Section FAQ
 
-1. **Quelle est la configuration système requise pour utiliser Aspose.Imaging pour Java ?**
+**Quelle est la configuration système requise pour utiliser Aspose.Imaging pour Java ?**  
+Assurez-vous que vous disposez de JDK 8 ou d'une version ultérieure et d'un IDE compatible configuré sur votre machine.
 
-   Assurez-vous que vous disposez de JDK 8 ou d'une version ultérieure et d'un IDE compatible configuré sur votre machine.
+**Puis-je charger des images de différents formats avec Aspose.Imaging ?**  
+Oui, Aspose.Imaging prend en charge divers formats d'image tels que BMP, JPEG, PNG, GIF, etc.
 
-2. **Puis-je charger des images de différents formats avec Aspose.Imaging ?**
+**Comment gérer les exceptions lorsque le chargement d’une image échoue ?**  
+Utilisez les blocs try-catch pour gérer avec élégance les erreurs de fichier introuvable ou d'autres problèmes d'E/S.
 
-   Oui, Aspose.Imaging prend en charge divers formats d'image tels que BMP, JPEG, PNG, GIF, etc.
+**Est-il possible d'intégrer Aspose.Imaging avec des services cloud ?**  
+Oui, vous pouvez utiliser les API Aspose.Imaging en conjonction avec des solutions de stockage cloud pour une évolutivité améliorée.
 
-3. **Comment gérer les exceptions lorsque le chargement d’une image échoue ?**
-
-   Utilisez les blocs try-catch pour gérer avec élégance les erreurs de fichier introuvable ou d'autres problèmes d'E/S.
-
-4. **Est-il possible d'intégrer Aspose.Imaging avec des services cloud ?**
-
-   Oui, vous pouvez utiliser les API Aspose.Imaging en conjonction avec des solutions de stockage cloud pour une évolutivité améliorée.
-
-5. **Quels sont les avantages de l’utilisation d’une licence temporaire pour Aspose.Imaging ?**
-
-   Une licence temporaire donne accès à toutes les fonctionnalités sans filigrane, permettant des tests approfondis avant l'achat.
+**Quels sont les avantages de l’utilisation d’une licence temporaire pour Aspose.Imaging ?**  
+Une licence temporaire donne accès à toutes les fonctionnalités sans filigrane, permettant des tests approfondis avant l'achat.
 
 ## Ressources
 

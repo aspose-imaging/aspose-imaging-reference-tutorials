@@ -157,16 +157,20 @@ Nächste Schritte? Experimentieren Sie mit verschiedenen Konfigurationen oder in
 
 ## FAQ-Bereich
 
-1. **Was ist Graph Cut-Segmentierung in Aspose.Imaging?**
-   - Es handelt sich um eine Technik zum Segmentieren von Bildern auf Grundlage der Graphentheorie, bei der bestimmte Bildteile effizient isoliert werden.
-2. **Wie verarbeite ich große Dateien mit Aspose.Imaging?**
-   - Erwägen Sie die Aufteilung von Aufgaben und die Optimierung von Einstellungen wie `FeatheringRadius` für eine bessere Leistung.
-3. **Kann Aspose.Imaging in kommerziellen Projekten verwendet werden?**
-   - Ja, aber stellen Sie sicher, dass Sie nach Ablauf Ihres Testzeitraums über die entsprechende Lizenz verfügen.
-4. **Ist es möglich, Segmentierungsparameter dynamisch zu ändern?**
-   - Absolut! Passen Sie Optionen an wie `CalculateDefaultStrokes` Und `FeatheringRadius` basierend auf Ihren Bedürfnissen.
-5. **Wo finde ich weitere Beispiele für die Verwendung von Aspose.Imaging?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/imaging/net/) für detaillierte Anleitungen und Codebeispiele.
+**Was ist Graph Cut-Segmentierung in Aspose.Imaging?**  
+Es handelt sich um eine Technik zum Segmentieren von Bildern auf Grundlage der Graphentheorie, bei der bestimmte Bildteile effizient isoliert werden.
+
+**Wie verarbeite ich große Dateien mit Aspose.Imaging?**  
+Erwägen Sie die Aufteilung von Aufgaben und die Optimierung von Einstellungen wie `FeatheringRadius` für eine bessere Leistung.
+
+**Kann Aspose.Imaging in kommerziellen Projekten verwendet werden?**  
+Ja, aber stellen Sie sicher, dass Sie nach Ablauf Ihres Testzeitraums über die entsprechende Lizenz verfügen.
+
+**Ist es möglich, Segmentierungsparameter dynamisch zu ändern?**  
+Absolut! Passen Sie Optionen an wie `CalculateDefaultStrokes` Und `FeatheringRadius` basierend auf Ihren Bedürfnissen.
+
+**Wo finde ich weitere Beispiele für die Verwendung von Aspose.Imaging?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/imaging/net/) für detaillierte Anleitungen und Codebeispiele.
 
 ## Ressourcen
 

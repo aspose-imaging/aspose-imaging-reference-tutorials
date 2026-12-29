@@ -130,16 +130,21 @@ Dans ce tutoriel, vous avez appris à exploiter la puissance d'Aspose.Imaging po
 
 ## Section FAQ
 ### Questions courantes
-1. **Qu'est-ce que le seuillage binaire ?**
-   - Le seuillage binaire convertit une image en noir et blanc en fonction des valeurs d'intensité des pixels.
-2. **Comment ajuster le seuil de mes images ?**
-   - Expérimentez avec différentes valeurs de seuil basses et hautes en utilisant `BinarizeBradley` jusqu'à ce que vous obteniez les résultats souhaités.
-3. **Aspose.Imaging peut-il gérer d’autres formats d’image ?**
-   - Oui, il prend en charge une large gamme de formats d'image, notamment JPEG, BMP, GIF, etc.
-4. **Que faire si je rencontre des problèmes de mémoire pendant le traitement ?**
-   - Assurez-vous d’éliminer correctement les objets d’image et envisagez de traiter les images en lots plus petits.
-5. **Où puis-je trouver plus d'informations sur les fonctionnalités d'Aspose.Imaging ?**
-   - Visitez le [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/) pour des guides et des exemples complets.
+
+**Qu'est-ce que le seuillage binaire ?**  
+Le seuillage binaire convertit une image en noir et blanc en fonction des valeurs d'intensité des pixels.
+
+**Comment ajuster le seuil de mes images ?**  
+Expérimentez avec différentes valeurs de seuil basses et hautes en utilisant `BinarizeBradley` jusqu'à ce que vous obteniez les résultats souhaités.
+
+**Aspose.Imaging peut-il gérer d’autres formats d’image ?**  
+Oui, il prend en charge une large gamme de formats d'image, notamment JPEG, BMP, GIF, etc.
+
+**Que faire si je rencontre des problèmes de mémoire pendant le traitement ?**  
+Assurez-vous d’éliminer correctement les objets d’image et envisagez de traiter les images en lots plus petits.
+
+**Où puis-je trouver plus d'informations sur les fonctionnalités d'Aspose.Imaging ?**  
+Visitez le [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/) pour des guides et des exemples complets.
 
 ## Ressources
 - **Documentation:** [Référence Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

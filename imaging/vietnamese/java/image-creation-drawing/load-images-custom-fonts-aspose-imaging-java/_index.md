@@ -168,20 +168,20 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng nâng c
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Làm sao để đảm bảo phông chữ của tôi tải đúng?**
-   - Đảm bảo thư mục phông chữ có thể truy cập được và đường dẫn là chính xác.
-   
-2. **Điều gì xảy ra nếu không tìm thấy phông chữ tùy chỉnh?**
-   - Thư viện có thể quay lại sử dụng phông chữ hệ thống mặc định, dẫn đến khả năng xảy ra sự không nhất quán.
+**Làm sao để đảm bảo phông chữ của tôi tải đúng?**  
+Đảm bảo thư mục phông chữ có thể truy cập được và đường dẫn là chính xác.
 
-3. **Tính năng này có thể xử lý hiệu quả các tệp hình ảnh lớn không?**
-   - Có, với khả năng quản lý tài nguyên phù hợp, Aspose.Imaging có thể xử lý tốt các tệp lớn.
+**Điều gì xảy ra nếu không tìm thấy phông chữ tùy chỉnh?**  
+Thư viện có thể quay lại sử dụng phông chữ hệ thống mặc định, dẫn đến khả năng xảy ra sự không nhất quán.
 
-4. **Có thể sử dụng định dạng tệp khác ngoài EMF không?**
-   - Chắc chắn rồi! Aspose.Imaging hỗ trợ nhiều định dạng vector và raster.
+**Tính năng này có thể xử lý hiệu quả các tệp hình ảnh lớn không?**  
+Có, với khả năng quản lý tài nguyên phù hợp, Aspose.Imaging có thể xử lý tốt các tệp lớn.
 
-5. **Làm thế nào để khắc phục sự cố tải?**
-   - Kiểm tra đường dẫn phông chữ và đảm bảo phông chữ ở định dạng có thể đọc được (ví dụ: TTF, OTF).
+**Có thể sử dụng định dạng tệp khác ngoài EMF không?**  
+Chắc chắn rồi! Aspose.Imaging hỗ trợ nhiều định dạng vector và raster.
+
+**Làm thế nào để khắc phục sự cố tải?**  
+Kiểm tra đường dẫn phông chữ và đảm bảo phông chữ ở định dạng có thể đọc được (ví dụ: TTF, OTF).
 
 ## Tài nguyên
 

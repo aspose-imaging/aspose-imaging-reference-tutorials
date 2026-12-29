@@ -251,23 +251,6 @@ Door de stappen om **how to set png** resolutie te beheersen, pixelgegevens te e
 
 **Volgende stappen** – experimenteer met verschillende DPI‑waarden, combineer deze aanpak met kleur‑ruimte‑conversies, of integreer het in een microservice die geüploade afbeeldingen on‑the‑fly verwerkt.
 
-## FAQ‑sectie
-
-1. **Hoe ga ik om met verschillende beeldformaten met Aspose.Imaging?**  
-   Gebruik de format‑specifieke klassen zoals `PngImage`, `JpegImage`, of de generieke `RasterImage` voor de meeste rasterformaten.
-
-2. **Wat als mijn beeldresolutie niet correct is ingesteld na het opslaan?**  
-   Verifieer dat `setResolutionSettings()` de beoogde DPI‑waarden heeft ontvangen en dat u de afbeelding hebt opgeslagen met dezelfde `PngOptions`‑instantie.
-
-3. **Kan ik afbeeldingen manipuleren zonder ze volledig in het geheugen te laden?**  
-   Ja – Aspose.Imaging biedt streaming‑opties via `ImageLoadOptions` om efficiënt met grote bestanden te werken.
-
-4. **Is er ondersteuning voor andere programmeertalen naast Java?**  
-   Aspose.Imaging biedt ook bibliotheken voor .NET, C++ en andere platforms.
-
-5. **Hoe integreer ik Aspose.Imaging met cloud‑services?**  
-   Verken de [Aspose Cloud APIs](https://products.aspose.cloud/imaging/family/) voor REST‑volle beeldverwerking in de cloud.
-
 ## Veelgestelde vragen
 
 **V: Heeft het instellen van DPI invloed op de afmetingen van de afbeelding?**  
@@ -284,6 +267,21 @@ A: Absoluut – Aspose.Imaging is pure Java en is niet afhankelijk van een grafi
 
 **V: Hoeveel PNG‑bestanden kan ik parallel verwerken?**  
 A: De bibliotheek is thread‑safe; u kunt tientallen gelijktijdig verwerken, alleen beperkt door de CPU en het geheugen van uw server.
+
+**V: Hoe ga ik om met verschillende beeldformaten met Aspose.Imaging?**  
+A: Gebruik de format‑specifieke klassen zoals `PngImage`, `JpegImage`, of de generieke `RasterImage` voor de meeste rasterformaten.
+
+**V: Wat als mijn beeldresolutie niet correct is ingesteld na het opslaan?**  
+A: Verifieer dat `setResolutionSettings()` de beoogde DPI‑waarden heeft ontvangen en dat u de afbeelding hebt opgeslagen met dezelfde `PngOptions`‑instantie.
+
+**V: Kan ik afbeeldingen manipuleren zonder ze volledig in het geheugen te laden?**  
+A: Ja – Aspose.Imaging biedt streaming‑opties via `ImageLoadOptions` om efficiënt met grote bestanden te werken.
+
+**V: Is er ondersteuning voor andere programmeertalen naast Java?**  
+A: Aspose.Imaging biedt ook bibliotheken voor .NET, C++ en andere platforms.
+
+**V: Hoe integreer ik Aspose.Imaging met cloud‑services?**  
+A: Verken de [Aspose Cloud APIs](https://products.aspose.cloud/imaging/family/) voor REST‑volle beeldverwerking in de cloud.
 
 ## Bronnen
 

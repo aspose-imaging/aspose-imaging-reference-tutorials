@@ -155,20 +155,20 @@ Zet de volgende stap en implementeer deze oplossing vandaag nog in uw projecten!
 
 ## FAQ-sectie
 
-1. **Kan ik frames in andere formaten opslaan?**
-   - Ja, Aspose.Imaging ondersteunt een breed scala aan formaten zoals JPEG, BMP, GIF, enz., met behulp van hun respectievelijke `ImageOptions`.
+**Kan ik frames in andere formaten opslaan?**  
+Ja, Aspose.Imaging ondersteunt een breed scala aan formaten zoals JPEG, BMP, GIF, enz., met behulp van hun respectievelijke `ImageOptions`.
 
-2. **Wat moet ik doen als mijn TIFF-bestand te groot is?**
-   - Overweeg om de afbeelding in kleinere delen te verwerken of de geheugeninstellingen van uw omgeving te optimaliseren.
+**Wat moet ik doen als mijn TIFF-bestand te groot is?**  
+Overweeg om de afbeelding in kleinere delen te verwerken of de geheugeninstellingen van uw omgeving te optimaliseren.
 
-3. **Is er een prestatieverschil tussen verschillende .NET-versies bij gebruik van Aspose.Imaging?**
-   - Prestaties kunnen variëren. Het is raadzaam om tests uit te voeren op uw specifieke configuratie om de beste configuratie te bepalen.
+**Is er een prestatieverschil tussen verschillende .NET-versies bij gebruik van Aspose.Imaging?**  
+Prestaties kunnen variëren. Het is raadzaam om tests uit te voeren op uw specifieke configuratie om de beste configuratie te bepalen.
 
-4. **Hoe verwerk ik TIFF-bestanden met ingesloten kleurprofielen?**
-   - Aspose.Imaging behoudt kleurprofielen tijdens de verwerking. Deze blijven daarom intact in opgeslagen PNG's.
+**Hoe verwerk ik TIFF-bestanden met ingesloten kleurprofielen?**  
+Aspose.Imaging behoudt kleurprofielen tijdens de verwerking. Deze blijven daarom intact in opgeslagen PNG's.
 
-5. **Kan ik deze bibliotheek gebruiken voor webapplicaties?**
-   - Ja, Aspose.Imaging kan worden gebruikt in ASP.NET-projecten, waardoor een correcte verwerking van afbeeldingsgegevens aan de serverzijde wordt gegarandeerd.
+**Kan ik deze bibliotheek gebruiken voor webapplicaties?**  
+Ja, Aspose.Imaging kan worden gebruikt in ASP.NET-projecten, waardoor een correcte verwerking van afbeeldingsgegevens aan de serverzijde wordt gegarandeerd.
 
 ## Bronnen
 

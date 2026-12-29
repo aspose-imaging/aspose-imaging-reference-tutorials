@@ -146,20 +146,20 @@ En este tutorial, hemos aprendido a realizar la binarización de umbral fijo en 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es la binarización DICOM?**
-   - La binarización convierte las imágenes en escala de grises al formato binario (blanco y negro), a menudo utilizado en imágenes médicas para mejorar la claridad.
+**¿Qué es la binarización DICOM?**  
+La binarización convierte las imágenes en escala de grises al formato binario (blanco y negro), a menudo utilizado en imágenes médicas para mejorar la claridad.
 
-2. **¿Por qué utilizar Aspose.Imaging para Java?**
-   - Ofrece capacidades de procesamiento de imágenes robustas adecuadas para tareas complejas como la manipulación DICOM con una configuración mínima.
+**¿Por qué utilizar Aspose.Imaging para Java?**  
+Ofrece capacidades de procesamiento de imágenes robustas adecuadas para tareas complejas como la manipulación DICOM con una configuración mínima.
 
-3. **¿Puedo cambiar el formato de salida a JPEG o PNG?**
-   - Sí, puedes ajustar el `image.save` Parámetros del método para especificar otros formatos admitidos por Aspose.Imaging.
+**¿Puedo cambiar el formato de salida a JPEG o PNG?**  
+Sí, puedes ajustar el `image.save` Parámetros del método para especificar otros formatos admitidos por Aspose.Imaging.
 
-4. **¿Cómo puedo manejar archivos DICOM muy grandes de manera eficiente?**
-   - Optimice su entorno y código para la gestión de memoria, utilizando la recolección de basura de Java de manera efectiva.
+**¿Cómo puedo manejar archivos DICOM muy grandes de manera eficiente?**  
+Optimice su entorno y código para la gestión de memoria, utilizando la recolección de basura de Java de manera efectiva.
 
-5. **¿Hay soporte disponible si encuentro problemas?**
-   - Puede buscar ayuda en el [Foro de soporte de Aspose](https://forum.aspose.com/c/imaging/14).
+**¿Hay soporte disponible si encuentro problemas?**  
+Puede buscar ayuda en el [Foro de soporte de Aspose](https://forum.aspose.com/c/imaging/14).
 
 ## Recursos
 

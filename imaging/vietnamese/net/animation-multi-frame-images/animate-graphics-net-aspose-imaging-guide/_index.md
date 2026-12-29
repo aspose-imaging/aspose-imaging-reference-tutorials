@@ -175,11 +175,21 @@ public class LinearAnimation : IAnimation {
 Bạn đã học cách tạo đồ họa động bằng Aspose.Imaging cho .NET. Bằng cách thiết lập cảnh, xác định hoạt ảnh và kết xuất các đối tượng đồ họa, bạn có thể mang hình ảnh động vào ứng dụng của mình. Khám phá thêm bằng cách tích hợp các kỹ thuật này vào các dự án lớn hơn hoặc thử nghiệm với các phong cách hoạt ảnh khác nhau.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Imaging là gì?** Một thư viện để xử lý hình ảnh trong các ứng dụng .NET.
-2. **Làm thế nào để cài đặt Aspose.Imaging?** Sử dụng trình quản lý gói NuGet để thêm thư viện vào dự án của bạn.
-3. **Tôi có thể tạo hoạt ảnh cho những cảnh phức tạp không?** Có, bằng cách kết hợp nhiều hình ảnh động và đối tượng.
-4. **Các loại hoạt hình phổ biến là gì?** Hoạt hình tuyến tính, song song và tuần tự.
-5. **Làm thế nào để tối ưu hóa hiệu suất cho hoạt ảnh?** Sử dụng các biện pháp mã hóa hiệu quả và quản lý việc sử dụng tài nguyên một cách cẩn thận.
+
+**Aspose.Imaging là gì?**  
+Một thư viện để xử lý hình ảnh trong các ứng dụng .NET.
+
+**Làm thế nào để cài đặt Aspose.Imaging?**  
+Sử dụng trình quản lý gói NuGet để thêm thư viện vào dự án của bạn.
+
+**Tôi có thể tạo hoạt ảnh cho những cảnh phức tạp không?**  
+Có, bằng cách kết hợp nhiều hình ảnh động và đối tượng.
+
+**Các loại hoạt hình phổ biến là gì?**  
+Hoạt hình tuyến tính, song song và tuần tự.
+
+**Làm thế nào để tối ưu hóa hiệu suất cho hoạt ảnh?**  
+Sử dụng các biện pháp mã hóa hiệu quả và quản lý việc sử dụng tài nguyên một cách cẩn thận.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)

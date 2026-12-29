@@ -139,20 +139,20 @@ Siap menerapkan solusi ini? Pelajari lebih dalam dengan bereksperimen dengan ber
 
 ## Bagian FAQ
 
-1. **Apa keuntungan menggunakan kompresi AdobeDeflate untuk gambar TIFF?**  
-   - Ia menawarkan keseimbangan antara efisiensi kompresi dan kualitas gambar, membuatnya ideal untuk berbagai aplikasi.
+**Apa keuntungan menggunakan kompresi AdobeDeflate untuk gambar TIFF?**  
+Ia menawarkan keseimbangan antara efisiensi kompresi dan kualitas gambar, membuatnya ideal untuk berbagai aplikasi.
 
-2. **Bagaimana cara menangani file TIFF berukuran besar untuk mencegah masalah memori?**  
-   - Proses gambar dalam potongan atau gunakan teknik streaming yang disediakan oleh Aspose.Imaging.
+**Bagaimana cara menangani file TIFF berukuran besar untuk mencegah masalah memori?**  
+Proses gambar dalam potongan atau gunakan teknik streaming yang disediakan oleh Aspose.Imaging.
 
-3. **Bisakah saya mengonfigurasi pengaturan fotometrik lain selain Palette?**  
-   - Ya, jelajahi `TiffPhotometrics` untuk pilihan seperti MinIsBlack dan RGB yang memenuhi kebutuhan berbeda.
+**Bisakah saya mengonfigurasi pengaturan fotometrik lain selain Palette?**  
+Ya, jelajahi `TiffPhotometrics` untuk pilihan seperti MinIsBlack dan RGB yang memenuhi kebutuhan berbeda.
 
-4. **Bagaimana jika berkas TIFF saya gagal dimuat dengan benar?**  
-   - Pastikan jalurnya benar dan periksa apakah format gambar didukung oleh Aspose.Imaging.
+**Bagaimana jika berkas TIFF saya gagal dimuat dengan benar?**  
+Pastikan jalurnya benar dan periksa apakah format gambar didukung oleh Aspose.Imaging.
 
-5. **Bagaimana cara mengintegrasikan metode ini ke dalam aplikasi web?**  
-   - Gunakan servlet atau kerangka kerja seperti Spring Boot untuk menangani pemrosesan gambar dalam aplikasi web berbasis Java Anda.
+**Bagaimana cara mengintegrasikan metode ini ke dalam aplikasi web?**  
+Gunakan servlet atau kerangka kerja seperti Spring Boot untuk menangani pemrosesan gambar dalam aplikasi web berbasis Java Anda.
 
 ## Sumber daya
 

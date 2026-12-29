@@ -201,11 +201,14 @@ Ce tutoriel vous a guidé dans la mise en œuvre du chargement et de l'enregistr
 
 ## Section FAQ
 
-1. **Quelle est la différence entre les événements de progression de chargement et d’enregistrement d’image ?**
-   - Les événements de progression du chargement d'image suivent la lecture d'une image à partir du disque, tandis que les événements de progression de l'enregistrement surveillent l'écriture dans un fichier.
-2. **Comment puis-je personnaliser la qualité JPEG lors des opérations de sauvegarde ?**
-   - Modifier le `Quality` propriété dans `JpegOptions` lors de l'appel du `Save` méthode.
-3. **À quoi sert Aspose.Imaging pour .NET ?**
-   - Il s'agit d'une bibliothèque puissante pour diverses tâches de traitement d'images, notamment la conversion de format, l'édition et la manipulation des métadonnées.
-4. **Puis-je utiliser Aspose.Imaging dans un projet commercial ?**
-   - Oui, après l'achat d'une licence, vous pouvez demander une licence temporaire pour évaluation.
+**Quelle est la différence entre les événements de progression de chargement et d’enregistrement d’image ?**  
+Les événements de progression du chargement d'image suivent la lecture d'une image à partir du disque, tandis que les événements de progression de l'enregistrement surveillent l'écriture dans un fichier.
+
+**Comment puis-je personnaliser la qualité JPEG lors des opérations de sauvegarde ?**  
+Modifier le `Quality` propriété dans `JpegOptions` lors de l'appel du `Save` méthode.
+
+**À quoi sert Aspose.Imaging pour .NET ?**  
+Il s'agit d'une bibliothèque puissante pour diverses tâches de traitement d'images, notamment la conversion de format, l'édition et la manipulation des métadonnées.
+
+**Puis-je utiliser Aspose.Imaging dans un projet commercial ?**  
+Oui, après l'achat d'une licence, vous pouvez demander une licence temporaire pour évaluation.

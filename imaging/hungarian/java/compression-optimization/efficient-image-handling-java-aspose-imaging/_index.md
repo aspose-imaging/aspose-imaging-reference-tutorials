@@ -239,19 +239,17 @@ A4: Használjon specifikus opciós osztályokat, például `PngOptions`, `JpegOp
 **Q5: Mit tegyek, ha a képfeldolgozó alkalmazásom lassú?**  
 A5: Győződjön meg róla, hogy a képeket betöltés után gyorsítótárazza, hatékonyan átméretezi arányos módszerekkel, és a forrásokat időben felszabadítja a megfelelő erőforrás‑kezeléssel.
 
-## Gyakran ismételt kérdések
+**Q6: Alkalmas-e az Aspose.Imaging nagy‑léptékű kötegelt feldolgozásra?**  
+A6: Teljes mértékben. A gyorsítótárazás és a streaming API‑k kombinálásával több ezer képet is feldolgozhat minimális memóriahasználattal.
 
-**Q: Alkalmas-e az Aspose.Imaging nagy‑léptékű kötegelt feldolgozásra?**  
-A: Teljes mértékben. A gyorsítótárazás és a streaming API‑k kombinálásával több ezer képet is feldolgozhat minimális memóriahasználattal.
+**Q7: Támogatja‑e a könyvtár az animált GIF‑ek átméretezését?**  
+A7: Igen, az Aspose.Imaging képes animált formátumok kezelésére, miközben megőrzi a keretadatokat az átméretezés során.
 
-**Q: Támogatja‑e a könyvtár az animált GIF‑ek átméretezését?**  
-A: Igen, az Aspose.Imaging képes animált formátumok kezelésére, miközben megőrzi a keretadatokat az átméretezés során.
+**Q8: Integrálhatom‑e ezt a munkafolyamatot egy Spring Boot szolgáltatásba?**  
+A8: Természetesen. Egyszerűen injektálja a képfeldolgozó kódot egy service bean‑be, és REST végpontokkal biztosíthatja az on‑the‑fly optimalizálást.
 
-**Q: Integrálhatom‑e ezt a munkafolyamatot egy Spring Boot szolgáltatásba?**  
-A: Természetesen. Egyszerűen injektálja a képfeldolgozó kódot egy service bean‑be, és REST végpontokkal biztosíthatja az on‑the‑fly optimalizálást.
-
-**Q: Vannak‑e licencelési korlátozások fejlesztés és termék használat között?**  
-A: A ingyenes próba verzió korlátlan a fejlesztéshez és teszteléshez. A termelési környezethez vásárolt licenc vagy ideiglenes licenc szükséges.
+**Q9: Vannak‑e licencelési korlátozások fejlesztés és termék használat között?**  
+A9: A ingyenes próba verzió korlátlan a fejlesztéshez és teszteléshez. A termelési környezethez vásárolt licenc vagy ideiglenes licenc szükséges.
 
 ## Következtetés
 

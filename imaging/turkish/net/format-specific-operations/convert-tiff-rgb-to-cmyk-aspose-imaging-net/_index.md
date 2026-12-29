@@ -118,16 +118,21 @@ Aspose.Imaging for .NET kullanarak TIFF RGB görüntülerini CMYK'ye nasıl dön
 **Sonraki Adımlar**: Diğer görüntü formatlarını dönüştürmeyi deneyin veya kitaplıktaki farklı renk alanlarını deneyin.
 
 ## SSS Bölümü
-1. **Ya TIFF dosyam dönüştürülmüyorsa?**
-   - Başka bir uygulama tarafından kilitlenmediğinden ve okuma/yazma izinlerine sahip olduğunuzdan emin olun.
-2. **Birden fazla resmi aynı anda dönüştürebilir miyim?**
-   - Evet, verimli toplu işlemler için döngüleri kullanın.
-3. **Aspose.Imaging ticari kullanım için ücretsiz mi?**
-   - Deneme sürümü mevcut; uzun süreli ticari kullanım için lisans satın alınması gerekiyor.
-4. **Dönüştürme sırasında renk profillerini nasıl işlerim?**
-   - Kütüphane temel dönüşümleri gerçekleştirir; gelişmiş profiller için ek yapılandırma gerekebilir.
-5. **Ücretsiz Aspose.Imaging sürümünün sınırlamaları nelerdir?**
-   - İşlevsellik sınırlı olabilir ve görsellerde filigranlar görünebilir.
+
+**Ya TIFF dosyam dönüştürülmüyorsa?**  
+Başka bir uygulama tarafından kilitlenmediğinden ve okuma/yazma izinlerine sahip olduğunuzdan emin olun.
+
+**Birden fazla resmi aynı anda dönüştürebilir miyim?**  
+Evet, verimli toplu işlemler için döngüleri kullanın.
+
+**Aspose.Imaging ticari kullanım için ücretsiz mi?**  
+Deneme sürümü mevcut; uzun süreli ticari kullanım için lisans satın alınması gerekiyor.
+
+**Dönüştürme sırasında renk profillerini nasıl işlerim?**  
+Kütüphane temel dönüşümleri gerçekleştirir; gelişmiş profiller için ek yapılandırma gerekebilir.
+
+**Ücretsiz Aspose.Imaging sürümünün sınırlamaları nelerdir?**  
+İşlevsellik sınırlı olabilir ve görsellerde filigranlar görünebilir.
 
 ## Kaynaklar
 - [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/)

@@ -127,20 +127,20 @@ Megtanultad, hogyan lehet elmosni egy képet az Aspose.Imaging for .NET segíts�
 
 ## GYIK szekció
 
-1. **Hogyan oldhatom meg a képbetöltési hibákat?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes és elérhető, és ellenőrizze, hogy a fájl nem sérült-e.
+**Hogyan oldhatom meg a képbetöltési hibákat?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes és elérhető, és ellenőrizze, hogy a fájl nem sérült-e.
 
-2. **Dinamikusan állítható az elmosás intenzitása?**
-   - Igen, módosítsa a `GaussianBlurFilterOptions` sugárértékek a különböző hatások eléréséhez.
+**Dinamikusan állítható az elmosás intenzitása?**  
+Igen, módosítsa a `GaussianBlurFilterOptions` sugárértékek a különböző hatások eléréséhez.
 
-3. **Alkalmas az Aspose.Imaging nagyméretű képfeldolgozásra?**
-   - Abszolút! Professzionális környezetben való teljesítményre és hatékonyságra tervezték.
+**Alkalmas az Aspose.Imaging nagyméretű képfeldolgozásra?**  
+Abszolút! Professzionális környezetben való teljesítményre és hatékonyságra tervezték.
 
-4. **Mi van, ha az alkalmazásom összeomlik a szűrők alkalmazása után?**
-   - Ellenőrizze a memóriahasználatot, és gondoskodjon arról, hogy a műveletek után minden erőforrás megfelelően megszabaduljon.
+**Mi van, ha az alkalmazásom összeomlik a szűrők alkalmazása után?**  
+Ellenőrizze a memóriahasználatot, és gondoskodjon arról, hogy a műveletek után minden erőforrás megfelelően megszabaduljon.
 
-5. **Hogyan tudhatok meg többet az Aspose.Imaging egyéb funkcióiról?**
-   - Fedezze fel a [hivatalos dokumentáció](https://reference.aspose.com/imaging/net/) a további funkciókkal kapcsolatos átfogó útmutatókért.
+**Hogyan tudhatok meg többet az Aspose.Imaging egyéb funkcióiról?**  
+Fedezze fel a [hivatalos dokumentáció](https://reference.aspose.com/imaging/net/) a további funkciókkal kapcsolatos átfogó útmutatókért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Imaging .NET referencia](https://reference.aspose.com/imaging/net/)

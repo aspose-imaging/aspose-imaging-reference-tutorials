@@ -142,16 +142,21 @@ You've successfully learned how to apply a rotated text watermark to an image us
 **Next Steps**: Try experimenting with different fonts, colors, or rotation angles to see how they affect the final output. Explore more features offered by Aspose.Imaging to further enrich your applications.
 
 ## FAQ Section
-1. **What is a rotated text watermark?**
-   - A watermark that appears at an angle on an image, often used for branding or protection.
-2. **Can I apply this method to other types of images?**
-   - Yes, it works with various formats supported by Aspose.Imaging.
-3. **How do I change the font color in my watermark?**
-   - Modify the `Color` property of your `SolidBrush`.
-4. **What if my image path is incorrect?**
-   - Ensure your file paths are correct and accessible from your application.
-5. **Can I use this method for batch processing images?**
-   - Yes, you can loop through multiple files and apply the watermark to each one.
+
+**What is a rotated text watermark?**  
+A watermark that appears at an angle on an image, often used for branding or protection.
+
+**Can I apply this method to other types of images?**  
+Yes, it works with various formats supported by Aspose.Imaging.
+
+**How do I change the font color in my watermark?**  
+Modify the `Color` property of your `SolidBrush`.
+
+**What if my image path is incorrect?**  
+Ensure your file paths are correct and accessible from your application.
+
+**Can I use this method for batch processing images?**  
+Yes, you can loop through multiple files and apply the watermark to each one.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/imaging/net/)

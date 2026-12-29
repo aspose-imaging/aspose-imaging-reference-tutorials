@@ -163,23 +163,6 @@ Utils.deleteFile(outDir + "output.dxf");
 | **Văn bản hiển thị dưới dạng khối** | Đặt `options.setTextAsLines(true)` và `options.setConvertTextBeziers(true)` để cải thiện việc render văn bản. |
 | **Lỗi hết bộ nhớ** | Tăng kích thước heap JVM hoặc xử lý ảnh theo các phần nhỏ hơn. |
 
-## Mục FAQ
-
-1. **Tôi có thể sử dụng Aspose.Imaging với các định dạng tệp khác không?**  
-   - Có! Aspose.Imaging hỗ trợ hàng chục định dạng raster và vector ngoài DXF.
-
-2. **Nếu hình ảnh của tôi không chuyển đổi đúng cách thì sao?**  
-   - Kiểm tra lại các tùy chọn DXF và xác nhận rằng loại hình ảnh nguồn được hỗ trợ.
-
-3. **Làm thế nào để xử lý một lượng lớn ảnh cùng lúc?**  
-   - Đặt đoạn mã mẫu trong một vòng lặp và tái sử dụng một đối tượng `DxfOptions` duy nhất để cải thiện hiệu suất.
-
-4. **Có giới hạn nào về kích thước ảnh mà tôi có thể chuyển đổi không?**  
-   - Giới hạn phụ thuộc vào bộ nhớ JVM có sẵn; cấp phát heap lớn hơn cho các tệp lớn.
-
-5. **Tôi có thể tùy chỉnh đầu ra DXF hơn nữa không?**  
-   - Chắc chắn. Khám phá các thuộc tính bổ sung của `DxfOptions` như `setExportLayers` và `setExportText`.
-
 ## Câu hỏi thường gặp
 
 **H: Phương pháp này có hoạt động với tệp PNG hoặc JPEG không?**  
@@ -193,6 +176,21 @@ Utils.deleteFile(outDir + "output.dxf");
 
 **H: Tôi có cần mua giấy phép riêng cho mỗi môi trường triển khai không?**  
 Đ: Một giấy phép bao phủ tất cả các môi trường mà ứng dụng chạy, miễn là bạn tuân thủ các điều khoản licencing.
+
+**H: Tôi có thể sử dụng Aspose.Imaging với các định dạng tệp khác không?**  
+Đ: Có! Aspose.Imaging hỗ trợ hàng chục định dạng raster và vector ngoài DXF.
+
+**H: Nếu hình ảnh của tôi không chuyển đổi đúng cách thì sao?**  
+Đ: Kiểm tra lại các tùy chọn DXF và xác nhận rằng loại hình ảnh nguồn được hỗ trợ.
+
+**H: Làm thế nào để xử lý một lượng lớn ảnh cùng lúc?**  
+Đ: Đặt đoạn mã mẫu trong một vòng lặp và tái sử dụng một đối tượng `DxfOptions` duy nhất để cải thiện hiệu suất.
+
+**H: Có giới hạn nào về kích thước ảnh mà tôi có thể chuyển đổi không?**  
+Đ: Giới hạn phụ thuộc vào bộ nhớ JVM có sẵn; cấp phát heap lớn hơn cho các tệp lớn.
+
+**H: Tôi có thể tùy chỉnh đầu ra DXF hơn nữa không?**  
+Đ: Chắc chắn. Khám phá các thuộc tính bổ sung của `DxfOptions` như `setExportLayers` và `setExportText`.
 
 ## Tài nguyên
 

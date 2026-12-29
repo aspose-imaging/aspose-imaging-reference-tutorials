@@ -122,20 +122,21 @@ Poznaj dodatkowe funkcje biblioteki Aspose.Imaging lub rozszerz ten samouczek o 
 Gotowy, aby zacząć konwertować? Przejdź do [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/) po więcej szczegółowych informacji!
 
 ## Sekcja FAQ
-1. **Czy mogę konwertować inne formaty obrazów za pomocą Aspose.Imaging?**
-   - Tak, Aspose.Imaging obsługuje różne formaty rastrowe i wektorowe poza plikami GIF.
 
-2. **Czy istnieje limit liczby obrazów, które mogę przekonwertować jednocześnie?**
-   - Nie ma konkretnych ograniczeń, ale wydajność może się różnić w zależności od zasobów systemowych.
+**Czy mogę konwertować inne formaty obrazów za pomocą Aspose.Imaging?**  
+Tak, Aspose.Imaging obsługuje różne formaty rastrowe i wektorowe poza plikami GIF.
 
-3. **Jak radzić sobie z licencjonowaniem projektów komercyjnych?**
-   - Aby usunąć wszelkie ograniczenia dotyczące wersji próbnej, należy nabyć licencję komercyjną na stronie zakupu Aspose.
+**Czy istnieje limit liczby obrazów, które mogę przekonwertować jednocześnie?**  
+Nie ma konkretnych ograniczeń, ale wydajność może się różnić w zależności od zasobów systemowych.
 
-4. **Co zrobić, jeśli mój plik PDF nie jest zgodny z oczekiwaniami?**
-   - Sprawdź dokładnie swoje `PdfOptions` ustawienia i upewnij się, że jakość obrazu wejściowego spełnia Twoje wymagania.
+**Jak radzić sobie z licencjonowaniem projektów komercyjnych?**  
+Aby usunąć wszelkie ograniczenia dotyczące wersji próbnej, należy nabyć licencję komercyjną na stronie zakupu Aspose.
 
-5. **Czy mogę zautomatyzować ten proces w przypadku konwersji wsadowych?**
-   - Oczywiście, możesz przeglądać w pętli wiele obrazów w katalogu, aby wykonać przetwarzanie wsadowe.
+**Co zrobić, jeśli mój plik PDF nie jest zgodny z oczekiwaniami?**  
+Sprawdź dokładnie swoje `PdfOptions` ustawienia i upewnij się, że jakość obrazu wejściowego spełnia Twoje wymagania.
+
+**Czy mogę zautomatyzować ten proces w przypadku konwersji wsadowych?**  
+Oczywiście, możesz przeglądać w pętli wiele obrazów w katalogu, aby wykonać przetwarzanie wsadowe.
 
 ## Zasoby
 - [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/)

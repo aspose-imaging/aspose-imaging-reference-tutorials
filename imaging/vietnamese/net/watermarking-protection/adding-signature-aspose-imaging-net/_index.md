@@ -139,16 +139,20 @@ Bây giờ bạn đã học cách sử dụng Aspose.Imaging cho .NET để ph�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging hỗ trợ những định dạng tệp nào?** 
-   Nó hỗ trợ nhiều định dạng hình ảnh bao gồm TIFF, GIF, PNG, JPEG, BMP, v.v.
-2. **Làm thế nào để tối ưu hóa hiệu suất với hình ảnh lớn?**
-   Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và cân nhắc xử lý hình ảnh thành các phần nhỏ hơn nếu có thể.
-3. **Có thể phủ văn bản thay vì hình ảnh không?**
-   Có, bạn có thể sử dụng `Graphics.DrawString` phương pháp thêm lớp phủ văn bản.
-4. **Aspose.Imaging có thể được sử dụng cho mục đích thương mại không?**
-   Chắc chắn rồi! Hãy xin giấy phép thương mại từ trang web của họ để sử dụng lâu dài.
-5. **Tôi phải làm gì nếu hình ảnh của tôi không tải được?**
-   Xác minh đường dẫn tệp và đảm bảo ứng dụng của bạn có quyền truy cập vào các thư mục đó.
+**Aspose.Imaging hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng hình ảnh bao gồm TIFF, GIF, PNG, JPEG, BMP, v.v.
+
+**Làm thế nào để tối ưu hóa hiệu suất với hình ảnh lớn?**  
+Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và cân nhắc xử lý hình ảnh thành các phần nhỏ hơn nếu có thể.
+
+**Có thể phủ văn bản thay vì hình ảnh không?**  
+Có, bạn có thể sử dụng `Graphics.DrawString` phương pháp thêm lớp phủ văn bản.
+
+**Aspose.Imaging có thể được sử dụng cho mục đích thương mại không?**  
+Chắc chắn rồi! Hãy xin giấy phép thương mại từ trang web của họ để sử dụng lâu dài.
+
+**Tôi phải làm gì nếu hình ảnh của tôi không tải được?**  
+Xác minh đường dẫn tệp và đảm bảo ứng dụng của bạn có quyền truy cập vào các thư mục đó.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/imaging/net/)

@@ -138,16 +138,20 @@ Hai ora scoperto come sfruttare Aspose.Imaging per .NET per impostare font perso
 
 ## Sezione FAQ
 
-1. **Come posso iniziare a usare Aspose.Imaging?**
-   - Installa tramite NuGet e configura una licenza come descritto in questa guida.
-2. **Posso usare Aspose.Imaging per l'elaborazione batch delle immagini?**
-   - Sì, supporta in modo efficiente le operazioni batch.
-3. **Quali sono i formati immagine supportati?**
-   - Un'ampia gamma, tra cui JPEG, PNG, GIF, TIFF e altro ancora.
-4. **Esiste una versione gratuita di Aspose.Imaging?**
-   - Puoi iniziare con una prova gratuita di 30 giorni per testare le funzionalità.
-5. **Come posso gestire file di immagini di grandi dimensioni senza incorrere in problemi di memoria?**
-   - Utilizzare `using` istruzioni per il corretto smaltimento e valutare la lavorazione in blocchi.
+**Come posso iniziare a usare Aspose.Imaging?**  
+Installa tramite NuGet e configura una licenza come descritto in questa guida.
+
+**Posso usare Aspose.Imaging per l'elaborazione batch delle immagini?**  
+Sì, supporta in modo efficiente le operazioni batch.
+
+**Quali sono i formati immagine supportati?**  
+Un'ampia gamma, tra cui JPEG, PNG, GIF, TIFF e altro ancora.
+
+**Esiste una versione gratuita di Aspose.Imaging?**  
+Puoi iniziare con una prova gratuita di 30 giorni per testare le funzionalità.
+
+**Come posso gestire file di immagini di grandi dimensioni senza incorrere in problemi di memoria?**  
+Utilizzare `using` istruzioni per il corretto smaltimento e valutare la lavorazione in blocchi.
 
 ## Risorse
 - [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/net/)

@@ -198,20 +198,20 @@ Du har nu en komplett, produktionsklar metod för att **kombinera flera tiff-fil
 
 ## FAQ‑avsnitt
 
-1. **Vilka förutsättningar krävs för att använda Aspose.Imaging Java?**  
-   Du behöver JDK 8+ och grundläggande Java‑kunskaper; en Maven‑kompatibel IDE rekommenderas.
+**Vilka förutsättningar krävs för att använda Aspose.Imaging Java?**  
+Du behöver JDK 8+ och grundläggande Java‑kunskaper; en Maven‑kompatibel IDE rekommenderas.
 
-2. **Kan jag använda Aspose.Imaging utan licens?**  
-   Ja, en gratis provversion finns tillgänglig, men den har utvärderingsbegränsningar såsom vattenstämplar och begränsat sidantal.
+**Kan jag använda Aspose.Imaging utan licens?**  
+Ja, en gratis provversion finns tillgänglig, men den har utvärderingsbegränsningar såsom vattenstämplar och begränsat sidantal.
 
-3. **Hur hanterar jag stora TIFF‑filer effektivt?**  
-   Använd bibliotekets streaming‑API, öka JVM‑heap om nödvändigt och bearbeta filer i batcher.
+**Hur hanterar jag stora TIFF‑filer effektivt?**  
+Använd bibliotekets streaming‑API, öka JVM‑heap om nödvändigt och bearbeta filer i batcher.
 
-4. **Är det möjligt att anpassa komprimeringstypen i TIFF‑bilder?**  
-   Absolut – sätt `TiffOptions.setCompression` till `LZW`, `CCITT4`, `Deflate` eller `None` efter behov.
+**Är det möjligt att anpassa komprimeringstypen i TIFF‑bilder?**  
+Absolut – sätt `TiffOptions.setCompression` till `LZW`, `CCITT4`, `Deflate` eller `None` efter behov.
 
-5. **Vilka vanliga problem uppstår vid sammanslagning av TIFF‑ramar?**  
-   Felaktiga filsökvägar, olika bilddimensioner eller ej‑stödda färgrymder kan orsaka fel; validera alltid källfilerna innan sammanslagning.
+**Vilka vanliga problem uppstår vid sammanslagning av TIFF‑ramar?**  
+Felaktiga filsökvägar, olika bilddimensioner eller ej‑stödda färgrymder kan orsaka fel; validera alltid källfilerna innan sammanslagning.
 
 **Ytterligare Q&A**
 

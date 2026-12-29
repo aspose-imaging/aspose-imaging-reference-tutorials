@@ -163,20 +163,20 @@ Félicitations pour avoir terminé ce guide ! Vous savez maintenant comment con
 
 ## Section FAQ
 
-1. **Puis-je convertir WMF en SVG sans installer Aspose.Imaging ?**
-   - Non, Aspose.Imaging est requis pour le processus de conversion en raison de sa gestion spécialisée des formats d'image.
-   
-2. **Que faire si mon fichier SVG de sortie présente des problèmes de qualité ?**
-   - Vérifiez et ajustez vos options de rastérisation pour garantir des paramètres optimaux pour vos images spécifiques.
+**Puis-je convertir WMF en SVG sans installer Aspose.Imaging ?**  
+Non, Aspose.Imaging est requis pour le processus de conversion en raison de sa gestion spécialisée des formats d'image.
 
-3. **Comment gérer efficacement de gros lots de fichiers WMF ?**
-   - Envisagez de mettre en œuvre des techniques de traitement multithread ou asynchrone pour gérer des charges de travail plus importantes.
+**Que faire si mon fichier SVG de sortie présente des problèmes de qualité ?**  
+Vérifiez et ajustez vos options de rastérisation pour garantir des paramètres optimaux pour vos images spécifiques.
 
-4. **L'utilisation d'Aspose.Imaging Java est-elle gratuite ?**
-   - Il propose une version d'essai avec des limitations ; pour bénéficier de toutes les fonctionnalités, vous avez besoin d'une licence qui peut être achetée.
+**Comment gérer efficacement de gros lots de fichiers WMF ?**  
+Envisagez de mettre en œuvre des techniques de traitement multithread ou asynchrone pour gérer des charges de travail plus importantes.
 
-5. **Quels autres formats d'image Aspose.Imaging prend-il en charge ?**
-   - Outre WMF et SVG, il prend en charge de nombreux formats, notamment PNG, JPEG, TIFF, BMP, etc.
+**L'utilisation d'Aspose.Imaging Java est-elle gratuite ?**  
+Il propose une version d'essai avec des limitations ; pour bénéficier de toutes les fonctionnalités, vous avez besoin d'une licence qui peut être achetée.
+
+**Quels autres formats d'image Aspose.Imaging prend-il en charge ?**  
+Outre WMF et SVG, il prend en charge de nombreux formats, notamment PNG, JPEG, TIFF, BMP, etc.
 
 ## Ressources
 

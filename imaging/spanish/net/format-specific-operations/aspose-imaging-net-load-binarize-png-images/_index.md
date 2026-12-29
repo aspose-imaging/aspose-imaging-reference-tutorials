@@ -130,16 +130,21 @@ En este tutorial, aprendiste a aprovechar la potencia de Aspose.Imaging para .NE
 
 ## Sección de preguntas frecuentes
 ### Preguntas frecuentes
-1. **¿Qué es el umbral binario?**
-   - El umbral binario convierte una imagen a blanco y negro en función de los valores de intensidad de píxeles.
-2. **¿Cómo ajusto el umbral para mis imágenes?**
-   - Experimente con diferentes valores de umbral bajos y altos utilizando `BinarizeBradley` hasta lograr los resultados deseados.
-3. **¿Puede Aspose.Imaging manejar otros formatos de imagen?**
-   - Sí, admite una amplia gama de formatos de imagen, incluidos JPEG, BMP, GIF, etc.
-4. **¿Qué pasa si encuentro problemas de memoria durante el procesamiento?**
-   - Asegúrese de eliminar adecuadamente los objetos de imagen y considere procesar las imágenes en lotes más pequeños.
-5. **¿Dónde puedo encontrar más información sobre las funciones de Aspose.Imaging?**
-   - Visita el [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/) para guías completas y ejemplos.
+
+**¿Qué es el umbral binario?**  
+El umbral binario convierte una imagen a blanco y negro en función de los valores de intensidad de píxeles.
+
+**¿Cómo ajusto el umbral para mis imágenes?**  
+Experimente con diferentes valores de umbral bajos y altos utilizando `BinarizeBradley` hasta lograr los resultados deseados.
+
+**¿Puede Aspose.Imaging manejar otros formatos de imagen?**  
+Sí, admite una amplia gama de formatos de imagen, incluidos JPEG, BMP, GIF, etc.
+
+**¿Qué pasa si encuentro problemas de memoria durante el procesamiento?**  
+Asegúrese de eliminar adecuadamente los objetos de imagen y considere procesar las imágenes en lotes más pequeños.
+
+**¿Dónde puedo encontrar más información sobre las funciones de Aspose.Imaging?**  
+Visita el [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/) para guías completas y ejemplos.
 
 ## Recursos
 - **Documentación:** [Referencia de Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

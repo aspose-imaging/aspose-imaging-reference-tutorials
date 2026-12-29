@@ -160,20 +160,20 @@ if (File.Exists(Path.Combine(dataDir, "output.dcm")))
 
 ## FAQセクション
 
-1. **DICOM とは何ですか?**
-   - DICOM は Digital Imaging and Communications in Medicine の略で、医用画像処理における情報の処理、保存、印刷、送信の標準規格です。
+**DICOM とは何ですか?**  
+DICOM は Digital Imaging and Communications in Medicine の略で、医用画像処理における情報の処理、保存、印刷、送信の標準規格です。
 
-2. **Aspose.Imaging を使用して複数の DICOM ファイルを同時に変更できますか?**
-   - はい、バッチ処理機能を使用すると、複数のファイルを効率的に処理できます。
+**Aspose.Imaging を使用して複数の DICOM ファイルを同時に変更できますか?**  
+はい、バッチ処理機能を使用すると、複数のファイルを効率的に処理できます。
 
-3. **Aspose.Imaging のライセンスを取得するにはどうすればよいですか?**
-   - 訪問 [Aspose ライセンスページ](https://purchase.aspose.com/buy) 一時ライセンスを購入またはリクエストします。
+**Aspose.Imaging のライセンスを取得するにはどうすればよいですか?**  
+訪問 [Aspose ライセンスページ](https://purchase.aspose.com/buy) 一時ライセンスを購入またはリクエストします。
 
-4. **DICOM メタデータを扱うときによくある問題は何ですか?**
-   - 一般的な問題としては、ファイル パスが正しくない、データ形式が一致しない、権限が不十分であるなどが挙げられます。
+**DICOM メタデータを扱うときによくある問題は何ですか?**  
+一般的な問題としては、ファイル パスが正しくない、データ形式が一致しない、権限が不十分であるなどが挙げられます。
 
-5. **Aspose.Imaging に関するその他のリソースはどこで見つかりますか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/imaging/net/) 詳細なガイドと API リファレンスについては、こちらをご覧ください。
+**Aspose.Imaging に関するその他のリソースはどこで見つかりますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/imaging/net/) 詳細なガイドと API リファレンスについては、こちらをご覧ください。
 
 ## リソース
 - **ドキュメント**： [Aspose.Imaging for .NET ドキュメント](https://reference.aspose.com/imaging/net/)

@@ -176,7 +176,9 @@ Neste tutorial, exploramos como usar o Aspose.Imaging para .NET para desenhar st
 Pronto para experimentar? Implemente esta solução no seu próximo projeto e veja a diferença!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Imaging para .NET?**
-   - Uma biblioteca poderosa para processamento de imagens, incluindo desenho de texto com vários alinhamentos.
-2. **Como configuro o Aspose.Imaging para .NET?**
-   - Instale via Gerenciador de Pacotes NuGet ou CLI, conforme descrito na seção de configuração.
+
+**O que é Aspose.Imaging para .NET?**  
+Uma biblioteca poderosa para processamento de imagens, incluindo desenho de texto com vários alinhamentos.
+
+**Como configuro o Aspose.Imaging para .NET?**  
+Instale via Gerenciador de Pacotes NuGet ou CLI, conforme descrito na seção de configuração.

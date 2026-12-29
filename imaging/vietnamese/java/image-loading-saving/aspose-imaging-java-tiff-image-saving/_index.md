@@ -148,20 +148,20 @@ Khám phá các tính năng khác của Aspose.Imaging hoặc tích hợp vào c
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Imaging?**
-   - Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Imaging?**  
+Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
 
-2. **Tôi có thể sử dụng thư viện này với các định dạng hình ảnh khác ngoài TIFF không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh bao gồm JPEG, PNG và BMP.
+**Tôi có thể sử dụng thư viện này với các định dạng hình ảnh khác ngoài TIFF không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh bao gồm JPEG, PNG và BMP.
 
-3. **Tôi phải làm gì nếu ứng dụng của tôi hết bộ nhớ khi xử lý hình ảnh?**
-   - Tăng kích thước heap của JVM hoặc tối ưu hóa mã của bạn để xử lý các tệp lớn hiệu quả hơn.
+**Tôi phải làm gì nếu ứng dụng của tôi hết bộ nhớ khi xử lý hình ảnh?**  
+Tăng kích thước heap của JVM hoặc tối ưu hóa mã của bạn để xử lý các tệp lớn hiệu quả hơn.
 
-4. **Có hỗ trợ xử lý hình ảnh đồng thời không?**
-   - Aspose.Imaging an toàn theo luồng, cho phép bạn xử lý nhiều hình ảnh cùng lúc.
+**Có hỗ trợ xử lý hình ảnh đồng thời không?**  
+Aspose.Imaging an toàn theo luồng, cho phép bạn xử lý nhiều hình ảnh cùng lúc.
 
-5. **Tôi có thể đóng góp cho dự án Aspose.Imaging như thế nào?**
-   - Khám phá [Kho lưu trữ GitHub của Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) để đóng góp cơ hội.
+**Tôi có thể đóng góp cho dự án Aspose.Imaging như thế nào?**  
+Khám phá [Kho lưu trữ GitHub của Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) để đóng góp cơ hội.
 
 ## Tài nguyên
 

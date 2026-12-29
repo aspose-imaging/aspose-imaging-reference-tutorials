@@ -154,16 +154,21 @@ Ezzel az útmutatóval elsajátítottad a CAD fájlok betöltését és exportá
 **Következő lépések**Kísérletezzen különböző konfigurációkkal, vagy integrálja ezeket a funkciókat nagyobb alkalmazásokba.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Imaging-et?**
-   - Használja a .NET CLI-t, a Package Manager Console-t vagy a NuGet felhasználói felületét a fent leírtak szerint.
-2. **Exportálhatok CAD fájlokat PSD-től eltérő formátumba?**
-   - Igen, az Aspose.Imaging különféle kimeneti formátumokat támogat; ellenőrizze [Aspose dokumentáció](https://reference.aspose.com/imaging/net/) a részletekért.
-3. **Mit tegyek, ha elfogy a memória az alkalmazásomban?**
-   - Gondoskodjon róla, hogy a tárgyakat a következőképpen dobja ki: `.Dispose()` és fontolja meg a képek kisebb tételekben történő feldolgozását.
-4. **Van-e korlátozás a feldolgozható CAD fájlok méretére?**
-   - A nagy fájlok feldolgozása több memóriát igényelhet; optimalizálja szükség szerint a rendszer képességei alapján.
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   - Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14) segítségért és közösségi tanácsért.
+
+**Hogyan telepíthetem az Aspose.Imaging-et?**  
+Használja a .NET CLI-t, a Package Manager Console-t vagy a NuGet felhasználói felületét a fent leírtak szerint.
+
+**Exportálhatok CAD fájlokat PSD-től eltérő formátumba?**  
+Igen, az Aspose.Imaging különféle kimeneti formátumokat támogat; ellenőrizze [Aspose dokumentáció](https://reference.aspose.com/imaging/net/) a részletekért.
+
+**Mit tegyek, ha elfogy a memória az alkalmazásomban?**  
+Gondoskodjon róla, hogy a tárgyakat a következőképpen dobja ki: `.Dispose()` és fontolja meg a képek kisebb tételekben történő feldolgozását.
+
+**Van-e korlátozás a feldolgozható CAD fájlok méretére?**  
+A nagy fájlok feldolgozása több memóriát igényelhet; optimalizálja szükség szerint a rendszer képességei alapján.
+
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14) segítségért és közösségi tanácsért.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel a teljes [Aspose.Imaging .NET dokumentáció](https://reference.aspose.com/imaging/net/)

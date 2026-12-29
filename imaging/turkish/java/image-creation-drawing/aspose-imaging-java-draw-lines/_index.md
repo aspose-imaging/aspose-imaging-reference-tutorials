@@ -207,20 +207,20 @@ Bu eğitim boyunca, Aspose.Imaging for Java kullanarak bitmap seçeneklerini nas
 
 ## SSS Bölümü
 
-1. **Bitmap seçeneklerinde piksel başına bit ayarlamanın amacı nedir?**
-   - Renk derinliğini ve kalitesini tanımlar, alfa şeffaflığı 32 olarak ayarlandığında daha zengin görüntüler elde edilmesini sağlar.
+**Bitmap seçeneklerinde piksel başına bit ayarlamanın amacı nedir?**  
+Renk derinliğini ve kalitesini tanımlar, alfa şeffaflığı 32 olarak ayarlandığında daha zengin görüntüler elde edilmesini sağlar.
 
-2. **Birden fazla çizgi çizerken performansı nasıl optimize edebilirim?**
-   - Kullanmak `beginUpdate()` başlamadan önce ve `endUpdate()` çizim işlemlerinizi tamamladıktan sonra.
+**Birden fazla çizgi çizerken performansı nasıl optimize edebilirim?**  
+Kullanmak `beginUpdate()` başlamadan önce ve `endUpdate()` çizim işlemlerinizi tamamladıktan sonra.
 
-3. **Çizgi çizimlerde farklı fırçalar kullanmanın önemi nedir?**
-   - Fırçalar, çizgiler için düz veya desenli dolgular gibi stili özelleştirmenize olanak tanır.
+**Çizgi çizimlerde farklı fırçalar kullanmanın önemi nedir?**  
+Fırçalar, çizgiler için düz veya desenli dolgular gibi stili özelleştirmenize olanak tanır.
 
-4. **Aspose.Imaging'i diğer Java kütüphaneleriyle entegre edebilir miyim?**
-   - Evet, popüler Java çerçevelerini ve kütüphanelerini kullanan projelere sorunsuz bir şekilde entegre edilebilir.
+**Aspose.Imaging'i diğer Java kütüphaneleriyle entegre edebilir miyim?**  
+Evet, popüler Java çerçevelerini ve kütüphanelerini kullanan projelere sorunsuz bir şekilde entegre edilebilir.
 
-5. **Bir görüntüyü kaydederken oluşan hataları nasıl giderebilirim?**
-   - Çıktı dizininin doğru bir şekilde belirtildiğinden ve yazılabilir olduğundan emin olun. Kaydetme işlemi sırasında herhangi bir istisna olup olmadığını kontrol edin.
+**Bir görüntüyü kaydederken oluşan hataları nasıl giderebilirim?**  
+Çıktı dizininin doğru bir şekilde belirtildiğinden ve yazılabilir olduğundan emin olun. Kaydetme işlemi sırasında herhangi bir istisna olup olmadığını kontrol edin.
 
 ## Kaynaklar
 

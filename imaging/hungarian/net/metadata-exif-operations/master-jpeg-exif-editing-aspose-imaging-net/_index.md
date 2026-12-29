@@ -132,16 +132,20 @@ Ebben az útmutatóban megtanultad, hogyan módosíthatod a JPEG EXIF adatokat a
 
 ## GYIK szekció
 
-1. **Mik azok az EXIF adatok?**
-   - Az EXIF (Exchangeable Image File Format) egy szabvány a metaadatok képfájlokban történő tárolására.
-2. **Módosíthatok bármilyen JPEG képet ezzel a módszerrel?**
-   - Igen, amennyiben a kép tartalmaz EXIF adatokat, és rendelkezel a szerkesztéséhez szükséges jogosultságokkal.
-3. **Az EXIF adatok módosítása befolyásolja a képminőséget?**
-   - Nem, a metaadatok módosítása nem változtatja meg a kép vizuális tartalmát.
-4. **Használhatom az Aspose.Imaging-et más fájlformátumokhoz?**
-   - Igen, az Aspose.Imaging a JPEG-en kívül számos kép- és dokumentumformátumot is támogat.
-5. **Mit tegyek, ha a módosításaim nem mentődnek el megfelelően?**
-   - Győződjön meg arról, hogy a kimeneti könyvtár írható, és ellenőrizze, hogy a `Save()` A metódus elérési útja megegyezik a kívánt hellyel.
+**Mik azok az EXIF adatok?**  
+Az EXIF (Exchangeable Image File Format) egy szabvány a metaadatok képfájlokban történő tárolására.
+
+**Módosíthatok bármilyen JPEG képet ezzel a módszerrel?**  
+Igen, amennyiben a kép tartalmaz EXIF adatokat, és rendelkezel a szerkesztéséhez szükséges jogosultságokkal.
+
+**Az EXIF adatok módosítása befolyásolja a képminőséget?**  
+Nem, a metaadatok módosítása nem változtatja meg a kép vizuális tartalmát.
+
+**Használhatom az Aspose.Imaging-et más fájlformátumokhoz?**  
+Igen, az Aspose.Imaging a JPEG-en kívül számos kép- és dokumentumformátumot is támogat.
+
+**Mit tegyek, ha a módosításaim nem mentődnek el megfelelően?**  
+Győződjön meg arról, hogy a kimeneti könyvtár írható, és ellenőrizze, hogy a `Save()` A metódus elérési útja megegyezik a kívánt hellyel.
 
 ## Erőforrás
 

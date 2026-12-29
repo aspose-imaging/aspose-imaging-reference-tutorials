@@ -127,16 +127,21 @@ Hướng dẫn này khám phá cách vẽ và lưu văn bản trên đồ họa 
 Sẵn sàng bắt đầu chưa? Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Imaging cho .NET?**
-   - Cài đặt bằng .NET CLI, Package Manager hoặc NuGet UI như đã nêu chi tiết ở trên.
-2. **Tôi có thể sử dụng Aspose.Imaging mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc giấy phép tạm thời hoặc đầy đủ cho các tính năng mở rộng.
-3. **Tệp EMF được sử dụng để làm gì?**
-   - Tệp EMF là định dạng đồ họa vector được sử dụng rộng rãi trong môi trường Windows để in hình ảnh và tài liệu chất lượng cao.
-4. **Làm thế nào để thay đổi màu chữ khi vẽ trên đồ họa EMF?**
-   - Sử dụng `Color` tham số trong `DrawString()` phương pháp để xác định màu sắc mong muốn của bạn.
-5. **Một số mẹo cải thiện hiệu suất khi sử dụng Aspose.Imaging là gì?**
-   - Tối ưu hóa cài đặt độ phân giải, quản lý bộ nhớ bằng cách sắp xếp các đối tượng hợp lý và cân nhắc xử lý hàng loạt cho các tác vụ lớn.
+
+**Làm thế nào để cài đặt Aspose.Imaging cho .NET?**  
+Cài đặt bằng .NET CLI, Package Manager hoặc NuGet UI như đã nêu chi tiết ở trên.
+
+**Tôi có thể sử dụng Aspose.Imaging mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc giấy phép tạm thời hoặc đầy đủ cho các tính năng mở rộng.
+
+**Tệp EMF được sử dụng để làm gì?**  
+Tệp EMF là định dạng đồ họa vector được sử dụng rộng rãi trong môi trường Windows để in hình ảnh và tài liệu chất lượng cao.
+
+**Làm thế nào để thay đổi màu chữ khi vẽ trên đồ họa EMF?**  
+Sử dụng `Color` tham số trong `DrawString()` phương pháp để xác định màu sắc mong muốn của bạn.
+
+**Một số mẹo cải thiện hiệu suất khi sử dụng Aspose.Imaging là gì?**  
+Tối ưu hóa cài đặt độ phân giải, quản lý bộ nhớ bằng cách sắp xếp các đối tượng hợp lý và cân nhắc xử lý hàng loạt cho các tác vụ lớn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/imaging/net/)

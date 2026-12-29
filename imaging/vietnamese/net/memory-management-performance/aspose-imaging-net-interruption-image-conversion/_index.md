@@ -189,16 +189,20 @@ Hãy cân nhắc khám phá các tính năng khác của Aspose.Imaging để n�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging .NET là gì?**
-   - Một thư viện mạnh mẽ để xử lý nhiều tác vụ xử lý hình ảnh khác nhau trong các ứng dụng .NET.
-2. **Tôi phải xử lý lỗi như thế nào trong quá trình chuyển đổi hình ảnh?**
-   - Triển khai các khối try-catch xung quanh các phần quan trọng để phát hiện và quản lý các ngoại lệ một cách hiệu quả.
-3. **Tôi có thể chuyển đổi nhiều hình ảnh cùng lúc không?**
-   - Có, bằng cách quản lý các luồng riêng biệt hoặc sử dụng các phương pháp không đồng bộ, bạn có thể xử lý nhiều hình ảnh cùng lúc.
-4. **Yêu cầu hệ thống để chạy Aspose.Imaging là gì?**
-   - Đảm bảo .NET Framework 4.6.1+ được cài đặt trên máy của bạn để tương thích với Aspose.Imaging.
-5. **Làm thế nào để nâng cấp lên phiên bản mới hơn của Aspose.Imaging?**
-   - Sử dụng Trình quản lý gói NuGet trong Visual Studio để cập nhật lên bản phát hành mới nhất.
+**Aspose.Imaging .NET là gì?**  
+Một thư viện mạnh mẽ để xử lý nhiều tác vụ xử lý hình ảnh khác nhau trong các ứng dụng .NET.
+
+**Tôi phải xử lý lỗi như thế nào trong quá trình chuyển đổi hình ảnh?**  
+Triển khai các khối try-catch xung quanh các phần quan trọng để phát hiện và quản lý các ngoại lệ một cách hiệu quả.
+
+**Tôi có thể chuyển đổi nhiều hình ảnh cùng lúc không?**  
+Có, bằng cách quản lý các luồng riêng biệt hoặc sử dụng các phương pháp không đồng bộ, bạn có thể xử lý nhiều hình ảnh cùng lúc.
+
+**Yêu cầu hệ thống để chạy Aspose.Imaging là gì?**  
+Đảm bảo .NET Framework 4.6.1+ được cài đặt trên máy của bạn để tương thích với Aspose.Imaging.
+
+**Làm thế nào để nâng cấp lên phiên bản mới hơn của Aspose.Imaging?**  
+Sử dụng Trình quản lý gói NuGet trong Visual Studio để cập nhật lên bản phát hành mới nhất.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/imaging/net/)

@@ -256,20 +256,20 @@ Wykorzystując Aspose.Imaging Java, możesz skutecznie zarządzać plikami SVG z
 
 ## Sekcja FAQ
 
-**P1: Czy mogę używać Aspose.Imaging Java do innych formatów obrazów?**
-- Tak, Aspose.Imaging obsługuje szeroką gamę formatów, w tym PNG, JPEG, TIFF i inne.
+**P1: Czy mogę używać Aspose.Imaging Java do innych formatów obrazów?**  
+Tak, Aspose.Imaging obsługuje szeroką gamę formatów, w tym PNG, JPEG, TIFF i inne.
 
-**P2: Jak radzić sobie z błędami podczas eksportowania do pliku SVG?**
-- Wdrażaj bloki try-catch wokół operacji krytycznych, aby skutecznie zarządzać wyjątkami.
+**P2: Jak radzić sobie z błędami podczas eksportowania do pliku SVG?**  
+Wdrażaj bloki try-catch wokół operacji krytycznych, aby skutecznie zarządzać wyjątkami.
 
-**P3: Czy można przekonwertować pliki SVG do innych formatów wektorowych za pomocą Aspose.Imaging Java?**
-- Mimo że bezpośrednia konwersja może nie być obsługiwana, obrazy można zapisywać w różnych formatach rastrowych.
+**P3: Czy można przekonwertować pliki SVG do innych formatów wektorowych za pomocą Aspose.Imaging Java?**  
+Mimo że bezpośrednia konwersja może nie być obsługiwana, obrazy można zapisywać w różnych formatach rastrowych.
 
-**P4: Jakie są korzyści z osadzania zasobów w pliku SVG?**
-- Osadzanie gwarantuje, że wszystkie zasoby znajdują się w jednym pliku, co upraszcza dystrybucję i wyświetlanie na różnych platformach.
+**P4: Jakie są korzyści z osadzania zasobów w pliku SVG?**  
+Osadzanie gwarantuje, że wszystkie zasoby znajdują się w jednym pliku, co upraszcza dystrybucję i wyświetlanie na różnych platformach.
 
-**P5: Jak eksportowanie zasobów wpływa na wydajność?**
-- Eksportowanie może skrócić początkowy czas ładowania, umożliwiając asynchroniczne ładowanie obrazów i poprawiając responsywność aplikacji.
+**P5: Jak eksportowanie zasobów wpływa na wydajność?**  
+Eksportowanie może skrócić początkowy czas ładowania, umożliwiając asynchroniczne ładowanie obrazów i poprawiając responsywność aplikacji.
 
 ## Zasoby
 

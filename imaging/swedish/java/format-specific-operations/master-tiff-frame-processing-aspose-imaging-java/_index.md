@@ -138,20 +138,20 @@ Vid det här laget bör du ha en god förståelse för hur man laddar TIFF-bilde
 
 ## FAQ-sektion
 
-1. **Vad är det primära användningsfallet för att spara TIFF-ramar som PNG-filer?**
-   - Idealisk för scenarier som kräver individuell bildanalys eller visning, såsom medicinsk avbildning och dokumenthantering.
+**Vad är det primära användningsfallet för att spara TIFF-ramar som PNG-filer?**  
+Idealisk för scenarier som kräver individuell bildanalys eller visning, såsom medicinsk avbildning och dokumenthantering.
 
-2. **Hur hanterar jag stora TIFF-filer effektivt med Aspose.Imaging?**
-   - Använd batchbearbetning och optimera minnesanvändningen genom att utnyttja try-with-resources.
+**Hur hanterar jag stora TIFF-filer effektivt med Aspose.Imaging?**  
+Använd batchbearbetning och optimera minnesanvändningen genom att utnyttja try-with-resources.
 
-3. **Kan jag anpassa PNG-kvaliteten när jag sparar bildrutor?**
-   - Ja, justera `PngOptions` inställningar för att finjustera komprimering och bildkvalitet.
+**Kan jag anpassa PNG-kvaliteten när jag sparar bildrutor?**  
+Ja, justera `PngOptions` inställningar för att finjustera komprimering och bildkvalitet.
 
-4. **Är det möjligt att automatisera extrahering av TIFF-ramar för bulkfiler?**
-   - Absolut, du kan skripta batchbehandling med Aspose.Imagings robusta API:er.
+**Är det möjligt att automatisera extrahering av TIFF-ramar för bulkfiler?**  
+Absolut, du kan skripta batchbehandling med Aspose.Imagings robusta API:er.
 
-5. **Hur får jag en tillfällig licens för Aspose.Imaging?**
-   - Besök [Asposes sida om tillfällig licens](https://purchase.aspose.com/temporary-license/) att ansöka och komma igång snabbt.
+**Hur får jag en tillfällig licens för Aspose.Imaging?**  
+Besök [Asposes sida om tillfällig licens](https://purchase.aspose.com/temporary-license/) att ansöka och komma igång snabbt.
 
 ## Resurser
 

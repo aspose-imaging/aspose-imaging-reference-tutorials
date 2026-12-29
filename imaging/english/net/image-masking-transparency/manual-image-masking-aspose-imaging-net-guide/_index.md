@@ -160,16 +160,21 @@ You've now learned how to manually mask an image using custom shapes with Aspose
 To continue exploring the capabilities of Aspose.Imaging, consider diving deeper into its documentation or experimenting with different image processing features.
 
 ## FAQ Section
-1. **What is manual masking?**
-   - Manual masking allows you to define specific areas of an image to be visible or hidden using custom shapes.
-2. **How do I install Aspose.Imaging for .NET?**
-   - Use the .NET CLI, Package Manager Console, or NuGet Package Manager UI as outlined in this tutorial.
-3. **Can I use Aspose.Imaging with other programming languages?**
-   - Yes, Aspose provides libraries for multiple platforms and languages including Java, C++, and more.
-4. **What are some common issues when masking images?**
-   - Common issues include incorrect path definitions, unhandled exceptions, or performance bottlenecks due to large image sizes.
-5. **Where can I find support if I have further questions?**
-   - Visit the [Aspose Support Forum](https://forum.aspose.com/c/imaging/14) for assistance from community experts and Aspose staff.
+
+**What is manual masking?**  
+Manual masking allows you to define specific areas of an image to be visible or hidden using custom shapes.
+
+**How do I install Aspose.Imaging for .NET?**  
+Use the .NET CLI, Package Manager Console, or NuGet Package Manager UI as outlined in this tutorial.
+
+**Can I use Aspose.Imaging with other programming languages?**  
+Yes, Aspose provides libraries for multiple platforms and languages including Java, C++, and more.
+
+**What are some common issues when masking images?**  
+Common issues include incorrect path definitions, unhandled exceptions, or performance bottlenecks due to large image sizes.
+
+**Where can I find support if I have further questions?**  
+Visit the [Aspose Support Forum](https://forum.aspose.com/c/imaging/14) for assistance from community experts and Aspose staff.
 
 ## Resources
 - **Documentation**: [Aspose.Imaging .NET Documentation](https://reference.aspose.com/imaging/net/)

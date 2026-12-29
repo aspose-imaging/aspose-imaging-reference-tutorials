@@ -151,16 +151,20 @@ Neste tutorial, você aprendeu a converter arquivos CDR para PNG usando o Aspose
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Imaging?**
-   - Uma biblioteca abrangente para processamento de imagens em .NET, com suporte a uma ampla variedade de formatos, incluindo CDR e PNG.
-2. **É possível converter outros formatos vetoriais usando esse método?**
-   - Sim, o Aspose.Imaging suporta vários formatos de arquivo vetorial além do CDR, como AI e SVG.
-3. **Posso usar o Aspose.Imaging para projetos comerciais?**
-   - Com certeza! Após obter uma licença, você pode integrar o Aspose.Imaging em aplicativos de código aberto e comerciais.
-4. **Como lidar com conversões em grandes lotes de forma eficiente?**
-   - Aproveite métodos multithread ou assíncronos para processar imagens em paralelo, reduzindo o tempo geral de conversão.
-5. **E se a minha saída PNG não ficar transparente após a conversão?**
-   - Garantir `PngOptions.ColorType` está definido para `TruecolorWithAlpha` para manter a transparência do arquivo CDR.
+**O que é Aspose.Imaging?**  
+Uma biblioteca abrangente para processamento de imagens em .NET, com suporte a uma ampla variedade de formatos, incluindo CDR e PNG.
+
+**É possível converter outros formatos vetoriais usando esse método?**  
+Sim, o Aspose.Imaging suporta vários formatos de arquivo vetorial além do CDR, como AI e SVG.
+
+**Posso usar o Aspose.Imaging para projetos comerciais?**  
+Com certeza! Após obter uma licença, você pode integrar o Aspose.Imaging em aplicativos de código aberto e comerciais.
+
+**Como lidar com conversões em grandes lotes de forma eficiente?**  
+Aproveite métodos multithread ou assíncronos para processar imagens em paralelo, reduzindo o tempo geral de conversão.
+
+**E se a minha saída PNG não ficar transparente após a conversão?**  
+Garantir `PngOptions.ColorType` está definido para `TruecolorWithAlpha` para manter a transparência do arquivo CDR.
 
 ## Recursos
 

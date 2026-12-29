@@ -137,16 +137,21 @@ Anda telah berhasil mempelajari cara menerapkan tanda air teks yang diputar ke g
 **Langkah Berikutnya**Cobalah bereksperimen dengan berbagai jenis font, warna, atau sudut rotasi untuk melihat bagaimana pengaruhnya terhadap hasil akhir. Jelajahi lebih banyak fitur yang ditawarkan oleh Aspose.Imaging untuk lebih memperkaya aplikasi Anda.
 
 ## Bagian FAQ
-1. **Apa itu tanda air teks yang diputar?**
-   - Tanda air yang muncul pada sudut tertentu pada gambar, sering digunakan untuk pencitraan merek atau perlindungan.
-2. **Bisakah saya menerapkan metode ini ke jenis gambar lainnya?**
-   - Ya, ini berfungsi dengan berbagai format yang didukung oleh Aspose.Imaging.
-3. **Bagaimana cara mengubah warna font pada tanda air saya?**
-   - Ubah `Color` milik anda `SolidBrush`.
-4. **Bagaimana jika jalur gambar saya salah?**
-   - Pastikan jalur berkas Anda benar dan dapat diakses dari aplikasi Anda.
-5. **Bisakah saya menggunakan metode ini untuk memproses gambar secara batch?**
-   - Ya, Anda dapat mengulang beberapa berkas dan menerapkan tanda air pada masing-masing berkas.
+
+**Apa itu tanda air teks yang diputar?**  
+Tanda air yang muncul pada sudut tertentu pada gambar, sering digunakan untuk pencitraan merek atau perlindungan.
+
+**Bisakah saya menerapkan metode ini ke jenis gambar lainnya?**  
+Ya, ini berfungsi dengan berbagai format yang didukung oleh Aspose.Imaging.
+
+**Bagaimana cara mengubah warna font pada tanda air saya?**  
+Ubah `Color` milik anda `SolidBrush`.
+
+**Bagaimana jika jalur gambar saya salah?**  
+Pastikan jalur berkas Anda benar dan dapat diakses dari aplikasi Anda.
+
+**Bisakah saya menggunakan metode ini untuk memproses gambar secara batch?**  
+Ya, Anda dapat mengulang beberapa berkas dan menerapkan tanda air pada masing-masing berkas.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/imaging/net/)

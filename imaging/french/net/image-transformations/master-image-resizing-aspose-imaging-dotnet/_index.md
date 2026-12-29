@@ -126,16 +126,21 @@ Dans ce guide, vous avez appris à redimensionner des images grâce à la puissa
 Pour les prochaines étapes, envisagez d'explorer d'autres fonctionnalités d'Aspose.Imaging ou d'approfondir les techniques de traitement d'images. Prêt à l'essayer ? Commencez par implémenter cette solution dans un petit projet et développez-la ensuite !
 
 ## Section FAQ
-1. **Qu'est-ce que le rééchantillonnage de Lanczos ?**
-   - Un algorithme sophistiqué pour redimensionner les images qui minimise la perte de qualité.
-2. **Puis-je redimensionner des formats non JPEG avec Aspose.Imaging ?**
-   - Oui, Aspose.Imaging prend en charge divers formats tels que PNG, BMP et TIFF.
-3. **Existe-t-il une limite aux dimensions de l'image lors du redimensionnement ?**
-   - Aucune limite spécifique, mais soyez attentif à l'utilisation de la mémoire pour les images très volumineuses.
-4. **Comment gérer les exceptions dans mon code ?**
-   - Utilisez des blocs try-catch autour de votre logique de traitement d'image pour gérer les erreurs avec élégance.
-5. **Où puis-je trouver plus de ressources sur Aspose.Imaging ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/imaging/net/) pour des guides et des exemples complets.
+
+**Qu'est-ce que le rééchantillonnage de Lanczos ?**  
+Un algorithme sophistiqué pour redimensionner les images qui minimise la perte de qualité.
+
+**Puis-je redimensionner des formats non JPEG avec Aspose.Imaging ?**  
+Oui, Aspose.Imaging prend en charge divers formats tels que PNG, BMP et TIFF.
+
+**Existe-t-il une limite aux dimensions de l'image lors du redimensionnement ?**  
+Aucune limite spécifique, mais soyez attentif à l'utilisation de la mémoire pour les images très volumineuses.
+
+**Comment gérer les exceptions dans mon code ?**  
+Utilisez des blocs try-catch autour de votre logique de traitement d'image pour gérer les erreurs avec élégance.
+
+**Où puis-je trouver plus de ressources sur Aspose.Imaging ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/imaging/net/) pour des guides et des exemples complets.
 
 ## Ressources
 - **Documentation**: https://reference.aspose.com/imaging/net/

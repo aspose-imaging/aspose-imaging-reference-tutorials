@@ -128,16 +128,21 @@ Sie beherrschen nun die Grundlagen der Erstellung indexierter PSD-Dateien mit As
 Bereit, mehr zu erfahren? Versuchen Sie, die Lösung in einem realen Szenario zu implementieren!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Imaging für .NET?**
-   - Eine leistungsstarke Bibliothek, die es Entwicklern ermöglicht, Bildformate, einschließlich PSD-Dateien, zu bearbeiten.
-2. **Kann ich Aspose.Imaging für kommerzielle Projekte verwenden?**
-   - Ja, aber Sie müssen die entsprechende Lizenz erwerben von [Aspose](https://purchase.aspose.com/buy).
-3. **Wie reduziere ich die PSD-Dateigröße mit Aspose.Imaging?**
-   - Verwenden Sie RLE-Komprimierung und indizierte Farben, um die Dateigröße effektiv zu minimieren.
-4. **Was sind einige Alternativen zu Aspose.Imaging für .NET?**
-   - Ziehen Sie je nach Ihren spezifischen Anforderungen Bibliotheken wie ImageMagick oder Magick.NET in Betracht.
-5. **Wie kann ich mit Aspose.Imaging große Bilder verarbeiten?**
-   - Optimieren Sie die Speichernutzung, indem Sie Objekte ordnungsgemäß entsorgen und effiziente Komprimierungsmethoden verwenden.
+
+**Was ist Aspose.Imaging für .NET?**  
+Eine leistungsstarke Bibliothek, die es Entwicklern ermöglicht, Bildformate, einschließlich PSD-Dateien, zu bearbeiten.
+
+**Kann ich Aspose.Imaging für kommerzielle Projekte verwenden?**  
+Ja, aber Sie müssen die entsprechende Lizenz erwerben von [Aspose](https://purchase.aspose.com/buy).
+
+**Wie reduziere ich die PSD-Dateigröße mit Aspose.Imaging?**  
+Verwenden Sie RLE-Komprimierung und indizierte Farben, um die Dateigröße effektiv zu minimieren.
+
+**Was sind einige Alternativen zu Aspose.Imaging für .NET?**  
+Ziehen Sie je nach Ihren spezifischen Anforderungen Bibliotheken wie ImageMagick oder Magick.NET in Betracht.
+
+**Wie kann ich mit Aspose.Imaging große Bilder verarbeiten?**  
+Optimieren Sie die Speichernutzung, indem Sie Objekte ordnungsgemäß entsorgen und effiziente Komprimierungsmethoden verwenden.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Imaging für .NET](https://reference.aspose.com/imaging/net/)

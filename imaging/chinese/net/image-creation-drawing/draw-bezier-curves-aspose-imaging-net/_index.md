@@ -153,20 +153,21 @@ image.Save();
 准备好运用这些技能了吗？立即开始创建自定义图形元素！
 
 ## 常见问题解答部分
-**问题1：如何安装 Aspose.Imaging for .NET？**
-- 通过 NuGet 包管理器或 CLI 安装 `dotnet add package Aspose。Imaging`.
 
-**Q2：什么是贝塞尔曲线，为什么要使用它？**
-- 贝塞尔曲线允许点之间平滑过渡。它被广泛应用于图形设计中，以提高精确度。
+**如何安装 Aspose.Imaging for .NET？**  
+通过 NuGet 包管理器或 CLI 安装 `dotnet add package Aspose。Imaging`.
 
-**Q3：我可以改变贝塞尔曲线的颜色吗？**
-- 是的，通过修改 `Pen` 具有不同颜色的物体。
+**什么是贝塞尔曲线，为什么要使用它？**  
+贝塞尔曲线允许点之间平滑过渡。它被广泛应用于图形设计中，以提高精确度。
 
-**Q4：绘制曲线时常见的错误有哪些？**
-- 常见问题包括文件路径不正确和图像选项配置错误。
+**我可以改变贝塞尔曲线的颜色吗？**  
+是的，通过修改 `Pen` 具有不同颜色的物体。
 
-**问题5：如何了解有关 Aspose.Imaging 功能的更多信息？**
-- 探索 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/net/) 以获得详细的见解。
+**绘制曲线时常见的错误有哪些？**  
+常见问题包括文件路径不正确和图像选项配置错误。
+
+**如何了解有关 Aspose.Imaging 功能的更多信息？**  
+探索 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/net/) 以获得详细的见解。
 
 ## 资源
 - **文档**： [Aspose.Imaging .NET参考](https://reference.aspose.com/imaging/net/)

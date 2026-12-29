@@ -190,20 +190,20 @@ rasterImageForSaving.Save(outputDir + "/AdjustGamma_out.tiff", tiffOptions);
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Imaging for .NET？**
-   - .NET 應用程式中用於影像處理的強大函式庫，提供包括載入、快取、編輯和保存影像在內的廣泛功能。
+**什麼是 Aspose.Imaging for .NET？**  
+.NET 應用程式中用於影像處理的強大函式庫，提供包括載入、快取、編輯和保存影像在內的廣泛功能。
 
-2. **快取如何提高效能？**
-   - 快取將圖像資料儲存在記憶體中，減少了後續存取時從磁碟重新載入的需要，從而加快了操作速度。
+**快取如何提高效能？**  
+快取將圖像資料儲存在記憶體中，減少了後續存取時從磁碟重新載入的需要，從而加快了操作速度。
 
-3. **我可以調整灰階影像的伽瑪設定嗎？**
-   - 是的，儘管變化主要影響 RGB 通道；您仍然可以根據需要調整亮度和對比度。
+**我可以調整灰階影像的伽瑪設定嗎？**  
+是的，儘管變化主要影響 RGB 通道；您仍然可以根據需要調整亮度和對比度。
 
-4. **Aspose.Imaging 支援保存哪些文件格式？**
-   - 它支援多種格式，包括 JPEG、PNG、BMP、TIFF 等。
+**Aspose.Imaging 支援保存哪些文件格式？**  
+它支援多種格式，包括 JPEG、PNG、BMP、TIFF 等。
 
-5. **Aspose.Imaging 有免費試用版嗎？**
-   - 是的，你可以從 [免費試用](https://releases.aspose.com/imaging/net/) 在購買之前探索其功能。
+**Aspose.Imaging 有免費試用版嗎？**  
+是的，你可以從 [免費試用](https://releases.aspose.com/imaging/net/) 在購買之前探索其功能。
 
 ## 資源
 

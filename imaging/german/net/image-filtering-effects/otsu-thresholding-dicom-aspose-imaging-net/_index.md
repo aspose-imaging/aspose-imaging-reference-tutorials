@@ -142,16 +142,21 @@ Sie beherrschen nun die Anwendung der Otsu-Schwellenwert-Binarisierung auf DICOM
 Entdecken Sie zusätzliche Funktionen von Aspose.Imaging, um Ihre Projekte weiter zu verbessern oder diese Lösung in größere Arbeitsabläufe zu integrieren.
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.Imaging kostenlos nutzen?**
-   - Ja, eine kostenlose Testversion ist verfügbar. Für die kommerzielle Nutzung müssen Sie jedoch eine Lizenz erwerben.
-2. **Welche Bildformate unterstützt Aspose.Imaging?**
-   - Es unterstützt über 20 Bildformate, darunter DICOM, BMP, PNG und mehr.
-3. **Wird .NET Core unterstützt?**
-   - Ja, Aspose.Imaging ist sowohl mit .NET Framework als auch mit .NET Core kompatibel.
-4. **Wie kann ich große Bilder verarbeiten, ohne dass mir der Speicher ausgeht?**
-   - Verwenden Sie die integrierten Speicherverwaltungstechniken von Aspose, um die Leistung zu optimieren.
-5. **Kann dies in bestehende Systeme integriert werden?**
-   - Absolut! Aspose.Imaging lässt sich problemlos in verschiedene Anwendungen integrieren und erweitert Ihre aktuellen Bildverarbeitungsfunktionen.
+
+**Kann ich Aspose.Imaging kostenlos nutzen?**  
+Ja, eine kostenlose Testversion ist verfügbar. Für die kommerzielle Nutzung müssen Sie jedoch eine Lizenz erwerben.
+
+**Welche Bildformate unterstützt Aspose.Imaging?**  
+Es unterstützt über 20 Bildformate, darunter DICOM, BMP, PNG und mehr.
+
+**Wird .NET Core unterstützt?**  
+Ja, Aspose.Imaging ist sowohl mit .NET Framework als auch mit .NET Core kompatibel.
+
+**Wie kann ich große Bilder verarbeiten, ohne dass mir der Speicher ausgeht?**  
+Verwenden Sie die integrierten Speicherverwaltungstechniken von Aspose, um die Leistung zu optimieren.
+
+**Kann dies in bestehende Systeme integriert werden?**  
+Absolut! Aspose.Imaging lässt sich problemlos in verschiedene Anwendungen integrieren und erweitert Ihre aktuellen Bildverarbeitungsfunktionen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

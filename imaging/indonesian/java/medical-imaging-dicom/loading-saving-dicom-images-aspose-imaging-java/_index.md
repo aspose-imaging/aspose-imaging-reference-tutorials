@@ -181,20 +181,20 @@ Pertimbangkan untuk bereksperimen dengan format gambar yang berbeda dan menjelaj
 
 ## Bagian FAQ
 
-**Q1: Dapatkah saya menggunakan Aspose.Imaging untuk format gambar lain?**
-- Ya, Aspose.Imaging mendukung berbagai format gambar selain DICOM dan PNG.
+**Q1: Dapatkah saya menggunakan Aspose.Imaging untuk format gambar lain?**  
+Ya, Aspose.Imaging mendukung berbagai format gambar selain DICOM dan PNG.
 
-**Q2: Bagaimana cara menangani kesalahan saat memuat gambar?**
-- Gunakan blok try-catch untuk mengelola pengecualian selama proses pemuatan gambar secara efektif.
+**Q2: Bagaimana cara menangani kesalahan saat memuat gambar?**  
+Gunakan blok try-catch untuk mengelola pengecualian selama proses pemuatan gambar secara efektif.
 
-**Q3: Apakah ada dukungan untuk pemrosesan batch file DICOM?**
-- Pemrosesan batch dapat diimplementasikan dengan mengulangi direktori file DICOM menggunakan teknik penanganan file Java standar.
+**Q3: Apakah ada dukungan untuk pemrosesan batch file DICOM?**  
+Pemrosesan batch dapat diimplementasikan dengan mengulangi direktori file DICOM menggunakan teknik penanganan file Java standar.
 
-**Q4: Berapa biaya lisensi untuk Aspose.Imaging?**
-- Detail lisensi dan informasi harga dapat ditemukan di [Halaman pembelian Aspose](https://purchase.aspose.com/buy).
+**Q4: Berapa biaya lisensi untuk Aspose.Imaging?**  
+Detail lisensi dan informasi harga dapat ditemukan di [Halaman pembelian Aspose](https://purchase.aspose.com/buy).
 
-**Q5: Apakah ada persyaratan sistem untuk menjalankan Aspose.Imaging?**
-- Pastikan Anda telah memasang JDK yang kompatibel. Tidak ada batasan OS tertentu yang diberlakukan, sehingga membuatnya serbaguna di berbagai platform.
+**Q5: Apakah ada persyaratan sistem untuk menjalankan Aspose.Imaging?**  
+Pastikan Anda telah memasang JDK yang kompatibel. Tidak ada batasan OS tertentu yang diberlakukan, sehingga membuatnya serbaguna di berbagai platform.
 
 ## Sumber daya
 

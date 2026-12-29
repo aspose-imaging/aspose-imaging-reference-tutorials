@@ -181,20 +181,20 @@
 
 ## 常見問題部分
 
-**問題 1：我可以將 Aspose.Imaging 用於其他圖像格式嗎？**
-- 是的，Aspose.Imaging 支援除 DICOM 和 PNG 之外的多種影像格式。
+**我可以將 Aspose.Imaging 用於其他圖像格式嗎？**  
+是的，Aspose.Imaging 支援除 DICOM 和 PNG 之外的多種影像格式。
 
-**Q2：如何處理載入圖片時的錯誤？**
-- 使用try-catch區塊有效管理映像載入過程中的異常。
+**如何處理載入圖片時的錯誤？**  
+使用try-catch區塊有效管理映像載入過程中的異常。
 
-**Q3：是否支援DICOM檔案的批次處理？**
-- 可以透過使用標準 Java 檔案處理技術遍歷 DICOM 檔案目錄來實現批次處理。
+**是否支援DICOM檔案的批次處理？**  
+可以透過使用標準 Java 檔案處理技術遍歷 DICOM 檔案目錄來實現批次處理。
 
-**問題4：Aspose.Imaging 的許可費用是多少？**
-- 許可詳細資訊和定價資訊可在 [Aspose購買頁面](https://purchase。aspose.com/buy).
+**Aspose.Imaging 的許可費用是多少？**  
+許可詳細資訊和定價資訊可在 [Aspose購買頁面](https://purchase。aspose.com/buy).
 
-**問題5：運行 Aspose.Imaging 有什麼系統需求嗎？**
-- 確保已安裝相容的 JDK。它不受任何作業系統的限制，因此可以跨平台使用。
+**運行 Aspose.Imaging 有什麼系統需求嗎？**  
+確保已安裝相容的 JDK。它不受任何作業系統的限制，因此可以跨平台使用。
 
 ## 資源
 

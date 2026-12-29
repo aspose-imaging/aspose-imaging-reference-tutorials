@@ -152,20 +152,20 @@ Incentivamos você a tentar implementar esta solução e explorar funcionalidade
 
 ## Seção de perguntas frequentes (H2)
 
-**1. Qual é a versão mínima do Java necessária para o Aspose.Imaging?**
-- Você precisa de pelo menos Java 8 para usar o Aspose.Imaging para Java de forma eficaz.
+**1. Qual é a versão mínima do Java necessária para o Aspose.Imaging?**  
+Você precisa de pelo menos Java 8 para usar o Aspose.Imaging para Java de forma eficaz.
 
-**2. Como posso lidar com exceções quando o carregamento de uma imagem falha?**
-- Use blocos try-catch em torno do código de carregamento de imagem para capturar e responder a quaisquer exceções.
+**2. Como posso lidar com exceções quando o carregamento de uma imagem falha?**  
+Use blocos try-catch em torno do código de carregamento de imagem para capturar e responder a quaisquer exceções.
 
-**3. Posso carregar imagens de uma URL usando o Aspose.Imaging?**
-- Sim, mas você precisa baixar a imagem primeiro, pois o Aspose.Imaging opera em caminhos de arquivo.
+**3. Posso carregar imagens de uma URL usando o Aspose.Imaging?**  
+Sim, mas você precisa baixar a imagem primeiro, pois o Aspose.Imaging opera em caminhos de arquivo.
 
-**4. Há suporte para processamento em lote de várias imagens de uma só vez?**
-- Embora o carregamento individual seja simples, considere scripts ou loops personalizados para manipular vários arquivos com eficiência.
+**4. Há suporte para processamento em lote de várias imagens de uma só vez?**  
+Embora o carregamento individual seja simples, considere scripts ou loops personalizados para manipular vários arquivos com eficiência.
 
-**5. Onde posso encontrar tutoriais mais avançados sobre o Aspose.Imaging?**
-- Visita [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/java/) para guias e exemplos abrangentes.
+**5. Onde posso encontrar tutoriais mais avançados sobre o Aspose.Imaging?**  
+Visita [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/java/) para guias e exemplos abrangentes.
 
 ## Recursos
 

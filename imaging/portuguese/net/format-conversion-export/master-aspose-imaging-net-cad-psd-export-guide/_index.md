@@ -154,16 +154,21 @@ Com este guia, você dominou o carregamento e a exportação de arquivos CAD usa
 **Próximos passos**: Experimente diferentes configurações ou integre essas funcionalidades em aplicativos maiores.
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Imaging?**
-   - Use o .NET CLI, o Package Manager Console ou a NuGet UI, conforme descrito acima.
-2. **Posso exportar arquivos CAD para outros formatos além de PSD?**
-   - Sim, o Aspose.Imaging suporta vários formatos de saída; verifique [Documentação Aspose](https://reference.aspose.com/imaging/net/) para mais detalhes.
-3. **O que devo fazer se meu aplicativo ficar sem memória?**
-   - Certifique-se de descartar os objetos usando `.Dispose()` e considere processar imagens em lotes menores.
-4. **Existe um limite para o tamanho dos arquivos CAD que posso processar?**
-   - Processar arquivos grandes pode exigir mais memória; otimize conforme necessário com base nos recursos do seu sistema.
-5. **Onde posso encontrar suporte se tiver problemas?**
-   - Visita [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14) para assistência e aconselhamento comunitário.
+
+**Como instalo o Aspose.Imaging?**  
+Use o .NET CLI, o Package Manager Console ou a NuGet UI, conforme descrito acima.
+
+**Posso exportar arquivos CAD para outros formatos além de PSD?**  
+Sim, o Aspose.Imaging suporta vários formatos de saída; verifique [Documentação Aspose](https://reference.aspose.com/imaging/net/) para mais detalhes.
+
+**O que devo fazer se meu aplicativo ficar sem memória?**  
+Certifique-se de descartar os objetos usando `.Dispose()` e considere processar imagens em lotes menores.
+
+**Existe um limite para o tamanho dos arquivos CAD que posso processar?**  
+Processar arquivos grandes pode exigir mais memória; otimize conforme necessário com base nos recursos do seu sistema.
+
+**Onde posso encontrar suporte se tiver problemas?**  
+Visita [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14) para assistência e aconselhamento comunitário.
 
 ## Recursos
 - **Documentação**: Explore o completo [Documentação do Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

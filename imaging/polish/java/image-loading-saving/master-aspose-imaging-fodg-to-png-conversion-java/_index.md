@@ -186,20 +186,20 @@ Następne kroki:
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Imaging dla Java?**
-   - Kompleksowa biblioteka obsługująca różne formaty obrazów, umożliwiająca programistom programowe przetwarzanie obrazów w aplikacjach Java.
+**Czym jest Aspose.Imaging dla Java?**  
+Kompleksowa biblioteka obsługująca różne formaty obrazów, umożliwiająca programistom programowe przetwarzanie obrazów w aplikacjach Java.
 
-2. **Czy mogę konwertować inne typy plików za pomocą Aspose.Imaging?**
-   - Tak, Aspose.Imaging obsługuje szeroką gamę formatów, w tym JPEG, TIFF, BMP i inne.
+**Czy mogę konwertować inne typy plików za pomocą Aspose.Imaging?**  
+Tak, Aspose.Imaging obsługuje szeroką gamę formatów, w tym JPEG, TIFF, BMP i inne.
 
-3. **Czy Aspose.Imaging nadaje się do projektów na dużą skalę?**
-   - Oczywiście! Jest zaprojektowany do wydajnego radzenia sobie z rozległymi zadaniami przetwarzania obrazu.
+**Czy Aspose.Imaging nadaje się do projektów na dużą skalę?**  
+Oczywiście! Jest zaprojektowany do wydajnego radzenia sobie z rozległymi zadaniami przetwarzania obrazu.
 
-4. **Jak obsługiwać wyjątki podczas przetwarzania obrazu za pomocą Aspose.Imaging?**
-   - Użyj bloków try-catch wokół operacji na obrazach, aby sprawnie zarządzać wyjątkami.
+**Jak obsługiwać wyjątki podczas przetwarzania obrazu za pomocą Aspose.Imaging?**  
+Użyj bloków try-catch wokół operacji na obrazach, aby sprawnie zarządzać wyjątkami.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Imaging dla Java?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/imaging/java/) oraz ich forum wsparcia oferujące kompleksowe przewodniki i pomoc społeczności.
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Imaging dla Java?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/imaging/java/) oraz ich forum wsparcia oferujące kompleksowe przewodniki i pomoc społeczności.
 
 ## Zasoby
 

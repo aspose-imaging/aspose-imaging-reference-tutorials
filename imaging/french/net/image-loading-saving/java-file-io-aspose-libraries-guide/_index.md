@@ -134,16 +134,21 @@ Dans ce tutoriel, vous avez appris à implémenter des fonctionnalités de lectu
 Explorez davantage en intégrant ces techniques dans vos projets ou en expérimentant d'autres produits Aspose comme Aspose.Cells pour des tâches de manipulation de données plus complexes.
 
 ## Section FAQ
-1. **Comment gérer les exceptions dans les opérations d’E/S de fichiers ?**
-   - Utilisez des blocs try-catch pour gérer avec élégance `IOExceptions`.
-2. **Puis-je utiliser les bibliothèques Aspose pour des applications à grande échelle ?**
-   - Oui, les bibliothèques Aspose sont conçues pour les applications de niveau entreprise et offrent des performances robustes.
-3. **Quel encodage dois-je utiliser pour lire les fichiers ?**
-   - UTF-8 est un choix largement pris en charge et recommandé.
-4. **Comment puis-je m'assurer que mes chemins de fichiers sont corrects sur différents systèmes d'exploitation ?**
-   - Utiliser `Paths.get()` pour gérer les différences de chemin de fichier entre les systèmes d'exploitation.
-5. **Où puis-je trouver plus de ressources sur les bibliothèques Aspose ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/imaging/net/) pour des guides et des exemples complets.
+
+**Comment gérer les exceptions dans les opérations d’E/S de fichiers ?**  
+Utilisez des blocs try-catch pour gérer avec élégance `IOExceptions`.
+
+**Puis-je utiliser les bibliothèques Aspose pour des applications à grande échelle ?**  
+Oui, les bibliothèques Aspose sont conçues pour les applications de niveau entreprise et offrent des performances robustes.
+
+**Quel encodage dois-je utiliser pour lire les fichiers ?**  
+UTF-8 est un choix largement pris en charge et recommandé.
+
+**Comment puis-je m'assurer que mes chemins de fichiers sont corrects sur différents systèmes d'exploitation ?**  
+Utiliser `Paths.get()` pour gérer les différences de chemin de fichier entre les systèmes d'exploitation.
+
+**Où puis-je trouver plus de ressources sur les bibliothèques Aspose ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/imaging/net/) pour des guides et des exemples complets.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/imaging/net/)

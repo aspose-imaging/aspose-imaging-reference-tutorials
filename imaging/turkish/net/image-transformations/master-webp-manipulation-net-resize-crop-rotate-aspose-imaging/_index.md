@@ -194,16 +194,20 @@ Bu çözümleri bugün projelerinize uygulayın!
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for .NET'i nasıl yüklerim?**
-   - Yukarıda açıklandığı gibi .NET CLI, Paket Yöneticisi Konsolu veya NuGet Paket Yöneticisi Kullanıcı Arayüzünü kullanın.
-2. **Resimlerin boyutunu kalite kaybı yaşamadan değiştirebilir miyim?**
-   - Evet, yüksek kaliteli yeniden örnekleme yöntemlerinin kullanılması görüntü kalitesindeki kaybın en aza indirilmesini sağlar.
-3. **Aspose.Imaging hangi dosya formatlarını destekliyor?**
-   - WebP, JPEG, PNG ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
-4. **Aspose.Imaging için ücretsiz deneme lisansını nasıl alabilirim?**
-   - Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) geçici lisans başvurusunda bulunmak.
-5. **Toplu modda görüntü işlemeyi otomatikleştirmek mümkün müdür?**
-   - Evet, dosyalar üzerinde yineleme yaparak ve dönüşümler uygulayarak birden fazla görüntüyü programlı olarak işleyebilirsiniz.
+**Aspose.Imaging for .NET'i nasıl yüklerim?**  
+Yukarıda açıklandığı gibi .NET CLI, Paket Yöneticisi Konsolu veya NuGet Paket Yöneticisi Kullanıcı Arayüzünü kullanın.
+
+**Resimlerin boyutunu kalite kaybı yaşamadan değiştirebilir miyim?**  
+Evet, yüksek kaliteli yeniden örnekleme yöntemlerinin kullanılması görüntü kalitesindeki kaybın en aza indirilmesini sağlar.
+
+**Aspose.Imaging hangi dosya formatlarını destekliyor?**  
+WebP, JPEG, PNG ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
+
+**Aspose.Imaging için ücretsiz deneme lisansını nasıl alabilirim?**  
+Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) geçici lisans başvurusunda bulunmak.
+
+**Toplu modda görüntü işlemeyi otomatikleştirmek mümkün müdür?**  
+Evet, dosyalar üzerinde yineleme yaparak ve dönüşümler uygulayarak birden fazla görüntüyü programlı olarak işleyebilirsiniz.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/)

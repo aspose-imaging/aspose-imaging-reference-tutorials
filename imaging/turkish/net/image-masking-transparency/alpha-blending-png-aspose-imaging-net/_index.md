@@ -130,16 +130,21 @@ Artık Aspose.Imaging for .NET kullanarak alfa harmanlamada ustalaştınız! Bu 
 - Görüntüleri kırpma veya yeniden boyutlandırma gibi diğer Aspose.Imaging işlevlerini keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Imaging nedir?** 
-   Görüntü işleme için format dönüştürme ve düzenlemeyi de içeren kapsamlı bir .NET kütüphanesi.
-2. **Bu kodu ticari bir projede kullanabilir miyim?**
-   Evet, ancak Aspose'dan uygun bir lisansa sahip olduğunuzdan emin olun.
-3. **Karıştırma sırasında farklı boyutlardaki görüntüleri nasıl işlerim?**
-   Karıştırmadan önce boyutlara uyması için kaplamanın veya arka planın boyutunu değiştirin.
-4. **Aspose.Imaging hangi dosya formatlarını destekliyor?**
-   JPEG, PNG, BMP ve daha birçok format dahil olmak üzere geniş bir yelpazeyi destekler.
-5. **Alfa harmanlaması kaynak yoğun bir işlem midir?**
-   Resim boyutuna bağlıdır; mümkün olduğunda resimleri yeniden boyutlandırarak optimize edin.
+
+**Aspose.Imaging nedir?**  
+Görüntü işleme için format dönüştürme ve düzenlemeyi de içeren kapsamlı bir .NET kütüphanesi.
+
+**Bu kodu ticari bir projede kullanabilir miyim?**  
+Evet, ancak Aspose'dan uygun bir lisansa sahip olduğunuzdan emin olun.
+
+**Karıştırma sırasında farklı boyutlardaki görüntüleri nasıl işlerim?**  
+Karıştırmadan önce boyutlara uyması için kaplamanın veya arka planın boyutunu değiştirin.
+
+**Aspose.Imaging hangi dosya formatlarını destekliyor?**  
+JPEG, PNG, BMP ve daha birçok format dahil olmak üzere geniş bir yelpazeyi destekler.
+
+**Alfa harmanlaması kaynak yoğun bir işlem midir?**  
+Resim boyutuna bağlıdır; mümkün olduğunda resimleri yeniden boyutlandırarak optimize edin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/imaging/net/)

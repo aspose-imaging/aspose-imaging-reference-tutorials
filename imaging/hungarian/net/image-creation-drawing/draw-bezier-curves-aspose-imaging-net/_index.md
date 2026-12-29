@@ -153,20 +153,21 @@ Ez az útmutató bemutatta, hogyan rajzolhatsz Bézier-görbéket az Aspose.Imag
 Készen állsz alkalmazni ezeket a készségeket? Kezdj el egyedi grafikai elemeket készíteni még ma!
 
 ## GYIK szekció
-**1. kérdés: Hogyan telepíthetem az Aspose.Imaging for .NET programot?**
-- Telepítés NuGet csomagkezelőn vagy CLI-n keresztül a következővel: `dotnet add package Aspose.Imaging`.
 
-**2. kérdés: Mi az a Bézier-görbe, és miért használjuk?**
-- A Bézier-görbe sima átmeneteket tesz lehetővé a pontok között. Széles körben használják a grafikai tervezésben a precízió érdekében.
+**1. kérdés: Hogyan telepíthetem az Aspose.Imaging for .NET programot?**  
+Telepítés NuGet csomagkezelőn vagy CLI-n keresztül a következővel: `dotnet add package Aspose.Imaging`.
 
-**3. kérdés: Megváltoztathatom a Bézier-görbe színét?**
-- Igen, a módosítással `Pen` tárgy különböző színekkel.
+**2. kérdés: Mi az a Bézier-görbe, és miért használjuk?**  
+A Bézier-görbe sima átmeneteket tesz lehetővé a pontok között. Széles körben használják a grafikai tervezésben a precízió érdekében.
 
-**4. kérdés: Milyen gyakori hibák előfordulnak görbék rajzolásakor?**
-- Gyakori problémák közé tartoznak a helytelen fájlelérési utak és a helytelenül konfigurált képbeállítások.
+**3. kérdés: Megváltoztathatom a Bézier-görbe színét?**  
+Igen, a módosítással `Pen` tárgy különböző színekkel.
 
-**5. kérdés: Hogyan tudhatok meg többet az Aspose.Imaging funkcióiról?**
-- Fedezze fel a [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/) részletes információkért.
+**4. kérdés: Milyen gyakori hibák előfordulnak görbék rajzolásakor?**  
+Gyakori problémák közé tartoznak a helytelen fájlelérési utak és a helytelenül konfigurált képbeállítások.
+
+**5. kérdés: Hogyan tudhatok meg többet az Aspose.Imaging funkcióiról?**  
+Fedezze fel a [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/) részletes információkért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Imaging .NET referencia](https://reference.aspose.com/imaging/net/)

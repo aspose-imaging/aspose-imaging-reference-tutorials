@@ -155,16 +155,21 @@ Du har nu lärt dig hur du manuellt maskerar en bild med hjälp av anpassade for
 För att fortsätta utforska funktionerna i Aspose.Imaging, överväg att fördjupa dig i dess dokumentation eller experimentera med olika bildbehandlingsfunktioner.
 
 ## FAQ-sektion
-1. **Vad är manuell maskering?**
-   - Manuell maskering låter dig definiera specifika områden i en bild som ska vara synliga eller dölja med hjälp av anpassade former.
-2. **Hur installerar jag Aspose.Imaging för .NET?**
-   - Använd .NET CLI, Package Manager-konsolen eller NuGet Package Manager-gränssnittet enligt beskrivningen i den här handledningen.
-3. **Kan jag använda Aspose.Imaging med andra programmeringsspråk?**
-   - Ja, Aspose tillhandahåller bibliotek för flera plattformar och språk, inklusive Java, C++ och mer.
-4. **Vilka är några vanliga problem när man maskerar bilder?**
-   - Vanliga problem inkluderar felaktiga sökvägsdefinitioner, ohanterade undantag eller prestandaflaskhalsar på grund av stora bildstorlekar.
-5. **Var kan jag hitta stöd om jag har ytterligare frågor?**
-   - Besök [Aspose Supportforum](https://forum.aspose.com/c/imaging/14) för hjälp från experter i samhället och Aspose-personal.
+
+**Vad är manuell maskering?**  
+Manuell maskering låter dig definiera specifika områden i en bild som ska vara synliga eller dölja med hjälp av anpassade former.
+
+**Hur installerar jag Aspose.Imaging för .NET?**  
+Använd .NET CLI, Package Manager-konsolen eller NuGet Package Manager-gränssnittet enligt beskrivningen i den här handledningen.
+
+**Kan jag använda Aspose.Imaging med andra programmeringsspråk?**  
+Ja, Aspose tillhandahåller bibliotek för flera plattformar och språk, inklusive Java, C++ och mer.
+
+**Vilka är några vanliga problem när man maskerar bilder?**  
+Vanliga problem inkluderar felaktiga sökvägsdefinitioner, ohanterade undantag eller prestandaflaskhalsar på grund av stora bildstorlekar.
+
+**Var kan jag hitta stöd om jag har ytterligare frågor?**  
+Besök [Aspose Supportforum](https://forum.aspose.com/c/imaging/14) för hjälp från experter i samhället och Aspose-personal.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Imaging .NET-dokumentation](https://reference.aspose.com/imaging/net/)

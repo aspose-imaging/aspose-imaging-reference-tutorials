@@ -189,19 +189,19 @@ Du har nu bemästrat hur man ändrar storlek på JPG-bilder och skapar TIFF-file
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Imaging?**  
-   Ett kraftfullt bibliotek för att hantera olika bildbehandlingsuppgifter i Java-applikationer.
+**Vad är Aspose.Imaging?**  
+Ett kraftfullt bibliotek för att hantera olika bildbehandlingsuppgifter i Java-applikationer.
 
-2. **Hur installerar jag Aspose.Imaging för Java med hjälp av Maven?**  
-   Lägg till beroendekodssnippet som anges ovan till din `pom.xml`.
+**Hur installerar jag Aspose.Imaging för Java med hjälp av Maven?**  
+Lägg till beroendekodssnippet som anges ovan till din `pom.xml`.
 
-3. **Kan jag ändra storlek på andra bilder än JPG?**  
-   Ja, Aspose.Imaging stöder flera format inklusive PNG och BMP.
+**Kan jag ändra storlek på andra bilder än JPG?**  
+Ja, Aspose.Imaging stöder flera format inklusive PNG och BMP.
 
-4. **Vad är närmaste granne-resampling?**  
-   En metod som bevarar hårda kanter genom att välja närmaste pixelvärde under storleksändring.
+**Vad är närmaste granne-resampling?**  
+En metod som bevarar hårda kanter genom att välja närmaste pixelvärde under storleksändring.
 
-5. **Hur förbättrar TIFF-ramar bildhanteringen?**  
-   Genom att konsolidera flera bilder till en enda fil blir det enklare att hantera och distribuera stora samlingar av relaterade bilder.
+**Hur förbättrar TIFF-ramar bildhanteringen?**  
+Genom att konsolidera flera bilder till en enda fil blir det enklare att hantera och distribuera stora samlingar av relaterade bilder.
 
 För fler resurser, se Aspose.Imagings [dokumentation](https://reference.aspose.com/imaging/java/) och utforska deras [nedladdningssida](https://releases.aspose.com/imaging/java/) för de senaste uppdateringarna. För supportfrågor, besök [Aspose-forumet](https://forum.aspose.com/c/imaging/14).

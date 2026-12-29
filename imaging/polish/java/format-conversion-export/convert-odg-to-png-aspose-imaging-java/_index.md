@@ -162,20 +162,20 @@ image.save(outFileName, new PngOptions() {
 
 ## Sekcja FAQ
 
-1. **Jak uzyskać tymczasową licencję dla Aspose.Imaging?**  
-   - Odwiedź [temporary license page](https://purchase.aspose.com/temporary-license/), aby złożyć wniosek.
+**Jak uzyskać tymczasową licencję dla Aspose.Imaging?**  
+Odwiedź [temporary license page](https://purchase.aspose.com/temporary-license/), aby złożyć wniosek.
 
-2. **Czy mogę konwertować obrazy hurtowo przy użyciu Aspose.Imaging?**  
-   - Tak, możesz przeiterować katalog plików ODG i zastosować tę samą logikę konwersji do każdego pliku.
+**Czy mogę konwertować obrazy hurtowo przy użyciu Aspose.Imaging?**  
+Tak, możesz przeiterować katalog plików ODG i zastosować tę samą logikę konwersji do każdego pliku.
 
-3. **Co zrobić, jeśli jakość wyjściowego PNG nie jest zgodna z oczekiwaniami?**  
-   - Sprawdź ustawienia rasteryzacji (rozmiar strony, DPI) i upewnij się, że odpowiadają wymiarom źródła.
+**Co zrobić, jeśli jakość wyjściowego PNG nie jest zgodna z oczekiwaniami?**  
+Sprawdź ustawienia rasteryzacji (rozmiar strony, DPI) i upewnij się, że odpowiadają wymiarom źródła.
 
-4. **Czy Aspose.Imaging for Java jest darmowy?**  
-   - Dostępna jest wersja próbna, ale wymagana jest licencja do pełnego dostępu do funkcji i użycia w produkcji.
+**Czy Aspose.Imaging for Java jest darmowy?**  
+Dostępna jest wersja próbna, ale wymagana jest licencja do pełnego dostępu do funkcji i użycia w produkcji.
 
-5. **Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Imaging?**  
-   - Kompleksowe przewodniki i odniesienia API są dostępne pod adresem [Aspose Documentation](https://reference.aspose.com/imaging/java/).
+**Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Imaging?**  
+Kompleksowe przewodniki i odniesienia API są dostępne pod adresem [Aspose Documentation](https://reference.aspose.com/imaging/java/).
 
 ## Dodatkowe często zadawane pytania
 

@@ -151,16 +151,20 @@ Bu eğitimde, Aspose.Imaging for .NET kullanarak CDR dosyalarını PNG'ye nasıl
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging nedir?**
-   - .NET'te görüntü işleme için kapsamlı bir kütüphane, CDR ve PNG dahil olmak üzere çok çeşitli formatları destekler.
-2. **Bu yöntemi kullanarak diğer vektör formatlarını dönüştürmek mümkün müdür?**
-   - Evet, Aspose.Imaging CDR'nin ötesinde AI ve SVG gibi çeşitli vektör dosya formatlarını destekler.
-3. **Aspose.Imaging'i ticari projelerde kullanabilir miyim?**
-   - Kesinlikle! Lisans aldıktan sonra Aspose.Imaging'i hem açık kaynaklı hem de ticari uygulamalara entegre edebilirsiniz.
-4. **Büyük toplu dönüştürmeleri verimli bir şekilde nasıl halledebilirim?**
-   - Görüntüleri paralel olarak işlemek için çoklu iş parçacığı veya eşzamansız yöntemlerden yararlanın ve genel dönüştürme süresini azaltın.
-5. **PNG çıktım dönüştürme işleminden sonra şeffaflıktan yoksun kalırsa ne olur?**
-   - Emin olmak `PngOptions.ColorType` ayarlandı `TruecolorWithAlpha` CDR dosyasından itibaren şeffaflığı korumak için.
+**Aspose.Imaging nedir?**  
+.NET'te görüntü işleme için kapsamlı bir kütüphane, CDR ve PNG dahil olmak üzere çok çeşitli formatları destekler.
+
+**Bu yöntemi kullanarak diğer vektör formatlarını dönüştürmek mümkün müdür?**  
+Evet, Aspose.Imaging CDR'nin ötesinde AI ve SVG gibi çeşitli vektör dosya formatlarını destekler.
+
+**Aspose.Imaging'i ticari projelerde kullanabilir miyim?**  
+Kesinlikle! Lisans aldıktan sonra Aspose.Imaging'i hem açık kaynaklı hem de ticari uygulamalara entegre edebilirsiniz.
+
+**Büyük toplu dönüştürmeleri verimli bir şekilde nasıl halledebilirim?**  
+Görüntüleri paralel olarak işlemek için çoklu iş parçacığı veya eşzamansız yöntemlerden yararlanın ve genel dönüştürme süresini azaltın.
+
+**PNG çıktım dönüştürme işleminden sonra şeffaflıktan yoksun kalırsa ne olur?**  
+Emin olmak `PngOptions.ColorType` ayarlandı `TruecolorWithAlpha` CDR dosyasından itibaren şeffaflığı korumak için.
 
 ## Kaynaklar
 

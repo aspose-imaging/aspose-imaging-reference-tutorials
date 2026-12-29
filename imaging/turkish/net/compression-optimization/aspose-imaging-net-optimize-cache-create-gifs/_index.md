@@ -167,20 +167,20 @@ Aspose.Imaging'in sunduğu diğer özellikleri keşfedin [resmi belgeler](https:
 
 ## SSS Bölümü
 
-1. **Önbellek optimizasyonunu kullanmanın avantajı nedir?**
-   - Önbellek optimizasyonu, disk ve bellek kullanımını azaltarak görüntü işleme görevleri sırasında performansı artırır.
-   
-2. **256'dan fazla renk içeren GIF'ler oluşturabilir miyim?**
-   - Aspose.Imaging for .NET'te 256 renge kadar özel bir palet tanımlayabilirsiniz; ancak kalite ve dosya boyutu arasında denge kurmak çok önemlidir.
+**Önbellek optimizasyonunu kullanmanın avantajı nedir?**  
+Önbellek optimizasyonu, disk ve bellek kullanımını azaltarak görüntü işleme görevleri sırasında performansı artırır.
 
-3. **Büyük ölçekli görüntü işlemeyi nasıl verimli bir şekilde yapabilirim?**
-   - Kaynak dağıtımını etkin bir şekilde yönetmek için önbellek ayarlarını kullanın ve toplu işleme tekniklerini göz önünde bulundurun.
+**256'dan fazla renk içeren GIF'ler oluşturabilir miyim?**  
+Aspose.Imaging for .NET'te 256 renge kadar özel bir palet tanımlayabilirsiniz; ancak kalite ve dosya boyutu arasında denge kurmak çok önemlidir.
 
-4. **Aspose.Imaging ile ilgili sorunlarla karşılaşırsam herhangi bir destek alabilir miyim?**
-   - Evet, yardım bulabilirsiniz [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14).
+**Büyük ölçekli görüntü işlemeyi nasıl verimli bir şekilde yapabilirim?**  
+Kaynak dağıtımını etkin bir şekilde yönetmek için önbellek ayarlarını kullanın ve toplu işleme tekniklerini göz önünde bulundurun.
 
-5. **GIF'lerde özel paletleri kullanmaya yönelik en iyi uygulamalar nelerdir?**
-   - Tasarım hedeflerinize uygun renkleri seçin ve en iyi sonuçları elde etmek için farklı kombinasyonları deneyin.
+**Aspose.Imaging ile ilgili sorunlarla karşılaşırsam herhangi bir destek alabilir miyim?**  
+Evet, yardım bulabilirsiniz [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14).
+
+**GIF'lerde özel paletleri kullanmaya yönelik en iyi uygulamalar nelerdir?**  
+Tasarım hedeflerinize uygun renkleri seçin ve en iyi sonuçları elde etmek için farklı kombinasyonları deneyin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Imaging .NET Belgeleri](https://reference.aspose.com/imaging/net/)

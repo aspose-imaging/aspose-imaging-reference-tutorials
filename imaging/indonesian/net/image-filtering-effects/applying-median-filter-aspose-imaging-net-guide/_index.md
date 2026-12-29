@@ -147,11 +147,21 @@ Dalam tutorial ini, kami mengeksplorasi cara menerapkan filter median untuk meng
 Siap untuk memulai? Terapkan langkah-langkah ini dan rasakan kualitas gambar yang lebih baik hari ini!
 
 ## Bagian FAQ
-1. **Apa itu filter median, dan mengapa menggunakannya?** Filter median mengurangi noise sekaligus mempertahankan tepian dengan mengganti nilai tiap piksel dengan median nilai piksel di sekitarnya.
-2. **Bagaimana cara mengatur Aspose.Imaging untuk .NET di komputer saya?** Instal melalui NuGet menggunakan .NET CLI atau Konsol Manajer Paket seperti yang dijelaskan di bagian pengaturan.
-3. **Bisakah saya menerapkan filter median pada gambar berwarna?** Ya, meskipun diterapkan secara terpisah pada setiap saluran (RGB).
-4. **Apa sajakah filter alternatif yang tersedia di Aspose.Imaging untuk .NET?** Filter lainnya mencakup Gaussian blur, filter bilateral, dan filter penajaman, antara lain.
-5. **Bagaimana cara mengoptimalkan kinerja saat memproses gambar besar?** Ubah ukuran gambar sebelum memfilter, proses file secara batch, dan kelola memori secara efektif dengan membuang objek setelah digunakan.
+
+**Apa itu filter median, dan mengapa menggunakannya?**  
+Filter median mengurangi noise sekaligus mempertahankan tepian dengan mengganti nilai tiap piksel dengan median nilai piksel di sekitarnya.
+
+**Bagaimana cara mengatur Aspose.Imaging untuk .NET di komputer saya?**  
+Instal melalui NuGet menggunakan .NET CLI atau Konsol Manajer Paket seperti yang dijelaskan di bagian pengaturan.
+
+**Bisakah saya menerapkan filter median pada gambar berwarna?**  
+Ya, meskipun diterapkan secara terpisah pada setiap saluran (RGB).
+
+**Apa sajakah filter alternatif yang tersedia di Aspose.Imaging untuk .NET?**  
+Filter lainnya mencakup Gaussian blur, filter bilateral, dan filter penajaman, antara lain.
+
+**Bagaimana cara mengoptimalkan kinerja saat memproses gambar besar?**  
+Ubah ukuran gambar sebelum memfilter, proses file secara batch, dan kelola memori secara efektif dengan membuang objek setelah digunakan.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/imaging/net/)

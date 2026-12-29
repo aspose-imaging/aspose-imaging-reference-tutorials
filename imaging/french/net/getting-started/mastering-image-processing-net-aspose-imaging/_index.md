@@ -161,11 +161,15 @@ Vous maîtrisez désormais les bases d'Aspose.Imaging pour .NET pour charger, re
 - Explorez les fonctionnalités supplémentaires d'Aspose.Imaging pour des cas d'utilisation plus avancés.
 Prêt à approfondir vos compétences ? Plongez dans la formation complète [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/) pour plus d'informations et d'exemples.
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Imaging et pourquoi devrais-je l'utiliser ?**
-   - Aspose.Imaging fournit une bibliothèque robuste pour le traitement d'images dans les applications .NET, offrant des fonctionnalités telles que la conversion de format, la manipulation et l'optimisation.
-2. **Comment gérer différents formats de fichiers avec Aspose.Imaging ?**
-   - Utiliser des classes spécifiques (par exemple, `OdImage`) pour vérifier et traiter de manière appropriée différents types de fichiers.
-3. **Puis-je utiliser Aspose.Imaging pour le traitement par lots d'images ?**
-   - Oui, vous pouvez automatiser le chargement, le traitement et l’enregistrement de plusieurs images en boucle ou à l’aide de tâches parallèles.
-4. **Quelles sont les meilleures pratiques de gestion de la mémoire avec Aspose.Imaging ?**
-   - Jetez les objets d’image rapidement après utilisation pour libérer des ressources.
+
+**Qu'est-ce qu'Aspose.Imaging et pourquoi devrais-je l'utiliser ?**  
+Aspose.Imaging fournit une bibliothèque robuste pour le traitement d'images dans les applications .NET, offrant des fonctionnalités telles que la conversion de format, la manipulation et l'optimisation.
+
+**Comment gérer différents formats de fichiers avec Aspose.Imaging ?**  
+Utiliser des classes spécifiques (par exemple, `OdImage`) pour vérifier et traiter de manière appropriée différents types de fichiers.
+
+**Puis-je utiliser Aspose.Imaging pour le traitement par lots d'images ?**  
+Oui, vous pouvez automatiser le chargement, le traitement et l’enregistrement de plusieurs images en boucle ou à l’aide de tâches parallèles.
+
+**Quelles sont les meilleures pratiques de gestion de la mémoire avec Aspose.Imaging ?**  
+Jetez les objets d’image rapidement après utilisation pour libérer des ressources.

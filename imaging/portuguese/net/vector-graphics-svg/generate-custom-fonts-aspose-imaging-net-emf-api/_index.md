@@ -155,20 +155,20 @@ Pronto para aprimorar suas habilidades? Implemente estas técnicas e veja como e
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o uso principal de especificar fontes personalizadas em imagens EMF?**
-   - A renderização de fontes personalizadas permite controle preciso sobre a aparência do texto, crucial para a consistência da marca e do design em várias mídias.
+**Qual é o uso principal de especificar fontes personalizadas em imagens EMF?**  
+A renderização de fontes personalizadas permite controle preciso sobre a aparência do texto, crucial para a consistência da marca e do design em várias mídias.
 
-2. **Posso usar qualquer fonte com o Aspose.Imaging?**
-   - Sim, desde que o arquivo de fonte esteja acessível dentro da pasta de fontes definida e seja compatível com os recursos de manipulação de fontes do .NET.
+**Posso usar qualquer fonte com o Aspose.Imaging?**  
+Sim, desde que o arquivo de fonte esteja acessível dentro da pasta de fontes definida e seja compatível com os recursos de manipulação de fontes do .NET.
 
-3. **O que devo fazer se minha imagem renderizada parecer distorcida?**
-   - Verifique as propriedades da fonte, como tamanho e índices de glifos, para verificar inconsistências ou erros de configuração.
+**O que devo fazer se minha imagem renderizada parecer distorcida?**  
+Verifique as propriedades da fonte, como tamanho e índices de glifos, para verificar inconsistências ou erros de configuração.
 
-4. **Como posso otimizar o desempenho ao processar um grande número de imagens?**
-   - Implemente o cache, utilize técnicas de streaming e garanta o descarte adequado de recursos para gerenciar a memória com eficiência.
+**Como posso otimizar o desempenho ao processar um grande número de imagens?**  
+Implemente o cache, utilize técnicas de streaming e garanta o descarte adequado de recursos para gerenciar a memória com eficiência.
 
-5. **Há limitações quanto ao número de fontes que posso usar?**
-   - Não existe limite inerente, mas o gerenciamento de recursos se torna crucial à medida que você aumenta o uso de fontes.
+**Há limitações quanto ao número de fontes que posso usar?**  
+Não existe limite inerente, mas o gerenciamento de recursos se torna crucial à medida que você aumenta o uso de fontes.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/imaging/net/)

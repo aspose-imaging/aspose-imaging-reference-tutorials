@@ -155,20 +155,20 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Terapkan teknik-teknik in
 
 ## Bagian FAQ
 
-1. **Apa kegunaan utama menentukan font khusus pada gambar EMF?**
-   - Rendering font khusus memungkinkan kontrol yang tepat atas tampilan teks, penting untuk branding dan konsistensi desain di berbagai media.
+**Apa kegunaan utama menentukan font khusus pada gambar EMF?**  
+Rendering font khusus memungkinkan kontrol yang tepat atas tampilan teks, penting untuk branding dan konsistensi desain di berbagai media.
 
-2. **Bisakah saya menggunakan font apa pun dengan Aspose.Imaging?**
-   - Ya, selama berkas font dapat diakses dalam folder font yang Anda tentukan dan kompatibel dengan kemampuan penanganan font .NET.
+**Bisakah saya menggunakan font apa pun dengan Aspose.Imaging?**  
+Ya, selama berkas font dapat diakses dalam folder font yang Anda tentukan dan kompatibel dengan kemampuan penanganan font .NET.
 
-3. **Apa yang harus saya lakukan jika gambar yang saya render terlihat terdistorsi?**
-   - Periksa properti font seperti ukuran dan indeks glif untuk mengetahui adanya ketidakkonsistenan atau kesalahan dalam konfigurasi.
+**Apa yang harus saya lakukan jika gambar yang saya render terlihat terdistorsi?**  
+Periksa properti font seperti ukuran dan indeks glif untuk mengetahui adanya ketidakkonsistenan atau kesalahan dalam konfigurasi.
 
-4. **Bagaimana saya dapat mengoptimalkan kinerja saat memproses gambar dalam jumlah besar?**
-   - Terapkan caching, manfaatkan teknik streaming, dan pastikan pembuangan sumber daya yang tepat untuk mengelola memori secara efisien.
+**Bagaimana saya dapat mengoptimalkan kinerja saat memproses gambar dalam jumlah besar?**  
+Terapkan caching, manfaatkan teknik streaming, dan pastikan pembuangan sumber daya yang tepat untuk mengelola memori secara efisien.
 
-5. **Apakah ada batasan jumlah font yang dapat saya gunakan?**
-   - Tidak ada batasan yang melekat, tetapi manajemen sumber daya menjadi krusial saat Anda meningkatkan penggunaan font.
+**Apakah ada batasan jumlah font yang dapat saya gunakan?**  
+Tidak ada batasan yang melekat, tetapi manajemen sumber daya menjadi krusial saat Anda meningkatkan penggunaan font.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/imaging/net/)

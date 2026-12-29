@@ -176,7 +176,9 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách sử dụng Aspose.
 Bạn đã sẵn sàng thử chưa? Hãy triển khai giải pháp này vào dự án tiếp theo của bạn và xem sự khác biệt mà nó mang lại!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Imaging dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để xử lý hình ảnh, bao gồm vẽ văn bản với nhiều căn chỉnh khác nhau.
-2. **Làm thế nào để thiết lập Aspose.Imaging cho .NET?**
-   - Cài đặt thông qua NuGet Package Manager hoặc CLI như mô tả trong phần thiết lập.
+
+**Aspose.Imaging dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để xử lý hình ảnh, bao gồm vẽ văn bản với nhiều căn chỉnh khác nhau.
+
+**Làm thế nào để thiết lập Aspose.Imaging cho .NET?**  
+Cài đặt thông qua NuGet Package Manager hoặc CLI như mô tả trong phần thiết lập.

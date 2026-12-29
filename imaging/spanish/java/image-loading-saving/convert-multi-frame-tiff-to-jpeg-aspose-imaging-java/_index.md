@@ -229,20 +229,20 @@ Como próximos pasos, considere explorar las características adicionales que of
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Imaging para Java?**  
-   Es una biblioteca integral diseñada para la manipulación robusta de imágenes en aplicaciones Java, compatible con múltiples formatos, incluidos TIFF y JPEG.
+**¿Qué es Aspose.Imaging para Java?**  
+Es una biblioteca integral diseñada para la manipulación robusta de imágenes en aplicaciones Java, compatible con múltiples formatos, incluidos TIFF y JPEG.
 
-2. **¿Puedo convertir otros formatos de imagen usando Aspose.Imaging?**  
-   Sí, Aspose.Imaging admite una amplia gama de formatos más allá de TIFF y JPEG, como PNG, BMP, GIF y más.
+**¿Puedo convertir otros formatos de imagen usando Aspose.Imaging?**  
+Sí, Aspose.Imaging admite una amplia gama de formatos más allá de TIFF y JPEG, como PNG, BMP, GIF y más.
 
-3. **¿Cuáles son los requisitos del sistema para utilizar Aspose.Imaging en Java?**  
-   La biblioteca requiere Java 8 o posterior para ejecutarse eficazmente.
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.Imaging en Java?**  
+La biblioteca requiere Java 8 o posterior para ejecutarse eficazmente.
 
-4. **¿Cómo puedo manejar archivos TIFF grandes sin tener problemas de memoria?**  
-   Procese un fotograma a la vez y asegúrese de que su JVM tenga suficiente espacio de almacenamiento configurado para administrar imágenes más grandes de manera eficiente.
+**¿Cómo puedo manejar archivos TIFF grandes sin tener problemas de memoria?**  
+Procese un fotograma a la vez y asegúrese de que su JVM tenga suficiente espacio de almacenamiento configurado para administrar imágenes más grandes de manera eficiente.
 
-5. **¿Existe soporte para el procesamiento por lotes de múltiples archivos TIFF?**  
-   ¡Por supuesto! Puedes recorrer directorios que contengan varios archivos TIFF y aplicar la misma lógica de conversión a cada archivo secuencialmente.
+**¿Existe soporte para el procesamiento por lotes de múltiples archivos TIFF?**  
+¡Por supuesto! Puedes recorrer directorios que contengan varios archivos TIFF y aplicar la misma lógica de conversión a cada archivo secuencialmente.
 
 ## Recursos
 

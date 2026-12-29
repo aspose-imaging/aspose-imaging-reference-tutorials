@@ -163,20 +163,20 @@ Pronto para começar? Implemente essas técnicas no seu próximo projeto e veja 
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.Imaging para projetos comerciais?**
-   Sim, você pode comprar uma licença para uso comercial.
+**Posso usar o Aspose.Imaging para projetos comerciais?**  
+Sim, você pode comprar uma licença para uso comercial.
 
-2. **Existe um limite para o tamanho da imagem com o Aspose.Imaging?**
-   Não há limites inerentes, mas considere os impactos no desempenho com arquivos muito grandes.
+**Existe um limite para o tamanho da imagem com o Aspose.Imaging?**  
+Não há limites inerentes, mas considere os impactos no desempenho com arquivos muito grandes.
 
-3. **Como faço para atualizar para a versão mais recente do Aspose.Imaging?**
-   Use o NuGet ou baixe manualmente do site oficial.
+**Como faço para atualizar para a versão mais recente do Aspose.Imaging?**  
+Use o NuGet ou baixe manualmente do site oficial.
 
-4. **O que devo fazer se meu SVG não estiver carregando corretamente?**
-   Verifique os caminhos dos arquivos e certifique-se de que seu SVG é válido.
+**O que devo fazer se meu SVG não estiver carregando corretamente?**  
+Verifique os caminhos dos arquivos e certifique-se de que seu SVG é válido.
 
-5. **Posso manipular imagens na memória sem salvá-las?**
-   Sim, você pode executar várias operações diretamente em objetos de imagem.
+**Posso manipular imagens na memória sem salvá-las?**  
+Sim, você pode executar várias operações diretamente em objetos de imagem.
 
 ## Recursos
 

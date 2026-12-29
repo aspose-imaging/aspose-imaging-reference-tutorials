@@ -177,20 +177,20 @@ Vous savez désormais dessiner des chaînes de caractères avec différents alig
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging pour Java ?**
-   - Une bibliothèque pour les tâches avancées de traitement et de manipulation d'images dans les applications Java.
+**Qu'est-ce qu'Aspose.Imaging pour Java ?**  
+Une bibliothèque pour les tâches avancées de traitement et de manipulation d'images dans les applications Java.
 
-2. **Comment modifier la taille de la police de manière dynamique ?**
-   - Utilisez des valeurs différentes dans le `fontSizes` tableau pour ajuster les dimensions du texte selon les besoins.
+**Comment modifier la taille de la police de manière dynamique ?**  
+Utilisez des valeurs différentes dans le `fontSizes` tableau pour ajuster les dimensions du texte selon les besoins.
 
-3. **Puis-je utiliser des polices personnalisées avec ce code ?**
-   - Oui, assurez-vous que vos polices personnalisées sont installées sur le système ou incluez-les dans les ressources de votre projet.
+**Puis-je utiliser des polices personnalisées avec ce code ?**  
+Oui, assurez-vous que vos polices personnalisées sont installées sur le système ou incluez-les dans les ressources de votre projet.
 
-4. **Que faire si mon image est floue ?**
-   - Vérifiez les paramètres de résolution de votre image et assurez-vous que les options de rendu de haute qualité sont activées.
+**Que faire si mon image est floue ?**  
+Vérifiez les paramètres de résolution de votre image et assurez-vous que les options de rendu de haute qualité sont activées.
 
-5. **Est-il également possible d'aligner le texte verticalement ?**
-   - Bien que ce didacticiel se concentre sur l’alignement horizontal, explorez `StringFormatFlags` pour des capacités de formatage supplémentaires.
+**Est-il également possible d'aligner le texte verticalement ?**  
+Bien que ce didacticiel se concentre sur l’alignement horizontal, explorez `StringFormatFlags` pour des capacités de formatage supplémentaires.
 
 ## Ressources
 

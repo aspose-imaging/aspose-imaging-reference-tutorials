@@ -189,19 +189,19 @@ Vous maîtrisez désormais le redimensionnement d'images JPG et la création de 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging ?**  
-   Une bibliothèque puissante pour gérer diverses tâches de traitement d'images dans les applications Java.
+**Qu'est-ce qu'Aspose.Imaging ?**  
+Une bibliothèque puissante pour gérer diverses tâches de traitement d'images dans les applications Java.
 
-2. **Comment installer Aspose.Imaging pour Java à l'aide de Maven ?**  
-   Ajoutez l'extrait de dépendance fourni ci-dessus à votre `pom.xml`.
+**Comment installer Aspose.Imaging pour Java à l'aide de Maven ?**  
+Ajoutez l'extrait de dépendance fourni ci-dessus à votre `pom.xml`.
 
-3. **Puis-je redimensionner des images autres que des JPG ?**  
-   Oui, Aspose.Imaging prend en charge plusieurs formats, notamment PNG et BMP.
+**Puis-je redimensionner des images autres que des JPG ?**  
+Oui, Aspose.Imaging prend en charge plusieurs formats, notamment PNG et BMP.
 
-4. **Qu'est-ce que le rééchantillonnage du voisin le plus proche ?**  
-   Une méthode qui préserve les bords durs en sélectionnant la valeur de pixel la plus proche lors du redimensionnement.
+**Qu'est-ce que le rééchantillonnage du voisin le plus proche ?**  
+Une méthode qui préserve les bords durs en sélectionnant la valeur de pixel la plus proche lors du redimensionnement.
 
-5. **Comment les cadres TIFF améliorent-ils la gestion des images ?**  
-   En consolidant plusieurs images dans un seul fichier, il est plus facile de gérer et de distribuer de grandes collections d'images associées.
+**Comment les cadres TIFF améliorent-ils la gestion des images ?**  
+En consolidant plusieurs images dans un seul fichier, il est plus facile de gérer et de distribuer de grandes collections d'images associées.
 
 Pour plus de ressources, reportez-vous à Aspose.Imaging [documentation](https://reference.aspose.com/imaging/java/) et explorer leur [page de téléchargement](https://releases.aspose.com/imaging/java/) pour les dernières mises à jour. Pour toute question d'assistance, consultez le [Forum Aspose](https://forum.aspose.com/c/imaging/14).

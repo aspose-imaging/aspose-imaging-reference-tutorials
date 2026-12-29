@@ -148,16 +148,21 @@ Aspose.Imaging을 사용할 때 성능을 최적화하려면:
 이 기술들을 구현할 준비가 되셨나요? 여러분의 프로젝트에 적용해 보고 그 효과를 직접 확인해 보세요!
 
 ## FAQ 섹션
-1. **AdobeDeflate 압축이란 무엇인가요?**
-   - Lempel-Ziv-Welch(LZW) 압축과 런 렝스 인코딩을 결합하여 품질을 유지하면서 TIFF 파일 크기를 줄이는 방법입니다.
-2. **Aspose.Imaging을 다른 이미지 포맷과 함께 사용할 수 있나요?**
-   - 네, Aspose.Imaging은 JPEG, PNG, BMP, GIF 등 다양한 이미지 형식을 지원합니다.
-3. **Aspose.Imaging 무료 체험판을 시작하려면 어떻게 해야 하나요?**
-   - 무료 버전을 다운로드하세요 [Aspose 릴리스 페이지](https://releases.aspose.com/imaging/net/).
-4. **.NET 애플리케이션에서 Aspose.Imaging을 사용하는 모범 사례는 무엇입니까?**
-   - 메모리를 효율적으로 관리하고 .NET의 비동기 처리 기능을 활용하려면 항상 이미지 객체를 삭제하세요.
-5. **Aspose.Imaging에 대한 더 많은 자료는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/imaging/net/) 자세한 가이드와 예시를 확인하세요.
+
+**AdobeDeflate 압축이란 무엇인가요?**  
+Lempel-Ziv-Welch(LZW) 압축과 런 렝스 인코딩을 결합하여 품질을 유지하면서 TIFF 파일 크기를 줄이는 방법입니다.
+
+**Aspose.Imaging을 다른 이미지 포맷과 함께 사용할 수 있나요?**  
+네, Aspose.Imaging은 JPEG, PNG, BMP, GIF 등 다양한 이미지 형식을 지원합니다.
+
+**Aspose.Imaging 무료 체험판을 시작하려면 어떻게 해야 하나요?**  
+무료 버전을 다운로드하세요 [Aspose 릴리스 페이지](https://releases.aspose.com/imaging/net/).
+
+**.NET 애플리케이션에서 Aspose.Imaging을 사용하는 모범 사례는 무엇입니까?**  
+메모리를 효율적으로 관리하고 .NET의 비동기 처리 기능을 활용하려면 항상 이미지 객체를 삭제하세요.
+
+**Aspose.Imaging에 대한 더 많은 자료는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/imaging/net/) 자세한 가이드와 예시를 확인하세요.
 
 ## 자원
 - **선적 서류 비치:** [자세히 알아보기](https://reference.aspose.com/imaging/net/)

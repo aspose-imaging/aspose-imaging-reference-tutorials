@@ -244,23 +244,6 @@ PNG の解像度設定、ピクセルデータ抽出、Aspose.Imaging for Java �
 
 **次のステップ** – 異なる DPI 値を試したり、カラー空間変換と組み合わせたり、ユーザーがアップロードした画像をリアルタイムで処理するマイクロサービスに統合したりしてください。
 
-## FAQ セクション
-
-1. **Aspose.Imaging で異なる画像フォーマットを扱うには？**  
-   `PngImage`、`JpegImage` などのフォーマット固有クラス、またはほとんどのラスタフォーマットに対して汎用の `RasterImage` を使用します。
-
-2. **保存後に画像の解像度が正しく設定されていない場合は？**  
-   `setResolutionSettings()` が意図した DPI 値を受け取っているか、同じ `PngOptions` インスタンスで画像を保存したかを確認してください。
-
-3. **画像をメモリに完全にロードせずに操作できますか？**  
-   はい – Aspose.Imaging は `ImageLoadOptions` を介したストリーミングオプションを提供し、大きなファイルを効率的に扱えます。
-
-4. **Java 以外のプログラミング言語もサポートされていますか？**  
-   Aspose.Imaging は .NET、C++、その他のプラットフォーム向けのライブラリも提供しています。
-
-5. **Aspose.Imaging をクラウドサービスと統合するには？**  
-   クラウドでの RESTful 画像処理には、[Aspose Cloud API](https://products.aspose.cloud/imaging/family/) をご検討ください。
-
 ## よくある質問
 
 **Q: DPI を設定すると画像のサイズが変わりますか？**  
@@ -277,6 +260,21 @@ A: 完全に動作します – Aspose.Imaging は純粋な Java で、グラフ
 
 **Q: PNG ファイルを同時に何個処理できますか？**  
 A: ライブラリはスレッドセーフですので、サーバーの CPU とメモリが許す限り、数十個を同時に処理できます。
+
+**Q: Aspose.Imaging で異なる画像フォーマットを扱うには？**  
+A: `PngImage`、`JpegImage` などのフォーマット固有クラス、またはほとんどのラスタフォーマットに対して汎用の `RasterImage` を使用します。
+
+**Q: 保存後に画像の解像度が正しく設定されていない場合は？**  
+A: `setResolutionSettings()` が意図した DPI 値を受け取っているか、同じ `PngOptions` インスタンスで画像を保存したかを確認してください。
+
+**Q: 画像をメモリに完全にロードせずに操作できますか？**  
+A: はい – Aspose.Imaging は `ImageLoadOptions` を介したストリーミングオプションを提供し、大きなファイルを効率的に扱えます。
+
+**Q: Java 以外のプログラミング言語もサポートされていますか？**  
+A: Aspose.Imaging は .NET、C++、その他のプラットフォーム向けのライブラリも提供しています。
+
+**Q: Aspose.Imaging をクラウドサービスと統合するには？**  
+A: クラウドでの RESTful 画像処理には、[Aspose Cloud API](https://products.aspose.cloud/imaging/family/) をご検討ください。
 
 ## リソース
 

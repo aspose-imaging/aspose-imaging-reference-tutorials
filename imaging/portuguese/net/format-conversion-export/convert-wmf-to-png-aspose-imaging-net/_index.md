@@ -110,16 +110,21 @@ Você aprendeu com sucesso a converter um arquivo WMF para PNG usando o Aspose.I
 **Chamada para ação:** Experimente implementar esta solução no seu próximo projeto! Compartilhe seus resultados e dúvidas no [Fórum Aspose](https://forum.aspose.com/c/imaging/14).
 
 ## Seção de perguntas frequentes
-1. **que é um arquivo WMF?**
-   - Um Windows Metafile (WMF) é um formato gráfico para armazenar dados vetoriais, frequentemente usado em aplicativos legados.
-2. **Posso converter outros formatos de imagem com o Aspose.Imaging?**
-   - Sim, o Aspose.Imaging suporta vários formatos, incluindo JPEG, TIFF e BMP.
-3. **Existe um limite para o tamanho das imagens que posso processar?**
-   - Embora não haja um limite rígido, imagens grandes podem exigir um gerenciamento cuidadoso da memória.
-4. **E se meu PNG convertido parecer diferente do WMF original?**
-   - Verifique as configurações de rasterização; certifique-se de que a cor de fundo e as dimensões estejam configuradas corretamente.
-5. **Como lidar com o licenciamento para uso comercial?**
-   - Compre uma licença através de [Página de compras da Aspose](https://purchase.aspose.com/buy) para acesso e suporte completos.
+
+**que é um arquivo WMF?**  
+Um Windows Metafile (WMF) é um formato gráfico para armazenar dados vetoriais, frequentemente usado em aplicativos legados.
+
+**Posso converter outros formatos de imagem com o Aspose.Imaging?**  
+Sim, o Aspose.Imaging suporta vários formatos, incluindo JPEG, TIFF e BMP.
+
+**Existe um limite para o tamanho das imagens que posso processar?**  
+Embora não haja um limite rígido, imagens grandes podem exigir um gerenciamento cuidadoso da memória.
+
+**E se meu PNG convertido parecer diferente do WMF original?**  
+Verifique as configurações de rasterização; certifique-se de que a cor de fundo e as dimensões estejam configuradas corretamente.
+
+**Como lidar com o licenciamento para uso comercial?**  
+Compre uma licença através de [Página de compras da Aspose](https://purchase.aspose.com/buy) para acesso e suporte completos.
 
 ## Recursos
 - **Documentação:** Explore o guia completo em [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/net/).

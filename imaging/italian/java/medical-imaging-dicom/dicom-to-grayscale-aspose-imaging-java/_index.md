@@ -126,20 +126,20 @@ La scala di grigi delle immagini DICOM con Aspose.Imaging Java è un processo se
 
 ## Sezione FAQ
 
-**D1: Quali sono i requisiti di sistema per utilizzare Aspose.Imaging Java?**
-- Richiede JDK 8 o versione successiva e può essere eseguito su qualsiasi piattaforma supportata da Java.
+**D1: Quali sono i requisiti di sistema per utilizzare Aspose.Imaging Java?**  
+Richiede JDK 8 o versione successiva e può essere eseguito su qualsiasi piattaforma supportata da Java.
 
-**D2: Posso elaborare immagini non DICOM con questa configurazione?**
-- Sì, Aspose.Imaging supporta vari formati di immagine oltre a DICOM.
+**D2: Posso elaborare immagini non DICOM con questa configurazione?**  
+Sì, Aspose.Imaging supporta vari formati di immagine oltre a DICOM.
 
-**D3: Come posso gestire in modo efficiente file di immagini di grandi dimensioni?**
-- Utilizzare l'elaborazione batch e ottimizzare l'utilizzo della memoria come illustrato nella sezione sulle prestazioni.
+**D3: Come posso gestire in modo efficiente file di immagini di grandi dimensioni?**  
+Utilizzare l'elaborazione batch e ottimizzare l'utilizzo della memoria come illustrato nella sezione sulle prestazioni.
 
-**D4: Quali opzioni di licenza sono disponibili per Aspose.Imaging Java?**
-- Le opzioni includono una prova gratuita, una licenza temporanea per la valutazione o l'acquisto di una licenza completa.
+**D4: Quali opzioni di licenza sono disponibili per Aspose.Imaging Java?**  
+Le opzioni includono una prova gratuita, una licenza temporanea per la valutazione o l'acquisto di una licenza completa.
 
-**D5: Esistono delle limitazioni alla funzionalità di scala di grigi?**
-- La funzionalità è generalmente solida, ma è sempre consigliabile testarla con i tipi di immagini e i dati specifici.
+**D5: Esistono delle limitazioni alla funzionalità di scala di grigi?**  
+La funzionalità è generalmente solida, ma è sempre consigliabile testarla con i tipi di immagini e i dati specifici.
 
 ## Risorse
 

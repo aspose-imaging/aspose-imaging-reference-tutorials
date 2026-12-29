@@ -156,20 +156,20 @@ Bu kılavuzu takip ederek, BMP dosyalarında dikdörtgenler çizmek için Aspose
 
 ## SSS Bölümü
 
-1. **Büyük görselleri nasıl verimli bir şekilde kullanabilirim?**
-   - Performans darboğazlarından kaçınmak için arabellekli akışları kullanın ve belleği dikkatli yönetin.
+**Büyük görselleri nasıl verimli bir şekilde kullanabilirim?**  
+Performans darboğazlarından kaçınmak için arabellekli akışları kullanın ve belleği dikkatli yönetin.
 
-2. **Dikdörtgen dışında başka şekiller de çizebilir miyim?**
-   - Evet, şu yöntemleri keşfedin: `drawEllipse()` veya `drawLine()` ek işlevler için.
+**Dikdörtgen dışında başka şekiller de çizebilir miyim?**  
+Evet, şu yöntemleri keşfedin: `drawEllipse()` veya `drawLine()` ek işlevler için.
 
-3. **Ya resim düzgün kaydedilmezse?**
-   - Çıktı dizininizin geçerli ve erişilebilir olduğundan emin olun ve dosya izinlerini kontrol edin.
+**Ya resim düzgün kaydedilmezse?**  
+Çıktı dizininizin geçerli ve erişilebilir olduğundan emin olun ve dosya izinlerini kontrol edin.
 
-4. **Dikdörtgen renklerini dinamik olarak nasıl değiştirebilirim?**
-   - Çizim yapmadan önce kalem veya fırça nesnelerini farklı renk değerleriyle değiştirin.
+**Dikdörtgen renklerini dinamik olarak nasıl değiştirebilirim?**  
+Çizim yapmadan önce kalem veya fırça nesnelerini farklı renk değerleriyle değiştirin.
 
-5. **Aspose.Imaging web uygulamalarında kullanılabilir mi?**
-   - Evet, sunucu taraflı görüntü işleme görevleri için Java tabanlı web servislerine entegre edin.
+**Aspose.Imaging web uygulamalarında kullanılabilir mi?**  
+Evet, sunucu taraflı görüntü işleme görevleri için Java tabanlı web servislerine entegre edin.
 
 ## Kaynaklar
 

@@ -139,16 +139,20 @@ Các bước tiếp theo có thể bao gồm tích hợp tính năng này vào �
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Imaging cho .NET?**
-   - Sử dụng .NET CLI, Package Manager Console hoặc NuGet UI để thêm vào dự án của bạn.
-2. **Tôi có thể vẽ các hình dạng khác bằng Aspose.Imaging không?**
-   - Có, bạn có thể vẽ hình chữ nhật, đường thẳng và nhiều thứ khác bằng cách sử dụng đối tượng Đồ họa.
-3. **Những vấn đề thường gặp khi vẽ hình ảnh là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và sử dụng đối tượng đồ họa không đúng cách.
-4. **Có thể tùy chỉnh thêm kiểu hình elip không?**
-   - Hoàn toàn có thể! Tùy chỉnh cài đặt bút cho các kiểu nét hoặc độ dày khác nhau.
-5. **Làm thế nào để xử lý các tập tin hình ảnh lớn một cách hiệu quả?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả, chẳng hạn như loại bỏ ngay các tài nguyên không sử dụng.
+**Làm thế nào để cài đặt Aspose.Imaging cho .NET?**  
+Sử dụng .NET CLI, Package Manager Console hoặc NuGet UI để thêm vào dự án của bạn.
+
+**Tôi có thể vẽ các hình dạng khác bằng Aspose.Imaging không?**  
+Có, bạn có thể vẽ hình chữ nhật, đường thẳng và nhiều thứ khác bằng cách sử dụng đối tượng Đồ họa.
+
+**Những vấn đề thường gặp khi vẽ hình ảnh là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và sử dụng đối tượng đồ họa không đúng cách.
+
+**Có thể tùy chỉnh thêm kiểu hình elip không?**  
+Hoàn toàn có thể! Tùy chỉnh cài đặt bút cho các kiểu nét hoặc độ dày khác nhau.
+
+**Làm thế nào để xử lý các tập tin hình ảnh lớn một cách hiệu quả?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả, chẳng hạn như loại bỏ ngay các tài nguyên không sử dụng.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/imaging/net/)

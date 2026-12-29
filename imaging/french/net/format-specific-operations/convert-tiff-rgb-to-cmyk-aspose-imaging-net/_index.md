@@ -118,16 +118,21 @@ Vous avez appris à convertir des images TIFF RVB en CMJN avec Aspose.Imaging po
 **Prochaines étapes**: Essayez de convertir d’autres formats d’image ou expérimentez différents espaces colorimétriques dans la bibliothèque.
 
 ## Section FAQ
-1. **Que faire si mon fichier TIFF ne se convertit pas ?**
-   - Assurez-vous qu'il n'est pas verrouillé par une autre application et que vous disposez des autorisations de lecture/écriture.
-2. **Puis-je convertir plusieurs images à la fois ?**
-   - Oui, utilisez des boucles pour un traitement par lots efficace.
-3. **Aspose.Imaging est-il gratuit pour une utilisation commerciale ?**
-   - Une version d'essai est disponible ; l'achat d'une licence est requis pour une utilisation commerciale à long terme.
-4. **Comment gérer les profils de couleurs lors de la conversion ?**
-   - La bibliothèque gère les conversions de base ; les profils avancés peuvent nécessiter une configuration supplémentaire.
-5. **Quelles sont les limites de la version gratuite d'Aspose.Imaging ?**
-   - Les fonctionnalités peuvent être limitées et des filigranes peuvent apparaître sur les images.
+
+**Que faire si mon fichier TIFF ne se convertit pas ?**  
+Assurez-vous qu'il n'est pas verrouillé par une autre application et que vous disposez des autorisations de lecture/écriture.
+
+**Puis-je convertir plusieurs images à la fois ?**  
+Oui, utilisez des boucles pour un traitement par lots efficace.
+
+**Aspose.Imaging est-il gratuit pour une utilisation commerciale ?**  
+Une version d'essai est disponible ; l'achat d'une licence est requis pour une utilisation commerciale à long terme.
+
+**Comment gérer les profils de couleurs lors de la conversion ?**  
+La bibliothèque gère les conversions de base ; les profils avancés peuvent nécessiter une configuration supplémentaire.
+
+**Quelles sont les limites de la version gratuite d'Aspose.Imaging ?**  
+Les fonctionnalités peuvent être limitées et des filigranes peuvent apparaître sur les images.
 
 ## Ressources
 - [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/)

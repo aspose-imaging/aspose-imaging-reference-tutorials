@@ -190,20 +190,20 @@ Az Aspose.Imaging for .NET használatával megtanultad, hogyan töltsd be és gy
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging .NET-hez?**
-   - Egy nagy teljesítményű könyvtár a .NET alkalmazások képfeldolgozásához, amely számos funkciót kínál, beleértve a képek betöltését, gyorsítótárazását, szerkesztését és mentését.
+**Mi az Aspose.Imaging .NET-hez?**  
+Egy nagy teljesítményű könyvtár a .NET alkalmazások képfeldolgozásához, amely számos funkciót kínál, beleértve a képek betöltését, gyorsítótárazását, szerkesztését és mentését.
 
-2. **Hogyan javítja a gyorsítótárazás a teljesítményt?**
-   - A gyorsítótárazás a képadatokat a memóriában tárolja, így csökkentve a lemezről való újratöltésük szükségességét a későbbi hozzáférések során, ezáltal felgyorsítva a műveleteket.
+**Hogyan javítja a gyorsítótárazás a teljesítményt?**  
+A gyorsítótárazás a képadatokat a memóriában tárolja, így csökkentve a lemezről való újratöltésük szükségességét a későbbi hozzáférések során, ezáltal felgyorsítva a műveleteket.
 
-3. **Módosíthatom a gamma beállításokat a szürkeárnyalatos képekhez?**
-   - Igen, bár a változtatások elsősorban az RGB csatornákat érintik, a fényerőt és a kontrasztot továbbra is szükség szerint módosíthatja.
+**Módosíthatom a gamma beállításokat a szürkeárnyalatos képekhez?**  
+Igen, bár a változtatások elsősorban az RGB csatornákat érintik, a fényerőt és a kontrasztot továbbra is szükség szerint módosíthatja.
 
-4. **Milyen formátumokat támogat az Aspose.Imaging a fájlok mentéséhez?**
-   - Számos formátumot támogat, beleértve a JPEG, PNG, BMP, TIFF és egyebeket.
+**Milyen formátumokat támogat az Aspose.Imaging a fájlok mentéséhez?**  
+Számos formátumot támogat, beleértve a JPEG, PNG, BMP, TIFF és egyebeket.
 
-5. **Van ingyenes próbaverzió az Aspose.Imaginghez?**
-   - Igen, elkezdheted egy [ingyenes próba](https://releases.aspose.com/imaging/net/) hogy vásárlás előtt megismerkedjen a tulajdonságaival.
+**Van ingyenes próbaverzió az Aspose.Imaginghez?**  
+Igen, elkezdheted egy [ingyenes próba](https://releases.aspose.com/imaging/net/) hogy vásárlás előtt megismerkedjen a tulajdonságaival.
 
 ## Erőforrás
 

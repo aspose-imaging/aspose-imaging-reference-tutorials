@@ -141,20 +141,21 @@ File.Delete(Path.Combine(dataDir, "ball.png")); // 必要時清理原始文件
 接下來，請考慮嘗試 Aspose.Imaging 的其他高級功能或將這些功能整合到更大的應用程式中。
 
 ## 常見問題部分
-**1.什麼是Aspose.Imaging for .NET？**
-- 它是一個在.NET 環境中提供全面影像處理功能的函式庫。
 
-**2. 如何安裝 Aspose.Imaging？**
-- 按照上面示範的方式透過 .NET CLI、套件管理器或 NuGet UI 安裝它。
+**1.什麼是Aspose.Imaging for .NET？**  
+它是一個在.NET 環境中提供全面影像處理功能的函式庫。
 
-**3. 我可以將 Aspose.Imaging 用於商業項目嗎？**
-- 是的，但免費試用期結束後您需要購買許可證。
+**2. 如何安裝 Aspose.Imaging？**  
+按照上面示範的方式透過 .NET CLI、套件管理器或 NuGet UI 安裝它。
 
-**4. Aspose.Imaging 支援哪些圖像格式？**
-- 它支援各種格式，包括 PNG、JPEG、BMP 等。
+**3. 我可以將 Aspose.Imaging 用於商業項目嗎？**  
+是的，但免費試用期結束後您需要購買許可證。
 
-**5. 如何使用 Aspose.Imaging 去除影像中的浮水印？**
-- 使用 `ContentAwareFillWatermarkOptions` 使用圖形蒙版來定位並刪除不需要的浮水印。
+**4. Aspose.Imaging 支援哪些圖像格式？**  
+它支援各種格式，包括 PNG、JPEG、BMP 等。
+
+**5. 如何使用 Aspose.Imaging 去除影像中的浮水印？**  
+使用 `ContentAwareFillWatermarkOptions` 使用圖形蒙版來定位並刪除不需要的浮水印。
 
 ## 資源
 - **文件**： [Aspose.Imaging .NET參考](https://reference.aspose.com/imaging/net/)

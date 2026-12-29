@@ -181,20 +181,20 @@ Considere experimentar diferentes formatos de imagem e explorar bibliotecas adic
 
 ## Seção de perguntas frequentes
 
-**P1: Posso usar o Aspose.Imaging para outros formatos de imagem?**
-- Sim, o Aspose.Imaging suporta uma ampla variedade de formatos de imagem além de DICOM e PNG.
+**Posso usar o Aspose.Imaging para outros formatos de imagem?**  
+Sim, o Aspose.Imaging suporta uma ampla variedade de formatos de imagem além de DICOM e PNG.
 
-**P2: Como lidar com erros ao carregar imagens?**
-- Use blocos try-catch para gerenciar exceções durante o processo de carregamento de imagem de forma eficaz.
+**Como lidar com erros ao carregar imagens?**  
+Use blocos try-catch para gerenciar exceções durante o processo de carregamento de imagem de forma eficaz.
 
-**P3: Há suporte para processamento em lote de arquivos DICOM?**
-- O processamento em lote pode ser implementado iterando em um diretório de arquivos DICOM usando técnicas padrão de manipulação de arquivos Java.
+**Há suporte para processamento em lote de arquivos DICOM?**  
+O processamento em lote pode ser implementado iterando em um diretório de arquivos DICOM usando técnicas padrão de manipulação de arquivos Java.
 
-**T4: Quais são os custos de licenciamento do Aspose.Imaging?**
-- Detalhes de licenciamento e informações sobre preços podem ser encontrados em [Página de compra Aspose](https://purchase.aspose.com/buy).
+**Quais são os custos de licenciamento do Aspose.Imaging?**  
+Detalhes de licenciamento e informações sobre preços podem ser encontrados em [Página de compra Aspose](https://purchase.aspose.com/buy).
 
-**P5: Há algum requisito de sistema para executar o Aspose.Imaging?**
-- Certifique-se de ter um JDK compatível instalado. Não há restrições específicas de sistema operacional, o que o torna versátil em diferentes plataformas.
+**Há algum requisito de sistema para executar o Aspose.Imaging?**  
+Certifique-se de ter um JDK compatível instalado. Não há restrições específicas de sistema operacional, o que o torna versátil em diferentes plataformas.
 
 ## Recursos
 

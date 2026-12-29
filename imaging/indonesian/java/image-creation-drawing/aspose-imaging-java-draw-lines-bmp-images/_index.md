@@ -184,20 +184,20 @@ Langkah selanjutnya termasuk mengeksplorasi fitur-fitur yang lebih canggih seper
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging untuk Java?**
-   - Pustaka yang canggih untuk memanipulasi gambar secara terprogram, mendukung berbagai format.
-   
-2. **Bagaimana cara mengatur Aspose.Imaging di proyek saya?**
-   - Gunakan Maven, Gradle, atau unduh langsung seperti dijelaskan di atas.
+**Apa itu Aspose.Imaging untuk Java?**  
+Pustaka yang canggih untuk memanipulasi gambar secara terprogram, mendukung berbagai format.
 
-3. **Bisakah saya menggambar bentuk selain garis dengan pustaka ini?**
-   - Ya, Aspose.Imaging mendukung penggambaran persegi panjang, lingkaran, dan jalur yang lebih kompleks.
+**Bagaimana cara mengatur Aspose.Imaging di proyek saya?**  
+Gunakan Maven, Gradle, atau unduh langsung seperti dijelaskan di atas.
 
-4. **Apakah ada batasan ukuran gambar saat menggunakan Aspose.Imaging?**
-   - Batasannya terutama dibatasi oleh kapasitas memori sistem Anda.
+**Bisakah saya menggambar bentuk selain garis dengan pustaka ini?**  
+Ya, Aspose.Imaging mendukung penggambaran persegi panjang, lingkaran, dan jalur yang lebih kompleks.
 
-5. **Apa sajakah praktik terbaik untuk mengoptimalkan kinerja dengan Aspose.Imaging?**
-   - Minimalkan operasi pada gambar, gunakan struktur data yang efisien, dan kelola sumber daya dengan benar dengan coba-dengan-sumber-daya.
+**Apakah ada batasan ukuran gambar saat menggunakan Aspose.Imaging?**  
+Batasannya terutama dibatasi oleh kapasitas memori sistem Anda.
+
+**Apa sajakah praktik terbaik untuk mengoptimalkan kinerja dengan Aspose.Imaging?**  
+Minimalkan operasi pada gambar, gunakan struktur data yang efisien, dan kelola sumber daya dengan benar dengan coba-dengan-sumber-daya.
 
 ## Sumber daya
 

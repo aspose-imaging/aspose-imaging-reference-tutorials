@@ -138,20 +138,20 @@ Agora, você já deve ter um conhecimento sólido de como carregar imagens TIFF 
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o principal caso de uso para salvar quadros TIFF como PNGs?**
-   - Ideal para cenários que exigem análise ou exibição de quadros individuais, como imagens médicas e gerenciamento de documentos.
+**Qual é o principal caso de uso para salvar quadros TIFF como PNGs?**  
+Ideal para cenários que exigem análise ou exibição de quadros individuais, como imagens médicas e gerenciamento de documentos.
 
-2. **Como gerenciar arquivos TIFF grandes de forma eficiente com o Aspose.Imaging?**
-   - Use o processamento em lote e otimize o uso de memória aproveitando a tentativa com recursos.
+**Como gerenciar arquivos TIFF grandes de forma eficiente com o Aspose.Imaging?**  
+Use o processamento em lote e otimize o uso de memória aproveitando a tentativa com recursos.
 
-3. **Posso personalizar a qualidade do PNG de saída ao salvar quadros?**
-   - Sim, ajuste `PngOptions` configurações para ajustar a compressão e a qualidade da imagem.
+**Posso personalizar a qualidade do PNG de saída ao salvar quadros?**  
+Sim, ajuste `PngOptions` configurações para ajustar a compressão e a qualidade da imagem.
 
-4. **É possível automatizar a extração de quadros TIFF para arquivos em massa?**
-   - Com certeza, você pode criar scripts de processamento em lote usando as APIs robustas do Aspose.Imaging.
+**É possível automatizar a extração de quadros TIFF para arquivos em massa?**  
+Com certeza, você pode criar scripts de processamento em lote usando as APIs robustas do Aspose.Imaging.
 
-5. **Como obtenho uma licença temporária para o Aspose.Imaging?**
-   - Visita [Página de Licença Temporária da Aspose](https://purchase.aspose.com/temporary-license/) para se inscrever e começar rapidamente.
+**Como obtenho uma licença temporária para o Aspose.Imaging?**  
+Visita [Página de Licença Temporária da Aspose](https://purchase.aspose.com/temporary-license/) para se inscrever e começar rapidamente.
 
 ## Recursos
 

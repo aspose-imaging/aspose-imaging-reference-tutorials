@@ -133,20 +133,20 @@ In this tutorial, you've learned how to convert individual frames from a GIF int
 
 ## FAQ Section
 
-1. **What is Aspose.Imaging for .NET?**
-   - It's a powerful image processing library that supports various formats and offers advanced manipulation capabilities.
-   
-2. **How can I test Aspose.Imaging before buying?**
-   - You can download a free trial from the [Aspose website](https://releases.aspose.com/imaging/net/).
+**What is Aspose.Imaging for .NET?**  
+It's a powerful image processing library that supports various formats and offers advanced manipulation capabilities.
 
-3. **Can I process multiple GIFs at once with this library?**
-   - Yes, batch processing is possible by iterating over directories of images.
+**How can I test Aspose.Imaging before buying?**  
+You can download a free trial from the [Aspose website](https://releases.aspose.com/imaging/net/).
 
-4. **What formats does Aspose.Imaging support besides GIF and TIFF?**
-   - It supports a wide range of formats including JPEG, PNG, BMP, and more.
+**Can I process multiple GIFs at once with this library?**  
+Yes, batch processing is possible by iterating over directories of images.
 
-5. **How do I handle errors when using Aspose.Imaging?**
-   - Use try-catch blocks to manage exceptions and ensure you have the latest library version for bug fixes.
+**What formats does Aspose.Imaging support besides GIF and TIFF?**  
+It supports a wide range of formats including JPEG, PNG, BMP, and more.
+
+**How do I handle errors when using Aspose.Imaging?**  
+Use try-catch blocks to manage exceptions and ensure you have the latest library version for bug fixes.
 
 ## Resources
 

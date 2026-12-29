@@ -132,20 +132,20 @@ Pronto para implementar essas soluções no seu próprio projeto? Comece a exper
 
 ## Seção de perguntas frequentes
 
-**P1: Como configuro o Aspose.Imaging em um Mac?**
-- R: Você pode usar o .NET Core, que é multiplataforma, permitindo que você execute o Aspose.Imaging também no macOS.
+**Como configuro o Aspose.Imaging em um Mac?**  
+Você pode usar o .NET Core, que é multiplataforma, permitindo que você execute o Aspose.Imaging também no macOS.
 
-**T2: O Aspose.Imaging pode lidar com imagens grandes de forma eficiente?**
-- R: Sim, com cache e gerenciamento de memória adequados, ele lida com imagens grandes de forma eficaz.
+**O Aspose.Imaging pode lidar com imagens grandes de forma eficiente?**  
+Sim, com cache e gerenciamento de memória adequados, ele lida com imagens grandes de forma eficaz.
 
-**P3: Existe um limite para o número de transformações de imagem que posso realizar?**
-- R: Não há um limite definido; no entanto, o desempenho pode variar dependendo dos recursos do sistema.
+**Existe um limite para o número de transformações de imagem que posso realizar?**  
+Não há um limite definido; no entanto, o desempenho pode variar dependendo dos recursos do sistema.
 
-**T4: Como obtenho suporte se tiver problemas com o Aspose.Imaging?**
-- R: Você pode entrar em contato pelo fórum de suporte oficial para obter assistência.
+**Como obtenho suporte se tiver problemas com o Aspose.Imaging?**  
+Você pode entrar em contato pelo fórum de suporte oficial para obter assistência.
 
-**P5: Quais são algumas armadilhas comuns ao usar o Aspose.Imaging para .NET?**
-- R: Não armazenar em cache imagens acessadas com frequência ou não gerenciar a memória adequadamente pode levar a problemas de desempenho.
+**Quais são algumas armadilhas comuns ao usar o Aspose.Imaging para .NET?**  
+Não armazenar em cache imagens acessadas com frequência ou não gerenciar a memória adequadamente pode levar a problemas de desempenho.
 
 ## Recursos
 Para obter informações e recursos mais detalhados, confira o seguinte:

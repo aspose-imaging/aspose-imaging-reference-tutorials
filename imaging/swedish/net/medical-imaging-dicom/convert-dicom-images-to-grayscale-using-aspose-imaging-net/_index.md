@@ -128,16 +128,21 @@ den här handledningen har du lärt dig hur du konfigurerar och använder Aspose
 Utforska ytterligare funktioner i Aspose.Imaging eller integrera andra bildbehandlingstekniker för att utöka din applikations möjligheter.
 
 ## FAQ-sektion
-1. **Vilket är det bästa sättet att hantera stora DICOM-filer med Aspose.Imaging?**
-   - Använd minneseffektiva strömnings- och batchbehandlingstekniker.
-2. **Kan jag konvertera bilder till andra format än BMP?**
-   - Ja, Aspose.Imaging stöder olika utdataformat som JPEG och PNG.
-3. **Hur felsöker jag problem under bildkonvertering?**
-   - Kontrollera sökvägarna för filer, se till att rätt biblioteksversion används och hänvisa till [Asposes supportforum](https://forum.aspose.com/c/imaging/14).
-4. **Är Aspose.Imaging lämplig för realtidsapplikationer?**
-   - Även om det är robust, överväg prestandaoptimeringar för behov av realtidsbehandling.
-5. **Vilka är några vanliga användningsområden för DICOM-gråskalekonvertering?**
-   - Medicinsk forskning, hantering av patientdata och telemedicinska plattformar drar nytta av effektiv bildbehandling.
+
+**Vilket är det bästa sättet att hantera stora DICOM-filer med Aspose.Imaging?**  
+Använd minneseffektiva strömnings- och batchbehandlingstekniker.
+
+**Kan jag konvertera bilder till andra format än BMP?**  
+Ja, Aspose.Imaging stöder olika utdataformat som JPEG och PNG.
+
+**Hur felsöker jag problem under bildkonvertering?**  
+Kontrollera sökvägarna för filer, se till att rätt biblioteksversion används och hänvisa till [Asposes supportforum](https://forum.aspose.com/c/imaging/14).
+
+**Är Aspose.Imaging lämplig för realtidsapplikationer?**  
+Även om det är robust, överväg prestandaoptimeringar för behov av realtidsbehandling.
+
+**Vilka är några vanliga användningsområden för DICOM-gråskalekonvertering?**  
+Medicinsk forskning, hantering av patientdata och telemedicinska plattformar drar nytta av effektiv bildbehandling.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

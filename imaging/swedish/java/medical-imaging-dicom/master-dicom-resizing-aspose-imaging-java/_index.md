@@ -153,20 +153,20 @@ Redo att utveckla dina färdigheter ytterligare? Testa dessa tekniker och se hur
 
 ## FAQ-sektion
 
-1. **Vad är DICOM, och varför ska man ändra storleken proportionellt?**
-   - DICOM står för Digital Imaging and Communications in Medicine, en standard för hantering av medicinsk bildinformation. Proportionell storleksändring bevarar bildens bildförhållande, vilket är avgörande för att bibehålla diagnostisk noggrannhet.
+**Vad är DICOM, och varför ska man ändra storleken proportionellt?**  
+DICOM står för Digital Imaging and Communications in Medicine, en standard för hantering av medicinsk bildinformation. Proportionell storleksändring bevarar bildens bildförhållande, vilket är avgörande för att bibehålla diagnostisk noggrannhet.
 
-2. **Kan jag använda Aspose.Imaging med andra Java-ramverk?**
-   - Ja, det kan integreras i olika Java-projekt, inklusive webb- och skrivbordsapplikationer.
+**Kan jag använda Aspose.Imaging med andra Java-ramverk?**  
+Ja, det kan integreras i olika Java-projekt, inklusive webb- och skrivbordsapplikationer.
 
-3. **Vilka är vanliga problem när man laddar DICOM-filer?**
-   - Vanliga problem inkluderar felaktiga filsökvägar eller format som inte stöds. Se till att din miljö är korrekt konfigurerad för DICOM-bearbetning.
+**Vilka är vanliga problem när man laddar DICOM-filer?**  
+Vanliga problem inkluderar felaktiga filsökvägar eller format som inte stöds. Se till att din miljö är korrekt konfigurerad för DICOM-bearbetning.
 
-4. **Hur hanterar jag stora bilder effektivt i Java med Aspose.Imaging?**
-   - Använd effektiva minneshanteringsmetoder och överväg att dela upp stora uppgifter i mindre, hanterbara bitar.
+**Hur hanterar jag stora bilder effektivt i Java med Aspose.Imaging?**  
+Använd effektiva minneshanteringsmetoder och överväg att dela upp stora uppgifter i mindre, hanterbara bitar.
 
-5. **Finns det licensavgifter för att använda Aspose.Imaging?**
-   - En gratis provperiod är tillgänglig; fortsatt användning kräver dock att man köper en licens eller anskaffar en tillfällig.
+**Finns det licensavgifter för att använda Aspose.Imaging?**  
+En gratis provperiod är tillgänglig; fortsatt användning kräver dock att man köper en licens eller anskaffar en tillfällig.
 
 ## Resurser
 

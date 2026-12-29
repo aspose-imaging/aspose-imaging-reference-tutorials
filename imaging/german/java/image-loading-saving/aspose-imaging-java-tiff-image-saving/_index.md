@@ -148,20 +148,20 @@ Entdecken Sie weitere Funktionen von Aspose.Imaging oder integrieren Sie es in I
 
 ## FAQ-Bereich (H2)
 
-1. **Wie erhalte ich eine temporäre Lizenz für Aspose.Imaging?**
-   - Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) um eines anzufordern.
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Imaging?**  
+Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) um eines anzufordern.
 
-2. **Kann ich diese Bibliothek mit anderen Bildformaten außer TIFF verwenden?**
-   - Ja, Aspose.Imaging unterstützt eine Vielzahl von Bildformaten, darunter JPEG, PNG und BMP.
+**Kann ich diese Bibliothek mit anderen Bildformaten außer TIFF verwenden?**  
+Ja, Aspose.Imaging unterstützt eine Vielzahl von Bildformaten, darunter JPEG, PNG und BMP.
 
-3. **Was soll ich tun, wenn meiner Anwendung beim Verarbeiten von Bildern nicht genügend Speicher zur Verfügung steht?**
-   - Erhöhen Sie die Heap-Größe Ihrer JVM oder optimieren Sie Ihren Code, um große Dateien effizienter zu verarbeiten.
+**Was soll ich tun, wenn meiner Anwendung beim Verarbeiten von Bildern nicht genügend Speicher zur Verfügung steht?**  
+Erhöhen Sie die Heap-Größe Ihrer JVM oder optimieren Sie Ihren Code, um große Dateien effizienter zu verarbeiten.
 
-4. **Gibt es Unterstützung für die gleichzeitige Bildverarbeitung?**
-   - Aspose.Imaging ist threadsicher, sodass Sie mehrere Bilder gleichzeitig verarbeiten können.
+**Gibt es Unterstützung für die gleichzeitige Bildverarbeitung?**  
+Aspose.Imaging ist threadsicher, sodass Sie mehrere Bilder gleichzeitig verarbeiten können.
 
-5. **Wie kann ich zum Aspose.Imaging-Projekt beitragen?**
-   - Entdecken Sie die [Aspose.Imaging GitHub-Repository](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) für Beitragsmöglichkeiten.
+**Wie kann ich zum Aspose.Imaging-Projekt beitragen?**  
+Entdecken Sie die [Aspose.Imaging GitHub-Repository](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) für Beitragsmöglichkeiten.
 
 ## Ressourcen
 

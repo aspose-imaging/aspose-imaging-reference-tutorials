@@ -157,16 +157,20 @@ Aspose.Imaging for .NET 不僅限於載入和對齊映像；它具有廣泛的�
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Imaging for .NET？**
-   - 它是一個綜合影像處理庫，包括格式轉換和操作。
-2. **我可以將 Aspose.Imaging 用於商業用途嗎？**
-   - 是的，購買許可證即可不受限制地進行商業使用。
-3. **如何使用 Aspose.Imaging 處理大圖像？**
-   - 透過處理物件來優化記憶體使用並考慮批次處理。
-4. **除了 TIFF 之外還支援其他影像格式嗎？**
-   - 當然！ Aspose.Imaging 支援多種格式，包括 JPEG、PNG、BMP 等。
-5. **如果呼叫後解析度不完全一致怎麼辦 `AlignResolutions()`？**
-   - 檢查輸入文件的屬性並確保其滿足基本要求；對於複雜問題，請諮詢支援論壇。
+**什麼是 Aspose.Imaging for .NET？**  
+它是一個綜合影像處理庫，包括格式轉換和操作。
+
+**我可以將 Aspose.Imaging 用於商業用途嗎？**  
+是的，購買許可證即可不受限制地進行商業使用。
+
+**如何使用 Aspose.Imaging 處理大圖像？**  
+透過處理物件來優化記憶體使用並考慮批次處理。
+
+**除了 TIFF 之外還支援其他影像格式嗎？**  
+當然！ Aspose.Imaging 支援多種格式，包括 JPEG、PNG、BMP 等。
+
+**如果呼叫後解析度不完全一致怎麼辦 `AlignResolutions()`？**  
+檢查輸入文件的屬性並確保其滿足基本要求；對於複雜問題，請諮詢支援論壇。
 
 ## 資源
 - [文件](https://reference.aspose.com/imaging/net/)

@@ -131,20 +131,20 @@ Klaar om afbeeldingen in uw .NET-applicaties te converteren? Probeer het vandaag
 
 ## FAQ-sectie
 
-**1. Wat is Aspose.Imaging voor .NET?**
-- Een bibliotheek waarmee ontwikkelaars beeldverwerkingstaken, waaronder formaatconversie, binnen hun .NET-toepassingen kunnen uitvoeren.
+**1. Wat is Aspose.Imaging voor .NET?**  
+Een bibliotheek waarmee ontwikkelaars beeldverwerkingstaken, waaronder formaatconversie, binnen hun .NET-toepassingen kunnen uitvoeren.
 
-**2. Hoe installeer ik Aspose.Imaging?**
-- U kunt het installeren via NuGet Package Manager of met behulp van de .NET CLI met `dotnet add package Aspose.Imaging`.
+**2. Hoe installeer ik Aspose.Imaging?**  
+U kunt het installeren via NuGet Package Manager of met behulp van de .NET CLI met `dotnet add package Aspose.Imaging`.
 
-**3. Kan ik andere afbeeldingen dan BMP naar PNG converteren?**
-- Ja, Aspose.Imaging ondersteunt een breed scala aan afbeeldingformaten voor conversie.
+**3. Kan ik andere afbeeldingen dan BMP naar PNG converteren?**  
+Ja, Aspose.Imaging ondersteunt een breed scala aan afbeeldingformaten voor conversie.
 
-**4. Heb ik een licentie nodig om Aspose.Imaging in productie te gebruiken?**
-- Voor commerciële toepassingen hebt u een gekochte of tijdelijke licentie nodig.
+**4. Heb ik een licentie nodig om Aspose.Imaging in productie te gebruiken?**  
+Voor commerciële toepassingen hebt u een gekochte of tijdelijke licentie nodig.
 
-**5. Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.Imaging?**
-- Veelvoorkomende problemen zijn onder andere onjuiste bestandspaden en licentiefouten. Zorg ervoor dat beide correct zijn ingesteld voor een soepele werking.
+**5. Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.Imaging?**  
+Veelvoorkomende problemen zijn onder andere onjuiste bestandspaden en licentiefouten. Zorg ervoor dat beide correct zijn ingesteld voor een soepele werking.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Imaging .NET-documentatie](https://reference.aspose.com/imaging/net/)

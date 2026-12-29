@@ -127,20 +127,20 @@ Sind Sie bereit, Ihre DICOM-Bildverarbeitungskenntnisse zu erweitern? Implementi
 
 ## FAQ-Bereich
 
-1. **Was ist Schwellenwert-Dithering bei der Bildverarbeitung?**
-   - Es handelt sich um eine Technik, mit der durch Variation der Pixelverteilung mehrere Grautöne simuliert werden.
+**Was ist Schwellenwert-Dithering bei der Bildverarbeitung?**  
+Es handelt sich um eine Technik, mit der durch Variation der Pixelverteilung mehrere Grautöne simuliert werden.
 
-2. **Wie installiere ich Aspose.Imaging für .NET?**
-   - Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI wie oben beschrieben.
+**Wie installiere ich Aspose.Imaging für .NET?**  
+Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI wie oben beschrieben.
 
-3. **Kann ich dies auf andere Bildformate anwenden?**
-   - Ja, Aspose.Imaging unterstützt neben DICOM eine Vielzahl von Bildformaten.
+**Kann ich dies auf andere Bildformate anwenden?**  
+Ja, Aspose.Imaging unterstützt neben DICOM eine Vielzahl von Bildformaten.
 
-4. **Welche Probleme treten häufig bei der Verarbeitung großer Bilder auf?**
-   - Die Speicherverwaltung ist von entscheidender Bedeutung. Stellen Sie sicher, dass Sie Streams ordnungsgemäß entsorgen.
+**Welche Probleme treten häufig bei der Verarbeitung großer Bilder auf?**  
+Die Speicherverwaltung ist von entscheidender Bedeutung. Stellen Sie sicher, dass Sie Streams ordnungsgemäß entsorgen.
 
-5. **Wo erhalte ich Unterstützung, wenn ich auf Probleme stoße?**
-   - Besuchen Sie die Aspose-Foren oder sehen Sie sich die Dokumentation an, um Tipps zur Fehlerbehebung zu erhalten.
+**Wo erhalte ich Unterstützung, wenn ich auf Probleme stoße?**  
+Besuchen Sie die Aspose-Foren oder sehen Sie sich die Dokumentation an, um Tipps zur Fehlerbehebung zu erhalten.
 
 ## Ressourcen
 

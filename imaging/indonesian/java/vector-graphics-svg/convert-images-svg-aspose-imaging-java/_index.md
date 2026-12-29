@@ -174,20 +174,20 @@ Tutorial ini telah membekali Anda dengan pengetahuan untuk memuat berbagai forma
 
 ## Bagian FAQ
 
-1. **Apa itu SVG, dan mengapa saya harus mengonversi gambar saya ke sana?**
-   - SVG adalah singkatan dari Scalable Vector Graphics. SVG ideal untuk visual berkualitas tinggi yang perlu diubah ukurannya tanpa kehilangan kejelasan.
+**Apa itu SVG, dan mengapa saya harus mengonversi gambar saya ke sana?**  
+SVG adalah singkatan dari Scalable Vector Graphics. SVG ideal untuk visual berkualitas tinggi yang perlu diubah ukurannya tanpa kehilangan kejelasan.
 
-2. **Bisakah Aspose.Imaging menangani semua format gambar?**
-   - Ya, Aspose.Imaging mendukung berbagai format raster dan vektor. Periksa [dokumentasi](https://reference.aspose.com/imaging/java/) untuk mengetahui secara spesifik.
+**Bisakah Aspose.Imaging menangani semua format gambar?**  
+Ya, Aspose.Imaging mendukung berbagai format raster dan vektor. Periksa [dokumentasi](https://reference.aspose.com/imaging/java/) untuk mengetahui secara spesifik.
 
-3. **Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.Imaging?**
-   - Mengunjungi [Halaman rilis Aspose](https://releases.aspose.com/imaging/java/) untuk mengunduh versi uji coba.
+**Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.Imaging?**  
+Mengunjungi [Halaman rilis Aspose](https://releases.aspose.com/imaging/java/) untuk mengunduh versi uji coba.
 
-4. **Apa yang harus saya lakukan jika keluaran SVG saya tidak seperti yang diharapkan?**
-   - Verifikasi pengaturan rasterisasi dan pastikan sesuai dengan dimensi gambar Anda.
+**Apa yang harus saya lakukan jika keluaran SVG saya tidak seperti yang diharapkan?**  
+Verifikasi pengaturan rasterisasi dan pastikan sesuai dengan dimensi gambar Anda.
 
-5. **Apakah Aspose.Imaging cocok untuk pemrosesan gambar batch?**
-   - Tentu saja! Aspose.Imaging dioptimalkan untuk menangani banyak gambar secara efisien.
+**Apakah Aspose.Imaging cocok untuk pemrosesan gambar batch?**  
+Tentu saja! Aspose.Imaging dioptimalkan untuk menangani banyak gambar secara efisien.
 
 ## Sumber daya
 

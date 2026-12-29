@@ -141,20 +141,21 @@ Bu eğitimde, PNG resimlerini yükleme, grafik yolu maskeleri oluşturma ve fili
 Bir sonraki adım olarak Aspose.Imaging'in diğer gelişmiş özelliklerini denemeyi veya bu yetenekleri daha büyük uygulamalara entegre etmeyi düşünebilirsiniz.
 
 ## SSS Bölümü
-**1. Aspose.Imaging for .NET nedir?**
-- .NET ortamında kapsamlı görüntü işleme özellikleri sağlayan bir kütüphanedir.
 
-**2. Aspose.Imaging'i nasıl kurarım?**
-- Yukarıda gösterildiği gibi .NET CLI, Paket Yöneticisi veya NuGet UI aracılığıyla yükleyin.
+**1. Aspose.Imaging for .NET nedir?**  
+.NET ortamında kapsamlı görüntü işleme özellikleri sağlayan bir kütüphanedir.
 
-**3. Aspose.Imaging'i ticari projelerde kullanabilir miyim?**
-- Evet, ancak ücretsiz deneme sürenizin ardından bir lisans satın almanız gerekir.
+**2. Aspose.Imaging'i nasıl kurarım?**  
+Yukarıda gösterildiği gibi .NET CLI, Paket Yöneticisi veya NuGet UI aracılığıyla yükleyin.
 
-**4. Aspose.Imaging hangi görüntü formatlarını destekliyor?**
-- PNG, JPEG, BMP ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
+**3. Aspose.Imaging'i ticari projelerde kullanabilir miyim?**  
+Evet, ancak ücretsiz deneme sürenizin ardından bir lisans satın almanız gerekir.
 
-**5. Aspose.Imaging kullanarak görsellerden filigranları nasıl kaldırabilirim?**
-- Kullanın `ContentAwareFillWatermarkOptions` istenmeyen filigranları hedeflemek ve kaldırmak için bir grafik maskesi ile.
+**4. Aspose.Imaging hangi görüntü formatlarını destekliyor?**  
+PNG, JPEG, BMP ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
+
+**5. Aspose.Imaging kullanarak görsellerden filigranları nasıl kaldırabilirim?**  
+Kullanın `ContentAwareFillWatermarkOptions` istenmeyen filigranları hedeflemek ve kaldırmak için bir grafik maskesi ile.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Imaging .NET Referansı](https://reference.aspose.com/imaging/net/)

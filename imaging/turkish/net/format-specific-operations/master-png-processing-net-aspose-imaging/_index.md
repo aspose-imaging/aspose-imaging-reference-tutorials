@@ -179,16 +179,21 @@ Bu tekniklerde ustalaşarak, PNG dosyalarını verimli bir şekilde yönetmek i�
 - Bu teknikleri daha büyük projelere entegre edin.
 
 ## SSS Bölümü
-1. **Aspose.Imaging for .NET nedir?**
-   - PNG, JPEG ve GIF gibi çeşitli resim formatlarını işlemek için güçlü bir kütüphane.
-2. **Projemde Aspose.Imaging'i nasıl kurarım?**
-   - Yukarıda gösterildiği gibi NuGet Paket Yöneticisi veya .NET CLI aracılığıyla kurulum yapın.
-3. **Aspose.Imaging'i ücretsiz kullanabilir miyim?**
-   - Evet, kullanım sınırlamaları olan ücretsiz bir deneme sürümü mevcut.
-4. **PNG'lerde indeksli renkler nelerdir?**
-   - Dizinli renk paletleri, benzersiz renk sayısını sınırlayarak dosya boyutunu azaltır.
-5. **Sıkıştırma düzeyleri görüntü kalitesini nasıl etkiler?**
-   - Daha yüksek sıkıştırma seviyeleri dosya boyutunu küçültür ancak görüntü netliğini azaltabilir.
+
+**Aspose.Imaging for .NET nedir?**  
+PNG, JPEG ve GIF gibi çeşitli resim formatlarını işlemek için güçlü bir kütüphane.
+
+**Projemde Aspose.Imaging'i nasıl kurarım?**  
+Yukarıda gösterildiği gibi NuGet Paket Yöneticisi veya .NET CLI aracılığıyla kurulum yapın.
+
+**Aspose.Imaging'i ücretsiz kullanabilir miyim?**  
+Evet, kullanım sınırlamaları olan ücretsiz bir deneme sürümü mevcut.
+
+**PNG'lerde indeksli renkler nelerdir?**  
+Dizinli renk paletleri, benzersiz renk sayısını sınırlayarak dosya boyutunu azaltır.
+
+**Sıkıştırma düzeyleri görüntü kalitesini nasıl etkiler?**  
+Daha yüksek sıkıştırma seviyeleri dosya boyutunu küçültür ancak görüntü netliğini azaltabilir.
 
 ## Kaynaklar
 - [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/)

@@ -159,20 +159,20 @@ We encourage you to try implementing this solution and explore more advanced fun
 
 ## FAQ Section (H2)
 
-**1. What is the minimum Java version required for Aspose.Imaging?**
-- You need at least Java 8 to use Aspose.Imaging for Java effectively.
+**1. What is the minimum Java version required for Aspose.Imaging?**  
+You need at least Java 8 to use Aspose.Imaging for Java effectively.
 
-**2. How can I handle exceptions when loading an image fails?**
-- Use try-catch blocks around your image loading code to capture and respond to any exceptions.
+**2. How can I handle exceptions when loading an image fails?**  
+Use try-catch blocks around your image loading code to capture and respond to any exceptions.
 
-**3. Can I load images from a URL using Aspose.Imaging?**
-- Yes, but you need to download the image first as Aspose.Imaging operates on file paths.
+**3. Can I load images from a URL using Aspose.Imaging?**  
+Yes, but you need to download the image first as Aspose.Imaging operates on file paths.
 
-**4. Is there support for batch processing of multiple images at once?**
-- While individual loading is straightforward, consider custom scripts or loops for handling multiple files efficiently.
+**4. Is there support for batch processing of multiple images at once?**  
+While individual loading is straightforward, consider custom scripts or loops for handling multiple files efficiently.
 
-**5. Where can I find more advanced tutorials on Aspose.Imaging?**
-- Visit [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/java/) for comprehensive guides and examples.
+**5. Where can I find more advanced tutorials on Aspose.Imaging?**  
+Visit [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/java/) for comprehensive guides and examples.
 
 ## Resources
 

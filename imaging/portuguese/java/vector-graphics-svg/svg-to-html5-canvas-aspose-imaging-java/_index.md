@@ -142,20 +142,20 @@ Seguindo este guia, você aprendeu a converter arquivos SVG em elementos de tela
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Imaging para Java?**
-   - Uma biblioteca abrangente para processamento de imagens em Java, oferecendo suporte para uma ampla variedade de formatos de imagem.
-   
-2. **Como obtenho uma licença para o Aspose.Imaging?**
-   - Comece com um teste gratuito ou solicite uma licença temporária; opções de compra estão disponíveis no site.
+**O que é Aspose.Imaging para Java?**  
+Uma biblioteca abrangente para processamento de imagens em Java, oferecendo suporte para uma ampla variedade de formatos de imagem.
 
-3. **Posso converter outros tipos de arquivo usando o Aspose.Imaging?**
-   - Sim, ele suporta vários formatos além de SVG e HTML5 canvas.
+**Como obtenho uma licença para o Aspose.Imaging?**  
+Comece com um teste gratuito ou solicite uma licença temporária; opções de compra estão disponíveis no site.
 
-4. **Quais são os requisitos de sistema para usar o Aspose.Imaging?**
-   - Uma versão compatível do Java (JDK) e um ambiente de desenvolvimento capaz de executar seu código.
+**Posso converter outros tipos de arquivo usando o Aspose.Imaging?**  
+Sim, ele suporta vários formatos além de SVG e HTML5 canvas.
 
-5. **Como posso solucionar problemas comuns com conversão de imagens?**
-   - Revise as mensagens de erro, certifique-se dos caminhos de arquivo corretos e consulte a documentação ou os fóruns do Aspose.Imaging.
+**Quais são os requisitos de sistema para usar o Aspose.Imaging?**  
+Uma versão compatível do Java (JDK) e um ambiente de desenvolvimento capaz de executar seu código.
+
+**Como posso solucionar problemas comuns com conversão de imagens?**  
+Revise as mensagens de erro, certifique-se dos caminhos de arquivo corretos e consulte a documentação ou os fóruns do Aspose.Imaging.
 
 ## Recursos
 

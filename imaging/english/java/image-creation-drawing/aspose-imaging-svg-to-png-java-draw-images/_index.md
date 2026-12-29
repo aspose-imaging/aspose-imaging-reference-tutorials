@@ -216,20 +216,20 @@ Consider exploring further features of Aspose.Imaging to unlock even more potent
 
 ## FAQ Section
 
-1. **What is Aspose.Imaging for Java?**
-   - A powerful imaging library that provides advanced image manipulation capabilities, including support for a wide range of formats.
+**What is Aspose.Imaging for Java?**  
+A powerful imaging library that provides advanced image manipulation capabilities, including support for a wide range of formats.
 
-2. **Can I convert other vector formats besides SVG using Aspose.Imaging?**
-   - Yes, it supports various vector and raster image formats like EPS, EMF, BMP, TIFF, and more.
+**Can I convert other vector formats besides SVG using Aspose.Imaging?**  
+Yes, it supports various vector and raster image formats like EPS, EMF, BMP, TIFF, and more.
 
-3. **How do I handle licensing issues with Aspose.Imaging?**
-   - You can obtain a temporary license for evaluation or purchase a subscription directly from their website.
+**How do I handle licensing issues with Aspose.Imaging?**  
+You can obtain a temporary license for evaluation or purchase a subscription directly from their website.
 
-4. **What are common pitfalls when converting images?**
-   - Ensure the input file paths are correct and manage memory resources efficiently to prevent leaks.
+**What are common pitfalls when converting images?**  
+Ensure the input file paths are correct and manage memory resources efficiently to prevent leaks.
 
-5. **Is it possible to customize image quality during conversion?**
-   - Yes, by adjusting rasterization options such as resolution and color depth for optimal results.
+**Is it possible to customize image quality during conversion?**  
+Yes, by adjusting rasterization options such as resolution and color depth for optimal results.
 
 ## Resources
 

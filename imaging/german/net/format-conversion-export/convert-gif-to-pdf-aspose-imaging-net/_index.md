@@ -122,20 +122,21 @@ Entdecken Sie zusätzliche Funktionen der Aspose.Imaging-Bibliothek oder erweite
 Bereit zum Konvertieren? Gehen Sie zu [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/net/) für detailliertere Informationen!
 
 ## FAQ-Bereich
-1. **Kann ich mit Aspose.Imaging andere Bildformate konvertieren?**
-   - Ja, Aspose.Imaging unterstützt neben GIFs verschiedene Raster- und Vektorformate.
 
-2. **Gibt es eine Begrenzung für die Anzahl der Bilder, die ich gleichzeitig konvertieren kann?**
-   - Es gibt keine spezifische Begrenzung, aber die Leistung kann je nach Systemressourcen variieren.
+**Kann ich mit Aspose.Imaging andere Bildformate konvertieren?**  
+Ja, Aspose.Imaging unterstützt neben GIFs verschiedene Raster- und Vektorformate.
 
-3. **Wie handhabe ich die Lizenzierung für kommerzielle Projekte?**
-   - Erwerben Sie eine kommerzielle Lizenz von der Kaufseite von Aspose, um alle Evaluierungsbeschränkungen zu entfernen.
+**Gibt es eine Begrenzung für die Anzahl der Bilder, die ich gleichzeitig konvertieren kann?**  
+Es gibt keine spezifische Begrenzung, aber die Leistung kann je nach Systemressourcen variieren.
 
-4. **Was ist, wenn meine PDF-Ausgabe nicht meinen Erwartungen entspricht?**
-   - Überprüfen Sie Ihre `PdfOptions` Einstellungen und stellen Sie sicher, dass die Qualität des Eingabebilds Ihren Anforderungen entspricht.
+**Wie handhabe ich die Lizenzierung für kommerzielle Projekte?**  
+Erwerben Sie eine kommerzielle Lizenz von der Kaufseite von Aspose, um alle Evaluierungsbeschränkungen zu entfernen.
 
-5. **Kann ich diesen Prozess für Stapelkonvertierungen automatisieren?**
-   - Natürlich können Sie mehrere Bilder in einem Verzeichnis durchlaufen, um eine Stapelverarbeitung durchzuführen.
+**Was ist, wenn meine PDF-Ausgabe nicht meinen Erwartungen entspricht?**  
+Überprüfen Sie Ihre `PdfOptions` Einstellungen und stellen Sie sicher, dass die Qualität des Eingabebilds Ihren Anforderungen entspricht.
+
+**Kann ich diesen Prozess für Stapelkonvertierungen automatisieren?**  
+Natürlich können Sie mehrere Bilder in einem Verzeichnis durchlaufen, um eine Stapelverarbeitung durchzuführen.
 
 ## Ressourcen
 - [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/net/)

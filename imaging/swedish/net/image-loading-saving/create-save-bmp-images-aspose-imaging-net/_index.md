@@ -126,16 +126,21 @@ Den här handledningen lärde dig hur du konfigurerar BMP-alternativ och skapar 
 Överväg sedan att utforska fler funktioner i Aspose.Imaging eller fördjupa dig i andra bildformat som stöds av biblioteket. Om du har ytterligare frågor eller behöver hjälp kan du läsa vår [supportforum](https://forum.aspose.com/c/imaging/14).
 
 ## FAQ-sektion
-1. **Vad är Aspose.Imaging för .NET?**
-   - Det är ett kraftfullt bibliotek utformat för bildbehandlingsuppgifter i .NET-applikationer.
-2. **Kan jag använda Aspose.Imaging med .NET Core?**
-   - Ja, den stöder .NET Core och senare versioner.
-3. **Hur hanterar jag minnesanvändningen effektivt?**
-   - Kassera föremål efter användning och använd dem `using` uttalanden för att automatiskt hantera resursrensning.
-4. **Finns det någon gräns för hur stor bildstorlek som kan bearbetas?**
-   - Aspose.Imaging är optimerad för att hantera stora bilder, men tänk alltid på systemets resurser.
-5. **Vilka andra format stöder Aspose.Imaging?**
-   - Den stöder ett brett utbud av format, inklusive JPEG, PNG, GIF och mer.
+
+**Vad är Aspose.Imaging för .NET?**  
+Det är ett kraftfullt bibliotek utformat för bildbehandlingsuppgifter i .NET-applikationer.
+
+**Kan jag använda Aspose.Imaging med .NET Core?**  
+Ja, den stöder .NET Core och senare versioner.
+
+**Hur hanterar jag minnesanvändningen effektivt?**  
+Kassera föremål efter användning och använd dem `using` uttalanden för att automatiskt hantera resursrensning.
+
+**Finns det någon gräns för hur stor bildstorlek som kan bearbetas?**  
+Aspose.Imaging är optimerad för att hantera stora bilder, men tänk alltid på systemets resurser.
+
+**Vilka andra format stöder Aspose.Imaging?**  
+Den stöder ett brett utbud av format, inklusive JPEG, PNG, GIF och mer.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Imaging .NET-dokumentation](https://reference.aspose.com/imaging/net/)

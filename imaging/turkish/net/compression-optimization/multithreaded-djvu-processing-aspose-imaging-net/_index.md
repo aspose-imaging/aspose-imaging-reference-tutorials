@@ -163,20 +163,20 @@ Aspose.Imaging .NET ile çok iş parçacıklı DJVU işlemeyi uygulayarak, gör�
 
 ## SSS Bölümü
 
-1. **Çoklu iş parçacığı nedir ve neden DJVU dosyalarında kullanılır?**
-   - Çoklu iş parçacığı, görevlerin eş zamanlı yürütülmesine olanak tanır ve birden fazla CPU çekirdeğini kullanarak görüntü işlemeyi önemli ölçüde hızlandırır.
+**Çoklu iş parçacığı nedir ve neden DJVU dosyalarında kullanılır?**  
+Çoklu iş parçacığı, görevlerin eş zamanlı yürütülmesine olanak tanır ve birden fazla CPU çekirdeğini kullanarak görüntü işlemeyi önemli ölçüde hızlandırır.
 
-2. **Çoklu iş parçacıklı işlemler sırasında istisnaları nasıl ele alırım?**
-   - Diğer iş parçacıklarını etkilemeden hataları zarif bir şekilde işlemek için her görevde try-catch bloklarını kullanın.
+**Çoklu iş parçacıklı işlemler sırasında istisnaları nasıl ele alırım?**  
+Diğer iş parçacıklarını etkilemeden hataları zarif bir şekilde işlemek için her görevde try-catch bloklarını kullanın.
 
-3. **Bu yöntemi kullanarak DJVU dışındaki görüntüleri işleyebilir miyim?**
-   - Evet, Aspose.Imaging çeşitli formatları destekler; farklı giriş türleri için kodu gerektiği gibi ayarlayın.
+**Bu yöntemi kullanarak DJVU dışındaki görüntüleri işleyebilir miyim?**  
+Evet, Aspose.Imaging çeşitli formatları destekler; farklı giriş türleri için kodu gerektiği gibi ayarlayın.
 
-4. **Optimum performans için sistem gereksinimleri nelerdir?**
-   - Birden fazla görevi aynı anda yerine getirebilecek çok çekirdekli bir işlemci ve yeterli RAM önerilir.
+**Optimum performans için sistem gereksinimleri nelerdir?**  
+Birden fazla görevi aynı anda yerine getirebilecek çok çekirdekli bir işlemci ve yeterli RAM önerilir.
 
-5. **Uygulamam işlem sırasında çökerse sorunu nasıl giderebilirim?**
-   - İş parçacığı sayılarını kontrol edin, uygun kaynak yönetimini sağlayın ve hata ayıklama için her görev içinde ayrıntılı günlük kaydı uygulayın.
+**Uygulamam işlem sırasında çökerse sorunu nasıl giderebilirim?**  
+İş parçacığı sayılarını kontrol edin, uygun kaynak yönetimini sağlayın ve hata ayıklama için her görev içinde ayrıntılı günlük kaydı uygulayın.
 
 ## Kaynaklar
 - [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/)

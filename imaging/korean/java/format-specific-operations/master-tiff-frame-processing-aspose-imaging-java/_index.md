@@ -138,20 +138,20 @@ try (TiffImage multiImage = (TiffImage) Image.load(dataDir + "SampleTiff1.tiff")
 
 ## FAQ 섹션
 
-1. **TIFF 프레임을 PNG로 저장하는 주요 사용 사례는 무엇입니까?**
-   - 의료 영상 및 문서 관리 등 개별 프레임 분석이나 표시가 필요한 시나리오에 이상적입니다.
+**TIFF 프레임을 PNG로 저장하는 주요 사용 사례는 무엇입니까?**  
+의료 영상 및 문서 관리 등 개별 프레임 분석이나 표시가 필요한 시나리오에 이상적입니다.
 
-2. **Aspose.Imaging을 사용하여 대용량 TIFF 파일을 효율적으로 관리하려면 어떻게 해야 하나요?**
-   - try-with-resources를 활용하여 일괄 처리를 사용하고 메모리 사용을 최적화합니다.
+**Aspose.Imaging을 사용하여 대용량 TIFF 파일을 효율적으로 관리하려면 어떻게 해야 하나요?**  
+try-with-resources를 활용하여 일괄 처리를 사용하고 메모리 사용을 최적화합니다.
 
-3. **프레임을 저장할 때 출력 PNG 품질을 사용자 정의할 수 있나요?**
-   - 네, 조정합니다 `PngOptions` 압축 및 이미지 품질을 미세하게 조정하는 설정입니다.
+**프레임을 저장할 때 출력 PNG 품질을 사용자 정의할 수 있나요?**  
+네, 조정합니다 `PngOptions` 압축 및 이미지 품질을 미세하게 조정하는 설정입니다.
 
-4. **대용량 파일의 TIFF 프레임 추출을 자동화하는 것이 가능할까요?**
-   - 물론입니다. Aspose.Imaging의 강력한 API를 사용하여 일괄 처리 스크립트를 작성할 수 있습니다.
+**대용량 파일의 TIFF 프레임 추출을 자동화하는 것이 가능할까요?**  
+물론입니다. Aspose.Imaging의 강력한 API를 사용하여 일괄 처리 스크립트를 작성할 수 있습니다.
 
-5. **Aspose.Imaging에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**
-   - 방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 신청하고 빠르게 시작하세요.
+**Aspose.Imaging에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**  
+방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 신청하고 빠르게 시작하세요.
 
 ## 자원
 

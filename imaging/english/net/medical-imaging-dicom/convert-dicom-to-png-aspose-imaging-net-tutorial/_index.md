@@ -130,20 +130,20 @@ Explore additional features of Aspose.Imaging, such as image transformation or o
 
 ## FAQ Section
 
-**Q1: What is the best way to handle large DICOM files?**
-- Use efficient memory management techniques and consider processing images in chunks if necessary.
+**Q1: What is the best way to handle large DICOM files?**  
+Use efficient memory management techniques and consider processing images in chunks if necessary.
 
-**Q2: Can I convert multiple DICOM pages at once?**
-- Yes, Aspose.Imaging supports multi-frame DICOM files. You can iterate over frames and save them individually or as part of a larger image set.
+**Q2: Can I convert multiple DICOM pages at once?**  
+Yes, Aspose.Imaging supports multi-frame DICOM files. You can iterate over frames and save them individually or as part of a larger image set.
 
-**Q3: What should I do if the conversion fails?**
-- Check for errors during file loading and saving. Ensure your DICOM files are accessible and not corrupted.
+**Q3: What should I do if the conversion fails?**  
+Check for errors during file loading and saving. Ensure your DICOM files are accessible and not corrupted.
 
-**Q4: How can I further optimize PNG output quality?**
-- Adjust `PngOptions` settings such as color depth, compression level, and resolution to fit your needs.
+**Q4: How can I further optimize PNG output quality?**  
+Adjust `PngOptions` settings such as color depth, compression level, and resolution to fit your needs.
 
-**Q5: Is it possible to integrate this conversion into a web application?**
-- Absolutely. Aspose.Imaging for .NET works well within ASP.NET environments, allowing server-side image processing.
+**Q5: Is it possible to integrate this conversion into a web application?**  
+Absolutely. Aspose.Imaging for .NET works well within ASP.NET environments, allowing server-side image processing.
 
 ## Resources
 

@@ -127,16 +127,21 @@ Den här handledningen utforskade hur man ritar och sparar text på EMF-grafik m
 Redo att komma igång? Försök att implementera den här lösningen i ditt nästa projekt!
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Imaging för .NET?**
-   - Installera med .NET CLI, pakethanteraren eller NuGet-gränssnittet enligt beskrivningen ovan.
-2. **Kan jag använda Aspose.Imaging utan licens?**
-   - Ja, med begränsningar. Överväg en tillfällig eller fullständig licens för utökade funktioner.
-3. **Vad används EMF-filer till?**
-   - EMF-filer är vektorgrafikformat som används flitigt i Windows-miljöer för högkvalitativa bilder och dokumentutskrift.
-4. **Hur kan jag ändra textfärg när jag ritar på en EMF-grafik?**
-   - Använd `Color` parametern inom `DrawString()` metod för att ange önskad färg.
-5. **Vilka är några prestandatips för att använda Aspose.Imaging?**
-   - Optimera upplösningsinställningar, hantera minne genom att slänga objekt på rätt sätt och överväg batchbearbetning för stora uppgifter.
+
+**Hur installerar jag Aspose.Imaging för .NET?**  
+Installera med .NET CLI, pakethanteraren eller NuGet-gränssnittet enligt beskrivningen ovan.
+
+**Kan jag använda Aspose.Imaging utan licens?**  
+Ja, med begränsningar. Överväg en tillfällig eller fullständig licens för utökade funktioner.
+
+**Vad används EMF-filer till?**  
+EMF-filer är vektorgrafikformat som används flitigt i Windows-miljöer för högkvalitativa bilder och dokumentutskrift.
+
+**Hur kan jag ändra textfärg när jag ritar på en EMF-grafik?**  
+Använd `Color` parametern inom `DrawString()` metod för att ange önskad färg.
+
+**Vilka är några prestandatips för att använda Aspose.Imaging?**  
+Optimera upplösningsinställningar, hantera minne genom att slänga objekt på rätt sätt och överväg batchbearbetning för stora uppgifter.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

@@ -130,16 +130,20 @@ Ready to take your image processing skills to the next level? Implement this sol
 
 ## FAQ Section
 
-1. **How do I install Aspose.Imaging for .NET?**
-   - Use NuGet or the CLI as shown earlier.
-2. **Can baseline compression be used for all JPEG images?**
-   - Yes, but always test to ensure quality meets your standards.
-3. **What are the benefits of using buffer size hints?**
-   - They help optimize memory usage during image processing.
-4. **How do I handle large batches of images efficiently?**
-   - Consider asynchronous processing and batch management techniques.
-5. **Is it possible to automate JPEG compression in a CI/CD pipeline?**
-   - Yes, integrate Aspose.Imaging into your build scripts for automated tasks.
+**How do I install Aspose.Imaging for .NET?**  
+Use NuGet or the CLI as shown earlier.
+
+**Can baseline compression be used for all JPEG images?**  
+Yes, but always test to ensure quality meets your standards.
+
+**What are the benefits of using buffer size hints?**  
+They help optimize memory usage during image processing.
+
+**How do I handle large batches of images efficiently?**  
+Consider asynchronous processing and batch management techniques.
+
+**Is it possible to automate JPEG compression in a CI/CD pipeline?**  
+Yes, integrate Aspose.Imaging into your build scripts for automated tasks.
 
 ## Resources
 - [Aspose.Imaging .NET Documentation](https://reference.aspose.com/imaging/net/)

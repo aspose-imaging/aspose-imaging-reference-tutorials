@@ -143,16 +143,21 @@ den här handledningen lärde du dig hur du laddar en PNG-bild, extraherar och m
 Försök att implementera dessa funktioner i ditt nästa projekt för att se hur Aspose.Imaging för .NET kan effektivisera bildbehandlingsuppgifter. Dela dina erfarenheter eller ställ frågor i [Aspose-forumet](https://forum.aspose.com/c/imaging/14) om du stöter på några utmaningar.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Imaging för .NET?**
-   - Ett omfattande bibliotek utformat för att hantera olika bildbehandlingsuppgifter, med stöd för många format inklusive PNG med transparens.
-2. **Kan jag använda Aspose.Imaging i kommersiella projekt?**
-   - Ja, men se till att du har rätt licens för produktionsanvändning.
-3. **Hur installerar jag Aspose.Imaging via NuGet Package Manager-gränssnittet?**
-   - Sök efter "Aspose.Imaging" och klicka på knappen Installera för att lägga till det i ditt projekt.
-4. **Vilka systemkrav finns för att använda Aspose.Imaging?**
-   - .NET Framework eller Core version 3.0+ krävs, beroende på kompatibilitetsinformation i Asposes dokumentation.
-5. **Hur tillämpar jag transparensinställningar i en PNG-bild?**
-   - Använda `PngImage` för att ställa in transparenta färger och spara dem därefter med justerade inställningar.
+
+**Vad är Aspose.Imaging för .NET?**  
+Ett omfattande bibliotek utformat för att hantera olika bildbehandlingsuppgifter, med stöd för många format inklusive PNG med transparens.
+
+**Kan jag använda Aspose.Imaging i kommersiella projekt?**  
+Ja, men se till att du har rätt licens för produktionsanvändning.
+
+**Hur installerar jag Aspose.Imaging via NuGet Package Manager-gränssnittet?**  
+Sök efter "Aspose.Imaging" och klicka på knappen Installera för att lägga till det i ditt projekt.
+
+**Vilka systemkrav finns för att använda Aspose.Imaging?**  
+.NET Framework eller Core version 3.0+ krävs, beroende på kompatibilitetsinformation i Asposes dokumentation.
+
+**Hur tillämpar jag transparensinställningar i en PNG-bild?**  
+Använda `PngImage` för att ställa in transparenta färger och spara dem därefter med justerade inställningar.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

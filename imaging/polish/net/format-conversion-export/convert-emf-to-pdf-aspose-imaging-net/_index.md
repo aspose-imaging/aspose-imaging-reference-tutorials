@@ -144,16 +144,21 @@ Masz teraz kompleksowy przewodnik po konwersji plików EMF do PDF za pomocą Asp
 celu dalszego zgłębiania tematu, rozważ zagłębienie się w inne funkcje Aspose.Imaging lub zintegrowanie tej funkcjonalności z szerszymi architekturami systemowymi.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Imaging dla .NET?**
-   - Potężna biblioteka umożliwiająca programistom manipulowanie formatami obrazów w aplikacjach .NET.
-2. **Czy mogę używać Aspose.Imaging bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, a później uzyskać tymczasową lub stałą licencję, jeśli zajdzie taka potrzeba.
-3. **Jakie formaty plików obsługuje konwersja programu Aspose.Imaging?**
-   - Obsługuje różne formaty, w tym JPEG, PNG, TIFF, BMP i EMF.
-4. **Jak postępować z dużymi plikami EMF podczas konwersji?**
-   - Stosuj efektywne metody zarządzania pamięcią, aby zapewnić płynne przetwarzanie.
-5. **Czy istnieją jakieś ograniczenia w konwersji plików EMF do PDF?**
-   - Upewnij się, że źródłowy EMF jest prawidłowy; w przeciwnym razie biblioteka może zgłosić wyjątki.
+
+**Czym jest Aspose.Imaging dla .NET?**  
+Potężna biblioteka umożliwiająca programistom manipulowanie formatami obrazów w aplikacjach .NET.
+
+**Czy mogę używać Aspose.Imaging bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, a później uzyskać tymczasową lub stałą licencję, jeśli zajdzie taka potrzeba.
+
+**Jakie formaty plików obsługuje konwersja programu Aspose.Imaging?**  
+Obsługuje różne formaty, w tym JPEG, PNG, TIFF, BMP i EMF.
+
+**Jak postępować z dużymi plikami EMF podczas konwersji?**  
+Stosuj efektywne metody zarządzania pamięcią, aby zapewnić płynne przetwarzanie.
+
+**Czy istnieją jakieś ograniczenia w konwersji plików EMF do PDF?**  
+Upewnij się, że źródłowy EMF jest prawidłowy; w przeciwnym razie biblioteka może zgłosić wyjątki.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/imaging/net/)

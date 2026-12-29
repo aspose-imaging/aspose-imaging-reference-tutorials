@@ -193,20 +193,20 @@ I den här handledningen utforskade vi hur man laddar, beskär och sparar DICOM-
 
 ## FAQ-sektion
 
-1. **Vad är den primära användningen av DICOM-bilder i Java?**
-   - DICOM-bilder används i stor utsträckning inom medicinsk avbildning för att lagra och bearbeta diagnostisk information.
+**Vad är den primära användningen av DICOM-bilder i Java?**  
+DICOM-bilder används i stor utsträckning inom medicinsk avbildning för att lagra och bearbeta diagnostisk information.
 
-2. **Hur felsöker jag fel när jag laddar DICOM-filer?**
-   - Se till att din filsökväg är korrekt och kontrollera om filformatet stöds av Aspose.Imaging.
+**Hur felsöker jag fel när jag laddar DICOM-filer?**  
+Se till att din filsökväg är korrekt och kontrollera om filformatet stöds av Aspose.Imaging.
 
-3. **Kan jag använda Aspose.Imaging för batchbehandling av bilder?**
-   - Ja, du kan bearbeta flera bilder i en loop och tillämpa samma operationer på var och en.
+**Kan jag använda Aspose.Imaging för batchbehandling av bilder?**  
+Ja, du kan bearbeta flera bilder i en loop och tillämpa samma operationer på var och en.
 
-4. **Vilka licensalternativ finns det för Aspose.Imaging?**
-   - Du kan börja med en gratis provperiod eller köpa en licens för full tillgång till funktioner.
+**Vilka licensalternativ finns det för Aspose.Imaging?**  
+Du kan börja med en gratis provperiod eller köpa en licens för full tillgång till funktioner.
 
-5. **Var kan jag hitta fler resurser om Aspose.Imaging?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/imaging/java/) och deras supportforum för ytterligare information och hjälp.
+**Var kan jag hitta fler resurser om Aspose.Imaging?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/imaging/java/) och deras supportforum för ytterligare information och hjälp.
 
 ## Resurser
 

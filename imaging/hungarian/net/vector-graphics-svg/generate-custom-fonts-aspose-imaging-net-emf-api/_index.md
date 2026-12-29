@@ -155,20 +155,20 @@ Készen állsz arra, hogy továbbfejleszd a képességeidet? Alkalmazd ezeket a 
 
 ## GYIK szekció
 
-1. **Mi az egyéni betűtípusok megadásának elsődleges célja az EMF képekben?**
-   - Az egyéni betűtípus-megjelenítés lehetővé teszi a szöveg megjelenésének pontos szabályozását, ami kulcsfontosságú a márkaépítés és a design egységessége szempontjából a különböző médiumokban.
+**Mi az egyéni betűtípusok megadásának elsődleges célja az EMF képekben?**  
+Az egyéni betűtípus-megjelenítés lehetővé teszi a szöveg megjelenésének pontos szabályozását, ami kulcsfontosságú a márkaépítés és a design egységessége szempontjából a különböző médiumokban.
 
-2. **Használhatok bármilyen betűtípust az Aspose.Imaging-gel?**
-   - Igen, amennyiben a betűtípusfájl elérhető a megadott betűtípusmappán belül, és kompatibilis a .NET betűtípus-kezelési képességeivel.
+**Használhatok bármilyen betűtípust az Aspose.Imaging-gel?**  
+Igen, amennyiben a betűtípusfájl elérhető a megadott betűtípusmappán belül, és kompatibilis a .NET betűtípus-kezelési képességeivel.
 
-3. **Mit tegyek, ha a renderelt képem torznak tűnik?**
-   - Ellenőrizze a betűtípus tulajdonságait, például a méretet és a karakterjelindexeket, hogy nincsenek-e ellentmondások vagy konfigurációs hibák.
+**Mit tegyek, ha a renderelt képem torznak tűnik?**  
+Ellenőrizze a betűtípus tulajdonságait, például a méretet és a karakterjelindexeket, hogy nincsenek-e ellentmondások vagy konfigurációs hibák.
 
-4. **Hogyan optimalizálhatom a teljesítményt nagyszámú kép feldolgozása esetén?**
-   - Gyártson gyorsítótárat, használjon streamelési technikákat, és biztosítsa az erőforrások megfelelő elhelyezését a memória hatékony kezelése érdekében.
+**Hogyan optimalizálhatom a teljesítményt nagyszámú kép feldolgozása esetén?**  
+Gyártson gyorsítótárat, használjon streamelési technikákat, és biztosítsa az erőforrások megfelelő elhelyezését a memória hatékony kezelése érdekében.
 
-5. **Vannak korlátozások a használható betűtípusok számára vonatkozóan?**
-   - Nincsenek inherens korlátok, de az erőforrás-gazdálkodás kulcsfontosságúvá válik a betűtípus-használat bővítésével.
+**Vannak korlátozások a használható betűtípusok számára vonatkozóan?**  
+Nincsenek inherens korlátok, de az erőforrás-gazdálkodás kulcsfontosságúvá válik a betűtípus-használat bővítésével.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/imaging/net/)

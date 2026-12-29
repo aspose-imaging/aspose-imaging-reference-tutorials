@@ -182,20 +182,20 @@ Artık Aspose.Imaging for Java kullanarak EMF dosyalarını yüklemeyi, kırpmay
 
 ## SSS Bölümü
 
-1. **Büyük görselleri yönetmenin en iyi yolu nedir?**
-   - Verimli bellek yönetim tekniklerini kullanın ve rasterleştirme ayarlarını optimize edin.
-   
-2. **Aspose.Imaging Java için geçici lisansı nasıl alabilirim?**
-   - Başvurunuzu web sitelerinden yapın [Burada](https://purchase.aspose.com/temporary-license/).
+**Büyük görselleri yönetmenin en iyi yolu nedir?**  
+Verimli bellek yönetim tekniklerini kullanın ve rasterleştirme ayarlarını optimize edin.
 
-3. **Aspose.Imaging EMF ve PNG dışındaki formatları da işleyebilir mi?**
-   - Evet, JPEG, TIFF, BMP ve daha fazlası dahil olmak üzere çok çeşitli görüntü formatlarını destekler.
+**Aspose.Imaging Java için geçici lisansı nasıl alabilirim?**  
+Başvurunuzu web sitelerinden yapın [Burada](https://purchase.aspose.com/temporary-license/).
 
-4. **Aspose.Imaging kullanarak görüntü kırpmada karşılaşılan yaygın sorunlar nelerdir?**
-   - Hataları önlemek için kaydırma değerlerinin görüntü boyutlarını aşmamasına dikkat edin.
+**Aspose.Imaging EMF ve PNG dışındaki formatları da işleyebilir mi?**  
+Evet, JPEG, TIFF, BMP ve daha fazlası dahil olmak üzere çok çeşitli görüntü formatlarını destekler.
 
-5. **Aspose.Imaging'i mevcut bir Java projesine nasıl entegre edebilirim?**
-   - Bunu yapı sisteminize (Maven veya Gradle) bir bağımlılık olarak ekleyin ve geçerli bir lisansla başlatın.
+**Aspose.Imaging kullanarak görüntü kırpmada karşılaşılan yaygın sorunlar nelerdir?**  
+Hataları önlemek için kaydırma değerlerinin görüntü boyutlarını aşmamasına dikkat edin.
+
+**Aspose.Imaging'i mevcut bir Java projesine nasıl entegre edebilirim?**  
+Bunu yapı sisteminize (Maven veya Gradle) bir bağımlılık olarak ekleyin ve geçerli bir lisansla başlatın.
 
 ## Kaynaklar
 

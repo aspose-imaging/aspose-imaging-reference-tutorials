@@ -189,16 +189,20 @@ Considere explorar outros recursos do Aspose.Imaging para aprimorar ainda mais a
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Imaging .NET?**
-   - Uma biblioteca poderosa para lidar com diversas tarefas de processamento de imagens em aplicativos .NET.
-2. **Como lidar com erros durante a conversão de imagens?**
-   - Implemente blocos try-catch em torno de seções críticas para capturar e gerenciar exceções de forma eficaz.
-3. **Posso converter várias imagens simultaneamente?**
-   - Sim, gerenciando threads separados ou usando métodos assíncronos, você pode processar várias imagens simultaneamente.
-4. **Quais são os requisitos de sistema para executar o Aspose.Imaging?**
-   - Certifique-se de que o .NET Framework 4.6.1+ esteja instalado na sua máquina para compatibilidade com o Aspose.Imaging.
-5. **Como faço para atualizar para uma versão mais recente do Aspose.Imaging?**
-   - Use o Gerenciador de Pacotes NuGet no Visual Studio para atualizar para a versão mais recente.
+**O que é Aspose.Imaging .NET?**  
+Uma biblioteca poderosa para lidar com diversas tarefas de processamento de imagens em aplicativos .NET.
+
+**Como lidar com erros durante a conversão de imagens?**  
+Implemente blocos try-catch em torno de seções críticas para capturar e gerenciar exceções de forma eficaz.
+
+**Posso converter várias imagens simultaneamente?**  
+Sim, gerenciando threads separados ou usando métodos assíncronos, você pode processar várias imagens simultaneamente.
+
+**Quais são os requisitos de sistema para executar o Aspose.Imaging?**  
+Certifique-se de que o .NET Framework 4.6.1+ esteja instalado na sua máquina para compatibilidade com o Aspose.Imaging.
+
+**Como faço para atualizar para uma versão mais recente do Aspose.Imaging?**  
+Use o Gerenciador de Pacotes NuGet no Visual Studio para atualizar para a versão mais recente.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/imaging/net/)

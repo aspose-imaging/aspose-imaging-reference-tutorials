@@ -156,23 +156,6 @@ image.save(outFileName, new PngOptions() {
 | *Licensen har inte tillämpats* | Verifiera licensfilens sökväg och att `License`‑klassen initieras innan några bild‑anrop. |
 | *OutOfMemoryError* | Bearbeta filer sekventiellt och överväg att öka JVM‑heap‑storleken (`-Xmx`). |
 
-## Vanliga frågor
-
-1. **Hur får jag en tillfällig licens för Aspose.Imaging?**  
-   - Besök [tillfällig licenssida](https://purchase.aspose.com/temporary-license/) för att ansöka om en.
-
-2. **Kan jag konvertera bilder i bulk med Aspose.Imaging?**  
-   - Ja, du kan loopa igenom en katalog med ODG‑filer och tillämpa samma konverteringslogik på varje fil.
-
-3. **Vad händer om min PNG‑utdata inte har förväntad kvalitet?**  
-   - Granska rasteriseringsinställningarna (sidstorlek, DPI) och säkerställ att de matchar källans dimensioner.
-
-4. **Är Aspose.Imaging för Java gratis att använda?**  
-   - En provversion finns tillgänglig, men en licens krävs för full åtkomst till funktioner och produktionsanvändning.
-
-5. **Var kan jag hitta mer dokumentation om Aspose.Imaging?**  
-   - Omfattande guider och API‑referenser finns på [Aspose Documentation](https://reference.aspose.com/imaging/java/).
-
 ## Ytterligare vanliga frågor
 
 **Q: Kan jag använda denna kod i ett Maven‑projekt utan Gradle?**  
@@ -189,6 +172,21 @@ A: Inslå laddnings‑, rasteriserings‑ och sparlogiken i en loop som itererar
 
 **Q: Vilken version testades för den här handledningen?**  
 A: Koden testades med Aspose.Imaging för Java 25.5.
+
+**Q: Hur får jag en tillfällig licens för Aspose.Imaging?**  
+A: Besök [tillfällig licenssida](https://purchase.aspose.com/temporary-license/) för att ansöka om en.
+
+**Q: Kan jag konvertera bilder i bulk med Aspose.Imaging?**  
+A: Ja, du kan loopa igenom en katalog med ODG‑filer och tillämpa samma konverteringslogik på varje fil.
+
+**Q: Vad händer om min PNG‑utdata inte har förväntad kvalitet?**  
+A: Granska rasteriseringsinställningarna (sidstorlek, DPI) och säkerställ att de matchar källans dimensioner.
+
+**Q: Är Aspose.Imaging för Java gratis att använda?**  
+A: En provversion finns tillgänglig, men en licens krävs för full åtkomst till funktioner och produktionsanvändning.
+
+**Q: Var kan jag hitta mer dokumentation om Aspose.Imaging?**  
+A: Omfattande guider och API‑referenser finns på [Aspose Documentation](https://reference.aspose.com/imaging/java/).
 
 ## Resurser
 

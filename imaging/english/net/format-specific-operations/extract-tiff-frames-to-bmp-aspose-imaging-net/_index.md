@@ -153,16 +153,21 @@ You've now learned how to extract frames from a TIFF image and save them as BMP 
 **Next Steps**: Try integrating this feature into an existing project or explore additional Aspose.Imaging capabilities for more advanced image processing tasks.
 
 ## FAQ Section
-1. **What is the best way to handle large TIFF files?**
-   - Break down the file using frame extraction and process frames individually to manage memory usage effectively.
-2. **Can I extract non-standard TIFF formats?**
-   - Yes, Aspose.Imaging supports a wide range of TIFF formats; check documentation for specific cases.
-3. **How do I obtain a temporary license?**
-   - Visit [Aspose's temporary license page](https://purchase.aspose.com/temporary-license/) to request one.
-4. **What are the system requirements for using Aspose.Imaging?**
-   - Ensure you have .NET Framework or .NET Core/5+ installed on your system.
-5. **Is there a limit to the number of frames I can extract?**
-   - No inherent limit, but performance may vary based on image size and system resources.
+
+**What is the best way to handle large TIFF files?**  
+Break down the file using frame extraction and process frames individually to manage memory usage effectively.
+
+**Can I extract non-standard TIFF formats?**  
+Yes, Aspose.Imaging supports a wide range of TIFF formats; check documentation for specific cases.
+
+**How do I obtain a temporary license?**  
+Visit [Aspose's temporary license page](https://purchase.aspose.com/temporary-license/) to request one.
+
+**What are the system requirements for using Aspose.Imaging?**  
+Ensure you have .NET Framework or .NET Core/5+ installed on your system.
+
+**Is there a limit to the number of frames I can extract?**  
+No inherent limit, but performance may vary based on image size and system resources.
 
 ## Resources
 - [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/net/)

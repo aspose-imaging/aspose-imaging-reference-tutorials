@@ -142,20 +142,20 @@ Bu kılavuzu takip ederek, Aspose.Imaging for Java kullanarak SVG dosyalarını 
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Imaging nedir?**
-   - Java'da görüntü işleme için kapsamlı bir kütüphane olup, çok çeşitli görüntü formatlarını destekler.
-   
-2. **Aspose.Imaging için lisans nasıl alabilirim?**
-   - Ücretsiz denemeyle başlayın veya geçici bir lisans talep edin; satın alma seçenekleri web sitelerinde mevcuttur.
+**Java için Aspose.Imaging nedir?**  
+Java'da görüntü işleme için kapsamlı bir kütüphane olup, çok çeşitli görüntü formatlarını destekler.
 
-3. **Aspose.Imaging'i kullanarak diğer dosya türlerini dönüştürebilir miyim?**
-   - Evet, SVG ve HTML5 Canvas'ın ötesinde çok sayıda formatı destekler.
+**Aspose.Imaging için lisans nasıl alabilirim?**  
+Ücretsiz denemeyle başlayın veya geçici bir lisans talep edin; satın alma seçenekleri web sitelerinde mevcuttur.
 
-4. **Aspose.Imaging'i kullanmak için sistem gereksinimleri nelerdir?**
-   - Java'nın uyumlu bir sürümü (JDK) ve kodunuzu çalıştırabilecek bir geliştirme ortamı.
+**Aspose.Imaging'i kullanarak diğer dosya türlerini dönüştürebilir miyim?**  
+Evet, SVG ve HTML5 Canvas'ın ötesinde çok sayıda formatı destekler.
 
-5. **Görüntü dönüştürmeyle ilgili yaygın sorunları nasıl giderebilirim?**
-   - Hata mesajlarını inceleyin, doğru dosya yollarından emin olun ve Aspose.Imaging belgelerine veya forumlarına başvurun.
+**Aspose.Imaging'i kullanmak için sistem gereksinimleri nelerdir?**  
+Java'nın uyumlu bir sürümü (JDK) ve kodunuzu çalıştırabilecek bir geliştirme ortamı.
+
+**Görüntü dönüştürmeyle ilgili yaygın sorunları nasıl giderebilirim?**  
+Hata mesajlarını inceleyin, doğru dosya yollarından emin olun ve Aspose.Imaging belgelerine veya forumlarına başvurun.
 
 ## Kaynaklar
 

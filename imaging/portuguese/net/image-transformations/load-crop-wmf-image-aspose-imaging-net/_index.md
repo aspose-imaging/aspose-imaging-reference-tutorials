@@ -164,16 +164,21 @@ Ao seguir este tutorial, você aprendeu a carregar, recortar e converter imagens
 Os próximos passos podem incluir experimentar diferentes formatos de imagem suportados pelo Aspose.Imaging ou otimizar fluxos de trabalho para casos de uso específicos, como geração automatizada de relatórios.
 
 ## Seção de perguntas frequentes
-1. **que é um arquivo WMF?**
-   - Um Windows Metafile (WMF) é um formato de gráfico vetorial usado principalmente em aplicativos do Microsoft Windows.
-2. **Posso cortar formas não retangulares com o Aspose.Imaging?**
-   - O Aspose.Imaging suporta corte retangular para simplificar, mas você pode mascarar ou transformar imagens após o corte.
-3. **Como posso lidar com imagens grandes sem ficar sem memória?**
-   - Divida as operações em tarefas menores e descarte objetos prontamente para gerenciar recursos de forma eficaz.
-4. **O Aspose.Imaging é compatível com todas as versões do .NET?**
-   - Sim, ele é suportado na maioria das plataformas .NET modernas, incluindo .NET Core e .NET 5/6.
-5. **Quais são as opções de rasterização na conversão de imagens?**
-   - Essas configurações controlam como as imagens vetoriais são renderizadas em formatos raster, como PNG ou JPEG.
+
+**que é um arquivo WMF?**  
+Um Windows Metafile (WMF) é um formato de gráfico vetorial usado principalmente em aplicativos do Microsoft Windows.
+
+**Posso cortar formas não retangulares com o Aspose.Imaging?**  
+O Aspose.Imaging suporta corte retangular para simplificar, mas você pode mascarar ou transformar imagens após o corte.
+
+**Como posso lidar com imagens grandes sem ficar sem memória?**  
+Divida as operações em tarefas menores e descarte objetos prontamente para gerenciar recursos de forma eficaz.
+
+**O Aspose.Imaging é compatível com todas as versões do .NET?**  
+Sim, ele é suportado na maioria das plataformas .NET modernas, incluindo .NET Core e .NET 5/6.
+
+**Quais são as opções de rasterização na conversão de imagens?**  
+Essas configurações controlam como as imagens vetoriais são renderizadas em formatos raster, como PNG ou JPEG.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Imaging para .NET](https://reference.aspose.com/imaging/net/)

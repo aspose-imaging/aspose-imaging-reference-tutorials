@@ -131,20 +131,20 @@ Neste tutorial, exploramos como abrir e processar imagens usando fluxos com o As
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o principal benefício de usar fluxos para abrir imagens?**
-   - Os fluxos permitem processamento direto sem armazenamento intermediário, economizando tempo e recursos.
-   
-2. **Posso usar o Aspose.Imaging com outros frameworks Java como o Spring Boot?**
-   - Sim, a integração do Aspose.Imaging em um aplicativo Spring Boot segue práticas padrão de gerenciamento de dependências.
+**Qual é o principal benefício de usar fluxos para abrir imagens?**  
+Os fluxos permitem processamento direto sem armazenamento intermediário, economizando tempo e recursos.
 
-3. **Como lidar com arquivos de imagem grandes em ambientes com restrição de memória?**
-   - Use fluxos em buffer e processe imagens em blocos para otimizar o uso de memória.
+**Posso usar o Aspose.Imaging com outros frameworks Java como o Spring Boot?**  
+Sim, a integração do Aspose.Imaging em um aplicativo Spring Boot segue práticas padrão de gerenciamento de dependências.
 
-4. **Quais são os formatos de imagem suportados pelo Aspose.Imaging para Java?**
-   - O Aspose.Imaging suporta uma ampla variedade de formatos, incluindo BMP, JPEG, PNG, GIF, TIFF e muito mais.
+**Como lidar com arquivos de imagem grandes em ambientes com restrição de memória?**  
+Use fluxos em buffer e processe imagens em blocos para otimizar o uso de memória.
 
-5. **É possível modificar uma imagem antes de salvá-la novamente no disco?**
-   - Com certeza! Use os métodos de manipulação do Aspose.Imaging para editar imagens após carregá-las de fluxos.
+**Quais são os formatos de imagem suportados pelo Aspose.Imaging para Java?**  
+O Aspose.Imaging suporta uma ampla variedade de formatos, incluindo BMP, JPEG, PNG, GIF, TIFF e muito mais.
+
+**É possível modificar uma imagem antes de salvá-la novamente no disco?**  
+Com certeza! Use os métodos de manipulação do Aspose.Imaging para editar imagens após carregá-las de fluxos.
 
 ## Recursos
 

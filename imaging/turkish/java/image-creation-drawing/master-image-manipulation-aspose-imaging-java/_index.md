@@ -181,20 +181,20 @@ Tebrikler! Aspose.Imaging for Java kullanarak görüntüleri nasıl yükleyeceğ
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Imaging'i nasıl yüklerim?**
-   - Maven/Gradle bağımlılığını ekleyin veya doğrudan şuradan indirin: [sürüm sayfası](https://releases.aspose.com/imaging/java/).
+**Java için Aspose.Imaging'i nasıl yüklerim?**  
+Maven/Gradle bağımlılığını ekleyin veya doğrudan şuradan indirin: [sürüm sayfası](https://releases.aspose.com/imaging/java/).
 
-2. **Aspose.Imaging'i ticari bir projede kullanabilir miyim?**
-   - Evet, ancak bir lisans satın almanız gerekecek.
+**Aspose.Imaging'i ticari bir projede kullanabilir miyim?**  
+Evet, ancak bir lisans satın almanız gerekecek.
 
-3. **Aspose.Imaging tüm Java sürümleriyle uyumlu mudur?**
-   - Genel olarak modern JDK'larla uyumludur; özel gereksinimler için dokümanları inceleyin.
+**Aspose.Imaging tüm Java sürümleriyle uyumlu mudur?**  
+Genel olarak modern JDK'larla uyumludur; özel gereksinimler için dokümanları inceleyin.
 
-4. **Aspose.Imaging hangi dosya formatlarını destekliyor?**
-   - JPEG, PNG, TIFF ve daha fazlası dahil olmak üzere 50'den fazla resim formatını destekler.
+**Aspose.Imaging hangi dosya formatlarını destekliyor?**  
+JPEG, PNG, TIFF ve daha fazlası dahil olmak üzere 50'den fazla resim formatını destekler.
 
-5. **Sorunlarla karşılaşırsam nasıl yardım alabilirim?**
-   - Ziyaret etmek [Aspose'nin forumu](https://forum.aspose.com/c/imaging/14) destek ve topluluk tavsiyesi için.
+**Sorunlarla karşılaşırsam nasıl yardım alabilirim?**  
+Ziyaret etmek [Aspose'nin forumu](https://forum.aspose.com/c/imaging/14) destek ve topluluk tavsiyesi için.
 
 ## Kaynaklar
 

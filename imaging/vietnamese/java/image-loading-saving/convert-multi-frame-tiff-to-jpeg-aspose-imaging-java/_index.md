@@ -229,20 +229,20 @@ Bạn đã sẵn sàng triển khai giải pháp này chưa? Hãy thử và xem 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging cho Java là gì?**  
-   Đây là thư viện toàn diện được thiết kế để xử lý hình ảnh mạnh mẽ trong các ứng dụng Java, hỗ trợ nhiều định dạng bao gồm TIFF và JPEG.
+**Aspose.Imaging cho Java là gì?**  
+Đây là thư viện toàn diện được thiết kế để xử lý hình ảnh mạnh mẽ trong các ứng dụng Java, hỗ trợ nhiều định dạng bao gồm TIFF và JPEG.
 
-2. **Tôi có thể chuyển đổi các định dạng hình ảnh khác bằng Aspose.Imaging không?**  
-   Có, Aspose.Imaging hỗ trợ nhiều định dạng khác nhau, ngoài TIFF và JPEG, như PNG, BMP, GIF, v.v.
+**Tôi có thể chuyển đổi các định dạng hình ảnh khác bằng Aspose.Imaging không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng khác nhau, ngoài TIFF và JPEG, như PNG, BMP, GIF, v.v.
 
-3. **Yêu cầu hệ thống để sử dụng Aspose.Imaging trong Java là gì?**  
-   Thư viện này yêu cầu Java 8 trở lên để chạy hiệu quả.
+**Yêu cầu hệ thống để sử dụng Aspose.Imaging trong Java là gì?**  
+Thư viện này yêu cầu Java 8 trở lên để chạy hiệu quả.
 
-4. **Làm thế nào để xử lý các tệp TIFF lớn mà không gặp phải vấn đề về bộ nhớ?**  
-   Xử lý từng khung hình một và đảm bảo JVM của bạn có đủ không gian heap được cấu hình để quản lý các hình ảnh lớn một cách hiệu quả.
+**Làm thế nào để xử lý các tệp TIFF lớn mà không gặp phải vấn đề về bộ nhớ?**  
+Xử lý từng khung hình một và đảm bảo JVM của bạn có đủ không gian heap được cấu hình để quản lý các hình ảnh lớn một cách hiệu quả.
 
-5. **Có hỗ trợ xử lý hàng loạt nhiều tệp TIFF không?**  
-   Hoàn toàn có thể! Bạn có thể lặp qua các thư mục chứa nhiều tệp TIFF và áp dụng cùng một logic chuyển đổi cho từng tệp theo trình tự.
+**Có hỗ trợ xử lý hàng loạt nhiều tệp TIFF không?**  
+Hoàn toàn có thể! Bạn có thể lặp qua các thư mục chứa nhiều tệp TIFF và áp dụng cùng một logic chuyển đổi cho từng tệp theo trình tự.
 
 ## Tài nguyên
 

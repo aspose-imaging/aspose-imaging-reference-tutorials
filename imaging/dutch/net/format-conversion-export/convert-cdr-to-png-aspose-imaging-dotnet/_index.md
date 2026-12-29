@@ -151,16 +151,20 @@ In deze tutorial heb je geleerd hoe je CDR-bestanden naar PNG converteert met As
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Imaging?**
-   - Een uitgebreide bibliotheek voor beeldverwerking in .NET, met ondersteuning voor een breed scala aan formaten, waaronder CDR en PNG.
-2. **Is het mogelijk om andere vectorformaten met deze methode te converteren?**
-   - Ja, Aspose.Imaging ondersteunt verschillende vectorbestandsformaten naast CDR, zoals AI en SVG.
-3. **Kan ik Aspose.Imaging gebruiken voor commerciële projecten?**
-   - Absoluut! Na het verkrijgen van een licentie kunt u Aspose.Imaging integreren in zowel open-source als commerciële applicaties.
-4. **Hoe kan ik efficiënt grote batchconversies verwerken?**
-   - Maak gebruik van multithreading- of async-methoden om afbeeldingen parallel te verwerken en zo de totale conversietijd te verkorten.
-5. **Wat moet ik doen als mijn PNG-uitvoer na de conversie niet transparant genoeg is?**
-   - Ervoor zorgen `PngOptions.ColorType` is ingesteld op `TruecolorWithAlpha` om de transparantie van het CDR-bestand te behouden.
+**Wat is Aspose.Imaging?**  
+Een uitgebreide bibliotheek voor beeldverwerking in .NET, met ondersteuning voor een breed scala aan formaten, waaronder CDR en PNG.
+
+**Is het mogelijk om andere vectorformaten met deze methode te converteren?**  
+Ja, Aspose.Imaging ondersteunt verschillende vectorbestandsformaten naast CDR, zoals AI en SVG.
+
+**Kan ik Aspose.Imaging gebruiken voor commerciële projecten?**  
+Absoluut! Na het verkrijgen van een licentie kunt u Aspose.Imaging integreren in zowel open-source als commerciële applicaties.
+
+**Hoe kan ik efficiënt grote batchconversies verwerken?**  
+Maak gebruik van multithreading- of async-methoden om afbeeldingen parallel te verwerken en zo de totale conversietijd te verkorten.
+
+**Wat moet ik doen als mijn PNG-uitvoer na de conversie niet transparant genoeg is?**  
+Ervoor zorgen `PngOptions.ColorType` is ingesteld op `TruecolorWithAlpha` om de transparantie van het CDR-bestand te behouden.
 
 ## Bronnen
 

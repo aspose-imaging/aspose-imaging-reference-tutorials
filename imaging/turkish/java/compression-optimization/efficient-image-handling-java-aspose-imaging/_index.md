@@ -239,19 +239,17 @@ C4: `PngOptions`, `JpegOptions` gibi belirli seçenek sınıflarını kullanarak
 **S5: Görüntü işleme uygulamam yavaşsa ne yapmalıyım?**  
 C5: Görüntüleri yükledikten sonra önbelleğe aldığınızdan, orantılı yöntemlerle verimli bir şekilde yeniden boyutlandırdığınızdan ve kaynakları zamanında serbest bırakarak belleği etkili yönettiğinizden emin olun.
 
-## Sıkça Sorulan Sorular
+**S6: Aspose.Imaging büyük ölçekli toplu işleme için uygun mu?**  
+C6: Kesinlikle. Önbellekleme ve akış API'lerini birleştirerek, minimum bellek yüküyle binlerce görüntüyü işleyebilirsiniz.
 
-**S: Aspose.Imaging büyük ölçekli toplu işleme için uygun mu?**  
-C: Kesinlikle. Önbellekleme ve akış API'lerini birleştirerek, minimum bellek yüküyle binlerce görüntüyü işleyebilirsiniz.
+**S7: Kütüphane animasyonlu GIF yeniden boyutlandırmayı destekliyor mu?**  
+C7: Evet, Aspose.Imaging, yeniden boyutlandırma sırasında çerçeve verilerini koruyarak animasyonlu formatları işleyebilir.
 
-**S: Kütüphane animasyonlu GIF yeniden boyutlandırmayı destekliyor mu?**  
-C: Evet, Aspose.Imaging, yeniden boyutlandırma sırasında çerçeve verilerini koruyarak animasyonlu formatları işleyebilir.
+**S8: Bu iş akışını bir Spring Boot servisine entegre edebilir miyim?**  
+C8: Elbette. Görüntü işleme kodunu bir servis bean'ine enjekte edin ve anlık optimizasyon için REST uç noktaları sunun.
 
-**S: Bu iş akışını bir Spring Boot servisine entegre edebilir miyim?**  
-C: Elbette. Görüntü işleme kodunu bir servis bean'ine enjekte edin ve anlık optimizasyon için REST uç noktaları sunun.
-
-**S: Geliştirme ve üretim için lisans kısıtlamaları var mı?**  
-C: Ücretsiz deneme sürümü geliştirme ve test için sınırsızdır. Üretim dağıtımları için satın alınmış bir lisans veya kısa vadeli değerlendirme için geçici bir lisans gerekir.
+**S9: Geliştirme ve üretim için lisans kısıtlamaları var mı?**  
+C9: Ücretsiz deneme sürümü geliştirme ve test için sınırsızdır. Üretim dağıtımları için satın alınmış bir lisans veya kısa vadeli değerlendirme için geçici bir lisans gerekir.
 
 ## Sonuç
 

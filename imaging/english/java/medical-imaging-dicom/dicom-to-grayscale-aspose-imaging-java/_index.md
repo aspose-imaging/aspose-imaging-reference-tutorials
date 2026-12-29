@@ -133,20 +133,20 @@ Grayscaling DICOM images with Aspose.Imaging Java is a straightforward process t
 
 ## FAQ Section
 
-**Q1: What are the system requirements for using Aspose.Imaging Java?**
-- Requires JDK 8 or higher and can run on any platform supported by Java.
+**Q1: What are the system requirements for using Aspose.Imaging Java?**  
+Requires JDK 8 or higher and can run on any platform supported by Java.
 
-**Q2: Can I process non-DICOM images with this setup?**
-- Yes, Aspose.Imaging supports various image formats beyond DICOM.
+**Q2: Can I process non-DICOM images with this setup?**  
+Yes, Aspose.Imaging supports various image formats beyond DICOM.
 
-**Q3: How do I handle large image files efficiently?**
-- Utilize batch processing and optimize memory usage as discussed in the performance section.
+**Q3: How do I handle large image files efficiently?**  
+Utilize batch processing and optimize memory usage as discussed in the performance section.
 
-**Q4: What licensing options are available for Aspose.Imaging Java?**
-- Options include a free trial, temporary license for evaluation, or purchasing a full license.
+**Q4: What licensing options are available for Aspose.Imaging Java?**  
+Options include a free trial, temporary license for evaluation, or purchasing a full license.
 
-**Q5: Are there any limitations to the grayscaling feature?**
-- The feature is generally robust but always test with your specific image types and data.
+**Q5: Are there any limitations to the grayscaling feature?**  
+The feature is generally robust but always test with your specific image types and data.
 
 ## Resources
 

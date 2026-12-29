@@ -105,16 +105,22 @@ Estas características se pueden integrar perfectamente en varios sistemas, como
 En este tutorial, aprendió a usar Aspose.Imaging para .NET para cargar y almacenar imágenes en caché de forma eficiente mientras aplica la binarización de umbral de Otsu. Estas técnicas mejoran el rendimiento y la claridad de las imágenes en sus aplicaciones.
 Para explorar más a fondo, profundice en la extensa documentación de Aspose.Imaging o experimente con otras funciones de procesamiento de imágenes disponibles dentro de la biblioteca.
 ## Sección de preguntas frecuentes
-**1. ¿Qué es Aspose.Imaging para .NET?**
+
+**1. ¿Qué es Aspose.Imaging para .NET?**  
 Aspose.Imaging para .NET es una biblioteca sólida diseñada para manejar diversas tareas de procesamiento de imágenes de manera eficiente en aplicaciones .NET.
-**2. ¿Cómo almaceno en caché una imagen usando Aspose.Imaging?**
+
+**2. ¿Cómo almaceno en caché una imagen usando Aspose.Imaging?**  
 Comprueba si una imagen está almacenada en caché con `IsCached` y uso `CacheData()` para almacenarlo temporalmente.
-**3. ¿Qué hace el umbral de Otsu?**
+
+**3. ¿Qué hace el umbral de Otsu?**  
 El umbral de Otsu convierte las imágenes en escala de grises en formato binario, mejorando el contraste para un mejor análisis.
-**4. ¿Puedo aplicar binarización a imágenes que no sean en escala de grises?**
+
+**4. ¿Puedo aplicar binarización a imágenes que no sean en escala de grises?**  
 Sí, pero primero deben convertirse a escala de grises utilizando las funcionalidades de conversión de Aspose.Imaging.
-**5. ¿Cuáles son los beneficios de utilizar imágenes almacenadas en caché en aplicaciones .NET?**
+
+**5. ¿Cuáles son los beneficios de utilizar imágenes almacenadas en caché en aplicaciones .NET?**  
 El almacenamiento en caché reduce los tiempos de carga y el uso de recursos, mejorando significativamente el rendimiento de la aplicación.
+
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Imaging para .NET](https://reference.aspose.com/imaging/net/)
 - **Descargar**: [Lanzamientos de Aspose.Imaging para .NET](https://releases.aspose.com/imaging/net/)

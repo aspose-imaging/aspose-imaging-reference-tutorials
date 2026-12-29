@@ -150,20 +150,20 @@ Siap untuk mulai menerapkan? Terjunlah ke dunia pemrosesan gambar dengan percaya
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging untuk Java?**  
-   Pustaka yang hebat untuk manipulasi gambar dalam aplikasi Java.
+**Apa itu Aspose.Imaging untuk Java?**  
+Pustaka yang hebat untuk manipulasi gambar dalam aplikasi Java.
 
-2. **Bagaimana cara menggabungkan lebih dari dua gambar?**  
-   Perluas logika gambar dengan memuat dan memposisikan gambar tambahan sesuai kebutuhan.
+**Bagaimana cara menggabungkan lebih dari dua gambar?**  
+Perluas logika gambar dengan memuat dan memposisikan gambar tambahan sesuai kebutuhan.
 
-3. **Bisakah saya menggunakan ini dengan format gambar lain?**  
-   Ya, Aspose.Imaging mendukung berbagai format selain JPEG.
+**Bisakah saya menggunakan ini dengan format gambar lain?**  
+Ya, Aspose.Imaging mendukung berbagai format selain JPEG.
 
-4. **Apa yang harus saya lakukan jika aplikasi saya mogok akibat masalah memori?**  
-   Pastikan manajemen sumber daya yang efisien dengan menutup semua `Image` kejadian setelah pemrosesan.
+**Apa yang harus saya lakukan jika aplikasi saya mogok akibat masalah memori?**  
+Pastikan manajemen sumber daya yang efisien dengan menutup semua `Image` kejadian setelah pemrosesan.
 
-5. **Di mana saya dapat menemukan dokumentasi lebih lanjut?**  
-   Kunjungi [Dokumentasi Aspose.Imaging untuk Java](https://reference.aspose.com/imaging/java/) untuk informasi dan contoh terperinci.
+**Di mana saya dapat menemukan dokumentasi lebih lanjut?**  
+Kunjungi [Dokumentasi Aspose.Imaging untuk Java](https://reference.aspose.com/imaging/java/) untuk informasi dan contoh terperinci.
 
 ## Sumber daya
 

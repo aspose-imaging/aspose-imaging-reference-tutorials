@@ -150,20 +150,20 @@ Ya dominas los conceptos básicos de la combinación de imágenes con Aspose.Ima
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Imaging para Java?**  
-   Una potente biblioteca para la manipulación de imágenes en aplicaciones Java.
+**¿Qué es Aspose.Imaging para Java?**  
+Una potente biblioteca para la manipulación de imágenes en aplicaciones Java.
 
-2. **¿Cómo combino más de dos imágenes?**  
-   Amplíe la lógica del dibujo cargando y posicionando imágenes adicionales según sea necesario.
+**¿Cómo combino más de dos imágenes?**  
+Amplíe la lógica del dibujo cargando y posicionando imágenes adicionales según sea necesario.
 
-3. **¿Puedo usar esto con otros formatos de imagen?**  
-   Sí, Aspose.Imaging admite varios formatos además de JPEG.
+**¿Puedo usar esto con otros formatos de imagen?**  
+Sí, Aspose.Imaging admite varios formatos además de JPEG.
 
-4. **¿Qué debo hacer si mi aplicación falla debido a problemas de memoria?**  
-   Asegúrese de gestionar eficientemente los recursos cerrando todos `Image` instancias después del procesamiento.
+**¿Qué debo hacer si mi aplicación falla debido a problemas de memoria?**  
+Asegúrese de gestionar eficientemente los recursos cerrando todos `Image` instancias después del procesamiento.
 
-5. **¿Dónde puedo encontrar más documentación?**  
-   Visita el [Documentación de Aspose.Imaging para Java](https://reference.aspose.com/imaging/java/) para obtener información detallada y ejemplos.
+**¿Dónde puedo encontrar más documentación?**  
+Visita el [Documentación de Aspose.Imaging para Java](https://reference.aspose.com/imaging/java/) para obtener información detallada y ejemplos.
 
 ## Recursos
 

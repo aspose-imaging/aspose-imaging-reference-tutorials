@@ -144,20 +144,20 @@ Dalam tutorial ini, kami mengeksplorasi cara memuat dan menyimpan gambar TIFF se
 
 ## Bagian FAQ
 
-1. **Apa kegunaan utama Aspose.Imaging Java?**
-   - Digunakan untuk pemrosesan gambar tingkat lanjut, termasuk memuat, memanipulasi, dan menyimpan gambar dalam berbagai format.
+**Apa kegunaan utama Aspose.Imaging Java?**  
+Digunakan untuk pemrosesan gambar tingkat lanjut, termasuk memuat, memanipulasi, dan menyimpan gambar dalam berbagai format.
 
-2. **Bagaimana cara menangani file TIFF berukuran besar secara efisien?**
-   - Memanfaatkan metode yang hemat memori seperti streaming dan pemrosesan batch.
+**Bagaimana cara menangani file TIFF berukuran besar secara efisien?**  
+Memanfaatkan metode yang hemat memori seperti streaming dan pemrosesan batch.
 
-3. **Bisakah saya menggunakan Aspose.Imaging Java tanpa lisensi?**
-   - Ya, tetapi ada batasannya. Pertimbangkan untuk mengajukan lisensi sementara atau penuh untuk mendapatkan kemampuan yang lebih luas.
+**Bisakah saya menggunakan Aspose.Imaging Java tanpa lisensi?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk mengajukan lisensi sementara atau penuh untuk mendapatkan kemampuan yang lebih luas.
 
-4. **Format lain apa yang didukung Aspose.Imaging?**
-   - Mendukung banyak format gambar termasuk PNG, JPEG, BMP, dan banyak lagi.
+**Format lain apa yang didukung Aspose.Imaging?**  
+Mendukung banyak format gambar termasuk PNG, JPEG, BMP, dan banyak lagi.
 
-5. **Di mana saya dapat menemukan dokumentasi lebih lanjut tentang konfigurasi TiffOptions?**
-   - Kunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/java/) untuk panduan terperinci dan referensi API.
+**Di mana saya dapat menemukan dokumentasi lebih lanjut tentang konfigurasi TiffOptions?**  
+Kunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/java/) untuk panduan terperinci dan referensi API.
 
 ## Sumber daya
 

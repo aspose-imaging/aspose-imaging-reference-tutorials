@@ -176,7 +176,9 @@ Dalam tutorial ini, kami mengeksplorasi cara menggunakan Aspose.Imaging untuk .N
 Siap untuk mencobanya? Terapkan solusi ini pada proyek Anda berikutnya dan lihat perbedaannya!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Imaging untuk .NET?**
-   - Pustaka yang canggih untuk memproses gambar, termasuk menggambar teks dengan berbagai perataan.
-2. **Bagaimana cara mengatur Aspose.Imaging untuk .NET?**
-   - Instal melalui NuGet Package Manager atau CLI seperti yang dijelaskan di bagian pengaturan.
+
+**Apa itu Aspose.Imaging untuk .NET?**  
+Pustaka yang canggih untuk memproses gambar, termasuk menggambar teks dengan berbagai perataan.
+
+**Bagaimana cara mengatur Aspose.Imaging untuk .NET?**  
+Instal melalui NuGet Package Manager atau CLI seperti yang dijelaskan di bagian pengaturan.

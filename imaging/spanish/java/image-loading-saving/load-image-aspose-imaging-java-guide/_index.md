@@ -152,20 +152,20 @@ Te animamos a probar esta solución y a explorar las funcionalidades más avanza
 
 ## Sección de preguntas frecuentes (H2)
 
-**1. ¿Cuál es la versión mínima de Java requerida para Aspose.Imaging?**
-- Necesita al menos Java 8 para utilizar Aspose.Imaging para Java de manera efectiva.
+**1. ¿Cuál es la versión mínima de Java requerida para Aspose.Imaging?**  
+Necesita al menos Java 8 para utilizar Aspose.Imaging para Java de manera efectiva.
 
-**2. ¿Cómo puedo manejar excepciones cuando falla la carga de una imagen?**
-- Utilice bloques try-catch alrededor del código de carga de imágenes para capturar y responder a cualquier excepción.
+**2. ¿Cómo puedo manejar excepciones cuando falla la carga de una imagen?**  
+Utilice bloques try-catch alrededor del código de carga de imágenes para capturar y responder a cualquier excepción.
 
-**3. ¿Puedo cargar imágenes desde una URL usando Aspose.Imaging?**
-- Sí, pero primero debes descargar la imagen ya que Aspose.Imaging opera en rutas de archivos.
+**3. ¿Puedo cargar imágenes desde una URL usando Aspose.Imaging?**  
+Sí, pero primero debes descargar la imagen ya que Aspose.Imaging opera en rutas de archivos.
 
-**4. ¿Existe soporte para el procesamiento por lotes de varias imágenes a la vez?**
-- Si bien la carga individual es sencilla, considere scripts o bucles personalizados para manejar múltiples archivos de manera eficiente.
+**4. ¿Existe soporte para el procesamiento por lotes de varias imágenes a la vez?**  
+Si bien la carga individual es sencilla, considere scripts o bucles personalizados para manejar múltiples archivos de manera eficiente.
 
-**5. ¿Dónde puedo encontrar tutoriales más avanzados sobre Aspose.Imaging?**
-- Visita [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/java/) para guías completas y ejemplos.
+**5. ¿Dónde puedo encontrar tutoriales más avanzados sobre Aspose.Imaging?**  
+Visita [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/java/) para guías completas y ejemplos.
 
 ## Recursos
 

@@ -139,20 +139,20 @@ Prêt à mettre en œuvre cette solution ? Approfondissez vos connaissances en 
 
 ## Section FAQ
 
-1. **Quel est l’avantage d’utiliser la compression AdobeDeflate pour les images TIFF ?**  
-   - Il offre un équilibre entre l'efficacité de la compression et la qualité de l'image, ce qui le rend idéal pour diverses applications.
+**Quel est l’avantage d’utiliser la compression AdobeDeflate pour les images TIFF ?**  
+Il offre un équilibre entre l'efficacité de la compression et la qualité de l'image, ce qui le rend idéal pour diverses applications.
 
-2. **Comment gérer les fichiers TIFF volumineux pour éviter les problèmes de mémoire ?**  
-   - Traitez l'image par morceaux ou utilisez les techniques de streaming fournies par Aspose.Imaging.
+**Comment gérer les fichiers TIFF volumineux pour éviter les problèmes de mémoire ?**  
+Traitez l'image par morceaux ou utilisez les techniques de streaming fournies par Aspose.Imaging.
 
-3. **Puis-je configurer d'autres paramètres photométriques en dehors de la palette ?**  
-   - Oui, explorez `TiffPhotometrics` pour des options comme MinIsBlack et RGB qui répondent à différents besoins.
+**Puis-je configurer d'autres paramètres photométriques en dehors de la palette ?**  
+Oui, explorez `TiffPhotometrics` pour des options comme MinIsBlack et RGB qui répondent à différents besoins.
 
-4. **Que faire si mon fichier TIFF ne se charge pas correctement ?**  
-   - Assurez-vous que le chemin est correct et vérifiez si le format d'image est pris en charge par Aspose.Imaging.
+**Que faire si mon fichier TIFF ne se charge pas correctement ?**  
+Assurez-vous que le chemin est correct et vérifiez si le format d'image est pris en charge par Aspose.Imaging.
 
-5. **Comment intégrer ces méthodes dans une application Web ?**  
-   - Utilisez des servlets ou des frameworks comme Spring Boot pour gérer le traitement des images dans vos applications Web basées sur Java.
+**Comment intégrer ces méthodes dans une application Web ?**  
+Utilisez des servlets ou des frameworks comme Spring Boot pour gérer le traitement des images dans vos applications Web basées sur Java.
 
 ## Ressources
 

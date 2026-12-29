@@ -167,20 +167,20 @@ Bu çözümleri bugün projelerinize uygulamaya çalışın!
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for .NET nedir?**
-   - .NET uygulamalarında görüntüleri işlemek için güçlü bir kütüphanedir ve TIFF de dahil olmak üzere birden fazla formatı destekler.
+**Aspose.Imaging for .NET nedir?**  
+.NET uygulamalarında görüntüleri işlemek için güçlü bir kütüphanedir ve TIFF de dahil olmak üzere birden fazla formatı destekler.
 
-2. **Bir resim yüklenirken arabellek boyutu ipucu nasıl ayarlanır?**
-   - Kullanmak `LoadOptions { BufferSizeHint = <size> }` ararken `Image.Load`.
+**Bir resim yüklenirken arabellek boyutu ipucu nasıl ayarlanır?**  
+Kullanmak `LoadOptions { BufferSizeHint = <size> }` ararken `Image.Load`.
 
-3. **Aspose.Imaging TIFF dışında diğer resim formatlarını da işleyebilir mi?**
-   - Evet, JPEG, PNG, BMP ve daha fazlası dahil olmak üzere çok çeşitli resim formatlarını destekler.
+**Aspose.Imaging TIFF dışında diğer resim formatlarını da işleyebilir mi?**  
+Evet, JPEG, PNG, BMP ve daha fazlası dahil olmak üzere çok çeşitli resim formatlarını destekler.
 
-4. **Aspose.Imaging'i kullanmanın herhangi bir maliyeti var mı?**
-   - Ücretsiz denemeyle başlayabilirsiniz, ancak tüm özelliklerden yararlanmak için lisans satın almanız gerekebilir.
+**Aspose.Imaging'i kullanmanın herhangi bir maliyeti var mı?**  
+Ücretsiz denemeyle başlayabilirsiniz, ancak tüm özelliklerden yararlanmak için lisans satın almanız gerekebilir.
 
-5. **TIFF resimlerini varsayılan seçeneklerle kaydetmenin faydaları nelerdir?**
-   - Kapsamlı bir yapılandırmaya ihtiyaç duymadan görsellerinizin uyumluluğunu ve kalitesini korumasını sağlar.
+**TIFF resimlerini varsayılan seçeneklerle kaydetmenin faydaları nelerdir?**  
+Kapsamlı bir yapılandırmaya ihtiyaç duymadan görsellerinizin uyumluluğunu ve kalitesini korumasını sağlar.
 
 ## Kaynaklar
 - [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/)

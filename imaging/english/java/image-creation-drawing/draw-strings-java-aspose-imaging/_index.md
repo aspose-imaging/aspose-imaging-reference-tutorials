@@ -184,20 +184,20 @@ You now have the knowledge to draw strings with different alignments on images u
 
 ## FAQ Section
 
-1. **What is Aspose.Imaging for Java?**
-   - A library for advanced image processing and manipulation tasks in Java applications.
+**What is Aspose.Imaging for Java?**  
+A library for advanced image processing and manipulation tasks in Java applications.
 
-2. **How do I change the font size dynamically?**
-   - Use different values in the `fontSizes` array to adjust text dimensions as needed.
+**How do I change the font size dynamically?**  
+Use different values in the `fontSizes` array to adjust text dimensions as needed.
 
-3. **Can I use custom fonts with this code?**
-   - Yes, ensure your custom fonts are installed on the system or include them in your project resources.
+**Can I use custom fonts with this code?**  
+Yes, ensure your custom fonts are installed on the system or include them in your project resources.
 
-4. **What if my image output is blurry?**
-   - Check your image resolution settings and ensure high-quality rendering options are enabled.
+**What if my image output is blurry?**  
+Check your image resolution settings and ensure high-quality rendering options are enabled.
 
-5. **Is it possible to align text vertically as well?**
-   - While this tutorial focuses on horizontal alignment, explore `StringFormatFlags` for additional formatting capabilities.
+**Is it possible to align text vertically as well?**  
+While this tutorial focuses on horizontal alignment, explore `StringFormatFlags` for additional formatting capabilities.
 
 ## Resources
 

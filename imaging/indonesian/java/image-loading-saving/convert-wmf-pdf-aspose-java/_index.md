@@ -176,20 +176,20 @@ Dalam tutorial ini, Anda telah mempelajari cara mengonversi file WMF ke PDF meng
 
 ## Bagian FAQ
 
-1. **Bagaimana jika hasil keluaran PDF terlihat terdistorsi?**
-   - Pastikan dimensi rasterisasi sesuai dengan rasio aspek file WMF Anda.
-   
-2. **Bisakah saya mengonversi format vektor lain menggunakan Aspose.Imaging?**
-   - Ya, Aspose.Imaging mendukung berbagai format gambar dan vektor.
+**Bagaimana jika hasil keluaran PDF terlihat terdistorsi?**  
+Pastikan dimensi rasterisasi sesuai dengan rasio aspek file WMF Anda.
 
-3. **Bagaimana cara mengubah warna latar belakang pada keluaran PDF?**
-   - Menggunakan `wmfRasterizationOptions.setBackgroundColor(Color.YOUR_CHOICE)` untuk menyesuaikan.
+**Bisakah saya mengonversi format vektor lain menggunakan Aspose.Imaging?**  
+Ya, Aspose.Imaging mendukung berbagai format gambar dan vektor.
 
-4. **Mungkinkah mengonversi beberapa file WMF secara batch?**
-   - Ya, Anda dapat mengulang direktori file WMF dan menerapkan proses konversi yang sama.
+**Bagaimana cara mengubah warna latar belakang pada keluaran PDF?**  
+Menggunakan `wmfRasterizationOptions.setBackgroundColor(Color.YOUR_CHOICE)` untuk menyesuaikan.
 
-5. **Bagaimana cara menangani kesalahan saat memuat atau menyimpan gambar?**
-   - Terapkan blok try-catch di sekitar operasi file Anda untuk mengelola pengecualian dengan baik.
+**Mungkinkah mengonversi beberapa file WMF secara batch?**  
+Ya, Anda dapat mengulang direktori file WMF dan menerapkan proses konversi yang sama.
+
+**Bagaimana cara menangani kesalahan saat memuat atau menyimpan gambar?**  
+Terapkan blok try-catch di sekitar operasi file Anda untuk mengelola pengecualian dengan baik.
 
 ## Sumber daya
 

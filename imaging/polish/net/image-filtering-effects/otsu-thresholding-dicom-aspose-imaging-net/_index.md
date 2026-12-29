@@ -142,16 +142,21 @@ Opanowałeś już stosowanie binaryzacji progowej Otsu na obrazach DICOM przy u�
 Poznaj dodatkowe funkcje Aspose.Imaging, aby jeszcze bardziej udoskonalić swoje projekty lub zintegrować to rozwiązanie z większymi procesami pracy.
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Imaging za darmo?**
-   - Tak, dostępna jest bezpłatna wersja próbna. Jednak do użytku komercyjnego musisz kupić licencję.
-2. **Jakie formaty obrazów obsługuje Aspose.Imaging?**
-   - Obsługuje ponad 20 formatów obrazów, w tym DICOM, BMP, PNG i inne.
-3. **Czy .NET Core jest obsługiwany?**
-   - Tak, Aspose.Imaging jest kompatybilny zarówno z .NET Framework, jak i .NET Core.
-4. **Jak radzić sobie z dużymi obrazami, nie wyczerpując przy tym pamięci?**
-   - Wykorzystaj wbudowane techniki zarządzania pamięcią Aspose w celu optymalizacji wydajności.
-5. **Czy można to zintegrować z istniejącymi systemami?**
-   - Oczywiście! Aspose.Imaging można łatwo włączyć do różnych aplikacji, zwiększając obecne możliwości przetwarzania obrazu.
+
+**Czy mogę używać Aspose.Imaging za darmo?**  
+Tak, dostępna jest bezpłatna wersja próbna. Jednak do użytku komercyjnego musisz kupić licencję.
+
+**Jakie formaty obrazów obsługuje Aspose.Imaging?**  
+Obsługuje ponad 20 formatów obrazów, w tym DICOM, BMP, PNG i inne.
+
+**Czy .NET Core jest obsługiwany?**  
+Tak, Aspose.Imaging jest kompatybilny zarówno z .NET Framework, jak i .NET Core.
+
+**Jak radzić sobie z dużymi obrazami, nie wyczerpując przy tym pamięci?**  
+Wykorzystaj wbudowane techniki zarządzania pamięcią Aspose w celu optymalizacji wydajności.
+
+**Czy można to zintegrować z istniejącymi systemami?**  
+Oczywiście! Aspose.Imaging można łatwo włączyć do różnych aplikacji, zwiększając obecne możliwości przetwarzania obrazu.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/imaging/net/)

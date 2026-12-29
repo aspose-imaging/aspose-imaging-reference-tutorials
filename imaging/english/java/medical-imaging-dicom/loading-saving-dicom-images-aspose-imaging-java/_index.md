@@ -188,20 +188,20 @@ Consider experimenting with different image formats and exploring additional lib
 
 ## FAQ Section
 
-**Q1: Can I use Aspose.Imaging for other image formats?**
-- Yes, Aspose.Imaging supports a wide range of image formats beyond DICOM and PNG.
+**Q1: Can I use Aspose.Imaging for other image formats?**  
+Yes, Aspose.Imaging supports a wide range of image formats beyond DICOM and PNG.
 
-**Q2: How do I handle errors when loading images?**
-- Use try-catch blocks to manage exceptions during the image loading process effectively.
+**Q2: How do I handle errors when loading images?**  
+Use try-catch blocks to manage exceptions during the image loading process effectively.
 
-**Q3: Is there support for batch processing of DICOM files?**
-- Batch processing can be implemented by iterating over a directory of DICOM files using standard Java file handling techniques.
+**Q3: Is there support for batch processing of DICOM files?**  
+Batch processing can be implemented by iterating over a directory of DICOM files using standard Java file handling techniques.
 
-**Q4: What are the licensing costs for Aspose.Imaging?**
-- Licensing details and pricing information can be found on the [Aspose purchase page](https://purchase.aspose.com/buy).
+**Q4: What are the licensing costs for Aspose.Imaging?**  
+Licensing details and pricing information can be found on the [Aspose purchase page](https://purchase.aspose.com/buy).
 
-**Q5: Are there any system requirements for running Aspose.Imaging?**
-- Ensure you have a compatible JDK installed. No specific OS constraints are imposed, making it versatile across different platforms.
+**Q5: Are there any system requirements for running Aspose.Imaging?**  
+Ensure you have a compatible JDK installed. No specific OS constraints are imposed, making it versatile across different platforms.
 
 ## Resources
 

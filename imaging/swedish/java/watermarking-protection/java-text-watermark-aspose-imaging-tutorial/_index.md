@@ -218,20 +218,20 @@ Genom hela den här guiden har vi gått igenom hur man effektivt laddar en bild,
 
 ## FAQ-sektion
 
-1. **Vad är ett textvattenmärke?**
-   - Ett textvattenmärke är ett överlägg av text på en bild som används för varumärkesbyggande eller skydd mot obehörig användning.
-   
-2. **Hur ändrar jag teckenstorleken på mitt vattenmärke?**
-   - Justera `Font` objektets konstruktorparameter för att öka eller minska storleken.
+**Vad är ett textvattenmärke?**  
+Ett textvattenmärke är ett överlägg av text på en bild som används för varumärkesbyggande eller skydd mot obehörig användning.
 
-3. **Kan jag lägga till flera vattenstämplar på en bild?**
-   - Ja, genom att upprepa ritoperationer med olika positioner och stilar för varje vattenstämpel.
+**Hur ändrar jag teckenstorleken på mitt vattenmärke?**  
+Justera `Font` objektets konstruktorparameter för att öka eller minska storleken.
 
-4. **Vilken är den bästa opacitetsnivån för ett vattenmärke?**
-   - Opacitetsnivåerna beror på dina preferenser; 50–100 är dock vanligtvis tillräckligt för synlighet utan att överskugga huvudinnehållet.
+**Kan jag lägga till flera vattenstämplar på en bild?**  
+Ja, genom att upprepa ritoperationer med olika positioner och stilar för varje vattenstämpel.
 
-5. **Var kan jag hitta mer information om Aspose.Imaging-funktioner?**
-   - Besök [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/java/) för detaljerade guider och API-referenser.
+**Vilken är den bästa opacitetsnivån för ett vattenmärke?**  
+Opacitetsnivåerna beror på dina preferenser; 50–100 är dock vanligtvis tillräckligt för synlighet utan att överskugga huvudinnehållet.
+
+**Var kan jag hitta mer information om Aspose.Imaging-funktioner?**  
+Besök [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/java/) för detaljerade guider och API-referenser.
 
 ## Resurser
 

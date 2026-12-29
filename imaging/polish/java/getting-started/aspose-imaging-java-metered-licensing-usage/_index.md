@@ -182,20 +182,20 @@ Kolejne kroki obejmują eksplorację dodatkowych funkcjonalności biblioteki Asp
 
 ## Sekcja FAQ
 
-1. **Jak uzyskać tymczasową licencję?**
-   - Odwiedzać [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
-   
-2. **Co pomaga zarządzać licencjonowaniem licznikowym?**
-   - Pomaga śledzić i kontrolować wykorzystanie interfejsu API, zapewniając opłacalność operacji.
+**Jak uzyskać tymczasową licencję?**  
+Odwiedzać [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
 
-3. **Czy mogę zintegrować Aspose.Imaging z innymi frameworkami Java?**
-   - Tak, integruje się bezproblemowo z popularnymi frameworkami, takimi jak Spring Boot czy Jakarta EE.
+**Co pomaga zarządzać licencjonowaniem licznikowym?**  
+Pomaga śledzić i kontrolować wykorzystanie interfejsu API, zapewniając opłacalność operacji.
 
-4. **Jak skutecznie monitorować zużycie API?**
-   - Użyj `Metered.getConsumptionQuantity()` metoda przed i po przetworzeniu obrazów w celu śledzenia wykorzystania.
+**Czy mogę zintegrować Aspose.Imaging z innymi frameworkami Java?**  
+Tak, integruje się bezproblemowo z popularnymi frameworkami, takimi jak Spring Boot czy Jakarta EE.
 
-5. **Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**
-   - Odwiedzać [Forum Aspose](https://forum.aspose.com/c/imaging/14) aby uzyskać pomoc od ekspertów społeczności.
+**Jak skutecznie monitorować zużycie API?**  
+Użyj `Metered.getConsumptionQuantity()` metoda przed i po przetworzeniu obrazów w celu śledzenia wykorzystania.
+
+**Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**  
+Odwiedzać [Forum Aspose](https://forum.aspose.com/c/imaging/14) aby uzyskać pomoc od ekspertów społeczności.
 
 ## Zasoby
 

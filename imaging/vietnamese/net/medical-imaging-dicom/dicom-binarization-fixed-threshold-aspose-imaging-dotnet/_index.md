@@ -150,20 +150,20 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách triển kha
 
 ## Phần Câu hỏi thường gặp
 
-1. **Giá trị ngưỡng cố định là gì?**
-   - Mức độ được xác định trước dùng để chuyển đổi hình ảnh thang độ xám sang định dạng nhị phân, tăng cường một số tính năng hoặc đơn giản hóa việc phân tích.
+**Giá trị ngưỡng cố định là gì?**  
+Mức độ được xác định trước dùng để chuyển đổi hình ảnh thang độ xám sang định dạng nhị phân, tăng cường một số tính năng hoặc đơn giản hóa việc phân tích.
 
-2. **Tôi có thể sử dụng Aspose.Imaging cho .NET trong các ứng dụng thương mại không?**
-   - Có, nhưng bạn sẽ cần phải mua giấy phép nếu dự án của bạn vượt quá phạm vi dùng thử miễn phí.
+**Tôi có thể sử dụng Aspose.Imaging cho .NET trong các ứng dụng thương mại không?**  
+Có, nhưng bạn sẽ cần phải mua giấy phép nếu dự án của bạn vượt quá phạm vi dùng thử miễn phí.
 
-3. **Những vấn đề thường gặp khi xử lý hình ảnh DICOM là gì?**
-   - Đường dẫn tệp và cài đặt ngưỡng không chính xác có thể dẫn đến kết quả không mong muốn; hãy đảm bảo chúng được cấu hình đúng.
+**Những vấn đề thường gặp khi xử lý hình ảnh DICOM là gì?**  
+Đường dẫn tệp và cài đặt ngưỡng không chính xác có thể dẫn đến kết quả không mong muốn; hãy đảm bảo chúng được cấu hình đúng.
 
-4. **Làm thế nào để khắc phục sự cố cấp phép trong quá trình phát triển?**
-   - Kiểm tra lại xem bạn đã nộp đơn xin cấp giấy phép đúng chưa hoặc cân nhắc việc xin giấy phép tạm thời để kéo dài thời gian thử nghiệm.
+**Làm thế nào để khắc phục sự cố cấp phép trong quá trình phát triển?**  
+Kiểm tra lại xem bạn đã nộp đơn xin cấp giấy phép đúng chưa hoặc cân nhắc việc xin giấy phép tạm thời để kéo dài thời gian thử nghiệm.
 
-5. **Có giải pháp thay thế nào cho Aspose.Imaging cho .NET không?**
-   - Trong khi nhiều thư viện có thể xử lý hình ảnh, Aspose.Imaging được biết đến với bộ tính năng toàn diện và dễ sử dụng trong môi trường .NET.
+**Có giải pháp thay thế nào cho Aspose.Imaging cho .NET không?**  
+Trong khi nhiều thư viện có thể xử lý hình ảnh, Aspose.Imaging được biết đến với bộ tính năng toàn diện và dễ sử dụng trong môi trường .NET.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)

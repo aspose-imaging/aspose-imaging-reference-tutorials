@@ -147,20 +147,20 @@ Du har nu lärt dig hur man laddar bilder och hämtar senast ändrade datum med 
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Imaging för Java?**
-   - Det är ett kraftfullt bibliotek för att bearbeta bilder i Java-applikationer, som stöder olika bildformat och operationer.
+**Vad är Aspose.Imaging för Java?**  
+Det är ett kraftfullt bibliotek för att bearbeta bilder i Java-applikationer, som stöder olika bildformat och operationer.
 
-2. **Hur kommer jag igång med Aspose.Imaging?**
-   - Ladda ner det via Maven eller Gradle, konfigurera din miljö och använd de medföljande exemplen för att börja koda.
+**Hur kommer jag igång med Aspose.Imaging?**  
+Ladda ner det via Maven eller Gradle, konfigurera din miljö och använd de medföljande exemplen för att börja koda.
 
-3. **Kan jag bearbeta flera bildformat med Aspose.Imaging?**
-   - Ja, Aspose.Imaging stöder ett brett utbud av bildformat, inklusive JPEG, PNG, GIF, BMP och mer.
+**Kan jag bearbeta flera bildformat med Aspose.Imaging?**  
+Ja, Aspose.Imaging stöder ett brett utbud av bildformat, inklusive JPEG, PNG, GIF, BMP och mer.
 
-4. **Är det möjligt att hämta annan metadata förutom ändringsdatum?**
-   - Absolut! Du kan komma åt olika typer av metadata som EXIF-, IPTC- och XMP-data.
+**Är det möjligt att hämta annan metadata förutom ändringsdatum?**  
+Absolut! Du kan komma åt olika typer av metadata som EXIF-, IPTC- och XMP-data.
 
-5. **Vad ska jag göra om mitt program får slut på minne när det bearbetar bilder?**
-   - Se till att du kasserar bildobjekt på rätt sätt, överväg att bearbeta bilder i mindre omgångar eller öka din JVM:s heap-storlek.
+**Vad ska jag göra om mitt program får slut på minne när det bearbetar bilder?**  
+Se till att du kasserar bildobjekt på rätt sätt, överväg att bearbeta bilder i mindre omgångar eller öka din JVM:s heap-storlek.
 
 ## Resurser
 

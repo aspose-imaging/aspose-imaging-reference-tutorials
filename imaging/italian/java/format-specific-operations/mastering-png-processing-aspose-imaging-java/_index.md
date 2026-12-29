@@ -175,20 +175,20 @@ Pronti a mettere a frutto le vostre competenze? Provate a implementare queste so
 
 ## Sezione FAQ
 
-1. **A cosa serve Aspose.Imaging per Java?**
-   - Fornisce una suite completa di strumenti per l'elaborazione delle immagini, tra cui conversione del formato, modifica e filigrana.
+**A cosa serve Aspose.Imaging per Java?**  
+Fornisce una suite completa di strumenti per l'elaborazione delle immagini, tra cui conversione del formato, modifica e filigrana.
 
-2. **Come posso ottenere una licenza di prova gratuita per Aspose.Imaging?**
-   - Visita il [Sito di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea a fini di valutazione.
+**Come posso ottenere una licenza di prova gratuita per Aspose.Imaging?**  
+Visita il [Sito di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea a fini di valutazione.
 
-3. **Aspose.Imaging può gestire formati diversi da PNG?**
-   - Sì, supporta un'ampia gamma di formati immagine, tra cui JPEG, TIFF, GIF e BMP.
+**Aspose.Imaging può gestire formati diversi da PNG?**  
+Sì, supporta un'ampia gamma di formati immagine, tra cui JPEG, TIFF, GIF e BMP.
 
-4. **Quali sono alcuni problemi comuni durante il caricamento di immagini con Aspose.Imaging?**
-   - Assicurati che il percorso del file sia corretto e di disporre delle autorizzazioni di lettura necessarie per la directory.
+**Quali sono alcuni problemi comuni durante il caricamento di immagini con Aspose.Imaging?**  
+Assicurati che il percorso del file sia corretto e di disporre delle autorizzazioni di lettura necessarie per la directory.
 
-5. **Come posso ottimizzare le prestazioni durante l'elaborazione di immagini di grandi dimensioni?**
-   - Si consiglia di adottare pratiche di gestione efficiente della memoria e di sfruttare il multithreading ove possibile.
+**Come posso ottimizzare le prestazioni durante l'elaborazione di immagini di grandi dimensioni?**  
+Si consiglia di adottare pratiche di gestione efficiente della memoria e di sfruttare il multithreading ove possibile.
 
 ## Risorse
 

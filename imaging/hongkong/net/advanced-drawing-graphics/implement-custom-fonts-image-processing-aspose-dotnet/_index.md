@@ -138,16 +138,20 @@ image.Save(outputFileName);
 
 ## 常見問題部分
 
-1. **如何開始使用 Aspose.Imaging？**
-   - 透過 NuGet 安裝並按照本指南中的說明設定許可證。
-2. **我可以使用 Aspose.Imaging 批次處理圖像嗎？**
-   - 是的，它有效率地支援批量操作。
-3. **支援哪些圖像格式？**
-   - 範圍廣泛，包括 JPEG、PNG、GIF、TIFF 等。
-4. **Aspose.Imaging 有免費版本嗎？**
-   - 您可以先進行 30 天免費試用來測試其功能。
-5. **如何處理大型影像檔案而不遇到記憶體問題？**
-   - 利用 `using` 語句進行適當的處置並考慮分塊處理。
+**如何開始使用 Aspose.Imaging？**  
+透過 NuGet 安裝並按照本指南中的說明設定許可證。
+
+**我可以使用 Aspose.Imaging 批次處理圖像嗎？**  
+是的，它有效率地支援批量操作。
+
+**支援哪些圖像格式？**  
+範圍廣泛，包括 JPEG、PNG、GIF、TIFF 等。
+
+**Aspose.Imaging 有免費版本嗎？**  
+您可以先進行 30 天免費試用來測試其功能。
+
+**如何處理大型影像檔案而不遇到記憶體問題？**  
+利用 `using` 語句進行適當的處置並考慮分塊處理。
 
 ## 資源
 - [Aspose.Imaging 文檔](https://reference.aspose.com/imaging/net/)

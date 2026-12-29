@@ -155,16 +155,21 @@ Dalam tutorial ini, kami membahas cara mengonversi file CDR ke PDF menggunakan A
 **Langkah Berikutnya**: Pertimbangkan untuk menjelajahi fitur-fitur Aspose.Imaging lainnya seperti manipulasi gambar atau konversi format untuk lebih menyempurnakan aplikasi Anda. Untuk dokumentasi yang lengkap, kunjungi [Dokumentasi Aspose](https://reference.aspose.com/imaging/net/).
 
 ## Bagian FAQ
-1. **Bagaimana cara memecahkan masalah jalur berkas?**
-   - Pastikan jalurnya benar dan dapat diakses dengan memeriksa izin.
-2. **Bisakah Aspose.Imaging menangani file CDR besar secara efisien?**
-   - Ya, dengan teknik manajemen memori yang tepat, ia dapat memproses file besar secara efektif.
-3. **Apakah ada batasan jumlah halaman yang dapat saya konversi sekaligus?**
-   - Pustaka mendukung konversi multi-halaman, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem.
-4. **Bagaimana jika PDF hasil konversi saya terlihat berbeda dari CDR asli?**
-   - Periksa pengaturan rasterisasi dan pastikan sesuai dengan kebutuhan Anda untuk profil warna dan dimensi.
-5. **Dapatkah saya menggunakan Aspose.Imaging dalam aplikasi komersial?**
-   - Tentu saja! Dapatkan lisensi untuk menggunakannya sepenuhnya tanpa batasan.
+
+**Bagaimana cara memecahkan masalah jalur berkas?**  
+Pastikan jalurnya benar dan dapat diakses dengan memeriksa izin.
+
+**Bisakah Aspose.Imaging menangani file CDR besar secara efisien?**  
+Ya, dengan teknik manajemen memori yang tepat, ia dapat memproses file besar secara efektif.
+
+**Apakah ada batasan jumlah halaman yang dapat saya konversi sekaligus?**  
+Pustaka mendukung konversi multi-halaman, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem.
+
+**Bagaimana jika PDF hasil konversi saya terlihat berbeda dari CDR asli?**  
+Periksa pengaturan rasterisasi dan pastikan sesuai dengan kebutuhan Anda untuk profil warna dan dimensi.
+
+**Dapatkah saya menggunakan Aspose.Imaging dalam aplikasi komersial?**  
+Tentu saja! Dapatkan lisensi untuk menggunakannya sepenuhnya tanpa batasan.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose Imaging .NET](https://reference.aspose.com/imaging/net/)

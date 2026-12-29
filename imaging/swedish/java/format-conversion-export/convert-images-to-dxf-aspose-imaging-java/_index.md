@@ -165,23 +165,6 @@ Utils.deleteFile(outDir + "output.dxf");
 
 ## Vanliga frågor
 
-1. **Kan jag använda Aspose.Imaging med andra filformat?**  
-   - Ja! Aspose.Imaging stöder dussintals raster‑ och vektorformat utöver DXF.
-
-2. **Vad händer om min bild inte konverteras korrekt?**  
-   - Dubbelkolla DXF‑alternativen och bekräfta att källbildens typ stöds.
-
-3. **Hur hanterar jag stora bildbatcher?**  
-   - Omslut exempel­koden i en loop och återanvänd en enda `DxfOptions`‑instans för att förbättra prestanda.
-
-4. **Finns det en gräns för hur stora bilder jag kan konvertera?**  
-   - Gränsen begränsas av tillgängligt JVM‑minne; tilldela mer heap för större filer.
-
-5. **Kan jag anpassa DXF‑utdata ytterligare?**  
-   - Absolut. Utforska ytterligare egenskaper i `DxfOptions` såsom `setExportLayers` och `setExportText`.
-
-## Vanliga frågor
-
 **Q: Fungerar denna metod för PNG‑ eller JPEG‑filer?**  
 A: Ja, Aspose.Imaging kan ladda PNG, JPEG, BMP och många andra rasterformat, och sedan exportera dem som DXF.
 
@@ -193,6 +176,21 @@ A: Skapa en lista med filvägar och iterera över laddnings‑, konfigurations�
 
 **Q: Behöver jag en separat licens för varje distributionsmiljö?**  
 A: En licens täcker alla miljöer där applikationen körs, så länge du följer licensvillkoren.
+
+**Q: Kan jag använda Aspose.Imaging med andra filformat?**  
+A: Ja! Aspose.Imaging stöder dussintals raster‑ och vektorformat utöver DXF.
+
+**Q: Vad händer om min bild inte konverteras korrekt?**  
+A: Dubbelkolla DXF‑alternativen och bekräfta att källbildens typ stöds.
+
+**Q: Hur hanterar jag stora bildbatcher?**  
+A: Omslut exempel­koden i en loop och återanvänd en enda `DxfOptions`‑instans för att förbättra prestanda.
+
+**Q: Finns det en gräns för hur stora bilder jag kan konvertera?**  
+A: Gränsen begränsas av tillgängligt JVM‑minne; tilldela mer heap för större filer.
+
+**Q: Kan jag anpassa DXF‑utdata ytterligare?**  
+A: Absolut. Utforska ytterligare egenskaper i `DxfOptions` såsom `setExportLayers` och `setExportText`.
 
 ## Resurser
 

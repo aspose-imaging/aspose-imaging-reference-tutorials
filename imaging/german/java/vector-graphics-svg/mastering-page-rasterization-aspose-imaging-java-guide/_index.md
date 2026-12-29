@@ -183,20 +183,20 @@ Sind Sie bereit, Ihre Bildprojekte auf die nächste Stufe zu heben? Versuchen Si
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Imaging für Java?**  
-   Es handelt sich um eine robuste Bibliothek zur Verarbeitung und Bearbeitung von Bildern in Java-Anwendungen, die verschiedene Formate und Vorgänge unterstützt.
+**Was ist Aspose.Imaging für Java?**  
+Es handelt sich um eine robuste Bibliothek zur Verarbeitung und Bearbeitung von Bildern in Java-Anwendungen, die verschiedene Formate und Vorgänge unterstützt.
 
-2. **Wie richte ich Aspose.Imaging in meinem Projekt ein?**  
-   Verwenden Sie Maven- oder Gradle-Abhängigkeiten wie zuvor gezeigt, um es nahtlos in Ihren Build-Prozess zu integrieren.
+**Wie richte ich Aspose.Imaging in meinem Projekt ein?**  
+Verwenden Sie Maven- oder Gradle-Abhängigkeiten wie zuvor gezeigt, um es nahtlos in Ihren Build-Prozess zu integrieren.
 
-3. **Kann ich Aspose.Imaging ohne Lizenz verwenden?**  
-   Ja, Sie können mit einer kostenlosen Testversion beginnen. Um jedoch die volle Funktionalität nutzen zu können, sollten Sie den Erwerb einer temporären oder unbefristeten Lizenz in Erwägung ziehen.
+**Kann ich Aspose.Imaging ohne Lizenz verwenden?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen. Um jedoch die volle Funktionalität nutzen zu können, sollten Sie den Erwerb einer temporären oder unbefristeten Lizenz in Erwägung ziehen.
 
-4. **Was sind mehrseitige Vektorbilder?**  
-   Dies sind Bilddateien, die mehrere Seiten mit Vektorgrafiken enthalten und häufig in Dokumenten und Illustrationen verwendet werden, die Skalierbarkeit erfordern.
+**Was sind mehrseitige Vektorbilder?**  
+Dies sind Bilddateien, die mehrere Seiten mit Vektorgrafiken enthalten und häufig in Dokumenten und Illustrationen verwendet werden, die Skalierbarkeit erfordern.
 
-5. **Wie gehe ich mit Ausnahmen beim Erstellen von Rasterisierungsoptionen um?**  
-   Verwenden Sie Try-Catch-Blöcke zur Verwaltung `InstantiationException` Und `IllegalAccessException`, wodurch sichergestellt wird, dass Ihre Anwendung robust bleibt.
+**Wie gehe ich mit Ausnahmen beim Erstellen von Rasterisierungsoptionen um?**  
+Verwenden Sie Try-Catch-Blöcke zur Verwaltung `InstantiationException` Und `IllegalAccessException`, wodurch sichergestellt wird, dass Ihre Anwendung robust bleibt.
 
 ## Ressourcen
 

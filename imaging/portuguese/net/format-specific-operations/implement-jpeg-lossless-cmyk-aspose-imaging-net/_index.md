@@ -141,20 +141,20 @@ Para uma exploração mais aprofundada, considere experimentar diferentes combin
 
 ## Seção de perguntas frequentes
 
-1. **O que é compressão sem perdas JPEG?**
-   - Um método que compacta imagens sem perda de dados, mantendo a qualidade original.
+**O que é compressão sem perdas JPEG?**  
+Um método que compacta imagens sem perda de dados, mantendo a qualidade original.
 
-2. **Por que usar perfis RGB e CMYK personalizados?**
-   - Para garantir a consistência das cores em diferentes dispositivos e tipos de mídia.
+**Por que usar perfis RGB e CMYK personalizados?**  
+Para garantir a consistência das cores em diferentes dispositivos e tipos de mídia.
 
-3. **Como gerenciar arquivos de imagem grandes de forma eficiente com o Aspose.Imaging?**
-   - Use fluxos de memória e descarte recursos adequadamente para lidar com imagens grandes sem degradação do desempenho.
+**Como gerenciar arquivos de imagem grandes de forma eficiente com o Aspose.Imaging?**  
+Use fluxos de memória e descarte recursos adequadamente para lidar com imagens grandes sem degradação do desempenho.
 
-4. **Este método pode ser usado para processamento em lote?**
-   - Sim, faça um loop em várias imagens e aplique a mesma lógica para um processamento em lote eficiente.
+**Este método pode ser usado para processamento em lote?**  
+Sim, faça um loop em várias imagens e aplique a mesma lógica para um processamento em lote eficiente.
 
-5. **Qual é a melhor prática para configurar o Aspose.Imaging em um ambiente de produção?**
-   - Certifique-se de ter adquirido uma licença apropriada e configurado o tratamento de erros adequado para gerenciar exceções com elegância.
+**Qual é a melhor prática para configurar o Aspose.Imaging em um ambiente de produção?**  
+Certifique-se de ter adquirido uma licença apropriada e configurado o tratamento de erros adequado para gerenciar exceções com elegância.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/imaging/net/)

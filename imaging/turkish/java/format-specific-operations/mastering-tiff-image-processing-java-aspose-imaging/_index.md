@@ -218,20 +218,20 @@ TIFF görüntülerini verimli bir şekilde işlemek için Aspose.Imaging for Jav
 
 ## SSS Bölümü
 
-1. **TIFF dosyası nedir?**
-   - TIFF (Etiketli Görüntü Dosya Biçimi), birden fazla sayfa ve bilgi katmanı içerebilen görüntüleri depolamak için esnek ve uyarlanabilir bir biçimdir.
+**TIFF dosyası nedir?**  
+TIFF (Etiketli Görüntü Dosya Biçimi), birden fazla sayfa ve bilgi katmanı içerebilen görüntüleri depolamak için esnek ve uyarlanabilir bir biçimdir.
 
-2. **Büyük TIFF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Aspose.Imaging'in bellek yönetimi özelliklerini kullanın ve kaynaklarınızı tüketmeden büyük dosyaları işleyecek şekilde kodunuzu optimize edin.
+**Büyük TIFF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Aspose.Imaging'in bellek yönetimi özelliklerini kullanın ve kaynaklarınızı tüketmeden büyük dosyaları işleyecek şekilde kodunuzu optimize edin.
 
-3. **Gerçek zamanlı uygulamalarda TIFF dosyalarını işleyebilir miyim?**
-   - Evet, doğru optimizasyon ve kaynak yönetimiyle TIFF işlemeyi gerçek zamanlı uygulamalara dahil edebilirsiniz.
+**Gerçek zamanlı uygulamalarda TIFF dosyalarını işleyebilir miyim?**  
+Evet, doğru optimizasyon ve kaynak yönetimiyle TIFF işlemeyi gerçek zamanlı uygulamalara dahil edebilirsiniz.
 
-4. **Java için Aspose.Imaging'i kullanmanın sınırlamaları nelerdir?**
-   - Güçlü olsa da, özellikle büyük dosyalarda performans darboğazlarından kaçınmak için sisteminizin gerekli gereksinimleri karşıladığından emin olun.
+**Java için Aspose.Imaging'i kullanmanın sınırlamaları nelerdir?**  
+Güçlü olsa da, özellikle büyük dosyalarda performans darboğazlarından kaçınmak için sisteminizin gerekli gereksinimleri karşıladığından emin olun.
 
-5. **Aspose.Imaging hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/imaging/java/) ve destek ve ek bilgi için topluluk forumlarını keşfedin.
+**Aspose.Imaging hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/imaging/java/) ve destek ve ek bilgi için topluluk forumlarını keşfedin.
 
 ## Kaynaklar
 

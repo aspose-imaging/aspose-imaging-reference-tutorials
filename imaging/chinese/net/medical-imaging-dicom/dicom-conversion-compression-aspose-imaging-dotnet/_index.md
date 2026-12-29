@@ -201,5 +201,6 @@ JPEG2000 与标准 JPEG 相比具有更好的压缩效率和图像质量，非�
 下一步可能包括探索 Aspose.Imaging 的高级功能或将这些转换集成到更大的医疗保健解决方案中。
 
 ## 常见问题解答部分
-1. **我可以免费使用 Aspose.Imaging 吗？**
-   - 是的，你可以从 [免费试用](https://purchase.aspose.com/temporary-license/)，让您可以在购买前评估其功能。
+
+**我可以免费使用 Aspose.Imaging 吗？**  
+是的，你可以从 [免费试用](https://purchase.aspose.com/temporary-license/)，让您可以在购买前评估其功能。

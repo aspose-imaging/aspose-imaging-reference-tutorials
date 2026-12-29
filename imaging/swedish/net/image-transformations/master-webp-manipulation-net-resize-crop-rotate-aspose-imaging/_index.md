@@ -194,16 +194,20 @@ Implementera dessa lösningar i dina projekt idag!
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Imaging för .NET?**
-   - Använd .NET CLI, Package Manager-konsolen eller NuGet Package Manager-gränssnittet enligt beskrivningen ovan.
-2. **Kan jag ändra storlek på bilder utan att förlora kvalitet?**
-   - Ja, användning av högkvalitativa resamplingsmetoder säkerställer minimal förlust av bildkvalitet.
-3. **Vilka filformat stöder Aspose.Imaging?**
-   - Den stöder ett brett utbud av format, inklusive WebP, JPEG, PNG och mer.
-4. **Hur får jag en gratis provlicens för Aspose.Imaging?**
-   - Besök [Aspose webbplats](https://purchase.aspose.com/temporary-license/) att ansöka om en tillfällig licens.
-5. **Är det möjligt att automatisera bildbehandling i batchläge?**
-   - Ja, du kan bearbeta flera bilder programmatiskt genom att iterera över filer och tillämpa transformationer.
+**Hur installerar jag Aspose.Imaging för .NET?**  
+Använd .NET CLI, Package Manager-konsolen eller NuGet Package Manager-gränssnittet enligt beskrivningen ovan.
+
+**Kan jag ändra storlek på bilder utan att förlora kvalitet?**  
+Ja, användning av högkvalitativa resamplingsmetoder säkerställer minimal förlust av bildkvalitet.
+
+**Vilka filformat stöder Aspose.Imaging?**  
+Den stöder ett brett utbud av format, inklusive WebP, JPEG, PNG och mer.
+
+**Hur får jag en gratis provlicens för Aspose.Imaging?**  
+Besök [Aspose webbplats](https://purchase.aspose.com/temporary-license/) att ansöka om en tillfällig licens.
+
+**Är det möjligt att automatisera bildbehandling i batchläge?**  
+Ja, du kan bearbeta flera bilder programmatiskt genom att iterera över filer och tillämpa transformationer.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/net/)

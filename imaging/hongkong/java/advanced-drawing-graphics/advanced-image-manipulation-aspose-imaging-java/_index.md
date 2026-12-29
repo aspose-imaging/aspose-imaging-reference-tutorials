@@ -263,8 +263,6 @@ A: 使用函式庫的色彩轉換工具，例如 `convertToGrayScale()`，詳情
 **Q: 儲存 PNG 時有什麼需要注意的陷阱？**  
 A: 必須使用 `PngOptions`，且檔案副檔名必須為 `.png`。若儲存為 JPEG，會失去 alpha 通道。
 
-## 常見問答
-
 **Q: 我可以在 Spring Boot 微服務中使用這段程式碼嗎？**  
 A: 可以，Aspose.Imaging 為純 Java 函式庫，於 Spring Boot 中使用只要加入 Maven/Gradle 依賴並提供有效授權即可。
 

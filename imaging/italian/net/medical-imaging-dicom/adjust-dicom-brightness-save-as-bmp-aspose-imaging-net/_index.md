@@ -156,20 +156,20 @@ Come passo successivo, valuta l'opportunità di esplorare ulteriori funzionalit�
 
 ## Sezione FAQ
 
-**D1: Posso regolare altre proprietà dell'immagine oltre alla luminosità?**
-- Sì, Aspose.Imaging per .NET supporta una serie di manipolazioni delle immagini, tra cui la regolazione del contrasto e il ridimensionamento.
+**D1: Posso regolare altre proprietà dell'immagine oltre alla luminosità?**  
+Sì, Aspose.Imaging per .NET supporta una serie di manipolazioni delle immagini, tra cui la regolazione del contrasto e il ridimensionamento.
 
-**D2: Come posso gestire in modo efficiente i file DICOM di grandi dimensioni?**
-- Utilizzare pratiche di gestione della memoria efficienti, ad esempio eliminando oggetti e flussi dopo l'uso, e valutare l'elaborazione delle immagini in blocchi, se applicabile.
+**D2: Come posso gestire in modo efficiente i file DICOM di grandi dimensioni?**  
+Utilizzare pratiche di gestione della memoria efficienti, ad esempio eliminando oggetti e flussi dopo l'uso, e valutare l'elaborazione delle immagini in blocchi, se applicabile.
 
-**D3: Quali sono le implicazioni in termini di licenza per i progetti commerciali che utilizzano Aspose.Imaging?**
-- Per uso commerciale, è necessario acquistare una licenza. Le licenze di prova consentono una valutazione, ma presentano delle limitazioni.
+**D3: Quali sono le implicazioni in termini di licenza per i progetti commerciali che utilizzano Aspose.Imaging?**  
+Per uso commerciale, è necessario acquistare una licenza. Le licenze di prova consentono una valutazione, ma presentano delle limitazioni.
 
-**D4: È disponibile assistenza in caso di problemi?**
-- Sì, Aspose offre forum della community e opzioni di supporto professionale. Visita il loro [pagina di supporto](https://forum.aspose.com/c/imaging/14) per maggiori informazioni.
+**D4: È disponibile assistenza in caso di problemi?**  
+Sì, Aspose offre forum della community e opzioni di supporto professionale. Visita il loro [pagina di supporto](https://forum.aspose.com/c/imaging/14) per maggiori informazioni.
 
-**D5: Posso integrare questa funzionalità in un'applicazione web?**
-- Assolutamente! La libreria è compatibile con i framework .NET utilizzati nelle applicazioni web, consentendo un'integrazione perfetta.
+**D5: Posso integrare questa funzionalità in un'applicazione web?**  
+Assolutamente! La libreria è compatibile con i framework .NET utilizzati nelle applicazioni web, consentendo un'integrazione perfetta.
 
 ## Risorse
 

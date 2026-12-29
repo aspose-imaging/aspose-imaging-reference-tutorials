@@ -143,20 +143,20 @@ Ya tienes las habilidades para cargar, procesar y guardar imágenes con Aspose.I
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es una sugerencia de tamaño de búfer en Aspose.Imaging para Java?**  
-   Establece el límite de memoria al cargar una imagen, lo que garantiza un uso eficiente de los recursos.
-   
-2. **¿Cómo aplico diferentes filtros usando Aspose.Imaging?**  
-   Explora el `com.aspose.imaging.imagefilters` Paquete para varias opciones de filtro más allá del filtrado medio.
+**¿Qué es una sugerencia de tamaño de búfer en Aspose.Imaging para Java?**  
+Establece el límite de memoria al cargar una imagen, lo que garantiza un uso eficiente de los recursos.
 
-3. **¿Puedo usar Aspose.Imaging con otros marcos de Java como Spring Boot?**  
-   Sí, intégrelo perfectamente en sus aplicaciones Java existentes.
+**¿Cómo aplico diferentes filtros usando Aspose.Imaging?**  
+Explora el `com.aspose.imaging.imagefilters` Paquete para varias opciones de filtro más allá del filtrado medio.
 
-4. **¿Cuáles son los beneficios de utilizar un filtro mediano en el procesamiento de imágenes?**  
-   Reduce eficazmente el ruido y suaviza las imágenes sin difuminar significativamente los bordes.
+**¿Puedo usar Aspose.Imaging con otros marcos de Java como Spring Boot?**  
+Sí, intégrelo perfectamente en sus aplicaciones Java existentes.
 
-5. **¿Dónde puedo encontrar más documentación sobre Aspose.Imaging?**  
-   Visita [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/java/) para guías completas y referencias API.
+**¿Cuáles son los beneficios de utilizar un filtro mediano en el procesamiento de imágenes?**  
+Reduce eficazmente el ruido y suaviza las imágenes sin difuminar significativamente los bordes.
+
+**¿Dónde puedo encontrar más documentación sobre Aspose.Imaging?**  
+Visita [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/java/) para guías completas y referencias API.
 
 ## Recursos
 

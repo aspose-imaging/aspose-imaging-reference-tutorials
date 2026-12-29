@@ -133,20 +133,20 @@ Klaar om er dieper in te duiken? Probeer deze oplossingen eens in je volgende pr
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Imaging voor Java?**
-   - Aspose.Imaging voor Java is een krachtige bibliotheek die uitgebreide beeldverwerkingsmogelijkheden biedt, inclusief SVG-verwerking.
+**Wat is Aspose.Imaging voor Java?**  
+Aspose.Imaging voor Java is een krachtige bibliotheek die uitgebreide beeldverwerkingsmogelijkheden biedt, inclusief SVG-verwerking.
 
-2. **Hoe ga ik aan de slag met Aspose.Imaging?**
-   - Begin met het instellen van uw omgeving en het toevoegen van de benodigde afhankelijkheden via Maven of Gradle.
+**Hoe ga ik aan de slag met Aspose.Imaging?**  
+Begin met het instellen van uw omgeving en het toevoegen van de benodigde afhankelijkheden via Maven of Gradle.
 
-3. **Kan ik andere afbeeldingformaten converteren met Aspose.Imaging?**
-   - Ja, Aspose.Imaging ondersteunt een breed scala aan formaten naast SVG en PNG.
+**Kan ik andere afbeeldingformaten converteren met Aspose.Imaging?**  
+Ja, Aspose.Imaging ondersteunt een breed scala aan formaten naast SVG en PNG.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het laden van afbeeldingen?**
-   - Veelvoorkomende problemen zijn onder andere onjuiste bestandspaden of niet-ondersteunde bestandstypen. Zorg ervoor dat uw bestanden in de opgegeven map staan.
+**Wat zijn enkele veelvoorkomende problemen bij het laden van afbeeldingen?**  
+Veelvoorkomende problemen zijn onder andere onjuiste bestandspaden of niet-ondersteunde bestandstypen. Zorg ervoor dat uw bestanden in de opgegeven map staan.
 
-5. **Waar kan ik meer informatie vinden over Aspose.Imaging voor Java?**
-   - Bezoek [Aspose-documentatie](https://reference.aspose.com/imaging/java/) en raadpleeg communityforums voor ondersteuning.
+**Waar kan ik meer informatie vinden over Aspose.Imaging voor Java?**  
+Bezoek [Aspose-documentatie](https://reference.aspose.com/imaging/java/) en raadpleeg communityforums voor ondersteuning.
 
 ## Bronnen
 

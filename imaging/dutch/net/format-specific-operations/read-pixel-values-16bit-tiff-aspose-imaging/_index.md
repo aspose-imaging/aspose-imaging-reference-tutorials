@@ -112,16 +112,22 @@ Als u zich aan deze best practices houdt, zorgt u ervoor dat uw applicatie ook b
 In deze tutorial hebben we behandeld hoe je pixelwaarden uit 16-bits TIFF-afbeeldingen kunt lezen met Aspose.Imaging voor .NET. Je hebt geleerd hoe je de bibliotheek instelt, pixelgegevens leest en verwerkt en hoe je deze in praktijksituaties toepast. 
 Overweeg als volgende stap om de extra functies van Aspose.Imaging te verkennen of te integreren met andere afbeeldingsformaten die door de bibliotheek worden ondersteund.
 ## FAQ-sectie
-1. **Hoe ga ik om met verschillende TIFF-bitdieptes?**
-   - Configure `LoadOptions` om aan de specifieke behoeften van elk type afbeelding te voldoen.
-2. **Kan ik TIFF's van meerdere pagina's verwerken?**
-   - Ja, u kunt door pagina's heen itereren met behulp van de paginaverwerkingsmethoden van Aspose.Imaging.
-3. **Wat als mijn aanvraag realtimeverwerking vereist?**
-   - Optimaliseer door gebruik te maken van asynchrone bewerkingen en efficiënte geheugenbeheerstrategieën.
-4. **Zijn er licentiekosten voor commercieel gebruik?**
-   - Er is een gratis proefversie beschikbaar. Koop een licentie voor commerciële applicaties om alle functies te ontgrendelen.
-5. **Hoe los ik fouten bij het laden van afbeeldingen op?**
-   - Zorg dat het bestandspad correct is, dat het formaat compatibel is en dat de machtigingen adequaat zijn.
+
+**Hoe ga ik om met verschillende TIFF-bitdieptes?**  
+Configure `LoadOptions` om aan de specifieke behoeften van elk type afbeelding te voldoen.
+
+**Kan ik TIFF's van meerdere pagina's verwerken?**  
+Ja, u kunt door pagina's heen itereren met behulp van de paginaverwerkingsmethoden van Aspose.Imaging.
+
+**Wat als mijn aanvraag realtimeverwerking vereist?**  
+Optimaliseer door gebruik te maken van asynchrone bewerkingen en efficiënte geheugenbeheerstrategieën.
+
+**Zijn er licentiekosten voor commercieel gebruik?**  
+Er is een gratis proefversie beschikbaar. Koop een licentie voor commerciële applicaties om alle functies te ontgrendelen.
+
+**Hoe los ik fouten bij het laden van afbeeldingen op?**  
+Zorg dat het bestandspad correct is, dat het formaat compatibel is en dat de machtigingen adequaat zijn.
+
 ## Bronnen
 - [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/)
 - [Download Aspose.Imaging voor .NET](https://releases.aspose.com/imaging/net/)

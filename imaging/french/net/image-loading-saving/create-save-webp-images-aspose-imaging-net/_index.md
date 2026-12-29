@@ -162,20 +162,20 @@ Prêt à développer vos compétences ? Mettez en œuvre ces techniques dans vo
 
 ## Section FAQ
 
-1. **Qu'est-ce que WebP et pourquoi l'utiliser ?**
-   - WebP est un format d’image moderne qui offre une compression supérieure pour les images sur le Web sans sacrifier la qualité.
+**Qu'est-ce que WebP et pourquoi l'utiliser ?**  
+WebP est un format d’image moderne qui offre une compression supérieure pour les images sur le Web sans sacrifier la qualité.
 
-2. **Comment installer Aspose.Imaging pour .NET ?**
-   - Utilisez la CLI .NET ou la console du gestionnaire de packages pour ajouter le package à votre projet.
+**Comment installer Aspose.Imaging pour .NET ?**  
+Utilisez la CLI .NET ou la console du gestionnaire de packages pour ajouter le package à votre projet.
 
-3. **Puis-je utiliser Aspose.Imaging gratuitement ?**
-   - Oui, vous pouvez commencer par un essai gratuit et explorer ses fonctionnalités.
+**Puis-je utiliser Aspose.Imaging gratuitement ?**  
+Oui, vous pouvez commencer par un essai gratuit et explorer ses fonctionnalités.
 
-4. **Qu'est-ce que l'indice de taille de tampon dans les options WebP ?**
-   - Il contrôle l'utilisation de la mémoire pendant le traitement de l'image, contribuant ainsi à optimiser les performances.
+**Qu'est-ce que l'indice de taille de tampon dans les options WebP ?**  
+Il contrôle l'utilisation de la mémoire pendant le traitement de l'image, contribuant ainsi à optimiser les performances.
 
-5. **Comment résoudre les problèmes de création d’images ?**
-   - Vérifiez les chemins d'accès aux répertoires, assurez-vous d'avoir suffisamment de mémoire et ajustez les tailles de tampon selon les besoins.
+**Comment résoudre les problèmes de création d’images ?**  
+Vérifiez les chemins d'accès aux répertoires, assurez-vous d'avoir suffisamment de mémoire et ajustez les tailles de tampon selon les besoins.
 
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

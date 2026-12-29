@@ -159,20 +159,20 @@ Bereit, das Gelernte in die Praxis umzusetzen? Tauchen Sie tiefer ein, indem Sie
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Imaging kostenlos nutzen?**
-   - Ja, es ist eine kostenlose Testversion verfügbar, die vorübergehend Zugriff auf alle Funktionen ermöglicht.
+**Kann ich Aspose.Imaging kostenlos nutzen?**  
+Ja, es ist eine kostenlose Testversion verfügbar, die vorübergehend Zugriff auf alle Funktionen ermöglicht.
 
-2. **Welche Dateiformate unterstützt Aspose.Imaging?**
-   - Es unterstützt zahlreiche Formate, darunter EMF, BMP, JPEG, PNG und mehr.
+**Welche Dateiformate unterstützt Aspose.Imaging?**  
+Es unterstützt zahlreiche Formate, darunter EMF, BMP, JPEG, PNG und mehr.
 
-3. **Wie gehe ich mit Lizenzierungsproblemen um?**
-   - Fordern Sie eine temporäre Lizenz zur Evaluierung an oder erwerben Sie ein Abonnement für die langfristige Nutzung.
+**Wie gehe ich mit Lizenzierungsproblemen um?**  
+Fordern Sie eine temporäre Lizenz zur Evaluierung an oder erwerben Sie ein Abonnement für die langfristige Nutzung.
 
-4. **Ist Aspose.Imaging mit .NET Core kompatibel?**
-   - Ja, es ist vollständig kompatibel mit .NET Framework- und .NET Core-Umgebungen.
+**Ist Aspose.Imaging mit .NET Core kompatibel?**  
+Ja, es ist vollständig kompatibel mit .NET Framework- und .NET Core-Umgebungen.
 
-5. **Welche Auswirkungen hat die Verwendung von Aspose.Imaging auf die Leistung?**
-   - Obwohl dies effizient ist, sollten Sie die Ressourcennutzung optimieren, indem Sie nur die erforderlichen Bildabschnitte verarbeiten.
+**Welche Auswirkungen hat die Verwendung von Aspose.Imaging auf die Leistung?**  
+Obwohl dies effizient ist, sollten Sie die Ressourcennutzung optimieren, indem Sie nur die erforderlichen Bildabschnitte verarbeiten.
 
 ## Ressourcen
 

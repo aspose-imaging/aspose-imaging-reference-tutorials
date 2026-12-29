@@ -177,20 +177,20 @@ Sie wissen nun, wie Sie mit Aspose.Imaging für Java Zeichenketten mit unterschi
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Imaging für Java?**
-   - Eine Bibliothek für erweiterte Bildverarbeitungs- und -bearbeitungsaufgaben in Java-Anwendungen.
+**Was ist Aspose.Imaging für Java?**  
+Eine Bibliothek für erweiterte Bildverarbeitungs- und -bearbeitungsaufgaben in Java-Anwendungen.
 
-2. **Wie ändere ich die Schriftgröße dynamisch?**
-   - Verwenden Sie unterschiedliche Werte in der `fontSizes` Array, um die Textabmessungen nach Bedarf anzupassen.
+**Wie ändere ich die Schriftgröße dynamisch?**  
+Verwenden Sie unterschiedliche Werte in der `fontSizes` Array, um die Textabmessungen nach Bedarf anzupassen.
 
-3. **Kann ich mit diesem Code benutzerdefinierte Schriftarten verwenden?**
-   - Ja, stellen Sie sicher, dass Ihre benutzerdefinierten Schriftarten auf dem System installiert sind, oder schließen Sie sie in Ihre Projektressourcen ein.
+**Kann ich mit diesem Code benutzerdefinierte Schriftarten verwenden?**  
+Ja, stellen Sie sicher, dass Ihre benutzerdefinierten Schriftarten auf dem System installiert sind, oder schließen Sie sie in Ihre Projektressourcen ein.
 
-4. **Was ist, wenn meine Bildausgabe unscharf ist?**
-   - Überprüfen Sie Ihre Bildauflösungseinstellungen und stellen Sie sicher, dass die Optionen für die Wiedergabe in hoher Qualität aktiviert sind.
+**Was ist, wenn meine Bildausgabe unscharf ist?**  
+Überprüfen Sie Ihre Bildauflösungseinstellungen und stellen Sie sicher, dass die Optionen für die Wiedergabe in hoher Qualität aktiviert sind.
 
-5. **Ist es möglich, Text auch vertikal auszurichten?**
-   - Während sich dieses Tutorial auf die horizontale Ausrichtung konzentriert, erkunden Sie `StringFormatFlags` für zusätzliche Formatierungsfunktionen.
+**Ist es möglich, Text auch vertikal auszurichten?**  
+Während sich dieses Tutorial auf die horizontale Ausrichtung konzentriert, erkunden Sie `StringFormatFlags` für zusätzliche Formatierungsfunktionen.
 
 ## Ressourcen
 

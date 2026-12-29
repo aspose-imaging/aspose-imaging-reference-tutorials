@@ -151,20 +151,20 @@ Aspose.Imaging'i daha fazla keşfetmek için görüntü dönüştürme ve düzen
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Imaging'i nasıl yüklerim?**
-   - Maven veya Gradle bağımlılıklarını kullanın veya doğrudan web sitelerinden indirin.
+**Java için Aspose.Imaging'i nasıl yüklerim?**  
+Maven veya Gradle bağımlılıklarını kullanın veya doğrudan web sitelerinden indirin.
 
-2. **Aspose.Imaging için lisanslama seçenekleri nelerdir?**
-   - Seçenekler arasında ücretsiz deneme, geçici lisans ve tam lisansın satın alınması yer alıyor.
+**Aspose.Imaging için lisanslama seçenekleri nelerdir?**  
+Seçenekler arasında ücretsiz deneme, geçici lisans ve tam lisansın satın alınması yer alıyor.
 
-3. **Aspose.Imaging'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, .NET, C++ ve diğerleri de dahil olmak üzere birden fazla dili destekler.
+**Aspose.Imaging'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, .NET, C++ ve diğerleri de dahil olmak üzere birden fazla dili destekler.
 
-4. **Resimleri yüklerken istisnaları nasıl hallederim?**
-   - Dosya bulunamadı veya okunamadı gibi yaygın hataları yönetmek için try-catch bloklarını kullanın.
+**Resimleri yüklerken istisnaları nasıl hallederim?**  
+Dosya bulunamadı veya okunamadı gibi yaygın hataları yönetmek için try-catch bloklarını kullanın.
 
-5. **Yüklenebilecek SVG dosyalarında herhangi bir sınırlama var mı?**
-   - Aspose.Imaging geniş yelpazede SVG özelliklerini destekler, ancak gerektiğinde belirli SVG sürümleriyle uyumluluğu her zaman doğrulayın.
+**Yüklenebilecek SVG dosyalarında herhangi bir sınırlama var mı?**  
+Aspose.Imaging geniş yelpazede SVG özelliklerini destekler, ancak gerektiğinde belirli SVG sürümleriyle uyumluluğu her zaman doğrulayın.
 
 ## Kaynaklar
 

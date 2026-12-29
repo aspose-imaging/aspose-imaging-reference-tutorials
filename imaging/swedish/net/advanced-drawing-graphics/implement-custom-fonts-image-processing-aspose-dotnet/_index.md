@@ -138,16 +138,20 @@ Du har nu utforskat hur du kan använda Aspose.Imaging för .NET för att ställ
 
 ## FAQ-sektion
 
-1. **Hur kommer jag igång med Aspose.Imaging?**
-   - Installera via NuGet och konfigurera en licens enligt beskrivningen i den här guiden.
-2. **Kan jag använda Aspose.Imaging för batchbearbetning av bilder?**
-   - Ja, den stöder batchoperationer effektivt.
-3. **Vilka bildformat stöds?**
-   - Ett brett utbud inklusive JPEG, PNG, GIF, TIFF och mer.
-4. **Finns det en gratisversion av Aspose.Imaging?**
-   - Du kan börja med en 30-dagars gratis provperiod för att testa funktioner.
-5. **Hur hanterar jag stora bildfiler utan att stöta på minnesproblem?**
-   - Utnyttja `using` uttalanden för korrekt avfallshantering och överväg bearbetning i bitar.
+**Hur kommer jag igång med Aspose.Imaging?**  
+Installera via NuGet och konfigurera en licens enligt beskrivningen i den här guiden.
+
+**Kan jag använda Aspose.Imaging för batchbearbetning av bilder?**  
+Ja, den stöder batchoperationer effektivt.
+
+**Vilka bildformat stöds?**  
+Ett brett utbud inklusive JPEG, PNG, GIF, TIFF och mer.
+
+**Finns det en gratisversion av Aspose.Imaging?**  
+Du kan börja med en 30-dagars gratis provperiod för att testa funktioner.
+
+**Hur hanterar jag stora bildfiler utan att stöta på minnesproblem?**  
+Utnyttja `using` uttalanden för korrekt avfallshantering och överväg bearbetning i bitar.
 
 ## Resurser
 - [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/net/)

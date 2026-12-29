@@ -126,16 +126,21 @@ using (Image image = Image.Create(bmpOptions, 500, 500)) // 指定尺寸（宽�
 接下来，您可以考虑探索 Aspose.Imaging 的更多功能，或深入了解该库支持的其他图像格式。如果您还有其他问题或需要帮助，请参阅我们的 [支持论坛](https://forum。aspose.com/c/imaging/10).
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Imaging for .NET？**
-   - 它是一个专为 .NET 应用程序中的图像处理任务而设计的强大的库。
-2. **我可以将 Aspose.Imaging 与 .NET Core 一起使用吗？**
-   - 是的，它支持.NET Core 及更高版本。
-3. **如何有效管理内存使用？**
-   - 使用后丢弃物品并利用 `using` 语句自动处理资源清理。
-4. **可处理的图像大小有限制吗？**
-   - Aspose.Imaging 针对处理大图像进行了优化，但始终要考虑系统资源。
-5. **Aspose.Imaging 还支持哪些其他格式？**
-   - 它支持多种格式，包括 JPEG、PNG、GIF 等。
+
+**什么是 Aspose.Imaging for .NET？**  
+它是一个专为 .NET 应用程序中的图像处理任务而设计的强大的库。
+
+**我可以将 Aspose.Imaging 与 .NET Core 一起使用吗？**  
+是的，它支持.NET Core 及更高版本。
+
+**如何有效管理内存使用？**  
+使用后丢弃物品并利用 `using` 语句自动处理资源清理。
+
+**可处理的图像大小有限制吗？**  
+Aspose.Imaging 针对处理大图像进行了优化，但始终要考虑系统资源。
+
+**Aspose.Imaging 还支持哪些其他格式？**  
+它支持多种格式，包括 JPEG、PNG、GIF 等。
 
 ## 资源
 - **文档**： [Aspose.Imaging .NET文档](https://reference.aspose.com/imaging/net/)

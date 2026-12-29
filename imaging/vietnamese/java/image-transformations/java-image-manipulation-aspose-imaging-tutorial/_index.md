@@ -186,20 +186,20 @@ Bạn đã sẵn sàng áp dụng những gì đã học vào thực tế chưa?
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Imaging cho Java trong IDE của tôi?**
-   - Sử dụng các phụ thuộc Maven/Gradle hoặc tải trực tiếp tệp JAR và thêm vào đường dẫn thư viện của dự án.
+**Làm thế nào để cài đặt Aspose.Imaging cho Java trong IDE của tôi?**  
+Sử dụng các phụ thuộc Maven/Gradle hoặc tải trực tiếp tệp JAR và thêm vào đường dẫn thư viện của dự án.
 
-2. **Tôi có thể tải hình ảnh từ URL bằng Aspose.Imaging không?**
-   - Có, bạn có thể tải hình ảnh từ URL bằng cách chỉ định chuỗi URL thay vì đường dẫn tệp cục bộ.
+**Tôi có thể tải hình ảnh từ URL bằng Aspose.Imaging không?**  
+Có, bạn có thể tải hình ảnh từ URL bằng cách chỉ định chuỗi URL thay vì đường dẫn tệp cục bộ.
 
-3. **Aspose.Imaging hỗ trợ những định dạng nào để lưu hình ảnh?**
-   - Nó hỗ trợ nhiều định dạng khác nhau bao gồm PNG, JPEG, BMP, TIFF, v.v.
+**Aspose.Imaging hỗ trợ những định dạng nào để lưu hình ảnh?**  
+Nó hỗ trợ nhiều định dạng khác nhau bao gồm PNG, JPEG, BMP, TIFF, v.v.
 
-4. **Có bất kỳ hạn chế nào khi sử dụng phiên bản dùng thử miễn phí của Aspose.Imaging không?**
-   - Bản dùng thử miễn phí bao gồm hình mờ đánh giá trên hình ảnh đã xử lý nhưng cung cấp quyền truy cập đầy đủ vào các tính năng.
+**Có bất kỳ hạn chế nào khi sử dụng phiên bản dùng thử miễn phí của Aspose.Imaging không?**  
+Bản dùng thử miễn phí bao gồm hình mờ đánh giá trên hình ảnh đã xử lý nhưng cung cấp quyền truy cập đầy đủ vào các tính năng.
 
-5. **Làm thế nào tôi có thể tối ưu hóa hiệu suất xử lý hình ảnh bằng Aspose.Imaging?**
-   - Sử dụng các biện pháp quản lý bộ nhớ hiệu quả như loại bỏ các đối tượng và cân nhắc xử lý hàng loạt cho các tập dữ liệu lớn.
+**Làm thế nào tôi có thể tối ưu hóa hiệu suất xử lý hình ảnh bằng Aspose.Imaging?**  
+Sử dụng các biện pháp quản lý bộ nhớ hiệu quả như loại bỏ các đối tượng và cân nhắc xử lý hàng loạt cho các tập dữ liệu lớn.
 
 ## Tài nguyên
 

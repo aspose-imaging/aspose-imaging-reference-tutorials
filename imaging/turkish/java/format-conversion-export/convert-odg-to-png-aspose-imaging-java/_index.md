@@ -160,23 +160,6 @@ image.save(outFileName, new PngOptions() {
 | *License not applied* | Lisans dosyası yolunu doğrulayın ve `License` sınıfının herhangi bir görüntüleme çağrısından önce başlatıldığından emin olun. |
 | *OutOfMemoryError* | Dosyaları sıralı işleyin ve JVM heap boyutunu (`-Xmx`) artırmayı düşünün. |
 
-## SSS Bölümü
-
-1. **Aspose.Imaging için geçici bir lisans nasıl alabilirim?**  
-   - Geçici lisans sayfasını ziyaret edin: [temporary license page](https://purchase.aspose.com/temporary-license/) ve başvurun.
-
-2. **Aspose.Imaging ile toplu olarak görüntü dönüştürebilir miyim?**  
-   - Evet, bir dizindeki ODG dosyaları üzerinde döngü kurarak aynı dönüşüm mantığını her dosyaya uygulayabilirsiniz.
-
-3. **PNG çıktı kalitem beklediğim gibi değilse ne yapmalıyım?**  
-   - Rasterizasyon ayarlarını (sayfa boyutu, DPI) gözden geçirin ve kaynak boyutlarıyla eşleştiğinden emin olun.
-
-4. **Aspose.Imaging for Java ücretsiz mi?**  
-   - Deneme sürümü mevcuttur, ancak tam özellik erişimi ve üretim kullanımı için lisans gereklidir.
-
-5. **Aspose.Imaging hakkında daha fazla belge nerede bulunur?**  
-   - Ayrıntılı kılavuzlar ve API referansları şu adreste erişilebilir: [Aspose Documentation](https://reference.aspose.com/imaging/java/).
-
 ## Ek Sıkça Sorulan Sorular
 
 **S: Bu kodu Gradle olmadan bir Maven projesinde kullanabilir miyim?**  
@@ -193,6 +176,21 @@ C: Yükleme, rasterizasyon ve kaydetme mantığını bir döngü içinde paketle
 
 **S: Bu öğreticide hangi sürüm test edildi?**  
 C: Kod, Aspose.Imaging for Java 25.5 ile test edilmiştir.
+
+**S: Aspose.Imaging için geçici bir lisans nasıl alabilirim?**  
+C: Geçici lisans sayfasını ziyaret edin: [temporary license page](https://purchase.aspose.com/temporary-license/) ve başvurun.
+
+**S: Aspose.Imaging ile toplu olarak görüntü dönüştürebilir miyim?**  
+C: Evet, bir dizindeki ODG dosyaları üzerinde döngü kurarak aynı dönüşüm mantığını her dosyaya uygulayabilirsiniz.
+
+**S: PNG çıktı kalitem beklediğim gibi değilse ne yapmalıyım?**  
+C: Rasterizasyon ayarlarını (sayfa boyutu, DPI) gözden geçirin ve kaynak boyutlarıyla eşleştiğinden emin olun.
+
+**S: Aspose.Imaging for Java ücretsiz mi?**  
+C: Deneme sürümü mevcuttur, ancak tam özellik erişimi ve üretim kullanımı için lisans gereklidir.
+
+**S: Aspose.Imaging hakkında daha fazla belge nerede bulunur?**  
+C: Ayrıntılı kılavuzlar ve API referansları şu adreste erişilebilir: [Aspose Documentation](https://reference.aspose.com/imaging/java/).
 
 ## Kaynaklar
 

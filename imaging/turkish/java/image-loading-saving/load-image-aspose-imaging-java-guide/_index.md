@@ -152,20 +152,20 @@ Bu çözümü uygulamaya çalışmanızı ve Aspose.Imaging'in daha gelişmiş i
 
 ## SSS Bölümü (H2)
 
-**1. Aspose.Imaging için gereken minimum Java sürümü nedir?**
-- Aspose.Imaging for Java'yı etkili bir şekilde kullanabilmek için en azından Java 8'e ihtiyacınız var.
+**1. Aspose.Imaging için gereken minimum Java sürümü nedir?**  
+Aspose.Imaging for Java'yı etkili bir şekilde kullanabilmek için en azından Java 8'e ihtiyacınız var.
 
-**2. Bir görselin yüklenmesi başarısız olduğunda istisnaları nasıl işleyebilirim?**
-- Herhangi bir istisnayı yakalamak ve yanıtlamak için resim yükleme kodunuzun etrafında try-catch bloklarını kullanın.
+**2. Bir görselin yüklenmesi başarısız olduğunda istisnaları nasıl işleyebilirim?**  
+Herhangi bir istisnayı yakalamak ve yanıtlamak için resim yükleme kodunuzun etrafında try-catch bloklarını kullanın.
 
-**3. Aspose.Imaging kullanarak bir URL'den resim yükleyebilir miyim?**
-- Evet, ancak Aspose.Imaging dosya yollarında çalıştığı için öncelikle görseli indirmeniz gerekiyor.
+**3. Aspose.Imaging kullanarak bir URL'den resim yükleyebilir miyim?**  
+Evet, ancak Aspose.Imaging dosya yollarında çalıştığı için öncelikle görseli indirmeniz gerekiyor.
 
-**4. Birden fazla görüntünün aynı anda toplu işlenmesine yönelik destek var mı?**
-- Tek tek yükleme yapmak kolay olsa da, birden fazla dosyayı verimli bir şekilde yönetmek için özel betikler veya döngüler kullanmayı düşünün.
+**4. Birden fazla görüntünün aynı anda toplu işlenmesine yönelik destek var mı?**  
+Tek tek yükleme yapmak kolay olsa da, birden fazla dosyayı verimli bir şekilde yönetmek için özel betikler veya döngüler kullanmayı düşünün.
 
-**5. Aspose.Imaging hakkında daha gelişmiş eğitimleri nerede bulabilirim?**
-- Ziyaret etmek [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/java/) Kapsamlı kılavuzlar ve örnekler için.
+**5. Aspose.Imaging hakkında daha gelişmiş eğitimleri nerede bulabilirim?**  
+Ziyaret etmek [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/java/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 

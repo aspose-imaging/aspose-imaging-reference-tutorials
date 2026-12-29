@@ -150,25 +150,20 @@ Gotowy, aby rozwinąć swoje umiejętności? Spróbuj wdrożyć to rozwiązanie 
 
 ## Sekcja FAQ
 
-1. **Jakie są wymagania systemowe dla Aspose.Imaging for Java?**
+**Jakie są wymagania systemowe dla Aspose.Imaging for Java?**  
+Upewnij się, że na Twoim komputerze jest zainstalowany JDK 8 lub nowszy i kompatybilne środowisko IDE.
 
-   Upewnij się, że na Twoim komputerze jest zainstalowany JDK 8 lub nowszy i kompatybilne środowisko IDE.
+**Czy za pomocą Aspose.Imaging mogę ładować obrazy w różnych formatach?**  
+Tak, Aspose.Imaging obsługuje różne formaty obrazów, takie jak BMP, JPEG, PNG, GIF itp.
 
-2. **Czy za pomocą Aspose.Imaging mogę ładować obrazy w różnych formatach?**
+**Jak poradzić sobie z wyjątkami w przypadku niepowodzenia ładowania obrazu?**  
+Użyj bloków try-catch, aby sprawnie zarządzać błędami nieznalezienia pliku lub innymi problemami z wejściem/wyjściem.
 
-   Tak, Aspose.Imaging obsługuje różne formaty obrazów, takie jak BMP, JPEG, PNG, GIF itp.
+**Czy można zintegrować Aspose.Imaging z usługami w chmurze?**  
+Tak, możesz używać interfejsów API Aspose.Imaging w połączeniu z rozwiązaniami do przechowywania danych w chmurze w celu zwiększenia skalowalności.
 
-3. **Jak poradzić sobie z wyjątkami w przypadku niepowodzenia ładowania obrazu?**
-
-   Użyj bloków try-catch, aby sprawnie zarządzać błędami nieznalezienia pliku lub innymi problemami z wejściem/wyjściem.
-
-4. **Czy można zintegrować Aspose.Imaging z usługami w chmurze?**
-
-   Tak, możesz używać interfejsów API Aspose.Imaging w połączeniu z rozwiązaniami do przechowywania danych w chmurze w celu zwiększenia skalowalności.
-
-5. **Jakie są korzyści z korzystania z tymczasowej licencji na Aspose.Imaging?**
-
-   Tymczasowa licencja zapewnia dostęp do wszystkich funkcji bez znaków wodnych, umożliwiając dokładne przetestowanie przed zakupem.
+**Jakie są korzyści z korzystania z tymczasowej licencji na Aspose.Imaging?**  
+Tymczasowa licencja zapewnia dostęp do wszystkich funkcji bez znaków wodnych, umożliwiając dokładne przetestowanie przed zakupem.
 
 ## Zasoby
 

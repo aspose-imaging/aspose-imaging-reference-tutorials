@@ -132,20 +132,20 @@ Bu çözümleri kendi projenizde uygulamaya hazır mısınız? Farklı yapıland
 
 ## SSS Bölümü
 
-**S1: Mac'te Aspose.Imaging'i nasıl kurarım?**
-- C: Platformlar arası çalışan .NET Core'u kullanabilirsiniz; bu sayede Aspose.Imaging'i macOS'ta da çalıştırabilirsiniz.
+**S1: Mac'te Aspose.Imaging'i nasıl kurarım?**  
+Platformlar arası çalışan .NET Core'u kullanabilirsiniz; bu sayede Aspose.Imaging'i macOS'ta da çalıştırabilirsiniz.
 
-**S2: Aspose.Imaging büyük resimleri verimli bir şekilde işleyebilir mi?**
-- C: Evet, uygun önbellekleme ve bellek yönetimiyle büyük resimleri etkili bir şekilde yönetir.
+**S2: Aspose.Imaging büyük resimleri verimli bir şekilde işleyebilir mi?**  
+Evet, uygun önbellekleme ve bellek yönetimiyle büyük resimleri etkili bir şekilde yönetir.
 
-**S3: Gerçekleştirebileceğim görüntü dönüştürmelerinin sayısında bir sınır var mı?**
-- C: Belirli bir sınır yok ancak sistem kaynaklarınıza bağlı olarak performans değişiklik gösterebilir.
+**S3: Gerçekleştirebileceğim görüntü dönüştürmelerinin sayısında bir sınır var mı?**  
+Belirli bir sınır yok ancak sistem kaynaklarınıza bağlı olarak performans değişiklik gösterebilir.
 
-**S4: Aspose.Imaging ile ilgili sorun yaşarsam nasıl destek alabilirim?**
-- A: Yardım için resmi destek forumlarına ulaşabilirsiniz.
+**S4: Aspose.Imaging ile ilgili sorun yaşarsam nasıl destek alabilirim?**  
+Yardım için resmi destek forumlarına ulaşabilirsiniz.
 
-**S5: Aspose.Imaging for .NET kullanırken karşılaşılan yaygın tuzaklar nelerdir?**
-- A: Sık erişilen görsellerin önbelleğe alınmaması veya belleğin düzgün yönetilememesi performans sorunlarına yol açabilir.
+**S5: Aspose.Imaging for .NET kullanırken karşılaşılan yaygın tuzaklar nelerdir?**  
+Sık erişilen görsellerin önbelleğe alınmaması veya belleğin düzgün yönetilememesi performans sorunlarına yol açabilir.
 
 ## Kaynaklar
 Daha detaylı bilgi ve kaynaklar için aşağıdakileri kontrol edin:

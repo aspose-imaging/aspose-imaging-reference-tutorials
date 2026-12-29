@@ -182,20 +182,20 @@ A következő lépések közé tartozik az Aspose.Imaging könyvtár további fu
 
 ## GYIK szekció
 
-1. **Hogyan szerezhetek ideiglenes jogosítványt?**
-   - Látogatás [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
-   
-2. **Miben segít a mért licencelés?**
-   - Segít nyomon követni és szabályozni az API-használatot, biztosítva a költséghatékony működést.
+**Hogyan szerezhetek ideiglenes jogosítványt?**  
+Látogatás [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
 
-3. **Integrálhatom az Aspose.Imaging-et más Java keretrendszerekkel?**
-   - Igen, zökkenőmentesen integrálható olyan népszerű keretrendszerekkel, mint a Spring Boot vagy a Jakarta EE.
+**Miben segít a mért licencelés?**  
+Segít nyomon követni és szabályozni az API-használatot, biztosítva a költséghatékony működést.
 
-4. **Hogyan tudom hatékonyan monitorozni az API-fogyasztást?**
-   - Használd a `Metered.getConsumptionQuantity()` módszer a képek feldolgozása előtt és után a használat nyomon követésére.
+**Integrálhatom az Aspose.Imaging-et más Java keretrendszerekkel?**  
+Igen, zökkenőmentesen integrálható olyan népszerű keretrendszerekkel, mint a Spring Boot vagy a Jakarta EE.
 
-5. **Van elérhető támogatás, ha problémákba ütközöm?**
-   - Látogatás [Aspose Fórum](https://forum.aspose.com/c/imaging/14) közösségi szakértők segítségét kérni.
+**Hogyan tudom hatékonyan monitorozni az API-fogyasztást?**  
+Használd a `Metered.getConsumptionQuantity()` módszer a képek feldolgozása előtt és után a használat nyomon követésére.
+
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Látogatás [Aspose Fórum](https://forum.aspose.com/c/imaging/14) közösségi szakértők segítségét kérni.
 
 ## Erőforrás
 

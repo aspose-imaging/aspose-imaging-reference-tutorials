@@ -160,20 +160,20 @@ Bạn đã sẵn sàng thử chưa? Hãy triển khai giải pháp này vào d�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Imaging cho .NET?**
-   Bạn có thể sử dụng lệnh NuGet Package Manager hoặc .NET CLI như đã trình bày trước đó.
+**Làm thế nào để cài đặt Aspose.Imaging cho .NET?**  
+Bạn có thể sử dụng lệnh NuGet Package Manager hoặc .NET CLI như đã trình bày trước đó.
 
-2. **Aspose.Imaging hỗ trợ những định dạng tệp nào?**
-   Nó hỗ trợ hơn 100 định dạng tệp, bao gồm các định dạng phổ biến như PNG, JPEG, SVG, v.v.
+**Aspose.Imaging hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ hơn 100 định dạng tệp, bao gồm các định dạng phổ biến như PNG, JPEG, SVG, v.v.
 
-3. **Tôi có thể chỉnh sửa các tệp SVG hiện có bằng hình ảnh raster bằng phương pháp này không?**
-   Có, bạn có thể tải SVG hiện có và vẽ hình ảnh raster lên đó như minh họa.
+**Tôi có thể chỉnh sửa các tệp SVG hiện có bằng hình ảnh raster bằng phương pháp này không?**  
+Có, bạn có thể tải SVG hiện có và vẽ hình ảnh raster lên đó như minh họa.
 
-4. **Có giới hạn về kích thước hình ảnh tôi có thể xử lý không?**
-   Mặc dù Aspose.Imaging xử lý các tệp lớn một cách hiệu quả, nhưng hãy luôn cân nhắc đến giới hạn bộ nhớ hệ thống khi làm việc với hình ảnh có độ phân giải rất cao.
+**Có giới hạn về kích thước hình ảnh tôi có thể xử lý không?**  
+Mặc dù Aspose.Imaging xử lý các tệp lớn một cách hiệu quả, nhưng hãy luôn cân nhắc đến giới hạn bộ nhớ hệ thống khi làm việc với hình ảnh có độ phân giải rất cao.
 
-5. **Tôi phải xử lý lỗi trong quá trình xử lý hình ảnh như thế nào?**
-   Sử dụng các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ và đảm bảo phân bổ tài nguyên hợp lý.
+**Tôi phải xử lý lỗi trong quá trình xử lý hình ảnh như thế nào?**  
+Sử dụng các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ và đảm bảo phân bổ tài nguyên hợp lý.
 
 ## Tài nguyên
 

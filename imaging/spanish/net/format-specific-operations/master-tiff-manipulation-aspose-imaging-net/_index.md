@@ -142,20 +142,20 @@ Explore más funciones de Aspose.Imaging o integre estas funciones en sus proyec
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la diferencia entre copiar y renombrar un archivo TIFF?**  
-   Copiar crea un duplicado exacto, mientras que cambiar el nombre proporciona un nuevo nombre para una mejor organización sin alterar el contenido.
+**¿Cuál es la diferencia entre copiar y renombrar un archivo TIFF?**  
+Copiar crea un duplicado exacto, mientras que cambiar el nombre proporciona un nuevo nombre para una mejor organización sin alterar el contenido.
 
-2. **¿Puedo modificar otros formatos de imagen usando Aspose.Imaging .NET?**  
-   Sí, admite varios formatos, incluidos JPEG, PNG, GIF, BMP y más.
+**¿Puedo modificar otros formatos de imagen usando Aspose.Imaging .NET?**  
+Sí, admite varios formatos, incluidos JPEG, PNG, GIF, BMP y más.
 
-3. **¿Cómo puedo manejar archivos TIFF grandes de manera eficiente?**  
-   Utilice las funciones de administración de memoria de Aspose.Imaging para procesar imágenes grandes sin consumir recursos excesivos.
+**¿Cómo puedo manejar archivos TIFF grandes de manera eficiente?**  
+Utilice las funciones de administración de memoria de Aspose.Imaging para procesar imágenes grandes sin consumir recursos excesivos.
 
-4. **¿Hay alguna forma de procesar por lotes varias imágenes TIFF?**  
-   Sí, implemente bucles o procesamiento paralelo para manejar lotes de imágenes.
+**¿Hay alguna forma de procesar por lotes varias imágenes TIFF?**  
+Sí, implemente bucles o procesamiento paralelo para manejar lotes de imágenes.
 
-5. **¿Qué pasa si encuentro errores durante la modificación de la imagen?**  
-   Verifique los permisos de los archivos y asegúrese de que todas las rutas sean correctas. Consulte la documentación de Aspose para obtener consejos sobre la solución de problemas.
+**¿Qué pasa si encuentro errores durante la modificación de la imagen?**  
+Verifique los permisos de los archivos y asegúrese de que todas las rutas sean correctas. Consulte la documentación de Aspose para obtener consejos sobre la solución de problemas.
 
 ## Recursos
 - [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/)

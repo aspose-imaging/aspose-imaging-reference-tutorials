@@ -163,20 +163,20 @@ Sonraki adımlar olarak, Aspose.Imaging'de bulunan yeniden boyutlandırma, renk 
 
 ## SSS Bölümü
 
-**S1: Aspose.Imaging for Java'yı kullanmaya nasıl başlarım?**
-- Öncelikle Maven veya Gradle kullanarak bağımlılık olarak ekleyin ve gerekli lisans dosyasını resmi sitelerinden indirin.
+**S1: Aspose.Imaging for Java'yı kullanmaya nasıl başlarım?**  
+Öncelikle Maven veya Gradle kullanarak bağımlılık olarak ekleyin ve gerekli lisans dosyasını resmi sitelerinden indirin.
 
-**S2: Görüntüleri önbelleğe alırken karşılaşılan yaygın sorunlar nelerdir?**
-- Özellikle yüksek çözünürlüklü görüntülerle uğraşırken yeterli belleğinizin olduğundan emin olun. Önbelleğe alma, bellek kullanımını önemli ölçüde artırabilir.
+**S2: Görüntüleri önbelleğe alırken karşılaşılan yaygın sorunlar nelerdir?**  
+Özellikle yüksek çözünürlüklü görüntülerle uğraşırken yeterli belleğinizin olduğundan emin olun. Önbelleğe alma, bellek kullanımını önemli ölçüde artırabilir.
 
-**S3: Aspose.Imaging'i birden fazla görüntünün toplu işlenmesi için kullanabilir miyim?**
-- Evet, kütüphane görüntü koleksiyonları üzerinde yineleme yaparak ve istenilen dönüşümleri veya önbelleğe alma stratejilerini uygulayarak toplu işlemleri destekler.
+**S3: Aspose.Imaging'i birden fazla görüntünün toplu işlenmesi için kullanabilir miyim?**  
+Evet, kütüphane görüntü koleksiyonları üzerinde yineleme yaparak ve istenilen dönüşümleri veya önbelleğe alma stratejilerini uygulayarak toplu işlemleri destekler.
 
-**S4: Aspose.Imaging'i kullanmak ücretsiz mi?**
-- Sınırlı yeteneklere sahip bir deneme sürümünü indirebilirsiniz. Tam işlevsellik için bir lisans edinmeniz gerekecektir.
+**S4: Aspose.Imaging'i kullanmak ücretsiz mi?**  
+Sınırlı yeteneklere sahip bir deneme sürümünü indirebilirsiniz. Tam işlevsellik için bir lisans edinmeniz gerekecektir.
 
-**S5: Aspose.Imaging kullanarak farklı formatlardaki görselleri nasıl işlerim?**
-- Kütüphane, kaynak formattan bağımsız olarak sorunsuz dönüştürme ve düzenlemeye olanak tanıyan çok sayıda formatı anında destekler.
+**S5: Aspose.Imaging kullanarak farklı formatlardaki görselleri nasıl işlerim?**  
+Kütüphane, kaynak formattan bağımsız olarak sorunsuz dönüştürme ve düzenlemeye olanak tanıyan çok sayıda formatı anında destekler.
 
 ## Kaynaklar
 

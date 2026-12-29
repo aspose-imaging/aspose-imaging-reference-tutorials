@@ -163,20 +163,20 @@ Bằng cách triển khai xử lý DJVU đa luồng với Aspose.Imaging .NET, b
 
 ## Phần Câu hỏi thường gặp
 
-1. **Đa luồng là gì và tại sao lại sử dụng nó với các tệp DJVU?**
-   - Đa luồng cho phép thực hiện đồng thời nhiều tác vụ, tăng tốc đáng kể quá trình xử lý hình ảnh bằng cách sử dụng nhiều lõi CPU.
+**Đa luồng là gì và tại sao lại sử dụng nó với các tệp DJVU?**  
+Đa luồng cho phép thực hiện đồng thời nhiều tác vụ, tăng tốc đáng kể quá trình xử lý hình ảnh bằng cách sử dụng nhiều lõi CPU.
 
-2. **Làm thế nào để xử lý các ngoại lệ trong quá trình xử lý đa luồng?**
-   - Sử dụng các khối try-catch trong mỗi tác vụ để xử lý mọi lỗi một cách nhẹ nhàng mà không ảnh hưởng đến các luồng khác.
+**Làm thế nào để xử lý các ngoại lệ trong quá trình xử lý đa luồng?**  
+Sử dụng các khối try-catch trong mỗi tác vụ để xử lý mọi lỗi một cách nhẹ nhàng mà không ảnh hưởng đến các luồng khác.
 
-3. **Tôi có thể xử lý hình ảnh không phải DJVU bằng phương pháp này không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng khác nhau; hãy điều chỉnh mã cho các loại đầu vào khác nhau nếu cần.
+**Tôi có thể xử lý hình ảnh không phải DJVU bằng phương pháp này không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng khác nhau; hãy điều chỉnh mã cho các loại đầu vào khác nhau nếu cần.
 
-4. **Yêu cầu hệ thống để có hiệu suất tối ưu là gì?**
-   - Nên sử dụng bộ xử lý đa lõi và RAM đủ để xử lý nhiều tác vụ cùng lúc.
+**Yêu cầu hệ thống để có hiệu suất tối ưu là gì?**  
+Nên sử dụng bộ xử lý đa lõi và RAM đủ để xử lý nhiều tác vụ cùng lúc.
 
-5. **Tôi có thể khắc phục sự cố như thế nào nếu ứng dụng của tôi gặp sự cố trong quá trình xử lý?**
-   - Kiểm tra số lượng luồng, đảm bảo quản lý tài nguyên phù hợp và triển khai ghi nhật ký chi tiết trong mỗi tác vụ để gỡ lỗi.
+**Tôi có thể khắc phục sự cố như thế nào nếu ứng dụng của tôi gặp sự cố trong quá trình xử lý?**  
+Kiểm tra số lượng luồng, đảm bảo quản lý tài nguyên phù hợp và triển khai ghi nhật ký chi tiết trong mỗi tác vụ để gỡ lỗi.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)

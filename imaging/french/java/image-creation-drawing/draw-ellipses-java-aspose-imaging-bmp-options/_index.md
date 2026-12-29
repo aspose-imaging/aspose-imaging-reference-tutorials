@@ -164,20 +164,20 @@ Dans les prochaines étapes, envisagez d’explorer d’autres fonctions de dess
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging ?**
-   - Une bibliothèque Java puissante pour les tâches avancées de traitement d'images.
-   
-2. **Comment installer Aspose.Imaging pour mon projet ?**
-   - Utilisez Maven, Gradle ou téléchargez directement depuis le site officiel.
-   
-3. **Puis-je utiliser Aspose.Imaging pour des projets commerciaux ?**
-   - Oui, une licence est requise pour une utilisation commerciale à long terme.
+**Qu'est-ce qu'Aspose.Imaging ?**  
+Une bibliothèque Java puissante pour les tâches avancées de traitement d'images.
 
-4. **Quels sont les problèmes courants liés au traitement d’images en Java ?**
-   - Des fuites de mémoire et des performances lentes peuvent survenir sans une gestion appropriée des ressources.
+**Comment installer Aspose.Imaging pour mon projet ?**  
+Utilisez Maven, Gradle ou téléchargez directement depuis le site officiel.
 
-5. **Comment optimiser les images pour une utilisation sur le Web ?**
-   - Utilisez Aspose.Imaging pour ajuster la résolution et compresser efficacement les images.
+**Puis-je utiliser Aspose.Imaging pour des projets commerciaux ?**  
+Oui, une licence est requise pour une utilisation commerciale à long terme.
+
+**Quels sont les problèmes courants liés au traitement d’images en Java ?**  
+Des fuites de mémoire et des performances lentes peuvent survenir sans une gestion appropriée des ressources.
+
+**Comment optimiser les images pour une utilisation sur le Web ?**  
+Utilisez Aspose.Imaging pour ajuster la résolution et compresser efficacement les images.
 
 ## Ressources
 

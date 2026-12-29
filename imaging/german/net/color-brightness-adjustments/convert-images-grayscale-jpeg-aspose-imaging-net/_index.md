@@ -137,20 +137,21 @@ Sie haben gelernt, wie Sie mit Aspose.Imaging für .NET Bilder in Graustufen-JPE
 Bereit, tiefer einzutauchen? Versuchen Sie noch heute, diese Techniken umzusetzen!
 
 ## FAQ-Bereich
-1. **Kann ich mit Aspose.Imaging Bilder in andere Formate als JPEG konvertieren?**
-   Ja, Aspose.Imaging unterstützt verschiedene Bildformate, darunter PNG, BMP, TIFF usw.
 
-2. **Wie gehe ich mit Ausnahmen während der Bildkonvertierung um?**
-   Verwenden Sie Try-Catch-Blöcke um Ihren Bildverarbeitungscode für eine reibungslose Fehlerverwaltung.
+**Kann ich mit Aspose.Imaging Bilder in andere Formate als JPEG konvertieren?**  
+Ja, Aspose.Imaging unterstützt verschiedene Bildformate, darunter PNG, BMP, TIFF usw.
 
-3. **Was sind die Systemanforderungen für die Ausführung von Aspose.Imaging?**
-   Stellen Sie sicher, dass Sie .NET Framework oder .NET Core mit ausreichend Speicherressourcen installiert haben.
+**Wie gehe ich mit Ausnahmen während der Bildkonvertierung um?**  
+Verwenden Sie Try-Catch-Blöcke um Ihren Bildverarbeitungscode für eine reibungslose Fehlerverwaltung.
 
-4. **Kann Aspose.Imaging in einer kommerziellen Umgebung verwendet werden?**
-   Ja, es kann nach dem Erwerb einer Lizenz in jeder Produktionsumgebung verwendet werden.
+**Was sind die Systemanforderungen für die Ausführung von Aspose.Imaging?**  
+Stellen Sie sicher, dass Sie .NET Framework oder .NET Core mit ausreichend Speicherressourcen installiert haben.
 
-5. **Gibt es Support zur Behebung von Problemen mit Aspose.Imaging?**
-   Ja, Sie können Hilfe suchen bei der [Aspose-Foren](https://forum.aspose.com/c/imaging/14).
+**Kann Aspose.Imaging in einer kommerziellen Umgebung verwendet werden?**  
+Ja, es kann nach dem Erwerb einer Lizenz in jeder Produktionsumgebung verwendet werden.
+
+**Gibt es Support zur Behebung von Problemen mit Aspose.Imaging?**  
+Ja, Sie können Hilfe suchen bei der [Aspose-Foren](https://forum.aspose.com/c/imaging/14).
 
 ## Ressourcen
 - **Dokumentation:** https://reference.aspose.com/imaging/net/

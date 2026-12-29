@@ -137,16 +137,20 @@ Neste guia, você explorou como desenhar retângulos em uma imagem usando **Aspo
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Imaging?**
-   - Uma biblioteca poderosa para processamento de imagens em aplicativos .NET.
-2. **Como instalo o Aspose.Imaging para .NET?**
-   - Use o Gerenciador de Pacotes NuGet, o .NET CLI ou o Console do Gerenciador de Pacotes, conforme mostrado acima.
-3. **Posso usar o Aspose.Imaging gratuitamente?**
-   - Sim, uma versão de teste está disponível com recursos limitados.
-4. **Quais formatos de imagem o Aspose.Imaging suporta?**
-   - Ele suporta uma ampla variedade de formatos, incluindo BMP, PNG, JPEG e muito mais.
-5. **Como posso otimizar o desempenho ao processar imagens?**
-   - Siga as melhores práticas de gerenciamento de memória e considere usar técnicas de programação paralela.
+**O que é Aspose.Imaging?**  
+Uma biblioteca poderosa para processamento de imagens em aplicativos .NET.
+
+**Como instalo o Aspose.Imaging para .NET?**  
+Use o Gerenciador de Pacotes NuGet, o .NET CLI ou o Console do Gerenciador de Pacotes, conforme mostrado acima.
+
+**Posso usar o Aspose.Imaging gratuitamente?**  
+Sim, uma versão de teste está disponível com recursos limitados.
+
+**Quais formatos de imagem o Aspose.Imaging suporta?**  
+Ele suporta uma ampla variedade de formatos, incluindo BMP, PNG, JPEG e muito mais.
+
+**Como posso otimizar o desempenho ao processar imagens?**  
+Siga as melhores práticas de gerenciamento de memória e considere usar técnicas de programação paralela.
 
 ## Recursos
 - [Documentação do Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

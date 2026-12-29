@@ -116,16 +116,21 @@ Bây giờ bạn đã thành thạo việc xuất hình ảnh qua nhiều địn
 Khám phá các tính năng nâng cao hơn của Aspose.Imaging, chẳng hạn như xử lý hàng loạt hoặc tích hợp với các giải pháp lưu trữ đám mây.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể chuyển đổi hình ảnh mà không làm giảm chất lượng không?**
-   - Có, bằng cách cấu hình độ sâu bit và cài đặt nén phù hợp.
-2. **Làm thế nào để xử lý các tập tin hình ảnh lớn một cách hiệu quả?**
-   - Sử dụng bộ nhớ đệm và tối ưu hóa kích thước bộ đệm.
-3. **Aspose.Imaging có miễn phí sử dụng không?**
-   - Có phiên bản dùng thử; cần có giấy phép để sử dụng các tính năng mở rộng.
-4. **Tôi có thể xuất hình ảnh sang những định dạng nào?**
-   - JPEG, PNG, TIFF và nhiều định dạng khác có độ sâu bit khác nhau.
-5. **Làm thế nào để thiết lập các mức nén khác nhau khi xuất TIFF?**
-   - Điều chỉnh `Compression` tài sản trong TiffOptions dựa trên nhu cầu của bạn.
+
+**Tôi có thể chuyển đổi hình ảnh mà không làm giảm chất lượng không?**  
+Có, bằng cách cấu hình độ sâu bit và cài đặt nén phù hợp.
+
+**Làm thế nào để xử lý các tập tin hình ảnh lớn một cách hiệu quả?**  
+Sử dụng bộ nhớ đệm và tối ưu hóa kích thước bộ đệm.
+
+**Aspose.Imaging có miễn phí sử dụng không?**  
+Có phiên bản dùng thử; cần có giấy phép để sử dụng các tính năng mở rộng.
+
+**Tôi có thể xuất hình ảnh sang những định dạng nào?**  
+JPEG, PNG, TIFF và nhiều định dạng khác có độ sâu bit khác nhau.
+
+**Làm thế nào để thiết lập các mức nén khác nhau khi xuất TIFF?**  
+Điều chỉnh `Compression` tài sản trong TiffOptions dựa trên nhu cầu của bạn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

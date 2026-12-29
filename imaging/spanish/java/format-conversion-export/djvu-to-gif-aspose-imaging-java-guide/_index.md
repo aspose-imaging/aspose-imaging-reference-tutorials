@@ -221,20 +221,20 @@ Ahora tienes un método completo y listo para producción para convertir archivo
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se usa Aspose.Imaging para Java?**  
-   Es una biblioteca diseñada para tareas avanzadas de procesamiento y conversión de imágenes en múltiples formatos de archivo.
+**¿Para qué se usa Aspose.Imaging para Java?**  
+Es una biblioteca diseñada para tareas avanzadas de procesamiento y conversión de imágenes en múltiples formatos de archivo.
 
-2. **¿Cómo puedo obtener una licencia de prueba gratuita para Aspose.Imaging?**  
-   Visita el [Aspose website](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal.
+**¿Cómo puedo obtener una licencia de prueba gratuita para Aspose.Imaging?**  
+Visita el [Aspose website](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal.
 
-3. **¿Cuáles son algunos problemas comunes al convertir imágenes con Aspose.Imaging?**  
-   Los desafíos comunes incluyen gestionar el uso de memoria y asegurar una instalación adecuada de las dependencias.
+**¿Cuáles son algunos problemas comunes al convertir imágenes con Aspose.Imaging?**  
+Los desafíos comunes incluyen gestionar el uso de memoria y asegurar una instalación adecuada de las dependencias.
 
-4. **¿Puedo convertir otros formatos de imagen usando Aspose.Imaging?**  
-   Sí, soporta una amplia gama de formatos de archivo de imagen más allá de DjVu y GIF.
+**¿Puedo convertir otros formatos de imagen usando Aspose.Imaging?**  
+Sí, soporta una amplia gama de formatos de archivo de imagen más allá de DjVu y GIF.
 
-5. **¿Dónde puedo encontrar documentación más detallada sobre las funciones de Aspose.Imaging?**  
-   Información detallada está disponible en la [Aspose.Imaging for Java Documentation](https://reference.aspose.com/imaging/java/).
+**¿Dónde puedo encontrar documentación más detallada sobre las funciones de Aspose.Imaging?**  
+Información detallada está disponible en la [Aspose.Imaging for Java Documentation](https://reference.aspose.com/imaging/java/).
 
 **Preguntas adicionales**
 

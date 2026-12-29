@@ -167,20 +167,20 @@ Görüntü işleme becerilerinizi bir üst seviyeye taşımaya hazır mısınız
 
 ## SSS Bölümü
 
-1. **Hafızam dolmadan büyük resimleri nasıl işleyebilirim?**
-   - Kullanmak `setBufferSizeHint()` bellek kullanımını etkin bir şekilde yönetmek için.
+**Hafızam dolmadan büyük resimleri nasıl işleyebilirim?**  
+Kullanmak `setBufferSizeHint()` bellek kullanımını etkin bir şekilde yönetmek için.
 
-2. **Aspose.Imaging toplu işlem için kullanılabilir mi?**
-   - Evet, birden fazla dosya arasında geçiş yapabilir ve aynı işlem adımlarını uygulayabilirsiniz.
+**Aspose.Imaging toplu işlem için kullanılabilir mi?**  
+Evet, birden fazla dosya arasında geçiş yapabilir ve aynı işlem adımlarını uygulayabilirsiniz.
 
-3. **FloydSteinberg dithering'i kullanmanın faydaları nelerdir?**
-   - Görüntülerde renk bantlarını azaltır ve daha yumuşak degradeler oluşturur.
+**FloydSteinberg dithering'i kullanmanın faydaları nelerdir?**  
+Görüntülerde renk bantlarını azaltır ve daha yumuşak degradeler oluşturur.
 
-4. **Aspose.Imaging gerçek zamanlı uygulamalar için uygun mudur?**
-   - Performans için optimize edilmiş olsa da gerçek zamanlı senaryolarda kullanıldığında kaynak kısıtlamalarını göz önünde bulundurun.
+**Aspose.Imaging gerçek zamanlı uygulamalar için uygun mudur?**  
+Performans için optimize edilmiş olsa da gerçek zamanlı senaryolarda kullanıldığında kaynak kısıtlamalarını göz önünde bulundurun.
 
-5. **Test için geçici lisansı nasıl alabilirim?**
-   - Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) geçici lisans talebinde bulunmak.
+**Test için geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) geçici lisans talebinde bulunmak.
 
 ## Kaynaklar
 

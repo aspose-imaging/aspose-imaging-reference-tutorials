@@ -177,20 +177,20 @@ Dalam panduan ini, kami telah mempelajari cara memuat dan mengubah ukuran gambar
 
 ## Bagian FAQ
 
-1. **Apa cara terbaik untuk memastikan pengubahan ukuran gambar berkualitas tinggi?**
-   - Gunakan metode seperti `AdaptiveResample` untuk retensi kualitas yang lebih baik.
-   
-2. **Bagaimana cara menangani file DICOM besar secara efisien?**
-   - Kelola memori dengan cermat, gunakan teknik pemuatan/penyimpanan yang efisien, dan pertimbangkan pemrosesan batch.
+**Apa cara terbaik untuk memastikan pengubahan ukuran gambar berkualitas tinggi?**  
+Gunakan metode seperti `AdaptiveResample` untuk retensi kualitas yang lebih baik.
 
-3. **Bisakah Aspose.Imaging mengubah ukuran gambar selain DICOM?**
-   - Ya, ini mendukung berbagai format termasuk JPEG, PNG, TIFF, dll.
+**Bagaimana cara menangani file DICOM besar secara efisien?**  
+Kelola memori dengan cermat, gunakan teknik pemuatan/penyimpanan yang efisien, dan pertimbangkan pemrosesan batch.
 
-4. **Apa saja pilihan lisensi untuk Aspose.Imaging?**
-   - Pilihannya mencakup uji coba gratis, lisensi sementara untuk evaluasi, dan lisensi pembelian penuh.
+**Bisakah Aspose.Imaging mengubah ukuran gambar selain DICOM?**  
+Ya, ini mendukung berbagai format termasuk JPEG, PNG, TIFF, dll.
 
-5. **Di mana saya dapat menemukan dokumentasi terperinci tentang fungsi Aspose.Imaging?**
-   - Mengunjungi [Dokumentasi Java Aspose.Imaging](https://reference.aspose.com/imaging/java/).
+**Apa saja pilihan lisensi untuk Aspose.Imaging?**  
+Pilihannya mencakup uji coba gratis, lisensi sementara untuk evaluasi, dan lisensi pembelian penuh.
+
+**Di mana saya dapat menemukan dokumentasi terperinci tentang fungsi Aspose.Imaging?**  
+Mengunjungi [Dokumentasi Java Aspose.Imaging](https://reference.aspose.com/imaging/java/).
 
 ## Sumber daya
 

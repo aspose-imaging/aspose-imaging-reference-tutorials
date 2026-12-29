@@ -256,20 +256,20 @@ En exploitant Aspose.Imaging Java, vous pouvez gérer efficacement les fichiers 
 
 ## Section FAQ
 
-**Q1 : Puis-je utiliser Aspose.Imaging Java pour d’autres formats d’image ?**
-- Oui, Aspose.Imaging prend en charge une large gamme de formats, notamment PNG, JPEG, TIFF, etc.
+**Q1: Puis-je utiliser Aspose.Imaging Java pour d’autres formats d’image ?**  
+Oui, Aspose.Imaging prend en charge une large gamme de formats, notamment PNG, JPEG, TIFF, etc.
 
-**Q2 : Comment gérer les erreurs lors de l’exportation SVG ?**
-- Implémentez des blocs try-catch autour des opérations critiques pour gérer efficacement les exceptions.
+**Q2: Comment gérer les erreurs lors de l’exportation SVG ?**  
+Implémentez des blocs try-catch autour des opérations critiques pour gérer efficacement les exceptions.
 
-**Q3 : Est-il possible de convertir des SVG en d’autres formats vectoriels à l’aide d’Aspose.Imaging Java ?**
-- Bien que la conversion directe ne soit pas prise en charge, vous pouvez enregistrer des images dans différents formats pixellisés.
+**Q3: Est-il possible de convertir des SVG en d’autres formats vectoriels à l’aide d’Aspose.Imaging Java ?**  
+Bien que la conversion directe ne soit pas prise en charge, vous pouvez enregistrer des images dans différents formats pixellisés.
 
-**Q4 : Quels sont les avantages de l’intégration de ressources dans un SVG ?**
-- L'intégration garantit que tous les actifs sont contenus dans un seul fichier, simplifiant ainsi la distribution et l'affichage sur différentes plates-formes.
+**Q4: Quels sont les avantages de l’intégration de ressources dans un SVG ?**  
+L'intégration garantit que tous les actifs sont contenus dans un seul fichier, simplifiant ainsi la distribution et l'affichage sur différentes plates-formes.
 
-**Q5 : Comment l’exportation des ressources affecte-t-elle les performances ?**
-- L'exportation peut réduire les temps de chargement initiaux en permettant le chargement asynchrone des images, améliorant ainsi la réactivité de l'application.
+**Q5: Comment l’exportation des ressources affecte-t-elle les performances ?**  
+L'exportation peut réduire les temps de chargement initiaux en permettant le chargement asynchrone des images, améliorant ainsi la réactivité de l'application.
 
 ## Ressources
 

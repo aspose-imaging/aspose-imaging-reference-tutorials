@@ -144,20 +144,20 @@ if (exif != null)
 
 ## 常见问题解答部分
 
-**问题1：我可以将 Aspose.Imaging 与 ASP.NET Core 一起使用吗？**
-- 是的！Aspose.Imaging 与各种 .NET 框架兼容，包括 ASP.NET Core。
+**问题1: 我可以将 Aspose.Imaging 与 ASP.NET Core 一起使用吗？**  
+是的！Aspose.Imaging 与各种 .NET 框架兼容，包括 ASP.NET Core。
 
-**问题2：如何处理没有 EXIF 数据的图像？**
-- 检查 `null` 在 `exif` 对象以避免在访问不存在的元数据时出现异常。
+**问题2: 如何处理没有 EXIF 数据的图像？**  
+检查 `null` 在 `exif` 对象以避免在访问不存在的元数据时出现异常。
 
-**问题 3：Aspose.Imaging 可以处理的图像大小有限制吗？**
-- 虽然 Aspose.Imaging 可以有效地处理大文件，但在处理过程中请考虑环境的内存限制。
+**问题3: Aspose.Imaging 可以处理的图像大小有限制吗？**  
+虽然 Aspose.Imaging 可以有效地处理大文件，但在处理过程中请考虑环境的内存限制。
 
-**问题4：我可以使用 Aspose.Imaging 修改 EXIF 数据吗？**
-- 是的，您可以使用 Aspose.Imaging for .NET 读取和写入 EXIF 数据。
+**问题4: 我可以使用 Aspose.Imaging 修改 EXIF 数据吗？**  
+是的，您可以使用 Aspose.Imaging for .NET 读取和写入 EXIF 数据。
 
-**问题5：如何解决安装问题？**
-- 确保您使用的 Aspose.Imaging 版本与您的 .NET 环境兼容。请参阅官方文档或论坛以获取具体的错误消息。
+**问题5: 如何解决安装问题？**  
+确保您使用的 Aspose.Imaging 版本与您的 .NET 环境兼容。请参阅官方文档或论坛以获取具体的错误消息。
 
 ## 资源
 

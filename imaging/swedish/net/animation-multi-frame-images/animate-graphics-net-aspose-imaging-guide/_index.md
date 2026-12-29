@@ -175,11 +175,21 @@ För att optimera prestanda:
 Du har lärt dig hur man skapar animerad grafik med Aspose.Imaging för .NET. Genom att skapa scener, definiera animationer och rendera grafiska objekt kan du ge liv åt dynamiska visuella element i dina applikationer. Utforska vidare genom att integrera dessa tekniker i större projekt eller experimentera med olika animationsstilar.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Imaging?** Ett bibliotek för bildbehandling i .NET-applikationer.
-2. **Hur installerar jag Aspose.Imaging?** Använd NuGet-pakethanteraren för att lägga till biblioteket i ditt projekt.
-3. **Kan jag animera komplexa scener?** Ja, genom att kombinera flera animationer och objekt.
-4. **Vilka är vanliga animationstyper?** Linjära, parallella och sekventiella animationer.
-5. **Hur optimerar jag prestandan för animationer?** Använd effektiva kodningsrutiner och hantera resursanvändningen noggrant.
+
+**Vad är Aspose.Imaging?**  
+Ett bibliotek för bildbehandling i .NET-applikationer.
+
+**Hur installerar jag Aspose.Imaging?**  
+Använd NuGet-pakethanteraren för att lägga till biblioteket i ditt projekt.
+
+**Kan jag animera komplexa scener?**  
+Ja, genom att kombinera flera animationer och objekt.
+
+**Vilka är vanliga animationstyper?**  
+Linjära, parallella och sekventiella animationer.
+
+**Hur optimerar jag prestandan för animationer?**  
+Använd effektiva kodningsrutiner och hantera resursanvändningen noggrant.
 
 ## Resurser
 - [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/net/)

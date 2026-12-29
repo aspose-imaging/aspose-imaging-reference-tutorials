@@ -147,20 +147,20 @@ Denemeye hazır mısınız? Bu çözümleri uygulayın ve uygulamanızın görü
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging .NET ne için kullanılır?**
-   - .NET uygulamalarında görüntüleri yönetmek ve düzenlemek için güçlü bir kütüphanedir ve dönüşümler de dahil olmak üzere geniş kapsamlı format desteği sunar.
+**Aspose.Imaging .NET ne için kullanılır?**  
+.NET uygulamalarında görüntüleri yönetmek ve düzenlemek için güçlü bir kütüphanedir ve dönüşümler de dahil olmak üzere geniş kapsamlı format desteği sunar.
 
-2. **Bu yöntemi kullanarak büyük miktarda WebP dosyasını dönüştürebilir miyim?**
-   - Evet, birden fazla dosyayı verimli bir şekilde yönetmek için döngüler içindeki süreci otomatikleştirebilirsiniz.
+**Bu yöntemi kullanarak büyük miktarda WebP dosyasını dönüştürebilir miyim?**  
+Evet, birden fazla dosyayı verimli bir şekilde yönetmek için döngüler içindeki süreci otomatikleştirebilirsiniz.
 
-3. **Aspose.Imaging tüm .NET sürümleriyle uyumlu mudur?**
-   - Hem .NET Framework'ü hem de .NET Core/5+'ı destekler, bu da onu çeşitli proje ortamları için çok yönlü hale getirir.
+**Aspose.Imaging tüm .NET sürümleriyle uyumlu mudur?**  
+Hem .NET Framework'ü hem de .NET Core/5+'ı destekler, bu da onu çeşitli proje ortamları için çok yönlü hale getirir.
 
-4. **WebP'yi JPEG veya PNG'ye dönüştürmenin faydaları nelerdir?**
-   - Bu formatlar, platformlar ve uygulamalar arasında daha geniş uyumluluk sunarak erişilebilirliği artırır.
+**WebP'yi JPEG veya PNG'ye dönüştürmenin faydaları nelerdir?**  
+Bu formatlar, platformlar ve uygulamalar arasında daha geniş uyumluluk sunarak erişilebilirliği artırır.
 
-5. **Görüntü dönüştürme sırasında oluşan hataları nasıl giderebilirim?**
-   - İstisnaları yönetmek ve sorunları etkili bir şekilde gidermek için dönüşüm kodunuzun etrafına try-catch blokları uygulayın.
+**Görüntü dönüştürme sırasında oluşan hataları nasıl giderebilirim?**  
+İstisnaları yönetmek ve sorunları etkili bir şekilde gidermek için dönüşüm kodunuzun etrafına try-catch blokları uygulayın.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Imaging .NET Referansı](https://reference.aspose.com/imaging/net/)

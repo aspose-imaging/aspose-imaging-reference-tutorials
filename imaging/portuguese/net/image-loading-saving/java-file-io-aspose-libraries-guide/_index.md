@@ -134,16 +134,21 @@ Neste tutorial, você aprendeu a implementar funcionalidades de leitura e escrit
 Explore mais integrando essas técnicas em seus projetos ou experimentando outros produtos Aspose, como o Aspose.Cells, para tarefas de manipulação de dados mais complexas.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com exceções em operações de E/S de arquivo?**
-   - Use blocos try-catch para gerenciar com elegância `IOExceptions`.
-2. **Posso usar bibliotecas Aspose para aplicações de grande escala?**
-   - Sim, as bibliotecas Aspose são projetadas para aplicativos de nível empresarial e oferecem desempenho robusto.
-3. **Qual codificação devo usar para ler arquivos?**
-   - UTF-8 é uma escolha amplamente suportada e recomendada.
-4. **Como posso garantir que meus caminhos de arquivo estejam corretos em diferentes sistemas operacionais?**
-   - Usar `Paths.get()` para lidar com diferenças de caminho de arquivo entre sistemas operacionais.
-5. **Onde posso encontrar mais recursos nas bibliotecas Aspose?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/imaging/net/) para guias e exemplos abrangentes.
+
+**Como lidar com exceções em operações de E/S de arquivo?**  
+Use blocos try-catch para gerenciar com elegância `IOExceptions`.
+
+**Posso usar bibliotecas Aspose para aplicações de grande escala?**  
+Sim, as bibliotecas Aspose são projetadas para aplicativos de nível empresarial e oferecem desempenho robusto.
+
+**Qual codificação devo usar para ler arquivos?**  
+UTF-8 é uma escolha amplamente suportada e recomendada.
+
+**Como posso garantir que meus caminhos de arquivo estejam corretos em diferentes sistemas operacionais?**  
+Usar `Paths.get()` para lidar com diferenças de caminho de arquivo entre sistemas operacionais.
+
+**Onde posso encontrar mais recursos nas bibliotecas Aspose?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/imaging/net/) para guias e exemplos abrangentes.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/imaging/net/)

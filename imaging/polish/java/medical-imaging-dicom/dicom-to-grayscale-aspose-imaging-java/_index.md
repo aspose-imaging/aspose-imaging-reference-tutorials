@@ -126,20 +126,20 @@ Skalowanie szarości obrazów DICOM za pomocą Aspose.Imaging Java to prosty pro
 
 ## Sekcja FAQ
 
-**P1: Jakie są wymagania systemowe dla Aspose.Imaging Java?**
-- Wymaga JDK 8 lub nowszego i może działać na dowolnej platformie obsługiwanej przez Javę.
+**P1: Jakie są wymagania systemowe dla Aspose.Imaging Java?**  
+Wymaga JDK 8 lub nowszego i może działać na dowolnej platformie obsługiwanej przez Javę.
 
-**P2: Czy przy użyciu tej konfiguracji mogę przetwarzać obrazy w formacie innym niż DICOM?**
-- Tak, Aspose.Imaging obsługuje różne formaty obrazów poza DICOM.
+**P2: Czy przy użyciu tej konfiguracji mogę przetwarzać obrazy w formacie innym niż DICOM?**  
+Tak, Aspose.Imaging obsługuje różne formaty obrazów poza DICOM.
 
-**P3: Jak wydajnie obsługiwać duże pliki graficzne?**
-- Wykorzystaj przetwarzanie wsadowe i zoptymalizuj wykorzystanie pamięci, tak jak to opisano w części poświęconej wydajności.
+**P3: Jak wydajnie obsługiwać duże pliki graficzne?**  
+Wykorzystaj przetwarzanie wsadowe i zoptymalizuj wykorzystanie pamięci, tak jak to opisano w części poświęconej wydajności.
 
-**P4: Jakie opcje licencjonowania są dostępne dla Aspose.Imaging Java?**
-- Dostępne opcje to bezpłatny okres próbny, tymczasowa licencja na potrzeby oceny lub zakup pełnej licencji.
+**P4: Jakie opcje licencjonowania są dostępne dla Aspose.Imaging Java?**  
+Dostępne opcje to bezpłatny okres próbny, tymczasowa licencja na potrzeby oceny lub zakup pełnej licencji.
 
-**P5: Czy istnieją jakieś ograniczenia funkcji skali szarości?**
-- Funkcja ta jest generalnie niezawodna, jednak zawsze należy ją testować przy użyciu konkretnych typów obrazów i danych.
+**P5: Czy istnieją jakieś ograniczenia funkcji skali szarości?**  
+Funkcja ta jest generalnie niezawodna, jednak zawsze należy ją testować przy użyciu konkretnych typów obrazów i danych.
 
 ## Zasoby
 

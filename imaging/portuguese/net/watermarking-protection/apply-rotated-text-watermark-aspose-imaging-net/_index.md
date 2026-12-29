@@ -137,16 +137,21 @@ Você aprendeu com sucesso a aplicar uma marca d'água com texto rotacionado a u
 **Próximos passos**Experimente diferentes fontes, cores ou ângulos de rotação para ver como afetam o resultado final. Explore mais recursos oferecidos pelo Aspose.Imaging para enriquecer ainda mais seus aplicativos.
 
 ## Seção de perguntas frequentes
-1. **O que é uma marca d'água de texto girado?**
-   - Uma marca d'água que aparece em ângulo em uma imagem, geralmente usada para fins de marca ou proteção.
-2. **Posso aplicar esse método a outros tipos de imagens?**
-   - Sim, ele funciona com vários formatos suportados pelo Aspose.Imaging.
-3. **Como altero a cor da fonte na minha marca d'água?**
-   - Modifique o `Color` propriedade de sua `SolidBrush`.
-4. **E se o caminho da minha imagem estiver incorreto?**
-   - Certifique-se de que os caminhos dos seus arquivos estejam corretos e acessíveis no seu aplicativo.
-5. **Posso usar esse método para processamento em lote de imagens?**
-   - Sim, você pode percorrer vários arquivos e aplicar a marca d'água em cada um deles.
+
+**O que é uma marca d'água de texto girado?**  
+Uma marca d'água que aparece em ângulo em uma imagem, geralmente usada para fins de marca ou proteção.
+
+**Posso aplicar esse método a outros tipos de imagens?**  
+Sim, ele funciona com vários formatos suportados pelo Aspose.Imaging.
+
+**Como altero a cor da fonte na minha marca d'água?**  
+Modifique o `Color` propriedade de sua `SolidBrush`.
+
+**E se o caminho da minha imagem estiver incorreto?**  
+Certifique-se de que os caminhos dos seus arquivos estejam corretos e acessíveis no seu aplicativo.
+
+**Posso usar esse método para processamento em lote de imagens?**  
+Sim, você pode percorrer vários arquivos e aplicar a marca d'água em cada um deles.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/imaging/net/)

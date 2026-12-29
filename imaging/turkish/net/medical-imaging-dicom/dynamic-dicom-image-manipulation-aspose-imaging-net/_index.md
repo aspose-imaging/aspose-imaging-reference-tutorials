@@ -191,20 +191,20 @@ Becerilerinizi daha da ileri götürmeye hazır mısınız? Bu teknikleri projel
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging için ücretsiz deneme lisansını nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Ücretsiz değerlendirme lisansı talebinde bulunmak için.
+**Aspose.Imaging için ücretsiz deneme lisansını nasıl alabilirim?**  
+Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Ücretsiz değerlendirme lisansı talebinde bulunmak için.
 
-2. **Aspose.Imaging ile DICOM görüntülerine özel şekiller çizebilir miyim?**
-   - Evet, özel grafik nesneleri oluşturabilir ve kendi çizim mantığınızı tanımlayabilirsiniz.
+**Aspose.Imaging ile DICOM görüntülerine özel şekiller çizebilir miyim?**  
+Evet, özel grafik nesneleri oluşturabilir ve kendi çizim mantığınızı tanımlayabilirsiniz.
 
-3. **Aspose.Imaging'i kullanmak için sistem gereksinimleri nelerdir?**
-   - Aspose.Imaging'i etkin bir şekilde kullanmak için uyumlu bir .NET ortamına (sürüm 3.1 veya üzeri) ihtiyaç vardır.
+**Aspose.Imaging'i kullanmak için sistem gereksinimleri nelerdir?**  
+Aspose.Imaging'i etkin bir şekilde kullanmak için uyumlu bir .NET ortamına (sürüm 3.1 veya üzeri) ihtiyaç vardır.
 
-4. **Aspose.Imaging ile büyük DICOM dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Bellek kullanımını daha iyi yönetmek için akış ve asenkron işleme yöntemlerinden yararlanın.
+**Aspose.Imaging ile büyük DICOM dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Bellek kullanımını daha iyi yönetmek için akış ve asenkron işleme yöntemlerinden yararlanın.
 
-5. **Aspose.Imaging'i diğer görüntüleme kütüphaneleriyle entegre etmek mümkün müdür?**
-   - Evet, Aspose.Imaging gelişmiş işlevsellik için diğer .NET uyumlu görüntüleme araçlarıyla birleştirilebilir.
+**Aspose.Imaging'i diğer görüntüleme kütüphaneleriyle entegre etmek mümkün müdür?**  
+Evet, Aspose.Imaging gelişmiş işlevsellik için diğer .NET uyumlu görüntüleme araçlarıyla birleştirilebilir.
 
 ## Kaynaklar
 

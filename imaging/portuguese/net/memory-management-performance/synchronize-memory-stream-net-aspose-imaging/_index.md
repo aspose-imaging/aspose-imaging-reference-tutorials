@@ -139,16 +139,21 @@ Para aprimorar ainda mais suas habilidades:
 **Próximos passos:** Experimente integrar esta solução aos seus projetos para experimentar melhor desempenho e confiabilidade em primeira mão.
 
 ## Seção de perguntas frequentes
-1. **Como resolvo problemas de contenção de threads?**
-   - Minimize o escopo dos bloqueios e garanta que eles sejam mantidos pelo menor tempo necessário.
-2. **Aspose.Imaging pode ser usado com outras estruturas .NET?**
-   - Sim, ele suporta uma ampla variedade de versões do .NET.
-3. **O que devo fazer se meu MemoryStream não estiver sincronizado corretamente?**
-   - Verifique novamente o uso dos mecanismos de sincronização e garanta que todos os acessos estejam dentro do escopo do bloqueio.
-4. **Há sobrecarga de desempenho ao usar bloqueios?**
-   - Embora a sincronização introduza alguma sobrecarga, ela é essencial para a consistência de dados em ambientes multithread.
-5. **Como posso estender essa implementação para outros tipos de fluxos?**
-   - Aplique mecanismos de bloqueio semelhantes a qualquer fluxo que exija acesso sincronizado.
+
+**Como resolvo problemas de contenção de threads?**  
+Minimize o escopo dos bloqueios e garanta que eles sejam mantidos pelo menor tempo necessário.
+
+**Aspose.Imaging pode ser usado com outras estruturas .NET?**  
+Sim, ele suporta uma ampla variedade de versões do .NET.
+
+**O que devo fazer se meu MemoryStream não estiver sincronizado corretamente?**  
+Verifique novamente o uso dos mecanismos de sincronização e garanta que todos os acessos estejam dentro do escopo do bloqueio.
+
+**Há sobrecarga de desempenho ao usar bloqueios?**  
+Embora a sincronização introduza alguma sobrecarga, ela é essencial para a consistência de dados em ambientes multithread.
+
+**Como posso estender essa implementação para outros tipos de fluxos?**  
+Aplique mecanismos de bloqueio semelhantes a qualquer fluxo que exija acesso sincronizado.
 
 ## Recursos
 Para mais informações e assistência:

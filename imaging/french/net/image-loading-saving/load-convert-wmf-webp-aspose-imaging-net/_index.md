@@ -169,16 +169,20 @@ Prêt à mettre en pratique vos nouvelles compétences ? Essayez ces fonctionna
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Imaging pour .NET ?**
-   - Il s'agit d'une bibliothèque polyvalente pour la manipulation d'images, y compris la conversion de format, l'édition et le traitement dans les applications .NET.
-2. **Comment convertir d'autres formats à l'aide d'Aspose.Imaging ?**
-   - Similaire à WMF vers WebP, configurez des options de rastérisation spécifiques pour le format de sortie souhaité et utilisez les options appropriées. `ImageOptionsBase` cours.
-3. **Aspose.Imaging peut-il gérer les conversions d'images par lots ?**
-   - Oui, vous pouvez parcourir un répertoire d'images et appliquer une logique de conversion à chaque fichier par programmation.
-4. **Quels sont les problèmes courants liés au chargement d’images dans .NET ?**
-   - Les problèmes surviennent souvent à cause de chemins incorrects ou de formats non pris en charge ; assurez-vous que votre configuration correspond aux exigences de la bibliothèque.
-5. **Aspose.Imaging est-il adapté aux projets commerciaux ?**
-   - Absolument, il prend en charge une large gamme de fonctionnalités et est disponible sous différentes options de licence pour s'adapter à différentes échelles de projet.
+**À quoi sert Aspose.Imaging pour .NET ?**  
+Il s'agit d'une bibliothèque polyvalente pour la manipulation d'images, y compris la conversion de format, l'édition et le traitement dans les applications .NET.
+
+**Comment convertir d'autres formats à l'aide d'Aspose.Imaging ?**  
+Similaire à WMF vers WebP, configurez des options de rastérisation spécifiques pour le format de sortie souhaité et utilisez les options appropriées. `ImageOptionsBase` cours.
+
+**Aspose.Imaging peut-il gérer les conversions d'images par lots ?**  
+Oui, vous pouvez parcourir un répertoire d'images et appliquer une logique de conversion à chaque fichier par programmation.
+
+**Quels sont les problèmes courants liés au chargement d’images dans .NET ?**  
+Les problèmes surviennent souvent à cause de chemins incorrects ou de formats non pris en charge ; assurez-vous que votre configuration correspond aux exigences de la bibliothèque.
+
+**Aspose.Imaging est-il adapté aux projets commerciaux ?**  
+Absolument, il prend en charge une large gamme de fonctionnalités et est disponible sous différentes options de licence pour s'adapter à différentes échelles de projet.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/imaging/net/)

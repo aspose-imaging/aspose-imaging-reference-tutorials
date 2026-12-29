@@ -160,20 +160,20 @@ Bereit zum Ausprobieren? Implementieren Sie die Lösung noch heute in Ihrem Proj
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Imaging für .NET?**
-   Sie können den NuGet-Paket-Manager oder .NET-CLI-Befehle verwenden, wie zuvor gezeigt.
+**Wie installiere ich Aspose.Imaging für .NET?**  
+Sie können den NuGet-Paket-Manager oder .NET-CLI-Befehle verwenden, wie zuvor gezeigt.
 
-2. **Welche Dateiformate unterstützt Aspose.Imaging?**
-   Es unterstützt über 100 Dateiformate, darunter beliebte wie PNG, JPEG, SVG und mehr.
+**Welche Dateiformate unterstützt Aspose.Imaging?**  
+Es unterstützt über 100 Dateiformate, darunter beliebte wie PNG, JPEG, SVG und mehr.
 
-3. **Kann ich mit dieser Methode vorhandene SVG-Dateien mit Rasterbildern ändern?**
-   Ja, Sie können ein vorhandenes SVG laden und wie gezeigt Rasterbilder darauf zeichnen.
+**Kann ich mit dieser Methode vorhandene SVG-Dateien mit Rasterbildern ändern?**  
+Ja, Sie können ein vorhandenes SVG laden und wie gezeigt Rasterbilder darauf zeichnen.
 
-4. **Gibt es eine Größenbeschränkung für die Bilder, die ich verarbeiten kann?**
-   Obwohl Aspose.Imaging große Dateien effizient verarbeitet, sollten Sie bei der Arbeit mit Bildern mit sehr hoher Auflösung immer die Systemspeichergrenzen berücksichtigen.
+**Gibt es eine Größenbeschränkung für die Bilder, die ich verarbeiten kann?**  
+Obwohl Aspose.Imaging große Dateien effizient verarbeitet, sollten Sie bei der Arbeit mit Bildern mit sehr hoher Auflösung immer die Systemspeichergrenzen berücksichtigen.
 
-5. **Wie gehe ich mit Fehlern bei der Bildverarbeitung um?**
-   Verwenden Sie Try-Catch-Blöcke um Ihren Code, um Ausnahmen zu verwalten und eine ordnungsgemäße Ressourcenverfügung sicherzustellen.
+**Wie gehe ich mit Fehlern bei der Bildverarbeitung um?**  
+Verwenden Sie Try-Catch-Blöcke um Ihren Code, um Ausnahmen zu verwalten und eine ordnungsgemäße Ressourcenverfügung sicherzustellen.
 
 ## Ressourcen
 

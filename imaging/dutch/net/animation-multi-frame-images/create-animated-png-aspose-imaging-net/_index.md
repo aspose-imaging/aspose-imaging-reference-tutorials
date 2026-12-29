@@ -150,16 +150,21 @@ Je hebt nu geleerd hoe je een APNG maakt van één afbeelding met Aspose.Imaging
 **Volgende stappen**: Experimenteer met verschillende animatie-effecten of ontdek de verdere functies van de Aspose.Imaging-bibliotheek.
 
 ## FAQ-sectie
-1. **Wat is een APNG?**
-   - Een geanimeerde PNG die transparantie en vloeiende animaties ondersteunt zonder dat er videobestanden nodig zijn.
-2. **Hoe pas ik de frametiming in APNG's aan?**
-   - Bewerken `DefaultFrameTime` en beheer de duur van elk frame voor nauwkeurige controle over de animatiesnelheid.
-3. **Kan Aspose.Imaging grote afbeeldingen verwerken?**
-   - Ja, maar zorg ervoor dat uw systeem over voldoende bronnen beschikt om prestatieproblemen te voorkomen.
-4. **Is het mogelijk om meerdere afbeeldingen te animeren?**
-   - Hoewel deze tutorial zich richt op één afbeelding, kunt u de logica uitbreiden met meerdere frames uit verschillende bronnen.
-5. **Hoe verkrijg ik een licentie voor Aspose.Imaging?**
-   - Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) voor licentieopties en ondersteuning.
+
+**Wat is een APNG?**  
+Een geanimeerde PNG die transparantie en vloeiende animaties ondersteunt zonder dat er videobestanden nodig zijn.
+
+**Hoe pas ik de frametiming in APNG's aan?**  
+Bewerken `DefaultFrameTime` en beheer de duur van elk frame voor nauwkeurige controle over de animatiesnelheid.
+
+**Kan Aspose.Imaging grote afbeeldingen verwerken?**  
+Ja, maar zorg ervoor dat uw systeem over voldoende bronnen beschikt om prestatieproblemen te voorkomen.
+
+**Is het mogelijk om meerdere afbeeldingen te animeren?**  
+Hoewel deze tutorial zich richt op één afbeelding, kunt u de logica uitbreiden met meerdere frames uit verschillende bronnen.
+
+**Hoe verkrijg ik een licentie voor Aspose.Imaging?**  
+Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) voor licentieopties en ondersteuning.
 
 ## Bronnen
 - **Documentatie**: Ontdek meer op [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/).

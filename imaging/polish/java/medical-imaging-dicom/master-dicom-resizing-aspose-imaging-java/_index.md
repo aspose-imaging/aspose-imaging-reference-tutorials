@@ -153,20 +153,20 @@ Gotowy, aby rozwinąć swoje umiejętności? Wypróbuj te techniki i zobacz, jak
 
 ## Sekcja FAQ
 
-1. **Czym jest standard DICOM i dlaczego należy zmieniać jego rozmiary proporcjonalnie?**
-   - DICOM to skrót od Digital Imaging and Communications in Medicine, standardu obsługi informacji obrazowania medycznego. Proporcjonalna zmiana rozmiaru zachowuje współczynnik proporcji obrazu, co jest kluczowe dla zachowania dokładności diagnostycznej.
+**Czym jest standard DICOM i dlaczego należy zmieniać jego rozmiary proporcjonalnie?**  
+DICOM to skrót od Digital Imaging and Communications in Medicine, standardu obsługi informacji obrazowania medycznego. Proporcjonalna zmiana rozmiaru zachowuje współczynnik proporcji obrazu, co jest kluczowe dla zachowania dokładności diagnostycznej.
 
-2. **Czy mogę używać Aspose.Imaging z innymi frameworkami Java?**
-   - Tak, można go zintegrować z różnymi projektami Java, w tym aplikacjami internetowymi i komputerowymi.
+**Czy mogę używać Aspose.Imaging z innymi frameworkami Java?**  
+Tak, można go zintegrować z różnymi projektami Java, w tym aplikacjami internetowymi i komputerowymi.
 
-3. **Jakie są najczęstsze problemy przy wczytywaniu plików DICOM?**
-   - Typowe problemy obejmują nieprawidłowe ścieżki plików lub nieobsługiwane formaty. Upewnij się, że Twoje środowisko jest poprawnie skonfigurowane do przetwarzania DICOM.
+**Jakie są najczęstsze problemy przy wczytywaniu plików DICOM?**  
+Typowe problemy obejmują nieprawidłowe ścieżki plików lub nieobsługiwane formaty. Upewnij się, że Twoje środowisko jest poprawnie skonfigurowane do przetwarzania DICOM.
 
-4. **Jak wydajnie obsługiwać duże obrazy w Javie za pomocą Aspose.Imaging?**
-   - Stosuj efektywne praktyki zarządzania pamięcią i rozważ podzielenie dużych zadań na mniejsze, łatwiejsze do opanowania części.
+**Jak wydajnie obsługiwać duże obrazy w Javie za pomocą Aspose.Imaging?**  
+Stosuj efektywne praktyki zarządzania pamięcią i rozważ podzielenie dużych zadań na mniejsze, łatwiejsze do opanowania części.
 
-5. **Czy za korzystanie z Aspose.Imaging obowiązują opłaty licencyjne?**
-   - Dostępna jest bezpłatna wersja próbna, jednak dalsze korzystanie z usługi wymaga zakupu licencji lub uzyskania licencji tymczasowej.
+**Czy za korzystanie z Aspose.Imaging obowiązują opłaty licencyjne?**  
+Dostępna jest bezpłatna wersja próbna, jednak dalsze korzystanie z usługi wymaga zakupu licencji lub uzyskania licencji tymczasowej.
 
 ## Zasoby
 

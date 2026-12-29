@@ -201,11 +201,14 @@ Bu eğitim, Aspose.Imaging for .NET kullanarak ilerleme olaylarıyla görüntü 
 
 ## SSS Bölümü
 
-1. **Resim yükleme ve kaydetme ilerleme olayları arasındaki fark nedir?**
-   - Görüntü yükleme ilerleme olayları, bir görüntünün diskten okunmasını izlerken, kaydetme ilerleme olayları bir dosyaya yazılmasını izler.
-2. **Kaydetme işlemleri sırasında JPEG kalitesini nasıl özelleştirebilirim?**
-   - Değiştir `Quality` mülk `JpegOptions` aradığında `Save` yöntem.
-3. **Aspose.Imaging for .NET ne için kullanılır?**
-   - Format dönüştürme, düzenleme ve meta veri işleme gibi çeşitli görüntü işleme görevleri için güçlü bir kütüphanedir.
-4. **Aspose.Imaging'i ticari bir projede kullanabilir miyim?**
-   - Evet, bir lisans satın aldıktan sonra. Değerlendirme için geçici bir lisans talep edebilirsiniz.
+**Resim yükleme ve kaydetme ilerleme olayları arasındaki fark nedir?**  
+Görüntü yükleme ilerleme olayları, bir görüntünün diskten okunmasını izlerken, kaydetme ilerleme olayları bir dosyaya yazılmasını izler.
+
+**Kaydetme işlemleri sırasında JPEG kalitesini nasıl özelleştirebilirim?**  
+Değiştir `Quality` mülk `JpegOptions` aradığında `Save` yöntem.
+
+**Aspose.Imaging for .NET ne için kullanılır?**  
+Format dönüştürme, düzenleme ve meta veri işleme gibi çeşitli görüntü işleme görevleri için güçlü bir kütüphanedir.
+
+**Aspose.Imaging'i ticari bir projede kullanabilir miyim?**  
+Evet, bir lisans satın aldıktan sonra. Değerlendirme için geçici bir lisans talep edebilirsiniz.

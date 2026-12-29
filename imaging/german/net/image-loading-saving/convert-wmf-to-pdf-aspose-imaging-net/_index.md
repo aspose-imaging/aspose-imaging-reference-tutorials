@@ -146,20 +146,20 @@ Bereit, tiefer einzutauchen? Entdecken Sie die unten stehenden Ressourcen oder b
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Imaging für .NET verwendet?**
-   - Es handelt sich um eine vielseitige Bibliothek zur Bildverarbeitung, mit der Sie Bilder in verschiedene Formate, einschließlich WMF und PDF, konvertieren können.
+**Wofür wird Aspose.Imaging für .NET verwendet?**  
+Es handelt sich um eine vielseitige Bibliothek zur Bildverarbeitung, mit der Sie Bilder in verschiedene Formate, einschließlich WMF und PDF, konvertieren können.
 
-2. **Wie gehe ich bei der Konvertierung mit großen WMF-Dateien um?**
-   - Verwenden Sie Stapelverarbeitungs- und Speicherverwaltungstechniken, um größere Dateien effizient zu verarbeiten.
+**Wie gehe ich bei der Konvertierung mit großen WMF-Dateien um?**  
+Verwenden Sie Stapelverarbeitungs- und Speicherverwaltungstechniken, um größere Dateien effizient zu verarbeiten.
 
-3. **Kann ich das PDF-Ausgabeformat anpassen?**
-   - Ja, durch Anpassung `PdfOptions` Und `WmfRasterizationOptions`können Sie verschiedene Aspekte der Ausgabedatei steuern.
+**Kann ich das PDF-Ausgabeformat anpassen?**  
+Ja, durch Anpassung `PdfOptions` Und `WmfRasterizationOptions`können Sie verschiedene Aspekte der Ausgabedatei steuern.
 
-4. **Welche Fehler treten häufig bei der Konvertierung von WMF in PDF auf?**
-   - Zu den häufigsten Problemen zählen falsche Dateipfade, beschädigte Dateien oder unzureichende Berechtigungen beim Speichern von Vorgängen.
+**Welche Fehler treten häufig bei der Konvertierung von WMF in PDF auf?**  
+Zu den häufigsten Problemen zählen falsche Dateipfade, beschädigte Dateien oder unzureichende Berechtigungen beim Speichern von Vorgängen.
 
-5. **Ist Aspose.Imaging für die kommerzielle Nutzung kostenlos?**
-   - Eine Testversion ist verfügbar, für kommerzielle Projekte muss jedoch eine Lizenz erworben werden.
+**Ist Aspose.Imaging für die kommerzielle Nutzung kostenlos?**  
+Eine Testversion ist verfügbar, für kommerzielle Projekte muss jedoch eine Lizenz erworben werden.
 
 ## Ressourcen
 - [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/net/)

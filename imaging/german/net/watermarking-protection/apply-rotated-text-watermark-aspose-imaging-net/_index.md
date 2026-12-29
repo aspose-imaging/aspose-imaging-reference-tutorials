@@ -137,16 +137,21 @@ Sie haben erfolgreich gelernt, wie Sie mit Aspose.Imaging für .NET ein gedrehte
 **Nächste Schritte**Experimentieren Sie mit verschiedenen Schriftarten, Farben oder Drehwinkeln, um zu sehen, wie sie sich auf das Endergebnis auswirken. Entdecken Sie weitere Funktionen von Aspose.Imaging, um Ihre Anwendungen weiter zu bereichern.
 
 ## FAQ-Bereich
-1. **Was ist ein gedrehtes Textwasserzeichen?**
-   - Ein Wasserzeichen, das schräg auf einem Bild erscheint und häufig zu Marken- oder Schutzzwecken verwendet wird.
-2. **Kann ich diese Methode auf andere Bildtypen anwenden?**
-   - Ja, es funktioniert mit verschiedenen von Aspose.Imaging unterstützten Formaten.
-3. **Wie ändere ich die Schriftfarbe in meinem Wasserzeichen?**
-   - Ändern Sie die `Color` Eigentum Ihrer `SolidBrush`.
-4. **Was ist, wenn mein Bildpfad falsch ist?**
-   - Stellen Sie sicher, dass Ihre Dateipfade korrekt sind und von Ihrer Anwendung aus darauf zugegriffen werden kann.
-5. **Kann ich diese Methode zur Stapelverarbeitung von Bildern verwenden?**
-   - Ja, Sie können mehrere Dateien durchlaufen und auf jede einzelne das Wasserzeichen anwenden.
+
+**Was ist ein gedrehtes Textwasserzeichen?**  
+Ein Wasserzeichen, das schräg auf einem Bild erscheint und häufig zu Marken- oder Schutzzwecken verwendet wird.
+
+**Kann ich diese Methode auf andere Bildtypen anwenden?**  
+Ja, es funktioniert mit verschiedenen von Aspose.Imaging unterstützten Formaten.
+
+**Wie ändere ich die Schriftfarbe in meinem Wasserzeichen?**  
+Ändern Sie die `Color` Eigentum Ihrer `SolidBrush`.
+
+**Was ist, wenn mein Bildpfad falsch ist?**  
+Stellen Sie sicher, dass Ihre Dateipfade korrekt sind und von Ihrer Anwendung aus darauf zugegriffen werden kann.
+
+**Kann ich diese Methode zur Stapelverarbeitung von Bildern verwenden?**  
+Ja, Sie können mehrere Dateien durchlaufen und auf jede einzelne das Wasserzeichen anwenden.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

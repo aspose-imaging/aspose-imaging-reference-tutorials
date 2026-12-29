@@ -237,23 +237,6 @@ Ebben a bemutatóban megtanultad, hogyan **konvertálj png-t tga‑ba** és JPEG
 - Fedezd fel az Aspose.Imaging további funkcióit, például átméretezést, vágást és szűrést.
 - Kísérletezz különböző, az Aspose.Imaging által támogatott képformátumokkal különféle alkalmazásokhoz.
 
-## GyIK szekció
-
-1. **What is the best image format for lossless quality?**  
-   - A TGA nagyszerű választás a képminőség megőrzésére tömörítési hibák nélkül.
-
-2. **How do I handle large images in Java?**  
-   - Használj hatékony memória-kezelési technikákat és fontold meg a képek kisebb szegmensekben történő feldolgozását.
-
-3. **Can Aspose.Imaging convert other formats besides JPEG and PNG to TGA?**  
-   - Igen, számos formátumot támogat; a részletekért lásd a dokumentációt.
-
-4. **What are some common issues with image conversion?**  
-   - Győződj meg a helyes fájlútvonalakról és kezeld a kivételeket a betöltési/mentési folyamatok során.
-
-5. **How do I acquire a license for Aspose.Imaging Java?**  
-   - Látogasd meg a [Aspose vásárlási oldalát](https://purchase.aspose.com/buy), hogy megismerd a licencelési lehetőségeket.
-
 ## További gyakran ismételt kérdések
 
 **Q: Does Aspose.Imaging support batch conversion of multiple PNG files to TGA?**  
@@ -264,6 +247,21 @@ A: Bár a TGA saját fejlécmezőket használ, az Aspose.Imaging egy egységes `
 
 **Q: Is there a limit to the image size I can process?**  
 A: Az Aspose.Imaging több száz megabájtos képeket is kezel streaming adatátvitellel, így ritkán ütközöl hard limitbe, hacsak nem léped túl a rendelkezésre álló JVM heap méretet.
+
+**Q: What is the best image format for lossless quality?**  
+A: A TGA nagyszerű választás a képminőség megőrzésére tömörítési hibák nélkül.
+
+**Q: How do I handle large images in Java?**  
+A: Használj hatékony memória-kezelési technikákat és fontold meg a képek kisebb szegmensekben történő feldolgozását.
+
+**Q: Can Aspose.Imaging convert other formats besides JPEG and PNG to TGA?**  
+A: Igen, számos formátumot támogat; a részletekért lásd a dokumentációt.
+
+**Q: What are some common issues with image conversion?**  
+A: Győződj meg a helyes fájlútvonalakról és kezeld a kivételeket a betöltési/mentési folyamatok során.
+
+**Q: How do I acquire a license for Aspose.Imaging Java?**  
+A: Látogasd meg a [Aspose vásárlási oldalát](https://purchase.aspose.com/buy), hogy megismerd a licencelési lehetőségeket.
 
 ## Források
 

@@ -180,20 +180,20 @@ try (Image image = Image.load(workFile)) {
 
 ## 常見問題部分
 
-1. **我可以將 Aspose.Imaging 用於非 JPEG 影像嗎？**
-   - 是的，它支援多種影像格式，包括 PNG、BMP、TIFF 等。
-   
-2. **文件操作過程中出現異常如何處理？**
-   - 使用 try-catch 區塊來管理 `IOException` 以及其他潛在錯誤。
+**我可以將 Aspose.Imaging 用於非 JPEG 影像嗎？**  
+是的，它支援多種影像格式，包括 PNG、BMP、TIFF 等。
 
-3. **影像中的 EXIF 資料用於什麼？**
-   - 它儲存相機設定、GPS 資訊、時間戳等元數據，可用於組織和處理影像檔案。
+**文件操作過程中出現異常如何處理？**  
+使用 try-catch 區塊來管理 `IOException` 以及其他潛在錯誤。
 
-4. **Aspose.Imaging 適合大規模應用嗎？**
-   - 當然，它的設計是為了有效地處理高效能要求。
+**影像中的 EXIF 資料用於什麼？**  
+它儲存相機設定、GPS 資訊、時間戳等元數據，可用於組織和處理影像檔案。
 
-5. **我如何為社區做出貢獻或尋求問題協助？**
-   - 加入 [Aspose 論壇](https://forum.aspose.com/c/imaging/14) 提出問題並分享見解。
+**Aspose.Imaging 適合大規模應用嗎？**  
+當然，它的設計是為了有效地處理高效能要求。
+
+**我如何為社區做出貢獻或尋求問題協助？**  
+加入 [Aspose 論壇](https://forum.aspose.com/c/imaging/14) 提出問題並分享見解。
 
 ## 資源
 

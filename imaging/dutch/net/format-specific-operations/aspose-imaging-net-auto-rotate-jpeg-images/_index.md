@@ -169,20 +169,20 @@ Klaar om een stap verder te gaan? Probeer deze technieken vandaag nog in uw proj
 
 ## FAQ-sectie
 
-1. **Wat zijn EXIF-gegevens?**
-   - EXIF-metagegevens (Exchangeable Image File Format) bevatten camera-instellingen, oriëntatie-informatie en meer, cruciaal voor het automatisch roteren van afbeeldingen.
+**Wat zijn EXIF-gegevens?**  
+EXIF-metagegevens (Exchangeable Image File Format) bevatten camera-instellingen, oriëntatie-informatie en meer, cruciaal voor het automatisch roteren van afbeeldingen.
 
-2. **Kan ik Aspose.Imaging gebruiken met .NET Core?**
-   - Ja, Aspose.Imaging ondersteunt .NET Core-toepassingen naadloos.
+**Kan ik Aspose.Imaging gebruiken met .NET Core?**  
+Ja, Aspose.Imaging ondersteunt .NET Core-toepassingen naadloos.
 
-3. **Hoe ga ik om met ontbrekende EXIF-gegevens?**
-   - Implementeer standaardoriëntatielogica of vraag gebruikers om de afbeelding handmatig te corrigeren.
+**Hoe ga ik om met ontbrekende EXIF-gegevens?**  
+Implementeer standaardoriëntatielogica of vraag gebruikers om de afbeelding handmatig te corrigeren.
 
-4. **Heeft het gebruik van automatisch roteren op grote afbeeldingen invloed op de prestaties?**
-   - Overweeg batchverwerking en gebruik asynchrone methoden voor optimale prestaties.
+**Heeft het gebruik van automatisch roteren op grote afbeeldingen invloed op de prestaties?**  
+Overweeg batchverwerking en gebruik asynchrone methoden voor optimale prestaties.
 
-5. **Kan Aspose.Imaging gebruikt worden in commerciële toepassingen?**
-   - Ja, maar zorg ervoor dat u over een licentie beschikt die past bij uw gebruiksbehoeften.
+**Kan Aspose.Imaging gebruikt worden in commerciële toepassingen?**  
+Ja, maar zorg ervoor dat u over een licentie beschikt die past bij uw gebruiksbehoeften.
 
 ## Bronnen
 

@@ -153,20 +153,20 @@ Készen állsz arra, hogy továbbfejleszd a képességeidet? Próbáld ki ezeket
 
 ## GYIK szekció
 
-1. **Mi a DICOM, és miért kell arányosan átméretezni?**
-   - A DICOM a Digital Imaging and Communications in Medicine (Digitális képalkotás és kommunikáció az orvostudományban) rövidítése, amely az orvosi képalkotási információk kezelésének szabványa. Az arányos átméretezés megőrzi a kép képarányát, ami kulcsfontosságú a diagnosztikai pontosság megőrzése szempontjából.
+**Mi a DICOM, és miért kell arányosan átméretezni?**  
+A DICOM a Digital Imaging and Communications in Medicine (Digitális képalkotás és kommunikáció az orvostudományban) rövidítése, amely az orvosi képalkotási információk kezelésének szabványa. Az arányos átméretezés megőrzi a kép képarányát, ami kulcsfontosságú a diagnosztikai pontosság megőrzése szempontjából.
 
-2. **Használhatom az Aspose.Imaging-et más Java keretrendszerekkel?**
-   - Igen, integrálható különféle Java projektekbe, beleértve a webes és asztali alkalmazásokat is.
+**Használhatom az Aspose.Imaging-et más Java keretrendszerekkel?**  
+Igen, integrálható különféle Java projektekbe, beleértve a webes és asztali alkalmazásokat is.
 
-3. **Milyen gyakori problémák merülnek fel a DICOM fájlok betöltésekor?**
-   - Gyakori problémák lehetnek a helytelen fájlelérési utak vagy a nem támogatott formátumok. Győződjön meg arról, hogy a környezete megfelelően van konfigurálva a DICOM feldolgozáshoz.
+**Milyen gyakori problémák merülnek fel a DICOM fájlok betöltésekor?**  
+Gyakori problémák lehetnek a helytelen fájlelérési utak vagy a nem támogatott formátumok. Győződjön meg arról, hogy a környezete megfelelően van konfigurálva a DICOM feldolgozáshoz.
 
-4. **Hogyan kezelhetek hatékonyan nagy képeket Java-ban az Aspose.Imaging segítségével?**
-   - Használjon hatékony memóriakezelési gyakorlatokat, és fontolja meg a nagy feladatok kisebb, kezelhetőbb részekre bontását.
+**Hogyan kezelhetek hatékonyan nagy képeket Java-ban az Aspose.Imaging segítségével?**  
+Használjon hatékony memóriakezelési gyakorlatokat, és fontolja meg a nagy feladatok kisebb, kezelhetőbb részekre bontását.
 
-5. **Vannak licencdíjak az Aspose.Imaging használatáért?**
-   - Ingyenes próbaverzió érhető el; a további használathoz azonban licenc vásárlása vagy ideiglenes licenc beszerzése szükséges.
+**Vannak licencdíjak az Aspose.Imaging használatáért?**  
+Ingyenes próbaverzió érhető el; a további használathoz azonban licenc vásárlása vagy ideiglenes licenc beszerzése szükséges.
 
 ## Erőforrás
 

@@ -188,20 +188,20 @@ Du har nu bemästrat grunderna i Java-bildbehandling med Aspose.Imaging. Från a
 
 ## FAQ-sektion
 
-1. **Hur får jag en gratis provversion av Aspose.Imaging?**
-   - Besök [gratis provsida](https://releases.aspose.com/imaging/java/) att komma igång.
-   
-2. **Kan jag bearbeta bilder i andra format än TIFF?**
-   - Ja, Aspose.Imaging stöder olika bildformat.
+**Hur får jag en gratis provversion av Aspose.Imaging?**  
+Besök [gratis provsida](https://releases.aspose.com/imaging/java/) att komma igång.
 
-3. **Vilka är vanliga problem när man laddar upp bilder?**
-   - Se till att filsökvägarna är korrekta och att behörigheterna är korrekt inställda.
+**Kan jag bearbeta bilder i andra format än TIFF?**  
+Ja, Aspose.Imaging stöder olika bildformat.
 
-4. **Hur justerar jag ljusstyrkan med Aspose.Imaging?**
-   - Använd `adjustBrightness()` metod på en `RasterImage`.
+**Vilka är vanliga problem när man laddar upp bilder?**  
+Se till att filsökvägarna är korrekta och att behörigheterna är korrekt inställda.
 
-5. **Var kan jag hitta mer detaljerad dokumentation?**
-   - Referera till [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/java/).
+**Hur justerar jag ljusstyrkan med Aspose.Imaging?**  
+Använd `adjustBrightness()` metod på en `RasterImage`.
+
+**Var kan jag hitta mer detaljerad dokumentation?**  
+Referera till [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/java/).
 
 ## Resurser
 

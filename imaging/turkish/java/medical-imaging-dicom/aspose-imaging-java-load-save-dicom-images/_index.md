@@ -155,20 +155,20 @@ Bu eğitimde, Aspose.Imaging for Java kullanarak DICOM görüntülerini nasıl y
 
 ### Java için Aspose.Imaging hakkında sık sorulan sorular
 
-1. **Aspose.Imaging'i kullanmak için sistem gereksinimleri nelerdir?**
-   - JDK 8 veya üzeri gerekir.
-   
-2. **Lisans olmadan Aspose.Imaging'i kullanabilir miyim?**
-   - Evet, ancak işlevsellikte kısıtlamalar var.
+**Aspose.Imaging'i kullanmak için sistem gereksinimleri nelerdir?**  
+JDK 8 veya üzeri gerekir.
 
-3. **Büyük DICOM dosyalarını verimli bir şekilde nasıl işlerim?**
-   - Kaynakları uygun şekilde yöneterek bellek kullanımını optimize edin.
+**Lisans olmadan Aspose.Imaging'i kullanabilir miyim?**  
+Evet, ancak işlevsellikte kısıtlamalar var.
 
-4. **Aspose.Imaging kullanarak DICOM görüntülerini hangi formatlara dönüştürebilirim?**
-   - PNG, JPEG, BMP gibi çeşitli formatları destekler.
+**Büyük DICOM dosyalarını verimli bir şekilde nasıl işlerim?**  
+Kaynakları uygun şekilde yöneterek bellek kullanımını optimize edin.
 
-5. **Aspose.Imaging for Java hakkında daha fazla dokümanı nerede bulabilirim?**
-   - Ziyaret edin [resmi belgeler](https://reference.aspose.com/imaging/java/).
+**Aspose.Imaging kullanarak DICOM görüntülerini hangi formatlara dönüştürebilirim?**  
+PNG, JPEG, BMP gibi çeşitli formatları destekler.
+
+**Aspose.Imaging for Java hakkında daha fazla dokümanı nerede bulabilirim?**  
+Ziyaret edin [resmi belgeler](https://reference.aspose.com/imaging/java/).
 
 ## Kaynaklar
 

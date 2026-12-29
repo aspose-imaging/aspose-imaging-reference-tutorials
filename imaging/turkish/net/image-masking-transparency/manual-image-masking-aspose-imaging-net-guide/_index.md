@@ -155,16 +155,21 @@ Artık Aspose.Imaging .NET ile özel şekiller kullanarak bir görüntüyü manu
 Aspose.Imaging'in yeteneklerini keşfetmeye devam etmek için, belgelerini daha derinlemesine incelemeyi veya farklı görüntü işleme özelliklerini denemeyi düşünebilirsiniz.
 
 ## SSS Bölümü
-1. **Manuel maskeleme nedir?**
-   - Manuel maskeleme, özel şekiller kullanarak bir görüntünün belirli alanlarının görünür veya gizli olmasını tanımlamanıza olanak tanır.
-2. **Aspose.Imaging for .NET'i nasıl yüklerim?**
-   - Bu eğitimde özetlendiği gibi .NET CLI, Paket Yöneticisi Konsolu veya NuGet Paket Yöneticisi kullanıcı arayüzünü kullanın.
-3. **Aspose.Imaging'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose Java, C++ ve daha fazlası dahil olmak üzere birden fazla platform ve dil için kütüphaneler sağlar.
-4. **Görüntüleri maskelerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış yol tanımları, işlenmeyen istisnalar veya büyük görüntü boyutlarından kaynaklanan performans darboğazları yer alır.
-5. **Başka sorularım olursa nereden destek alabilirim?**
-   - Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14) Topluluk uzmanlarından ve Aspose çalışanlarından yardım isteyin.
+
+**Manuel maskeleme nedir?**  
+Manuel maskeleme, özel şekiller kullanarak bir görüntünün belirli alanlarının görünür veya gizli olmasını tanımlamanıza olanak tanır.
+
+**Aspose.Imaging for .NET'i nasıl yüklerim?**  
+Bu eğitimde özetlendiği gibi .NET CLI, Paket Yöneticisi Konsolu veya NuGet Paket Yöneticisi kullanıcı arayüzünü kullanın.
+
+**Aspose.Imaging'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose Java, C++ ve daha fazlası dahil olmak üzere birden fazla platform ve dil için kütüphaneler sağlar.
+
+**Görüntüleri maskelerken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış yol tanımları, işlenmeyen istisnalar veya büyük görüntü boyutlarından kaynaklanan performans darboğazları yer alır.
+
+**Başka sorularım olursa nereden destek alabilirim?**  
+Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14) Topluluk uzmanlarından ve Aspose çalışanlarından yardım isteyin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Imaging .NET Belgeleri](https://reference.aspose.com/imaging/net/)

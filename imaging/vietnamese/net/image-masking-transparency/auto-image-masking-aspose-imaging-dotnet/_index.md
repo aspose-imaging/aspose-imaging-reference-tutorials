@@ -150,7 +150,9 @@ Bây giờ bạn đã thành thạo việc triển khai che hình ảnh tự đ�
 Khám phá thêm các tính năng của Aspose.Imaging, chẳng hạn như chuyển đổi và chỉnh sửa hình ảnh. Cân nhắc tích hợp nó vào các hệ thống lớn hơn để khai thác hết tiềm năng của nó.
 Sẵn sàng thử chưa? Hãy triển khai các bước này vào dự án của bạn và chứng kiến sức mạnh của việc che hình ảnh tự động với Aspose.Imaging cho .NET!
 ## Phần Câu hỏi thường gặp
-1. **Công dụng chính của tính năng che giấu hình ảnh tự động trong các ứng dụng .NET là gì?**
-   Tính năng che ảnh tự động giúp tách tiền cảnh khỏi hậu cảnh, lý tưởng cho hình ảnh sản phẩm thương mại điện tử.
-2. **Làm thế nào để tối ưu hóa hiệu suất khi sử dụng Aspose.Imaging cho .NET?**
-   Quản lý tài nguyên hiệu quả và cân nhắc xử lý song song để xử lý nhiều tác vụ cùng lúc.
+
+**Công dụng chính của tính năng che giấu hình ảnh tự động trong các ứng dụng .NET là gì?**  
+Tính năng che ảnh tự động giúp tách tiền cảnh khỏi hậu cảnh, lý tưởng cho hình ảnh sản phẩm thương mại điện tử.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi sử dụng Aspose.Imaging cho .NET?**  
+Quản lý tài nguyên hiệu quả và cân nhắc xử lý song song để xử lý nhiều tác vụ cùng lúc.

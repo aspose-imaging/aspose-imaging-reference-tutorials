@@ -184,20 +184,20 @@ In questo tutorial abbiamo illustrato come caricare, configurare e salvare file 
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Imaging per Java?**
-   - Installa utilizzando le dipendenze Maven o Gradle oppure scarica direttamente dalla pagina delle versioni.
+**Come faccio a installare Aspose.Imaging per Java?**  
+Installa utilizzando le dipendenze Maven o Gradle oppure scarica direttamente dalla pagina delle versioni.
 
-2. **Posso comprimere altri formati di immagine con Aspose.Imaging?**
-   - Sì, Aspose.Imaging supporta vari formati di immagine oltre a SVG.
+**Posso comprimere altri formati di immagine con Aspose.Imaging?**  
+Sì, Aspose.Imaging supporta vari formati di immagine oltre a SVG.
 
-3. **Quali sono i vantaggi della compressione dei file SVG?**
-   - La compressione dei file SVG riduce le dimensioni del file senza comprometterne la qualità, migliorando i tempi di caricamento e risparmiando spazio di archiviazione.
+**Quali sono i vantaggi della compressione dei file SVG?**  
+La compressione dei file SVG riduce le dimensioni del file senza comprometterne la qualità, migliorando i tempi di caricamento e risparmiando spazio di archiviazione.
 
-4. **Esiste un limite alla compressione che posso effettuare su un file SVG?**
-   - L'efficienza della compressione varia; tuttavia, Aspose.Imaging garantisce un output di alta qualità con perdite minime.
+**Esiste un limite alla compressione che posso effettuare su un file SVG?**  
+L'efficienza della compressione varia; tuttavia, Aspose.Imaging garantisce un output di alta qualità con perdite minime.
 
-5. **Come posso ottenere una licenza per Aspose.Imaging?**
-   - È possibile richiedere una prova gratuita o acquistare una licenza tramite il sito Web ufficiale.
+**Come posso ottenere una licenza per Aspose.Imaging?**  
+È possibile richiedere una prova gratuita o acquistare una licenza tramite il sito Web ufficiale.
 
 ## Risorse
 

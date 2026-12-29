@@ -111,20 +111,20 @@ Untuk lebih meningkatkan pengetahuan Anda, jelajahi fitur lain yang ditawarkan o
 
 ## Bagian FAQ
 
-1. **Apa itu koreksi gamma?**
-   - Koreksi gamma menyesuaikan kecerahan dan kontras gambar untuk kejelasan visual yang lebih baik.
+**Apa itu koreksi gamma?**  
+Koreksi gamma menyesuaikan kecerahan dan kontras gambar untuk kejelasan visual yang lebih baik.
 
-2. **Bagaimana cara menginstal Aspose.Imaging?**
-   - Gunakan .NET CLI, Package Manager, atau NuGet UI seperti yang dijelaskan dalam panduan ini.
+**Bagaimana cara menginstal Aspose.Imaging?**  
+Gunakan .NET CLI, Package Manager, atau NuGet UI seperti yang dijelaskan dalam panduan ini.
 
-3. **Bisakah saya menyesuaikan properti gambar lainnya selain gamma?**
-   - Ya, Aspose.Imaging menawarkan berbagai metode untuk memanipulasi atribut gambar.
+**Bisakah saya menyesuaikan properti gambar lainnya selain gamma?**  
+Ya, Aspose.Imaging menawarkan berbagai metode untuk memanipulasi atribut gambar.
 
-4. **Apa saja pilihan lisensi untuk Aspose.Imaging?**
-   - Pilihannya mencakup uji coba gratis, lisensi sementara, dan pembelian penuh.
+**Apa saja pilihan lisensi untuk Aspose.Imaging?**  
+Pilihannya mencakup uji coba gratis, lisensi sementara, dan pembelian penuh.
 
-5. **Bagaimana saya dapat mengoptimalkan kinerja saat memproses banyak gambar?**
-   - Pertimbangkan untuk menggunakan tugas paralel dan praktik penanganan berkas yang efisien.
+**Bagaimana saya dapat mengoptimalkan kinerja saat memproses banyak gambar?**  
+Pertimbangkan untuk menggunakan tugas paralel dan praktik penanganan berkas yang efisien.
 
 ## Sumber daya
 

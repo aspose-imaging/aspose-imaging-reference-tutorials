@@ -189,20 +189,20 @@ Cobalah menerapkan solusi ini di proyek Anda berikutnya untuk melihat bagaimana 
 
 ## Bagian FAQ
 
-1. **Apa itu jalur kliping, dan mengapa itu penting?**
-   - Jalur kliping menentukan bentuk objek dalam gambar untuk pengeditan atau pemotongan yang presisi. Jalur ini penting untuk integrasi yang lancar dengan perangkat lunak desain grafis.
+**Apa itu jalur kliping, dan mengapa itu penting?**  
+Jalur kliping menentukan bentuk objek dalam gambar untuk pengeditan atau pemotongan yang presisi. Jalur ini penting untuk integrasi yang lancar dengan perangkat lunak desain grafis.
 
-2. **Bagaimana cara menginstal Aspose.Imaging untuk .NET?**
-   - Anda dapat menggunakan .NET CLI, Konsol Manajer Paket, atau UI NuGet untuk menambahkan Aspose.Imaging sebagai dependensi.
+**Bagaimana cara menginstal Aspose.Imaging untuk .NET?**  
+Anda dapat menggunakan .NET CLI, Konsol Manajer Paket, atau UI NuGet untuk menambahkan Aspose.Imaging sebagai dependensi.
 
-3. **Bisakah saya mengekstrak jalur dari gambar TIFF mana pun?**
-   - Jalur dapat diekstrak jika ada dalam sumber daya jalur file TIFF. Tidak semua gambar berisi sumber daya ini secara default.
+**Bisakah saya mengekstrak jalur dari gambar TIFF mana pun?**  
+Jalur dapat diekstrak jika ada dalam sumber daya jalur file TIFF. Tidak semua gambar berisi sumber daya ini secara default.
 
-4. **Apa saja masalah umum saat membuat jalur kliping?**
-   - Nilai koordinat yang salah atau rekaman jalur yang salah konfigurasi dapat menyebabkan kesalahan. Pastikan koordinat Anda membentuk jalur yang valid.
+**Apa saja masalah umum saat membuat jalur kliping?**  
+Nilai koordinat yang salah atau rekaman jalur yang salah konfigurasi dapat menyebabkan kesalahan. Pastikan koordinat Anda membentuk jalur yang valid.
 
-5. **Bagaimana cara mengoptimalkan kinerja dengan Aspose.Imaging?**
-   - Kelola memori secara efektif, gunakan pemrosesan asinkron jika memungkinkan, dan pertimbangkan operasi batch untuk kumpulan data besar.
+**Bagaimana cara mengoptimalkan kinerja dengan Aspose.Imaging?**  
+Kelola memori secara efektif, gunakan pemrosesan asinkron jika memungkinkan, dan pertimbangkan operasi batch untuk kumpulan data besar.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

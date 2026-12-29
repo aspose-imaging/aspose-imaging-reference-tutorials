@@ -185,20 +185,20 @@ Artık görüntüleri yüklemek, bunları işlenebilir bir biçime dönüştürm
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Imaging'in birincil kullanımı nedir?**
-   - Çeşitli formatlardaki görüntüleri yükleme, düzenleme, filtreleme ve kaydetme gibi kapsamlı görüntü işleme için kullanılır.
+**Java için Aspose.Imaging'in birincil kullanımı nedir?**  
+Çeşitli formatlardaki görüntüleri yükleme, düzenleme, filtreleme ve kaydetme gibi kapsamlı görüntü işleme için kullanılır.
 
-2. **Aspose.Imaging kullanarak bir görüntüye birden fazla filtre uygulayabilir miyim?**
-   - Evet, birden fazla filtre işlemini bir zincirde birleştirebilirsiniz `RasterImage`.
+**Aspose.Imaging kullanarak bir görüntüye birden fazla filtre uygulayabilir miyim?**  
+Evet, birden fazla filtre işlemini bir zincirde birleştirebilirsiniz `RasterImage`.
 
-3. **Aspose.Imaging ile desteklenmeyen görüntü formatlarını nasıl halledebilirim?**
-   - Desteklenen formatlar için kütüphanenin belgelerini inceleyin ve kodunuzda uygun hata işlemeyi kullanın.
+**Aspose.Imaging ile desteklenmeyen görüntü formatlarını nasıl halledebilirim?**  
+Desteklenen formatlar için kütüphanenin belgelerini inceleyin ve kodunuzda uygun hata işlemeyi kullanın.
 
-4. **Java için Aspose.Imaging'i kullanmanın bir maliyeti var mı?**
-   - Ticari versiyonu da mevcut olmakla birlikte, ücretsiz deneme veya geçici lisansla başlayabilirsiniz.
+**Java için Aspose.Imaging'i kullanmanın bir maliyeti var mı?**  
+Ticari versiyonu da mevcut olmakla birlikte, ücretsiz deneme veya geçici lisansla başlayabilirsiniz.
 
-5. **Görüntü aktarımı başarısız olursa ne yapmalıyım?**
-   - Giriş biçiminin dökümü desteklediğinden emin olun `RasterImage` ve resim dosyasının yüklenmesinde herhangi bir hata olup olmadığını kontrol edin.
+**Görüntü aktarımı başarısız olursa ne yapmalıyım?**  
+Giriş biçiminin dökümü desteklediğinden emin olun `RasterImage` ve resim dosyasının yüklenmesinde herhangi bir hata olup olmadığını kontrol edin.
 
 ## Kaynaklar
 

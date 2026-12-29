@@ -136,16 +136,21 @@ Essayez d’implémenter cette solution dans votre prochain projet pour constate
 
 ## Section FAQ (H2)
 Voici quelques questions courantes que vous pourriez vous poser :
-1. **Comment gérer un grand nombre d’images ?**
-   - Utilisez le traitement par lots et gérez efficacement la mémoire en libérant les ressources après utilisation.
-2. **Aspose.Imaging peut-il fonctionner avec des formats non TIFF ?**
-   - Oui, il prend en charge une large gamme de formats d'image, notamment JPEG, PNG, BMP, GIF, etc.
-3. **Quels sont les avantages de l’utilisation de fichiers TIFF multipages ?**
-   - Ils simplifient la gestion des documents en consolidant plusieurs images dans un seul fichier.
-4. **Aspose.Imaging est-il adapté aux projets commerciaux ?**
-   - Absolument ! Il est suffisamment robuste pour les applications d'entreprise, avec la possibilité d'acheter des licences.
-5. **Comment puis-je résoudre les erreurs de chargement d’image ?**
-   - Vérifiez les chemins d'accès aux fichiers, les autorisations et assurez-vous que les fichiers ne sont pas corrompus avant le chargement.
+
+**Comment gérer un grand nombre d’images ?**  
+Utilisez le traitement par lots et gérez efficacement la mémoire en libérant les ressources après utilisation.
+
+**Aspose.Imaging peut-il fonctionner avec des formats non TIFF ?**  
+Oui, il prend en charge une large gamme de formats d'image, notamment JPEG, PNG, BMP, GIF, etc.
+
+**Quels sont les avantages de l’utilisation de fichiers TIFF multipages ?**  
+Ils simplifient la gestion des documents en consolidant plusieurs images dans un seul fichier.
+
+**Aspose.Imaging est-il adapté aux projets commerciaux ?**  
+Absolument ! Il est suffisamment robuste pour les applications d'entreprise, avec la possibilité d'acheter des licences.
+
+**Comment puis-je résoudre les erreurs de chargement d’image ?**  
+Vérifiez les chemins d'accès aux fichiers, les autorisations et assurez-vous que les fichiers ne sont pas corrompus avant le chargement.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/imaging/net/)

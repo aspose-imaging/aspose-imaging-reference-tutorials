@@ -155,20 +155,20 @@ Dans ce tutoriel, nous avons expliqué comment dessiner des arcs sur des images 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging ?**
-   - Aspose.Imaging est une bibliothèque complète pour le traitement d'images en Java et dans d'autres langages.
-   
-2. **Puis-je utiliser Aspose.Imaging sans acheter de licence ?**
-   - Oui, vous pouvez commencer par un essai gratuit pour explorer ses fonctionnalités.
+**Qu'est-ce qu'Aspose.Imaging ?**  
+Aspose.Imaging est une bibliothèque complète pour le traitement d'images en Java et dans d'autres langages.
 
-3. **Comment enregistrer l'image de sortie ?**
-   - Utilisez le `save` méthode sur votre objet Image, en spécifiant le chemin et le format du fichier.
+**Puis-je utiliser Aspose.Imaging sans acheter de licence ?**  
+Oui, vous pouvez commencer par un essai gratuit pour explorer ses fonctionnalités.
 
-4. **Quels sont les principaux cas d’utilisation du dessin d’arcs dans les images ?**
-   - Les applications incluent les améliorations de conception graphique, la visualisation des données et la création de composants d'interface utilisateur.
+**Comment enregistrer l'image de sortie ?**  
+Utilisez le `save` méthode sur votre objet Image, en spécifiant le chemin et le format du fichier.
 
-5. **Aspose.Imaging est-il adapté aux tâches de traitement d’images à grande échelle ?**
-   - Oui, il est conçu pour gérer efficacement une manipulation d'image étendue.
+**Quels sont les principaux cas d’utilisation du dessin d’arcs dans les images ?**  
+Les applications incluent les améliorations de conception graphique, la visualisation des données et la création de composants d'interface utilisateur.
+
+**Aspose.Imaging est-il adapté aux tâches de traitement d’images à grande échelle ?**  
+Oui, il est conçu pour gérer efficacement une manipulation d'image étendue.
 
 ## Ressources
 

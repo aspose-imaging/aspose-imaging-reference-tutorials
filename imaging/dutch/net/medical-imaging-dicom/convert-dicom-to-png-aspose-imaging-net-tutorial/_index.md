@@ -125,20 +125,20 @@ Ontdek de extra functies van Aspose.Imaging, zoals beeldtransformatie of andere 
 
 ## FAQ-sectie
 
-**Vraag 1: Wat is de beste manier om grote DICOM-bestanden te verwerken?**
-- Maak gebruik van efficiënte geheugenbeheertechnieken en overweeg om afbeeldingen indien nodig in delen te verwerken.
+**Wat is de beste manier om grote DICOM-bestanden te verwerken?**  
+Maak gebruik van efficiënte geheugenbeheertechnieken en overweeg om afbeeldingen indien nodig in delen te verwerken.
 
-**V2: Kan ik meerdere DICOM-pagina's tegelijk converteren?**
-- Ja, Aspose.Imaging ondersteunt multi-frame DICOM-bestanden. U kunt over frames itereren en ze afzonderlijk of als onderdeel van een grotere set afbeeldingen opslaan.
+**Kan ik meerdere DICOM-pagina's tegelijk converteren?**  
+Ja, Aspose.Imaging ondersteunt multi-frame DICOM-bestanden. U kunt over frames itereren en ze afzonderlijk of als onderdeel van een grotere set afbeeldingen opslaan.
 
-**V3: Wat moet ik doen als de conversie mislukt?**
-- Controleer op fouten tijdens het laden en opslaan van bestanden. Zorg ervoor dat uw DICOM-bestanden toegankelijk en niet beschadigd zijn.
+**Wat moet ik doen als de conversie mislukt?**  
+Controleer op fouten tijdens het laden en opslaan van bestanden. Zorg ervoor dat uw DICOM-bestanden toegankelijk en niet beschadigd zijn.
 
-**V4: Hoe kan ik de kwaliteit van de PNG-uitvoer verder optimaliseren?**
-- Aanpassen `PngOptions` instellingen zoals kleurdiepte, compressieniveau en resolutie aanpassen aan uw behoeften.
+**Hoe kan ik de kwaliteit van de PNG-uitvoer verder optimaliseren?**  
+Aanpassen `PngOptions` instellingen zoals kleurdiepte, compressieniveau en resolutie aanpassen aan uw behoeften.
 
-**V5: Is het mogelijk om deze conversie te integreren in een webapplicatie?**
-- Absoluut. Aspose.Imaging voor .NET werkt goed binnen ASP.NET-omgevingen en maakt server-side beeldverwerking mogelijk.
+**Is het mogelijk om deze conversie te integreren in een webapplicatie?**  
+Absoluut. Aspose.Imaging voor .NET werkt goed binnen ASP.NET-omgevingen en maakt server-side beeldverwerking mogelijk.
 
 ## Bronnen
 

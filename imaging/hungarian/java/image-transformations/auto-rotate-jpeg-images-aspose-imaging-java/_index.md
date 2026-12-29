@@ -157,20 +157,20 @@ Készen állsz a következő kihívásra? Alkalmazd ezeket a technikákat, és n
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Imaging-et Java-hoz?**
-   - Kövesd a Maven vagy Gradle beállítási utasításait a „Beállítás” részben.
+**Hogyan telepíthetem az Aspose.Imaging-et Java-hoz?**  
+Kövesd a Maven vagy Gradle beállítási utasításait a „Beállítás” részben.
 
-2. **Használhatom az Aspose.Imaging-et más képformátumokkal?**
-   - Igen, az Aspose.Imaging a JPEG-en kívül számos más formátumot is támogat.
+**Használhatom az Aspose.Imaging-et más képformátumokkal?**  
+Igen, az Aspose.Imaging a JPEG-en kívül számos más formátumot is támogat.
 
-3. **Mit tegyek, ha egy kép nem forog el automatikusan megfelelően?**
-   - Ellenőrizze, hogy az EXIF tájolási adatok jelen vannak és helyesek-e; szükség esetén állítsa be manuálisan az elforgatási szöget.
+**Mit tegyek, ha egy kép nem forog el automatikusan megfelelően?**  
+Ellenőrizze, hogy az EXIF tájolási adatok jelen vannak és helyesek-e; szükség esetén állítsa be manuálisan az elforgatási szöget.
 
-4. **Van-e korlátozás arra vonatkozóan, hogy hány képet lehet egyszerre feldolgozni?**
-   - Nincs konkrét korlát, de győződjön meg arról, hogy a rendszer erőforrásai elegendőek az egyidejű feldolgozáshoz.
+**Van-e korlátozás arra vonatkozóan, hogy hány képet lehet egyszerre feldolgozni?**  
+Nincs konkrét korlát, de győződjön meg arról, hogy a rendszer erőforrásai elegendőek az egyidejű feldolgozáshoz.
 
-5. **Hogyan szerezhetek ideiglenes jogosítványt?**
-   - Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) a beszerzésére vonatkozó utasításokért.
+**Hogyan szerezhetek ideiglenes jogosítványt?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) a beszerzésére vonatkozó utasításokért.
 
 ## Erőforrás
 

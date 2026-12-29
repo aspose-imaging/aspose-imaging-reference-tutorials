@@ -141,16 +141,20 @@ image.Save(outputFileNameMultipageDcm, new DicomOptions());
 
 ## 常見問題部分
 
-1. **什麼是 DICOM，為什麼它對於影像轉換很重要？**
-   - DICOM 是醫學數位影像和通訊的縮寫，是全球醫學影像領域使用的標準格式。
-2. **Aspose.Imaging 除了 JPEG 和 TIFF 之外還能處理其他格式嗎？**
-   - 是的，Aspose.Imaging 支援多種格式，包括 PNG、BMP 和 GIF。
-3. **如何使用 Aspose.Imaging 解決影像轉換問題？**
-   - 檢查常見錯誤，例如檔案路徑錯誤或格式不支援。請參閱 Aspose 文件以取得指導。
-4. **我可以轉換的圖片大小有限制嗎？**
-   - 雖然 Aspose.Imaging 可以很好地處理大文件，但請確保您的系統有足夠的資源進行處理。
-5. **有哪些 Aspose.Imaging for .NET 的替代品？**
-   - 其他庫包括 ImageMagick 和 Magick.NET，但 Aspose.Imaging 專門為 DICOM 等醫學成像格式提供全面支援。
+**什麼是 DICOM，為什麼它對於影像轉換很重要？**  
+DICOM 是醫學數位影像和通訊的縮寫，是全球醫學影像領域使用的標準格式。
+
+**Aspose.Imaging 除了 JPEG 和 TIFF 之外還能處理其他格式嗎？**  
+是的，Aspose.Imaging 支援多種格式，包括 PNG、BMP 和 GIF。
+
+**如何使用 Aspose.Imaging 解決影像轉換問題？**  
+檢查常見錯誤，例如檔案路徑錯誤或格式不支援。請參閱 Aspose 文件以取得指導。
+
+**我可以轉換的圖片大小有限制嗎？**  
+雖然 Aspose.Imaging 可以很好地處理大文件，但請確保您的系統有足夠的資源進行處理。
+
+**有哪些 Aspose.Imaging for .NET 的替代品？**  
+其他庫包括 ImageMagick 和 Magick.NET，但 Aspose.Imaging 專門為 DICOM 等醫學成像格式提供全面支援。
 
 ## 資源
 - [文件](https://reference.aspose.com/imaging/net/)

@@ -135,20 +135,20 @@ Siap untuk mencobanya? Terapkan langkah-langkah ini dan tingkatkan kemampuan pem
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging untuk .NET?** 
-   Ini adalah pustaka yang memungkinkan pengembang untuk bekerja dengan berbagai format gambar, termasuk WebP, dalam aplikasi .NET.
+**Apa itu Aspose.Imaging untuk .NET?**  
+Ini adalah pustaka yang memungkinkan pengembang untuk bekerja dengan berbagai format gambar, termasuk WebP, dalam aplikasi .NET.
 
-2. **Bagaimana cara menginstal Aspose.Imaging?**
-   Gunakan .NET CLI atau Konsol Manajer Paket seperti yang ditunjukkan dalam tutorial ini.
+**Bagaimana cara menginstal Aspose.Imaging?**  
+Gunakan .NET CLI atau Konsol Manajer Paket seperti yang ditunjukkan dalam tutorial ini.
 
-3. **Dapatkah saya menggunakan Aspose.Imaging secara gratis?**
-   Ya, Anda dapat memulai dengan lisensi uji coba gratis dan mengevaluasi fitur-fiturnya.
+**Dapatkah saya menggunakan Aspose.Imaging secara gratis?**  
+Ya, Anda dapat memulai dengan lisensi uji coba gratis dan mengevaluasi fitur-fiturnya.
 
-4. **Apa saja masalah umum saat memuat gambar WebP?**
-   Pastikan jalur gambar sudah benar dan proyek Anda merujuk ke versi terbaru Aspose.Imaging.
+**Apa saja masalah umum saat memuat gambar WebP?**  
+Pastikan jalur gambar sudah benar dan proyek Anda merujuk ke versi terbaru Aspose.Imaging.
 
-5. **Bagaimana cara mengoptimalkan kinerja saat memproses gambar?**
-   Kelola memori secara efisien, proses secara batch, dan gunakan pengaturan yang dioptimalkan untuk operasi tertentu.
+**Bagaimana cara mengoptimalkan kinerja saat memproses gambar?**  
+Kelola memori secara efisien, proses secara batch, dan gunakan pengaturan yang dioptimalkan untuk operasi tertentu.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/imaging/net/)

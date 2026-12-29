@@ -184,20 +184,20 @@ den här handledningen har vi gått igenom det viktigaste för att ladda, kopier
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Imaging för Java?**
-   - Följ installationsguiden med Maven, Gradle eller direkt nedladdning.
+**Hur installerar jag Aspose.Imaging för Java?**  
+Följ installationsguiden med Maven, Gradle eller direkt nedladdning.
 
-2. **Vilka är några vanliga problem när man laddar TIFF-bilder?**
-   - Se till att filsökvägarna är korrekta och att du hanterar undantag korrekt för att hantera strömrelaterade fel.
+**Vilka är några vanliga problem när man laddar TIFF-bilder?**  
+Se till att filsökvägarna är korrekta och att du hanterar undantag korrekt för att hantera strömrelaterade fel.
 
-3. **Kan jag manipulera flera ramar samtidigt?**
-   - Ja, Aspose.Imaging stöder batchbehandling av bildrutor för effektiv hantering.
+**Kan jag manipulera flera ramar samtidigt?**  
+Ja, Aspose.Imaging stöder batchbehandling av bildrutor för effektiv hantering.
 
-4. **Hur optimerar jag prestandan med stora bilder?**
-   - Använd strömningsalternativ och minneseffektiva metoder som tillhandahålls av biblioteket.
+**Hur optimerar jag prestandan med stora bilder?**  
+Använd strömningsalternativ och minneseffektiva metoder som tillhandahålls av biblioteket.
 
-5. **Var kan jag hitta mer dokumentation om manipulation av TIFF-ramar?**
-   - Besök [Aspose.Imaging Java-dokumentation](https://reference.aspose.com/imaging/java/) för detaljerade guider och API-referenser.
+**Var kan jag hitta mer dokumentation om manipulation av TIFF-ramar?**  
+Besök [Aspose.Imaging Java-dokumentation](https://reference.aspose.com/imaging/java/) för detaljerade guider och API-referenser.
 
 ## Resurser
 

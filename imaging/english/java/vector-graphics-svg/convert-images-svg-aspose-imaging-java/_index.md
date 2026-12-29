@@ -181,20 +181,20 @@ This tutorial has equipped you with the knowledge to load multiple image formats
 
 ## FAQ Section
 
-1. **What is SVG, and why should I convert my images to it?**
-   - SVG stands for Scalable Vector Graphics. It's ideal for high-quality visuals that need resizing without losing clarity.
+**What is SVG, and why should I convert my images to it?**  
+SVG stands for Scalable Vector Graphics. It's ideal for high-quality visuals that need resizing without losing clarity.
 
-2. **Can Aspose.Imaging handle all image formats?**
-   - Yes, Aspose.Imaging supports a wide range of raster and vector formats. Check the [documentation](https://reference.aspose.com/imaging/java/) for specifics.
+**Can Aspose.Imaging handle all image formats?**  
+Yes, Aspose.Imaging supports a wide range of raster and vector formats. Check the [documentation](https://reference.aspose.com/imaging/java/) for specifics.
 
-3. **How do I obtain a free trial license for Aspose.Imaging?**
-   - Visit [Aspose's release page](https://releases.aspose.com/imaging/java/) to download a trial version.
+**How do I obtain a free trial license for Aspose.Imaging?**  
+Visit [Aspose's release page](https://releases.aspose.com/imaging/java/) to download a trial version.
 
-4. **What should I do if my SVG output is not as expected?**
-   - Verify the rasterization settings and ensure they match your image dimensions.
+**What should I do if my SVG output is not as expected?**  
+Verify the rasterization settings and ensure they match your image dimensions.
 
-5. **Is Aspose.Imaging suitable for batch processing of images?**
-   - Absolutely! Aspose.Imaging is optimized for handling multiple images efficiently.
+**Is Aspose.Imaging suitable for batch processing of images?**  
+Absolutely! Aspose.Imaging is optimized for handling multiple images efficiently.
 
 ## Resources
 

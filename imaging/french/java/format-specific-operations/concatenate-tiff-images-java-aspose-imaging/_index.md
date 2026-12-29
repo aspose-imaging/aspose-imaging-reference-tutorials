@@ -198,20 +198,20 @@ Vous disposez maintenant d’une méthode complète, prête pour la production, 
 
 ## Section FAQ
 
-1. **Quels sont les prérequis pour utiliser Aspose.Imaging Java ?**  
-   Vous avez besoin du JDK 8+ et de connaissances de base en Java ; un IDE compatible Maven est recommandé.
+**Quels sont les prérequis pour utiliser Aspose.Imaging Java ?**  
+Vous avez besoin du JDK 8+ et de connaissances de base en Java ; un IDE compatible Maven est recommandé.
 
-2. **Puis‑je utiliser Aspose.Imaging sans licence ?**  
-   Oui, un essai gratuit est disponible, mais il impose des limites d’évaluation telles que des filigranes et un nombre de pages restreint.
+**Puis‑je utiliser Aspose.Imaging sans licence ?**  
+Oui, un essai gratuit est disponible, mais il impose des limites d’évaluation telles que des filigranes et un nombre de pages restreint.
 
-3. **Comment gérer efficacement de gros fichiers TIFF ?**  
-   Utilisez l’API de streaming de la bibliothèque, augmentez le tas JVM si nécessaire, et traitez les fichiers par lots.
+**Comment gérer efficacement de gros fichiers TIFF ?**  
+Utilisez l’API de streaming de la bibliothèque, augmentez le tas JVM si nécessaire, et traitez les fichiers par lots.
 
-4. **Est‑il possible de personnaliser le type de compression dans les images TIFF ?**  
-   Absolument — définissez `TiffOptions.setCompression` à `LZW`, `CCITT4`, `Deflate` ou `None` selon vos besoins.
+**Est‑il possible de personnaliser le type de compression dans les images TIFF ?**  
+Absolument — définissez `TiffOptions.setCompression` à `LZW`, `CCITT4`, `Deflate` ou `None` selon vos besoins.
 
-5. **Quels problèmes courants surviennent lors de la concaténation de cadres TIFF ?**  
-   Des chemins de fichier incorrects, des dimensions d’image incompatibles ou des espaces colorimétriques non pris en charge peuvent entraîner des échecs ; validez toujours les fichiers sources avant la fusion.
+**Quels problèmes courants surviennent lors de la concaténation de cadres TIFF ?**  
+Des chemins de fichier incorrects, des dimensions d’image incompatibles ou des espaces colorimétriques non pris en charge peuvent entraîner des échecs ; validez toujours les fichiers sources avant la fusion.
 
 **Questions supplémentaires**
 

@@ -50,7 +50,23 @@ weight: 1
 - 导出多页 DjVu 文档的指定页面。  
 - 内存管理和性能的最佳实践技巧。
 
-## 常见问题快速解答
+## 常见问答
+
+**问：Aspose.Imaging for Java 用于什么？**  
+答：它是一个用于处理、转换和分析 100 多种格式图像的库，包括 DjVu 和 BMP。
+
+**问：如何在转换大型 DjVu 文档时保持性能？**  
+答：使用 `IntRange` 只导出所需页面，并在单独的 try‑with‑resources 块中处理每页，以降低内存占用。
+
+**问：我可以自定义 BMP 质量吗？**  
+答：可以 – 调整 `BmpOptions.setBitsPerPixel()`（例如 24 表示 1600 万色，32 表示真彩色并带 alpha 通道）。
+
+**问：如果转换抛出异常该怎么办？**  
+答：检查文件路径、确保许可证已加载，并确认 DjVu 文件未损坏。查看堆栈跟踪以定位具体原因。
+
+**问：在哪里可以找到更多 Aspose.Imaging 示例？**  
+答：官方 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/java/) 提供大量代码示例和 API 参考。
+
 - **我可以使用 Maven 来添加依赖吗？** 是的 – 将 `aspose-imaging` 架构添加到你的 `pom.xml`。  
 - **哪个类用于加载 DjVu 文件？** `Image.load()` 可读取任何受支持的格式，包括 DjVu。  
 - **如何设置 BMP 质量？** 使用 `BmpOptions.setBitsPerPixel(32)` 获取真彩色输出。  
@@ -210,23 +226,6 @@ for (int i : range.getArray()) {
 - **OutOfMemoryError** – 使用 try‑with‑resources 自动关闭 `Image` 对象，并一次处理一页。  
 - **颜色不正确** – 确认 `BitsPerPixel` 已设置为 32；较低的值可能导致调色板降级。  
 - **页面缺失** – 确保 `IntRange` 索引在文档的页面总数范围内 (`image.getPages().size()`)。
-
-## 常见问答
-
-**问：Aspose.Imaging for Java 用于什么？**  
-答：它是一个用于处理、转换和分析 100 多种格式图像的库，包括 DjVu 和 BMP。
-
-**问：如何在转换大型 DjVu 文档时保持性能？**  
-答：使用 `IntRange` 只导出所需页面，并在单独的 try‑with‑resources 块中处理每页，以降低内存占用。
-
-**问：我可以自定义 BMP 质量吗？**  
-答：可以 – 调整 `BmpOptions.setBitsPerPixel()`（例如 24 表示 1600 万色，32 表示真彩色并带 alpha 通道）。
-
-**问：如果转换抛出异常该怎么办？**  
-答：检查文件路径、确保许可证已加载，并确认 DjVu 文件未损坏。查看堆栈跟踪以定位具体原因。
-
-**问：在哪里可以找到更多 Aspose.Imaging 示例？**  
-答：官方 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/java/) 提供大量代码示例和 API 参考。
 
 ## 资源
 

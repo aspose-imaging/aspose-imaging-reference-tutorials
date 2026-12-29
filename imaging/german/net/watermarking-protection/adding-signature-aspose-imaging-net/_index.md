@@ -139,16 +139,20 @@ Um die Möglichkeiten weiter zu erkunden, experimentieren Sie mit weiteren Funkt
 
 ## FAQ-Bereich
 
-1. **Welche Dateiformate unterstützt Aspose.Imaging?** 
-   Es unterstützt eine Vielzahl von Bildformaten, darunter TIFF, GIF, PNG, JPEG, BMP usw.
-2. **Wie kann ich die Leistung bei großen Bildern optimieren?**
-   Verwenden Sie effiziente Speicherverwaltungsverfahren und verarbeiten Sie Bilder nach Möglichkeit in kleineren Abschnitten.
-3. **Ist es möglich, Text anstelle eines Bildes einzublenden?**
-   Ja, Sie können die `Graphics.DrawString` Methode zum Hinzufügen von Textüberlagerungen.
-4. **Kann Aspose.Imaging kommerziell genutzt werden?**
-   Auf jeden Fall! Für die langfristige Nutzung erhalten Sie von der Website eine kommerzielle Lizenz.
-5. **Was soll ich tun, wenn meine Bilder nicht geladen werden können?**
-   Überprüfen Sie die Dateipfade und stellen Sie sicher, dass Ihre Anwendung über die Berechtigung zum Zugriff auf diese Verzeichnisse verfügt.
+**Welche Dateiformate unterstützt Aspose.Imaging?**  
+Es unterstützt eine Vielzahl von Bildformaten, darunter TIFF, GIF, PNG, JPEG, BMP usw.
+
+**Wie kann ich die Leistung bei großen Bildern optimieren?**  
+Verwenden Sie effiziente Speicherverwaltungsverfahren und verarbeiten Sie Bilder nach Möglichkeit in kleineren Abschnitten.
+
+**Ist es möglich, Text anstelle eines Bildes einzublenden?**  
+Ja, Sie können die `Graphics.DrawString` Methode zum Hinzufügen von Textüberlagerungen.
+
+**Kann Aspose.Imaging kommerziell genutzt werden?**  
+Auf jeden Fall! Für die langfristige Nutzung erhalten Sie von der Website eine kommerzielle Lizenz.
+
+**Was soll ich tun, wenn meine Bilder nicht geladen werden können?**  
+Überprüfen Sie die Dateipfade und stellen Sie sicher, dass Ihre Anwendung über die Berechtigung zum Zugriff auf diese Verzeichnisse verfügt.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

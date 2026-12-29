@@ -175,20 +175,20 @@ Siap untuk mencobanya? Kunjungi [Dokumentasi Aspose.Imaging](https://reference.a
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging untuk Java?**
-   - Ini adalah pustaka pemrosesan gambar canggih yang mendukung berbagai format dan operasi.
-   
-2. **Bagaimana cara memperoleh lisensi sementara?**
-   - Mengunjungi [Lisensi Sementara](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
+**Apa itu Aspose.Imaging untuk Java?**  
+Ini adalah pustaka pemrosesan gambar canggih yang mendukung berbagai format dan operasi.
 
-3. **Bisakah saya mengubah ukuran gambar secara massal menggunakan Aspose.Imaging?**
-   - Ya, Anda dapat memproses beberapa gambar secara efisien dengan teknik pemrosesan batch.
+**Bagaimana cara memperoleh lisensi sementara?**  
+Mengunjungi [Lisensi Sementara](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
 
-4. **Apa persyaratan sistem untuk menggunakan Aspose.Imaging?**
-   - JDK 8 atau lebih tinggi dan IDE Java yang kompatibel.
+**Bisakah saya mengubah ukuran gambar secara massal menggunakan Aspose.Imaging?**  
+Ya, Anda dapat memproses beberapa gambar secara efisien dengan teknik pemrosesan batch.
 
-5. **Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**
-   - Bergabunglah dengan [Forum Aspose](https://forum.aspose.com/c/imaging/14) untuk dukungan masyarakat dan resmi.
+**Apa persyaratan sistem untuk menggunakan Aspose.Imaging?**  
+JDK 8 atau lebih tinggi dan IDE Java yang kompatibel.
+
+**Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**  
+Bergabunglah dengan [Forum Aspose](https://forum.aspose.com/c/imaging/14) untuk dukungan masyarakat dan resmi.
 
 ## Sumber daya
 

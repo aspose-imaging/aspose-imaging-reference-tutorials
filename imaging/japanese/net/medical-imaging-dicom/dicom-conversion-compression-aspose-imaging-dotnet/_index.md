@@ -201,5 +201,6 @@ Aspose.Imaging .NET を用いて、様々な圧縮オプションで画像を DI
 次のステップとしては、Aspose.Imaging の高度な機能を検討したり、これらの変換をより大規模なヘルスケア ソリューションに統合したりすることが考えられます。
 
 ## FAQセクション
-1. **Aspose.Imaging を無料で使用できますか?**
-   - はい、まずは [無料トライアル](https://purchase.aspose.com/temporary-license/)、購入前に機能を評価できます。
+
+**Aspose.Imaging を無料で使用できますか?**  
+はい、まずは [無料トライアル](https://purchase.aspose.com/temporary-license/)、購入前に機能を評価できます。

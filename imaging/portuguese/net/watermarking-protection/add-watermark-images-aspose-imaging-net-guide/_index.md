@@ -136,16 +136,21 @@ Seguindo este guia, você aprendeu a adicionar marcas d'água a imagens usando o
 - Integre a marca d'água em um fluxo de trabalho automatizado.
 
 ## Seção de perguntas frequentes (H2)
-1. **Posso usar uma fonte personalizada para marcas d'água?**
-   - Sim, certifique-se de que a fonte personalizada esteja instalada na sua máquina para evitar erros durante a renderização.
-2. **Como altero a opacidade da minha marca d'água?**
-   - Ajuste o `Opacity` propriedade do `SolidBrush` objeto usado no desenho de texto.
-3. **É possível adicionar um logotipo como marca d'água em vez de texto?**
-   - Claro, use uma imagem para sua marca d'água carregando-a e usando operações gráficas para colocá-la na sua imagem principal.
-4. **Posso aplicar marcas d'água em várias imagens de uma só vez?**
-   - Sim, faça um loop em um diretório de imagens e aplique a mesma lógica em cada iteração.
-5. **O que devo fazer se minha marca d'água parecer distorcida?**
-   - Verifique as configurações de DPI ou use fontes baseadas em vetores para uma renderização mais nítida em diferentes tamanhos de imagem.
+
+**Posso usar uma fonte personalizada para marcas d'água?**  
+Sim, certifique-se de que a fonte personalizada esteja instalada na sua máquina para evitar erros durante a renderização.
+
+**Como altero a opacidade da minha marca d'água?**  
+Ajuste o `Opacity` propriedade do `SolidBrush` objeto usado no desenho de texto.
+
+**É possível adicionar um logotipo como marca d'água em vez de texto?**  
+Claro, use uma imagem para sua marca d'água carregando-a e usando operações gráficas para colocá-la na sua imagem principal.
+
+**Posso aplicar marcas d'água em várias imagens de uma só vez?**  
+Sim, faça um loop em um diretório de imagens e aplique a mesma lógica em cada iteração.
+
+**O que devo fazer se minha marca d'água parecer distorcida?**  
+Verifique as configurações de DPI ou use fontes baseadas em vetores para uma renderização mais nítida em diferentes tamanhos de imagem.
 
 ## Recursos
 - [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/net/)

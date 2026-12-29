@@ -151,20 +151,20 @@ En este tutorial, aprendiste a cargar y guardar imágenes PNG con Aspose.Imaging
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Imaging para Java usando Maven?**
-   - Añade la dependencia a tu `pom.xml` como se mostró anteriormente.
-   
-2. **¿Puedo guardar imágenes con diferentes formatos usando Aspose.Imaging?**
-   - Sí, Aspose.Imaging admite múltiples formatos de imagen; explora la documentación para obtener más detalles.
+**¿Cómo instalo Aspose.Imaging para Java usando Maven?**  
+Añade la dependencia a tu `pom.xml` como se mostró anteriormente.
 
-3. **¿Qué pasa si la ruta del archivo es incorrecta al cargar una imagen?**
-   - Asegúrese de que las rutas del directorio estén correctamente especificadas y sean accesibles.
+**¿Puedo guardar imágenes con diferentes formatos usando Aspose.Imaging?**  
+Sí, Aspose.Imaging admite múltiples formatos de imagen; explora la documentación para obtener más detalles.
 
-4. **¿Cómo manejo las excepciones durante las operaciones con archivos?**
-   - Utilice bloques try-catch para gestionar errores potenciales de manera efectiva.
+**¿Qué pasa si la ruta del archivo es incorrecta al cargar una imagen?**  
+Asegúrese de que las rutas del directorio estén correctamente especificadas y sean accesibles.
 
-5. **¿Existe un límite en el tamaño de imagen que Aspose.Imaging puede procesar?**
-   - La biblioteca maneja imágenes grandes de manera eficiente; garantiza recursos del sistema adecuados para un rendimiento óptimo.
+**¿Cómo manejo las excepciones durante las operaciones con archivos?**  
+Utilice bloques try-catch para gestionar errores potenciales de manera efectiva.
+
+**¿Existe un límite en el tamaño de imagen que Aspose.Imaging puede procesar?**  
+La biblioteca maneja imágenes grandes de manera eficiente; garantiza recursos del sistema adecuados para un rendimiento óptimo.
 
 ## Recursos
 

@@ -157,20 +157,20 @@ Pronti ad affrontare la prossima sfida? Applicate queste tecniche e vedete la vo
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Imaging per Java?**
-   - Seguire le istruzioni di configurazione di Maven o Gradle nella sezione "Configurazione".
+**Come faccio a installare Aspose.Imaging per Java?**  
+Seguire le istruzioni di configurazione di Maven o Gradle nella sezione "Configurazione".
 
-2. **Posso usare Aspose.Imaging con altri formati di immagine?**
-   - Sì, Aspose.Imaging supporta un'ampia gamma di formati oltre a JPEG.
+**Posso usare Aspose.Imaging con altri formati di immagine?**  
+Sì, Aspose.Imaging supporta un'ampia gamma di formati oltre a JPEG.
 
-3. **Cosa devo fare se un'immagine non ruota automaticamente correttamente?**
-   - Verificare che i dati EXIF di orientamento siano presenti e corretti; impostare manualmente l'angolo di rotazione, se necessario.
+**Cosa devo fare se un'immagine non ruota automaticamente correttamente?**  
+Verificare che i dati EXIF di orientamento siano presenti e corretti; impostare manualmente l'angolo di rotazione, se necessario.
 
-4. **Esiste un limite al numero di immagini che possono essere elaborate simultaneamente?**
-   - Non esiste un limite specifico, ma assicurati che le risorse del sistema siano sufficienti per l'elaborazione simultanea.
+**Esiste un limite al numero di immagini che possono essere elaborate simultaneamente?**  
+Non esiste un limite specifico, ma assicurati che le risorse del sistema siano sufficienti per l'elaborazione simultanea.
 
-5. **Come posso ottenere una licenza temporanea?**
-   - Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per istruzioni su come ottenerne uno.
+**Come posso ottenere una licenza temporanea?**  
+Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per istruzioni su come ottenerne uno.
 
 ## Risorse
 

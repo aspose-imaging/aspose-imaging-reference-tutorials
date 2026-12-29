@@ -155,20 +155,20 @@ Ebben az oktatóanyagban megtanultad, hogyan tölthetsz be és menthetsz DICOM k
 
 ### Gyakori kérdések az Aspose.Imaging for Java-val kapcsolatban
 
-1. **Milyen rendszerkövetelmények szükségesek az Aspose.Imaging használatához?**
-   - JDK 8 vagy újabb verziót igényel.
-   
-2. **Használhatom az Aspose.Imaging-et licenc nélkül?**
-   - Igen, de funkcionalitási korlátozásokkal.
+**Milyen rendszerkövetelmények szükségesek az Aspose.Imaging használatához?**  
+JDK 8 vagy újabb verziót igényel.
 
-3. **Hogyan kezelhetem hatékonyan a nagy DICOM fájlokat?**
-   - Optimalizálja a memóriahasználatot az erőforrások megfelelő kezelésével.
+**Használhatom az Aspose.Imaging-et licenc nélkül?**  
+Igen, de funkcionalitási korlátozásokkal.
 
-4. **Milyen formátumokba konvertálhatok DICOM képeket az Aspose.Imaging segítségével?**
-   - Különböző formátumokat támogat, például PNG, JPEG, BMP stb.
+**Hogyan kezelhetem hatékonyan a nagy DICOM fájlokat?**  
+Optimalizálja a memóriahasználatot az erőforrások megfelelő kezelésével.
 
-5. **Hol találok további dokumentációt az Aspose.Imaging for Java-ról?**
-   - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/imaging/java/).
+**Milyen formátumokba konvertálhatok DICOM képeket az Aspose.Imaging segítségével?**  
+Különböző formátumokat támogat, például PNG, JPEG, BMP stb.
+
+**Hol találok további dokumentációt az Aspose.Imaging for Java-ról?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/imaging/java/).
 
 ## Erőforrás
 

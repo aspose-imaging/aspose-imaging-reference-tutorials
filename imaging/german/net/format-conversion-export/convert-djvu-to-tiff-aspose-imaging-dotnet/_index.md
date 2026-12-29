@@ -152,16 +152,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie DjVu-Bilder mit Aspose.Imaging f�
 Wir empfehlen Ihnen, diesen Konvertierungsprozess in Ihre Projekte zu implementieren und die umfangreichen Funktionen von Aspose.Imaging für .NET zu erkunden!
 
 ## FAQ-Bereich
-1. **Was ist eine DjVu-Datei?**
-   - Ein DjVu-Format ist für die Speicherung gescannter Dokumente optimiert, insbesondere solcher, die Bilder wie Fotos oder Zeichnungen enthalten.
-2. **Kann ich mit dieser Methode farbige DjVu-Dateien in TIFF konvertieren?**
-   - Ja, passen Sie die `TiffExpectedFormat` Option in TiffOptions für farbige Ausgaben.
-3. **Wie gehe ich bei der Konvertierung mit großen DjVu-Dateien um?**
-   - Verarbeiten Sie sie nach Möglichkeit in kleineren Abschnitten und stellen Sie sicher, dass auf Ihrem System ausreichend Speicher zur Verfügung steht.
-4. **Welche Vorteile bietet die Konvertierung von DjVu in TIFF?**
-   - Verbesserte Kompatibilität mit verschiedenen Plattformen und Anwendungen, die das TIFF-Format unterstützen.
-5. **Ist die Nutzung von Aspose.Imaging kostenlos?**
-   - Eine kostenlose Testversion ist verfügbar, für die erweiterte oder kommerzielle Nutzung ist jedoch möglicherweise eine Lizenz erforderlich.
+
+**Was ist eine DjVu-Datei?**  
+Ein DjVu-Format ist für die Speicherung gescannter Dokumente optimiert, insbesondere solcher, die Bilder wie Fotos oder Zeichnungen enthalten.
+
+**Kann ich mit dieser Methode farbige DjVu-Dateien in TIFF konvertieren?**  
+Ja, passen Sie die `TiffExpectedFormat` Option in TiffOptions für farbige Ausgaben.
+
+**Wie gehe ich bei der Konvertierung mit großen DjVu-Dateien um?**  
+Verarbeiten Sie sie nach Möglichkeit in kleineren Abschnitten und stellen Sie sicher, dass auf Ihrem System ausreichend Speicher zur Verfügung steht.
+
+**Welche Vorteile bietet die Konvertierung von DjVu in TIFF?**  
+Verbesserte Kompatibilität mit verschiedenen Plattformen und Anwendungen, die das TIFF-Format unterstützen.
+
+**Ist die Nutzung von Aspose.Imaging kostenlos?**  
+Eine kostenlose Testversion ist verfügbar, für die erweiterte oder kommerzielle Nutzung ist jedoch möglicherweise eine Lizenz erforderlich.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/net/)

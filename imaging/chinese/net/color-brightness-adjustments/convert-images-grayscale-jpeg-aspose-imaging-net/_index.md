@@ -137,20 +137,21 @@ for (int i = 0; i < colorTypes.Length; ++i)
 准备好深入探索了吗？今天就尝试运用这些技巧吧！
 
 ## 常见问题解答部分
-1. **我可以使用 Aspose.Imaging 将图像转换为 JPEG 以外的格式吗？**
-   是的，Aspose.Imaging 支持各种图像格式，包括 PNG、BMP、TIFF 等。
 
-2. **如何处理图像转换过程中的异常？**
-   在图像处理代码周围使用 try-catch 块来实现优雅的错误管理。
+**我可以使用 Aspose.Imaging 将图像转换为 JPEG 以外的格式吗？**  
+是的，Aspose.Imaging 支持各种图像格式，包括 PNG、BMP、TIFF 等。
 
-3. **运行 Aspose.Imaging 的系统要求是什么？**
-   确保您已安装 .NET Framework 或 .NET Core，并拥有足够的内存资源。
+**如何处理图像转换过程中的异常？**  
+在图像处理代码周围使用 try-catch 块来实现优雅的错误管理。
 
-4. **Aspose.Imaging 可以在商业环境中使用吗？**
-   是的，购买许可证后它可以在任何生产环境中使用。
+**运行 Aspose.Imaging 的系统要求是什么？**  
+确保您已安装 .NET Framework 或 .NET Core，并拥有足够的内存资源。
 
-5. **是否有可用于解决 Aspose.Imaging 问题的支持？**
-   是的，你可以向 [Aspose 论坛](https://forum。aspose.com/c/imaging/10).
+**Aspose.Imaging 可以在商业环境中使用吗？**  
+是的，购买许可证后它可以在任何生产环境中使用。
+
+**是否有可用于解决 Aspose.Imaging 问题的支持？**  
+是的，你可以向 [Aspose 论坛](https://forum。aspose.com/c/imaging/10).
 
 ## 资源
 - **文档：** https://reference.aspose.com/imaging/net/

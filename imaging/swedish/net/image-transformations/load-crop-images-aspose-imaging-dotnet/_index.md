@@ -158,16 +158,20 @@ För att ytterligare utöka dina kunskaper, överväg att utforska ytterligare f
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag olika bildformat med Aspose.Imaging?**
-   - Använda `Image.Load` för olika format som PNG eller BMP genom att helt enkelt ange filsökvägen.
-2. **Kan jag använda Aspose.Imaging i en webbapplikation?**
-   - Ja, den integreras sömlöst i ASP.NET-applikationer för bildbehandling på serversidan.
-3. **Vilka är några prestandatips när man arbetar med stora bilder?**
-   - Cachelagra bilder och bearbeta dem i bitar om det behövs för att hantera minne effektivt.
-4. **Kostar det något att använda Aspose.Imaging?**
-   - En gratis provperiod är tillgänglig, men ett licensköp kan vara nödvändigt för långvarig användning.
-5. **Var kan jag hitta fler resurser om Aspose.Imaging?**
-   - Utforska [Aspose-dokumentation](https://reference.aspose.com/imaging/net/) och forum för ytterligare insikter och stöd från samhället.
+**Hur hanterar jag olika bildformat med Aspose.Imaging?**  
+Använda `Image.Load` för olika format som PNG eller BMP genom att helt enkelt ange filsökvägen.
+
+**Kan jag använda Aspose.Imaging i en webbapplikation?**  
+Ja, den integreras sömlöst i ASP.NET-applikationer för bildbehandling på serversidan.
+
+**Vilka är några prestandatips när man arbetar med stora bilder?**  
+Cachelagra bilder och bearbeta dem i bitar om det behövs för att hantera minne effektivt.
+
+**Kostar det något att använda Aspose.Imaging?**  
+En gratis provperiod är tillgänglig, men ett licensköp kan vara nödvändigt för långvarig användning.
+
+**Var kan jag hitta fler resurser om Aspose.Imaging?**  
+Utforska [Aspose-dokumentation](https://reference.aspose.com/imaging/net/) och forum för ytterligare insikter och stöd från samhället.
 
 ## Resurser
 - **Dokumentation:** https://reference.aspose.com/imaging/net/

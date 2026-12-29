@@ -104,22 +104,20 @@ Nếu gặp khó khăn, cộng đồng là nơi tuyệt vời để nhận hỗ 
 ### Q5: Tôi có thể dùng thử Aspose.Imaging cho .NET trước khi mua không?
 **A5:** Chắc chắn! Bạn có thể nhận bản dùng thử miễn phí của Aspose.Imaging cho .NET từ [liên kết này](https://releases.aspose.com/). Hãy thử để xem nó có đáp ứng nhu cầu của bạn không.
 
-## Câu hỏi thường gặp
+### Q6: Thư viện có hỗ trợ đọc các tệp CDR được mã hoá hoặc bảo vệ bằng mật khẩu không?
+**A6:** Hiện tại Aspose.Imaging không xử lý các tệp CorelDRAW được mã hoá; bạn phải giải mã chúng trước khi tải.
 
-**Q: Thư viện có hỗ trợ đọc các tệp CDR được mã hoá hoặc bảo vệ bằng mật khẩu không?**  
-A: Hiện tại Aspose.Imaging không xử lý các tệp CorelDRAW được mã hoá; bạn phải giải mã chúng trước khi tải.
+### Q7: Tôi có thể chuyển đổi trực tiếp một hình ảnh CDR đã tải sang PNG không?
+**A7:** Có — sau khi CDR được tải, bạn có thể gọi `image.Save("output.png", new PngOptions());`.
 
-**Q: Tôi có thể chuyển đổi trực tiếp một hình ảnh CDR đã tải sang PNG không?**  
-A: Có — sau khi CDR được tải, bạn có thể gọi `image.Save("output.png", new PngOptions());`.
+### Q8: Có cách nào để liệt kê tất cả các lớp (layer) trong một tệp CDR không?
+**A8:** Aspose.Imaging cung cấp dữ liệu vector thông qua lớp `VectorImage`, cho phép bạn duyệt các lớp và hình dạng.
 
-**Q: Có cách nào để liệt kê tất cả các lớp (layer) trong một tệp CDR không?**  
-A: Aspose.Imaging cung cấp dữ liệu vector thông qua lớp `VectorImage`, cho phép bạn duyệt các lớp và hình dạng.
+### Q9: Việc sử dụng bộ nhớ tăng như thế nào khi làm việc với các tệp CDR lớn?
+**A9:** Thư viện chỉ tải dữ liệu raster cần thiết; tuy nhiên, các tệp rất lớn có thể yêu cầu tăng kích thước heap. Hãy sử dụng câu lệnh `using` để đảm bảo giải phóng tài nguyên đúng cách.
 
-**Q: Việc sử dụng bộ nhớ tăng như thế nào khi làm việc với các tệp CDR lớn?**  
-A: Thư viện chỉ tải dữ liệu raster cần thiết; tuy nhiên, các tệp rất lớn có thể yêu cầu tăng kích thước heap. Hãy sử dụng câu lệnh `using` để đảm bảo giải phóng tài nguyên đúng cách.
-
-**Q: Có bất kỳ tiêu chuẩn hiệu năng nào cho việc tải tệp CDR không?**  
-A: Thời gian tải thường dưới 200 ms cho các tệp lên tới 10 MB trên phần cứng hiện đại. Hiệu năng có thể thay đổi tùy thuộc vào độ phức tạp của tệp.
+### Q10: Có bất kỳ tiêu chuẩn hiệu năng nào cho việc tải tệp CDR không?
+**A10:** Thời gian tải thường dưới 200 ms cho các tệp lên tới 10 MB trên phần cứng hiện đại. Hiệu năng có thể thay đổi tùy thuộc vào độ phức tạp của tệp.
 
 ---
 

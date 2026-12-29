@@ -174,20 +174,20 @@ Deze tutorial heeft je de kennis bijgebracht om meerdere afbeeldingsformaten te 
 
 ## FAQ-sectie
 
-1. **Wat is SVG en waarom moet ik mijn afbeeldingen ernaar converteren?**
-   - SVG staat voor Scalable Vector Graphics. Het is ideaal voor hoogwaardige afbeeldingen waarvan het formaat moet worden aangepast zonder aan helderheid in te boeten.
+**Wat is SVG en waarom moet ik mijn afbeeldingen ernaar converteren?**  
+SVG staat voor Scalable Vector Graphics. Het is ideaal voor hoogwaardige afbeeldingen waarvan het formaat moet worden aangepast zonder aan helderheid in te boeten.
 
-2. **Kan Aspose.Imaging alle afbeeldingsformaten verwerken?**
-   - Ja, Aspose.Imaging ondersteunt een breed scala aan raster- en vectorformaten. Bekijk de [documentatie](https://reference.aspose.com/imaging/java/) voor details.
+**Kan Aspose.Imaging alle afbeeldingsformaten verwerken?**  
+Ja, Aspose.Imaging ondersteunt een breed scala aan raster- en vectorformaten. Bekijk de [documentatie](https://reference.aspose.com/imaging/java/) voor details.
 
-3. **Hoe kan ik een gratis proeflicentie voor Aspose.Imaging verkrijgen?**
-   - Bezoek [Aspose's releasepagina](https://releases.aspose.com/imaging/java/) om een proefversie te downloaden.
+**Hoe kan ik een gratis proeflicentie voor Aspose.Imaging verkrijgen?**  
+Bezoek [Aspose's releasepagina](https://releases.aspose.com/imaging/java/) om een proefversie te downloaden.
 
-4. **Wat moet ik doen als mijn SVG-uitvoer niet aan de verwachtingen voldoet?**
-   - Controleer de rasterinstellingen en zorg dat deze overeenkomen met de afmetingen van uw afbeelding.
+**Wat moet ik doen als mijn SVG-uitvoer niet aan de verwachtingen voldoet?**  
+Controleer de rasterinstellingen en zorg dat deze overeenkomen met de afmetingen van uw afbeelding.
 
-5. **Is Aspose.Imaging geschikt voor batchverwerking van afbeeldingen?**
-   - Absoluut! Aspose.Imaging is geoptimaliseerd voor het efficiënt verwerken van meerdere afbeeldingen.
+**Is Aspose.Imaging geschikt voor batchverwerking van afbeeldingen?**  
+Absoluut! Aspose.Imaging is geoptimaliseerd voor het efficiënt verwerken van meerdere afbeeldingen.
 
 ## Bronnen
 

@@ -217,11 +217,14 @@ Khám phá các tính năng bổ sung của Aspose.Imaging hoặc tích hợp n�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Nén RLE4 là gì?**  
-   - RLE4 (Mã hóa theo chiều dài chạy) nén hình ảnh bằng cách giảm kích thước tệp mà không làm giảm chất lượng, lý tưởng cho bảng màu 16 màu.
-2. **Tôi có thể sử dụng Aspose.Imaging miễn phí không?**  
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để khám phá tất cả các tính năng.
-3. **Làm thế nào để xử lý các định dạng hình ảnh khác ngoài BMP?**  
-   - Aspose.Imaging hỗ trợ nhiều định dạng; tham khảo [Tài liệu của Aspose](https://reference.aspose.com/imaging/net/) để có phương pháp cụ thể.
-4. **Liệu nén RLE4 có phù hợp với hình ảnh có độ phân giải cao không?**  
-   - Phù hợp nhất với những hình ảnh có bảng màu hạn chế, chẳng hạn như biểu tượng hoặc sơ đồ.
+**Nén RLE4 là gì?**  
+RLE4 (Mã hóa theo chiều dài chạy) nén hình ảnh bằng cách giảm kích thước tệp mà không làm giảm chất lượng, lý tưởng cho bảng màu 16 màu.
+
+**Tôi có thể sử dụng Aspose.Imaging miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để khám phá tất cả các tính năng.
+
+**Làm thế nào để xử lý các định dạng hình ảnh khác ngoài BMP?**  
+Aspose.Imaging hỗ trợ nhiều định dạng; tham khảo [Tài liệu của Aspose](https://reference.aspose.com/imaging/net/) để có phương pháp cụ thể.
+
+**Liệu nén RLE4 có phù hợp với hình ảnh có độ phân giải cao không?**  
+Phù hợp nhất với những hình ảnh có bảng màu hạn chế, chẳng hạn như biểu tượng hoặc sơ đồ.

@@ -130,20 +130,20 @@ image.crop(new Rectangle(92, 179, 260, 197));
 
 ## 常見問題部分
 
-1. **Java 中 Aspose.Imaging 的主要用途是什麼？**
-   - 它簡化了 Java 應用程式中複雜的影像處理任務。
+**Java 中 Aspose.Imaging 的主要用途是什麼？**  
+它簡化了 Java 應用程式中複雜的影像處理任務。
 
-2. **如何確保各種圖像格式的相容性？**
-   - 使用條件檢查來套用特定於格式的操作，如圖所示。
+**如何確保各種圖像格式的相容性？**  
+使用條件檢查來套用特定於格式的操作，如圖所示。
 
-3. **我可以將 Aspose.Imaging 與雲端服務整合嗎？**
-   - 是的，它可以與雲端儲存結合以提供可擴展的解決方案。
+**我可以將 Aspose.Imaging 與雲端服務整合嗎？**  
+是的，它可以與雲端儲存結合以提供可擴展的解決方案。
 
-4. **使用 Aspose.Imaging 的系統需求是什麼？**
-   - Java 開發工具包 (JDK) 和相容的 IDE。
+**使用 Aspose.Imaging 的系統需求是什麼？**  
+Java 開發工具包 (JDK) 和相容的 IDE。
 
-5. **是否有可用於解決問題的支援？**
-   - 訪問 [Aspose 支援論壇](https://forum.aspose.com/c/imaging/14) 尋求幫助。
+**是否有可用於解決問題的支援？**  
+訪問 [Aspose 支援論壇](https://forum.aspose.com/c/imaging/14) 尋求幫助。
 
 ## 資源
 

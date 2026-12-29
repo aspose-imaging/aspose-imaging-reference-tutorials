@@ -256,20 +256,20 @@ Bằng cách tận dụng Aspose.Imaging Java, bạn có thể quản lý SVG hi
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi có thể sử dụng Aspose.Imaging Java cho các định dạng hình ảnh khác không?**
-- Có, Aspose.Imaging hỗ trợ nhiều định dạng khác nhau bao gồm PNG, JPEG, TIFF, v.v.
+**Câu hỏi 1: Tôi có thể sử dụng Aspose.Imaging Java cho các định dạng hình ảnh khác không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng khác nhau bao gồm PNG, JPEG, TIFF, v.v.
 
-**Câu hỏi 2: Tôi phải xử lý lỗi như thế nào trong quá trình xuất SVG?**
-- Triển khai các khối try-catch xung quanh các hoạt động quan trọng để quản lý các ngoại lệ một cách hiệu quả.
+**Câu hỏi 2: Tôi phải xử lý lỗi như thế nào trong quá trình xuất SVG?**  
+Triển khai các khối try-catch xung quanh các hoạt động quan trọng để quản lý các ngoại lệ một cách hiệu quả.
 
-**Câu hỏi 3: Có thể chuyển đổi SVG sang các định dạng vector khác bằng Aspose.Imaging Java không?**
-- Mặc dù tính năng chuyển đổi trực tiếp có thể không được hỗ trợ, bạn vẫn có thể lưu hình ảnh ở nhiều định dạng raster khác nhau.
+**Câu hỏi 3: Có thể chuyển đổi SVG sang các định dạng vector khác bằng Aspose.Imaging Java không?**  
+Mặc dù tính năng chuyển đổi trực tiếp có thể không được hỗ trợ, bạn vẫn có thể lưu hình ảnh ở nhiều định dạng raster khác nhau.
 
-**Câu hỏi 4: Lợi ích của việc nhúng tài nguyên vào SVG là gì?**
-- Việc nhúng đảm bảo rằng tất cả nội dung đều được chứa trong một tệp duy nhất, giúp đơn giản hóa việc phân phối và hiển thị trên nhiều nền tảng khác nhau.
+**Câu hỏi 4: Lợi ích của việc nhúng tài nguyên vào SVG là gì?**  
+Việc nhúng đảm bảo rằng tất cả nội dung đều được chứa trong một tệp duy nhất, giúp đơn giản hóa việc phân phối và hiển thị trên nhiều nền tảng khác nhau.
 
-**Câu hỏi 5: Việc xuất tài nguyên ảnh hưởng đến hiệu suất như thế nào?**
-- Việc xuất dữ liệu có thể giảm thời gian tải ban đầu bằng cách cho phép tải hình ảnh không đồng bộ, cải thiện khả năng phản hồi của ứng dụng.
+**Câu hỏi 5: Việc xuất tài nguyên ảnh hưởng đến hiệu suất như thế nào?**  
+Việc xuất dữ liệu có thể giảm thời gian tải ban đầu bằng cách cho phép tải hình ảnh không đồng bộ, cải thiện khả năng phản hồi của ứng dụng.
 
 ## Tài nguyên
 

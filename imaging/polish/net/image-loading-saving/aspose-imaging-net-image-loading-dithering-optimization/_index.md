@@ -137,16 +137,20 @@ Gotowy, aby zacząć? Zanurz się w implementacji tych rozwiązań i zobacz wpł
 
 ## Sekcja FAQ
 
-1. **Na czym polega optymalizacja pamięci podczas ładowania obrazu?**
-   - Polega ona na ustaleniu limitów wykorzystania pamięci podczas przetwarzania obrazu w celu zwiększenia wydajności.
-2. **W jaki sposób dithering poprawia jakość obrazu?**
-   - Dithering pozwala symulować kolory, których nie ma w palecie obrazu, zwiększając wierność wizualną.
-3. **Czy mogę używać Aspose.Imaging w projektach komercyjnych?**
-   - Tak, ale do długoterminowego użytkowania potrzebna jest ważna licencja.
-4. **Jakie są najczęstsze problemy występujące przy ładowaniu obrazów przy ograniczeniach pamięci?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i niewystarczające rozmiary buforów.
-5. **Jak rozwiązywać problemy z ditheringiem w Aspose.Imaging?**
-   - Upewnij się, że format obrazu obsługuje zamierzone transformacje kolorów i zweryfikuj zgodność algorytmu.
+**Na czym polega optymalizacja pamięci podczas ładowania obrazu?**  
+Polega ona na ustaleniu limitów wykorzystania pamięci podczas przetwarzania obrazu w celu zwiększenia wydajności.
+
+**W jaki sposób dithering poprawia jakość obrazu?**  
+Dithering pozwala symulować kolory, których nie ma w palecie obrazu, zwiększając wierność wizualną.
+
+**Czy mogę używać Aspose.Imaging w projektach komercyjnych?**  
+Tak, ale do długoterminowego użytkowania potrzebna jest ważna licencja.
+
+**Jakie są najczęstsze problemy występujące przy ładowaniu obrazów przy ograniczeniach pamięci?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i niewystarczające rozmiary buforów.
+
+**Jak rozwiązywać problemy z ditheringiem w Aspose.Imaging?**  
+Upewnij się, że format obrazu obsługuje zamierzone transformacje kolorów i zweryfikuj zgodność algorytmu.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

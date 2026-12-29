@@ -145,16 +145,21 @@ Anda kini telah mempelajari cara memuat, memfilter, dan menyimpan gambar menggun
 **Ajakan Bertindak**Terapkan fitur-fitur ini pada proyek Anda berikutnya dan lihat perbedaannya!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Imaging .NET?**
-   - Pustaka yang tangguh untuk menangani berbagai tugas pemrosesan gambar dalam aplikasi .NET.
-2. **Bagaimana cara menginstal Aspose.Imaging?**
-   - Gunakan CLI yang disediakan, perintah Manajer Paket, atau melalui UI NuGet seperti yang dijelaskan sebelumnya.
-3. **Dapatkah saya menggunakan Aspose.Imaging dalam proyek komersial?**
-   - Ya, tetapi pastikan Anda memiliki lisensi yang sesuai untuk penggunaan komersial.
-4. **Format file apa yang didukung Aspose.Imaging?**
-   - Mendukung lebih dari 100 format gambar termasuk JPEG, PNG, GIF, dan banyak lagi.
-5. **Bagaimana saya dapat memecahkan masalah umum dengan Aspose.Imaging?**
-   - Mengacu pada [Forum dukungan Aspose](https://forum.aspose.com/c/imaging/14) untuk solusi atau memeriksa dokumentasi terperincinya.
+
+**Apa itu Aspose.Imaging .NET?**  
+Pustaka yang tangguh untuk menangani berbagai tugas pemrosesan gambar dalam aplikasi .NET.
+
+**Bagaimana cara menginstal Aspose.Imaging?**  
+Gunakan CLI yang disediakan, perintah Manajer Paket, atau melalui UI NuGet seperti yang dijelaskan sebelumnya.
+
+**Dapatkah saya menggunakan Aspose.Imaging dalam proyek komersial?**  
+Ya, tetapi pastikan Anda memiliki lisensi yang sesuai untuk penggunaan komersial.
+
+**Format file apa yang didukung Aspose.Imaging?**  
+Mendukung lebih dari 100 format gambar termasuk JPEG, PNG, GIF, dan banyak lagi.
+
+**Bagaimana saya dapat memecahkan masalah umum dengan Aspose.Imaging?**  
+Mengacu pada [Forum dukungan Aspose](https://forum.aspose.com/c/imaging/14) untuk solusi atau memeriksa dokumentasi terperincinya.
 
 ## Sumber daya
 - **Dokumentasi**: Panduan lengkap di [Dokumentasi Aspose](https://reference.aspose.com/imaging/net/)

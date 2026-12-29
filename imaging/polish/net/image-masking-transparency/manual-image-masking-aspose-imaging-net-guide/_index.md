@@ -155,16 +155,21 @@ Teraz wiesz, jak ręcznie maskować obraz za pomocą niestandardowych kształtó
 Jeśli chcesz dalej zgłębiać możliwości pakietu Aspose.Imaging, zapoznaj się dokładniej z jego dokumentacją lub poeksperymentuj z różnymi funkcjami przetwarzania obrazu.
 
 ## Sekcja FAQ
-1. **Czym jest maskowanie ręczne?**
-   - Maskowanie ręczne umożliwia zdefiniowanie widocznych lub ukrytych obszarów obrazu za pomocą niestandardowych kształtów.
-2. **Jak zainstalować Aspose.Imaging dla .NET?**
-   - Użyj interfejsu wiersza poleceń .NET CLI, konsoli Menedżera pakietów lub interfejsu użytkownika Menedżera pakietów NuGet, jak opisano w tym samouczku.
-3. **Czy mogę używać Aspose.Imaging z innymi językami programowania?**
-   - Tak, Aspose udostępnia biblioteki dla wielu platform i języków, w tym Java, C++ i innych.
-4. **Jakie są najczęstsze problemy przy maskowaniu obrazów?**
-   - Do typowych problemów zaliczają się nieprawidłowe definicje ścieżek, nieobsłużone wyjątki lub wąskie gardła wydajnościowe spowodowane dużymi rozmiarami obrazów.
-5. **Gdzie mogę znaleźć pomoc, jeśli mam dalsze pytania?**
-   - Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14) aby uzyskać pomoc od ekspertów społeczności i pracowników Aspose.
+
+**Czym jest maskowanie ręczne?**  
+Maskowanie ręczne umożliwia zdefiniowanie widocznych lub ukrytych obszarów obrazu za pomocą niestandardowych kształtów.
+
+**Jak zainstalować Aspose.Imaging dla .NET?**  
+Użyj interfejsu wiersza poleceń .NET CLI, konsoli Menedżera pakietów lub interfejsu użytkownika Menedżera pakietów NuGet, jak opisano w tym samouczku.
+
+**Czy mogę używać Aspose.Imaging z innymi językami programowania?**  
+Tak, Aspose udostępnia biblioteki dla wielu platform i języków, w tym Java, C++ i innych.
+
+**Jakie są najczęstsze problemy przy maskowaniu obrazów?**  
+Do typowych problemów zaliczają się nieprawidłowe definicje ścieżek, nieobsłużone wyjątki lub wąskie gardła wydajnościowe spowodowane dużymi rozmiarami obrazów.
+
+**Gdzie mogę znaleźć pomoc, jeśli mam dalsze pytania?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14) aby uzyskać pomoc od ekspertów społeczności i pracowników Aspose.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

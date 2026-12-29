@@ -116,16 +116,21 @@ Most már elsajátítottad a képek több formátumba történő exportálását
 Fedezze fel az Aspose.Imaging fejlettebb funkcióit, például a kötegelt feldolgozást vagy a felhőalapú tárolási megoldásokkal való integrációt.
 
 ## GYIK szekció
-1. **Át tudom konvertálni a képeket minőségromlás nélkül?**
-   - Igen, a megfelelő bitmélységek és tömörítési beállítások konfigurálásával.
-2. **Hogyan kezeljem hatékonyan a nagy képfájlokat?**
-   - Használjon gyorsítótárat és optimalizálja a pufferméreteket.
-3. **Ingyenesen használható az Aspose.Imaging?**
-   - Próbaverzió érhető el; a bővített funkciókhoz licenc szükséges.
-4. **Milyen formátumokba exportálhatok képeket?**
-   - JPEG, PNG, TIFF és egyebek változó bitmélységekkel.
-5. **Hogyan állíthatok be különböző tömörítési szinteket a TIFF exportálásokban?**
-   - Állítsa be a `Compression` ingatlan a TiffOptions-on belül az Ön igényei szerint.
+
+**Át tudom konvertálni a képeket minőségromlás nélkül?**  
+Igen, a megfelelő bitmélységek és tömörítési beállítások konfigurálásával.
+
+**Hogyan kezeljem hatékonyan a nagy képfájlokat?**  
+Használjon gyorsítótárat és optimalizálja a pufferméreteket.
+
+**Ingyenesen használható az Aspose.Imaging?**  
+Próbaverzió érhető el; a bővített funkciókhoz licenc szükséges.
+
+**Milyen formátumokba exportálhatok képeket?**  
+JPEG, PNG, TIFF és egyebek változó bitmélységekkel.
+
+**Hogyan állíthatok be különböző tömörítési szinteket a TIFF exportálásokban?**  
+Állítsa be a `Compression` ingatlan a TiffOptions-on belül az Ön igényei szerint.
 
 ## Erőforrás
 - [Aspose.Imaging .NET dokumentáció](https://reference.aspose.com/imaging/net/)

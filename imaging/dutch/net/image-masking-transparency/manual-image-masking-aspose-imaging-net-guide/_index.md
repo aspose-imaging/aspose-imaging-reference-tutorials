@@ -155,16 +155,21 @@ Je hebt nu geleerd hoe je handmatig een afbeelding kunt maskeren met aangepaste 
 Als u de mogelijkheden van Aspose.Imaging verder wilt verkennen, kunt u de documentatie verder doornemen of experimenteren met verschillende beeldverwerkingsfuncties.
 
 ## FAQ-sectie
-1. **Wat is handmatig maskeren?**
-   - Met handmatige maskering kunt u met behulp van aangepaste vormen aangeven welke specifieke gebieden van een afbeelding zichtbaar of verborgen moeten zijn.
-2. **Hoe installeer ik Aspose.Imaging voor .NET?**
-   - Gebruik de .NET CLI, Package Manager Console of NuGet Package Manager UI zoals beschreven in deze tutorial.
-3. **Kan ik Aspose.Imaging gebruiken met andere programmeertalen?**
-   - Ja, Aspose biedt bibliotheken voor meerdere platforms en talen, waaronder Java, C++ en meer.
-4. **Wat zijn enkele veelvoorkomende problemen bij het maskeren van afbeeldingen?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste paddefinities, onverwerkte uitzonderingen en prestatieknelpunten als gevolg van grote afbeeldingsformaten.
-5. **Waar kan ik ondersteuning vinden als ik nog vragen heb?**
-   - Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14) voor hulp van experts uit de gemeenschap en Aspose-personeel.
+
+**Wat is handmatig maskeren?**  
+Met handmatige maskering kunt u met behulp van aangepaste vormen aangeven welke specifieke gebieden van een afbeelding zichtbaar of verborgen moeten zijn.
+
+**Hoe installeer ik Aspose.Imaging voor .NET?**  
+Gebruik de .NET CLI, Package Manager Console of NuGet Package Manager UI zoals beschreven in deze tutorial.
+
+**Kan ik Aspose.Imaging gebruiken met andere programmeertalen?**  
+Ja, Aspose biedt bibliotheken voor meerdere platforms en talen, waaronder Java, C++ en meer.
+
+**Wat zijn enkele veelvoorkomende problemen bij het maskeren van afbeeldingen?**  
+Veelvoorkomende problemen zijn onder meer onjuiste paddefinities, onverwerkte uitzonderingen en prestatieknelpunten als gevolg van grote afbeeldingsformaten.
+
+**Waar kan ik ondersteuning vinden als ik nog vragen heb?**  
+Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14) voor hulp van experts uit de gemeenschap en Aspose-personeel.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Imaging .NET-documentatie](https://reference.aspose.com/imaging/net/)

@@ -174,20 +174,20 @@ Dieses Tutorial vermittelt Ihnen das Wissen, verschiedene Bildformate zu laden u
 
 ## FAQ-Bereich
 
-1. **Was ist SVG und warum sollte ich meine Bilder darin konvertieren?**
-   - SVG steht für Scalable Vector Graphics. Es eignet sich ideal für hochwertige Grafiken, deren Größe ohne Verlust der Klarheit angepasst werden muss.
+**Was ist SVG und warum sollte ich meine Bilder darin konvertieren?**  
+SVG steht für Scalable Vector Graphics. Es eignet sich ideal für hochwertige Grafiken, deren Größe ohne Verlust der Klarheit angepasst werden muss.
 
-2. **Kann Aspose.Imaging alle Bildformate verarbeiten?**
-   - Ja, Aspose.Imaging unterstützt eine Vielzahl von Raster- und Vektorformaten. Überprüfen Sie die [Dokumentation](https://reference.aspose.com/imaging/java/) für Einzelheiten.
+**Kann Aspose.Imaging alle Bildformate verarbeiten?**  
+Ja, Aspose.Imaging unterstützt eine Vielzahl von Raster- und Vektorformaten. Überprüfen Sie die [Dokumentation](https://reference.aspose.com/imaging/java/) für Einzelheiten.
 
-3. **Wie erhalte ich eine kostenlose Testlizenz für Aspose.Imaging?**
-   - Besuchen [Asposes Release-Seite](https://releases.aspose.com/imaging/java/) um eine Testversion herunterzuladen.
+**Wie erhalte ich eine kostenlose Testlizenz für Aspose.Imaging?**  
+Besuchen [Asposes Release-Seite](https://releases.aspose.com/imaging/java/) um eine Testversion herunterzuladen.
 
-4. **Was soll ich tun, wenn meine SVG-Ausgabe nicht meinen Erwartungen entspricht?**
-   - Überprüfen Sie die Rasterungseinstellungen und stellen Sie sicher, dass sie mit den Abmessungen Ihres Bildes übereinstimmen.
+**Was soll ich tun, wenn meine SVG-Ausgabe nicht meinen Erwartungen entspricht?**  
+Überprüfen Sie die Rasterungseinstellungen und stellen Sie sicher, dass sie mit den Abmessungen Ihres Bildes übereinstimmen.
 
-5. **Ist Aspose.Imaging für die Stapelverarbeitung von Bildern geeignet?**
-   - Absolut! Aspose.Imaging ist für die effiziente Verarbeitung mehrerer Bilder optimiert.
+**Ist Aspose.Imaging für die Stapelverarbeitung von Bildern geeignet?**  
+Absolut! Aspose.Imaging ist für die effiziente Verarbeitung mehrerer Bilder optimiert.
 
 ## Ressourcen
 

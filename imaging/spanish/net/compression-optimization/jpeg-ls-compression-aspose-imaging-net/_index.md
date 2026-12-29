@@ -167,20 +167,20 @@ Ya aprendió a comprimir imágenes con JPEG-LS y a convertirlas para su comparac
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es la compresión JPEG-LS?**
-   - JPEG-LS es un estándar de compresión sin pérdida y casi sin pérdida que se utiliza para el almacenamiento de imágenes de alta calidad.
+**¿Qué es la compresión JPEG-LS?**  
+JPEG-LS es un estándar de compresión sin pérdida y casi sin pérdida que se utiliza para el almacenamiento de imágenes de alta calidad.
 
-2. **¿Cómo afecta la reducción de bits por canal a la calidad de la imagen?**
-   - La reducción de bits por canal disminuye el tamaño del archivo, pero puede provocar cierta degradación en los detalles de la imagen, dependiendo del grado de reducción.
+**¿Cómo afecta la reducción de bits por canal a la calidad de la imagen?**  
+La reducción de bits por canal disminuye el tamaño del archivo, pero puede provocar cierta degradación en los detalles de la imagen, dependiendo del grado de reducción.
 
-3. **¿Puedo utilizar Aspose.Imaging .NET con cualquier versión de .NET Framework?**
-   - Sí, siempre que utilices .NET Core o .NET Framework 4.6 o superior.
+**¿Puedo utilizar Aspose.Imaging .NET con cualquier versión de .NET Framework?**  
+Sí, siempre que utilices .NET Core o .NET Framework 4.6 o superior.
 
-4. **¿Qué pasa si mis imágenes no se comprimen correctamente?**
-   - Verifique las rutas de las imágenes, asegúrese de que las referencias de biblioteca sean correctas y verifique la configuración para la compresión JPEG-LS.
+**¿Qué pasa si mis imágenes no se comprimen correctamente?**  
+Verifique las rutas de las imágenes, asegúrese de que las referencias de biblioteca sean correctas y verifique la configuración para la compresión JPEG-LS.
 
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Imaging?**
-   - Visita el [documentación oficial](https://reference.aspose.com/imaging/net/) o foros para obtener más orientación.
+**¿Dónde puedo encontrar más recursos sobre Aspose.Imaging?**  
+Visita el [documentación oficial](https://reference.aspose.com/imaging/net/) o foros para obtener más orientación.
 
 ## Recursos
 

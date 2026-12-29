@@ -148,16 +148,21 @@ using (RasterImage image = (RasterImage)Image.Load(dataDir + "SampleTiff1.tiff")
 準備好實施這些技術了嗎？試著將它們應用到你的專案中，親身體驗它們帶來的好處！
 
 ## 常見問題部分
-1. **什麼是 AdobeDeflate 壓縮？**
-   - 一種使用 Lempel-Ziv-Welch (LZW) 壓縮和遊程編碼組合來減少 TIFF 檔案大小同時保持品質的方法。
-2. **我可以將 Aspose.Imaging 與其他圖像格式一起使用嗎？**
-   - 是的，Aspose.Imaging 支援多種圖片格式，包括 JPEG、PNG、BMP、GIF 等。
-3. **如何開始免費試用 Aspose.Imaging？**
-   - 下載免費版本 [Aspose 發佈頁面](https://releases。aspose.com/imaging/net/).
-4. **在 .NET 應用程式中使用 Aspose.Imaging 有哪些最佳實務？**
-   - 始終處置圖像物件以有效管理記憶體並利用.NET 的非同步處理功能。
-5. **在哪裡可以找到有關 Aspose.Imaging 的更多資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/imaging/net/) 以獲得詳細的指南和範例。
+
+**什麼是 AdobeDeflate 壓縮？**  
+一種使用 Lempel-Ziv-Welch (LZW) 壓縮和遊程編碼組合來減少 TIFF 檔案大小同時保持品質的方法。
+
+**我可以將 Aspose.Imaging 與其他圖像格式一起使用嗎？**  
+是的，Aspose.Imaging 支援多種圖片格式，包括 JPEG、PNG、BMP、GIF 等。
+
+**如何開始免費試用 Aspose.Imaging？**  
+下載免費版本 [Aspose 發佈頁面](https://releases。aspose.com/imaging/net/).
+
+**在 .NET 應用程式中使用 Aspose.Imaging 有哪些最佳實務？**  
+始終處置圖像物件以有效管理記憶體並利用.NET 的非同步處理功能。
+
+**在哪裡可以找到有關 Aspose.Imaging 的更多資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/imaging/net/) 以獲得詳細的指南和範例。
 
 ## 資源
 - **文件:** [了解更多](https://reference.aspose.com/imaging/net/)

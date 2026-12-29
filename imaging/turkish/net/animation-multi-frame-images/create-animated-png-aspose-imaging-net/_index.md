@@ -150,16 +150,21 @@ Artık Aspose.Imaging for .NET kullanarak tek bir görüntüden APNG oluşturmay
 **Sonraki Adımlar**: Farklı animasyon efektleri deneyin veya Aspose.Imaging kütüphanesinin diğer özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **APNG Nedir?**
-   - Video dosyalarına ihtiyaç duymadan şeffaflığı ve akıcı animasyonları destekleyen animasyonlu PNG.
-2. **APNG'lerde kare zamanlamasını nasıl ayarlarım?**
-   - Değiştir `DefaultFrameTime` ve animasyon hızını hassas bir şekilde kontrol etmek için her karenin süresini yönetin.
-3. **Aspose.Imaging büyük boyutlu görselleri işleyebilir mi?**
-   - Evet, ancak performans sorunlarını önlemek için sisteminizin yeterli kaynaklara sahip olduğundan emin olun.
-4. **Birden fazla resmi canlandırmak mümkün müdür?**
-   - Bu eğitim tek bir görüntüye odaklansa da, mantığı farklı kaynaklardan gelen birden fazla kareyi de içerecek şekilde genişletebilirsiniz.
-5. **Aspose.Imaging için lisans nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) lisanslama seçenekleri ve destek için.
+
+**APNG Nedir?**  
+Video dosyalarına ihtiyaç duymadan şeffaflığı ve akıcı animasyonları destekleyen animasyonlu PNG.
+
+**APNG'lerde kare zamanlamasını nasıl ayarlarım?**  
+Değiştir `DefaultFrameTime` ve animasyon hızını hassas bir şekilde kontrol etmek için her karenin süresini yönetin.
+
+**Aspose.Imaging büyük boyutlu görselleri işleyebilir mi?**  
+Evet, ancak performans sorunlarını önlemek için sisteminizin yeterli kaynaklara sahip olduğundan emin olun.
+
+**Birden fazla resmi canlandırmak mümkün müdür?**  
+Bu eğitim tek bir görüntüye odaklansa da, mantığı farklı kaynaklardan gelen birden fazla kareyi de içerecek şekilde genişletebilirsiniz.
+
+**Aspose.Imaging için lisans nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) lisanslama seçenekleri ve destek için.
 
 ## Kaynaklar
 - **Belgeleme**: Daha fazlasını keşfedin [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/).

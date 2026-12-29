@@ -142,16 +142,21 @@ Artık Aspose.Imaging for .NET kullanarak DICOM görüntülerinde Otsu eşikleme
 Projelerinizi daha da geliştirmek veya bu çözümü daha büyük iş akışlarına entegre etmek için Aspose.Imaging'in ek özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Imaging'i ücretsiz kullanabilir miyim?**
-   - Evet, ücretsiz deneme mevcuttur. Ancak ticari kullanım için bir lisans satın almanız gerekecektir.
-2. **Aspose.Imaging hangi görüntü formatlarını destekliyor?**
-   - DICOM, BMP, PNG ve daha fazlası dahil olmak üzere 20'den fazla görüntü formatını destekler.
-3. **.NET Core destekleniyor mu?**
-   - Evet, Aspose.Imaging hem .NET Framework hem de .NET Core ile uyumludur.
-4. **Hafızam dolmadan büyük resimleri nasıl işleyebilirim?**
-   - Performansı optimize etmek için Aspose'un yerleşik bellek yönetim tekniklerini kullanın.
-5. **Bu mevcut sistemlere entegre edilebilir mi?**
-   - Kesinlikle! Aspose.Imaging çeşitli uygulamalara kolaylıkla entegre edilebilir ve mevcut görüntü işleme yeteneklerinizi geliştirebilir.
+
+**Aspose.Imaging'i ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz deneme mevcuttur. Ancak ticari kullanım için bir lisans satın almanız gerekecektir.
+
+**Aspose.Imaging hangi görüntü formatlarını destekliyor?**  
+DICOM, BMP, PNG ve daha fazlası dahil olmak üzere 20'den fazla görüntü formatını destekler.
+
+**.NET Core destekleniyor mu?**  
+Evet, Aspose.Imaging hem .NET Framework hem de .NET Core ile uyumludur.
+
+**Hafızam dolmadan büyük resimleri nasıl işleyebilirim?**  
+Performansı optimize etmek için Aspose'un yerleşik bellek yönetim tekniklerini kullanın.
+
+**Bu mevcut sistemlere entegre edilebilir mi?**  
+Kesinlikle! Aspose.Imaging çeşitli uygulamalara kolaylıkla entegre edilebilir ve mevcut görüntü işleme yeteneklerinizi geliştirebilir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/imaging/net/)

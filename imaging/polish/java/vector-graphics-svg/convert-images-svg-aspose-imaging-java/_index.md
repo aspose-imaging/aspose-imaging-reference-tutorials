@@ -174,20 +174,20 @@ Ten samouczek wyposażył Cię w wiedzę, jak ładować wiele formatów obrazów
 
 ## Sekcja FAQ
 
-1. **Czym jest format SVG i dlaczego warto konwertować do niego swoje obrazy?**
-   - SVG oznacza Scalable Vector Graphics. Jest idealny do wysokiej jakości wizualizacji, których rozmiar trzeba zmienić bez utraty przejrzystości.
+**Czym jest format SVG i dlaczego warto konwertować do niego swoje obrazy?**  
+SVG oznacza Scalable Vector Graphics. Jest idealny do wysokiej jakości wizualizacji, których rozmiar trzeba zmienić bez utraty przejrzystości.
 
-2. **Czy Aspose.Imaging obsługuje wszystkie formaty obrazów?**
-   - Tak, Aspose.Imaging obsługuje szeroki zakres formatów rastrowych i wektorowych. Sprawdź [dokumentacja](https://reference.aspose.com/imaging/java/) po szczegóły.
+**Czy Aspose.Imaging obsługuje wszystkie formaty obrazów?**  
+Tak, Aspose.Imaging obsługuje szeroki zakres formatów rastrowych i wektorowych. Sprawdź [dokumentacja](https://reference.aspose.com/imaging/java/) po szczegóły.
 
-3. **Jak uzyskać bezpłatną licencję próbną na Aspose.Imaging?**
-   - Odwiedzać [Strona wydania Aspose](https://releases.aspose.com/imaging/java/) aby pobrać wersję próbną.
+**Jak uzyskać bezpłatną licencję próbną na Aspose.Imaging?**  
+Odwiedzać [Strona wydania Aspose](https://releases.aspose.com/imaging/java/) aby pobrać wersję próbną.
 
-4. **Co zrobić, jeśli plik SVG nie jest zgodny z oczekiwaniami?**
-   - Sprawdź ustawienia rasteryzacji i upewnij się, że odpowiadają wymiarom obrazu.
+**Co zrobić, jeśli plik SVG nie jest zgodny z oczekiwaniami?**  
+Sprawdź ustawienia rasteryzacji i upewnij się, że odpowiadają wymiarom obrazu.
 
-5. **Czy Aspose.Imaging nadaje się do przetwarzania wsadowego obrazów?**
-   - Oczywiście! Aspose.Imaging jest zoptymalizowany do wydajnego obsługiwania wielu obrazów.
+**Czy Aspose.Imaging nadaje się do przetwarzania wsadowego obrazów?**  
+Oczywiście! Aspose.Imaging jest zoptymalizowany do wydajnego obsługiwania wielu obrazów.
 
 ## Zasoby
 

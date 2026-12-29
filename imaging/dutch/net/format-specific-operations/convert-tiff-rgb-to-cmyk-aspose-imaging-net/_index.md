@@ -118,16 +118,21 @@ Je hebt geleerd hoe je TIFF RGB-afbeeldingen naar CMYK converteert met Aspose.Im
 **Volgende stappen**: Probeer andere afbeeldingsformaten te converteren of experimenteer met verschillende kleurruimten in de bibliotheek.
 
 ## FAQ-sectie
-1. **Wat moet ik doen als mijn TIFF-bestand niet wordt geconverteerd?**
-   - Controleer of het niet is vergrendeld door een andere toepassing en of u lees./schrijfmachtigingen hebt.
-2. **Kan ik meerdere afbeeldingen tegelijk converteren?**
-   - Ja, gebruik lussen voor efficiënte batchverwerking.
-3. **Is Aspose.Imaging gratis voor commercieel gebruik?**
-   - Er is een proefversie beschikbaar; voor commercieel gebruik op de lange termijn is een licentie vereist.
-4. **Hoe ga ik om met kleurprofielen tijdens de conversie?**
-   - De bibliotheek kan basisconversies verwerken; voor geavanceerde profielen is mogelijk aanvullende configuratie nodig.
-5. **Wat zijn de beperkingen van de gratis Aspose.Imaging-versie?**
-   - De functionaliteit kan beperkt zijn en er kunnen watermerken op afbeeldingen verschijnen.
+
+**Wat moet ik doen als mijn TIFF-bestand niet wordt geconverteerd?**  
+Controleer of het niet is vergrendeld door een andere toepassing en of u lees./schrijfmachtigingen hebt.
+
+**Kan ik meerdere afbeeldingen tegelijk converteren?**  
+Ja, gebruik lussen voor efficiënte batchverwerking.
+
+**Is Aspose.Imaging gratis voor commercieel gebruik?**  
+Er is een proefversie beschikbaar; voor commercieel gebruik op de lange termijn is een licentie vereist.
+
+**Hoe ga ik om met kleurprofielen tijdens de conversie?**  
+De bibliotheek kan basisconversies verwerken; voor geavanceerde profielen is mogelijk aanvullende configuratie nodig.
+
+**Wat zijn de beperkingen van de gratis Aspose.Imaging-versie?**  
+De functionaliteit kan beperkt zijn en er kunnen watermerken op afbeeldingen verschijnen.
 
 ## Bronnen
 - [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/)

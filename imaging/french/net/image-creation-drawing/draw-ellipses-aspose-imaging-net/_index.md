@@ -139,16 +139,20 @@ Les prochaines étapes pourraient inclure l’intégration de cette fonctionnali
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Imaging pour .NET ?**
-   - Utilisez .NET CLI, Package Manager Console ou NuGet UI pour l’ajouter à votre projet.
-2. **Puis-je dessiner d’autres formes avec Aspose.Imaging ?**
-   - Oui, vous pouvez dessiner des rectangles, des lignes et bien plus encore à l’aide de l’objet Graphiques.
-3. **Quels sont les problèmes courants lors du dessin d’images ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects et une utilisation incorrecte des objets graphiques.
-4. **Est-il possible de personnaliser davantage les styles d'ellipse ?**
-   - Absolument ! Personnalisez les paramètres du stylo pour différents styles ou épaisseurs de tirets.
-5. **Comment gérer efficacement les fichiers image volumineux ?**
-   - Utilisez des techniques efficaces de gestion de la mémoire, telles que l’élimination rapide des ressources inutilisées.
+**Comment installer Aspose.Imaging pour .NET ?**  
+Utilisez .NET CLI, Package Manager Console ou NuGet UI pour l’ajouter à votre projet.
+
+**Puis-je dessiner d’autres formes avec Aspose.Imaging ?**  
+Oui, vous pouvez dessiner des rectangles, des lignes et bien plus encore à l’aide de l’objet Graphiques.
+
+**Quels sont les problèmes courants lors du dessin d’images ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects et une utilisation incorrecte des objets graphiques.
+
+**Est-il possible de personnaliser davantage les styles d'ellipse ?**  
+Absolument ! Personnalisez les paramètres du stylo pour différents styles ou épaisseurs de tirets.
+
+**Comment gérer efficacement les fichiers image volumineux ?**  
+Utilisez des techniques efficaces de gestion de la mémoire, telles que l’élimination rapide des ressources inutilisées.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/imaging/net/)

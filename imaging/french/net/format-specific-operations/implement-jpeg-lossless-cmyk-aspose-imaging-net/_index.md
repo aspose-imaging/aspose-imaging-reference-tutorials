@@ -141,20 +141,20 @@ Pour une exploration plus approfondie, envisagez d'expérimenter différentes co
 
 ## Section FAQ
 
-1. **Qu'est-ce que la compression JPEG sans perte ?**
-   - Une méthode qui compresse les images sans aucune perte de données, en conservant la qualité d'origine.
+**Qu'est-ce que la compression JPEG sans perte ?**  
+Une méthode qui compresse les images sans aucune perte de données, en conservant la qualité d'origine.
 
-2. **Pourquoi utiliser des profils RVB et CMJN personnalisés ?**
-   - Pour garantir la cohérence des couleurs sur différents appareils et types de supports.
+**Pourquoi utiliser des profils RVB et CMJN personnalisés ?**  
+Pour garantir la cohérence des couleurs sur différents appareils et types de supports.
 
-3. **Comment gérer efficacement les fichiers image volumineux avec Aspose.Imaging ?**
-   - Utilisez les flux de mémoire et éliminez correctement les ressources pour gérer les images volumineuses sans dégradation des performances.
+**Comment gérer efficacement les fichiers image volumineux avec Aspose.Imaging ?**  
+Utilisez les flux de mémoire et éliminez correctement les ressources pour gérer les images volumineuses sans dégradation des performances.
 
-4. **Cette méthode peut-elle être utilisée pour le traitement par lots ?**
-   - Oui, parcourez plusieurs images et appliquez la même logique pour un traitement par lots efficace.
+**Cette méthode peut-elle être utilisée pour le traitement par lots ?**  
+Oui, parcourez plusieurs images et appliquez la même logique pour un traitement par lots efficace.
 
-5. **Quelle est la meilleure pratique pour configurer Aspose.Imaging dans un environnement de production ?**
-   - Assurez-vous d’avoir acquis une licence appropriée et de configurer une gestion des erreurs appropriée pour gérer les exceptions avec élégance.
+**Quelle est la meilleure pratique pour configurer Aspose.Imaging dans un environnement de production ?**  
+Assurez-vous d’avoir acquis une licence appropriée et de configurer une gestion des erreurs appropriée pour gérer les exceptions avec élégance.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/imaging/net/)

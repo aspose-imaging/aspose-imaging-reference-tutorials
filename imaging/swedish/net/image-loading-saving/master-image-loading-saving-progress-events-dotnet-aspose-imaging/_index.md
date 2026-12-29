@@ -201,11 +201,14 @@ Den här handledningen har guidat dig genom implementeringen av bildinläsning o
 
 ## FAQ-sektion
 
-1. **Vad är skillnaden mellan att ladda bilder och att spara förloppshändelser?**
-   - Händelser för bildinläsningsförlopp spårar läsning av en bild från disk, medan händelser för sparande av förlopp övervakar skrivning till en fil.
-2. **Hur kan jag anpassa JPEG-kvaliteten när jag sparar?**
-   - Ändra `Quality` fastighet i `JpegOptions` när man ringer till `Save` metod.
-3. **Vad används Aspose.Imaging för .NET till?**
-   - Det är ett kraftfullt bibliotek för olika bildbehandlingsuppgifter, inklusive formatkonvertering, redigering och metadatamanipulation.
-4. **Kan jag använda Aspose.Imaging i ett kommersiellt projekt?**
-   - Ja, efter att du har köpt en licens kan du begära en tillfällig licens för utvärdering.
+**Vad är skillnaden mellan att ladda bilder och att spara förloppshändelser?**  
+Händelser för bildinläsningsförlopp spårar läsning av en bild från disk, medan händelser för sparande av förlopp övervakar skrivning till en fil.
+
+**Hur kan jag anpassa JPEG-kvaliteten när jag sparar?**  
+Ändra `Quality` fastighet i `JpegOptions` när man ringer till `Save` metod.
+
+**Vad används Aspose.Imaging för .NET till?**  
+Det är ett kraftfullt bibliotek för olika bildbehandlingsuppgifter, inklusive formatkonvertering, redigering och metadatamanipulation.
+
+**Kan jag använda Aspose.Imaging i ett kommersiellt projekt?**  
+Ja, efter att du har köpt en licens kan du begära en tillfällig licens för utvärdering.

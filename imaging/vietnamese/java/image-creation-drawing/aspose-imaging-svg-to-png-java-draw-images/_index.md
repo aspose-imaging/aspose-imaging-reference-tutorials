@@ -209,20 +209,20 @@ Hãy cân nhắc khám phá thêm các tính năng của Aspose.Imaging để m�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging cho Java là gì?**
-   - Một thư viện hình ảnh mạnh mẽ cung cấp khả năng xử lý hình ảnh tiên tiến, bao gồm hỗ trợ nhiều định dạng.
+**Aspose.Imaging cho Java là gì?**  
+Một thư viện hình ảnh mạnh mẽ cung cấp khả năng xử lý hình ảnh tiên tiến, bao gồm hỗ trợ nhiều định dạng.
 
-2. **Tôi có thể chuyển đổi các định dạng vector khác ngoài SVG bằng Aspose.Imaging không?**
-   - Có, nó hỗ trợ nhiều định dạng hình ảnh vector và raster như EPS, EMF, BMP, TIFF, v.v.
+**Tôi có thể chuyển đổi các định dạng vector khác ngoài SVG bằng Aspose.Imaging không?**  
+Có, nó hỗ trợ nhiều định dạng hình ảnh vector và raster như EPS, EMF, BMP, TIFF, v.v.
 
-3. **Tôi phải xử lý các vấn đề cấp phép với Aspose.Imaging như thế nào?**
-   - Bạn có thể xin giấy phép tạm thời để đánh giá hoặc mua gói đăng ký trực tiếp từ trang web của họ.
+**Tôi phải xử lý các vấn đề cấp phép với Aspose.Imaging như thế nào?**  
+Bạn có thể xin giấy phép tạm thời để đánh giá hoặc mua gói đăng ký trực tiếp từ trang web của họ.
 
-4. **Những sai lầm thường gặp khi chuyển đổi hình ảnh là gì?**
-   - Đảm bảo đường dẫn tệp đầu vào chính xác và quản lý tài nguyên bộ nhớ hiệu quả để tránh rò rỉ.
+**Những sai lầm thường gặp khi chuyển đổi hình ảnh là gì?**  
+Đảm bảo đường dẫn tệp đầu vào chính xác và quản lý tài nguyên bộ nhớ hiệu quả để tránh rò rỉ.
 
-5. **Có thể tùy chỉnh chất lượng hình ảnh trong quá trình chuyển đổi không?**
-   - Có, bằng cách điều chỉnh các tùy chọn rasterization như độ phân giải và độ sâu màu để có kết quả tối ưu.
+**Có thể tùy chỉnh chất lượng hình ảnh trong quá trình chuyển đổi không?**  
+Có, bằng cách điều chỉnh các tùy chọn rasterization như độ phân giải và độ sâu màu để có kết quả tối ưu.
 
 ## Tài nguyên
 

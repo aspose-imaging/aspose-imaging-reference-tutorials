@@ -155,16 +155,21 @@ You’ve now learned how to create an APNG from a single image using Aspose.Imag
 **Next Steps**: Experiment with different animation effects or explore further features of the Aspose.Imaging library.
 
 ## FAQ Section
-1. **What is an APNG?**
-   - An animated PNG that supports transparency and smooth animations without requiring video files.
-2. **How do I adjust frame timing in APNGs?**
-   - Modify `DefaultFrameTime` and manage each frame's duration for precise control over animation speed.
-3. **Can Aspose.Imaging handle large images?**
-   - Yes, but ensure your system has sufficient resources to prevent performance issues.
-4. **Is it possible to animate multiple images?**
-   - While this tutorial focuses on a single image, you can extend the logic to include multiple frames from different sources.
-5. **How do I obtain a license for Aspose.Imaging?**
-   - Visit [Aspose's purchase page](https://purchase.aspose.com/buy) for licensing options and support.
+
+**What is an APNG?**  
+An animated PNG that supports transparency and smooth animations without requiring video files.
+
+**How do I adjust frame timing in APNGs?**  
+Modify `DefaultFrameTime` and manage each frame's duration for precise control over animation speed.
+
+**Can Aspose.Imaging handle large images?**  
+Yes, but ensure your system has sufficient resources to prevent performance issues.
+
+**Is it possible to animate multiple images?**  
+While this tutorial focuses on a single image, you can extend the logic to include multiple frames from different sources.
+
+**How do I obtain a license for Aspose.Imaging?**  
+Visit [Aspose's purchase page](https://purchase.aspose.com/buy) for licensing options and support.
 
 ## Resources
 - **Documentation**: Explore more at [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/net/).

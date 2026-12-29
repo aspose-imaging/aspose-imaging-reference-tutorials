@@ -133,20 +133,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengonversi gambar Web
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging?**
-   - Pustaka .NET yang canggih yang dirancang untuk memproses dan mengonversi gambar di berbagai format, termasuk WebP dan PDF.
+**Apa itu Aspose.Imaging?**  
+Pustaka .NET yang canggih yang dirancang untuk memproses dan mengonversi gambar di berbagai format, termasuk WebP dan PDF.
 
-2. **Bagaimana cara memulai dengan Aspose.Imaging?**
-   - Instal melalui NuGet atau manajer paket pilihan Anda dan ikuti tutorial ini untuk tugas konversi dasar.
+**Bagaimana cara memulai dengan Aspose.Imaging?**  
+Instal melalui NuGet atau manajer paket pilihan Anda dan ikuti tutorial ini untuk tugas konversi dasar.
 
-3. **Dapatkah saya menggunakan Aspose.Imaging di lingkungan produksi?**
-   - Ya, setelah memperoleh lisensi yang valid untuk memastikan fungsionalitas penuh tanpa batasan.
+**Dapatkah saya menggunakan Aspose.Imaging di lingkungan produksi?**  
+Ya, setelah memperoleh lisensi yang valid untuk memastikan fungsionalitas penuh tanpa batasan.
 
-4. **Apa masalah umum saat mengonversi gambar dengan Aspose.Imaging?**
-   - Pastikan file masukan diformat dengan benar dan jalur disiapkan secara akurat untuk menghindari kesalahan selama konversi.
+**Apa masalah umum saat mengonversi gambar dengan Aspose.Imaging?**  
+Pastikan file masukan diformat dengan benar dan jalur disiapkan secara akurat untuk menghindari kesalahan selama konversi.
 
-5. **Bagaimana saya dapat mengoptimalkan kinerja menggunakan Aspose.Imaging?**
-   - Buang objek dengan benar, perbarui pustaka Anda secara berkala, dan kelola penggunaan memori secara efektif dalam aplikasi .NET.
+**Bagaimana saya dapat mengoptimalkan kinerja menggunakan Aspose.Imaging?**  
+Buang objek dengan benar, perbarui pustaka Anda secara berkala, dan kelola penggunaan memori secara efektif dalam aplikasi .NET.
 
 ## Sumber daya
 

@@ -179,20 +179,20 @@ Gotowy, aby wykorzystać tę wiedzę w praktyce? Zanurz się głębiej w [Dokume
 
 ## Sekcja FAQ
 
-1. **Jaka jest zaleta korzystania z Aspose.Imaging dla Java w porównaniu z innymi bibliotekami?**  
-   - Aspose.Imaging zapewnia wszechstronną obsługę wielu formatów obrazów, w tym DjVu, z zaawansowanymi opcjami personalizacji.
+**Jaka jest zaleta korzystania z Aspose.Imaging dla Java w porównaniu z innymi bibliotekami?**  
+Aspose.Imaging zapewnia wszechstronną obsługę wielu formatów obrazów, w tym DjVu, z zaawansowanymi opcjami personalizacji.
 
-2. **Czy mogę konwertować obrazy w trybie wsadowym?**  
-   - Tak, można używać pętli i wielowątkowości do przetwarzania wielu plików jednocześnie.
+**Czy mogę konwertować obrazy w trybie wsadowym?**  
+Tak, można używać pętli i wielowątkowości do przetwarzania wielu plików jednocześnie.
 
-3. **Czy istnieje ograniczenie rozmiaru plików DjVu obsługiwanych przez Aspose.Imaging?**  
-   - Chociaż nie ma wyraźnego limitu rozmiaru pliku, wydajność może się różnić w zależności od zasobów systemu.
+**Czy istnieje ograniczenie rozmiaru plików DjVu obsługiwanych przez Aspose.Imaging?**  
+Chociaż nie ma wyraźnego limitu rozmiaru pliku, wydajność może się różnić w zależności od zasobów systemu.
 
-4. **Jak rozwiązać problem, jeśli konwersja się nie powiedzie?**  
-   - Sprawdź wyjątki i upewnij się, że wszystkie niezbędne konfiguracje są poprawnie skonfigurowane. Zapoznaj się z dokumentacją lub forami pomocy technicznej, aby uzyskać pomoc.
+**Jak rozwiązać problem, jeśli konwersja się nie powiedzie?**  
+Sprawdź wyjątki i upewnij się, że wszystkie niezbędne konfiguracje są poprawnie skonfigurowane. Zapoznaj się z dokumentacją lub forami pomocy technicznej, aby uzyskać pomoc.
 
-5. **Czy Aspose.Imaging można wykorzystać w zastosowaniach komercyjnych?**  
-   - Tak, ale musisz kupić licencję do użytku komercyjnego. Bezpłatna wersja próbna jest dostępna w celach ewaluacyjnych.
+**Czy Aspose.Imaging można wykorzystać w zastosowaniach komercyjnych?**  
+Tak, ale musisz kupić licencję do użytku komercyjnego. Bezpłatna wersja próbna jest dostępna w celach ewaluacyjnych.
 
 ## Zasoby
 

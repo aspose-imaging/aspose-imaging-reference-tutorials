@@ -153,20 +153,21 @@ Questa guida ti ha mostrato come disegnare curve di Bézier con Aspose.Imaging p
 Pronti a mettere in pratica queste competenze? Iniziate subito a creare elementi grafici personalizzati!
 
 ## Sezione FAQ
-**D1: Come faccio a installare Aspose.Imaging per .NET?**
-- Installa tramite NuGet Package Manager o CLI utilizzando `dotnet add package Aspose.Imaging`.
 
-**D2: Che cosa è una curva di Bézier e perché utilizzarla?**
-- Una curva di Bézier consente transizioni fluide tra i punti. È ampiamente utilizzata nella progettazione grafica per la precisione.
+**D1: Come faccio a installare Aspose.Imaging per .NET?**  
+Installa tramite NuGet Package Manager o CLI utilizzando `dotnet add package Aspose.Imaging`.
 
-**D3: Posso cambiare il colore della curva di Bézier?**
-- Sì, modificando il `Pen` oggetto con colori diversi.
+**D2: Che cosa è una curva di Bézier e perché utilizzarla?**  
+Una curva di Bézier consente transizioni fluide tra i punti. È ampiamente utilizzata nella progettazione grafica per la precisione.
 
-**D4: Quali sono gli errori più comuni quando si disegnano le curve?**
-- Tra i problemi più comuni rientrano percorsi di file errati e opzioni di immagine non configurate correttamente.
+**D3: Posso cambiare il colore della curva di Bézier?**  
+Sì, modificando il `Pen` oggetto con colori diversi.
 
-**D5: Come posso saperne di più sulle funzionalità di Aspose.Imaging?**
-- Esplora il [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/net/) per approfondimenti dettagliati.
+**D4: Quali sono gli errori più comuni quando si disegnano le curve?**  
+Tra i problemi più comuni rientrano percorsi di file errati e opzioni di immagine non configurate correttamente.
+
+**D5: Come posso saperne di più sulle funzionalità di Aspose.Imaging?**  
+Esplora il [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/net/) per approfondimenti dettagliati.
 
 ## Risorse
 - **Documentazione**: [Riferimento Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

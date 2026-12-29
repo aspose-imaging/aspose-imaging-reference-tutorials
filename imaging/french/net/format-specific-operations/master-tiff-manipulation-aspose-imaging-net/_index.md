@@ -142,20 +142,20 @@ Explorez les fonctionnalités d'Aspose.Imaging ou intégrez-les à vos projets e
 
 ## Section FAQ
 
-1. **Quelle est la différence entre copier et renommer un fichier TIFF ?**  
-   La copie crée un duplicata exact, tandis que le renommage fournit un nouveau nom pour une meilleure organisation sans modifier le contenu.
+**Quelle est la différence entre copier et renommer un fichier TIFF ?**  
+La copie crée un duplicata exact, tandis que le renommage fournit un nouveau nom pour une meilleure organisation sans modifier le contenu.
 
-2. **Puis-je modifier d’autres formats d’image à l’aide d’Aspose.Imaging .NET ?**  
-   Oui, il prend en charge divers formats, notamment JPEG, PNG, GIF, BMP, etc.
+**Puis-je modifier d’autres formats d’image à l’aide d’Aspose.Imaging .NET ?**  
+Oui, il prend en charge divers formats, notamment JPEG, PNG, GIF, BMP, etc.
 
-3. **Comment gérer efficacement les fichiers TIFF volumineux ?**  
-   Utilisez les fonctionnalités de gestion de la mémoire d'Aspose.Imaging pour traiter des images volumineuses sans consommer de ressources excessives.
+**Comment gérer efficacement les fichiers TIFF volumineux ?**  
+Utilisez les fonctionnalités de gestion de la mémoire d'Aspose.Imaging pour traiter des images volumineuses sans consommer de ressources excessives.
 
-4. **Existe-t-il un moyen de traiter par lots plusieurs images TIFF ?**  
-   Oui, implémentez des boucles ou un traitement parallèle pour gérer des lots d'images.
+**Existe-t-il un moyen de traiter par lots plusieurs images TIFF ?**  
+Oui, implémentez des boucles ou un traitement parallèle pour gérer des lots d'images.
 
-5. **Que faire si je rencontre des erreurs lors de la modification de l'image ?**  
-   Vérifiez les autorisations des fichiers et assurez-vous que tous les chemins sont corrects. Consultez la documentation d'Aspose pour obtenir des conseils de dépannage.
+**Que faire si je rencontre des erreurs lors de la modification de l'image ?**  
+Vérifiez les autorisations des fichiers et assurez-vous que tous les chemins sont corrects. Consultez la documentation d'Aspose pour obtenir des conseils de dépannage.
 
 ## Ressources
 - [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/)

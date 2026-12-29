@@ -148,20 +148,20 @@ Denemeye hazır mısınız? Daha derinlemesine dalın [Aspose.Görüntüleme Bel
 
 ## SSS Bölümü
 
-1. **SVG'yi WMF'ye göre kullanmanın avantajı nedir?**
-   - SVG, web uygulamaları için ideal olan daha iyi ölçeklenebilirlik ve daha küçük dosya boyutları sunar.
+**SVG'yi WMF'ye göre kullanmanın avantajı nedir?**  
+SVG, web uygulamaları için ideal olan daha iyi ölçeklenebilirlik ve daha küçük dosya boyutları sunar.
 
-2. **Aspose.Imaging toplu dönüştürmeleri yönetebilir mi?**
-   - Evet, tek bir uygulama akışı içerisinde birden fazla görüntü dönüşümünü otomatikleştirebilirsiniz.
+**Aspose.Imaging toplu dönüştürmeleri yönetebilir mi?**  
+Evet, tek bir uygulama akışı içerisinde birden fazla görüntü dönüşümünü otomatikleştirebilirsiniz.
 
-3. **SVG çıktım pikselli görünüyorsa sorunu nasıl giderebilirim?**
-   - Doğru boyutları ve kalite ayarlarını sağlamak için rasterleştirme seçeneklerini ayarlayın.
+**SVG çıktım pikselli görünüyorsa sorunu nasıl giderebilirim?**  
+Doğru boyutları ve kalite ayarlarını sağlamak için rasterleştirme seçeneklerini ayarlayın.
 
-4. **WMF dosyalarını yüklemeden doğrudan dönüştürmek mümkün müdür?**
-   - SVG olarak kaydetmeden önce dönüştürme parametrelerini yapılandırmak için yükleme gereklidir.
+**WMF dosyalarını yüklemeden doğrudan dönüştürmek mümkün müdür?**  
+SVG olarak kaydetmeden önce dönüştürme parametrelerini yapılandırmak için yükleme gereklidir.
 
-5. **Bu süreçle ilgili uzun kuyruklu anahtar kelimeler nelerdir?**
-   - "Aspose.Imaging .NET WMF'den SVG'ye dönüştürme" ve "Aspose.Imaging'de rasterleştirme seçeneklerinin yapılandırılması."
+**Bu süreçle ilgili uzun kuyruklu anahtar kelimeler nelerdir?**  
+"Aspose.Imaging .NET WMF'den SVG'ye dönüştürme" ve "Aspose.Imaging'de rasterleştirme seçeneklerinin yapılandırılması."
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/)

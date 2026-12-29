@@ -107,16 +107,22 @@ Most már megtanultad, hogyan méretezheted át arányosan a képeket az Aspose.
 - Fedezze fel ezen technikák integrálását nagyobb projektekbe.
 Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő projektedben!
 ## GYIK szekció
-1. **Melyik a legjobb képformátum az arányos átméretezéshez?**
-   - A JPEG és a PNG formátumok gyakran használtak, mivel kiválóan egyensúlyoznak a minőség és a fájlméret között.
-2. **Hogyan optimalizálhatom a teljesítményt több kép átméretezésekor?**
-   - Fontolja meg a kötegelt feldolgozási technikák és a gyorsítótárazási stratégiák használatát.
-3. **Az Aspose.Imaging támogatja az összes .NET verziót?**
-   - Igen, számos .NET keretrendszert támogat, így a legtöbb projekttel kompatibilitást biztosít.
-4. **Az Aspose.Imaging hatékonyan tudja kezelni a nagy képfájlokat?**
-   - Igen, a hatékony memóriakezelés segít a nagy képek zökkenőmentes feldolgozásában.
-5. **Milyen gyakori hibák vannak az arányos átméretezés során, és hogyan javíthatom ki őket?**
-   - Gyakori problémák lehetnek a helytelen fájlelérési útvonalak vagy a nem támogatott formátumok; a zökkenőmentes működés érdekében győződjön meg a megfelelő beállításokról.
+
+**Melyik a legjobb képformátum az arányos átméretezéshez?**  
+A JPEG és a PNG formátumok gyakran használtak, mivel kiválóan egyensúlyoznak a minőség és a fájlméret között.
+
+**Hogyan optimalizálhatom a teljesítményt több kép átméretezésekor?**  
+Fontolja meg a kötegelt feldolgozási technikák és a gyorsítótárazási stratégiák használatát.
+
+**Az Aspose.Imaging támogatja az összes .NET verziót?**  
+Igen, számos .NET keretrendszert támogat, így a legtöbb projekttel kompatibilitást biztosít.
+
+**Az Aspose.Imaging hatékonyan tudja kezelni a nagy képfájlokat?**  
+Igen, a hatékony memóriakezelés segít a nagy képek zökkenőmentes feldolgozásában.
+
+**Milyen gyakori hibák vannak az arányos átméretezés során, és hogyan javíthatom ki őket?**  
+Gyakori problémák lehetnek a helytelen fájlelérési útvonalak vagy a nem támogatott formátumok; a zökkenőmentes működés érdekében győződjön meg a megfelelő beállításokról.
+
 ## Erőforrás
 - [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/)
 - [Aspose.Imaging letöltése](https://releases.aspose.com/imaging/net/)

@@ -147,20 +147,20 @@ Gotowy, aby spróbować? Wdróż te rozwiązania i zobacz, jak mogą one przeksz
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Imaging .NET?**
-   - To potężna biblioteka do zarządzania obrazami i manipulowania nimi w aplikacjach .NET, oferująca obsługę szerokiej gamy formatów, w tym konwersje.
+**Do czego służy Aspose.Imaging .NET?**  
+To potężna biblioteka do zarządzania obrazami i manipulowania nimi w aplikacjach .NET, oferująca obsługę szerokiej gamy formatów, w tym konwersje.
 
-2. **Czy mogę konwertować duże partie plików WebP za pomocą tej metody?**
-   - Tak, można zautomatyzować proces w pętlach, aby wydajnie obsługiwać wiele plików.
+**Czy mogę konwertować duże partie plików WebP za pomocą tej metody?**  
+Tak, można zautomatyzować proces w pętlach, aby wydajnie obsługiwać wiele plików.
 
-3. **Czy Aspose.Imaging jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Obsługuje zarówno .NET Framework, jak i .NET Core/5+, co czyni go wszechstronnym rozwiązaniem dla różnych środowisk projektowych.
+**Czy Aspose.Imaging jest kompatybilny ze wszystkimi wersjami .NET?**  
+Obsługuje zarówno .NET Framework, jak i .NET Core/5+, co czyni go wszechstronnym rozwiązaniem dla różnych środowisk projektowych.
 
-4. **Jakie są korzyści z konwersji formatu WebP do formatu JPEG lub PNG?**
-   - Formaty te oferują szerszą kompatybilność między platformami i aplikacjami, zwiększając dostępność.
+**Jakie są korzyści z konwersji formatu WebP do formatu JPEG lub PNG?**  
+Formaty te oferują szerszą kompatybilność między platformami i aplikacjami, zwiększając dostępność.
 
-5. **Jak poradzić sobie z błędami podczas konwersji obrazu?**
-   - Zaimplementuj bloki try-catch w kodzie konwersji, aby skutecznie zarządzać wyjątkami i rozwiązywać problemy.
+**Jak poradzić sobie z błędami podczas konwersji obrazu?**  
+Zaimplementuj bloki try-catch w kodzie konwersji, aby skutecznie zarządzać wyjątkami i rozwiązywać problemy.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Imaging .NET Dokumentacja](https://reference.aspose.com/imaging/net/)

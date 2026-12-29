@@ -171,20 +171,20 @@ As next steps, consider exploring other drawing functions provided by the librar
 
 ## FAQ Section
 
-1. **What is Aspose.Imaging?**
-   - A powerful Java library for advanced image processing tasks.
-   
-2. **How do I install Aspose.Imaging for my project?**
-   - Use Maven, Gradle, or download directly from the official site.
-   
-3. **Can I use Aspose.Imaging for commercial projects?**
-   - Yes, a license is required for long-term commercial use.
+**What is Aspose.Imaging?**  
+A powerful Java library for advanced image processing tasks.
 
-4. **What are some common issues with image processing in Java?**
-   - Memory leaks and slow performance can occur without proper resource management.
+**How do I install Aspose.Imaging for my project?**  
+Use Maven, Gradle, or download directly from the official site.
 
-5. **How do I optimize images for web use?**
-   - Use Aspose.Imaging to adjust resolution and compress images effectively.
+**Can I use Aspose.Imaging for commercial projects?**  
+Yes, a license is required for long-term commercial use.
+
+**What are some common issues with image processing in Java?**  
+Memory leaks and slow performance can occur without proper resource management.
+
+**How do I optimize images for web use?**  
+Use Aspose.Imaging to adjust resolution and compress images effectively.
 
 ## Resources
 

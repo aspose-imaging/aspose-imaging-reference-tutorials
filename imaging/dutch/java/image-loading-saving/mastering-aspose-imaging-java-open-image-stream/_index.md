@@ -131,20 +131,20 @@ In deze tutorial hebben we onderzocht hoe je afbeeldingen kunt openen en verwerk
 
 ## FAQ-sectie
 
-1. **Wat is het belangrijkste voordeel van het gebruik van streams om afbeeldingen te openen?**
-   - Streams maken directe verwerking mogelijk zonder tussentijdse opslag, wat tijd en middelen bespaart.
-   
-2. **Kan ik Aspose.Imaging gebruiken met andere Java-frameworks zoals Spring Boot?**
-   - Ja, het integreren van Aspose.Imaging in een Spring Boot-toepassing volgt de standaardpraktijken voor afhankelijkheidsbeheer.
+**Wat is het belangrijkste voordeel van het gebruik van streams om afbeeldingen te openen?**  
+Streams maken directe verwerking mogelijk zonder tussentijdse opslag, wat tijd en middelen bespaart.
 
-3. **Hoe verwerk ik grote afbeeldingsbestanden in omgevingen met beperkt geheugen?**
-   - Gebruik gebufferde streams en verwerk afbeeldingen in delen om het geheugengebruik te optimaliseren.
+**Kan ik Aspose.Imaging gebruiken met andere Java-frameworks zoals Spring Boot?**  
+Ja, het integreren van Aspose.Imaging in een Spring Boot-toepassing volgt de standaardpraktijken voor afhankelijkheidsbeheer.
 
-4. **Welke afbeeldingsformaten worden door Aspose.Imaging voor Java ondersteund?**
-   - Aspose.Imaging ondersteunt een breed scala aan formaten, waaronder BMP, JPEG, PNG, GIF, TIFF en meer.
+**Hoe verwerk ik grote afbeeldingsbestanden in omgevingen met beperkt geheugen?**  
+Gebruik gebufferde streams en verwerk afbeeldingen in delen om het geheugengebruik te optimaliseren.
 
-5. **Is het mogelijk om een afbeelding te bewerken voordat ik deze weer op schijf opsla?**
-   - Absoluut! Gebruik de manipulatiemethoden van Aspose.Imaging om afbeeldingen te bewerken nadat ze vanuit streams zijn geladen.
+**Welke afbeeldingsformaten worden door Aspose.Imaging voor Java ondersteund?**  
+Aspose.Imaging ondersteunt een breed scala aan formaten, waaronder BMP, JPEG, PNG, GIF, TIFF en meer.
+
+**Is het mogelijk om een afbeelding te bewerken voordat ik deze weer op schijf opsla?**  
+Absoluut! Gebruik de manipulatiemethoden van Aspose.Imaging om afbeeldingen te bewerken nadat ze vanuit streams zijn geladen.
 
 ## Bronnen
 

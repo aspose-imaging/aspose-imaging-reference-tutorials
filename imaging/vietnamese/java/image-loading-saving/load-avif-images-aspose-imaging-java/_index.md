@@ -169,20 +169,20 @@ Sẵn sàng đưa các dự án Java của bạn lên tầm cao mới? Hãy tham
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi phải xử lý các trường hợp ngoại lệ như thế nào khi tải hình ảnh AVIF bằng Aspose.Imaging?**
-- Sử dụng các khối try-catch xung quanh bạn `Image.load()` phương pháp để nắm bắt và quản lý bất kỳ lỗi nào xảy ra trong quá trình đọc tệp.
+**Câu hỏi 1: Tôi phải xử lý các trường hợp ngoại lệ như thế nào khi tải hình ảnh AVIF bằng Aspose.Imaging?**  
+Sử dụng các khối try-catch xung quanh bạn `Image.load()` phương pháp để nắm bắt và quản lý bất kỳ lỗi nào xảy ra trong quá trình đọc tệp.
 
-**Câu hỏi 2: Aspose.Imaging có thể xử lý các định dạng hình ảnh khác ngoài AVIF không?**
-- Có, Aspose.Imaging hỗ trợ nhiều định dạng bao gồm JPEG, PNG, TIFF, v.v. Tham khảo tài liệu để biết thông tin chi tiết về từng định dạng.
+**Câu hỏi 2: Aspose.Imaging có thể xử lý các định dạng hình ảnh khác ngoài AVIF không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng bao gồm JPEG, PNG, TIFF, v.v. Tham khảo tài liệu để biết thông tin chi tiết về từng định dạng.
 
-**Câu hỏi 3: Aspose.Imaging có hỗ trợ xử lý hàng loạt hình ảnh không?**
-- Hoàn toàn có thể! Bạn có thể xử lý nhiều hình ảnh trong một vòng lặp, áp dụng cùng một logic cho từng tệp riêng lẻ.
+**Câu hỏi 3: Aspose.Imaging có hỗ trợ xử lý hàng loạt hình ảnh không?**  
+Hoàn toàn có thể! Bạn có thể xử lý nhiều hình ảnh trong một vòng lặp, áp dụng cùng một logic cho từng tệp riêng lẻ.
 
-**Câu hỏi 4: Làm thế nào để đảm bảo ứng dụng của tôi được tối ưu hóa khi sử dụng Aspose.Imaging?**
-- Theo dõi mức sử dụng bộ nhớ và tối ưu hóa mã của bạn bằng cách sử dụng các luồng đệm và quản lý tài nguyên hiệu quả trong các câu lệnh try-with-resources.
+**Câu hỏi 4: Làm thế nào để đảm bảo ứng dụng của tôi được tối ưu hóa khi sử dụng Aspose.Imaging?**  
+Theo dõi mức sử dụng bộ nhớ và tối ưu hóa mã của bạn bằng cách sử dụng các luồng đệm và quản lý tài nguyên hiệu quả trong các câu lệnh try-with-resources.
 
-**Câu hỏi 5: Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Imaging cho Java ở đâu?**
-- Các [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/) cung cấp nhiều ví dụ và trường hợp sử dụng để giúp bạn bắt đầu thực hiện nhiều tác vụ xử lý hình ảnh khác nhau.
+**Câu hỏi 5: Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Imaging cho Java ở đâu?**  
+Các [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/) cung cấp nhiều ví dụ và trường hợp sử dụng để giúp bạn bắt đầu thực hiện nhiều tác vụ xử lý hình ảnh khác nhau.
 
 ## Tài nguyên
 

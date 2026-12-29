@@ -175,20 +175,20 @@ Redo att prova det? Gå till [Aspose.Imaging-dokumentation](https://reference.as
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Imaging för Java?**
-   - Det är ett kraftfullt bildbehandlingsbibliotek som stöder olika format och funktioner.
-   
-2. **Hur får jag en tillfällig licens?**
-   - Besök [Tillfällig licens](https://purchase.aspose.com/temporary-license/) att begära en.
+**Vad är Aspose.Imaging för Java?**  
+Det är ett kraftfullt bildbehandlingsbibliotek som stöder olika format och funktioner.
 
-3. **Kan jag ändra storlek på bilder samtidigt med Aspose.Imaging?**
-   - Ja, du kan bearbeta flera bilder effektivt med batchbehandlingstekniker.
+**Hur får jag en tillfällig licens?**  
+Besök [Tillfällig licens](https://purchase.aspose.com/temporary-license/) att begära en.
 
-4. **Vilka systemkrav finns för att använda Aspose.Imaging?**
-   - JDK 8 eller högre och en kompatibel Java IDE.
+**Kan jag ändra storlek på bilder samtidigt med Aspose.Imaging?**  
+Ja, du kan bearbeta flera bilder effektivt med batchbehandlingstekniker.
 
-5. **Var kan jag hitta stöd om jag stöter på problem?**
-   - Gå med i [Aspose-forumet](https://forum.aspose.com/c/imaging/14) för stöd från samhället och myndigheterna.
+**Vilka systemkrav finns för att använda Aspose.Imaging?**  
+JDK 8 eller högre och en kompatibel Java IDE.
+
+**Var kan jag hitta stöd om jag stöter på problem?**  
+Gå med i [Aspose-forumet](https://forum.aspose.com/c/imaging/14) för stöd från samhället och myndigheterna.
 
 ## Resurser
 

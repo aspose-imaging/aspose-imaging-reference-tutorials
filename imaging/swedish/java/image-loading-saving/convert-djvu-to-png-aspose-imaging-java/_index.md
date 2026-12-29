@@ -186,20 +186,20 @@ Redo att dyka djupare? Försök att implementera dessa lösningar i dina projekt
 
 ## FAQ-sektion
 
-1. **Vilket är det bästa sättet att hantera stora DJVU-filer med Aspose.Imaging Java?**
-   - Optimera minnesanvändningen genom att justera tips för buffertstorlek och säkerställa tillräckligt med JVM-heaputrymme.
+**Vilket är det bästa sättet att hantera stora DJVU-filer med Aspose.Imaging Java?**  
+Optimera minnesanvändningen genom att justera tips för buffertstorlek och säkerställa tillräckligt med JVM-heaputrymme.
 
-2. **Kan jag använda Aspose.Imaging Java på en molnplattform?**
-   - Ja, du kan distribuera dina Java-applikationer som använder Aspose.Imaging på vilken molntjänst som helst som stöder JVM.
+**Kan jag använda Aspose.Imaging Java på en molnplattform?**  
+Ja, du kan distribuera dina Java-applikationer som använder Aspose.Imaging på vilken molntjänst som helst som stöder JVM.
 
-3. **Hur felsöker jag bildinläsningsfel i Aspose.Imaging?**
-   - Verifiera filsökvägar och behörigheter och se till att biblioteket är korrekt konfigurerat i dina projektberoenden.
+**Hur felsöker jag bildinläsningsfel i Aspose.Imaging?**  
+Verifiera filsökvägar och behörigheter och se till att biblioteket är korrekt konfigurerat i dina projektberoenden.
 
-4. **Är det möjligt att konvertera andra format med Aspose.Imaging Java?**
-   - Absolut! Aspose.Imaging stöder ett brett utbud av bildformat utöver DJVU och PNG.
+**Är det möjligt att konvertera andra format med Aspose.Imaging Java?**  
+Absolut! Aspose.Imaging stöder ett brett utbud av bildformat utöver DJVU och PNG.
 
-5. **Hur får jag en gratis provlicens för Aspose.Imaging?**
-   - Besök [Aspose webbplats](https://purchase.aspose.com/temporary-license/) att ansöka om ett tillfälligt körkort.
+**Hur får jag en gratis provlicens för Aspose.Imaging?**  
+Besök [Aspose webbplats](https://purchase.aspose.com/temporary-license/) att ansöka om ett tillfälligt körkort.
 
 ## Resurser
 

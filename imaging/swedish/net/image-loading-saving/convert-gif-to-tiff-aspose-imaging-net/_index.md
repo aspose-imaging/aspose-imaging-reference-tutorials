@@ -128,20 +128,20 @@ den här handledningen har du lärt dig hur du konverterar enskilda bildrutor fr
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Imaging för .NET?**
-   - Det är ett kraftfullt bildbehandlingsbibliotek som stöder olika format och erbjuder avancerade manipulationsfunktioner.
-   
-2. **Hur kan jag testa Aspose.Imaging innan jag köper?**
-   - Du kan ladda ner en gratis provversion från [Aspose webbplats](https://releases.aspose.com/imaging/net/).
+**Vad är Aspose.Imaging för .NET?**  
+Det är ett kraftfullt bildbehandlingsbibliotek som stöder olika format och erbjuder avancerade manipulationsfunktioner.
 
-3. **Kan jag bearbeta flera GIF-bilder samtidigt med det här biblioteket?**
-   - Ja, batchbearbetning är möjlig genom att iterera över kataloger med bilder.
+**Hur kan jag testa Aspose.Imaging innan jag köper?**  
+Du kan ladda ner en gratis provversion från [Aspose webbplats](https://releases.aspose.com/imaging/net/).
 
-4. **Vilka format stöder Aspose.Imaging förutom GIF och TIFF?**
-   - Den stöder ett brett utbud av format, inklusive JPEG, PNG, BMP och mer.
+**Kan jag bearbeta flera GIF-bilder samtidigt med det här biblioteket?**  
+Ja, batchbearbetning är möjlig genom att iterera över kataloger med bilder.
 
-5. **Hur hanterar jag fel när jag använder Aspose.Imaging?**
-   - Använd try-catch-block för att hantera undantag och se till att du har den senaste biblioteksversionen för buggfixar.
+**Vilka format stöder Aspose.Imaging förutom GIF och TIFF?**  
+Den stöder ett brett utbud av format, inklusive JPEG, PNG, BMP och mer.
+
+**Hur hanterar jag fel när jag använder Aspose.Imaging?**  
+Använd try-catch-block för att hantera undantag och se till att du har den senaste biblioteksversionen för buggfixar.
 
 ## Resurser
 

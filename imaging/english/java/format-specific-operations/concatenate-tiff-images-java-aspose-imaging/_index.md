@@ -199,20 +199,20 @@ You now have a complete, production‑ready method to **combine multiple tiff fi
 
 ## FAQ Section
 
-1. **What are the prerequisites for using Aspose.Imaging Java?**  
-   You need JDK 8+ and basic Java knowledge; a Maven‑compatible IDE is recommended.
+**What are the prerequisites for using Aspose.Imaging Java?**  
+You need JDK 8+ and basic Java knowledge; a Maven‑compatible IDE is recommended.
 
-2. **Can I use Aspose.Imaging without a license?**  
-   Yes, a free trial is available, but it imposes evaluation limits such as watermarks and restricted page counts.
+**Can I use Aspose.Imaging without a license?**  
+Yes, a free trial is available, but it imposes evaluation limits such as watermarks and restricted page counts.
 
-3. **How do I handle large TIFF files efficiently?**  
-   Use the library’s streaming API, increase JVM heap if necessary, and process files in batches.
+**How do I handle large TIFF files efficiently?**  
+Use the library’s streaming API, increase JVM heap if necessary, and process files in batches.
 
-4. **Is it possible to customize the compression type in TIFF images?**  
-   Absolutely—set `TiffOptions.setCompression` to `LZW`, `CCITT4`, `Deflate`, or `None` as needed.
+**Is it possible to customize the compression type in TIFF images?**  
+Absolutely—set `TiffOptions.setCompression` to `LZW`, `CCITT4`, `Deflate`, or `None` as needed.
 
-5. **What common issues arise when concatenating TIFF frames?**  
-   Incorrect file paths, mismatched image dimensions, or unsupported color spaces can cause failures; always validate source files before merging.
+**What common issues arise when concatenating TIFF frames?**  
+Incorrect file paths, mismatched image dimensions, or unsupported color spaces can cause failures; always validate source files before merging.
 
 **Additional Q&A**
 

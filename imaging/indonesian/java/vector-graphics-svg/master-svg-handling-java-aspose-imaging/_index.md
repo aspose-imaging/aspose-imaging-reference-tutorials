@@ -256,20 +256,20 @@ Dengan memanfaatkan Aspose.Imaging Java, Anda dapat mengelola SVG secara efektif
 
 ## Bagian FAQ
 
-**Q1: Dapatkah saya menggunakan Aspose.Imaging Java untuk format gambar lain?**
-- Ya, Aspose.Imaging mendukung berbagai format termasuk PNG, JPEG, TIFF, dan banyak lagi.
+**Q1: Dapatkah saya menggunakan Aspose.Imaging Java untuk format gambar lain?**  
+Ya, Aspose.Imaging mendukung berbagai format termasuk PNG, JPEG, TIFF, dan banyak lagi.
 
-**Q2: Bagaimana cara menangani kesalahan selama ekspor SVG?**
-- Terapkan blok try-catch di sekitar operasi kritis untuk mengelola pengecualian secara efektif.
+**Q2: Bagaimana cara menangani kesalahan selama ekspor SVG?**  
+Terapkan blok try-catch di sekitar operasi kritis untuk mengelola pengecualian secara efektif.
 
-**Q3: Apakah mungkin untuk mengonversi SVG ke format vektor lain menggunakan Aspose.Imaging Java?**
-- Meskipun konversi langsung mungkin tidak didukung, Anda dapat menyimpan gambar dalam format raster yang berbeda.
+**Q3: Apakah mungkin untuk mengonversi SVG ke format vektor lain menggunakan Aspose.Imaging Java?**  
+Meskipun konversi langsung mungkin tidak didukung, Anda dapat menyimpan gambar dalam format raster yang berbeda.
 
-**Q4: Apa manfaat menanamkan sumber daya dalam SVG?**
-- Penanaman memastikan bahwa semua aset termuat dalam satu berkas, menyederhanakan distribusi dan tampilan di berbagai platform.
+**Q4: Apa manfaat menanamkan sumber daya dalam SVG?**  
+Penanaman memastikan bahwa semua aset termuat dalam satu berkas, menyederhanakan distribusi dan tampilan di berbagai platform.
 
-**Q5: Bagaimana ekspor sumber daya memengaruhi kinerja?**
-- Ekspor dapat mengurangi waktu muat awal dengan memungkinkan pemuatan gambar secara asinkron, sehingga meningkatkan respons aplikasi.
+**Q5: Bagaimana ekspor sumber daya memengaruhi kinerja?**  
+Ekspor dapat mengurangi waktu muat awal dengan memungkinkan pemuatan gambar secara asinkron, sehingga meningkatkan respons aplikasi.
 
 ## Sumber daya
 

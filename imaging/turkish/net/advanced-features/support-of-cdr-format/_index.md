@@ -110,22 +110,25 @@ A4: Aspose.Imaging for .NET, BMP, JPEG, PNG, TIFF ve daha birçok format dahil o
 
 A5: Elbette! Aspose.Imaging for .NET'in ücretsiz deneme sürümünü [bu bağlantıdan](https://releases.aspose.com/) alabilirsiniz. İhtiyaçlarınıza uygun olup olmadığını görmek için deneyin.
 
-## Sık Sorulan Sorular
+### Q6: Kütüphane şifreli veya parola korumalı CDR dosyalarını okuyabiliyor mu?
 
-**S: Kütüphane şifreli veya parola korumalı CDR dosyalarını okuyabiliyor mu?**  
-C: Şu anda Aspose.Imaging şifreli CorelDRAW dosyalarını işleyemez; yüklemeden önce dosyaları çözmeniz gerekir.
+A6: Şu anda Aspose.Imaging şifreli CorelDRAW dosyalarını işleyemez; yüklemeden önce dosyaları çözmeniz gerekir.
 
-**S: Yüklenen bir CDR görüntüsünü doğrudan PNG'ye dönüştürebilir miyim?**  
-C: Evet—CDR yüklendikten sonra `image.Save("output.png", new PngOptions());` çağrısını yapabilirsiniz.
+### Q7: Yüklenen bir CDR görüntüsünü doğrudan PNG'ye dönüştürebilir miyim?
 
-**S: Bir CDR dosyasındaki tüm katmanları listelemek mümkün mü?**  
-C: Aspose.Imaging, `VectorImage` sınıfı aracılığıyla vektör verilerini sunar; bu sayede katmanları ve şekilleri döngüyle gezebilirsiniz.
+A7: Evet—CDR yüklendikten sonra `image.Save("output.png", new PngOptions());` çağrısını yapabilirsiniz.
 
-**S: Büyük CDR dosyalarında bellek kullanımı nasıl ölçeklenir?**  
-C: Kütüphane yalnızca gerekli raster verilerini yükler; ancak çok büyük dosyalar daha fazla heap boyutu gerektirebilir. `using` ifadelerini kullanarak doğru şekilde serbest bırakmayı sağlayın.
+### Q8: Bir CDR dosyasındaki tüm katmanları listelemek mümkün mü?
 
-**S: CDR dosyalarını yükleme konusunda performans ölçütleri var mı?**  
-C: Modern donanımlarda 10 MB'a kadar dosyalar için yükleme süreleri genellikle 200 ms'nin altındadır. Performans dosyanın karmaşıklığına göre değişebilir.
+A8: Aspose.Imaging, `VectorImage` sınıfı aracılığıyla vektör verilerini sunar; bu sayede katmanları ve şekilleri döngüyle gezebilirsiniz.
+
+### Q9: Büyük CDR dosyalarında bellek kullanımı nasıl ölçeklenir?
+
+A9: Kütüphane yalnızca gerekli raster verilerini yükler; ancak çok büyük dosyalar daha fazla heap boyutu gerektirebilir. `using` ifadelerini kullanarak doğru şekilde serbest bırakmayı sağlayın.
+
+### Q10: CDR dosyalarını yükleme konusunda performans ölçütleri var mı?
+
+A10: Modern donanımlarda 10 MB'a kadar dosyalar için yükleme süreleri genellikle 200 ms'nin altındadır. Performans dosyanın karmaşıklığına göre değişebilir.
 
 **Son Güncelleme:** 2026-02-12  
 **Test Edilen:** Aspose.Imaging 24.12 for .NET  

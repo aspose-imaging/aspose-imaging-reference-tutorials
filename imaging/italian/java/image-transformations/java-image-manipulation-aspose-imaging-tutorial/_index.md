@@ -186,20 +186,20 @@ Pronti a mettere in pratica ciò che avete imparato? Provate a integrare queste 
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Imaging per Java nel mio IDE?**
-   - Utilizza le dipendenze Maven/Gradle oppure scarica direttamente il file JAR e aggiungilo al percorso della libreria del tuo progetto.
+**Come faccio a installare Aspose.Imaging per Java nel mio IDE?**  
+Utilizza le dipendenze Maven/Gradle oppure scarica direttamente il file JAR e aggiungilo al percorso della libreria del tuo progetto.
 
-2. **Posso caricare immagini da URL utilizzando Aspose.Imaging?**
-   - Sì, puoi caricare immagini da un URL specificando la stringa URL anziché un percorso di file locale.
+**Posso caricare immagini da URL utilizzando Aspose.Imaging?**  
+Sì, puoi caricare immagini da un URL specificando la stringa URL anziché un percorso di file locale.
 
-3. **Quali formati supporta Aspose.Imaging per il salvataggio delle immagini?**
-   - Supporta vari formati tra cui PNG, JPEG, BMP, TIFF e altri.
+**Quali formati supporta Aspose.Imaging per il salvataggio delle immagini?**  
+Supporta vari formati tra cui PNG, JPEG, BMP, TIFF e altri.
 
-4. **Ci sono limitazioni nell'utilizzo della versione di prova gratuita di Aspose.Imaging?**
-   - La versione di prova gratuita include filigrane di valutazione sulle immagini elaborate, ma offre l'accesso completo alle funzionalità.
+**Ci sono limitazioni nell'utilizzo della versione di prova gratuita di Aspose.Imaging?**  
+La versione di prova gratuita include filigrane di valutazione sulle immagini elaborate, ma offre l'accesso completo alle funzionalità.
 
-5. **Come posso ottimizzare le prestazioni di elaborazione delle immagini con Aspose.Imaging?**
-   - Utilizzare pratiche efficienti di gestione della memoria, come l'eliminazione degli oggetti, e prendere in considerazione l'elaborazione in batch per set di dati di grandi dimensioni.
+**Come posso ottimizzare le prestazioni di elaborazione delle immagini con Aspose.Imaging?**  
+Utilizzare pratiche efficienti di gestione della memoria, come l'eliminazione degli oggetti, e prendere in considerazione l'elaborazione in batch per set di dati di grandi dimensioni.
 
 ## Risorse
 

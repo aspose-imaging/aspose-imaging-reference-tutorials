@@ -154,20 +154,20 @@ You've now learned how to load images and retrieve last modified dates using Asp
 
 ## FAQ Section
 
-1. **What is Aspose.Imaging for Java?**
-   - It's a powerful library for processing images in Java applications, supporting various image formats and operations.
+**What is Aspose.Imaging for Java?**  
+It's a powerful library for processing images in Java applications, supporting various image formats and operations.
 
-2. **How do I get started with Aspose.Imaging?**
-   - Download it via Maven or Gradle, set up your environment, and use the provided examples to begin coding.
+**How do I get started with Aspose.Imaging?**  
+Download it via Maven or Gradle, set up your environment, and use the provided examples to begin coding.
 
-3. **Can I process multiple image formats with Aspose.Imaging?**
-   - Yes, Aspose.Imaging supports a wide range of image formats including JPEG, PNG, GIF, BMP, and more.
+**Can I process multiple image formats with Aspose.Imaging?**  
+Yes, Aspose.Imaging supports a wide range of image formats including JPEG, PNG, GIF, BMP, and more.
 
-4. **Is it possible to retrieve other metadata besides modification dates?**
-   - Absolutely! You can access various types of metadata such as EXIF, IPTC, and XMP data.
+**Is it possible to retrieve other metadata besides modification dates?**  
+Absolutely! You can access various types of metadata such as EXIF, IPTC, and XMP data.
 
-5. **What should I do if my application runs out of memory while processing images?**
-   - Ensure you're disposing of image objects properly, consider processing images in smaller batches, or increase your JVM's heap size.
+**What should I do if my application runs out of memory while processing images?**  
+Ensure you're disposing of image objects properly, consider processing images in smaller batches, or increase your JVM's heap size.
 
 ## Resources
 

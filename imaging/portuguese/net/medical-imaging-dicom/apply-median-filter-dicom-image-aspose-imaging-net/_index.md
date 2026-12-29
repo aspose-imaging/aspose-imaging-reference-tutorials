@@ -126,20 +126,20 @@ Pronto para aprimorar suas habilidades? Implemente esta solução em seus projet
 
 ## Seção de perguntas frequentes
 
-1. **O que é um filtro mediano?**
-   Um filtro mediano reduz o ruído substituindo o valor de cada pixel pela mediana de sua vizinhança.
+**O que é um filtro mediano?**  
+Um filtro mediano reduz o ruído substituindo o valor de cada pixel pela mediana de sua vizinhança.
 
-2. **Como começar a usar o Aspose.Imaging para .NET?**
-   Instale-o via NuGet e configure seu ambiente conforme descrito anteriormente.
+**Como começar a usar o Aspose.Imaging para .NET?**  
+Instale-o via NuGet e configure seu ambiente conforme descrito anteriormente.
 
-3. **Posso aplicar outros filtros usando o Aspose.Imaging?**
-   Sim, o Aspose.Imaging suporta várias operações de processamento de imagem além da filtragem de mediana.
+**Posso aplicar outros filtros usando o Aspose.Imaging?**  
+Sim, o Aspose.Imaging suporta várias operações de processamento de imagem além da filtragem de mediana.
 
-4. **Este método é adequado para todas as imagens DICOM?**
-   Geralmente aplicável, mas contextos específicos podem exigir abordagens personalizadas ou pré-processamento adicional.
+**Este método é adequado para todas as imagens DICOM?**  
+Geralmente aplicável, mas contextos específicos podem exigir abordagens personalizadas ou pré-processamento adicional.
 
-5. **Quais são as limitações do uso do Aspose.Imaging for .NET em projetos grandes?**
-   Garanta memória e capacidade de processamento adequadas para arquivos grandes. Considere modularizar tarefas, se necessário.
+**Quais são as limitações do uso do Aspose.Imaging for .NET em projetos grandes?**  
+Garanta memória e capacidade de processamento adequadas para arquivos grandes. Considere modularizar tarefas, se necessário.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/imaging/net/)

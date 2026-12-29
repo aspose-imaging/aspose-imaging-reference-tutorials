@@ -139,20 +139,20 @@ Bu çözümü uygulamaya hazır mısınız? Farklı yapılandırmaları deneyere
 
 ## SSS Bölümü
 
-1. **TIFF görüntüleri için AdobeDeflate sıkıştırmasını kullanmanın avantajı nedir?**  
-   - Sıkıştırma verimliliği ve görüntü kalitesi arasında bir denge sunarak çeşitli uygulamalar için idealdir.
+**TIFF görüntüleri için AdobeDeflate sıkıştırmasını kullanmanın avantajı nedir?**  
+Sıkıştırma verimliliği ve görüntü kalitesi arasında bir denge sunarak çeşitli uygulamalar için idealdir.
 
-2. **Bellek sorunlarını önlemek için büyük TIFF dosyalarını nasıl işleyebilirim?**  
-   - Görüntüyü parçalar halinde işleyin veya Aspose.Imaging tarafından sağlanan akış tekniklerini kullanın.
+**Bellek sorunlarını önlemek için büyük TIFF dosyalarını nasıl işleyebilirim?**  
+Görüntüyü parçalar halinde işleyin veya Aspose.Imaging tarafından sağlanan akış tekniklerini kullanın.
 
-3. **Palet dışında başka fotometrik ayarları yapılandırabilir miyim?**  
-   - Evet, keşfet `TiffPhotometrics` Farklı ihtiyaçlara hitap eden MinIsBlack ve RGB gibi seçenekler için.
+**Palet dışında başka fotometrik ayarları yapılandırabilir miyim?**  
+Evet, keşfet `TiffPhotometrics` Farklı ihtiyaçlara hitap eden MinIsBlack ve RGB gibi seçenekler için.
 
-4. **TIFF dosyam düzgün yüklenemezse ne olur?**  
-   - Yolun doğru olduğundan emin olun ve görüntü formatının Aspose.Imaging tarafından desteklenip desteklenmediğini kontrol edin.
+**TIFF dosyam düzgün yüklenemezse ne olur?**  
+Yolun doğru olduğundan emin olun ve görüntü formatının Aspose.Imaging tarafından desteklenip desteklenmediğini kontrol edin.
 
-5. **Bu yöntemleri bir web uygulamasına nasıl entegre edebilirim?**  
-   - Java tabanlı web uygulamalarınızda görüntü işlemeyi gerçekleştirmek için servlet'leri veya Spring Boot gibi çerçeveleri kullanın.
+**Bu yöntemleri bir web uygulamasına nasıl entegre edebilirim?**  
+Java tabanlı web uygulamalarınızda görüntü işlemeyi gerçekleştirmek için servlet'leri veya Spring Boot gibi çerçeveleri kullanın.
 
 ## Kaynaklar
 

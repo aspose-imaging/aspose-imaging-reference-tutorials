@@ -237,19 +237,17 @@ A4: Gebruik specifieke optiesklassen zoals `PngOptions`, `JpegOptions`, enz., om
 **Q5: Wat moet ik doen als mijn beeldverwerkingsapplicatie traag is?**  
 A5: Zorg ervoor dat je afbeeldingen cachet na het laden, schaal efficiënt met proportionele methoden, en beheer het geheugen effectief door resources tijdig vrij te geven.
 
-## Veelgestelde vragen
+**Q6: Is Aspose.Imaging geschikt voor grootschalige batch‑verwerking?**  
+A6: Absoluut. Door caching te combineren met streaming‑API's kun je duizenden afbeeldingen verwerken met minimaal geheugenverbruik.
 
-**Q: Is Aspose.Imaging geschikt voor grootschalige batch‑verwerking?**  
-A: Absoluut. Door caching te combineren met streaming‑API's kun je duizenden afbeeldingen verwerken met minimaal geheugenverbruik.
+**Q7: Ondersteunt de bibliotheek het schalen van geanimeerde GIF’s?**  
+A7: Ja, Aspose.Imaging kan geanimeerde formaten verwerken en de frame‑data behouden tijdens schaalkundige bewerkingen.
 
-**Q: Ondersteunt de bibliotheek het schalen van geanimeerde GIF’s?**  
-A: Ja, Aspose.Imaging kan geanimeerde formaten verwerken en de frame‑data behouden tijdens schaalkundige bewerkingen.
+**Q8: Kan ik deze workflow integreren in een Spring Boot‑service?**  
+A8: Zeker. Injecteer de afbeeldings‑verwerkingscode in een service‑bean en exposeer REST‑endpoints voor on‑the‑fly optimalisatie.
 
-**Q: Kan ik deze workflow integreren in een Spring Boot‑service?**  
-A: Zeker. Injecteer de afbeeldings‑verwerkingscode in een service‑bean en exposeer REST‑endpoints voor on‑the‑fly optimalisatie.
-
-**Q: Zijn er licentiebeperkingen voor ontwikkeling versus productie?**  
-A: De gratis proefversie is onbeperkt voor ontwikkeling en testen. Voor productie‑implementaties is een aangekochte licentie of een tijdelijke licentie voor kortdurende evaluatie vereist.
+**Q9: Zijn er licentiebeperkingen voor ontwikkeling versus productie?**  
+A9: De gratis proefversie is onbeperkt voor ontwikkeling en testen. Voor productie‑implementaties is een aangekochte licentie of een tijdelijke licentie voor kortdurende evaluatie vereist.
 
 ## Conclusie
 

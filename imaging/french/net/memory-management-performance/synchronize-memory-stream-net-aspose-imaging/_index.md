@@ -139,16 +139,21 @@ Pour améliorer davantage vos compétences :
 **Prochaines étapes :** Essayez d’intégrer cette solution dans vos projets pour bénéficier directement de performances et d’une fiabilité améliorées.
 
 ## Section FAQ
-1. **Comment résoudre les problèmes de contention de threads ?**
-   - Réduisez la portée des verrous et assurez-vous qu’ils soient maintenus pendant la durée la plus courte nécessaire.
-2. **Aspose.Imaging peut-il être utilisé avec d'autres frameworks .NET ?**
-   - Oui, il prend en charge une large gamme de versions .NET.
-3. **Que dois-je faire si mon MemoryStream n'est pas correctement synchronisé ?**
-   - Vérifiez votre utilisation des mécanismes de synchronisation et assurez-vous que tous les accès sont dans la portée du verrou.
-4. **L’utilisation de verrous entraîne-t-elle une baisse des performances ?**
-   - Bien que la synchronisation entraîne une certaine surcharge, elle est essentielle à la cohérence des données dans les environnements multithread.
-5. **Comment étendre cette implémentation à d’autres types de flux ?**
-   - Appliquez des mécanismes de verrouillage similaires à tout flux nécessitant un accès synchronisé.
+
+**Comment résoudre les problèmes de contention de threads ?**  
+Réduisez la portée des verrous et assurez-vous qu’ils soient maintenus pendant la durée la plus courte nécessaire.
+
+**Aspose.Imaging peut-il être utilisé avec d'autres frameworks .NET ?**  
+Oui, il prend en charge une large gamme de versions .NET.
+
+**Que dois-je faire si mon MemoryStream n'est pas correctement synchronisé ?**  
+Vérifiez votre utilisation des mécanismes de synchronisation et assurez-vous que tous les accès sont dans la portée du verrou.
+
+**L’utilisation de verrous entraîne-t-elle une baisse des performances ?**  
+Bien que la synchronisation entraîne une certaine surcharge, elle est essentielle à la cohérence des données dans les environnements multithread.
+
+**Comment étendre cette implémentation à d’autres types de flux ?**  
+Appliquez des mécanismes de verrouillage similaires à tout flux nécessitant un accès synchronisé.
 
 ## Ressources
 Pour plus d'informations et d'assistance :

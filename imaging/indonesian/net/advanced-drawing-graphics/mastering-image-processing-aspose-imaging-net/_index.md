@@ -141,20 +141,20 @@ Jelajahi kemampuan tambahan dengan menyelami [Dokumentasi Aspose](https://refere
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging untuk .NET?**
-   - Pustaka canggih untuk memproses gambar dalam aplikasi .NET, mendukung berbagai format dan operasi.
+**Apa itu Aspose.Imaging untuk .NET?**  
+Pustaka canggih untuk memproses gambar dalam aplikasi .NET, mendukung berbagai format dan operasi.
 
-2. **Bagaimana cara menginstal Aspose.Imaging?**
-   - Gunakan .NET CLI atau Package Manager untuk menambahkannya ke proyek Anda seperti yang dijelaskan di atas.
+**Bagaimana cara menginstal Aspose.Imaging?**  
+Gunakan .NET CLI atau Package Manager untuk menambahkannya ke proyek Anda seperti yang dijelaskan di atas.
 
-3. **Bisakah saya menggunakan Aspose.Imaging tanpa membeli lisensi?**
-   - Ya, tetapi dengan batasan saat evaluasi.
+**Bisakah saya menggunakan Aspose.Imaging tanpa membeli lisensi?**  
+Ya, tetapi dengan batasan saat evaluasi.
 
-4. **Format gambar apa yang didukung Aspose.Imaging?**
-   - Mendukung banyak format termasuk JPEG, PNG, BMP, dan banyak lagi.
+**Format gambar apa yang didukung Aspose.Imaging?**  
+Mendukung banyak format termasuk JPEG, PNG, BMP, dan banyak lagi.
 
-5. **Bagaimana cara menangani gambar besar secara efisien?**
-   - Gunakan praktik terbaik manajemen memori seperti `using` pernyataan untuk pembuangan sumber daya.
+**Bagaimana cara menangani gambar besar secara efisien?**  
+Gunakan praktik terbaik manajemen memori seperti `using` pernyataan untuk pembuangan sumber daya.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/)

@@ -229,20 +229,20 @@ Gotowy do wdrożenia tego rozwiązania? Wypróbuj je i zobacz, jak usprawnia ono
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Imaging dla Java?**  
-   Jest to kompleksowa biblioteka przeznaczona do zaawansowanej obróbki obrazów w aplikacjach Java, obsługująca wiele formatów, w tym TIFF i JPEG.
+**Czym jest Aspose.Imaging dla Java?**  
+Jest to kompleksowa biblioteka przeznaczona do zaawansowanej obróbki obrazów w aplikacjach Java, obsługująca wiele formatów, w tym TIFF i JPEG.
 
-2. **Czy mogę konwertować inne formaty obrazów za pomocą Aspose.Imaging?**  
-   Tak, Aspose.Imaging obsługuje szeroką gamę formatów poza TIFF i JPEG, takich jak PNG, BMP, GIF i inne.
+**Czy mogę konwertować inne formaty obrazów za pomocą Aspose.Imaging?**  
+Tak, Aspose.Imaging obsługuje szeroką gamę formatów poza TIFF i JPEG, takich jak PNG, BMP, GIF i inne.
 
-3. **Jakie są wymagania systemowe do korzystania z Aspose.Imaging w Javie?**  
-   Do efektywnego działania biblioteki wymagany jest Java 8 lub nowszy.
+**Jakie są wymagania systemowe do korzystania z Aspose.Imaging w Javie?**  
+Do efektywnego działania biblioteki wymagany jest Java 8 lub nowszy.
 
-4. **Jak radzić sobie z dużymi plikami TIFF, nie napotykając problemów z pamięcią?**  
-   Przetwarzaj jedną klatkę na raz i upewnij się, że Twoja maszyna wirtualna Java (JVM) ma skonfigurowaną wystarczającą ilość miejsca na stercie, aby wydajnie zarządzać większymi obrazami.
+**Jak radzić sobie z dużymi plikami TIFF, nie napotykając problemów z pamięcią?**  
+Przetwarzaj jedną klatkę na raz i upewnij się, że Twoja maszyna wirtualna Java (JVM) ma skonfigurowaną wystarczającą ilość miejsca na stercie, aby wydajnie zarządzać większymi obrazami.
 
-5. **Czy istnieje możliwość przetwarzania wsadowego wielu plików TIFF?**  
-   Oczywiście! Możesz przejść przez katalogi zawierające wiele plików TIFF i zastosować tę samą logikę konwersji do każdego pliku sekwencyjnie.
+**Czy istnieje możliwość przetwarzania wsadowego wielu plików TIFF?**  
+Oczywiście! Możesz przejść przez katalogi zawierające wiele plików TIFF i zastosować tę samą logikę konwersji do każdego pliku sekwencyjnie.
 
 ## Zasoby
 

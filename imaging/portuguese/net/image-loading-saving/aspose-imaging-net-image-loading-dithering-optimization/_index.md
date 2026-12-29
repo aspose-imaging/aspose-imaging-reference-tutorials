@@ -137,16 +137,20 @@ Pronto para começar? Mergulhe na implementação dessas soluções e veja o imp
 
 ## Seção de perguntas frequentes
 
-1. **O que é otimização de memória no carregamento de imagens?**
-   - Envolve definir limites no uso de memória durante o processamento de imagens para aumentar a eficiência.
-2. **Como o dithering melhora a qualidade da imagem?**
-   - O pontilhamento ajuda a simular cores não presentes na paleta da imagem, melhorando a fidelidade visual.
-3. **Posso usar o Aspose.Imaging para projetos comerciais?**
-   - Sim, mas você precisa de uma licença válida para uso a longo prazo.
-4. **Quais são alguns problemas comuns ao carregar imagens com restrições de memória?**
-   - Problemas comuns incluem caminhos de arquivo incorretos e tamanhos de buffer insuficientes.
-5. **Como soluciono erros de pontilhamento no Aspose.Imaging?**
-   - Certifique-se de que o formato da imagem suporta as transformações de cores pretendidas e verifique a compatibilidade do algoritmo.
+**O que é otimização de memória no carregamento de imagens?**  
+Envolve definir limites no uso de memória durante o processamento de imagens para aumentar a eficiência.
+
+**Como o dithering melhora a qualidade da imagem?**  
+O pontilhamento ajuda a simular cores não presentes na paleta da imagem, melhorando a fidelidade visual.
+
+**Posso usar o Aspose.Imaging para projetos comerciais?**  
+Sim, mas você precisa de uma licença válida para uso a longo prazo.
+
+**Quais são alguns problemas comuns ao carregar imagens com restrições de memória?**  
+Problemas comuns incluem caminhos de arquivo incorretos e tamanhos de buffer insuficientes.
+
+**Como soluciono erros de pontilhamento no Aspose.Imaging?**  
+Certifique-se de que o formato da imagem suporta as transformações de cores pretendidas e verifique a compatibilidade do algoritmo.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

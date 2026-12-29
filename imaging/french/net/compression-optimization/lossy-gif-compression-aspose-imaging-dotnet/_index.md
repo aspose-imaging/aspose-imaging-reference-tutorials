@@ -123,16 +123,21 @@ Dans ce tutoriel, vous avez appris à appliquer une compression GIF avec perte a
 **Appel à l'action**Essayez d'implémenter cette solution dans votre prochain projet ! Les avantages des images optimisées sont considérables, notamment pour les applications web.
 
 ## Section FAQ
-1. **Qu'est-ce que la compression GIF avec perte ?**
-   - Il s'agit d'une méthode permettant de réduire la taille des fichiers GIF en permettant une dégradation mineure de la qualité grâce à des différences de pixels contrôlées.
-2. **Comment Aspose.Imaging gère-t-il efficacement les fichiers image volumineux ?**
-   - La bibliothèque fournit des méthodes économes en mémoire et prend en charge le traitement par lots pour des performances optimales.
-3. **Puis-je ajuster le niveau de perte de compression ?**
-   - Oui, en modifiant le `MaxDiff` paramètre dans le `GifOptions`.
-4. **Quels sont les avantages de l’utilisation d’Aspose.Imaging pour .NET ?**
-   - Il offre des capacités robustes de manipulation d'images et s'intègre facilement dans divers environnements de développement.
-5. **Où puis-je trouver plus de ressources sur Aspose.Imaging ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/imaging/net/) pour des guides détaillés et des références API.
+
+**Qu'est-ce que la compression GIF avec perte ?**  
+Il s'agit d'une méthode permettant de réduire la taille des fichiers GIF en permettant une dégradation mineure de la qualité grâce à des différences de pixels contrôlées.
+
+**Comment Aspose.Imaging gère-t-il efficacement les fichiers image volumineux ?**  
+La bibliothèque fournit des méthodes économes en mémoire et prend en charge le traitement par lots pour des performances optimales.
+
+**Puis-je ajuster le niveau de perte de compression ?**  
+Oui, en modifiant le `MaxDiff` paramètre dans le `GifOptions`.
+
+**Quels sont les avantages de l’utilisation d’Aspose.Imaging pour .NET ?**  
+Il offre des capacités robustes de manipulation d'images et s'intègre facilement dans divers environnements de développement.
+
+**Où puis-je trouver plus de ressources sur Aspose.Imaging ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/imaging/net/) pour des guides détaillés et des références API.
 
 ## Ressources
 - **Documentation**: [Apprendre encore plus](https://reference.aspose.com/imaging/net/)

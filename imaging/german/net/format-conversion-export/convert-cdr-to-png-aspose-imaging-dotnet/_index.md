@@ -151,16 +151,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie CDR-Dateien mit Aspose.Imaging fü
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Imaging?**
-   - Eine umfassende Bibliothek zur Bildverarbeitung in .NET, die eine Vielzahl von Formaten unterstützt, darunter CDR und PNG.
-2. **Ist es möglich, mit dieser Methode andere Vektorformate zu konvertieren?**
-   - Ja, Aspose.Imaging unterstützt neben CDR verschiedene Vektordateiformate wie AI und SVG.
-3. **Kann ich Aspose.Imaging für kommerzielle Projekte verwenden?**
-   - Absolut! Nach dem Erwerb einer Lizenz können Sie Aspose.Imaging sowohl in Open-Source- als auch in kommerzielle Anwendungen integrieren.
-4. **Wie kann ich große Stapelkonvertierungen effizient handhaben?**
-   - Nutzen Sie Multithreading oder asynchrone Methoden, um Bilder parallel zu verarbeiten und so die Gesamtkonvertierungszeit zu verkürzen.
-5. **Was passiert, wenn meiner PNG-Ausgabe nach der Konvertierung die Transparenz fehlt?**
-   - Sicherstellen `PngOptions.ColorType` ist eingestellt auf `TruecolorWithAlpha` um die Transparenz der CDR-Datei aufrechtzuerhalten.
+**Was ist Aspose.Imaging?**  
+Eine umfassende Bibliothek zur Bildverarbeitung in .NET, die eine Vielzahl von Formaten unterstützt, darunter CDR und PNG.
+
+**Ist es möglich, mit dieser Methode andere Vektorformate zu konvertieren?**  
+Ja, Aspose.Imaging unterstützt neben CDR verschiedene Vektordateiformate wie AI und SVG.
+
+**Kann ich Aspose.Imaging für kommerzielle Projekte verwenden?**  
+Absolut! Nach dem Erwerb einer Lizenz können Sie Aspose.Imaging sowohl in Open-Source- als auch in kommerzielle Anwendungen integrieren.
+
+**Wie kann ich große Stapelkonvertierungen effizient handhaben?**  
+Nutzen Sie Multithreading oder asynchrone Methoden, um Bilder parallel zu verarbeiten und so die Gesamtkonvertierungszeit zu verkürzen.
+
+**Was passiert, wenn meiner PNG-Ausgabe nach der Konvertierung die Transparenz fehlt?**  
+Sicherstellen `PngOptions.ColorType` ist eingestellt auf `TruecolorWithAlpha` um die Transparenz der CDR-Datei aufrechtzuerhalten.
 
 ## Ressourcen
 

@@ -182,20 +182,20 @@ Aspose.Imaging for Java 可用于各种场景：
 
 ## 常见问题解答部分
 
-1. **处理大图像的最佳方法是什么？**
-   - 使用高效的内存管理技术并优化光栅化设置。
-   
-2. **如何获得 Aspose.Imaging Java 的临时许可证？**
-   - 通过他们的网站申请 [这里](https://purchase。aspose.com/temporary-license/).
+**处理大图像的最佳方法是什么？**  
+使用高效的内存管理技术并优化光栅化设置。
 
-3. **Aspose.Imaging 可以处理除 EMF 和 PNG 之外的其他格式吗？**
-   - 是的，它支持多种图像格式，包括 JPEG、TIFF、BMP 等。
+**如何获得 Aspose.Imaging Java 的临时许可证？**  
+通过他们的网站申请 [这里](https://purchase。aspose.com/temporary-license/).
 
-4. **使用 Aspose.Imaging 裁剪图像时有哪些常见问题？**
-   - 确保移位值不超过图像尺寸以避免错误。
+**Aspose.Imaging 可以处理除 EMF 和 PNG 之外的其他格式吗？**  
+是的，它支持多种图像格式，包括 JPEG、TIFF、BMP 等。
 
-5. **如何将 Aspose.Imaging 集成到现有的 Java 项目中？**
-   - 将其作为依赖项包含在您的构建系统（Maven 或 Gradle）中，并使用有效许可证对其进行初始化。
+**使用 Aspose.Imaging 裁剪图像时有哪些常见问题？**  
+确保移位值不超过图像尺寸以避免错误。
+
+**如何将 Aspose.Imaging 集成到现有的 Java 项目中？**  
+将其作为依赖项包含在您的构建系统（Maven 或 Gradle）中，并使用有效许可证对其进行初始化。
 
 ## 资源
 

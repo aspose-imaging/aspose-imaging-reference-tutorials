@@ -218,20 +218,20 @@ Ao longo deste guia, abordamos como carregar uma imagem de forma eficaz, desenha
 
 ## Seção de perguntas frequentes
 
-1. **O que é uma marca d'água de texto?**
-   - Uma marca d'água de texto é uma sobreposição de texto em uma imagem usada para fins de marca ou proteção contra uso não autorizado.
-   
-2. **Como altero o tamanho da fonte da minha marca d'água?**
-   - Ajuste o `Font` parâmetro do construtor do objeto para aumentar ou diminuir o tamanho.
+**O que é uma marca d'água de texto?**  
+Uma marca d'água de texto é uma sobreposição de texto em uma imagem usada para fins de marca ou proteção contra uso não autorizado.
 
-3. **Posso adicionar várias marcas d'água a uma imagem?**
-   - Sim, repetindo operações de desenho com posições e estilos diferentes para cada marca d'água.
+**Como altero o tamanho da fonte da minha marca d'água?**  
+Ajuste o `Font` parâmetro do construtor do objeto para aumentar ou diminuir o tamanho.
 
-4. **Qual é o melhor nível de opacidade para uma marca d'água?**
-   - Os níveis de opacidade dependem da sua preferência; no entanto, 50-100 normalmente são suficientes para visibilidade sem ofuscar o conteúdo principal.
+**Posso adicionar várias marcas d'água a uma imagem?**  
+Sim, repetindo operações de desenho com posições e estilos diferentes para cada marca d'água.
 
-5. **Onde posso encontrar mais informações sobre os recursos do Aspose.Imaging?**
-   - Visita [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/java/) para guias detalhados e referências de API.
+**Qual é o melhor nível de opacidade para uma marca d'água?**  
+Os níveis de opacidade dependem da sua preferência; no entanto, 50-100 normalmente são suficientes para visibilidade sem ofuscar o conteúdo principal.
+
+**Onde posso encontrar mais informações sobre os recursos do Aspose.Imaging?**  
+Visita [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/java/) para guias detalhados e referências de API.
 
 ## Recursos
 

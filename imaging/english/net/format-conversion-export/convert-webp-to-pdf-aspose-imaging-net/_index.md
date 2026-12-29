@@ -138,20 +138,20 @@ By following this guide, you've learned how to convert WebP images into PDFs usi
 
 ## FAQ Section
 
-1. **What is Aspose.Imaging?**
-   - A powerful .NET library designed to process and convert images across various formats, including WebP and PDF.
+**What is Aspose.Imaging?**  
+A powerful .NET library designed to process and convert images across various formats, including WebP and PDF.
 
-2. **How do I get started with Aspose.Imaging?**
-   - Install it via NuGet or the package manager of your choice and follow this tutorial for a basic conversion task.
+**How do I get started with Aspose.Imaging?**  
+Install it via NuGet or the package manager of your choice and follow this tutorial for a basic conversion task.
 
-3. **Can I use Aspose.Imaging in production environments?**
-   - Yes, after acquiring a valid license to ensure full functionality without limitations.
+**Can I use Aspose.Imaging in production environments?**  
+Yes, after acquiring a valid license to ensure full functionality without limitations.
 
-4. **What are common issues when converting images with Aspose.Imaging?**
-   - Ensure the input file is correctly formatted and paths are accurately set up to avoid errors during conversion.
+**What are common issues when converting images with Aspose.Imaging?**  
+Ensure the input file is correctly formatted and paths are accurately set up to avoid errors during conversion.
 
-5. **How can I optimize performance using Aspose.Imaging?**
-   - Dispose of objects properly, update your library regularly, and manage memory usage effectively in .NET applications.
+**How can I optimize performance using Aspose.Imaging?**  
+Dispose of objects properly, update your library regularly, and manage memory usage effectively in .NET applications.
 
 ## Resources
 

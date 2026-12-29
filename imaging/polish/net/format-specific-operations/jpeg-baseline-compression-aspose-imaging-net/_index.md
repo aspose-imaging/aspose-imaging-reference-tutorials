@@ -125,16 +125,20 @@ Gotowy, aby przenieść swoje umiejętności przetwarzania obrazu na wyższy poz
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Imaging dla .NET?**
-   - Użyj NuGet lub CLI, jak pokazano wcześniej.
-2. **Czy kompresję bazową można stosować do wszystkich obrazów JPEG?**
-   - Tak, ale zawsze testuj, aby mieć pewność, że jakość spełnia Twoje standardy.
-3. **Jakie są korzyści ze stosowania wskazówek dotyczących rozmiaru bufora?**
-   - Pomagają optymalizować wykorzystanie pamięci podczas przetwarzania obrazu.
-4. **Jak wydajnie obsługiwać duże partie obrazów?**
-   - Rozważ zastosowanie technik przetwarzania asynchronicznego i zarządzania wsadowego.
-5. **Czy możliwe jest zautomatyzowanie kompresji JPEG w procesie CI/CD?**
-   - Tak, zintegruj Aspose.Imaging ze skryptami kompilacji, aby wykonywać zadania automatyczne.
+**Jak zainstalować Aspose.Imaging dla .NET?**  
+Użyj NuGet lub CLI, jak pokazano wcześniej.
+
+**Czy kompresję bazową można stosować do wszystkich obrazów JPEG?**  
+Tak, ale zawsze testuj, aby mieć pewność, że jakość spełnia Twoje standardy.
+
+**Jakie są korzyści ze stosowania wskazówek dotyczących rozmiaru bufora?**  
+Pomagają optymalizować wykorzystanie pamięci podczas przetwarzania obrazu.
+
+**Jak wydajnie obsługiwać duże partie obrazów?**  
+Rozważ zastosowanie technik przetwarzania asynchronicznego i zarządzania wsadowego.
+
+**Czy możliwe jest zautomatyzowanie kompresji JPEG w procesie CI/CD?**  
+Tak, zintegruj Aspose.Imaging ze skryptami kompilacji, aby wykonywać zadania automatyczne.
 
 ## Zasoby
 - [Dokumentacja Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

@@ -181,20 +181,20 @@ try (Image image = Image.load(dataDir + "Picture1.emf")) {
 
 ## 常見問題部分（H2）
 
-1. **如何處理文件載入過程中的錯誤？**
-   - 確保 EMF 路徑正確且可存取。
+**如何處理文件載入過程中的錯誤？**  
+確保 EMF 路徑正確且可存取。
 
-2. **我可以一次轉換多個檔案嗎？**
-   - 是的，為了提高效率，實施批次處理。
+**我可以一次轉換多個檔案嗎？**  
+是的，為了提高效率，實施批次處理。
 
-3. **Aspose.Imaging 的長尾關鍵字是什麼？**
-   - “Aspose.Imaging Java 轉換範例”或“在 Java 中將 EMF 轉換為 SVG”。
+**Aspose.Imaging 的長尾關鍵字是什麼？**  
+“Aspose.Imaging Java 轉換範例”或“在 Java 中將 EMF 轉換為 SVG”。
 
-4. **Aspose.Imaging 是免費的嗎？**
-   - 該庫可在試用許可下使用；全部功能需要購買。
+**Aspose.Imaging 是免費的嗎？**  
+該庫可在試用許可下使用；全部功能需要購買。
 
-5. **如果需要的話我可以在哪裡獲得支援？**
-   - 訪問 [Aspose 的支援論壇](https://forum.aspose.com/c/imaging/14) 尋求幫助。
+**如果需要的話我可以在哪裡獲得支援？**  
+訪問 [Aspose 的支援論壇](https://forum.aspose.com/c/imaging/14) 尋求幫助。
 
 ## 資源
 

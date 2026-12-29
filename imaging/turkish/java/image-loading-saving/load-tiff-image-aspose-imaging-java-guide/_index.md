@@ -169,20 +169,20 @@ Sonraki adımlarda, bu özelliği mevcut bir projeye entegre etmeyi deneyin veya
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging ile 4GB'tan büyük TIFF dosyalarını işleyebilir miyim?**
-   - Evet, Aspose.Imaging büyük dosyaları verimli bir şekilde işleyecek şekilde tasarlanmıştır.
+**Aspose.Imaging ile 4GB'tan büyük TIFF dosyalarını işleyebilir miyim?**  
+Evet, Aspose.Imaging büyük dosyaları verimli bir şekilde işleyecek şekilde tasarlanmıştır.
 
-2. **Aspose.Imaging'i kullanmanın bir maliyeti var mı?**
-   - Kütüphane ücretsiz deneme imkânı sunsa da, deneme süresinden sonra da kullanmaya devam etmek için lisans satın alınması gerekiyor.
+**Aspose.Imaging'i kullanmanın bir maliyeti var mı?**  
+Kütüphane ücretsiz deneme imkânı sunsa da, deneme süresinden sonra da kullanmaya devam etmek için lisans satın alınması gerekiyor.
 
-3. **TIFF resimlerini yüklerken oluşan hataları nasıl giderebilirim?**
-   - Dosya yolunuzun doğru olduğundan ve tüm bağımlılıkları düzgün bir şekilde yüklediğinizden emin olun. Yürütme sırasında atılan herhangi bir istisna olup olmadığını kontrol edin.
+**TIFF resimlerini yüklerken oluşan hataları nasıl giderebilirim?**  
+Dosya yolunuzun doğru olduğundan ve tüm bağımlılıkları düzgün bir şekilde yüklediğinizden emin olun. Yürütme sırasında atılan herhangi bir istisna olup olmadığını kontrol edin.
 
-4. **Aspose.Imaging TIFF dışında diğer resim formatlarını da işleyebilir mi?**
-   - Kesinlikle! Aspose.Imaging, JPEG, PNG, BMP ve daha fazlası dahil olmak üzere çok çeşitli görüntü formatlarını destekler.
+**Aspose.Imaging TIFF dışında diğer resim formatlarını da işleyebilir mi?**  
+Kesinlikle! Aspose.Imaging, JPEG, PNG, BMP ve daha fazlası dahil olmak üzere çok çeşitli görüntü formatlarını destekler.
 
-5. **Java'da Aspose.Imaging'i kullanmak için sistem gereksinimleri nelerdir?**
-   - Java uygulamalarınızı çalıştırmak için uyumlu bir JDK'nın yanı sıra bir IDE veya komut satırı araçlarına ihtiyacınız var.
+**Java'da Aspose.Imaging'i kullanmak için sistem gereksinimleri nelerdir?**  
+Java uygulamalarınızı çalıştırmak için uyumlu bir JDK'nın yanı sıra bir IDE veya komut satırı araçlarına ihtiyacınız var.
 
 ## Kaynaklar
 

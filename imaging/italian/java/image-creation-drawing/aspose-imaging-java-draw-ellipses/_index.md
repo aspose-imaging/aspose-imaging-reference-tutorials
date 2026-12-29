@@ -179,20 +179,20 @@ Seguendo questa guida, hai imparato a disegnare ellissi con contorni sia puntegg
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Imaging per Java?**
-   - Una potente libreria per l'elaborazione delle immagini nelle applicazioni Java.
-   
-2. **Come posso iniziare a usare Aspose.Imaging?**
-   - Installa la libreria tramite Maven, Gradle o direttamente dal loro sito web.
+**Che cos'è Aspose.Imaging per Java?**  
+Una potente libreria per l'elaborazione delle immagini nelle applicazioni Java.
 
-3. **Posso disegnare altre forme con tecniche simili?**
-   - Sì, Aspose.Imaging supporta varie forme e linee.
+**Come posso iniziare a usare Aspose.Imaging?**  
+Installa la libreria tramite Maven, Gradle o direttamente dal loro sito web.
 
-4. **Quali sono alcuni problemi comuni quando si disegnano ellissi?**
-   - Assicurare la corretta configurazione delle penne e le dimensioni delle immagini.
+**Posso disegnare altre forme con tecniche simili?**  
+Sì, Aspose.Imaging supporta varie forme e linee.
 
-5. **Dove posso trovare altre risorse su Aspose.Imaging?**
-   - Visita [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/java/) per guide complete.
+**Quali sono alcuni problemi comuni quando si disegnano ellissi?**  
+Assicurare la corretta configurazione delle penne e le dimensioni delle immagini.
+
+**Dove posso trovare altre risorse su Aspose.Imaging?**  
+Visita [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/java/) per guide complete.
 
 ## Risorse
 

@@ -131,16 +131,21 @@ Bạn đã thành thạo cách tải hình ảnh DJVU và chuyển đổi các t
 **Kêu gọi hành động**:Triển khai giải pháp này vào dự án của bạn và chia sẻ kinh nghiệm hoặc câu hỏi của bạn trên diễn đàn cộng đồng!
 
 ## Phần Câu hỏi thường gặp
-1. **Tệp DJVU là gì?**
-   - Một định dạng lưu trữ tài liệu đã quét với khả năng nén hiệu quả và lưu trữ nhiều trang.
-2. **Tôi có thể chuyển đổi toàn bộ tài liệu DJVU sang PNG cùng một lúc không?**
-   - Có, bằng cách lặp lại tất cả các trang như hiển thị ở trên.
-3. **Làm thế nào để điều chỉnh chất lượng của tệp PNG đầu ra?**
-   - Biến đổi `PngOptions` các thuộc tính như `CompressionLevel` Và `ColorType`.
-4. **Nếu ứng dụng của tôi cần xử lý các định dạng khác như PDF hoặc TIFF thì sao?**
-   - Aspose.Imaging hỗ trợ nhiều định dạng, bao gồm PDF và TIFF.
-5. **Tôi có thể tìm tài liệu chi tiết hơn về Aspose.Imaging cho .NET ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/imaging/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
+**Tệp DJVU là gì?**  
+Một định dạng lưu trữ tài liệu đã quét với khả năng nén hiệu quả và lưu trữ nhiều trang.
+
+**Tôi có thể chuyển đổi toàn bộ tài liệu DJVU sang PNG cùng một lúc không?**  
+Có, bằng cách lặp lại tất cả các trang như hiển thị ở trên.
+
+**Làm thế nào để điều chỉnh chất lượng của tệp PNG đầu ra?**  
+Biến đổi `PngOptions` các thuộc tính như `CompressionLevel` Và `ColorType`.
+
+**Nếu ứng dụng của tôi cần xử lý các định dạng khác như PDF hoặc TIFF thì sao?**  
+Aspose.Imaging hỗ trợ nhiều định dạng, bao gồm PDF và TIFF.
+
+**Tôi có thể tìm tài liệu chi tiết hơn về Aspose.Imaging cho .NET ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/imaging/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá tại [Tài liệu hình ảnh Aspose](https://reference.aspose.com/imaging/net/).

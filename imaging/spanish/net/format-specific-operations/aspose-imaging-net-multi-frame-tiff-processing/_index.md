@@ -145,16 +145,20 @@ Ya domina la carga y el guardado de fotogramas TIFF con Aspose.Imaging para .NET
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo archivos TIFF grandes?**
-   - Divida la carga de trabajo de procesamiento utilizando técnicas de gestión de memoria eficientes y considere el uso de subprocesos múltiples si es necesario.
-2. **¿Puedo utilizar este método para convertir fotogramas TIFF a otros formatos?**
-   - Sí, Aspose.Imaging admite varios formatos de imagen para la conversión.
-3. **¿Cuáles son algunos errores comunes al cargar un archivo TIFF?**
-   - Verifique la ruta del archivo y asegúrese de que el archivo no esté dañado o en un formato no compatible.
-4. **¿Cómo puedo optimizar aún más el rendimiento?**
-   - Utilice transmisiones en búfer y procese imágenes en paralelo si corresponde a su caso de uso.
-5. **¿Hay soporte para otros formatos de imagen además de TIFF?**
-   - Por supuesto, Aspose.Imaging admite numerosos formatos como PNG, JPEG, BMP, etc.
+**¿Cómo manejo archivos TIFF grandes?**  
+Divida la carga de trabajo de procesamiento utilizando técnicas de gestión de memoria eficientes y considere el uso de subprocesos múltiples si es necesario.
+
+**¿Puedo utilizar este método para convertir fotogramas TIFF a otros formatos?**  
+Sí, Aspose.Imaging admite varios formatos de imagen para la conversión.
+
+**¿Cuáles son algunos errores comunes al cargar un archivo TIFF?**  
+Verifique la ruta del archivo y asegúrese de que el archivo no esté dañado o en un formato no compatible.
+
+**¿Cómo puedo optimizar aún más el rendimiento?**  
+Utilice transmisiones en búfer y procese imágenes en paralelo si corresponde a su caso de uso.
+
+**¿Hay soporte para otros formatos de imagen además de TIFF?**  
+Por supuesto, Aspose.Imaging admite numerosos formatos como PNG, JPEG, BMP, etc.
 
 ## Recursos
 - **Documentación**: [Referencia de Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

@@ -124,11 +124,21 @@ In deze tutorial heb je geleerd hoe je rasterafbeeldingen uit SVG-bestanden kunt
 Klaar om het uit te proberen? Implementeer deze oplossing in uw volgende project en zie hoe het uw workflow verbetert!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Imaging voor .NET?** Het is een bibliotheek die geavanceerde beeldverwerkingsmogelijkheden biedt, waaronder het werken met SVG-bestanden.
-2. **Kan ik Aspose.Imaging gebruiken zonder meteen een licentie aan te schaffen?** Ja, u kunt beginnen met een gratis proefperiode om de functies te evalueren.
-3. **Is het mogelijk om met deze methode niet-rasterafbeeldingen uit SVG te halen?** Deze specifieke implementatie richt zich op rasterafbeeldingen; andere typen vereisen mogelijk een andere aanpak.
-4. **Hoe kan ik grote SVG-bestanden efficiënt verwerken?** Verwerk ze in batches en zorg ervoor dat er efficiënt geheugenbeheer wordt toegepast.
-5. **Kan Aspose.Imaging naadloos worden geïntegreerd met bestaande .NET-projecten?** Ja, het kan worden toegevoegd via NuGet of andere pakketbeheerders en werkt goed binnen het .NET-ecosysteem.
+
+**Wat is Aspose.Imaging voor .NET?**  
+Het is een bibliotheek die geavanceerde beeldverwerkingsmogelijkheden biedt, waaronder het werken met SVG-bestanden.
+
+**Kan ik Aspose.Imaging gebruiken zonder meteen een licentie aan te schaffen?**  
+Ja, u kunt beginnen met een gratis proefperiode om de functies te evalueren.
+
+**Is het mogelijk om met deze methode niet-rasterafbeeldingen uit SVG te halen?**  
+Deze specifieke implementatie richt zich op rasterafbeeldingen; andere typen vereisen mogelijk een andere aanpak.
+
+**Hoe kan ik grote SVG-bestanden efficiënt verwerken?**  
+Verwerk ze in batches en zorg ervoor dat er efficiënt geheugenbeheer wordt toegepast.
+
+**Kan Aspose.Imaging naadloos worden geïntegreerd met bestaande .NET-projecten?**  
+Ja, het kan worden toegevoegd via NuGet of andere pakketbeheerders en werkt goed binnen het .NET-ecosysteem.
 
 ## Bronnen
 - **Documentatie**: [Aspose Imaging-documentatie](https://reference.aspose.com/imaging/net/)

@@ -167,20 +167,20 @@ Ya aprendió a cargar, procesar y guardar imágenes rasterizadas con Aspose.Imag
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo manejar imágenes grandes sin quedarme sin memoria?**
-   - Usar `setBufferSizeHint()` para gestionar eficazmente el uso de la memoria.
+**¿Cómo puedo manejar imágenes grandes sin quedarme sin memoria?**  
+Usar `setBufferSizeHint()` para gestionar eficazmente el uso de la memoria.
 
-2. **¿Se puede utilizar Aspose.Imaging para el procesamiento por lotes?**
-   - Sí, puedes recorrer varios archivos y aplicar los mismos pasos de procesamiento.
+**¿Se puede utilizar Aspose.Imaging para el procesamiento por lotes?**  
+Sí, puedes recorrer varios archivos y aplicar los mismos pasos de procesamiento.
 
-3. **¿Cuáles son los beneficios de utilizar el tramado FloydSteinberg?**
-   - Reduce las bandas de color y crea degradados más suaves en las imágenes.
+**¿Cuáles son los beneficios de utilizar el tramado FloydSteinberg?**  
+Reduce las bandas de color y crea degradados más suaves en las imágenes.
 
-4. **¿Es Aspose.Imaging adecuado para aplicaciones en tiempo real?**
-   - Si bien está optimizado para el rendimiento, tenga en cuenta las limitaciones de recursos cuando se utiliza en escenarios de tiempo real.
+**¿Es Aspose.Imaging adecuado para aplicaciones en tiempo real?**  
+Si bien está optimizado para el rendimiento, tenga en cuenta las limitaciones de recursos cuando se utiliza en escenarios de tiempo real.
 
-5. **¿Cómo obtengo una licencia temporal para realizar pruebas?**
-   - Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal.
+**¿Cómo obtengo una licencia temporal para realizar pruebas?**  
+Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal.
 
 ## Recursos
 

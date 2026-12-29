@@ -147,20 +147,20 @@ Pronto para experimentar? Implemente estas soluções e veja como elas podem tra
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Imaging .NET?**
-   - É uma biblioteca poderosa para gerenciar e manipular imagens em aplicativos .NET, oferecendo amplo suporte a formatos, incluindo conversões.
+**Para que é usado o Aspose.Imaging .NET?**  
+É uma biblioteca poderosa para gerenciar e manipular imagens em aplicativos .NET, oferecendo amplo suporte a formatos, incluindo conversões.
 
-2. **Posso converter grandes lotes de arquivos WebP usando este método?**
-   - Sim, você pode automatizar o processo dentro de loops para lidar com vários arquivos de forma eficiente.
+**Posso converter grandes lotes de arquivos WebP usando este método?**  
+Sim, você pode automatizar o processo dentro de loops para lidar com vários arquivos de forma eficiente.
 
-3. **O Aspose.Imaging é compatível com todas as versões do .NET?**
-   - Ele suporta tanto o .NET Framework quanto o .NET Core/5+, o que o torna versátil para vários ambientes de projeto.
+**O Aspose.Imaging é compatível com todas as versões do .NET?**  
+Ele suporta tanto o .NET Framework quanto o .NET Core/5+, o que o torna versátil para vários ambientes de projeto.
 
-4. **Quais são alguns benefícios de converter WebP para JPEG ou PNG?**
-   - Esses formatos oferecem maior compatibilidade entre plataformas e aplicativos, melhorando a acessibilidade.
+**Quais são alguns benefícios de converter WebP para JPEG ou PNG?**  
+Esses formatos oferecem maior compatibilidade entre plataformas e aplicativos, melhorando a acessibilidade.
 
-5. **Como posso lidar com erros durante a conversão de imagens?**
-   - Implemente blocos try-catch em torno do seu código de conversão para gerenciar exceções e solucionar problemas de forma eficaz.
+**Como posso lidar com erros durante a conversão de imagens?**  
+Implemente blocos try-catch em torno do seu código de conversão para gerenciar exceções e solucionar problemas de forma eficaz.
 
 ## Recursos
 - **Documentação**: [Referência do Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

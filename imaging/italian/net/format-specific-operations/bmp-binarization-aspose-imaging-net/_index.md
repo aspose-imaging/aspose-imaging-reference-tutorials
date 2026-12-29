@@ -149,16 +149,20 @@ A questo punto, dovresti avere una solida conoscenza di come binarizzare le imma
 
 ## Sezione FAQ
 
-1. **Che cos'è l'algoritmo Bradley Threshold?**
-   - Si tratta di una tecnica di binarizzazione locale che adatta le soglie in base alle vicinanze dei pixel per ottenere risultati migliori.
-2. **Posso usare Aspose.Imaging con altre versioni di .NET?**
-   - Sì, supporta più versioni di .NET Framework e .NET Core.
-3. **Come posso gestire in modo efficiente file di immagini di grandi dimensioni?**
-   - Si consiglia di elaborare le immagini in blocchi più piccoli o di ottimizzare le risorse hardware.
-4. **Quali sono le opzioni di licenza per Aspose.Imaging?**
-   - Le opzioni includono una prova gratuita, una licenza temporanea o l'acquisto di una licenza completa.
-5. **Dove posso trovare la documentazione per le funzionalità avanzate?**
-   - Visita [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/net/) per guide complete e riferimenti API.
+**Che cos'è l'algoritmo Bradley Threshold?**  
+Si tratta di una tecnica di binarizzazione locale che adatta le soglie in base alle vicinanze dei pixel per ottenere risultati migliori.
+
+**Posso usare Aspose.Imaging con altre versioni di .NET?**  
+Sì, supporta più versioni di .NET Framework e .NET Core.
+
+**Come posso gestire in modo efficiente file di immagini di grandi dimensioni?**  
+Si consiglia di elaborare le immagini in blocchi più piccoli o di ottimizzare le risorse hardware.
+
+**Quali sono le opzioni di licenza per Aspose.Imaging?**  
+Le opzioni includono una prova gratuita, una licenza temporanea o l'acquisto di una licenza completa.
+
+**Dove posso trovare la documentazione per le funzionalità avanzate?**  
+Visita [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/net/) per guide complete e riferimenti API.
 
 ## Risorse
 - **Documentazione:** [Documentazione Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

@@ -164,20 +164,20 @@ try {
 
 ## 常见问题解答部分
 
-1. **什么是 BigTIFF 文件？**
-   - BigTIFF 文件是 TIFF 格式的扩展，通过支持 64 位偏移量来实现更大的文件大小。
+**什么是 BigTIFF 文件？**  
+BigTIFF 文件是 TIFF 格式的扩展，通过支持 64 位偏移量来实现更大的文件大小。
 
-2. **如何使用 Maven 或 Gradle 安装 Aspose.Imaging for Java？**
-   - 将依赖项添加到您的 `pom.xml` 或者 `build.gradle` 如设置部分所示。
+**如何使用 Maven 或 Gradle 安装 Aspose.Imaging for Java？**  
+将依赖项添加到您的 `pom.xml` 或者 `build.gradle` 如设置部分所示。
 
-3. **我可以在没有许可证的情况下使用 Aspose.Imaging 吗？**
-   - 您可以从免费试用开始，但在获得完整许可之前某些功能可能会受到限制。
+**我可以在没有许可证的情况下使用 Aspose.Imaging 吗？**  
+您可以从免费试用开始，但在获得完整许可之前某些功能可能会受到限制。
 
-4. **使用 Aspose.Imaging 我可以将 BigTIFF 图像保存为哪些格式？**
-   - 您可以将 BigTIFF 图像转换并保存为各种 TIFF 子格式（如 TiffLzwRgba）以及 Aspose.Imaging 支持的其他图像格式。
+**使用 Aspose.Imaging 我可以将 BigTIFF 图像保存为哪些格式？**  
+您可以将 BigTIFF 图像转换并保存为各种 TIFF 子格式（如 TiffLzwRgba）以及 Aspose.Imaging 支持的其他图像格式。
 
-5. **使用 Aspose.Imaging 加载或保存图像时如何处理错误？**
-   - 使用 try-catch 块有效地管理异常，确保您的应用程序能够正常处理与文件相关的问题。
+**使用 Aspose.Imaging 加载或保存图像时如何处理错误？**  
+使用 try-catch 块有效地管理异常，确保您的应用程序能够正常处理与文件相关的问题。
 
 ## 资源
 

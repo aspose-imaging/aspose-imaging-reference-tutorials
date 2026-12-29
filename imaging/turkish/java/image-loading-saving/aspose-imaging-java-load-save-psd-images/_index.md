@@ -166,20 +166,20 @@ Bu güçlü çözümü uygulamaya hazır mısınız? Bugün Aspose.Imaging for J
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Imaging nedir?**
-   - PSD dahil olmak üzere çeşitli formatları destekleyen kapsamlı bir görüntü işleme kütüphanesi.
+**Java için Aspose.Imaging nedir?**  
+PSD dahil olmak üzere çeşitli formatları destekleyen kapsamlı bir görüntü işleme kütüphanesi.
 
-2. **Aspose.Imaging'i Maven veya Gradle ile nasıl kurarım?**
-   - Belirtilen bağımlılığı şuraya ekleyin: `pom.xml` veya `build.gradle`.
+**Aspose.Imaging'i Maven veya Gradle ile nasıl kurarım?**  
+Belirtilen bağımlılığı şuraya ekleyin: `pom.xml` veya `build.gradle`.
 
-3. **Bu yöntemi kullanarak BMP formatı dışındaki resimleri kaydedebilir miyim?**
-   - Evet, Aspose.Imaging yükleme ve kaydetme için birden fazla resim formatını destekler.
+**Bu yöntemi kullanarak BMP formatı dışındaki resimleri kaydedebilir miyim?**  
+Evet, Aspose.Imaging yükleme ve kaydetme için birden fazla resim formatını destekler.
 
-4. **Kaydederken IOException ile karşılaşırsam ne olur?**
-   - Çıktı dizininizin yazılabilir olduğundan emin olun ve dosya izinlerini kontrol edin.
+**Kaydederken IOException ile karşılaşırsam ne olur?**  
+Çıktı dizininizin yazılabilir olduğundan emin olun ve dosya izinlerini kontrol edin.
 
-5. **Uzun süreli kullanım için lisansı nereden alabilirim?**
-   - Satın al [Aspose'un web sitesi](https://purchase.aspose.com/buy) veya geçici deneme lisansı talep edin.
+**Uzun süreli kullanım için lisansı nereden alabilirim?**  
+Satın al [Aspose'un web sitesi](https://purchase.aspose.com/buy) veya geçici deneme lisansı talep edin.
 
 ## Kaynaklar
 

@@ -135,16 +135,21 @@ Artık Aspose.Imaging for .NET kullanarak SVG resimlerini yükleme ve dönüşt�
 Bu çözümü bugün projelerinize uygulamayı deneyin ve SVG görsellerinin işlenmesinin ne kadar kolaylaştığını görün!
 
 ## SSS Bölümü
-1. **Aspose.Imaging ile büyük SVG dosyalarını nasıl işlerim?**
-   - Kullandıktan sonra nesneleri hemen atmak gibi etkili bellek yönetimi uygulamalarını kullanın.
-2. **Aspose.Imaging diğer vektör formatlarını dönüştürebilir mi?**
-   - Evet, EMF ve WMF dahil olmak üzere çeşitli formatları destekler.
-3. **Aspose.Imaging için lisans kısıtlamaları nelerdir?**
-   - Ücretsiz deneme sürümünün bazı sınırlamaları vardır; satın alınan veya geçici bir lisans bu sınırlamaları ortadan kaldırır.
-4. **PNG çıktı kalitesini nasıl optimize edebilirim?**
-   - Ayarlamak `PngOptions` Çözünürlük ve renk derinliği gibi ayarları ihtiyaca göre yapın.
-5. **Görüntülerin toplu işlenmesi için destek var mı?**
-   - Evet, .NET'te döngüler ve görev paralelliğini kullanarak dönüşümleri otomatikleştirebilirsiniz.
+
+**Aspose.Imaging ile büyük SVG dosyalarını nasıl işlerim?**  
+Kullandıktan sonra nesneleri hemen atmak gibi etkili bellek yönetimi uygulamalarını kullanın.
+
+**Aspose.Imaging diğer vektör formatlarını dönüştürebilir mi?**  
+Evet, EMF ve WMF dahil olmak üzere çeşitli formatları destekler.
+
+**Aspose.Imaging için lisans kısıtlamaları nelerdir?**  
+Ücretsiz deneme sürümünün bazı sınırlamaları vardır; satın alınan veya geçici bir lisans bu sınırlamaları ortadan kaldırır.
+
+**PNG çıktı kalitesini nasıl optimize edebilirim?**  
+Ayarlamak `PngOptions` Çözünürlük ve renk derinliği gibi ayarları ihtiyaca göre yapın.
+
+**Görüntülerin toplu işlenmesi için destek var mı?**  
+Evet, .NET'te döngüler ve görev paralelliğini kullanarak dönüşümleri otomatikleştirebilirsiniz.
 
 ## Kaynaklar
 - [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/)

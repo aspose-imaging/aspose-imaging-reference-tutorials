@@ -179,20 +179,20 @@ Neste tutorial, exploramos como usar o Aspose.Imaging para Java para carregar ar
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Imaging para Java?**
-   - Uma poderosa biblioteca de processamento de imagens que suporta vários formatos de arquivo, permitindo operações avançadas em aplicativos Java.
+**O que é Aspose.Imaging para Java?**  
+Uma poderosa biblioteca de processamento de imagens que suporta vários formatos de arquivo, permitindo operações avançadas em aplicativos Java.
 
-2. **Como lidar com problemas de licenciamento com o Aspose.Imaging?**
-   - Você pode começar com um teste gratuito aplicando uma licença temporária do [Site Aspose](https://purchase.aspose.com/temporary-license/).
+**Como lidar com problemas de licenciamento com o Aspose.Imaging?**  
+Você pode começar com um teste gratuito aplicando uma licença temporária do [Site Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **O Aspose.Imaging pode processar imagens muito grandes?**
-   - Sim, mas considere otimizar seu fluxo de trabalho para gerenciar o uso de memória de forma eficaz.
+**O Aspose.Imaging pode processar imagens muito grandes?**  
+Sim, mas considere otimizar seu fluxo de trabalho para gerenciar o uso de memória de forma eficaz.
 
-4. **O Aspose.Imaging suporta outros formatos de arquivo para conversão?**
-   - Com certeza! Suporta uma ampla gama de formatos de imagem além de CDR e PSD.
+**O Aspose.Imaging suporta outros formatos de arquivo para conversão?**  
+Com certeza! Suporta uma ampla gama de formatos de imagem além de CDR e PSD.
 
-5. **Como posso solucionar problemas ao carregar ou salvar imagens?**
-   - Verifique o [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14) para soluções comuns e certifique-se de que a versão da sua biblioteca esteja atualizada.
+**Como posso solucionar problemas ao carregar ou salvar imagens?**  
+Verifique o [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14) para soluções comuns e certifique-se de que a versão da sua biblioteca esteja atualizada.
 
 ## Recursos
 

@@ -165,20 +165,20 @@ Agora você tem um fluxo de trabalho completo e pronto para produção para **al
 
 ## Seção de Perguntas Frequentes
 
-1. **Qual a melhor forma de lidar com arquivos PNG grandes em Java?**  
-   Use opções de streaming e processe as imagens em segmentos menores, se necessário.
+**Qual a melhor forma de lidar com arquivos PNG grandes em Java?**  
+Use opções de streaming e processe as imagens em segmentos menores, se necessário.
 
-2. **Posso modificar outras propriedades além da profundidade de bits com Aspose.Imaging?**  
-   Sim, é possível ajustar resolução, perfis de cor, metadados e muito mais.
+**Posso modificar outras propriedades além da profundidade de bits com Aspose.Imaging?**  
+Sim, é possível ajustar resolução, perfis de cor, metadados e muito mais.
 
-3. **Como solucionar problemas comuns de processamento de imagens em Java?**  
-   Verifique os caminhos dos arquivos, assegure que a versão da biblioteca corresponde ao seu runtime e consulte a documentação oficial para códigos de erro.
+**Como solucionar problemas comuns de processamento de imagens em Java?**  
+Verifique os caminhos dos arquivos, assegure que a versão da biblioteca corresponde ao seu runtime e consulte a documentação oficial para códigos de erro.
 
-4. **Existe custo para usar Aspose.Imaging para Java?**  
-   Um teste gratuito está disponível; opções de compra são detalhadas no [Aspose website](https://purchase.aspose.com/buy).
+**Existe custo para usar Aspose.Imaging para Java?**  
+Um teste gratuito está disponível; opções de compra são detalhadas no [Aspose website](https://purchase.aspose.com/buy).
 
-5. **O que fazer se minhas modificações na imagem não forem visíveis?**  
-   Confirme que a imagem está sendo salva no local esperado e que você está abrindo o arquivo recém‑salvo.
+**O que fazer se minhas modificações na imagem não forem visíveis?**  
+Confirme que a imagem está sendo salva no local esperado e que você está abrindo o arquivo recém‑salvo.
 
 ## Recursos
 

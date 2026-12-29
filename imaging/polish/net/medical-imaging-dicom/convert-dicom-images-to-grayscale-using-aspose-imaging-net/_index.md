@@ -128,16 +128,21 @@ tym samouczku nauczyłeś się, jak skonfigurować i używać Aspose.Imaging do 
 Poznaj dodatkowe funkcje Aspose.Imaging lub zintegruj inne techniki przetwarzania obrazu, aby rozszerzyć możliwości swojej aplikacji.
 
 ## Sekcja FAQ
-1. **Jaki jest najlepszy sposób obsługi dużych plików DICOM za pomocą Aspose.Imaging?**
-   - Użyj technik przetwarzania strumieniowego i wsadowego, które oszczędzają pamięć.
-2. **Czy mogę konwertować obrazy do formatów innych niż BMP?**
-   - Tak, Aspose.Imaging obsługuje różne formaty wyjściowe, takie jak JPEG i PNG.
-3. **Jak rozwiązywać problemy podczas konwersji obrazu?**
-   - Sprawdź ścieżki plików, upewnij się, że używana jest prawidłowa wersja biblioteki i zapoznaj się z [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14).
-4. **Czy Aspose.Imaging nadaje się do zastosowań w czasie rzeczywistym?**
-   - Mimo że jest to rozwiązanie solidne, należy rozważyć optymalizację wydajności pod kątem potrzeb przetwarzania w czasie rzeczywistym.
-5. **Jakie są typowe przypadki użycia konwersji do skali szarości DICOM?**
-   - Badania medyczne, zarządzanie danymi pacjentów i platformy telemedyczne korzystają z usprawnionego przetwarzania obrazu.
+
+**Jaki jest najlepszy sposób obsługi dużych plików DICOM za pomocą Aspose.Imaging?**  
+Użyj technik przetwarzania strumieniowego i wsadowego, które oszczędzają pamięć.
+
+**Czy mogę konwertować obrazy do formatów innych niż BMP?**  
+Tak, Aspose.Imaging obsługuje różne formaty wyjściowe, takie jak JPEG i PNG.
+
+**Jak rozwiązywać problemy podczas konwersji obrazu?**  
+Sprawdź ścieżki plików, upewnij się, że używana jest prawidłowa wersja biblioteki i zapoznaj się z [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14).
+
+**Czy Aspose.Imaging nadaje się do zastosowań w czasie rzeczywistym?**  
+Mimo że jest to rozwiązanie solidne, należy rozważyć optymalizację wydajności pod kątem potrzeb przetwarzania w czasie rzeczywistym.
+
+**Jakie są typowe przypadki użycia konwersji do skali szarości DICOM?**  
+Badania medyczne, zarządzanie danymi pacjentów i platformy telemedyczne korzystają z usprawnionego przetwarzania obrazu.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/imaging/net/)

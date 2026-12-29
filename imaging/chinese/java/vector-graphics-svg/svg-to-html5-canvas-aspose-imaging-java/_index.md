@@ -142,20 +142,20 @@ image.save(outputDir + "/Sample.html", htmlOptions); // 保存文件到指定目
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Imaging for Java？**
-   - Java 中用于图像处理的综合库，支持多种图像格式。
-   
-2. **如何获得 Aspose.Imaging 的许可证？**
-   - 从免费试用开始或申请临时许可证；购买选项可在其网站上找到。
+**什么是 Aspose.Imaging for Java？**  
+Java 中用于图像处理的综合库，支持多种图像格式。
 
-3. **我可以使用 Aspose.Imaging 转换其他文件类型吗？**
-   - 是的，它支持除 SVG 和 HTML5 画布之外的多种格式。
+**如何获得 Aspose.Imaging 的许可证？**  
+从免费试用开始或申请临时许可证；购买选项可在其网站上找到。
 
-4. **使用 Aspose.Imaging 的系统要求是什么？**
-   - 兼容的 Java 版本 (JDK) 和能够运行您的代码的开发环境。
+**我可以使用 Aspose.Imaging 转换其他文件类型吗？**  
+是的，它支持除 SVG 和 HTML5 画布之外的多种格式。
 
-5. **如何解决图像转换中常见的问题？**
-   - 查看错误消息，确保文件路径正确，并查阅 Aspose.Imaging 文档或论坛。
+**使用 Aspose.Imaging 的系统要求是什么？**  
+兼容的 Java 版本 (JDK) 和能够运行您的代码的开发环境。
+
+**如何解决图像转换中常见的问题？**  
+查看错误消息，确保文件路径正确，并查阅 Aspose.Imaging 文档或论坛。
 
 ## 资源
 

@@ -152,20 +152,20 @@ Nous vous encourageons à essayer cette solution et à explorer les fonctionnali
 
 ## Section FAQ (H2)
 
-**1. Quelle est la version Java minimale requise pour Aspose.Imaging ?**
-- Vous avez besoin d’au moins Java 8 pour utiliser efficacement Aspose.Imaging pour Java.
+**1. Quelle est la version Java minimale requise pour Aspose.Imaging ?**  
+Vous avez besoin d’au moins Java 8 pour utiliser efficacement Aspose.Imaging pour Java.
 
-**2. Comment puis-je gérer les exceptions lorsque le chargement d'une image échoue ?**
-- Utilisez des blocs try-catch autour de votre code de chargement d'image pour capturer et répondre à toutes les exceptions.
+**2. Comment puis-je gérer les exceptions lorsque le chargement d'une image échoue ?**  
+Utilisez des blocs try-catch autour de votre code de chargement d'image pour capturer et répondre à toutes les exceptions.
 
-**3. Puis-je charger des images à partir d'une URL à l'aide d'Aspose.Imaging ?**
-- Oui, mais vous devez d’abord télécharger l’image car Aspose.Imaging fonctionne sur des chemins de fichiers.
+**3. Puis-je charger des images à partir d'une URL à l'aide d'Aspose.Imaging ?**  
+Oui, mais vous devez d’abord télécharger l’image car Aspose.Imaging fonctionne sur des chemins de fichiers.
 
-**4. Existe-t-il un support pour le traitement par lots de plusieurs images à la fois ?**
-- Bien que le chargement individuel soit simple, envisagez des scripts ou des boucles personnalisés pour gérer efficacement plusieurs fichiers.
+**4. Existe-t-il un support pour le traitement par lots de plusieurs images à la fois ?**  
+Bien que le chargement individuel soit simple, envisagez des scripts ou des boucles personnalisés pour gérer efficacement plusieurs fichiers.
 
-**5. Où puis-je trouver des tutoriels plus avancés sur Aspose.Imaging ?**
-- Visite [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/java/) pour des guides et des exemples complets.
+**5. Où puis-je trouver des tutoriels plus avancés sur Aspose.Imaging ?**  
+Visite [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/java/) pour des guides et des exemples complets.
 
 ## Ressources
 

@@ -186,20 +186,20 @@ In this tutorial, we've explored how to use Aspose.Imaging for Java to load CDR 
 
 ## FAQ Section
 
-1. **What is Aspose.Imaging for Java?**
-   - A powerful image processing library that supports various file formats, enabling advanced operations in Java applications.
+**What is Aspose.Imaging for Java?**  
+A powerful image processing library that supports various file formats, enabling advanced operations in Java applications.
 
-2. **How do I handle licensing issues with Aspose.Imaging?**
-   - You can start with a free trial by applying a temporary license from the [Aspose website](https://purchase.aspose.com/temporary-license/).
+**How do I handle licensing issues with Aspose.Imaging?**  
+You can start with a free trial by applying a temporary license from the [Aspose website](https://purchase.aspose.com/temporary-license/).
 
-3. **Can Aspose.Imaging process very large images?**
-   - Yes, but consider optimizing your workflow to manage memory usage effectively.
+**Can Aspose.Imaging process very large images?**  
+Yes, but consider optimizing your workflow to manage memory usage effectively.
 
-4. **Does Aspose.Imaging support other file formats for conversion?**
-   - Absolutely! It supports a wide range of image formats beyond CDR and PSD.
+**Does Aspose.Imaging support other file formats for conversion?**  
+Absolutely! It supports a wide range of image formats beyond CDR and PSD.
 
-5. **How can I troubleshoot issues with loading or saving images?**
-   - Check the [Aspose Support Forum](https://forum.aspose.com/c/imaging/14) for common solutions, and ensure your library version is up to date.
+**How can I troubleshoot issues with loading or saving images?**  
+Check the [Aspose Support Forum](https://forum.aspose.com/c/imaging/14) for common solutions, and ensure your library version is up to date.
 
 ## Resources
 

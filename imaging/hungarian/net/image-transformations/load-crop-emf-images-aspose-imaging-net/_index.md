@@ -159,20 +159,20 @@ Készen állsz arra, hogy a tanultakat a gyakorlatban is alkalmazd? Merülj el m
 
 ## GYIK szekció
 
-1. **Ingyenesen használhatom az Aspose.Imaging-et?**
-   - Igen, elérhető egy ingyenes próbaverzió, amely ideiglenes hozzáférést biztosít a teljes funkcióhoz.
+**Ingyenesen használhatom az Aspose.Imaging-et?**  
+Igen, elérhető egy ingyenes próbaverzió, amely ideiglenes hozzáférést biztosít a teljes funkcióhoz.
 
-2. **Milyen fájlformátumokat támogat az Aspose.Imaging?**
-   - Számos formátumot támogat, beleértve az EMF-et, BMP-t, JPEG-et, PNG-t és egyebeket.
+**Milyen fájlformátumokat támogat az Aspose.Imaging?**  
+Számos formátumot támogat, beleértve az EMF-et, BMP-t, JPEG-et, PNG-t és egyebeket.
 
-3. **Hogyan kezeljem a licencelési problémákat?**
-   - Igényeljen ideiglenes licencet kiértékeléshez, vagy vásároljon előfizetést hosszú távú használatra.
+**Hogyan kezeljem a licencelési problémákat?**  
+Igényeljen ideiglenes licencet kiértékeléshez, vagy vásároljon előfizetést hosszú távú használatra.
 
-4. **Az Aspose.Imaging kompatibilis a .NET Core-ral?**
-   - Igen, teljes mértékben kompatibilis mind a .NET Framework, mind a .NET Core környezetekkel.
+**Az Aspose.Imaging kompatibilis a .NET Core-ral?**  
+Igen, teljes mértékben kompatibilis mind a .NET Framework, mind a .NET Core környezetekkel.
 
-5. **Milyen teljesítménybeli következményekkel jár az Aspose.Imaging használatának?**
-   - A hatékonyság érdekében érdemes lehet optimalizálni az erőforrás-felhasználást azáltal, hogy csak a szükséges képrészleteket dolgozzuk fel.
+**Milyen teljesítménybeli következményekkel jár az Aspose.Imaging használatának?**  
+A hatékonyság érdekében érdemes lehet optimalizálni az erőforrás-felhasználást azáltal, hogy csak a szükséges képrészleteket dolgozzuk fel.
 
 ## Erőforrás
 

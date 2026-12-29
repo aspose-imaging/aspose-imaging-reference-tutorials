@@ -146,20 +146,20 @@ Bereit zum Ausprobieren? Implementieren Sie diese Lösung noch heute in Ihrem Pr
 
 ## FAQ-Bereich
 
-1. **Was ist DICOM-Binarisierung?**
-   - Bei der Binarisierung werden Graustufenbilder in ein Binärformat (Schwarzweiß) umgewandelt, das in der medizinischen Bildgebung häufig zur Verbesserung der Klarheit verwendet wird.
+**Was ist DICOM-Binarisierung?**  
+Bei der Binarisierung werden Graustufenbilder in ein Binärformat (Schwarzweiß) umgewandelt, das in der medizinischen Bildgebung häufig zur Verbesserung der Klarheit verwendet wird.
 
-2. **Warum Aspose.Imaging für Java verwenden?**
-   - Es bietet robuste Bildverarbeitungsfunktionen, die für komplexe Aufgaben wie die DICOM-Manipulation mit minimalem Einrichtungsaufwand geeignet sind.
+**Warum Aspose.Imaging für Java verwenden?**  
+Es bietet robuste Bildverarbeitungsfunktionen, die für komplexe Aufgaben wie die DICOM-Manipulation mit minimalem Einrichtungsaufwand geeignet sind.
 
-3. **Kann ich das Ausgabeformat in JPEG oder PNG ändern?**
-   - Ja, Sie können die `image.save` Methodenparameter zum Angeben anderer von Aspose.Imaging unterstützter Formate.
+**Kann ich das Ausgabeformat in JPEG oder PNG ändern?**  
+Ja, Sie können die `image.save` Methodenparameter zum Angeben anderer von Aspose.Imaging unterstützter Formate.
 
-4. **Wie gehe ich effizient mit sehr großen DICOM-Dateien um?**
-   - Optimieren Sie Ihre Umgebung und Ihren Code für die Speicherverwaltung, indem Sie die Garbage Collection von Java effektiv nutzen.
+**Wie gehe ich effizient mit sehr großen DICOM-Dateien um?**  
+Optimieren Sie Ihre Umgebung und Ihren Code für die Speicherverwaltung, indem Sie die Garbage Collection von Java effektiv nutzen.
 
-5. **Gibt es Support, wenn ich auf Probleme stoße?**
-   - Hilfe erhalten Sie auf der [Aspose Support Forum](https://forum.aspose.com/c/imaging/14).
+**Gibt es Support, wenn ich auf Probleme stoße?**  
+Hilfe erhalten Sie auf der [Aspose Support Forum](https://forum.aspose.com/c/imaging/14).
 
 ## Ressourcen
 

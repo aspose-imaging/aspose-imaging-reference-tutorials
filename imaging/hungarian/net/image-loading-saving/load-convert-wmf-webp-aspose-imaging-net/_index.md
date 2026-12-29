@@ -169,16 +169,20 @@ Készen állsz arra, hogy újonnan megszerzett készségeidet a gyakorlatban is 
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Imaging for .NET-et?**
-   - Sokoldalú könyvtár képfeldolgozáshoz, beleértve a formátumkonverziót, a szerkesztést és a .NET alkalmazásokban történő feldolgozást.
-2. **Hogyan konvertálhatok más formátumokat az Aspose.Imaging segítségével?**
-   - WMF-hez és a WebP-hez hasonlóan konfiguráljon specifikus raszterezési beállításokat a kívánt kimeneti formátumhoz, és használja a megfelelőt. `ImageOptionsBase` osztályok.
-3. **Az Aspose.Imaging képes kötegelt képkonverziókat kezelni?**
-   - Igen, végigmehetsz egy képkönyvtáron, és programozottan alkalmazhatsz konverziós logikát minden fájlra.
-4. **Milyen gyakori problémák vannak a képbetöltéssel .NET-ben?**
-   - A problémák gyakran helytelen elérési utakból vagy nem támogatott formátumokból erednek; győződjön meg arról, hogy a beállításai megfelelnek a könyvtár követelményeinek.
-5. **Alkalmas az Aspose.Imaging kereskedelmi projektekhez?**
-   - Természetesen számos funkciót támogat, és különféle licencelési lehetőségekkel érhető el, hogy megfeleljen a különböző projektméreteknek.
+**Mire használják az Aspose.Imaging for .NET-et?**  
+Sokoldalú könyvtár képfeldolgozáshoz, beleértve a formátumkonverziót, a szerkesztést és a .NET alkalmazásokban történő feldolgozást.
+
+**Hogyan konvertálhatok más formátumokat az Aspose.Imaging segítségével?**  
+WMF-hez és a WebP-hez hasonlóan konfiguráljon specifikus raszterezési beállításokat a kívánt kimeneti formátumhoz, és használja a megfelelőt. `ImageOptionsBase` osztályok.
+
+**Az Aspose.Imaging képes kötegelt képkonverziókat kezelni?**  
+Igen, végigmehetsz egy képkönyvtáron, és programozottan alkalmazhatsz konverziós logikát minden fájlra.
+
+**Milyen gyakori problémák vannak a képbetöltéssel .NET-ben?**  
+A problémák gyakran helytelen elérési utakból vagy nem támogatott formátumokból erednek; győződjön meg arról, hogy a beállításai megfelelnek a könyvtár követelményeinek.
+
+**Alkalmas az Aspose.Imaging kereskedelmi projektekhez?**  
+Természetesen számos funkciót támogat, és különféle licencelési lehetőségekkel érhető el, hogy megfeleljen a különböző projektméreteknek.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/imaging/net/)

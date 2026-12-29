@@ -147,16 +147,21 @@ Genom att bemästra dessa tekniker kan du avsevärt effektivisera dina bildbehan
 **Nästa steg**Implementera den här lösningen i ett exempelprojekt eller utforska ytterligare funktioner som avancerade bildtransformationer.
 
 ## FAQ-sektion
-1. **Hur hanterar jag bildformat som inte stöds?**
-   - Använd `else` block för att kasta undantag för typer som inte stöds.
-2. **Kan jag tillämpa anpassade rasteriseringsinställningar?**
-   - Ja, konfigurera egenskaper inom varje specifik `RasterizationOptions`.
-3. **Vad är skillnaden mellan SmoothingMode.AntiAlias och SmoothingMode.None?**
-   - AntiAlias jämnar ut kanterna och förbättrar den visuella kvaliteten, medan None behåller den ursprungliga skärpan.
-4. **Hur uppdaterar jag Aspose.Imaging i mitt projekt?**
-   - Använd pakethanterarkommandon för att uppgradera till den senaste versionen.
-5. **Finns det något sätt att batchbearbeta flera kataloger?**
-   - Ja, iterera genom kataloger och tillämpa samma logik rekursivt.
+
+**Hur hanterar jag bildformat som inte stöds?**  
+Använd `else` block för att kasta undantag för typer som inte stöds.
+
+**Kan jag tillämpa anpassade rasteriseringsinställningar?**  
+Ja, konfigurera egenskaper inom varje specifik `RasterizationOptions`.
+
+**Vad är skillnaden mellan SmoothingMode.AntiAlias och SmoothingMode.None?**  
+AntiAlias jämnar ut kanterna och förbättrar den visuella kvaliteten, medan None behåller den ursprungliga skärpan.
+
+**Hur uppdaterar jag Aspose.Imaging i mitt projekt?**  
+Använd pakethanterarkommandon för att uppgradera till den senaste versionen.
+
+**Finns det något sätt att batchbearbeta flera kataloger?**  
+Ja, iterera genom kataloger och tillämpa samma logik rekursivt.
 
 ## Resurser
 - [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/net/)

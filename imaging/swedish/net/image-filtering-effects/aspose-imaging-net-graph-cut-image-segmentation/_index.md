@@ -157,16 +157,20 @@ Nästa steg? Experimentera med olika konfigurationer eller integrera den här fu
 
 ## FAQ-sektion
 
-1. **Vad är Graph Cut-segmentering i Aspose.Imaging?**
-   - Det är en teknik som används för att segmentera bilder baserat på grafteori, vilket effektivt isolerar specifika bilddelar.
-2. **Hur hanterar jag stora filer med Aspose.Imaging?**
-   - Överväg att bryta ner uppgifter och optimera inställningar som `FeatheringRadius` för bättre prestanda.
-3. **Kan Aspose.Imaging användas i kommersiella projekt?**
-   - Ja, men se till att du har rätt licens efter att din provperiod är slut.
-4. **Är det möjligt att ändra segmenteringsparametrar dynamiskt?**
-   - Absolut! Justera alternativ som `CalculateDefaultStrokes` och `FeatheringRadius` baserat på dina behov.
-5. **Var kan jag hitta fler exempel på användning av Aspose.Imaging?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/imaging/net/) för detaljerade guider och kodexempel.
+**Vad är Graph Cut-segmentering i Aspose.Imaging?**  
+Det är en teknik som används för att segmentera bilder baserat på grafteori, vilket effektivt isolerar specifika bilddelar.
+
+**Hur hanterar jag stora filer med Aspose.Imaging?**  
+Överväg att bryta ner uppgifter och optimera inställningar som `FeatheringRadius` för bättre prestanda.
+
+**Kan Aspose.Imaging användas i kommersiella projekt?**  
+Ja, men se till att du har rätt licens efter att din provperiod är slut.
+
+**Är det möjligt att ändra segmenteringsparametrar dynamiskt?**  
+Absolut! Justera alternativ som `CalculateDefaultStrokes` och `FeatheringRadius` baserat på dina behov.
+
+**Var kan jag hitta fler exempel på användning av Aspose.Imaging?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/imaging/net/) för detaljerade guider och kodexempel.
 
 ## Resurser
 

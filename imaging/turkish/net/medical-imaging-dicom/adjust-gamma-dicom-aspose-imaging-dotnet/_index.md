@@ -111,20 +111,20 @@ Bilginizi daha da geliştirmek için Aspose.Imaging'in sunduğu diğer özellikl
 
 ## SSS Bölümü
 
-1. **Gama düzeltmesi nedir?**
-   - Gamma düzeltmesi, daha iyi görsel netlik için görüntülerin parlaklığını ve kontrastını ayarlar.
+**Gama düzeltmesi nedir?**  
+Gamma düzeltmesi, daha iyi görsel netlik için görüntülerin parlaklığını ve kontrastını ayarlar.
 
-2. **Aspose.Imaging'i nasıl kurarım?**
-   - Bu kılavuzda açıklandığı gibi .NET CLI, Paket Yöneticisi veya NuGet UI'yi kullanın.
+**Aspose.Imaging'i nasıl kurarım?**  
+Bu kılavuzda açıklandığı gibi .NET CLI, Paket Yöneticisi veya NuGet UI'yi kullanın.
 
-3. **Gama dışında diğer görüntü özelliklerini ayarlayabilir miyim?**
-   - Evet, Aspose.Imaging görüntü niteliklerini değiştirmek için çeşitli yöntemler sunar.
+**Gama dışında diğer görüntü özelliklerini ayarlayabilir miyim?**  
+Evet, Aspose.Imaging görüntü niteliklerini değiştirmek için çeşitli yöntemler sunar.
 
-4. **Aspose.Imaging için lisans seçenekleri nelerdir?**
-   - Seçenekler arasında ücretsiz deneme, geçici lisanslar ve tam satın alma yer alıyor.
+**Aspose.Imaging için lisans seçenekleri nelerdir?**  
+Seçenekler arasında ücretsiz deneme, geçici lisanslar ve tam satın alma yer alıyor.
 
-5. **Birden fazla görüntüyü işlerken performansı nasıl optimize edebilirim?**
-   - Paralel görevleri ve verimli dosya işleme uygulamalarını kullanmayı düşünün.
+**Birden fazla görüntüyü işlerken performansı nasıl optimize edebilirim?**  
+Paralel görevleri ve verimli dosya işleme uygulamalarını kullanmayı düşünün.
 
 ## Kaynaklar
 

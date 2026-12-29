@@ -154,20 +154,20 @@ När du blir mer bekväm med Aspose.Imaging kan du överväga att utforska andra
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Imaging för .NET?**
-   - Det är ett omfattande bildbehandlingsbibliotek som stöder olika operationer, inklusive att rita bågar.
+**Vad är Aspose.Imaging för .NET?**  
+Det är ett omfattande bildbehandlingsbibliotek som stöder olika operationer, inklusive att rita bågar.
 
-2. **Kan jag använda Aspose.Imaging på Linux eller macOS?**
-   - Ja, det är plattformsoberoende och kan användas med alla miljöer som stöder .NET Core.
+**Kan jag använda Aspose.Imaging på Linux eller macOS?**  
+Ja, det är plattformsoberoende och kan användas med alla miljöer som stöder .NET Core.
 
-3. **Hur hanterar jag licenser för Aspose.Imaging?**
-   - Börja med en gratis provperiod och ansök om en tillfällig licens om det behövs. För kommersiella projekt, köp en licens.
+**Hur hanterar jag licenser för Aspose.Imaging?**  
+Börja med en gratis provperiod och ansök om en tillfällig licens om det behövs. För kommersiella projekt, köp en licens.
 
-4. **Vilka bildformat stöds av Aspose.Imaging?**
-   - Den stöder BMP, PNG, JPEG, GIF, TIFF och mer.
+**Vilka bildformat stöds av Aspose.Imaging?**  
+Den stöder BMP, PNG, JPEG, GIF, TIFF och mer.
 
-5. **Hur kan jag optimera prestandan när jag använder Aspose.Imaging?**
-   - Kassera föremål omedelbart och följ bästa praxis för hantering av .NET-minne.
+**Hur kan jag optimera prestandan när jag använder Aspose.Imaging?**  
+Kassera föremål omedelbart och följ bästa praxis för hantering av .NET-minne.
 
 ## Resurser
 

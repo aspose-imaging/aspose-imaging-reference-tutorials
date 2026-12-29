@@ -208,20 +208,20 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy thử áp dụng các kỹ n
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging for Java được sử dụng để làm gì?**
-   - Đây là một thư viện mạnh mẽ để chỉnh sửa hình ảnh, hỗ trợ nhiều định dạng và cung cấp nhiều công cụ vẽ.
-   
-2. **Tôi có thể tùy chỉnh độ sâu màu bằng Aspose.Imaging không?**
-   - Có! Bằng cách thiết lập bit trên mỗi pixel bằng cách sử dụng `setBitsPerPixel()`, bạn có thể xác định chất lượng màu sắc của hình ảnh.
+**Aspose.Imaging for Java được sử dụng để làm gì?**  
+Đây là một thư viện mạnh mẽ để chỉnh sửa hình ảnh, hỗ trợ nhiều định dạng và cung cấp nhiều công cụ vẽ.
 
-3. **Làm thế nào để xử lý nhiều hình dạng trong một hình ảnh?**
-   - Sử dụng `GraphicsPath` Và `Figure` để tổ chức và quản lý nhiều hình dạng một cách hiệu quả.
+**Tôi có thể tùy chỉnh độ sâu màu bằng Aspose.Imaging không?**  
+Có! Bằng cách thiết lập bit trên mỗi pixel bằng cách sử dụng `setBitsPerPixel()`, bạn có thể xác định chất lượng màu sắc của hình ảnh.
 
-4. **Có thể tô các đường dẫn bằng nhiều mẫu khác nhau không?**
-   - Chắc chắn rồi! `HatchBrush` cho phép sử dụng nhiều màu nền, màu tiền cảnh và kiểu tô bóng khác nhau.
+**Làm thế nào để xử lý nhiều hình dạng trong một hình ảnh?**  
+Sử dụng `GraphicsPath` Và `Figure` để tổ chức và quản lý nhiều hình dạng một cách hiệu quả.
 
-5. **Thực hành tốt nhất để lưu hình ảnh trong Aspose.Imaging là gì?**
-   - Đảm bảo đường dẫn tệp chính xác và quản lý tài nguyên hiệu quả bằng cách sử dụng try-with-resources.
+**Có thể tô các đường dẫn bằng nhiều mẫu khác nhau không?**  
+Chắc chắn rồi! `HatchBrush` cho phép sử dụng nhiều màu nền, màu tiền cảnh và kiểu tô bóng khác nhau.
+
+**Thực hành tốt nhất để lưu hình ảnh trong Aspose.Imaging là gì?**  
+Đảm bảo đường dẫn tệp chính xác và quản lý tài nguyên hiệu quả bằng cách sử dụng try-with-resources.
 
 ## Tài nguyên
 

@@ -160,20 +160,20 @@ Hướng dẫn này đã hướng dẫn bạn cách tải, sửa đổi, lưu v�
 
 ## Phần Câu hỏi thường gặp
 
-1. **DICOM là gì?**
-   - DICOM là viết tắt của Digital Imaging and Communications in Medicine (Hình ảnh và truyền thông kỹ thuật số trong y học), một tiêu chuẩn để xử lý, lưu trữ, in ấn và truyền thông tin trong hình ảnh y tế.
+**DICOM là gì?**  
+DICOM là viết tắt của Digital Imaging and Communications in Medicine (Hình ảnh và truyền thông kỹ thuật số trong y học), một tiêu chuẩn để xử lý, lưu trữ, in ấn và truyền thông tin trong hình ảnh y tế.
 
-2. **Tôi có thể chỉnh sửa nhiều tệp DICOM cùng lúc bằng Aspose.Imaging không?**
-   - Có, khả năng xử lý hàng loạt cho phép bạn xử lý nhiều tệp một cách hiệu quả.
+**Tôi có thể chỉnh sửa nhiều tệp DICOM cùng lúc bằng Aspose.Imaging không?**  
+Có, khả năng xử lý hàng loạt cho phép bạn xử lý nhiều tệp một cách hiệu quả.
 
-3. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Imaging?**
-   - Ghé thăm [Trang cấp phép Aspose](https://purchase.aspose.com/buy) để mua hoặc yêu cầu cấp giấy phép tạm thời.
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Imaging?**  
+Ghé thăm [Trang cấp phép Aspose](https://purchase.aspose.com/buy) để mua hoặc yêu cầu cấp giấy phép tạm thời.
 
-4. **Một số vấn đề thường gặp khi làm việc với siêu dữ liệu DICOM là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác, định dạng dữ liệu không khớp và quyền không đủ.
+**Một số vấn đề thường gặp khi làm việc với siêu dữ liệu DICOM là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác, định dạng dữ liệu không khớp và quyền không đủ.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Imaging ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/imaging/net/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Imaging ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/imaging/net/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Imaging cho .NET](https://reference.aspose.com/imaging/net/)

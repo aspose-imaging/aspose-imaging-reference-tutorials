@@ -161,11 +161,15 @@ Ya domina los fundamentos del uso de Aspose.Imaging para .NET para cargar, recor
 - Explore características adicionales de Aspose.Imaging para casos de uso más avanzados.
 ¿Listo para llevar tus habilidades al siguiente nivel? Sumérgete en el completo [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/) Para más información y ejemplos.
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Imaging y por qué debería usarlo?**
-   - Aspose.Imaging proporciona una biblioteca sólida para el procesamiento de imágenes en aplicaciones .NET, que ofrece funciones como conversión de formato, manipulación y optimización.
-2. **¿Cómo manejo diferentes formatos de archivos con Aspose.Imaging?**
-   - Utilice clases específicas (por ejemplo, `OdImage`) para comprobar y procesar distintos tipos de archivos de forma adecuada.
-3. **¿Puedo utilizar Aspose.Imaging para el procesamiento por lotes de imágenes?**
-   - Sí, puedes automatizar la carga, el procesamiento y el guardado de varias imágenes en un bucle o utilizando tareas paralelas.
-4. **¿Cuáles son las mejores prácticas para la gestión de memoria con Aspose.Imaging?**
-   - Deseche los objetos de imagen rápidamente después de su uso para liberar recursos.
+
+**¿Qué es Aspose.Imaging y por qué debería usarlo?**  
+Aspose.Imaging proporciona una biblioteca sólida para el procesamiento de imágenes en aplicaciones .NET, que ofrece funciones como conversión de formato, manipulación y optimización.
+
+**¿Cómo manejo diferentes formatos de archivos con Aspose.Imaging?**  
+Utilice clases específicas (por ejemplo, `OdImage`) para comprobar y procesar distintos tipos de archivos de forma adecuada.
+
+**¿Puedo utilizar Aspose.Imaging para el procesamiento por lotes de imágenes?**  
+Sí, puedes automatizar la carga, el procesamiento y el guardado de varias imágenes en un bucle o utilizando tareas paralelas.
+
+**¿Cuáles son las mejores prácticas para la gestión de memoria con Aspose.Imaging?**  
+Deseche los objetos de imagen rápidamente después de su uso para liberar recursos.

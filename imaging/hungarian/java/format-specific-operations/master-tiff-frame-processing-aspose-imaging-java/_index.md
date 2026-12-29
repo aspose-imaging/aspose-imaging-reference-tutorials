@@ -138,20 +138,20 @@ Mostanra már alaposan ismerned kell a TIFF képek betöltésének és az egyes 
 
 ## GYIK szekció
 
-1. **Mi a TIFF képkockák PNG formátumban történő mentésének elsődleges felhasználási esete?**
-   - Ideális olyan helyzetekben, amikor egyedi képkockák elemzésére vagy megjelenítésére van szükség, például orvosi képalkotáshoz és dokumentumkezeléshez.
+**Mi a TIFF képkockák PNG formátumban történő mentésének elsődleges felhasználási esete?**  
+Ideális olyan helyzetekben, amikor egyedi képkockák elemzésére vagy megjelenítésére van szükség, például orvosi képalkotáshoz és dokumentumkezeléshez.
 
-2. **Hogyan kezelhetek hatékonyan nagy TIFF fájlokat az Aspose.Imaging segítségével?**
-   - Használja a kötegelt feldolgozást és optimalizálja a memóriahasználatot a „try-with-resources” (try-with-resources) kihasználásával.
+**Hogyan kezelhetek hatékonyan nagy TIFF fájlokat az Aspose.Imaging segítségével?**  
+Használja a kötegelt feldolgozást és optimalizálja a memóriahasználatot a „try-with-resources” (try-with-resources) kihasználásával.
 
-3. **Testreszabhatom a kimeneti PNG minőségét képkockák mentésekor?**
-   - Igen, állítsa be `PngOptions` beállítások a tömörítés és a képminőség finomhangolásához.
+**Testreszabhatom a kimeneti PNG minőségét képkockák mentésekor?**  
+Igen, állítsa be `PngOptions` beállítások a tömörítés és a képminőség finomhangolásához.
 
-4. **Lehetséges automatizálni a TIFF képkockák kinyerését tömeges fájlok esetén?**
-   - Természetesen kötegelt feldolgozást is végezhetsz szkriptekkel az Aspose.Imaging robusztus API-jaival.
+**Lehetséges automatizálni a TIFF képkockák kinyerését tömeges fájlok esetén?**  
+Természetesen kötegelt feldolgozást is végezhetsz szkriptekkel az Aspose.Imaging robusztus API-jaival.
 
-5. **Hogyan szerezhetek ideiglenes licencet az Aspose.Imaginghez?**
-   - Látogatás [Az Aspose ideiglenes engedély oldala](https://purchase.aspose.com/temporary-license/) hogy gyorsan jelentkezhess és elkezdhesd.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Imaginghez?**  
+Látogatás [Az Aspose ideiglenes engedély oldala](https://purchase.aspose.com/temporary-license/) hogy gyorsan jelentkezhess és elkezdhesd.
 
 ## Erőforrás
 

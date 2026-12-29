@@ -194,16 +194,20 @@ Alkalmazd ezeket a megoldásokat még ma a projektjeidben!
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Imaging for .NET-et?**
-   - Használja a .NET CLI-t, a Package Manager konzolt vagy a NuGet Package Manager felhasználói felületét a fent leírtak szerint.
-2. **Átméretezhetem a képeket minőségromlás nélkül?**
-   - Igen, a kiváló minőségű újramintavételezési módszerek használata minimális képminőség-romlást biztosít.
-3. **Milyen fájlformátumokat támogat az Aspose.Imaging?**
-   - Számos formátumot támogat, beleértve a WebP-t, JPEG-et, PNG-t és egyebeket.
-4. **Hogyan szerezhetek ingyenes próbalicencet az Aspose.Imaginghez?**
-   - Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérvényezni.
-5. **Lehetséges a képfeldolgozás automatizálása kötegelt módban?**
-   - Igen, programozottan több képet is feldolgozhatsz fájlokon keresztüli iterációval és transzformációk alkalmazásával.
+**Hogyan telepíthetem az Aspose.Imaging for .NET-et?**  
+Használja a .NET CLI-t, a Package Manager konzolt vagy a NuGet Package Manager felhasználói felületét a fent leírtak szerint.
+
+**Átméretezhetem a képeket minőségromlás nélkül?**  
+Igen, a kiváló minőségű újramintavételezési módszerek használata minimális képminőség-romlást biztosít.
+
+**Milyen fájlformátumokat támogat az Aspose.Imaging?**  
+Számos formátumot támogat, beleértve a WebP-t, JPEG-et, PNG-t és egyebeket.
+
+**Hogyan szerezhetek ingyenes próbalicencet az Aspose.Imaginghez?**  
+Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérvényezni.
+
+**Lehetséges a képfeldolgozás automatizálása kötegelt módban?**  
+Igen, programozottan több képet is feldolgozhatsz fájlokon keresztüli iterációval és transzformációk alkalmazásával.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/)

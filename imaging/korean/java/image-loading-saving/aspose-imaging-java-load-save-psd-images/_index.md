@@ -166,20 +166,20 @@ Aspose.Imaging for Java를 사용하여 이미지를 로드하고, 저장 옵션
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Imaging이란 무엇인가요?**
-   - PSD를 포함한 다양한 형식을 지원하는 포괄적인 이미지 처리 라이브러리입니다.
+**Java용 Aspose.Imaging이란 무엇인가요?**  
+PSD를 포함한 다양한 형식을 지원하는 포괄적인 이미지 처리 라이브러리입니다.
 
-2. **Maven이나 Gradle로 Aspose.Imaging을 설정하려면 어떻게 해야 하나요?**
-   - 지정된 종속성을 추가하세요 `pom.xml` 또는 `build.gradle`.
+**Maven이나 Gradle로 Aspose.Imaging을 설정하려면 어떻게 해야 하나요?**  
+지정된 종속성을 추가하세요 `pom.xml` 또는 `build.gradle`.
 
-3. **이 방법을 사용하면 BMP 형식이 아닌 다른 이미지도 저장할 수 있나요?**
-   - 네, Aspose.Imaging은 로딩 및 저장을 위한 다양한 이미지 형식을 지원합니다.
+**이 방법을 사용하면 BMP 형식이 아닌 다른 이미지도 저장할 수 있나요?**  
+네, Aspose.Imaging은 로딩 및 저장을 위한 다양한 이미지 형식을 지원합니다.
 
-4. **저장하는 동안 IOException이 발생하면 어떻게 되나요?**
-   - 출력 디렉토리가 쓰기 가능한지 확인하고 파일 권한을 확인하세요.
+**저장하는 동안 IOException이 발생하면 어떻게 되나요?**  
+출력 디렉토리가 쓰기 가능한지 확인하고 파일 권한을 확인하세요.
 
-5. **장기 사용 라이센스는 어디서 구할 수 있나요?**
-   - 에서 구매 [Aspose 웹사이트](https://purchase.aspose.com/buy) 또는 임시 시험 라이센스를 요청하세요.
+**장기 사용 라이센스는 어디서 구할 수 있나요?**  
+에서 구매 [Aspose 웹사이트](https://purchase.aspose.com/buy) 또는 임시 시험 라이센스를 요청하세요.
 
 ## 자원
 

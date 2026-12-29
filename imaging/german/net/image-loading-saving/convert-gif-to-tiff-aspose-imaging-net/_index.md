@@ -128,20 +128,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie einzelne Frames eines GIFs mit Asp
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Imaging für .NET?**
-   - Es handelt sich um eine leistungsstarke Bildverarbeitungsbibliothek, die verschiedene Formate unterstützt und erweiterte Bearbeitungsfunktionen bietet.
-   
-2. **Wie kann ich Aspose.Imaging vor dem Kauf testen?**
-   - Sie können eine kostenlose Testversion herunterladen von der [Aspose-Website](https://releases.aspose.com/imaging/net/).
+**Was ist Aspose.Imaging für .NET?**  
+Es handelt sich um eine leistungsstarke Bildverarbeitungsbibliothek, die verschiedene Formate unterstützt und erweiterte Bearbeitungsfunktionen bietet.
 
-3. **Kann ich mit dieser Bibliothek mehrere GIFs gleichzeitig verarbeiten?**
-   - Ja, Stapelverarbeitung ist durch Iteration über Bildverzeichnisse möglich.
+**Wie kann ich Aspose.Imaging vor dem Kauf testen?**  
+Sie können eine kostenlose Testversion herunterladen von der [Aspose-Website](https://releases.aspose.com/imaging/net/).
 
-4. **Welche Formate unterstützt Aspose.Imaging außer GIF und TIFF?**
-   - Es unterstützt eine Vielzahl von Formaten, darunter JPEG, PNG, BMP und mehr.
+**Kann ich mit dieser Bibliothek mehrere GIFs gleichzeitig verarbeiten?**  
+Ja, Stapelverarbeitung ist durch Iteration über Bildverzeichnisse möglich.
 
-5. **Wie gehe ich mit Fehlern bei der Verwendung von Aspose.Imaging um?**
-   - Verwenden Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten und sicherzustellen, dass Sie für Fehlerbehebungen über die neueste Bibliotheksversion verfügen.
+**Welche Formate unterstützt Aspose.Imaging außer GIF und TIFF?**  
+Es unterstützt eine Vielzahl von Formaten, darunter JPEG, PNG, BMP und mehr.
+
+**Wie gehe ich mit Fehlern bei der Verwendung von Aspose.Imaging um?**  
+Verwenden Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten und sicherzustellen, dass Sie für Fehlerbehebungen über die neueste Bibliotheksversion verfügen.
 
 ## Ressourcen
 

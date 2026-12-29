@@ -141,20 +141,21 @@ File.Delete(Path.Combine(dataDir, "ball.png")); // 必要に応じて元のフ�
 次のステップとして、Aspose.Imaging の他の高度な機能を試したり、これらの機能を大規模なアプリケーションに統合したりすることを検討してください。
 
 ## FAQセクション
-**1. Aspose.Imaging for .NET とは何ですか?**
-- これは、.NET 環境で包括的な画像操作機能を提供するライブラリです。
 
-**2. Aspose.Imaging をインストールするにはどうすればよいですか?**
-- 上記のように、.NET CLI、パッケージ マネージャー、または NuGet UI 経由でインストールします。
+**1. Aspose.Imaging for .NET とは何ですか?**  
+これは、.NET 環境で包括的な画像操作機能を提供するライブラリです。
 
-**3. Aspose.Imaging を商用プロジェクトに使用できますか?**
-- はい、ただし無料試用期間後にライセンスを購入する必要があります。
+**2. Aspose.Imaging をインストールするにはどうすればよいですか?**  
+上記のように、.NET CLI、パッケージ マネージャー、または NuGet UI 経由でインストールします。
 
-**4. Aspose.Imaging はどのような画像形式をサポートしていますか?**
-- PNG、JPEG、BMP などさまざまな形式をサポートしています。
+**3. Aspose.Imaging を商用プロジェクトに使用できますか?**  
+はい、ただし無料試用期間後にライセンスを購入する必要があります。
 
-**5. Aspose.Imaging を使用して画像から透かしを削除するにはどうすればよいですか?**
-- 使用 `ContentAwareFillWatermarkOptions` グラフィック マスクを使用して、不要な透かしをターゲットにして削除します。
+**4. Aspose.Imaging はどのような画像形式をサポートしていますか?**  
+PNG、JPEG、BMP などさまざまな形式をサポートしています。
+
+**5. Aspose.Imaging を使用して画像から透かしを削除するにはどうすればよいですか?**  
+使用 `ContentAwareFillWatermarkOptions` グラフィック マスクを使用して、不要な透かしをターゲットにして削除します。
 
 ## リソース
 - **ドキュメント**： [Aspose.Imaging .NET リファレンス](https://reference.aspose.com/imaging/net/)

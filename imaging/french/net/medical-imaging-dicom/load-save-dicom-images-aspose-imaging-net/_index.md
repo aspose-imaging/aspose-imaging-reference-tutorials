@@ -105,16 +105,22 @@ File.Delete(Path.Combine(dataDir, "output.png"));
 En suivant ce tutoriel, vous avez appris à charger et enregistrer des images DICOM avec Aspose.Imaging pour .NET. Ces fonctionnalités sont particulièrement utiles dans les applications de santé, permettant une gestion plus flexible des images.
 Pour une exploration plus approfondie, envisagez d'approfondir les fonctionnalités supplémentaires offertes par la bibliothèque Aspose.Imaging, telles que la manipulation d'images ou les techniques de compression.
 ## Section FAQ
-**Q1 : Comment gérer efficacement les fichiers DICOM volumineux ?**  
-A1 : Utilisez des méthodes économes en mémoire et un traitement de flux pour gérer efficacement les ressources.
-**Q2 : Puis-je convertir d’autres formats d’images médicales à l’aide d’Aspose.Imaging ?**  
-A2 : Oui, la bibliothèque prend en charge plusieurs formats d’image au-delà de DICOM.
-**Q3 : Quelles sont les erreurs courantes lors du chargement d’images ?**  
-A3 : Les problèmes courants incluent des chemins de fichiers incorrects et des dépendances manquantes. Assurez-vous que votre configuration est correcte.
-**Q4 : Comment puis-je optimiser davantage les performances des applications à grande échelle ?**  
-A4 : Pensez à utiliser le traitement asynchrone et à optimiser les paramètres du récupérateur de mémoire .NET.
-**Q5 : Existe-t-il un support pour les environnements basés sur le cloud avec Aspose.Imaging ?**  
-A5 : Oui, Aspose.Imaging prend en charge les environnements cloud, permettant l’intégration dans diverses plates-formes SaaS.
+
+**Q1: Comment gérer efficacement les fichiers DICOM volumineux ?**  
+A1: Utilisez des méthodes économes en mémoire et un traitement de flux pour gérer efficacement les ressources.
+
+**Q2: Puis-je convertir d’autres formats d’images médicales à l’aide d’Aspose.Imaging ?**  
+A2: Oui, la bibliothèque prend en charge plusieurs formats d’image au-delà de DICOM.
+
+**Q3: Quelles sont les erreurs courantes lors du chargement d’images ?**  
+A3: Les problèmes courants incluent des chemins de fichiers incorrects et des dépendances manquantes. Assurez-vous que votre configuration est correcte.
+
+**Q4: Comment puis-je optimiser davantage les performances des applications à grande échelle ?**  
+A4: Pensez à utiliser le traitement asynchrone et à optimiser les paramètres du récupérateur de mémoire .NET.
+
+**Q5: Existe-t-il un support pour les environnements basés sur le cloud avec Aspose.Imaging ?**  
+A5: Oui, Aspose.Imaging prend en charge les environnements cloud, permettant l’intégration dans diverses plates-formes SaaS.
+
 ## Ressources
 - [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - [Télécharger Aspose.Imaging](https://releases.aspose.com/imaging/net/)

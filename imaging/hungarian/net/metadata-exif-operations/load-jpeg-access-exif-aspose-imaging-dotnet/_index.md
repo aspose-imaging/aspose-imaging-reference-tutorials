@@ -144,20 +144,20 @@ Következő lépésként érdemes lehet az Aspose.Imaging könyvtár további fu
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Imaging-et ASP.NET Core-ral?**
-- Igen! Az Aspose.Imaging kompatibilis számos .NET keretrendszerrel, beleértve az ASP.NET Core-t is.
+**1. kérdés: Használhatom az Aspose.Imaging-et ASP.NET Core-ral?**  
+Igen! Az Aspose.Imaging kompatibilis számos .NET keretrendszerrel, beleértve az ASP.NET Core-t is.
 
-**2. kérdés: Hogyan kezelhetem az EXIF adatok nélküli képeket?**
-- Ellenőrizze `null` a `exif` objektum a kivételek elkerülése érdekében nem létező metaadatok elérésekor.
+**2. kérdés: Hogyan kezelhetem az EXIF adatok nélküli képeket?**  
+Ellenőrizze `null` a `exif` objektum a kivételek elkerülése érdekében nem létező metaadatok elérésekor.
 
-**3. kérdés: Van-e méretkorlát az Aspose.Imaging által feldolgozható képekre vonatkozóan?**
-- Bár az Aspose.Imaging hatékonyan kezeli a nagy fájlokat, a feldolgozás során vegye figyelembe a környezet memóriakorlátait.
+**3. kérdés: Van-e méretkorlát az Aspose.Imaging által feldolgozható képekre vonatkozóan?**  
+Bár az Aspose.Imaging hatékonyan kezeli a nagy fájlokat, a feldolgozás során vegye figyelembe a környezet memóriakorlátait.
 
-**4. kérdés: Módosíthatom az EXIF adatokat az Aspose.Imaging segítségével?**
-- Igen, az Aspose.Imaging for .NET segítségével EXIF adatokat is lehet olvasni és írni.
+**4. kérdés: Módosíthatom az EXIF adatokat az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging for .NET segítségével EXIF adatokat is lehet olvasni és írni.
 
-**5. kérdés: Hogyan oldhatom meg a telepítési problémákat?**
-- Győződjön meg arról, hogy az Aspose.Imaging és a .NET környezet kompatibilis verzióit használja. A konkrét hibaüzeneteket a hivatalos dokumentációban vagy fórumokon találja.
+**5. kérdés: Hogyan oldhatom meg a telepítési problémákat?**  
+Győződjön meg arról, hogy az Aspose.Imaging és a .NET környezet kompatibilis verzióit használja. A konkrét hibaüzeneteket a hivatalos dokumentációban vagy fórumokon találja.
 
 ## Erőforrás
 

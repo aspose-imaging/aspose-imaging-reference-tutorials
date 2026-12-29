@@ -175,20 +175,20 @@ try (JpegImage image = (JpegImage) Image.load("YOUR_DOCUMENT_DIRECTORY/aspose-lo
 
 ## 常见问题解答部分
 
-1. **Aspose.Imaging for Java 的最新版本是什么？**  
-   - 撰写本文时的最新版本是 25.5，但请查看官方网站以获取更新。
+**Aspose.Imaging for Java 的最新版本是什么？**  
+撰写本文时的最新版本是 25.5，但请查看官方网站以获取更新。
 
-2. **如何在 Java 中有效处理大型图像文件？**  
-   - 使用节省内存的技术，例如分块处理图像和谨慎管理资源。
+**如何在 Java 中有效处理大型图像文件？**  
+使用节省内存的技术，例如分块处理图像和谨慎管理资源。
 
-3. **Aspose.Imaging 可以与其他 Java 框架一起使用吗？**  
-   - 是的，它与 Spring Boot、Java EE 和其他产品很好地集成。
+**Aspose.Imaging 可以与其他 Java 框架一起使用吗？**  
+是的，它与 Spring Boot、Java EE 和其他产品很好地集成。
 
-4. **Aspose.Imaging 有哪些许可证选项？**  
-   - 您可以获得临时许可证进行评估，或购买完整许可证用于生产用途。
+**Aspose.Imaging 有哪些许可证选项？**  
+您可以获得临时许可证进行评估，或购买完整许可证用于生产用途。
 
-5. **如果遇到问题，我可以在哪里找到支持？**  
-   - 访问 [Aspose 论坛](https://forum.aspose.com/c/imaging/14) 获得社区和官方支持。
+**如果遇到问题，我可以在哪里找到支持？**  
+访问 [Aspose 论坛](https://forum.aspose.com/c/imaging/14) 获得社区和官方支持。
 
 ## 资源
 

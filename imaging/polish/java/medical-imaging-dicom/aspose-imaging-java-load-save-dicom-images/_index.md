@@ -155,20 +155,20 @@ tym samouczku nauczyłeś się, jak ładować i zapisywać obrazy DICOM przy uż
 
 ### Często zadawane pytania dotyczące Aspose.Imaging dla Java
 
-1. **Jakie są wymagania systemowe dla korzystania z Aspose.Imaging?**
-   - Wymagany jest JDK 8 lub nowszy.
-   
-2. **Czy mogę używać Aspose.Imaging bez licencji?**
-   - Tak, ale z ograniczeniami funkcjonalności.
+**Jakie są wymagania systemowe dla korzystania z Aspose.Imaging?**  
+Wymagany jest JDK 8 lub nowszy.
 
-3. **Jak wydajnie obsługiwać duże pliki DICOM?**
-   - Zoptymalizuj wykorzystanie pamięci poprzez odpowiednie zarządzanie zasobami.
+**Czy mogę używać Aspose.Imaging bez licencji?**  
+Tak, ale z ograniczeniami funkcjonalności.
 
-4. **Do jakich formatów mogę konwertować obrazy DICOM za pomocą Aspose.Imaging?**
-   - Obsługuje różne formaty, takie jak PNG, JPEG, BMP itp.
+**Jak wydajnie obsługiwać duże pliki DICOM?**  
+Zoptymalizuj wykorzystanie pamięci poprzez odpowiednie zarządzanie zasobami.
 
-5. **Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Imaging dla Java?**
-   - Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/imaging/java/).
+**Do jakich formatów mogę konwertować obrazy DICOM za pomocą Aspose.Imaging?**  
+Obsługuje różne formaty, takie jak PNG, JPEG, BMP itp.
+
+**Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Imaging dla Java?**  
+Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/imaging/java/).
 
 ## Zasoby
 

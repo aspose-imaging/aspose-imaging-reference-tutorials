@@ -148,16 +148,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menyimpan gambar raste
 Siap menerapkan teknik ini? Cobalah terapkan pada proyek Anda dan rasakan manfaatnya secara langsung!
 
 ## Bagian FAQ
-1. **Apa itu Kompresi AdobeDeflate?**
-   - Suatu metode untuk mengurangi ukuran berkas TIFF dengan tetap menjaga kualitas, menggunakan kombinasi kompresi Lempel-Ziv-Welch (LZW) dan penyandian panjang proses.
-2. **Bisakah saya menggunakan Aspose.Imaging dengan format gambar lain?**
-   - Ya, Aspose.Imaging mendukung berbagai format gambar termasuk JPEG, PNG, BMP, GIF, dan banyak lagi.
-3. **Bagaimana cara memulai uji coba gratis Aspose.Imaging?**
-   - Unduh versi gratis dari [Halaman Rilis Aspose](https://releases.aspose.com/imaging/net/).
-4. **Apa sajakah praktik terbaik untuk menggunakan Aspose.Imaging dalam aplikasi .NET?**
-   - Selalu buang objek gambar untuk mengelola memori secara efisien dan memanfaatkan kemampuan pemrosesan asinkron .NET.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Imaging?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/imaging/net/) untuk panduan dan contoh terperinci.
+
+**Apa itu Kompresi AdobeDeflate?**  
+Suatu metode untuk mengurangi ukuran berkas TIFF dengan tetap menjaga kualitas, menggunakan kombinasi kompresi Lempel-Ziv-Welch (LZW) dan penyandian panjang proses.
+
+**Bisakah saya menggunakan Aspose.Imaging dengan format gambar lain?**  
+Ya, Aspose.Imaging mendukung berbagai format gambar termasuk JPEG, PNG, BMP, GIF, dan banyak lagi.
+
+**Bagaimana cara memulai uji coba gratis Aspose.Imaging?**  
+Unduh versi gratis dari [Halaman Rilis Aspose](https://releases.aspose.com/imaging/net/).
+
+**Apa sajakah praktik terbaik untuk menggunakan Aspose.Imaging dalam aplikasi .NET?**  
+Selalu buang objek gambar untuk mengelola memori secara efisien dan memanfaatkan kemampuan pemrosesan asinkron .NET.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Imaging?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/imaging/net/) untuk panduan dan contoh terperinci.
 
 ## Sumber daya
 - **Dokumentasi:** [Pelajari lebih lanjut](https://reference.aspose.com/imaging/net/)

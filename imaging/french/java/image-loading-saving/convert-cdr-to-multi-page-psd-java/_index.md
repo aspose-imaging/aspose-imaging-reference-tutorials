@@ -179,20 +179,20 @@ Dans ce tutoriel, nous avons découvert comment utiliser Aspose.Imaging pour Jav
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging pour Java ?**
-   - Une puissante bibliothèque de traitement d'image qui prend en charge divers formats de fichiers, permettant des opérations avancées dans les applications Java.
+**Qu'est-ce qu'Aspose.Imaging pour Java ?**  
+Une puissante bibliothèque de traitement d'image qui prend en charge divers formats de fichiers, permettant des opérations avancées dans les applications Java.
 
-2. **Comment gérer les problèmes de licence avec Aspose.Imaging ?**
-   - Vous pouvez commencer avec un essai gratuit en appliquant une licence temporaire à partir du [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/).
+**Comment gérer les problèmes de licence avec Aspose.Imaging ?**  
+Vous pouvez commencer avec un essai gratuit en appliquant une licence temporaire à partir du [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **Aspose.Imaging peut-il traiter de très grandes images ?**
-   - Oui, mais pensez à optimiser votre flux de travail pour gérer efficacement l’utilisation de la mémoire.
+**Aspose.Imaging peut-il traiter de très grandes images ?**  
+Oui, mais pensez à optimiser votre flux de travail pour gérer efficacement l’utilisation de la mémoire.
 
-4. **Aspose.Imaging prend-il en charge d’autres formats de fichiers pour la conversion ?**
-   - Absolument ! Il prend en charge une large gamme de formats d'image, au-delà des formats CDR et PSD.
+**Aspose.Imaging prend-il en charge d’autres formats de fichiers pour la conversion ?**  
+Absolument ! Il prend en charge une large gamme de formats d'image, au-delà des formats CDR et PSD.
 
-5. **Comment puis-je résoudre les problèmes de chargement ou d’enregistrement d’images ?**
-   - Vérifiez le [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14) pour des solutions courantes et assurez-vous que la version de votre bibliothèque est à jour.
+**Comment puis-je résoudre les problèmes de chargement ou d’enregistrement d’images ?**  
+Vérifiez le [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14) pour des solutions courantes et assurez-vous que la version de votre bibliothèque est à jour.
 
 ## Ressources
 

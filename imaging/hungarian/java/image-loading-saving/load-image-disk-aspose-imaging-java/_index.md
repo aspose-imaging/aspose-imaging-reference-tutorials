@@ -150,25 +150,20 @@ Készen állsz arra, hogy továbbfejleszd a képességeidet? Próbáld ki ezt a 
 
 ## GYIK szekció
 
-1. **Milyen rendszerkövetelmények vannak az Aspose.Imaging Java-ban való használatához?**
+**Milyen rendszerkövetelmények vannak az Aspose.Imaging Java-ban való használatához?**  
+Győződjön meg róla, hogy JDK 8 vagy újabb verzió, és kompatibilis IDE van beállítva a gépén.
 
-   Győződjön meg róla, hogy JDK 8 vagy újabb verzió, és kompatibilis IDE van beállítva a gépén.
+**Betölthetek képeket különböző formátumokból az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging különféle képformátumokat támogat, például BMP, JPEG, PNG, GIF stb.
 
-2. **Betölthetek képeket különböző formátumokból az Aspose.Imaging segítségével?**
+**Hogyan kezeljem a kivételeket, ha egy kép betöltése sikertelen?**  
+A try-catch blokkok segítségével szabályosan kezelheti a „fájl nem található” hibákat vagy más IO-problémákat.
 
-   Igen, az Aspose.Imaging különféle képformátumokat támogat, például BMP, JPEG, PNG, GIF stb.
+**Lehetséges az Aspose.Imaging integrálása felhőszolgáltatásokkal?**  
+Igen, az Aspose.Imaging API-kat felhőalapú tárolási megoldásokkal együtt használhatja a fokozott skálázhatóság érdekében.
 
-3. **Hogyan kezeljem a kivételeket, ha egy kép betöltése sikertelen?**
-
-   A try-catch blokkok segítségével szabályosan kezelheti a „fájl nem található” hibákat vagy más IO-problémákat.
-
-4. **Lehetséges az Aspose.Imaging integrálása felhőszolgáltatásokkal?**
-
-   Igen, az Aspose.Imaging API-kat felhőalapú tárolási megoldásokkal együtt használhatja a fokozott skálázhatóság érdekében.
-
-5. **Milyen előnyei vannak az Aspose.Imaging ideiglenes licencének használatának?**
-
-   Az ideiglenes licenc vízjelek nélkül biztosít hozzáférést az összes funkcióhoz, lehetővé téve az alapos tesztelést a vásárlás előtt.
+**Milyen előnyei vannak az Aspose.Imaging ideiglenes licencének használatának?**  
+Az ideiglenes licenc vízjelek nélkül biztosít hozzáférést az összes funkcióhoz, lehetővé téve az alapos tesztelést a vásárlás előtt.
 
 ## Erőforrás
 

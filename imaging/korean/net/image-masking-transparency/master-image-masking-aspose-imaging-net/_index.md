@@ -173,16 +173,21 @@ RasterImage image = (RasterImage)Image.Load(Path.Combine(dataDir, "src.png"));
 이제 Aspose.Imaging for .NET을 사용하여 이미지 마스크를 생성하고 조작하는 방법을 확실히 이해하셨을 것입니다. 이 강력한 도구는 프로젝트를 크게 향상시킬 수 있는 다양한 기능을 제공합니다. 설명서를 계속 살펴보고 다양한 설정을 실험하며 실력을 더욱 향상시키세요.
 
 ## FAQ 섹션
-1. **Aspose.Imaging이란 무엇인가요?**
-   - .NET 애플리케이션에서 이미지 조작을 위한 포괄적인 라이브러리입니다.
-2. **Aspose.Imaging을 시작하려면 어떻게 해야 하나요?**
-   - 위에 표시된 대로 NuGet을 통해 설치하고, 라이선스를 설정한 다음 코딩을 시작합니다.
-3. **Aspose.Imaging을 모든 플랫폼에서 사용할 수 있나요?**
-   - 네, 다양한 .NET 환경과 호환됩니다.
-4. **마스크 작동이 느리면 어떻게 되나요?**
-   - 설정을 최적화하고 효율적인 리소스 관리를 보장합니다.
-5. **더 많은 정보는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose.Imaging 문서](https://reference.aspose.com/imaging/net/).
+
+**Aspose.Imaging이란 무엇인가요?**  
+.NET 애플리케이션에서 이미지 조작을 위한 포괄적인 라이브러리입니다.
+
+**Aspose.Imaging을 시작하려면 어떻게 해야 하나요?**  
+위에 표시된 대로 NuGet을 통해 설치하고, 라이선스를 설정한 다음 코딩을 시작합니다.
+
+**Aspose.Imaging을 모든 플랫폼에서 사용할 수 있나요?**  
+네, 다양한 .NET 환경과 호환됩니다.
+
+**마스크 작동이 느리면 어떻게 되나요?**  
+설정을 최적화하고 효율적인 리소스 관리를 보장합니다.
+
+**더 많은 정보는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose.Imaging 문서](https://reference.aspose.com/imaging/net/).
 
 ## 자원
 - **선적 서류 비치:** [.NET용 Aspose.Imaging](https://reference.aspose.com/imaging/net/)

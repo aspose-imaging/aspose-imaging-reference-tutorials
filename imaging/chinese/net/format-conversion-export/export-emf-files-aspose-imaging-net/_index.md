@@ -151,20 +151,20 @@ image.Save(outputfile + ".webp", new WebPOptions { VectorRasterizationOptions = 
 
 ## 常见问题解答部分
 
-1. **使用 Aspose.Imaging for .NET 有什么好处？**
-   - 它提供了一种强大而灵活的方式来轻松处理各种格式的图像。
+**使用 Aspose.Imaging for .NET 有什么好处？**  
+它提供了一种强大而灵活的方式来轻松处理各种格式的图像。
 
-2. **我可以以批处理模式转换 EMF 文件吗？**
-   - 是的，您可以修改此代码来处理目录中的多个文件。
+**我可以以批处理模式转换 EMF 文件吗？**  
+是的，您可以修改此代码来处理目录中的多个文件。
 
-3. **转换过程中如何处理大型图像文件？**
-   - 考虑使用内存高效的做法并根据需要调整光栅化设置。
+**转换过程中如何处理大型图像文件？**  
+考虑使用内存高效的做法并根据需要调整光栅化设置。
 
-4. **Aspose.Imaging .NET 的系统要求是什么？**
-   - 与 .NET Framework 和 .NET Core/5+/6+ 环境兼容。
+**Aspose.Imaging .NET 的系统要求是什么？**  
+与 .NET Framework 和 .NET Core/5+/6+ 环境兼容。
 
-5. **如果我遇到问题，可以获得支持吗？**
-   - 是的，您可以通过以下方式访问社区论坛和官方支持渠道 [Aspose 支持](https://forum。aspose.com/c/imaging/10).
+**如果我遇到问题，可以获得支持吗？**  
+是的，您可以通过以下方式访问社区论坛和官方支持渠道 [Aspose 支持](https://forum。aspose.com/c/imaging/10).
 
 ## 资源
 

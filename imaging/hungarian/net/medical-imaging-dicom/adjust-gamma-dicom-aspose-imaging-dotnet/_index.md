@@ -111,20 +111,20 @@ Tudásod további bővítéséhez fedezd fel az Aspose.Imaging által kínált e
 
 ## GYIK szekció
 
-1. **Mi a gammakorrekció?**
-   - A gammakorrekció a képek fényerejét és kontrasztját állítja be a jobb vizuális tisztaság érdekében.
+**Mi a gammakorrekció?**  
+A gammakorrekció a képek fényerejét és kontrasztját állítja be a jobb vizuális tisztaság érdekében.
 
-2. **Hogyan telepíthetem az Aspose.Imaging-et?**
-   - Használja a .NET CLI-t, a csomagkezelőt vagy a NuGet felhasználói felületét a jelen útmutatóban leírtak szerint.
+**Hogyan telepíthetem az Aspose.Imaging-et?**  
+Használja a .NET CLI-t, a csomagkezelőt vagy a NuGet felhasználói felületét a jelen útmutatóban leírtak szerint.
 
-3. **A gamma mellett más képtulajdonságokat is tudok állítani?**
-   - Igen, az Aspose.Imaging különféle módszereket kínál a képattribútumok manipulálására.
+**A gamma mellett más képtulajdonságokat is tudok állítani?**  
+Igen, az Aspose.Imaging különféle módszereket kínál a képattribútumok manipulálására.
 
-4. **Milyen licencopciók vannak az Aspose.Imaginghez?**
-   - A lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licencek és a teljes vásárlás.
+**Milyen licencopciók vannak az Aspose.Imaginghez?**  
+A lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licencek és a teljes vásárlás.
 
-5. **Hogyan optimalizálhatom a teljesítményt több kép feldolgozásakor?**
-   - Fontolja meg párhuzamos feladatok és hatékony fájlkezelési gyakorlatok használatát.
+**Hogyan optimalizálhatom a teljesítményt több kép feldolgozásakor?**  
+Fontolja meg párhuzamos feladatok és hatékony fájlkezelési gyakorlatok használatát.
 
 ## Erőforrás
 

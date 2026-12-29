@@ -188,9 +188,12 @@ I den här guiden har vi gått igenom hur man laddar och ändrar storlek på bil
 Redo att testa det? Börja implementera dessa lösningar i dina projekt idag!
 
 ## FAQ-sektion
-1. **Vad används Aspose.Imaging för .NET till?**
-   - Det är ett bibliotek för att ladda, bearbeta och spara bilder i olika format inom .NET-applikationer.
-2. **Kan jag ändra storlek på bilder utan att förlora kvalitet med Aspose.Imaging?**
-   - Ja, genom att välja lämpliga omsamplingsmetoder som Lanczos eller Nearest Neighbor baserat på dina behov.
-3. **Kostar det något att använda Aspose.Imaging för .NET?**
-   - Även om det erbjuder en gratis provperiod kräver långvarig användning att man köper en licens från deras webbplats.
+
+**Vad används Aspose.Imaging för .NET till?**  
+Det är ett bibliotek för att ladda, bearbeta och spara bilder i olika format inom .NET-applikationer.
+
+**Kan jag ändra storlek på bilder utan att förlora kvalitet med Aspose.Imaging?**  
+Ja, genom att välja lämpliga omsamplingsmetoder som Lanczos eller Nearest Neighbor baserat på dina behov.
+
+**Kostar det något att använda Aspose.Imaging för .NET?**  
+Även om det erbjuder en gratis provperiod kräver långvarig användning att man köper en licens från deras webbplats.

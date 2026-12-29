@@ -160,16 +160,20 @@ Bu çözümleri uygulamaya hazır mısınız? Farklı yapılandırmaları deneye
 
 ## SSS Bölümü
 
-1. **Yalnızca belirli kareler için kare süresini nasıl ayarlarım?**
-   - Kullanmak `((GifFrameBlock)image.Pages[frameIndex]).FrameTime = milliseconds;` bireysel kareleri hedeflemek için.
-2. **Başlangıçta lisans olmadan Aspose.Imaging'i kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayın ve daha sonra ihtiyacınıza göre geçici veya tam lisans edinin.
-3. **GIF'lerde döngü sayısı ayarlamanın faydaları nelerdir?**
-   - Tekrarlayan görsel ipuçları için kullanışlı olan bu özellik, animasyonların ne kadar süreyle oynatılacağı konusunda hassas bir kontrol sağlar.
-4. **İşlemden sonra dosyaları programlı olarak silmek mümkün müdür?**
-   - Evet, dosyanın varlığını kontrol edin ve kullanın `File.Delete()` bunları otomatik olarak kaldırmak için.
-5. **Büyük projelerde Aspose.Imaging kullanırken performans açısından nelere dikkat etmeliyim?**
-   - Belleği etkili bir şekilde yöneterek ve .NET yönergelerini izleyerek kaynak kullanımını optimize edin.
+**Yalnızca belirli kareler için kare süresini nasıl ayarlarım?**  
+Kullanmak `((GifFrameBlock)image.Pages[frameIndex]).FrameTime = milliseconds;` bireysel kareleri hedeflemek için.
+
+**Başlangıçta lisans olmadan Aspose.Imaging'i kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayın ve daha sonra ihtiyacınıza göre geçici veya tam lisans edinin.
+
+**GIF'lerde döngü sayısı ayarlamanın faydaları nelerdir?**  
+Tekrarlayan görsel ipuçları için kullanışlı olan bu özellik, animasyonların ne kadar süreyle oynatılacağı konusunda hassas bir kontrol sağlar.
+
+**İşlemden sonra dosyaları programlı olarak silmek mümkün müdür?**  
+Evet, dosyanın varlığını kontrol edin ve kullanın `File.Delete()` bunları otomatik olarak kaldırmak için.
+
+**Büyük projelerde Aspose.Imaging kullanırken performans açısından nelere dikkat etmeliyim?**  
+Belleği etkili bir şekilde yöneterek ve .NET yönergelerini izleyerek kaynak kullanımını optimize edin.
 
 ## Kaynaklar
 

@@ -164,16 +164,21 @@ using (WmfImage image = (WmfImage)Image.Load(dataDir + "File.wmf"))
 下一步可能包括试验 Aspose.Imaging 支持的不同图像格式或针对特定用例（如自动报告生成）优化工作流程。
 
 ## 常见问题解答部分
-1. **什么是 WMF 文件？**
-   - Windows 图元文件 (WMF) 是一种主要用于 Microsoft Windows 应用程序的矢量图形格式。
-2. **我可以使用 Aspose.Imaging 裁剪非矩形形状吗？**
-   - 为了简单起见，Aspose.Imaging 支持矩形裁剪，但您可以在裁剪后遮罩或变换图像。
-3. **如何处理大图像而不耗尽内存？**
-   - 将操作分解为更小的任务并及时处理对象以有效地管理资源。
-4. **Aspose.Imaging 是否与所有 .NET 版本兼容？**
-   - 是的，它支持大多数现代 .NET 平台，包括 .NET Core 和 .NET 5/6。
-5. **图像转换中的光栅化选项是什么？**
-   - 这些设置控制如何将矢量图像渲染为 PNG 或 JPEG 等光栅格式。
+
+**什么是 WMF 文件？**  
+Windows 图元文件 (WMF) 是一种主要用于 Microsoft Windows 应用程序的矢量图形格式。
+
+**我可以使用 Aspose.Imaging 裁剪非矩形形状吗？**  
+为了简单起见，Aspose.Imaging 支持矩形裁剪，但您可以在裁剪后遮罩或变换图像。
+
+**如何处理大图像而不耗尽内存？**  
+将操作分解为更小的任务并及时处理对象以有效地管理资源。
+
+**Aspose.Imaging 是否与所有 .NET 版本兼容？**  
+是的，它支持大多数现代 .NET 平台，包括 .NET Core 和 .NET 5/6。
+
+**图像转换中的光栅化选项是什么？**  
+这些设置控制如何将矢量图像渲染为 PNG 或 JPEG 等光栅格式。
 
 ## 资源
 - **文档**： [Aspose.Imaging for .NET 文档](https://reference.aspose.com/imaging/net/)

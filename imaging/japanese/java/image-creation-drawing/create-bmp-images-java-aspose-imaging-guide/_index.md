@@ -212,20 +212,20 @@ Aspose.Imaging によるパフォーマンスの最適化には次のことが�
 
 ## FAQセクション
 
-1. **Aspose.Imaging とは何ですか?**
-   - BMP、PNG、JPEG など、さまざまな形式の画像を操作するための強力なライブラリです。
+**Aspose.Imaging とは何ですか?**  
+BMP、PNG、JPEG など、さまざまな形式の画像を操作するための強力なライブラリです。
 
-2. **Aspose.Imaging を使用して Java で一時ファイルを管理するにはどうすればよいですか?**
-   - 使用 `File.createTempFile` 作成して `deleteOnExit()` 削除をスケジュールします。
+**Aspose.Imaging を使用して Java で一時ファイルを管理するにはどうすればよいですか?**  
+使用 `File.createTempFile` 作成して `deleteOnExit()` 削除をスケジュールします。
 
-3. **Aspose.Imaging は大きな画像を効率的に処理できますか?**
-   - はい、最適化されたメモリ管理とストリーム処理を通じて可能です。
+**Aspose.Imaging は大きな画像を効率的に処理できますか?**  
+はい、最適化されたメモリ管理とストリーム処理を通じて可能です。
 
-4. **他のライブラリではなく Aspose.Imaging を使用する利点は何ですか?**
-   - 包括的な形式のサポート、高品質の出力、Java アプリケーションとの統合の容易さ。
+**他のライブラリではなく Aspose.Imaging を使用する利点は何ですか?**  
+包括的な形式のサポート、高品質の出力、Java アプリケーションとの統合の容易さ。
 
-5. **Aspose.Imaging for Java に関するその他のリソースはどこで入手できますか?**
-   - 訪問 [Aspose.Imaging ドキュメント](https://reference.aspose.com/imaging/java/) 詳細なガイドと例については、こちらをご覧ください。
+**Aspose.Imaging for Java に関するその他のリソースはどこで入手できますか?**  
+訪問 [Aspose.Imaging ドキュメント](https://reference.aspose.com/imaging/java/) 詳細なガイドと例については、こちらをご覧ください。
 
 ## リソース
 

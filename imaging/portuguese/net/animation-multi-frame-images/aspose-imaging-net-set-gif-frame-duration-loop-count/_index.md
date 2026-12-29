@@ -160,16 +160,20 @@ Pronto para implementar essas soluções? Explore mais, experimentando diferente
 
 ## Seção de perguntas frequentes
 
-1. **Como defino a duração do quadro apenas para quadros específicos?**
-   - Usar `((GifFrameBlock)image.Pages[frameIndex]).FrameTime = milliseconds;` para atingir quadros individuais.
-2. **Posso usar o Aspose.Imaging sem uma licença inicialmente?**
-   - Sim, comece com uma avaliação gratuita e depois obtenha uma licença temporária ou completa, conforme necessário.
-3. **Quais são os benefícios de definir contagens de loop em GIFs?**
-   - Ele permite controle preciso sobre a duração da reprodução das animações, o que é útil para sinais visuais repetitivos.
-4. **É possível excluir arquivos programaticamente após o processamento?**
-   - Sim, verifique a existência e o uso do arquivo `File.Delete()` para removê-los automaticamente.
-5. **O que devo considerar em termos de desempenho ao usar o Aspose.Imaging em projetos grandes?**
-   - Otimize o uso de recursos gerenciando a memória de forma eficaz e seguindo as diretrizes do .NET.
+**Como defino a duração do quadro apenas para quadros específicos?**  
+Usar `((GifFrameBlock)image.Pages[frameIndex]).FrameTime = milliseconds;` para atingir quadros individuais.
+
+**Posso usar o Aspose.Imaging sem uma licença inicialmente?**  
+Sim, comece com uma avaliação gratuita e depois obtenha uma licença temporária ou completa, conforme necessário.
+
+**Quais são os benefícios de definir contagens de loop em GIFs?**  
+Ele permite controle preciso sobre a duração da reprodução das animações, o que é útil para sinais visuais repetitivos.
+
+**É possível excluir arquivos programaticamente após o processamento?**  
+Sim, verifique a existência e o uso do arquivo `File.Delete()` para removê-los automaticamente.
+
+**O que devo considerar em termos de desempenho ao usar o Aspose.Imaging em projetos grandes?**  
+Otimize o uso de recursos gerenciando a memória de forma eficaz e seguindo as diretrizes do .NET.
 
 ## Recursos
 

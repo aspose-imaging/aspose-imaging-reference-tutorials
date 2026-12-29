@@ -128,20 +128,20 @@ Bu çözümü bugün projelerinize uygulamayı deneyin!
 
 ## SSS Bölümü
 
-1. **Veri Kurtarma Modu Nedir?**
-   - Bu, Aspose.Imaging'in hasarlı görüntü verilerini nasıl kurtarmaya çalışacağını belirtmek için bir seçenektir.
+**Veri Kurtarma Modu Nedir?**  
+Bu, Aspose.Imaging'in hasarlı görüntü verilerini nasıl kurtarmaya çalışacağını belirtmek için bir seçenektir.
 
-2. **Başka arka plan renkleri kullanabilir miyim?**
-   - Evet, herhangi bir renk `Color` sınıf olarak kullanılabilir `DataBackgroundColor`.
+**Başka arka plan renkleri kullanabilir miyim?**  
+Evet, herhangi bir renk `Color` sınıf olarak kullanılabilir `DataBackgroundColor`.
 
-3. **Aspose.Imaging onarılamayacak derecede bozulmuş dosyaları nasıl işler?**
-   - Bozulma çok büyükse elinden geleni yapsa da tüm detayları kurtaramayabilir.
+**Aspose.Imaging onarılamayacak derecede bozulmuş dosyaları nasıl işler?**  
+Bozulma çok büyükse elinden geleni yapsa da tüm detayları kurtaramayabilir.
 
-4. **Diğer resim formatları için destek var mı?**
-   - Evet, Aspose.Imaging JPEG, PNG ve daha fazlası gibi birden fazla formatı destekler.
+**Diğer resim formatları için destek var mı?**  
+Evet, Aspose.Imaging JPEG, PNG ve daha fazlası gibi birden fazla formatı destekler.
 
-5. **Aspose.Imaging hakkında ek kaynakları nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/imaging/java/) veya indirme bölümünü keşfedin [Aspose Yayın Sayfası](https://releases.aspose.com/imaging/java/).
+**Aspose.Imaging hakkında ek kaynakları nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/imaging/java/) veya indirme bölümünü keşfedin [Aspose Yayın Sayfası](https://releases.aspose.com/imaging/java/).
 
 ## Kaynaklar
 

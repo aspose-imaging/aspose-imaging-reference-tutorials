@@ -183,20 +183,20 @@ Pronti a portare i vostri progetti di imaging a un livello superiore? Provate a 
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Imaging per Java?**  
-   Si tratta di una libreria robusta per l'elaborazione e la manipolazione delle immagini nelle applicazioni Java, che supporta vari formati e operazioni.
+**Che cos'è Aspose.Imaging per Java?**  
+Si tratta di una libreria robusta per l'elaborazione e la manipolazione delle immagini nelle applicazioni Java, che supporta vari formati e operazioni.
 
-2. **Come posso impostare Aspose.Imaging nel mio progetto?**  
-   Utilizza le dipendenze Maven o Gradle come mostrato in precedenza per integrarlo perfettamente nel tuo processo di compilazione.
+**Come posso impostare Aspose.Imaging nel mio progetto?**  
+Utilizza le dipendenze Maven o Gradle come mostrato in precedenza per integrarlo perfettamente nel tuo processo di compilazione.
 
-3. **Posso usare Aspose.Imaging senza licenza?**  
-   Sì, puoi iniziare con una prova gratuita, ma per sfruttare tutte le funzionalità, valuta la possibilità di acquistare una licenza temporanea o permanente.
+**Posso usare Aspose.Imaging senza licenza?**  
+Sì, puoi iniziare con una prova gratuita, ma per sfruttare tutte le funzionalità, valuta la possibilità di acquistare una licenza temporanea o permanente.
 
-4. **Cosa sono le immagini vettoriali multipagina?**  
-   Si tratta di file immagine contenenti più pagine di grafica vettoriale, spesso utilizzati in documenti e illustrazioni che richiedono scalabilità.
+**Cosa sono le immagini vettoriali multipagina?**  
+Si tratta di file immagine contenenti più pagine di grafica vettoriale, spesso utilizzati in documenti e illustrazioni che richiedono scalabilità.
 
-5. **Come gestisco le eccezioni durante la creazione di opzioni di rasterizzazione?**  
-   Utilizzare blocchi try-catch per gestire `InstantiationException` E `IllegalAccessException`, garantendo che la tua applicazione rimanga solida.
+**Come gestisco le eccezioni durante la creazione di opzioni di rasterizzazione?**  
+Utilizzare blocchi try-catch per gestire `InstantiationException` E `IllegalAccessException`, garantendo che la tua applicazione rimanga solida.
 
 ## Risorse
 

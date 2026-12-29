@@ -184,20 +184,20 @@ Pronto para implementar essas soluções? Mergulhe no mundo do processamento ava
 
 ## Seção de perguntas frequentes
 
-1. **O que é um arquivo WMF e por que convertê-lo para PNG?**
-   - Um metarquivo do Windows (WMF) armazena gráficos vetoriais para aplicativos Windows. A conversão de WMFs para PNGs garante a compatibilidade entre plataformas.
+**O que é um arquivo WMF e por que convertê-lo para PNG?**  
+Um metarquivo do Windows (WMF) armazena gráficos vetoriais para aplicativos Windows. A conversão de WMFs para PNGs garante a compatibilidade entre plataformas.
 
-2. **Como soluciono erros de carregamento no Aspose.Imaging?**
-   - Certifique-se de que os caminhos dos arquivos estejam corretos e que a biblioteca esteja inicializada corretamente com uma licença válida.
+**Como soluciono erros de carregamento no Aspose.Imaging?**  
+Certifique-se de que os caminhos dos arquivos estejam corretos e que a biblioteca esteja inicializada corretamente com uma licença válida.
 
-3. **Posso converter outros formatos de imagem usando o Aspose.Imaging?**
-   - Sim, o Aspose.Imaging suporta uma ampla variedade de formatos, incluindo JPEG, TIFF, BMP e muito mais.
+**Posso converter outros formatos de imagem usando o Aspose.Imaging?**  
+Sim, o Aspose.Imaging suporta uma ampla variedade de formatos, incluindo JPEG, TIFF, BMP e muito mais.
 
-4. **Quais são as melhores práticas para otimizar o desempenho de conversão?**
-   - Use configurações de rasterização apropriadas e monitore os recursos do sistema durante o processamento em lote.
+**Quais são as melhores práticas para otimizar o desempenho de conversão?**  
+Use configurações de rasterização apropriadas e monitore os recursos do sistema durante o processamento em lote.
 
-5. **Como obtenho suporte se tiver problemas?**
-   - Visite o [Fórum Aspose.Imaging](https://forum.aspose.com/c/imaging/14) para obter suporte da comunidade ou entre em contato com a equipe de suporte profissional.
+**Como obtenho suporte se tiver problemas?**  
+Visite o [Fórum Aspose.Imaging](https://forum.aspose.com/c/imaging/14) para obter suporte da comunidade ou entre em contato com a equipe de suporte profissional.
 
 ## Recursos
 

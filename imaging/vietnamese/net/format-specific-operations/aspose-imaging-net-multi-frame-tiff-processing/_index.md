@@ -145,16 +145,20 @@ Bây giờ bạn đã thành thạo việc tải và lưu khung TIFF bằng Aspo
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý các tệp TIFF lớn như thế nào?**
-   - Chia nhỏ khối lượng công việc xử lý bằng các kỹ thuật quản lý bộ nhớ hiệu quả và cân nhắc sử dụng đa luồng nếu cần.
-2. **Tôi có thể sử dụng phương pháp này để chuyển đổi khung TIFF sang các định dạng khác không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh để chuyển đổi.
-3. **Một số lỗi thường gặp khi tải tệp TIFF là gì?**
-   - Kiểm tra đường dẫn tệp và đảm bảo tệp không bị hỏng hoặc ở định dạng không được hỗ trợ.
-4. **Tôi có thể tối ưu hóa hiệu suất hơn nữa bằng cách nào?**
-   - Sử dụng luồng đệm và xử lý hình ảnh song song nếu phù hợp với trường hợp sử dụng của bạn.
-5. **Có hỗ trợ các định dạng hình ảnh khác ngoài TIFF không?**
-   - Hoàn toàn đúng, Aspose.Imaging hỗ trợ nhiều định dạng như PNG, JPEG, BMP, v.v.
+**Tôi phải xử lý các tệp TIFF lớn như thế nào?**  
+Chia nhỏ khối lượng công việc xử lý bằng các kỹ thuật quản lý bộ nhớ hiệu quả và cân nhắc sử dụng đa luồng nếu cần.
+
+**Tôi có thể sử dụng phương pháp này để chuyển đổi khung TIFF sang các định dạng khác không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh để chuyển đổi.
+
+**Một số lỗi thường gặp khi tải tệp TIFF là gì?**  
+Kiểm tra đường dẫn tệp và đảm bảo tệp không bị hỏng hoặc ở định dạng không được hỗ trợ.
+
+**Tôi có thể tối ưu hóa hiệu suất hơn nữa bằng cách nào?**  
+Sử dụng luồng đệm và xử lý hình ảnh song song nếu phù hợp với trường hợp sử dụng của bạn.
+
+**Có hỗ trợ các định dạng hình ảnh khác ngoài TIFF không?**  
+Hoàn toàn đúng, Aspose.Imaging hỗ trợ nhiều định dạng như PNG, JPEG, BMP, v.v.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

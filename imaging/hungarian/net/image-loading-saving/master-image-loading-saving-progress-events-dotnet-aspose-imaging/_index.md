@@ -201,11 +201,14 @@ Ez az oktatóanyag végigvezetett a képek betöltésének és mentésének megv
 
 ## GYIK szekció
 
-1. **Mi a különbség a képbetöltési és a mentési események között?**
-   - A képbetöltési események nyomon követik a kép lemezről történő olvasását, míg a mentési események figyelik a fájlba írást.
-2. **Hogyan tudom testreszabni a JPEG minőségét mentés közben?**
-   - Módosítsa a `Quality` ingatlan `JpegOptions` amikor felhívja a `Save` módszer.
-3. **Mire használják az Aspose.Imaging for .NET-et?**
-   - Ez egy hatékony könyvtár különféle képfeldolgozási feladatokhoz, beleértve a formátumkonverziót, a szerkesztést és a metaadatok kezelését.
-4. **Használhatom az Aspose.Imaging-et egy kereskedelmi projektben?**
-   - Igen, a licenc megvásárlása után. Ideiglenes licencet kérhet kiértékelésre.
+**Mi a különbség a képbetöltési és a mentési események között?**  
+A képbetöltési események nyomon követik a kép lemezről történő olvasását, míg a mentési események figyelik a fájlba írást.
+
+**Hogyan tudom testreszabni a JPEG minőségét mentés közben?**  
+Módosítsa a `Quality` ingatlan `JpegOptions` amikor felhívja a `Save` módszer.
+
+**Mire használják az Aspose.Imaging for .NET-et?**  
+Ez egy hatékony könyvtár különféle képfeldolgozási feladatokhoz, beleértve a formátumkonverziót, a szerkesztést és a metaadatok kezelését.
+
+**Használhatom az Aspose.Imaging-et egy kereskedelmi projektben?**  
+Igen, a licenc megvásárlása után. Ideiglenes licencet kérhet kiértékelésre.

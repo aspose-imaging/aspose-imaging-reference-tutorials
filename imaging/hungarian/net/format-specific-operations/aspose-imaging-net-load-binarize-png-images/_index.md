@@ -130,16 +130,21 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod ki az Aspose.Imaging 
 
 ## GYIK szekció
 ### Gyakori kérdések
-1. **Mi a bináris küszöbérték?**
-   - A bináris küszöbérték-kezelés a képet fekete-fehérré alakítja a pixelintenzitási értékek alapján.
-2. **Hogyan tudom beállítani a képeim küszöbértékét?**
-   - Kísérletezzen különböző alacsony és magas küszöbértékekkel a `BinarizeBradley` amíg el nem éred a kívánt eredményeket.
-3. **Az Aspose.Imaging tud más képformátumokat is kezelni?**
-   - Igen, számos képformátumot támogat, beleértve a JPEG, BMP, GIF stb.
-4. **Mi van, ha memóriaproblémákba ütközöm feldolgozás közben?**
-   - Gondoskodjon a képi objektumok megfelelő megsemmisítéséről, és fontolja meg a képek kisebb kötegekben történő feldolgozását.
-5. **Hol találok további információt az Aspose.Imaging funkcióiról?**
-   - Látogassa meg a [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/) átfogó útmutatókért és példákért.
+
+**Mi a bináris küszöbérték?**  
+A bináris küszöbérték-kezelés a képet fekete-fehérré alakítja a pixelintenzitási értékek alapján.
+
+**Hogyan tudom beállítani a képeim küszöbértékét?**  
+Kísérletezzen különböző alacsony és magas küszöbértékekkel a `BinarizeBradley` amíg el nem éred a kívánt eredményeket.
+
+**Az Aspose.Imaging tud más képformátumokat is kezelni?**  
+Igen, számos képformátumot támogat, beleértve a JPEG, BMP, GIF stb.
+
+**Mi van, ha memóriaproblémákba ütközöm feldolgozás közben?**  
+Gondoskodjon a képi objektumok megfelelő megsemmisítéséről, és fontolja meg a képek kisebb kötegekben történő feldolgozását.
+
+**Hol találok további információt az Aspose.Imaging funkcióiról?**  
+Látogassa meg a [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Imaging .NET referencia](https://reference.aspose.com/imaging/net/)

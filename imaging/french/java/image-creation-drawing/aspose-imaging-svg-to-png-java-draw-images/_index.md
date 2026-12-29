@@ -209,20 +209,20 @@ Explorez les fonctionnalités d'Aspose.Imaging pour exploiter encore plus le pot
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging pour Java ?**
-   - Une bibliothèque d'imagerie puissante qui offre des capacités avancées de manipulation d'images, notamment la prise en charge d'une large gamme de formats.
+**Qu'est-ce qu'Aspose.Imaging pour Java ?**  
+Une bibliothèque d'imagerie puissante qui offre des capacités avancées de manipulation d'images, notamment la prise en charge d'une large gamme de formats.
 
-2. **Puis-je convertir d’autres formats vectoriels en plus de SVG à l’aide d’Aspose.Imaging ?**
-   - Oui, il prend en charge divers formats d'images vectorielles et raster tels que EPS, EMF, BMP, TIFF, etc.
+**Puis-je convertir d’autres formats vectoriels en plus de SVG à l’aide d’Aspose.Imaging ?**  
+Oui, il prend en charge divers formats d'images vectorielles et raster tels que EPS, EMF, BMP, TIFF, etc.
 
-3. **Comment gérer les problèmes de licence avec Aspose.Imaging ?**
-   - Vous pouvez obtenir une licence temporaire pour évaluation ou acheter un abonnement directement sur leur site Web.
+**Comment gérer les problèmes de licence avec Aspose.Imaging ?**  
+Vous pouvez obtenir une licence temporaire pour évaluation ou acheter un abonnement directement sur leur site Web.
 
-4. **Quels sont les pièges courants lors de la conversion d’images ?**
-   - Assurez-vous que les chemins d’accès aux fichiers d’entrée sont corrects et gérez efficacement les ressources mémoire pour éviter les fuites.
+**Quels sont les pièges courants lors de la conversion d’images ?**  
+Assurez-vous que les chemins d’accès aux fichiers d’entrée sont corrects et gérez efficacement les ressources mémoire pour éviter les fuites.
 
-5. **Est-il possible de personnaliser la qualité de l'image lors de la conversion ?**
-   - Oui, en ajustant les options de rastérisation telles que la résolution et la profondeur de couleur pour des résultats optimaux.
+**Est-il possible de personnaliser la qualité de l'image lors de la conversion ?**  
+Oui, en ajustant les options de rastérisation telles que la résolution et la profondeur de couleur pour des résultats optimaux.
 
 ## Ressources
 

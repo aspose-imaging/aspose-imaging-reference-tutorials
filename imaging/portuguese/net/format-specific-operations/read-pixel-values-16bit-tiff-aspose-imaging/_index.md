@@ -112,16 +112,22 @@ Ao aderir a essas práticas recomendadas, você garante que seu aplicativo perma
 Neste tutorial, abordamos como ler valores de pixel de imagens TIFF de 16 bits usando o Aspose.Imaging para .NET. Você aprendeu a configurar a biblioteca, ler e processar dados de pixel e aplicá-los em cenários reais. 
 Como próximo passo, considere explorar recursos adicionais do Aspose.Imaging ou integrá-lo a outros formatos de imagem suportados pela biblioteca.
 ## Seção de perguntas frequentes
-1. **Como lidar com diferentes profundidades de bits TIFF?**
-   - Configurar `LoadOptions` para atender às necessidades específicas de cada tipo de imagem.
-2. **Posso processar TIFFs de várias páginas?**
-   - Sim, itere pelas páginas usando os métodos de manipulação de páginas do Aspose.Imaging.
-3. **se minha solicitação exigir processamento em tempo real?**
-   - Otimize usando operações assíncronas e estratégias eficientes de gerenciamento de memória.
-4. **Há custos de licenciamento para uso comercial?**
-   - Um teste gratuito está disponível; adquira uma licença para aplicativos comerciais para desbloquear todos os recursos.
-5. **Como resolvo erros de carregamento de imagem?**
-   - Garanta o caminho correto do arquivo, a compatibilidade do formato e as permissões adequadas.
+
+**Como lidar com diferentes profundidades de bits TIFF?**  
+Configurar `LoadOptions` para atender às necessidades específicas de cada tipo de imagem.
+
+**Posso processar TIFFs de várias páginas?**  
+Sim, itere pelas páginas usando os métodos de manipulação de páginas do Aspose.Imaging.
+
+**se minha solicitação exigir processamento em tempo real?**  
+Otimize usando operações assíncronas e estratégias eficientes de gerenciamento de memória.
+
+**Há custos de licenciamento para uso comercial?**  
+Um teste gratuito está disponível; adquira uma licença para aplicativos comerciais para desbloquear todos os recursos.
+
+**Como resolvo erros de carregamento de imagem?**  
+Garanta o caminho correto do arquivo, a compatibilidade do formato e as permissões adequadas.
+
 ## Recursos
 - [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - [Baixe o Aspose.Imaging para .NET](https://releases.aspose.com/imaging/net/)

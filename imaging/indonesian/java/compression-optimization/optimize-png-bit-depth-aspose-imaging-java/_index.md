@@ -165,20 +165,20 @@ Anda kini memiliki alur kerja lengkap, siap produksi untuk **mengubah kedalaman 
 
 ## Bagian FAQ
 
-1. **Apa cara terbaik menangani file PNG besar di Java?**  
-   Gunakan opsi streaming dan proses gambar dalam segmen yang lebih kecil bila diperlukan.  
+**Apa cara terbaik menangani file PNG besar di Java?**  
+Gunakan opsi streaming dan proses gambar dalam segmen yang lebih kecil bila diperlukan.  
 
-2. **Bisakah saya memodifikasi properti lain selain kedalaman bit dengan Aspose.Imaging?**  
-   Ya, Anda dapat menyesuaikan resolusi, profil warna, metadata, dan lainnya.  
+**Bisakah saya memodifikasi properti lain selain kedalaman bit dengan Aspose.Imaging?**  
+Ya, Anda dapat menyesuaikan resolusi, profil warna, metadata, dan lainnya.  
 
-3. **Bagaimana cara memecahkan masalah umum pada pemrosesan gambar di Java?**  
-   Verifikasi jalur file, pastikan versi perpustakaan cocok dengan runtime Anda, dan konsultasikan dokumentasi resmi untuk kode error.  
+**Bagaimana cara memecahkan masalah umum pada pemrosesan gambar di Java?**  
+Verifikasi jalur file, pastikan versi perpustakaan cocok dengan runtime Anda, dan konsultasikan dokumentasi resmi untuk kode error.  
 
-4. **Apakah ada biaya untuk menggunakan Aspose.Imaging untuk Java?**  
-   Percobaan gratis tersedia; opsi pembelian dijelaskan di [Aspose website](https://purchase.aspose.com/buy).  
+**Apakah ada biaya untuk menggunakan Aspose.Imaging untuk Java?**  
+Percobaan gratis tersedia; opsi pembelian dijelaskan di [Aspose website](https://purchase.aspose.com/buy).  
 
-5. **Apa yang harus saya lakukan jika modifikasi gambar tidak terlihat?**  
-   Pastikan gambar disimpan ke lokasi yang diharapkan dan Anda membuka file yang baru disimpan.  
+**Apa yang harus saya lakukan jika modifikasi gambar tidak terlihat?**  
+Pastikan gambar disimpan ke lokasi yang diharapkan dan Anda membuka file yang baru disimpan.  
 
 ## Sumber Daya
 

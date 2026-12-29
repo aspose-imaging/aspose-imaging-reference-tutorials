@@ -152,25 +152,20 @@ Agissez dès aujourd’hui en essayant ces techniques sur vos propres projets d�
 
 ## Section FAQ
 
-1. **Qu'est-ce que la normalisation d'histogramme ?**
+**Qu'est-ce que la normalisation d'histogramme ?**  
+La normalisation de l'histogramme redistribue les valeurs d'intensité des pixels sur toute la plage, améliorant ainsi le contraste et la luminosité d'une image.
 
-   La normalisation de l'histogramme redistribue les valeurs d'intensité des pixels sur toute la plage, améliorant ainsi le contraste et la luminosité d'une image.
+**Aspose.Imaging Java peut-il être utilisé pour le traitement par lots d'images ?**  
+Oui, il peut gérer efficacement plusieurs images à l'aide de structures en boucle ou de méthodes de traitement parallèle.
 
-2. **Aspose.Imaging Java peut-il être utilisé pour le traitement par lots d'images ?**
+**Existe-t-il une limite à la taille de l'image lors de l'utilisation d'Aspose.Imaging Java ?**  
+La bibliothèque prend en charge les images volumineuses ; cependant, les performances peuvent varier en fonction des ressources système disponibles.
 
-   Oui, il peut gérer efficacement plusieurs images à l'aide de structures en boucle ou de méthodes de traitement parallèle.
+**Comment obtenir une licence temporaire pour une évaluation complète des fonctionnalités ?**  
+Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un.
 
-3. **Existe-t-il une limite à la taille de l'image lors de l'utilisation d'Aspose.Imaging Java ?**
-
-   La bibliothèque prend en charge les images volumineuses ; cependant, les performances peuvent varier en fonction des ressources système disponibles.
-
-4. **Comment obtenir une licence temporaire pour une évaluation complète des fonctionnalités ?**
-
-   Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un.
-
-5. **Quels sont les problèmes courants liés au traitement d’images en Java ?**
-
-   Les problèmes courants incluent les fuites de mémoire dues à une mauvaise gestion des ressources et à des configurations de chemin incorrectes entraînant des erreurs d'accès aux fichiers.
+**Quels sont les problèmes courants liés au traitement d’images en Java ?**  
+Les problèmes courants incluent les fuites de mémoire dues à une mauvaise gestion des ressources et à des configurations de chemin incorrectes entraînant des erreurs d'accès aux fichiers.
 
 ## Ressources
 

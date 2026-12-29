@@ -156,20 +156,20 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur manipulasi ga
 
 ## Bagian FAQ
 
-**Q1: Bisakah saya menyesuaikan properti gambar lainnya selain kecerahan?**
-- Ya, Aspose.Imaging untuk .NET mendukung berbagai manipulasi gambar termasuk penyesuaian kontras dan pengubahan ukuran.
+**Q1: Bisakah saya menyesuaikan properti gambar lainnya selain kecerahan?**  
+Ya, Aspose.Imaging untuk .NET mendukung berbagai manipulasi gambar termasuk penyesuaian kontras dan pengubahan ukuran.
 
-**Q2: Bagaimana cara menangani file DICOM besar secara efisien?**
-- Gunakan praktik manajemen memori yang efisien seperti membuang objek dan aliran setelah digunakan, dan pertimbangkan untuk memproses gambar dalam potongan jika berlaku.
+**Q2: Bagaimana cara menangani file DICOM besar secara efisien?**  
+Gunakan praktik manajemen memori yang efisien seperti membuang objek dan aliran setelah digunakan, dan pertimbangkan untuk memproses gambar dalam potongan jika berlaku.
 
-**Q3: Apa implikasi lisensi untuk proyek komersial yang menggunakan Aspose.Imaging?**
-- Untuk penggunaan komersial, Anda perlu membeli lisensi. Lisensi uji coba memungkinkan evaluasi tetapi memiliki batasan.
+**Q3: Apa implikasi lisensi untuk proyek komersial yang menggunakan Aspose.Imaging?**  
+Untuk penggunaan komersial, Anda perlu membeli lisensi. Lisensi uji coba memungkinkan evaluasi tetapi memiliki batasan.
 
-**Q4: Apakah ada dukungan yang tersedia jika saya mengalami masalah?**
-- Ya, Aspose menawarkan forum komunitas dan opsi dukungan profesional. Kunjungi situs web mereka [halaman dukungan](https://forum.aspose.com/c/imaging/14) untuk informasi lebih lanjut.
+**Q4: Apakah ada dukungan yang tersedia jika saya mengalami masalah?**  
+Ya, Aspose menawarkan forum komunitas dan opsi dukungan profesional. Kunjungi situs web mereka [halaman dukungan](https://forum.aspose.com/c/imaging/14) untuk informasi lebih lanjut.
 
-**Q5: Dapatkah saya mengintegrasikan fungsi ini ke dalam aplikasi web?**
-- Tentu saja! Pustaka ini kompatibel dengan kerangka kerja .NET yang digunakan dalam aplikasi web, sehingga memungkinkan integrasi yang lancar.
+**Q5: Dapatkah saya mengintegrasikan fungsi ini ke dalam aplikasi web?**  
+Tentu saja! Pustaka ini kompatibel dengan kerangka kerja .NET yang digunakan dalam aplikasi web, sehingga memungkinkan integrasi yang lancar.
 
 ## Sumber daya
 

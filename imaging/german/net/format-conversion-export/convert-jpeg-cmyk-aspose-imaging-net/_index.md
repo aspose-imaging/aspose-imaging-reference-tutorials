@@ -115,16 +115,22 @@ Beachten Sie bei der Verwendung von Aspose.Imaging in .NET diese Leistungstipps:
 ## Abschluss
 In diesem Tutorial haben Sie gelernt, wie Sie JPEG-Bilder im verlustfreien CMYK-Format speichern und mit Aspose.Imaging für .NET in PNG konvertieren. Diese Kenntnisse sind von unschätzbarem Wert, um die Bildqualität über verschiedene Plattformen und Anwendungen hinweg zu gewährleisten. Entdecken Sie weitere erweiterte Funktionen von Aspose.Imaging oder integrieren Sie es in zusätzliche Systeme, um Ihre Projekte zu verbessern.
 ## FAQ-Bereich
-**1. Welchen Vorteil bietet die Konvertierung von JPEG in CMYK?**
+
+**1. Welchen Vorteil bietet die Konvertierung von JPEG in CMYK?**  
 Die Konvertierung von JPEG-Bildern in das CMYK-Format ist für Druckmedien unerlässlich, da sie Farbgenauigkeit und eine hohe Ausgabequalität gewährleistet.
-**2. Wie wirkt sich verlustfreie Komprimierung auf die Bildqualität aus?**
+
+**2. Wie wirkt sich verlustfreie Komprimierung auf die Bildqualität aus?**  
 Bei der verlustfreien Komprimierung bleiben alle Originaldaten erhalten, sodass eine Verschlechterung der Bildqualität bei der Reduzierung der Dateigröße verhindert wird.
-**3. Kann Aspose.Imaging neben JPEG und PNG auch andere Bildformate verarbeiten?**
+
+**3. Kann Aspose.Imaging neben JPEG und PNG auch andere Bildformate verarbeiten?**  
 Ja, Aspose.Imaging unterstützt eine Vielzahl von Formaten, darunter TIFF, BMP, GIF und mehr.
-**4. Fallen für die Verwendung von Aspose.Imaging für .NET Kosten an?**
+
+**4. Fallen für die Verwendung von Aspose.Imaging für .NET Kosten an?**  
 Obwohl eine kostenlose Testversion verfügbar ist, kann für die erweiterte Nutzung der Kauf einer Lizenz oder der Erwerb einer temporären Lizenz erforderlich sein.
-**5. Wo finde ich weitere Ressourcen zu Aspose.Imaging?**
+
+**5. Wo finde ich weitere Ressourcen zu Aspose.Imaging?**  
 Umfassende Anleitungen finden Sie in der offiziellen Dokumentation und den Download-Links im Abschnitt „Ressourcen“.
+
 ## Ressourcen
 - **Dokumentation**: [Aspose.Imaging .NET Dokumentation](https://reference.aspose.com/imaging/net/)
 - **Herunterladen**: [Aspose.Imaging Downloads](https://releases.aspose.com/imaging/net/)

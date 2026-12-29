@@ -194,17 +194,17 @@ Következő lépések? Próbálja meg integrálni ezeket a funkciókat egy minta
 
 ## GYIK szekció
 
-**1. Hogyan kezelhetem a hiányzó betűtípusokat az egyéni könyvtárakban?**
-- Győződjön meg arról, hogy az összes szükséges betűtípus megtalálható a megadott mappában; ellenkező esetben a szöveg megjelenítése nem a várt módon fog történni.
+**1. Hogyan kezelhetem a hiányzó betűtípusokat az egyéni könyvtárakban?**  
+Győződjön meg arról, hogy az összes szükséges betűtípus megtalálható a megadott mappában; ellenkező esetben a szöveg megjelenítése nem a várt módon fog történni.
 
-**2. Exportálhatok SVG fájlokat közvetlenül az Aspose.Imaging segítségével?**
-- Igen, az Aspose.Imaging támogatja az SVG fájlok közvetlen PNG és más formátumokba konvertálását.
+**2. Exportálhatok SVG fájlokat közvetlenül az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging támogatja az SVG fájlok közvetlen PNG és más formátumokba konvertálását.
 
-**3. Mi van, ha a PNG kimenetem torzulva jelenik meg a konvertálás után?**
-- Ellenőrizd a vektoros raszterizációs beállításokat, például az oldal méreteit és a felbontást; igazítsd őket az eredeti fájl méretarányának megfelelően.
+**3. Mi van, ha a PNG kimenetem torzulva jelenik meg a konvertálás után?**  
+Ellenőrizd a vektoros raszterizációs beállításokat, például az oldal méreteit és a felbontást; igazítsd őket az eredeti fájl méretarányának megfelelően.
 
-**4. Lehetséges több egyéni betűtípust használni egyetlen projekten belül?**
-- Igen, az Aspose.Imaging lehetővé teszi különböző betűtípus-mappák megadását az alkalmazáson belüli különféle igényekhez.
+**4. Lehetséges több egyéni betűtípust használni egyetlen projekten belül?**  
+Igen, az Aspose.Imaging lehetővé teszi különböző betűtípus-mappák megadását az alkalmazáson belüli különféle igényekhez.
 
-**5. Mit tegyek, ha az exportált PNG fájljaim elmosódottak vagy pixelesek?**
-- Növelje a felbontási beállításokat a `PngOptions` a kép tisztaságának fokozása érdekében.
+**5. Mit tegyek, ha az exportált PNG fájljaim elmosódottak vagy pixelesek?**  
+Növelje a felbontási beállításokat a `PngOptions` a kép tisztaságának fokozása érdekében.

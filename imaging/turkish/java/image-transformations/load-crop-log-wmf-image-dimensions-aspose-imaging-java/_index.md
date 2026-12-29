@@ -141,20 +141,20 @@ Sonraki adımlar Aspose.Imaging tarafından desteklenen diğer görüntü format
 
 ## SSS Bölümü
 
-1. **WMF görsellerinin temel kullanım amacı nedir?**
-   - WMF dosyaları genellikle Windows tabanlı sistemlerde vektörel grafikler için kullanılır.
+**WMF görsellerinin temel kullanım amacı nedir?**  
+WMF dosyaları genellikle Windows tabanlı sistemlerde vektörel grafikler için kullanılır.
 
-2. **Büyük miktardaki görselleri verimli bir şekilde nasıl yönetebilirim?**
-   - Bunları daha küçük gruplar halinde işleyin ve kaynakların derhal serbest bırakılmasını sağlayın.
+**Büyük miktardaki görselleri verimli bir şekilde nasıl yönetebilirim?**  
+Bunları daha küçük gruplar halinde işleyin ve kaynakların derhal serbest bırakılmasını sağlayın.
 
-3. **Aspose.Imaging diğer görüntü formatlarını da işleyebilir mi?**
-   - Evet, PNG, JPEG, BMP gibi çeşitli formatları destekler.
+**Aspose.Imaging diğer görüntü formatlarını da işleyebilir mi?**  
+Evet, PNG, JPEG, BMP gibi çeşitli formatları destekler.
 
-4. **Kırpılan alan beklendiği gibi değilse ne yapmalıyım?**
-   - Görüntünün doğru bölümünü hedeflediğinden emin olmak için dikdörtgen koordinatlarınızı iki kez kontrol edin.
+**Kırpılan alan beklendiği gibi değilse ne yapmalıyım?**  
+Görüntünün doğru bölümünü hedeflediğinden emin olmak için dikdörtgen koordinatlarınızı iki kez kontrol edin.
 
-5. **Aspose.Imaging hakkında ek kaynakları nerede bulabilirim?**
-   - Ziyaret etmek [Aspose.Görüntüleme belgeleri](https://reference.aspose.com/imaging/java/) kapsamlı kılavuzlar ve API referansları için.
+**Aspose.Imaging hakkında ek kaynakları nerede bulabilirim?**  
+Ziyaret etmek [Aspose.Görüntüleme belgeleri](https://reference.aspose.com/imaging/java/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 

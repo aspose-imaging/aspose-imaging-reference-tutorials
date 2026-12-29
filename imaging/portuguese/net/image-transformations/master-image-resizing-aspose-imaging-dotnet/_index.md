@@ -126,16 +126,21 @@ Neste guia, você aprendeu a redimensionar imagens usando a poderosa técnica de
 Como próximos passos, considere explorar outros recursos do Aspose.Imaging ou aprofundar-se em técnicas de processamento de imagens. Pronto para experimentar? Comece implementando esta solução em um pequeno projeto e expanda a partir daí!
 
 ## Seção de perguntas frequentes
-1. **O que é reamostragem de Lanczos?**
-   - Um algoritmo sofisticado para redimensionar imagens que minimiza a perda de qualidade.
-2. **Posso redimensionar formatos não JPEG com o Aspose.Imaging?**
-   - Sim, o Aspose.Imaging suporta vários formatos como PNG, BMP e TIFF.
-3. **Existe um limite para as dimensões da imagem ao redimensioná-la?**
-   - Não há limite específico, mas tenha cuidado com o uso de memória para imagens muito grandes.
-4. **Como lidar com exceções no meu código?**
-   - Use blocos try-catch em sua lógica de processamento de imagem para gerenciar erros com elegância.
-5. **Onde posso encontrar mais recursos no Aspose.Imaging?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/imaging/net/) para guias e exemplos abrangentes.
+
+**O que é reamostragem de Lanczos?**  
+Um algoritmo sofisticado para redimensionar imagens que minimiza a perda de qualidade.
+
+**Posso redimensionar formatos não JPEG com o Aspose.Imaging?**  
+Sim, o Aspose.Imaging suporta vários formatos como PNG, BMP e TIFF.
+
+**Existe um limite para as dimensões da imagem ao redimensioná-la?**  
+Não há limite específico, mas tenha cuidado com o uso de memória para imagens muito grandes.
+
+**Como lidar com exceções no meu código?**  
+Use blocos try-catch em sua lógica de processamento de imagem para gerenciar erros com elegância.
+
+**Onde posso encontrar mais recursos no Aspose.Imaging?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/imaging/net/) para guias e exemplos abrangentes.
 
 ## Recursos
 - **Documentação**: https://reference.aspose.com/imaging/net/

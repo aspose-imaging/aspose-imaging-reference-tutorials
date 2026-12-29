@@ -163,20 +163,20 @@ Als nächste Schritte sollten Sie zusätzliche Funktionen wie Größenänderung,
 
 ## FAQ-Bereich
 
-**F1: Wie beginne ich mit Aspose.Imaging für Java?**
-- Fügen Sie es zunächst mit Maven oder Gradle als Abhängigkeit hinzu und laden Sie die erforderliche Lizenzdatei von der offiziellen Site herunter.
+**F1: Wie beginne ich mit Aspose.Imaging für Java?**  
+Fügen Sie es zunächst mit Maven oder Gradle als Abhängigkeit hinzu und laden Sie die erforderliche Lizenzdatei von der offiziellen Site herunter.
 
-**F2: Welche Probleme treten häufig beim Zwischenspeichern von Bildern auf?**
-- Stellen Sie sicher, dass ausreichend Speicherplatz verfügbar ist, insbesondere bei hochauflösenden Bildern. Caching kann den Speicherbedarf erheblich erhöhen.
+**F2: Welche Probleme treten häufig beim Zwischenspeichern von Bildern auf?**  
+Stellen Sie sicher, dass ausreichend Speicherplatz verfügbar ist, insbesondere bei hochauflösenden Bildern. Caching kann den Speicherbedarf erheblich erhöhen.
 
-**F3: Kann ich Aspose.Imaging für die Stapelverarbeitung mehrerer Bilder verwenden?**
-- Ja, die Bibliothek unterstützt Stapelverarbeitungsvorgänge, indem sie über Bildsammlungen iteriert und gewünschte Transformationen oder Caching-Strategien anwendet.
+**F3: Kann ich Aspose.Imaging für die Stapelverarbeitung mehrerer Bilder verwenden?**  
+Ja, die Bibliothek unterstützt Stapelverarbeitungsvorgänge, indem sie über Bildsammlungen iteriert und gewünschte Transformationen oder Caching-Strategien anwendet.
 
-**F4: Ist die Nutzung von Aspose.Imaging kostenlos?**
-- Sie können eine Testversion mit eingeschränktem Funktionsumfang herunterladen. Für den vollen Funktionsumfang benötigen Sie eine Lizenz.
+**F4: Ist die Nutzung von Aspose.Imaging kostenlos?**  
+Sie können eine Testversion mit eingeschränktem Funktionsumfang herunterladen. Für den vollen Funktionsumfang benötigen Sie eine Lizenz.
 
-**F5: Wie verarbeite ich Bilder in verschiedenen Formaten mit Aspose.Imaging?**
-- Die Bibliothek unterstützt standardmäßig zahlreiche Formate und ermöglicht so eine nahtlose Konvertierung und Bearbeitung unabhängig vom Quellformat.
+**F5: Wie verarbeite ich Bilder in verschiedenen Formaten mit Aspose.Imaging?**  
+Die Bibliothek unterstützt standardmäßig zahlreiche Formate und ermöglicht so eine nahtlose Konvertierung und Bearbeitung unabhängig vom Quellformat.
 
 ## Ressourcen
 

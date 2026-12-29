@@ -158,23 +158,6 @@ image.save(outFileName, new PngOptions() {
 | *许可证未生效* | 确认许可证文件路径，并在任何成像调用之前初始化 `License` 类。 |
 | *内存溢出错误* | 顺序处理文件，并考虑增大 JVM 堆大小（`-Xmx`）。 |
 
-## 常见问答
-
-1. **如何获取 Aspose.Imaging 的临时许可证？**  
-   - 访问 [temporary license page](https://purchase.aspose.com/temporary-license/) 申请。
-
-2. **可以使用 Aspose.Imaging 批量转换图像吗？**  
-   - 可以，您可以遍历 ODG 文件目录，对每个文件应用相同的转换逻辑。
-
-3. **如果我的 PNG 输出质量不如预期怎么办？**  
-   - 检查光栅化设置（页面尺寸、DPI），确保它们与源尺寸匹配。
-
-4. **Aspose.Imaging for Java 免费使用吗？**  
-   - 提供试用版，但完整功能和生产使用需要许可证。
-
-5. **在哪里可以找到更多 Aspose.Imaging 文档？**  
-   - 完整的指南和 API 参考可在 [Aspose Documentation](https://reference.aspose.com/imaging/java/) 查看。
-
 ## 其他常见问题
 
 **Q: 可以在不使用 Gradle 的情况下将此代码用于 Maven 项目吗？**  
@@ -191,6 +174,21 @@ A: 将加载、光栅化和保存逻辑放入遍历目录中文件的循环中�
 
 **Q: 本教程使用的版本是什么？**  
 A: 代码已在 Aspose.Imaging for Java 25.5 上测试。
+
+**Q: 如何获取 Aspose.Imaging 的临时许可证？**  
+A: 访问 [temporary license page](https://purchase.aspose.com/temporary-license/) 申请。
+
+**Q: 可以使用 Aspose.Imaging 批量转换图像吗？**  
+A: 可以，您可以遍历 ODG 文件目录，对每个文件应用相同的转换逻辑。
+
+**Q: 如果我的 PNG 输出质量不如预期怎么办？**  
+A: 检查光栅化设置（页面尺寸、DPI），确保它们与源尺寸匹配。
+
+**Q: Aspose.Imaging for Java 免费使用吗？**  
+A: 提供试用版，但完整功能和生产使用需要许可证。
+
+**Q: 在哪里可以找到更多 Aspose.Imaging 文档？**  
+A: 完整的指南和 API 参考可在 [Aspose Documentation](https://reference.aspose.com/imaging/java/) 查看。
 
 ## 资源
 

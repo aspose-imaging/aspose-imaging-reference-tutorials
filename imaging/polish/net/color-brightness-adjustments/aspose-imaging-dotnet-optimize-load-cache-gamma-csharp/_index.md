@@ -190,20 +190,20 @@ Korzystając z Aspose.Imaging dla .NET, nauczyłeś się, jak efektywnie ładowa
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Imaging dla .NET?**
-   - Potężna biblioteka do przetwarzania obrazów w aplikacjach .NET, oferująca szeroki zakres funkcjonalności, w tym ładowanie, buforowanie, edycję i zapisywanie obrazów.
+**Czym jest Aspose.Imaging dla .NET?**  
+Potężna biblioteka do przetwarzania obrazów w aplikacjach .NET, oferująca szeroki zakres funkcjonalności, w tym ładowanie, buforowanie, edycję i zapisywanie obrazów.
 
-2. **W jaki sposób buforowanie poprawia wydajność?**
-   - Buforowanie polega na przechowywaniu danych obrazu w pamięci, co zmniejsza potrzebę ponownego ładowania ich z dysku przy kolejnych próbach dostępu, a tym samym przyspiesza wykonywanie operacji.
+**W jaki sposób buforowanie poprawia wydajność?**  
+Buforowanie polega na przechowywaniu danych obrazu w pamięci, co zmniejsza potrzebę ponownego ładowania ich z dysku przy kolejnych próbach dostępu, a tym samym przyspiesza wykonywanie operacji.
 
-3. **Czy mogę dostosować ustawienia gamma dla obrazów w skali szarości?**
-   - Tak, choć zmiany będą dotyczyć przede wszystkim kanałów RGB, nadal będziesz mógł dostosować jasność i kontrast według potrzeb.
+**Czy mogę dostosować ustawienia gamma dla obrazów w skali szarości?**  
+Tak, choć zmiany będą dotyczyć przede wszystkim kanałów RGB, nadal będziesz mógł dostosować jasność i kontrast według potrzeb.
 
-4. **Jakie formaty plików obsługuje Aspose.Imaging?**
-   - Obsługuje wiele formatów, m.in. JPEG, PNG, BMP, TIFF i inne.
+**Jakie formaty plików obsługuje Aspose.Imaging?**  
+Obsługuje wiele formatów, m.in. JPEG, PNG, BMP, TIFF i inne.
 
-5. **Czy jest dostępna bezpłatna wersja próbna Aspose.Imaging?**
-   - Tak, możesz zacząć od [bezpłatny okres próbny](https://releases.aspose.com/imaging/net/) aby zapoznać się z jego funkcjami przed zakupem.
+**Czy jest dostępna bezpłatna wersja próbna Aspose.Imaging?**  
+Tak, możesz zacząć od [bezpłatny okres próbny](https://releases.aspose.com/imaging/net/) aby zapoznać się z jego funkcjami przed zakupem.
 
 ## Zasoby
 

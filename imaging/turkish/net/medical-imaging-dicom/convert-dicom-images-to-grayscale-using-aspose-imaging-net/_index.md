@@ -128,16 +128,21 @@ Bu eğitimde, DICOM görüntülerini .NET ortamında gri tonlamaya dönüştürm
 Aspose.Imaging'in ek özelliklerini keşfedin veya uygulamanızın yeteneklerini genişletmek için diğer görüntü işleme tekniklerini entegre edin.
 
 ## SSS Bölümü
-1. **Aspose.Imaging ile büyük DICOM dosyalarını işlemenin en iyi yolu nedir?**
-   - Belleği verimli kullanan akış ve toplu işlem tekniklerini kullanın.
-2. **Resimleri BMP dışındaki formatlara dönüştürebilir miyim?**
-   - Evet, Aspose.Imaging JPEG ve PNG gibi çeşitli çıktı formatlarını destekler.
-3. **Görüntü dönüştürme sırasında sorunları nasıl giderebilirim?**
-   - Dosya yollarını kontrol edin, doğru kitaplık sürümünün kullanıldığından emin olun ve şuraya bakın: [Aspose'un destek forumu](https://forum.aspose.com/c/imaging/14).
-4. **Aspose.Imaging gerçek zamanlı uygulamalar için uygun mudur?**
-   - Sağlam olsa da gerçek zamanlı işlem ihtiyaçlarınız için performans iyileştirmelerini göz önünde bulundurun.
-5. **DICOM gri tonlamalı dönüştürme için bazı yaygın kullanım durumları nelerdir?**
-   - Tıbbi araştırma, hasta verisi yönetimi ve tele-tıp platformları, akıcı görüntü işleme özelliğinden faydalanır.
+
+**Aspose.Imaging ile büyük DICOM dosyalarını işlemenin en iyi yolu nedir?**  
+Belleği verimli kullanan akış ve toplu işlem tekniklerini kullanın.
+
+**Resimleri BMP dışındaki formatlara dönüştürebilir miyim?**  
+Evet, Aspose.Imaging JPEG ve PNG gibi çeşitli çıktı formatlarını destekler.
+
+**Görüntü dönüştürme sırasında sorunları nasıl giderebilirim?**  
+Dosya yollarını kontrol edin, doğru kitaplık sürümünün kullanıldığından emin olun ve şuraya bakın: [Aspose'un destek forumu](https://forum.aspose.com/c/imaging/14).
+
+**Aspose.Imaging gerçek zamanlı uygulamalar için uygun mudur?**  
+Sağlam olsa da gerçek zamanlı işlem ihtiyaçlarınız için performans iyileştirmelerini göz önünde bulundurun.
+
+**DICOM gri tonlamalı dönüştürme için bazı yaygın kullanım durumları nelerdir?**  
+Tıbbi araştırma, hasta verisi yönetimi ve tele-tıp platformları, akıcı görüntü işleme özelliğinden faydalanır.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/imaging/net/)

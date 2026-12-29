@@ -127,20 +127,20 @@ Sie haben gelernt, wie Sie ein Bild mit Aspose.Imaging für .NET verwischen, ein
 
 ## FAQ-Bereich
 
-1. **Wie behebe ich Fehler beim Laden von Bildern?**
-   - Stellen Sie sicher, dass der Dateipfad korrekt und zugänglich ist, und überprüfen Sie, ob die Datei beschädigt ist.
+**Wie behebe ich Fehler beim Laden von Bildern?**  
+Stellen Sie sicher, dass der Dateipfad korrekt und zugänglich ist, und überprüfen Sie, ob die Datei beschädigt ist.
 
-2. **Kann ich die Unschärfeintensität dynamisch anpassen?**
-   - Ja, ändern Sie die `GaussianBlurFilterOptions` Radiuswerte, um unterschiedliche Effekte zu erzielen.
+**Kann ich die Unschärfeintensität dynamisch anpassen?**  
+Ja, ändern Sie die `GaussianBlurFilterOptions` Radiuswerte, um unterschiedliche Effekte zu erzielen.
 
-3. **Ist Aspose.Imaging für die groß angelegte Bildverarbeitung geeignet?**
-   - Absolut! Es ist auf Leistung und Effizienz in professionellen Umgebungen ausgelegt.
+**Ist Aspose.Imaging für die groß angelegte Bildverarbeitung geeignet?**  
+Absolut! Es ist auf Leistung und Effizienz in professionellen Umgebungen ausgelegt.
 
-4. **Was passiert, wenn meine Anwendung nach dem Anwenden von Filtern abstürzt?**
-   - Überprüfen Sie die Speichernutzung und stellen Sie sicher, dass alle Ressourcen nach den Vorgängen ordnungsgemäß entsorgt werden.
+**Was passiert, wenn meine Anwendung nach dem Anwenden von Filtern abstürzt?**  
+Überprüfen Sie die Speichernutzung und stellen Sie sicher, dass alle Ressourcen nach den Vorgängen ordnungsgemäß entsorgt werden.
 
-5. **Wie kann ich mehr über andere Funktionen von Aspose.Imaging erfahren?**
-   - Entdecken Sie die [offizielle Dokumentation](https://reference.aspose.com/imaging/net/) für umfassende Anleitungen zu zusätzlichen Funktionen.
+**Wie kann ich mehr über andere Funktionen von Aspose.Imaging erfahren?**  
+Entdecken Sie die [offizielle Dokumentation](https://reference.aspose.com/imaging/net/) für umfassende Anleitungen zu zusätzlichen Funktionen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Imaging .NET-Referenz](https://reference.aspose.com/imaging/net/)

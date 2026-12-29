@@ -116,22 +116,25 @@ A4: Aspose.Imaging for .NET 支援多種影像格式，包括 BMP、JPEG、PNG�
 
 A5: 當然！您可從[此連結](https://releases.aspose.com/)取得 Aspose.Imaging for .NET 的免費試用版，試用後再決定是否符合需求。
 
-## 常見問題
+### Q6: 此函式庫是否支援讀取加密或受密碼保護的 CDR 檔案？
 
-**Q: 此函式庫是否支援讀取加密或受密碼保護的 CDR 檔案？**  
-A: 目前 Aspose.Imaging 無法處理加密的 CorelDRAW 檔案，必須先解密後才能載入。
+A6: 目前 Aspose.Imaging 無法處理加密的 CorelDRAW 檔案，必須先解密後才能載入。
 
-**Q: 載入的 CDR 影像能直接轉換成 PNG 嗎？**  
-A: 可以——載入 CDR 後，您可呼叫 `image.Save("output.png", new PngOptions());` 進行轉換。
+### Q7: 載入的 CDR 影像能直接轉換成 PNG 嗎？
 
-**Q: 有辦法列出 CDR 檔案內的所有圖層嗎？**  
-A: Aspose.Imaging 透過 `VectorImage` 類別公開向量資料，讓您能遍歷圖層與形狀。
+A7: 可以——載入 CDR 後，您可呼叫 `image.Save("output.png", new PngOptions());` 進行轉換。
 
-**Q: 大型 CDR 檔案的記憶體使用情況如何？**  
-A: 函式庫僅載入必要的點陣資料；但極大型檔案可能需要更大的堆積空間。請使用 `using` 陳述式確保正確釋放資源。
+### Q8: 有辦法列出 CDR 檔案內的所有圖層嗎？
 
-**Q: 有關載入 CDR 檔案的效能基準嗎？**  
-A: 在現代硬體上，檔案大小至 10 MB 時的載入時間通常在 200 ms 以下。效能會因檔案複雜度而異。
+A8: Aspose.Imaging 透過 `VectorImage` 類別公開向量資料，讓您能遍歷圖層與形狀。
+
+### Q9: 大型 CDR 檔案的記憶體使用情況如何？
+
+A9: 函式庫僅載入必要的點陣資料；但極大型檔案可能需要更大的堆積空間。請使用 `using` 陳述式確保正確釋放資源。
+
+### Q10: 有關載入 CDR 檔案的效能基準嗎？
+
+A10: 在現代硬體上，檔案大小至 10 MB 時的載入時間通常在 200 ms 以下。效能會因檔案複雜度而異。
 
 **最後更新：** 2026-02-12  
 **測試環境：** Aspose.Imaging 24.12 for .NET  

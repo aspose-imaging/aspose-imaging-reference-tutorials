@@ -191,20 +191,20 @@ image.Save(path);
 
 ## 常見問題部分
 
-1. **如何獲得 Aspose.Imaging 的免費試用許可證？**
-   - 訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 申請免費評估許可證。
+**如何獲得 Aspose.Imaging 的免費試用許可證？**  
+訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 申請免費評估許可證。
 
-2. **我可以使用 Aspose.Imaging 在 DICOM 圖像上繪製自訂形狀嗎？**
-   - 是的，您可以建立自訂圖形物件並定義自己的繪圖邏輯。
+**我可以使用 Aspose.Imaging 在 DICOM 圖像上繪製自訂形狀嗎？**  
+是的，您可以建立自訂圖形物件並定義自己的繪圖邏輯。
 
-3. **使用 Aspose.Imaging 的系統需求是什麼？**
-   - 需要相容的 .NET 環境（3.1 或更高版本）才能有效使用 Aspose.Imaging。
+**使用 Aspose.Imaging 的系統需求是什麼？**  
+需要相容的 .NET 環境（3.1 或更高版本）才能有效使用 Aspose.Imaging。
 
-4. **如何使用 Aspose.Imaging 高效處理大型 DICOM 檔案？**
-   - 利用流和非同步處理方法更好地管理記憶體使用。
+**如何使用 Aspose.Imaging 高效處理大型 DICOM 檔案？**  
+利用流和非同步處理方法更好地管理記憶體使用。
 
-5. **是否可以將 Aspose.Imaging 與其他圖像庫整合？**
-   - 是的，Aspose.Imaging 可以與其他 .NET 相容的圖像工具結合使用以增強功能。
+**是否可以將 Aspose.Imaging 與其他圖像庫整合？**  
+是的，Aspose.Imaging 可以與其他 .NET 相容的圖像工具結合使用以增強功能。
 
 ## 資源
 

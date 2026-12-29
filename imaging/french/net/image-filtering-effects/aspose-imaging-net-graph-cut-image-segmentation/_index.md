@@ -157,16 +157,20 @@ Prochaines étapes ? Expérimentez différentes configurations ou intégrez cet
 
 ## Section FAQ
 
-1. **Qu'est-ce que la segmentation Graph Cut dans Aspose.Imaging ?**
-   - Il s'agit d'une technique utilisée pour segmenter les images en fonction de la théorie des graphes, en isolant efficacement des parties spécifiques de l'image.
-2. **Comment gérer des fichiers volumineux avec Aspose.Imaging ?**
-   - Envisagez de décomposer les tâches et d'optimiser les paramètres tels que `FeatheringRadius` pour de meilleures performances.
-3. **Aspose.Imaging peut-il être utilisé dans des projets commerciaux ?**
-   - Oui, mais assurez-vous de disposer de la licence appropriée après la fin de votre période d'essai.
-4. **Est-il possible de modifier les paramètres de segmentation de manière dynamique ?**
-   - Absolument ! Ajustez les options telles que `CalculateDefaultStrokes` et `FeatheringRadius` en fonction de vos besoins.
-5. **Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Imaging ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/imaging/net/) pour des guides détaillés et des exemples de code.
+**Qu'est-ce que la segmentation Graph Cut dans Aspose.Imaging ?**  
+Il s'agit d'une technique utilisée pour segmenter les images en fonction de la théorie des graphes, en isolant efficacement des parties spécifiques de l'image.
+
+**Comment gérer des fichiers volumineux avec Aspose.Imaging ?**  
+Envisagez de décomposer les tâches et d'optimiser les paramètres tels que `FeatheringRadius` pour de meilleures performances.
+
+**Aspose.Imaging peut-il être utilisé dans des projets commerciaux ?**  
+Oui, mais assurez-vous de disposer de la licence appropriée après la fin de votre période d'essai.
+
+**Est-il possible de modifier les paramètres de segmentation de manière dynamique ?**  
+Absolument ! Ajustez les options telles que `CalculateDefaultStrokes` et `FeatheringRadius` en fonction de vos besoins.
+
+**Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Imaging ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/imaging/net/) pour des guides détaillés et des exemples de code.
 
 ## Ressources
 

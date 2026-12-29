@@ -150,16 +150,21 @@ Vous savez maintenant comment créer un APNG à partir d'une seule image avec As
 **Prochaines étapes**: Expérimentez différents effets d'animation ou explorez d'autres fonctionnalités de la bibliothèque Aspose.Imaging.
 
 ## Section FAQ
-1. **Qu'est-ce qu'un APNG ?**
-   - Un PNG animé qui prend en charge la transparence et les animations fluides sans nécessiter de fichiers vidéo.
-2. **Comment ajuster la synchronisation des images dans les APNG ?**
-   - Modifier `DefaultFrameTime` et gérez la durée de chaque image pour un contrôle précis de la vitesse de l'animation.
-3. **Aspose.Imaging peut-il gérer des images volumineuses ?**
-   - Oui, mais assurez-vous que votre système dispose de ressources suffisantes pour éviter les problèmes de performances.
-4. **Est-il possible d'animer plusieurs images ?**
-   - Bien que ce didacticiel se concentre sur une seule image, vous pouvez étendre la logique pour inclure plusieurs images provenant de différentes sources.
-5. **Comment obtenir une licence pour Aspose.Imaging ?**
-   - Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour les options de licence et l'assistance.
+
+**Qu'est-ce qu'un APNG ?**  
+Un PNG animé qui prend en charge la transparence et les animations fluides sans nécessiter de fichiers vidéo.
+
+**Comment ajuster la synchronisation des images dans les APNG ?**  
+Modifier `DefaultFrameTime` et gérez la durée de chaque image pour un contrôle précis de la vitesse de l'animation.
+
+**Aspose.Imaging peut-il gérer des images volumineuses ?**  
+Oui, mais assurez-vous que votre système dispose de ressources suffisantes pour éviter les problèmes de performances.
+
+**Est-il possible d'animer plusieurs images ?**  
+Bien que ce didacticiel se concentre sur une seule image, vous pouvez étendre la logique pour inclure plusieurs images provenant de différentes sources.
+
+**Comment obtenir une licence pour Aspose.Imaging ?**  
+Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour les options de licence et l'assistance.
 
 ## Ressources
 - **Documentation**: Explorez-en plus sur [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/).

@@ -179,20 +179,20 @@ In questo tutorial, abbiamo esplorato come utilizzare Aspose.Imaging per Java pe
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Imaging per Java?**
-   - Una potente libreria di elaborazione delle immagini che supporta vari formati di file, consentendo operazioni avanzate nelle applicazioni Java.
+**Che cos'è Aspose.Imaging per Java?**  
+Una potente libreria di elaborazione delle immagini che supporta vari formati di file, consentendo operazioni avanzate nelle applicazioni Java.
 
-2. **Come posso gestire i problemi di licenza con Aspose.Imaging?**
-   - Puoi iniziare con una prova gratuita applicando una licenza temporanea dal [Sito web di Aspose](https://purchase.aspose.com/temporary-license/).
+**Come posso gestire i problemi di licenza con Aspose.Imaging?**  
+Puoi iniziare con una prova gratuita applicando una licenza temporanea dal [Sito web di Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **Aspose.Imaging può elaborare immagini molto grandi?**
-   - Sì, ma valuta l'ottimizzazione del flusso di lavoro per gestire in modo efficace l'utilizzo della memoria.
+**Aspose.Imaging può elaborare immagini molto grandi?**  
+Sì, ma valuta l'ottimizzazione del flusso di lavoro per gestire in modo efficace l'utilizzo della memoria.
 
-4. **Aspose.Imaging supporta altri formati di file per la conversione?**
-   - Assolutamente! Supporta un'ampia gamma di formati immagine oltre a CDR e PSD.
+**Aspose.Imaging supporta altri formati di file per la conversione?**  
+Assolutamente! Supporta un'ampia gamma di formati immagine oltre a CDR e PSD.
 
-5. **Come posso risolvere i problemi relativi al caricamento o al salvataggio delle immagini?**
-   - Controllare il [Forum di supporto Aspose](https://forum.aspose.com/c/imaging/14) per soluzioni comuni e assicurati che la versione della tua libreria sia aggiornata.
+**Come posso risolvere i problemi relativi al caricamento o al salvataggio delle immagini?**  
+Controllare il [Forum di supporto Aspose](https://forum.aspose.com/c/imaging/14) per soluzioni comuni e assicurati che la versione della tua libreria sia aggiornata.
 
 ## Risorse
 

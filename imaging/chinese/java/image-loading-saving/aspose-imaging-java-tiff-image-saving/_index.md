@@ -148,20 +148,20 @@ Utils.deleteFile(output1);
 
 ## 常见问题解答部分（H2）
 
-1. **如何获得 Aspose.Imaging 的临时许可证？**
-   - 访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 请求一个。
+**如何获得 Aspose.Imaging 的临时许可证？**  
+访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 请求一个。
 
-2. **除了 TIFF 之外，我可以将这个库与其他图像格式一起使用吗？**
-   - 是的，Aspose.Imaging 支持多种图像格式，包括 JPEG、PNG 和 BMP。
+**除了 TIFF 之外，我可以将这个库与其他图像格式一起使用吗？**  
+是的，Aspose.Imaging 支持多种图像格式，包括 JPEG、PNG 和 BMP。
 
-3. **如果我的应用程序在处理图像时内存不足，我该怎么办？**
-   - 增加 JVM 的堆大小或优化代码以更有效地处理大文件。
+**如果我的应用程序在处理图像时内存不足，我该怎么办？**  
+增加 JVM 的堆大小或优化代码以更有效地处理大文件。
 
-4. **是否支持并发图像处理？**
-   - Aspose.Imaging 是线程安全的，允许您同时处理多个图像。
+**是否支持并发图像处理？**  
+Aspose.Imaging 是线程安全的，允许您同时处理多个图像。
 
-5. **我如何为 Aspose.Imaging 项目做出贡献？**
-   - 探索 [Aspose.Imaging GitHub 仓库](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) 以获得贡献机会。
+**我如何为 Aspose.Imaging 项目做出贡献？**  
+探索 [Aspose.Imaging GitHub 仓库](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) 以获得贡献机会。
 
 ## 资源
 

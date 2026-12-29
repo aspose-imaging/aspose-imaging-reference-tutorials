@@ -127,16 +127,21 @@ Um die Möglichkeiten weiter zu erkunden, können Sie diese Funktionalität in g
 Sind Sie bereit, Ihre neuen Fähigkeiten auf die Probe zu stellen? Implementieren Sie diese Lösung in Ihrem nächsten Projekt und erleben Sie den Unterschied aus erster Hand!
 
 ## FAQ-Bereich
-1. **Wofür wird Aspose.Imaging für .NET verwendet?**
-   - Es handelt sich um eine Bibliothek für Bildverarbeitungsaufgaben, einschließlich der Stapelkonvertierung von TIFF-Bildern.
-2. **Kann ich TIFF-Seiten um andere Winkel als 90 Grad drehen?**
-   - Ja, Sie können den Drehwinkel im Code nach Bedarf ändern.
-3. **Ist es möglich, mit Aspose.Imaging Nicht-TIFF-Formate zu verarbeiten?**
-   - Absolut! Aspose.Imaging unterstützt neben TIFF eine Vielzahl von Bildformaten.
-4. **Wie gehe ich effizient mit großen TIFF-Dateien um?**
-   - Implementieren Sie die Stapelverarbeitung und stellen Sie sicher, dass geeignete Speicherverwaltungstechniken vorhanden sind.
-5. **Wo finde ich weitere Ressourcen zur Verwendung von Aspose.Imaging für .NET?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/imaging/net/) und andere bereitgestellte Links für umfassende Anleitungen und Support.
+
+**Wofür wird Aspose.Imaging für .NET verwendet?**  
+Es handelt sich um eine Bibliothek für Bildverarbeitungsaufgaben, einschließlich der Stapelkonvertierung von TIFF-Bildern.
+
+**Kann ich TIFF-Seiten um andere Winkel als 90 Grad drehen?**  
+Ja, Sie können den Drehwinkel im Code nach Bedarf ändern.
+
+**Ist es möglich, mit Aspose.Imaging Nicht-TIFF-Formate zu verarbeiten?**  
+Absolut! Aspose.Imaging unterstützt neben TIFF eine Vielzahl von Bildformaten.
+
+**Wie gehe ich effizient mit großen TIFF-Dateien um?**  
+Implementieren Sie die Stapelverarbeitung und stellen Sie sicher, dass geeignete Speicherverwaltungstechniken vorhanden sind.
+
+**Wo finde ich weitere Ressourcen zur Verwendung von Aspose.Imaging für .NET?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/imaging/net/) und andere bereitgestellte Links für umfassende Anleitungen und Support.
 
 ## Ressourcen
 - Dokumentation: [Aspose.Imaging .NET-Referenz](https://reference.aspose.com/imaging/net/)

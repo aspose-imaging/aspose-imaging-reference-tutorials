@@ -168,16 +168,21 @@ Seguendo questa guida, hai imparato come convertire efficacemente le immagini CM
 Pronti a mettere in pratica queste competenze? Scoprite di più sulle potenzialità di Aspose.Imaging oggi stesso!
 
 ## Sezione FAQ
-1. **Cos'è il formato TIFF e perché utilizzarlo per la conversione delle immagini?**
-   - Si preferisce il formato TIFF (Tagged Image File Format) perché supporta più immagini in un unico file e perché offre una compressione senza perdite.
-2. **Come posso gestire file CMX di grandi dimensioni con Aspose.Imaging?**
-   - Utilizzare tecniche di gestione della memoria efficienti come `using` dichiarazione volta a garantire che le risorse vengano rilasciate tempestivamente.
-3. **Posso convertire altri formati utilizzando Aspose.Imaging?**
-   - Sì, Aspose.Imaging supporta un'ampia gamma di formati di immagine per la conversione e l'elaborazione.
-4. **Cosa devo fare se i miei file TIFF risultano danneggiati dopo la conversione?**
-   - Verifica che le opzioni di rasterizzazione corrispondano ai requisiti dell'immagine e controlla i percorsi dei file per eventuali errori.
-5. **È disponibile supporto se riscontro problemi con Aspose.Imaging?**
-   - Sì, visita il [Forum di Aspose](https://forum.aspose.com/c/imaging/14) per ricevere supporto dalla community o contattare direttamente il team di supporto.
+
+**Cos'è il formato TIFF e perché utilizzarlo per la conversione delle immagini?**  
+Si preferisce il formato TIFF (Tagged Image File Format) perché supporta più immagini in un unico file e perché offre una compressione senza perdite.
+
+**Come posso gestire file CMX di grandi dimensioni con Aspose.Imaging?**  
+Utilizzare tecniche di gestione della memoria efficienti come `using` dichiarazione volta a garantire che le risorse vengano rilasciate tempestivamente.
+
+**Posso convertire altri formati utilizzando Aspose.Imaging?**  
+Sì, Aspose.Imaging supporta un'ampia gamma di formati di immagine per la conversione e l'elaborazione.
+
+**Cosa devo fare se i miei file TIFF risultano danneggiati dopo la conversione?**  
+Verifica che le opzioni di rasterizzazione corrispondano ai requisiti dell'immagine e controlla i percorsi dei file per eventuali errori.
+
+**È disponibile supporto se riscontro problemi con Aspose.Imaging?**  
+Sì, visita il [Forum di Aspose](https://forum.aspose.com/c/imaging/14) per ricevere supporto dalla community o contattare direttamente il team di supporto.
 
 ## Risorse
 - [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/net/)

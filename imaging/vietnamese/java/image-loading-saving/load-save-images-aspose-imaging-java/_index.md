@@ -168,20 +168,20 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng nâng c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các định dạng hình ảnh khác nhau với Aspose.Imaging?**
-   - Aspose.Imaging hỗ trợ nhiều định dạng, cho phép bạn tải và lưu hình ảnh ở các định dạng như JPEG, PNG, BMP, v.v.
+**Làm thế nào để xử lý các định dạng hình ảnh khác nhau với Aspose.Imaging?**  
+Aspose.Imaging hỗ trợ nhiều định dạng, cho phép bạn tải và lưu hình ảnh ở các định dạng như JPEG, PNG, BMP, v.v.
 
-2. **Tôi có thể sử dụng Aspose.Imaging cho Java trong ứng dụng web không?**
-   - Hoàn toàn có thể! Nó tích hợp liền mạch với các ứng dụng Java phía máy chủ.
+**Tôi có thể sử dụng Aspose.Imaging cho Java trong ứng dụng web không?**  
+Hoàn toàn có thể! Nó tích hợp liền mạch với các ứng dụng Java phía máy chủ.
 
-3. **Tôi phải làm gì nếu hình ảnh tải không thành công?**
-   - Kiểm tra đường dẫn tệp và đảm bảo rằng ứng dụng của bạn có đủ quyền để truy cập tệp đó.
+**Tôi phải làm gì nếu hình ảnh tải không thành công?**  
+Kiểm tra đường dẫn tệp và đảm bảo rằng ứng dụng của bạn có đủ quyền để truy cập tệp đó.
 
-4. **Có hỗ trợ xử lý hình ảnh hàng loạt không?**
-   - Có, bạn có thể lặp qua nhiều tệp và áp dụng nhiều thao tác cùng lúc.
+**Có hỗ trợ xử lý hình ảnh hàng loạt không?**  
+Có, bạn có thể lặp qua nhiều tệp và áp dụng nhiều thao tác cùng lúc.
 
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Imaging ở đâu?**
-   - Ghé thăm [Kho lưu trữ GitHub của Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) để có mã mẫu và hướng dẫn.
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Imaging ở đâu?**  
+Ghé thăm [Kho lưu trữ GitHub của Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) để có mã mẫu và hướng dẫn.
 
 ## Tài nguyên
 

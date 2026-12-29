@@ -209,20 +209,20 @@ Uygulamalarınızda daha fazla potansiyeli açığa çıkarmak için Aspose.Imag
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Imaging nedir?**
-   - Geniş yelpazede format desteği de dahil olmak üzere gelişmiş görüntü işleme yetenekleri sağlayan güçlü bir görüntüleme kütüphanesi.
+**Java için Aspose.Imaging nedir?**  
+Geniş yelpazede format desteği de dahil olmak üzere gelişmiş görüntü işleme yetenekleri sağlayan güçlü bir görüntüleme kütüphanesi.
 
-2. **Aspose.Imaging kullanarak SVG dışında diğer vektör formatlarını da dönüştürebilir miyim?**
-   - Evet, EPS, EMF, BMP, TIFF ve daha fazlası gibi çeşitli vektör ve raster görüntü formatlarını destekler.
+**Aspose.Imaging kullanarak SVG dışında diğer vektör formatlarını da dönüştürebilir miyim?**  
+Evet, EPS, EMF, BMP, TIFF ve daha fazlası gibi çeşitli vektör ve raster görüntü formatlarını destekler.
 
-3. **Aspose.Imaging ile lisanslama sorunlarını nasıl çözebilirim?**
-   - Değerlendirme için geçici bir lisans alabilir veya doğrudan web sitelerinden abonelik satın alabilirsiniz.
+**Aspose.Imaging ile lisanslama sorunlarını nasıl çözebilirim?**  
+Değerlendirme için geçici bir lisans alabilir veya doğrudan web sitelerinden abonelik satın alabilirsiniz.
 
-4. **Resimleri dönüştürürken sık karşılaşılan hatalar nelerdir?**
-   - Giriş dosyası yollarının doğru olduğundan emin olun ve sızıntıları önlemek için bellek kaynaklarını verimli bir şekilde yönetin.
+**Resimleri dönüştürürken sık karşılaşılan hatalar nelerdir?**  
+Giriş dosyası yollarının doğru olduğundan emin olun ve sızıntıları önlemek için bellek kaynaklarını verimli bir şekilde yönetin.
 
-5. **Dönüştürme sırasında görüntü kalitesini özelleştirmek mümkün müdür?**
-   - Evet, en iyi sonuçlar için çözünürlük ve renk derinliği gibi rasterleştirme seçeneklerini ayarlayarak.
+**Dönüştürme sırasında görüntü kalitesini özelleştirmek mümkün müdür?**  
+Evet, en iyi sonuçlar için çözünürlük ve renk derinliği gibi rasterleştirme seçeneklerini ayarlayarak.
 
 ## Kaynaklar
 

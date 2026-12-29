@@ -185,20 +185,20 @@ Para mejorar tus habilidades, considera explorar otras funciones de Aspose.Imagi
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la diferencia entre el enmascaramiento manual y automático?**
-   - El enmascaramiento automático automatiza la eliminación del fondo mediante algoritmos como Graph Cut, lo que ahorra tiempo y garantiza la coherencia entre las imágenes.
+**¿Cuál es la diferencia entre el enmascaramiento manual y automático?**  
+El enmascaramiento automático automatiza la eliminación del fondo mediante algoritmos como Graph Cut, lo que ahorra tiempo y garantiza la coherencia entre las imágenes.
 
-2. **¿Puede Aspose.Imaging manejar formatos de imágenes que no sean RGB?**
-   - Sí, admite una variedad de formatos, incluidos PNG, JPEG, BMP, TIFF y más.
+**¿Puede Aspose.Imaging manejar formatos de imágenes que no sean RGB?**  
+Sí, admite una variedad de formatos, incluidos PNG, JPEG, BMP, TIFF y más.
 
-3. **¿Cómo puedo solucionar problemas comunes con la carga de imágenes?**
-   - Asegúrese de que las rutas de sus archivos sean correctas, verifique los permisos de los archivos y verifique que las imágenes sean compatibles con Aspose.Imaging.
+**¿Cómo puedo solucionar problemas comunes con la carga de imágenes?**  
+Asegúrese de que las rutas de sus archivos sean correctas, verifique los permisos de los archivos y verifique que las imágenes sean compatibles con Aspose.Imaging.
 
-4. **¿Qué opciones de licencia ofrece Aspose.Imaging para uso comercial?**
-   - Puede comprar una licencia o comenzar con una prueba gratuita para evaluar sus capacidades antes de comprometerse.
+**¿Qué opciones de licencia ofrece Aspose.Imaging para uso comercial?**  
+Puede comprar una licencia o comenzar con una prueba gratuita para evaluar sus capacidades antes de comprometerse.
 
-5. **¿Cómo integro Aspose.Imaging con otros frameworks Java?**
-   - Se integra perfectamente con proyectos Spring Boot, Apache Maven y Gradle, entre otros.
+**¿Cómo integro Aspose.Imaging con otros frameworks Java?**  
+Se integra perfectamente con proyectos Spring Boot, Apache Maven y Gradle, entre otros.
 
 ## Recursos
 

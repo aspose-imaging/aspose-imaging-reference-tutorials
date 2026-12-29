@@ -265,8 +265,6 @@ try (RasterImage image = (RasterImage) Image.load(dataDir + "aspose_logo.png")) 
 **س: هل هناك أي مشاكل عند حفظ PNGs مع الشفافية؟**  
 ج: تأكد من استخدام `PngOptions` وأن امتداد الملف المستهدف هو `.png`. حفظ كـ JPEG سيحذف قناة ألفا.
 
-## الأسئلة الشائعة
-
 **س: هل يمكنني استخدام هذا الكود في خدمة مصغرة Spring Boot؟**  
 ج: نعم، Aspose.Imaging هو Java نقي ويعمل بسلاسة داخل Spring Boot، بشرط تضمين تبعية Maven/Gradle وترخيص صالح.
 

@@ -127,16 +127,21 @@ Ce tutoriel explique comment dessiner et enregistrer du texte sur des graphiques
 Prêt à vous lancer ? Essayez d'implémenter cette solution dans votre prochain projet !
 
 ## Section FAQ
-1. **Comment installer Aspose.Imaging pour .NET ?**
-   - Installez-le à l’aide de l’interface de ligne de commande .NET, du gestionnaire de packages ou de l’interface utilisateur NuGet comme détaillé ci-dessus.
-2. **Puis-je utiliser Aspose.Imaging sans licence ?**
-   - Oui, avec certaines limitations. Envisagez une licence temporaire ou complète pour des fonctionnalités étendues.
-3. **À quoi servent les fichiers EMF ?**
-   - Les fichiers EMF sont des formats graphiques vectoriels largement utilisés dans les environnements Windows pour les images de haute qualité et l'impression de documents.
-4. **Comment puis-je changer la couleur du texte lorsque je dessine sur un graphique EMF ?**
-   - Utilisez le `Color` paramètre dans le `DrawString()` méthode pour spécifier votre couleur souhaitée.
-5. **Quels sont les conseils de performance pour l’utilisation d’Aspose.Imaging ?**
-   - Optimisez les paramètres de résolution, gérez la mémoire en supprimant correctement les objets et envisagez le traitement par lots pour les tâches volumineuses.
+
+**Comment installer Aspose.Imaging pour .NET ?**  
+Installez-le à l’aide de l’interface de ligne de commande .NET, du gestionnaire de packages ou de l’interface utilisateur NuGet comme détaillé ci-dessus.
+
+**Puis-je utiliser Aspose.Imaging sans licence ?**  
+Oui, avec certaines limitations. Envisagez une licence temporaire ou complète pour des fonctionnalités étendues.
+
+**À quoi servent les fichiers EMF ?**  
+Les fichiers EMF sont des formats graphiques vectoriels largement utilisés dans les environnements Windows pour les images de haute qualité et l'impression de documents.
+
+**Comment puis-je changer la couleur du texte lorsque je dessine sur un graphique EMF ?**  
+Utilisez le `Color` paramètre dans le `DrawString()` méthode pour spécifier votre couleur souhaitée.
+
+**Quels sont les conseils de performance pour l’utilisation d’Aspose.Imaging ?**  
+Optimisez les paramètres de résolution, gérez la mémoire en supprimant correctement les objets et envisagez le traitement par lots pour les tâches volumineuses.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/imaging/net/)

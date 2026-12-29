@@ -168,16 +168,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak skutecznie konwe
 Gotowy, aby wykorzystać te umiejętności w praktyce? Zanurz się głębiej w możliwościach Aspose.Imaging już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest format TIFF i dlaczego warto go używać do konwersji obrazów?**
-   - Format TIFF (Tagged Image File Format) jest preferowany ze względu na obsługę wielu obrazów w jednym pliku i bezstratną kompresję.
-2. **Jak obsługiwać duże pliki CMX za pomocą Aspose.Imaging?**
-   - Stosuj efektywne techniki zarządzania pamięcią, takie jak `using` oświadczenie mające na celu zapewnienie szybkiego uwolnienia zasobów.
-3. **Czy mogę konwertować inne formaty za pomocą Aspose.Imaging?**
-   - Tak, Aspose.Imaging obsługuje szeroką gamę formatów obrazów pod kątem konwersji i przetwarzania.
-4. **Co zrobić, jeśli pliki TIFF po konwersji wydają się uszkodzone?**
-   - Sprawdź, czy opcje rasteryzacji odpowiadają wymaganiom Twojego obrazu i sprawdź ścieżki plików pod kątem błędów.
-5. **Czy jest dostępna pomoc techniczna, jeśli napotkam problemy z Aspose.Imaging?**
-   - Tak, odwiedź [Forum Aspose](https://forum.aspose.com/c/imaging/14) Jeśli potrzebujesz wsparcia ze strony społeczności, skontaktuj się z zespołem wsparcia bezpośrednio.
+
+**Czym jest format TIFF i dlaczego warto go używać do konwersji obrazów?**  
+Format TIFF (Tagged Image File Format) jest preferowany ze względu na obsługę wielu obrazów w jednym pliku i bezstratną kompresję.
+
+**Jak obsługiwać duże pliki CMX za pomocą Aspose.Imaging?**  
+Stosuj efektywne techniki zarządzania pamięcią, takie jak `using` oświadczenie mające na celu zapewnienie szybkiego uwolnienia zasobów.
+
+**Czy mogę konwertować inne formaty za pomocą Aspose.Imaging?**  
+Tak, Aspose.Imaging obsługuje szeroką gamę formatów obrazów pod kątem konwersji i przetwarzania.
+
+**Co zrobić, jeśli pliki TIFF po konwersji wydają się uszkodzone?**  
+Sprawdź, czy opcje rasteryzacji odpowiadają wymaganiom Twojego obrazu i sprawdź ścieżki plików pod kątem błędów.
+
+**Czy jest dostępna pomoc techniczna, jeśli napotkam problemy z Aspose.Imaging?**  
+Tak, odwiedź [Forum Aspose](https://forum.aspose.com/c/imaging/14) Jeśli potrzebujesz wsparcia ze strony społeczności, skontaktuj się z zespołem wsparcia bezpośrednio.
 
 ## Zasoby
 - [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/)

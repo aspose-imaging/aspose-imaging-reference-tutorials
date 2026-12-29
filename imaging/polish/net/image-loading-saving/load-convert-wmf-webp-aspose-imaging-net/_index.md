@@ -169,16 +169,20 @@ Gotowy, aby wykorzystać swoje nowo odkryte umiejętności? Spróbuj wdrożyć t
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Imaging for .NET?**
-   - Jest to wszechstronna biblioteka do obróbki obrazów, obejmująca konwersję formatów, edycję i przetwarzanie w aplikacjach .NET.
-2. **Jak konwertować inne formaty za pomocą Aspose.Imaging?**
-   - Podobnie jak w przypadku WMF i WebP, skonfiguruj określone opcje rasteryzacji dla żądanego formatu wyjściowego i użyj odpowiednich `ImageOptionsBase` zajęcia.
-3. **Czy Aspose.Imaging obsługuje wsadową konwersję obrazów?**
-   - Tak, można przeglądać katalog obrazów i programowo stosować logikę konwersji do każdego pliku.
-4. **Jakie są najczęstsze problemy z ładowaniem obrazów w środowisku .NET?**
-   - Problemy często wynikają z nieprawidłowych ścieżek lub nieobsługiwanych formatów. Upewnij się, że konfiguracja odpowiada wymaganiom biblioteki.
-5. **Czy Aspose.Imaging nadaje się do projektów komercyjnych?**
-   - Oczywiście, obsługuje szeroką gamę funkcji i jest dostępny w ramach różnych opcji licencjonowania, dzięki czemu można go dostosować do różnej skali projektów.
+**Do czego służy Aspose.Imaging for .NET?**  
+Jest to wszechstronna biblioteka do obróbki obrazów, obejmująca konwersję formatów, edycję i przetwarzanie w aplikacjach .NET.
+
+**Jak konwertować inne formaty za pomocą Aspose.Imaging?**  
+Podobnie jak w przypadku WMF i WebP, skonfiguruj określone opcje rasteryzacji dla żądanego formatu wyjściowego i użyj odpowiednich `ImageOptionsBase` zajęcia.
+
+**Czy Aspose.Imaging obsługuje wsadową konwersję obrazów?**  
+Tak, można przeglądać katalog obrazów i programowo stosować logikę konwersji do każdego pliku.
+
+**Jakie są najczęstsze problemy z ładowaniem obrazów w środowisku .NET?**  
+Problemy często wynikają z nieprawidłowych ścieżek lub nieobsługiwanych formatów. Upewnij się, że konfiguracja odpowiada wymaganiom biblioteki.
+
+**Czy Aspose.Imaging nadaje się do projektów komercyjnych?**  
+Oczywiście, obsługuje szeroką gamę funkcji i jest dostępny w ramach różnych opcji licencjonowania, dzięki czemu można go dostosować do różnej skali projektów.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/imaging/net/)

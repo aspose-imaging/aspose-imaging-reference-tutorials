@@ -158,16 +158,20 @@ Bạn đã học cách tải, lưu trữ đệm, cắt và lưu hình ảnh bằ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các định dạng hình ảnh khác nhau với Aspose.Imaging?**
-   - Sử dụng `Image.Load` cho nhiều định dạng khác nhau như PNG hoặc BMP bằng cách chỉ định đường dẫn tệp.
-2. **Tôi có thể sử dụng Aspose.Imaging trong ứng dụng web không?**
-   - Có, nó tích hợp liền mạch vào các ứng dụng ASP.NET để xử lý hình ảnh phía máy chủ.
-3. **Một số mẹo cải thiện hiệu suất khi làm việc với hình ảnh lớn là gì?**
-   - Lưu trữ hình ảnh và xử lý chúng thành từng phần nếu cần để quản lý bộ nhớ hiệu quả.
-4. **Có mất phí gì khi sử dụng Aspose.Imaging không?**
-   - Có bản dùng thử miễn phí, nhưng có thể cần phải mua giấy phép để sử dụng lâu dài.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Imaging ở đâu?**
-   - Khám phá [Tài liệu Aspose](https://reference.aspose.com/imaging/net/) và diễn đàn để có thêm hiểu biết sâu sắc và hỗ trợ cộng đồng.
+**Làm thế nào để xử lý các định dạng hình ảnh khác nhau với Aspose.Imaging?**  
+Sử dụng `Image.Load` cho nhiều định dạng khác nhau như PNG hoặc BMP bằng cách chỉ định đường dẫn tệp.
+
+**Tôi có thể sử dụng Aspose.Imaging trong ứng dụng web không?**  
+Có, nó tích hợp liền mạch vào các ứng dụng ASP.NET để xử lý hình ảnh phía máy chủ.
+
+**Một số mẹo cải thiện hiệu suất khi làm việc với hình ảnh lớn là gì?**  
+Lưu trữ hình ảnh và xử lý chúng thành từng phần nếu cần để quản lý bộ nhớ hiệu quả.
+
+**Có mất phí gì khi sử dụng Aspose.Imaging không?**  
+Có bản dùng thử miễn phí, nhưng có thể cần phải mua giấy phép để sử dụng lâu dài.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Imaging ở đâu?**  
+Khám phá [Tài liệu Aspose](https://reference.aspose.com/imaging/net/) và diễn đàn để có thêm hiểu biết sâu sắc và hỗ trợ cộng đồng.
 
 ## Tài nguyên
 - **Tài liệu:** https://reference.aspose.com/imaging/net/

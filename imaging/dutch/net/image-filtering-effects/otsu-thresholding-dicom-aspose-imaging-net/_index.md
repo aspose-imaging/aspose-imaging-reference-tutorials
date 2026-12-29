@@ -142,16 +142,21 @@ Je beheerst nu de toepassing van Otsu-drempelbinarisatie op DICOM-afbeeldingen m
 Ontdek de extra functies van Aspose.Imaging om uw projecten verder te verbeteren of deze oplossing te integreren in grotere workflows.
 
 ## FAQ-sectie
-1. **Kan ik Aspose.Imaging gratis gebruiken?**
-   - Ja, er is een gratis proefversie beschikbaar. Voor commercieel gebruik moet u echter een licentie aanschaffen.
-2. **Welke afbeeldingformaten ondersteunt Aspose.Imaging?**
-   - Het ondersteunt meer dan 20 afbeeldingsformaten, waaronder DICOM, BMP, PNG en meer.
-3. **Wordt .NET Core ondersteund?**
-   - Ja, Aspose.Imaging is compatibel met zowel .NET Framework als .NET Core.
-4. **Hoe kan ik grote afbeeldingen verwerken zonder dat het geheugen vol raakt?**
-   - Gebruik de ingebouwde geheugenbeheertechnieken van Aspose om de prestaties te optimaliseren.
-5. **Kan dit geïntegreerd worden in bestaande systemen?**
-   - Absoluut! Aspose.Imaging kan eenvoudig in verschillende toepassingen worden geïntegreerd en uw huidige beeldverwerkingsmogelijkheden worden uitgebreid.
+
+**Kan ik Aspose.Imaging gratis gebruiken?**  
+Ja, er is een gratis proefversie beschikbaar. Voor commercieel gebruik moet u echter een licentie aanschaffen.
+
+**Welke afbeeldingformaten ondersteunt Aspose.Imaging?**  
+Het ondersteunt meer dan 20 afbeeldingsformaten, waaronder DICOM, BMP, PNG en meer.
+
+**Wordt .NET Core ondersteund?**  
+Ja, Aspose.Imaging is compatibel met zowel .NET Framework als .NET Core.
+
+**Hoe kan ik grote afbeeldingen verwerken zonder dat het geheugen vol raakt?**  
+Gebruik de ingebouwde geheugenbeheertechnieken van Aspose om de prestaties te optimaliseren.
+
+**Kan dit geïntegreerd worden in bestaande systemen?**  
+Absoluut! Aspose.Imaging kan eenvoudig in verschillende toepassingen worden geïntegreerd en uw huidige beeldverwerkingsmogelijkheden worden uitgebreid.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/imaging/net/)

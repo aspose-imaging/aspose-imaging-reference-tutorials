@@ -177,20 +177,20 @@ Dans ce guide, nous avons exploré comment charger et redimensionner des images 
 
 ## Section FAQ
 
-1. **Quelle est la meilleure façon de garantir un redimensionnement d’image de haute qualité ?**
-   - Utiliser des méthodes comme `AdaptiveResample` pour une meilleure rétention de qualité.
-   
-2. **Comment gérer efficacement les fichiers DICOM volumineux ?**
-   - Gérez soigneusement la mémoire, utilisez des techniques de chargement/sauvegarde efficaces et envisagez le traitement par lots.
+**Quelle est la meilleure façon de garantir un redimensionnement d’image de haute qualité ?**  
+Utiliser des méthodes comme `AdaptiveResample` pour une meilleure rétention de qualité.
 
-3. **Aspose.Imaging peut-il redimensionner des images autres que DICOM ?**
-   - Oui, il prend en charge divers formats, notamment JPEG, PNG, TIFF, etc.
+**Comment gérer efficacement les fichiers DICOM volumineux ?**  
+Gérez soigneusement la mémoire, utilisez des techniques de chargement/sauvegarde efficaces et envisagez le traitement par lots.
 
-4. **Quelles sont les options de licence pour Aspose.Imaging ?**
-   - Les options incluent un essai gratuit, des licences temporaires pour l’évaluation et des licences d’achat complètes.
+**Aspose.Imaging peut-il redimensionner des images autres que DICOM ?**  
+Oui, il prend en charge divers formats, notamment JPEG, PNG, TIFF, etc.
 
-5. **Où puis-je trouver une documentation détaillée sur les fonctions d'Aspose.Imaging ?**
-   - Visite [Documentation Java d'Aspose.Imaging](https://reference.aspose.com/imaging/java/).
+**Quelles sont les options de licence pour Aspose.Imaging ?**  
+Les options incluent un essai gratuit, des licences temporaires pour l’évaluation et des licences d’achat complètes.
+
+**Où puis-je trouver une documentation détaillée sur les fonctions d'Aspose.Imaging ?**  
+Visite [Documentation Java d'Aspose.Imaging](https://reference.aspose.com/imaging/java/).
 
 ## Ressources
 

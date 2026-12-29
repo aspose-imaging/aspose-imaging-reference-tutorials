@@ -126,20 +126,20 @@ Prêt à développer vos compétences ? Mettez en œuvre cette solution dans vo
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un filtre médian ?**
-   Un filtre médian réduit le bruit en remplaçant la valeur de chaque pixel par la médiane de son voisinage.
+**Qu'est-ce qu'un filtre médian ?**  
+Un filtre médian réduit le bruit en remplaçant la valeur de chaque pixel par la médiane de son voisinage.
 
-2. **Comment démarrer avec Aspose.Imaging pour .NET ?**
-   Installez-le via NuGet et configurez votre environnement comme décrit précédemment.
+**Comment démarrer avec Aspose.Imaging pour .NET ?**  
+Installez-le via NuGet et configurez votre environnement comme décrit précédemment.
 
-3. **Puis-je appliquer d’autres filtres à l’aide d’Aspose.Imaging ?**
-   Oui, Aspose.Imaging prend en charge diverses opérations de traitement d'image au-delà du filtrage médian.
+**Puis-je appliquer d’autres filtres à l’aide d’Aspose.Imaging ?**  
+Oui, Aspose.Imaging prend en charge diverses opérations de traitement d'image au-delà du filtrage médian.
 
-4. **Cette méthode convient-elle à toutes les images DICOM ?**
-   Généralement applicable, mais des contextes spécifiques peuvent nécessiter des approches personnalisées ou un prétraitement supplémentaire.
+**Cette méthode convient-elle à toutes les images DICOM ?**  
+Généralement applicable, mais des contextes spécifiques peuvent nécessiter des approches personnalisées ou un prétraitement supplémentaire.
 
-5. **Quelles sont les limites de l’utilisation d’Aspose.Imaging pour .NET dans les grands projets ?**
-   Assurez-vous de disposer d'une mémoire et d'une puissance de traitement suffisantes pour les fichiers volumineux. Envisagez de modulariser les tâches si nécessaire.
+**Quelles sont les limites de l’utilisation d’Aspose.Imaging pour .NET dans les grands projets ?**  
+Assurez-vous de disposer d'une mémoire et d'une puissance de traitement suffisantes pour les fichiers volumineux. Envisagez de modulariser les tâches si nécessaire.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/imaging/net/)

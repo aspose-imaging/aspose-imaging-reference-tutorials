@@ -131,20 +131,20 @@ Prêt à convertir des images dans vos applications .NET ? Essayez-le dès aujo
 
 ## Section FAQ
 
-**1. Qu'est-ce qu'Aspose.Imaging pour .NET ?**
-- Une bibliothèque qui permet aux développeurs de gérer les tâches de traitement d'images, y compris les conversions de format, dans leurs applications .NET.
+**1. Qu'est-ce qu'Aspose.Imaging pour .NET ?**  
+Une bibliothèque qui permet aux développeurs de gérer les tâches de traitement d'images, y compris les conversions de format, dans leurs applications .NET.
 
-**2. Comment installer Aspose.Imaging ?**
-- Vous pouvez l'installer via NuGet Package Manager ou en utilisant la CLI .NET avec `dotnet add package Aspose.Imaging`.
+**2. Comment installer Aspose.Imaging ?**  
+Vous pouvez l'installer via NuGet Package Manager ou en utilisant la CLI .NET avec `dotnet add package Aspose.Imaging`.
 
-**3. Puis-je convertir des images autres que BMP en PNG ?**
-- Oui, Aspose.Imaging prend en charge une large gamme de formats d'image pour la conversion.
+**3. Puis-je convertir des images autres que BMP en PNG ?**  
+Oui, Aspose.Imaging prend en charge une large gamme de formats d'image pour la conversion.
 
-**4. Ai-je besoin d’une licence pour utiliser Aspose.Imaging en production ?**
-- Pour les applications commerciales, vous aurez besoin d'une licence achetée ou temporaire.
+**4. Ai-je besoin d’une licence pour utiliser Aspose.Imaging en production ?**  
+Pour les applications commerciales, vous aurez besoin d'une licence achetée ou temporaire.
 
-**5. Quels sont les problèmes courants liés à l’utilisation d’Aspose.Imaging ?**
-- Les problèmes courants incluent des chemins de fichiers incorrects et des erreurs de licence ; assurez-vous que les deux sont correctement configurés pour un fonctionnement fluide.
+**5. Quels sont les problèmes courants liés à l’utilisation d’Aspose.Imaging ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects et des erreurs de licence ; assurez-vous que les deux sont correctement configurés pour un fonctionnement fluide.
 
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

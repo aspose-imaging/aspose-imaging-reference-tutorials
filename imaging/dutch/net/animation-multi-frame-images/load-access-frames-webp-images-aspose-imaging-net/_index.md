@@ -135,20 +135,20 @@ Klaar om het uit te proberen? Volg deze stappen en verbeter vandaag nog uw beeld
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Imaging voor .NET?** 
-   Het is een bibliotheek waarmee ontwikkelaars met verschillende afbeeldingsformaten, waaronder WebP, binnen .NET-toepassingen kunnen werken.
+**Wat is Aspose.Imaging voor .NET?**  
+Het is een bibliotheek waarmee ontwikkelaars met verschillende afbeeldingsformaten, waaronder WebP, binnen .NET-toepassingen kunnen werken.
 
-2. **Hoe installeer ik Aspose.Imaging?**
-   Gebruik de .NET CLI of Package Manager Console zoals gedemonstreerd in deze tutorial.
+**Hoe installeer ik Aspose.Imaging?**  
+Gebruik de .NET CLI of Package Manager Console zoals gedemonstreerd in deze tutorial.
 
-3. **Kan ik Aspose.Imaging gratis gebruiken?**
-   Ja, u kunt beginnen met een gratis proeflicentie en de functies ervan evalueren.
+**Kan ik Aspose.Imaging gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proeflicentie en de functies ervan evalueren.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het laden van WebP-afbeeldingen?**
-   Zorg ervoor dat het afbeeldingspad correct is en dat uw project verwijst naar de nieuwste versie van Aspose.Imaging.
+**Wat zijn enkele veelvoorkomende problemen bij het laden van WebP-afbeeldingen?**  
+Zorg ervoor dat het afbeeldingspad correct is en dat uw project verwijst naar de nieuwste versie van Aspose.Imaging.
 
-5. **Hoe optimaliseer ik de prestaties tijdens het verwerken van afbeeldingen?**
-   Beheer geheugen efficiënt, verwerk in batches en gebruik geoptimaliseerde instellingen voor specifieke bewerkingen.
+**Hoe optimaliseer ik de prestaties tijdens het verwerken van afbeeldingen?**  
+Beheer geheugen efficiënt, verwerk in batches en gebruik geoptimaliseerde instellingen voor specifieke bewerkingen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/imaging/net/)

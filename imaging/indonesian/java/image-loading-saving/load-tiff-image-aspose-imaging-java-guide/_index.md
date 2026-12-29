@@ -169,20 +169,20 @@ Sebagai langkah berikutnya, coba integrasikan kemampuan ini ke dalam proyek yang
 
 ## Bagian FAQ
 
-1. **Bisakah saya memproses file TIFF yang lebih besar dari 4GB dengan Aspose.Imaging?**
-   - Ya, Aspose.Imaging dirancang untuk menangani file besar secara efisien.
+**Bisakah saya memproses file TIFF yang lebih besar dari 4GB dengan Aspose.Imaging?**  
+Ya, Aspose.Imaging dirancang untuk menangani file besar secara efisien.
 
-2. **Apakah ada biaya yang terkait dengan penggunaan Aspose.Imaging?**
-   - Meskipun perpustakaan menawarkan uji coba gratis, penggunaan lanjutan di luar masa uji coba mengharuskan pembelian lisensi.
+**Apakah ada biaya yang terkait dengan penggunaan Aspose.Imaging?**  
+Meskipun perpustakaan menawarkan uji coba gratis, penggunaan lanjutan di luar masa uji coba mengharuskan pembelian lisensi.
 
-3. **Bagaimana cara memecahkan masalah kesalahan saat memuat gambar TIFF?**
-   - Pastikan jalur berkas Anda benar dan Anda telah menginstal semua dependensi dengan benar. Periksa pengecualian apa pun yang muncul selama eksekusi.
+**Bagaimana cara memecahkan masalah kesalahan saat memuat gambar TIFF?**  
+Pastikan jalur berkas Anda benar dan Anda telah menginstal semua dependensi dengan benar. Periksa pengecualian apa pun yang muncul selama eksekusi.
 
-4. **Bisakah Aspose.Imaging menangani format gambar lain selain TIFF?**
-   - Tentu saja! Aspose.Imaging mendukung berbagai format gambar, termasuk JPEG, PNG, BMP, dan banyak lagi.
+**Bisakah Aspose.Imaging menangani format gambar lain selain TIFF?**  
+Tentu saja! Aspose.Imaging mendukung berbagai format gambar, termasuk JPEG, PNG, BMP, dan banyak lagi.
 
-5. **Apa persyaratan sistem untuk menggunakan Aspose.Imaging di Java?**
-   - Diperlukan JDK yang kompatibel, bersama dengan IDE atau alat baris perintah untuk menjalankan aplikasi Java Anda.
+**Apa persyaratan sistem untuk menggunakan Aspose.Imaging di Java?**  
+Diperlukan JDK yang kompatibel, bersama dengan IDE atau alat baris perintah untuk menjalankan aplikasi Java Anda.
 
 ## Sumber daya
 

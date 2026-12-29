@@ -218,20 +218,20 @@ In diesem Handbuch haben wir erklärt, wie man ein Bild effektiv lädt, darauf z
 
 ## FAQ-Bereich
 
-1. **Was ist ein Textwasserzeichen?**
-   - Ein Textwasserzeichen ist eine Textüberlagerung auf einem Bild, die zur Markenbildung oder zum Schutz vor unbefugter Verwendung dient.
-   
-2. **Wie ändere ich die Schriftgröße meines Wasserzeichens?**
-   - Passen Sie die `Font` Konstruktorparameter des Objekts, um die Größe zu erhöhen oder zu verringern.
+**Was ist ein Textwasserzeichen?**  
+Ein Textwasserzeichen ist eine Textüberlagerung auf einem Bild, die zur Markenbildung oder zum Schutz vor unbefugter Verwendung dient.
 
-3. **Kann ich einem Bild mehrere Wasserzeichen hinzufügen?**
-   - Ja, indem Sie die Zeichenvorgänge mit unterschiedlichen Positionen und Stilen für jedes Wasserzeichen wiederholen.
+**Wie ändere ich die Schriftgröße meines Wasserzeichens?**  
+Passen Sie die `Font` Konstruktorparameter des Objekts, um die Größe zu erhöhen oder zu verringern.
 
-4. **Welcher Opazitätsgrad ist für ein Wasserzeichen am besten?**
-   - Die Opazitätsstufen hängen von Ihren Vorlieben ab. Normalerweise sind 50–100 jedoch ausreichend, um die Sichtbarkeit zu gewährleisten, ohne den Hauptinhalt zu überschatten.
+**Kann ich einem Bild mehrere Wasserzeichen hinzufügen?**  
+Ja, indem Sie die Zeichenvorgänge mit unterschiedlichen Positionen und Stilen für jedes Wasserzeichen wiederholen.
 
-5. **Wo finde ich weitere Informationen zu den Funktionen von Aspose.Imaging?**
-   - Besuchen [Aspose.Imaging-Dokumentation](https://reference.aspose.com/imaging/java/) für ausführliche Anleitungen und API-Referenzen.
+**Welcher Opazitätsgrad ist für ein Wasserzeichen am besten?**  
+Die Opazitätsstufen hängen von Ihren Vorlieben ab. Normalerweise sind 50–100 jedoch ausreichend, um die Sichtbarkeit zu gewährleisten, ohne den Hauptinhalt zu überschatten.
+
+**Wo finde ich weitere Informationen zu den Funktionen von Aspose.Imaging?**  
+Besuchen [Aspose.Imaging-Dokumentation](https://reference.aspose.com/imaging/java/) für ausführliche Anleitungen und API-Referenzen.
 
 ## Ressourcen
 

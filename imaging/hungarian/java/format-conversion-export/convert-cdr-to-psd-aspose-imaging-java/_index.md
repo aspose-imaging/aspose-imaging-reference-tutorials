@@ -190,8 +190,6 @@ A: Igen, az Aspose.Imaging számos képformátumot támogat. Tekintse meg a [doc
 **Q: Hol találok segítséget, ha problémáim adódnak?**  
 A: Látogassa meg az [Aspose support forum](https://forum.aspose.com/c/imaging/14) oldalt, ahol a közösség és az Aspose szakértők segítenek.
 
-## Gyakran Feltett Kérdések
-
 **Q: A konverzió megőrzi a szöveget szerkeszthetőként?**  
 A: Ha az eredeti CDR különálló szövegobjektumokat tartalmaz, az Aspose.Imaging ezeket szerkeszthető szövegrétegekként tudja megőrizni a PSD‑ben.
 

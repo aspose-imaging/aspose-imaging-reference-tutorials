@@ -137,16 +137,21 @@ Udało Ci się nauczyć, jak zastosować obrócony tekstowy znak wodny do obrazu
 **Następne kroki**Spróbuj poeksperymentować z różnymi czcionkami, kolorami lub kątami obrotu, aby zobaczyć, jak wpływają one na końcowy wynik. Odkryj więcej funkcji oferowanych przez Aspose.Imaging, aby jeszcze bardziej wzbogacić swoje aplikacje.
 
 ## Sekcja FAQ
-1. **Czym jest obrócony znak wodny?**
-   - Znak wodny pojawiający się na obrazie pod kątem, często stosowany w celu wzmocnienia marki lub ochrony.
-2. **Czy mogę zastosować tę metodę do innych typów obrazów?**
-   - Tak, działa z różnymi formatami obsługiwanymi przez Aspose.Imaging.
-3. **Jak zmienić kolor czcionki w znaku wodnym?**
-   - Modyfikuj `Color` Twoja własność `SolidBrush`.
-4. **Co zrobić, jeśli ścieżka do obrazu jest nieprawidłowa?**
-   - Upewnij się, że ścieżki do plików są poprawne i dostępne z poziomu aplikacji.
-5. **Czy mogę użyć tej metody do przetwarzania wsadowego obrazów?**
-   - Tak, możesz przeglądać wiele plików i stosować znak wodny w każdym z nich.
+
+**Czym jest obrócony znak wodny?**  
+Znak wodny pojawiający się na obrazie pod kątem, często stosowany w celu wzmocnienia marki lub ochrony.
+
+**Czy mogę zastosować tę metodę do innych typów obrazów?**  
+Tak, działa z różnymi formatami obsługiwanymi przez Aspose.Imaging.
+
+**Jak zmienić kolor czcionki w znaku wodnym?**  
+Modyfikuj `Color` Twoja własność `SolidBrush`.
+
+**Co zrobić, jeśli ścieżka do obrazu jest nieprawidłowa?**  
+Upewnij się, że ścieżki do plików są poprawne i dostępne z poziomu aplikacji.
+
+**Czy mogę użyć tej metody do przetwarzania wsadowego obrazów?**  
+Tak, możesz przeglądać wiele plików i stosować znak wodny w każdym z nich.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/imaging/net/)

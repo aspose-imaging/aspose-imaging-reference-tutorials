@@ -151,20 +151,20 @@ Bu çözümleri uygulamaya hazır mısınız? Bir sonraki projenizde deneyin!
 
 ## SSS Bölümü
 
-1. **Maven kullanarak Java için Aspose.Imaging'i nasıl yüklerim?**
-   - Bağımlılığınızı ekleyin `pom.xml` daha önce gösterildiği gibi.
-   
-2. **Aspose.Imaging kullanarak görüntüleri farklı formatlarda kaydedebilir miyim?**
-   - Evet, Aspose.Imaging birden fazla görüntü formatını destekler; daha fazla ayrıntı için belgeleri inceleyin.
+**Maven kullanarak Java için Aspose.Imaging'i nasıl yüklerim?**  
+Bağımlılığınızı ekleyin `pom.xml` daha önce gösterildiği gibi.
 
-3. **Bir resim yüklenirken dosya yolu yanlışsa ne olur?**
-   - Dizin yollarının doğru bir şekilde belirtildiğinden ve erişilebilir olduğundan emin olun.
+**Aspose.Imaging kullanarak görüntüleri farklı formatlarda kaydedebilir miyim?**  
+Evet, Aspose.Imaging birden fazla görüntü formatını destekler; daha fazla ayrıntı için belgeleri inceleyin.
 
-4. **Dosya işlemleri sırasında istisnaları nasıl ele alırım?**
-   - Potansiyel hataları etkili bir şekilde yönetmek için try-catch bloklarını kullanın.
+**Bir resim yüklenirken dosya yolu yanlışsa ne olur?**  
+Dizin yollarının doğru bir şekilde belirtildiğinden ve erişilebilir olduğundan emin olun.
 
-5. **Aspose.Imaging'in işleyebileceği görüntü boyutu konusunda bir sınır var mı?**
-   - Kütüphane büyük resimleri verimli bir şekilde işler; optimum performans için yeterli sistem kaynaklarını sağlayın.
+**Dosya işlemleri sırasında istisnaları nasıl ele alırım?**  
+Potansiyel hataları etkili bir şekilde yönetmek için try-catch bloklarını kullanın.
+
+**Aspose.Imaging'in işleyebileceği görüntü boyutu konusunda bir sınır var mı?**  
+Kütüphane büyük resimleri verimli bir şekilde işler; optimum performans için yeterli sistem kaynaklarını sağlayın.
 
 ## Kaynaklar
 

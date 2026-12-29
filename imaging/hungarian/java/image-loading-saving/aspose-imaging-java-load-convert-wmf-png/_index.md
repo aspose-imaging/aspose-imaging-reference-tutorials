@@ -184,20 +184,20 @@ Készen állsz a megoldások bevezetésére? Merülj el magabiztosan a fejlett k
 
 ## GYIK szekció
 
-1. **Mi az a WMF fájl, és miért kell PNG-vé konvertálni?**
-   - A Windows Metafile (WMF) vektorgrafikákat tárol Windows alkalmazásokhoz. A WMF-ek PNG formátumba konvertálása biztosítja a platformok közötti kompatibilitást.
+**Mi az a WMF fájl, és miért kell PNG-vé konvertálni?**  
+A Windows Metafile (WMF) vektorgrafikákat tárol Windows alkalmazásokhoz. A WMF-ek PNG formátumba konvertálása biztosítja a platformok közötti kompatibilitást.
 
-2. **Hogyan oldhatom meg a betöltési hibákat az Aspose.Imagingben?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy a könyvtár megfelelően inicializált és érvényes licenccel rendelkezik.
+**Hogyan oldhatom meg a betöltési hibákat az Aspose.Imagingben?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy a könyvtár megfelelően inicializált és érvényes licenccel rendelkezik.
 
-3. **Konvertálhatok más képformátumokat az Aspose.Imaging segítségével?**
-   - Igen, az Aspose.Imaging számos formátumot támogat, beleértve a JPEG, TIFF, BMP és egyebeket.
+**Konvertálhatok más képformátumokat az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging számos formátumot támogat, beleértve a JPEG, TIFF, BMP és egyebeket.
 
-4. **Melyek a konverziós teljesítmény optimalizálásának legjobb gyakorlatai?**
-   - Használjon megfelelő raszterizációs beállításokat, és figyelje a rendszer erőforrásait a kötegelt feldolgozás során.
+**Melyek a konverziós teljesítmény optimalizálásának legjobb gyakorlatai?**  
+Használjon megfelelő raszterizációs beállításokat, és figyelje a rendszer erőforrásait a kötegelt feldolgozás során.
 
-5. **Hogyan kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose.Imaging fórum](https://forum.aspose.com/c/imaging/14) közösségi támogatásért, vagy vegye fel a kapcsolatot a szakmai támogató csapatukkal.
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose.Imaging fórum](https://forum.aspose.com/c/imaging/14) közösségi támogatásért, vagy vegye fel a kapcsolatot a szakmai támogató csapatukkal.
 
 ## Erőforrás
 

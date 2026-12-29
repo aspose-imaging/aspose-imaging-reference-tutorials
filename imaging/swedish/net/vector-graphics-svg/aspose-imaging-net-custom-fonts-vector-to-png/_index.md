@@ -194,17 +194,17 @@ Nästa steg? Försök att integrera dessa funktioner i ett exempelprojekt eller 
 
 ## FAQ-sektion
 
-**1. Hur hanterar jag saknade teckensnitt i anpassade kataloger?**
-- Se till att alla nödvändiga teckensnitt finns i den angivna mappen, annars kanske textrenderingen inte sker som förväntat.
+**1. Hur hanterar jag saknade teckensnitt i anpassade kataloger?**  
+Se till att alla nödvändiga teckensnitt finns i den angivna mappen, annars kanske textrenderingen inte sker som förväntat.
 
-**2. Kan jag exportera SVG-filer direkt med Aspose.Imaging?**
-- Ja, Aspose.Imaging stöder direkt konvertering från SVG till PNG och andra format.
+**2. Kan jag exportera SVG-filer direkt med Aspose.Imaging?**  
+Ja, Aspose.Imaging stöder direkt konvertering från SVG till PNG och andra format.
 
-**3. Vad händer om min PNG-utdata ser förvrängd ut efter konvertering?**
-- Kontrollera inställningar för vektorrasterisering som siddimensioner och upplösning; justera dem så att de matchar originalfilens skala.
+**3. Vad händer om min PNG-utdata ser förvrängd ut efter konvertering?**  
+Kontrollera inställningar för vektorrasterisering som siddimensioner och upplösning; justera dem så att de matchar originalfilens skala.
 
-**4. Är det möjligt att använda flera anpassade teckensnitt i ett enda projekt?**
-- Ja, Aspose.Imaging tillåter att du anger olika teckensnittsmappar för olika behov i din applikation.
+**4. Är det möjligt att använda flera anpassade teckensnitt i ett enda projekt?**  
+Ja, Aspose.Imaging tillåter att du anger olika teckensnittsmappar för olika behov i din applikation.
 
-**5. Vad ska jag göra om mina exporterade PNG-filer ser suddiga eller pixelerade ut?**
-- Öka upplösningsinställningarna i `PngOptions` för att förbättra bildens skärpa.
+**5. Vad ska jag göra om mina exporterade PNG-filer ser suddiga eller pixelerade ut?**  
+Öka upplösningsinställningarna i `PngOptions` för att förbättra bildens skärpa.

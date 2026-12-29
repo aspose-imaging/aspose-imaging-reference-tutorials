@@ -115,16 +115,22 @@ Podczas korzystania z Aspose.Imaging w środowisku .NET należy wziąć pod uwag
 ## Wniosek
 W tym samouczku nauczyłeś się, jak zapisywać obrazy JPEG w bezstratnym formacie CMYK i konwertować je do PNG za pomocą Aspose.Imaging dla .NET. Te umiejętności są nieocenione dla utrzymania jakości obrazu na różnych platformach i w różnych aplikacjach. Rozważ zapoznanie się z innymi zaawansowanymi funkcjami Aspose.Imaging lub zintegrowanie go z dodatkowymi systemami, aby ulepszyć swoje projekty.
 ## Sekcja FAQ
-**1. Jakie są korzyści z konwersji JPEG na CMYK?**
+
+**1. Jakie są korzyści z konwersji JPEG na CMYK?**  
 Konwersja obrazów JPEG do formatu CMYK jest niezbędna w przypadku materiałów drukowanych, ponieważ gwarantuje dokładność odwzorowania kolorów i wysoką jakość wydruku.
-**2. Jak kompresja bezstratna wpływa na jakość obrazu?**
+
+**2. Jak kompresja bezstratna wpływa na jakość obrazu?**  
 Kompresja bezstratna zachowuje wszystkie oryginalne dane, zapobiegając pogorszeniu jakości obrazu podczas zmniejszania rozmiaru pliku.
-**3. Czy Aspose.Imaging obsługuje inne formaty obrazów oprócz JPEG i PNG?**
+
+**3. Czy Aspose.Imaging obsługuje inne formaty obrazów oprócz JPEG i PNG?**  
 Tak, Aspose.Imaging obsługuje szeroką gamę formatów, w tym TIFF, BMP, GIF i inne.
-**4. Czy korzystanie z Aspose.Imaging dla .NET wiąże się z jakimiś kosztami?**
+
+**4. Czy korzystanie z Aspose.Imaging dla .NET wiąże się z jakimiś kosztami?**  
 Dostępna jest bezpłatna wersja próbna, jednak dłuższe korzystanie z usługi może wymagać zakupu licencji lub uzyskania licencji tymczasowej.
-**5. Gdzie mogę znaleźć więcej materiałów na temat Aspose.Imaging?**
+
+**5. Gdzie mogę znaleźć więcej materiałów na temat Aspose.Imaging?**  
 Aby uzyskać kompleksowe wskazówki, zapoznaj się z oficjalną dokumentacją i linkami do pobierania w sekcji Zasoby.
+
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)
 - **Pobierać**: [Pobieranie Aspose.Imaging](https://releases.aspose.com/imaging/net/)

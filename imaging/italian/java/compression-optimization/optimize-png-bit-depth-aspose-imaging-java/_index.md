@@ -165,20 +165,20 @@ Ora disponi di un flusso di lavoro completo e pronto per la produzione per **cam
 
 ## Sezione FAQ
 
-1. **Qual è il modo migliore per gestire file PNG di grandi dimensioni in Java?**  
-   Usa le opzioni di streaming e, se necessario, elabora le immagini in segmenti più piccoli.  
+**Qual è il modo migliore per gestire file PNG di grandi dimensioni in Java?**  
+Usa le opzioni di streaming e, se necessario, elabora le immagini in segmenti più piccoli.  
 
-2. **Posso modificare altre proprietà oltre alla profondità di bit con Aspose.Imaging?**  
-   Sì, è possibile regolare risoluzione, profili colore, metadati e altro ancora.  
+**Posso modificare altre proprietà oltre alla profondità di bit con Aspose.Imaging?**  
+Sì, è possibile regolare risoluzione, profili colore, metadati e altro ancora.  
 
-3. **Come risolvere i problemi comuni di elaborazione immagini in Java?**  
-   Verifica i percorsi dei file, assicurati che la versione della libreria corrisponda al tuo runtime e consulta la documentazione ufficiale per i codici di errore.  
+**Come risolvere i problemi comuni di elaborazione immagini in Java?**  
+Verifica i percorsi dei file, assicurati che la versione della libreria corrisponda al tuo runtime e consulta la documentazione ufficiale per i codici di errore.  
 
-4. **Esiste un costo per l’uso di Aspose.Imaging per Java?**  
-   È disponibile una prova gratuita; le opzioni di acquisto sono dettagliate sul [Aspose website](https://purchase.aspose.com/buy).  
+**Esiste un costo per l’uso di Aspose.Imaging per Java?**  
+È disponibile una prova gratuita; le opzioni di acquisto sono dettagliate sul [Aspose website](https://purchase.aspose.com/buy).  
 
-5. **Cosa fare se le modifiche all’immagine non sono visibili?**  
-   Conferma che l’immagine venga salvata nella posizione prevista e che tu stia aprendo il file appena salvato.  
+**Cosa fare se le modifiche all’immagine non sono visibili?**  
+Conferma che l’immagine venga salvata nella posizione prevista e che tu stia aprendo il file appena salvato.  
 
 ## Risorse
 

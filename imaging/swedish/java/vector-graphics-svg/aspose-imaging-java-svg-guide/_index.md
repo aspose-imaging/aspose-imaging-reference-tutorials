@@ -172,20 +172,20 @@ Redo att ta dina Java-projekt till nästa nivå? Fördjupa dig i att implementer
 
 ## FAQ-sektion
 
-1. **Hur åtgärdar jag felmeddelandet "Bilden hittades inte"?**
-   - Se till att filsökvägarna är korrekt angivna och tillgängliga.
-  
-2. **Kan Aspose.Imaging hantera andra bildformat förutom SVG?**
-   - Ja, den stöder ett brett utbud av format, inklusive JPEG, PNG, BMP och mer.
+**Hur åtgärdar jag felmeddelandet "Bilden hittades inte"?**  
+Se till att filsökvägarna är korrekt angivna och tillgängliga.
 
-3. **Vad ska jag göra om biblioteket inte laddas korrekt i mitt projekt?**
-   - Verifiera att din byggverktygskonfiguration (Maven/Gradle) är korrekt och att beroenden är lösta.
+**Kan Aspose.Imaging hantera andra bildformat förutom SVG?**  
+Ja, den stöder ett brett utbud av format, inklusive JPEG, PNG, BMP och mer.
 
-4. **Hur kan jag optimera prestandan vid bearbetning av stora bilder?**
-   - Överväg att använda bildkomprimering, chunkbearbetning eller Javas multitrådningsfunktioner.
+**Vad ska jag göra om biblioteket inte laddas korrekt i mitt projekt?**  
+Verifiera att din byggverktygskonfiguration (Maven/Gradle) är korrekt och att beroenden är lösta.
 
-5. **Kostar det något att använda Aspose.Imaging för Java?**
-   - En gratis provperiod är tillgänglig. För längre tids användning kan det vara nödvändigt att köpa en licens.
+**Hur kan jag optimera prestandan vid bearbetning av stora bilder?**  
+Överväg att använda bildkomprimering, chunkbearbetning eller Javas multitrådningsfunktioner.
+
+**Kostar det något att använda Aspose.Imaging för Java?**  
+En gratis provperiod är tillgänglig. För längre tids användning kan det vara nödvändigt att köpa en licens.
 
 ## Resurser
 

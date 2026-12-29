@@ -141,16 +141,20 @@ Kolejne kroki obejmują zapoznanie się z bardziej zaawansowanymi funkcjami paki
 
 ## Sekcja FAQ
 
-1. **Czym jest standard DICOM i dlaczego jest ważny w konwersji obrazów?**
-   - DICOM oznacza Digital Imaging and Communications in Medicine. Jest to standardowy format używany na całym świecie w obrazowaniu medycznym.
-2. **Czy Aspose.Imaging obsługuje inne formaty niż JPEG i TIFF?**
-   - Tak, Aspose.Imaging obsługuje wiele formatów, w tym PNG, BMP i GIF.
-3. **Jak rozwiązywać problemy z konwersją obrazów przy użyciu Aspose.Imaging?**
-   - Sprawdź typowe błędy, takie jak nieprawidłowe ścieżki plików lub nieobsługiwane formaty. Zapoznaj się z dokumentacją Aspose, aby uzyskać wskazówki.
-4. **Czy istnieje ograniczenie rozmiaru obrazów, które mogę konwertować?**
-   - Chociaż Aspose.Imaging dobrze radzi sobie z dużymi plikami, należy upewnić się, że system dysponuje odpowiednimi zasobami do przetwarzania.
-5. **Jakie są alternatywy dla Aspose.Imaging dla platformy .NET?**
-   - Inne biblioteki obejmują ImageMagick i Magick.NET, ale Aspose.Imaging oferuje kompleksowe wsparcie specjalnie dla formatów obrazowania medycznego, takich jak DICOM.
+**Czym jest standard DICOM i dlaczego jest ważny w konwersji obrazów?**  
+DICOM oznacza Digital Imaging and Communications in Medicine. Jest to standardowy format używany na całym świecie w obrazowaniu medycznym.
+
+**Czy Aspose.Imaging obsługuje inne formaty niż JPEG i TIFF?**  
+Tak, Aspose.Imaging obsługuje wiele formatów, w tym PNG, BMP i GIF.
+
+**Jak rozwiązywać problemy z konwersją obrazów przy użyciu Aspose.Imaging?**  
+Sprawdź typowe błędy, takie jak nieprawidłowe ścieżki plików lub nieobsługiwane formaty. Zapoznaj się z dokumentacją Aspose, aby uzyskać wskazówki.
+
+**Czy istnieje ograniczenie rozmiaru obrazów, które mogę konwertować?**  
+Chociaż Aspose.Imaging dobrze radzi sobie z dużymi plikami, należy upewnić się, że system dysponuje odpowiednimi zasobami do przetwarzania.
+
+**Jakie są alternatywy dla Aspose.Imaging dla platformy .NET?**  
+Inne biblioteki obejmują ImageMagick i Magick.NET, ale Aspose.Imaging oferuje kompleksowe wsparcie specjalnie dla formatów obrazowania medycznego, takich jak DICOM.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/imaging/net/)

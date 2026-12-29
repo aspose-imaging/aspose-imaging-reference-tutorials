@@ -123,16 +123,21 @@ Trong hướng dẫn này, bạn đã học cách áp dụng nén GIF mất dữ
 **Kêu gọi hành động**Hãy thử triển khai giải pháp này trong dự án tiếp theo của bạn! Lợi ích của hình ảnh được tối ưu hóa là rất lớn, đặc biệt là đối với các ứng dụng dựa trên web.
 
 ## Phần Câu hỏi thường gặp
-1. **Nén GIF có mất dữ liệu là gì?**
-   - Đây là phương pháp giảm kích thước tệp GIF bằng cách cho phép giảm chất lượng đôi chút thông qua sự khác biệt về pixel được kiểm soát.
-2. **Aspose.Imaging xử lý các tệp hình ảnh lớn hiệu quả như thế nào?**
-   - Thư viện cung cấp các phương pháp tiết kiệm bộ nhớ và hỗ trợ xử lý hàng loạt để có hiệu suất tối ưu.
-3. **Tôi có thể điều chỉnh mức độ mất mát khi nén không?**
-   - Có, bằng cách sửa đổi `MaxDiff` tham số trong `GifOptions`.
-4. **Lợi ích của việc sử dụng Aspose.Imaging cho .NET là gì?**
-   - Nó cung cấp khả năng xử lý hình ảnh mạnh mẽ và dễ dàng tích hợp vào nhiều môi trường phát triển khác nhau.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Imaging ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/imaging/net/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
+
+**Nén GIF có mất dữ liệu là gì?**  
+Đây là phương pháp giảm kích thước tệp GIF bằng cách cho phép giảm chất lượng đôi chút thông qua sự khác biệt về pixel được kiểm soát.
+
+**Aspose.Imaging xử lý các tệp hình ảnh lớn hiệu quả như thế nào?**  
+Thư viện cung cấp các phương pháp tiết kiệm bộ nhớ và hỗ trợ xử lý hàng loạt để có hiệu suất tối ưu.
+
+**Tôi có thể điều chỉnh mức độ mất mát khi nén không?**  
+Có, bằng cách sửa đổi `MaxDiff` tham số trong `GifOptions`.
+
+**Lợi ích của việc sử dụng Aspose.Imaging cho .NET là gì?**  
+Nó cung cấp khả năng xử lý hình ảnh mạnh mẽ và dễ dàng tích hợp vào nhiều môi trường phát triển khác nhau.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Imaging ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/imaging/net/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu**: [Tìm hiểu thêm](https://reference.aspose.com/imaging/net/)

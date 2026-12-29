@@ -185,20 +185,20 @@ Ora hai imparato come sfruttare Aspose.Imaging per Java per caricare immagini, c
 
 ## Sezione FAQ
 
-1. **Qual è l'utilizzo principale di Aspose.Imaging per Java?**
-   - Viene utilizzato per la manipolazione completa delle immagini, tra cui il caricamento, la modifica, il filtraggio e il salvataggio delle immagini in vari formati.
+**Qual è l'utilizzo principale di Aspose.Imaging per Java?**  
+Viene utilizzato per la manipolazione completa delle immagini, tra cui il caricamento, la modifica, il filtraggio e il salvataggio delle immagini in vari formati.
 
-2. **Posso applicare più filtri a un'immagine utilizzando Aspose.Imaging?**
-   - Sì, è possibile concatenare più operazioni di filtro su un `RasterImage`.
+**Posso applicare più filtri a un'immagine utilizzando Aspose.Imaging?**  
+Sì, è possibile concatenare più operazioni di filtro su un `RasterImage`.
 
-3. **Come posso gestire i formati di immagine non supportati con Aspose.Imaging?**
-   - Consultare la documentazione della libreria per conoscere i formati supportati e utilizzare una corretta gestione degli errori nel codice.
+**Come posso gestire i formati di immagine non supportati con Aspose.Imaging?**  
+Consultare la documentazione della libreria per conoscere i formati supportati e utilizzare una corretta gestione degli errori nel codice.
 
-4. **L'utilizzo di Aspose.Imaging per Java ha un costo?**
-   - Sebbene esista una versione commerciale, è possibile iniziare con una prova gratuita o una licenza temporanea.
+**L'utilizzo di Aspose.Imaging per Java ha un costo?**  
+Sebbene esista una versione commerciale, è possibile iniziare con una prova gratuita o una licenza temporanea.
 
-5. **Cosa devo fare se il casting dell'immagine non riesce?**
-   - Assicurarsi che il formato di input supporti il casting su `RasterImage` e verificare eventuali errori nel caricamento del file immagine.
+**Cosa devo fare se il casting dell'immagine non riesce?**  
+Assicurarsi che il formato di input supporti il casting su `RasterImage` e verificare eventuali errori nel caricamento del file immagine.
 
 ## Risorse
 

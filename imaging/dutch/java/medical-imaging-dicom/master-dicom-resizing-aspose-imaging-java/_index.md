@@ -153,20 +153,20 @@ Klaar om je vaardigheden verder te ontwikkelen? Probeer deze technieken eens uit
 
 ## FAQ-sectie
 
-1. **Wat is DICOM en waarom moet de grootte ervan proportioneel worden aangepast?**
-   - DICOM staat voor Digital Imaging and Communications in Medicine, een standaard voor het verwerken van medische beeldinformatie. Proportionele aanpassing van de beeldgrootte behoudt de beeldverhouding, cruciaal voor diagnostische nauwkeurigheid.
+**Wat is DICOM en waarom moet de grootte ervan proportioneel worden aangepast?**  
+DICOM staat voor Digital Imaging and Communications in Medicine, een standaard voor het verwerken van medische beeldinformatie. Proportionele aanpassing van de beeldgrootte behoudt de beeldverhouding, cruciaal voor diagnostische nauwkeurigheid.
 
-2. **Kan ik Aspose.Imaging gebruiken met andere Java-frameworks?**
-   - Ja, het kan worden geïntegreerd in verschillende Java-projecten, waaronder web- en desktopapplicaties.
+**Kan ik Aspose.Imaging gebruiken met andere Java-frameworks?**  
+Ja, het kan worden geïntegreerd in verschillende Java-projecten, waaronder web- en desktopapplicaties.
 
-3. **Wat zijn veelvoorkomende problemen bij het laden van DICOM-bestanden?**
-   - Veelvoorkomende problemen zijn onder andere onjuiste bestandspaden of niet-ondersteunde formaten. Zorg ervoor dat uw omgeving correct is geconfigureerd voor DICOM-verwerking.
+**Wat zijn veelvoorkomende problemen bij het laden van DICOM-bestanden?**  
+Veelvoorkomende problemen zijn onder andere onjuiste bestandspaden of niet-ondersteunde formaten. Zorg ervoor dat uw omgeving correct is geconfigureerd voor DICOM-verwerking.
 
-4. **Hoe kan ik grote afbeeldingen efficiënt verwerken in Java met Aspose.Imaging?**
-   - Maak gebruik van efficiënte geheugenbeheertechnieken en overweeg om grote taken op te delen in kleinere, beheersbare delen.
+**Hoe kan ik grote afbeeldingen efficiënt verwerken in Java met Aspose.Imaging?**  
+Maak gebruik van efficiënte geheugenbeheertechnieken en overweeg om grote taken op te delen in kleinere, beheersbare delen.
 
-5. **Zijn er licentiekosten verbonden aan het gebruik van Aspose.Imaging?**
-   - Er is een gratis proefversie beschikbaar. Wilt u het programma blijven gebruiken, dan moet u echter een licentie aanschaffen of een tijdelijke licentie aanvragen.
+**Zijn er licentiekosten verbonden aan het gebruik van Aspose.Imaging?**  
+Er is een gratis proefversie beschikbaar. Wilt u het programma blijven gebruiken, dan moet u echter een licentie aanschaffen of een tijdelijke licentie aanvragen.
 
 ## Bronnen
 

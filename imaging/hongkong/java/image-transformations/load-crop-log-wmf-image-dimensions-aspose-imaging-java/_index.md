@@ -141,20 +141,20 @@ int height = image.getHeight();
 
 ## 常見問題部分
 
-1. **WMF 影像的主要用途是什麼？**
-   - WMF 檔案通常用於基於 Windows 的系統中向量圖形。
+**WMF 影像的主要用途是什麼？**  
+WMF 檔案通常用於基於 Windows 的系統中向量圖形。
 
-2. **如何有效率地處理大量影像？**
-   - 將它們分成小組進行處理，並確保及時釋放資源。
+**如何有效率地處理大量影像？**  
+將它們分成小組進行處理，並確保及時釋放資源。
 
-3. **Aspose.Imaging 可以處理其他圖片格式嗎？**
-   - 是的，它支援各種格式，如 PNG、JPEG、BMP 等。
+**Aspose.Imaging 可以處理其他圖片格式嗎？**  
+是的，它支援各種格式，如 PNG、JPEG、BMP 等。
 
-4. **如果裁切區域不符合預期，該怎麼辦？**
-   - 仔細檢查您的矩形座標以確保它們針對圖像的正確部分。
+**如果裁切區域不符合預期，該怎麼辦？**  
+仔細檢查您的矩形座標以確保它們針對圖像的正確部分。
 
-5. **在哪裡可以找到有關 Aspose.Imaging 的其他資源？**
-   - 訪問 [Aspose.Imaging 文檔](https://reference.aspose.com/imaging/java/) 以獲得全面的指南和 API 參考。
+**在哪裡可以找到有關 Aspose.Imaging 的其他資源？**  
+訪問 [Aspose.Imaging 文檔](https://reference.aspose.com/imaging/java/) 以獲得全面的指南和 API 參考。
 
 ## 資源
 

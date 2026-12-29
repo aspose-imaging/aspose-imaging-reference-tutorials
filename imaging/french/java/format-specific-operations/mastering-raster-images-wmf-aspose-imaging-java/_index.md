@@ -132,20 +132,20 @@ En suivant ce tutoriel, vous avez appris à charger et à dessiner des images ra
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging pour Java ?**
-   - Une bibliothèque robuste conçue pour le traitement d'images, offrant une prise en charge étendue de divers formats, notamment WMF.
+**Qu'est-ce qu'Aspose.Imaging pour Java ?**  
+Une bibliothèque robuste conçue pour le traitement d'images, offrant une prise en charge étendue de divers formats, notamment WMF.
 
-2. **Comment gérer efficacement les images volumineuses ?**
-   - Optimisez la taille des images avant le chargement et gérez soigneusement les ressources pour éviter les fuites de mémoire.
+**Comment gérer efficacement les images volumineuses ?**  
+Optimisez la taille des images avant le chargement et gérez soigneusement les ressources pour éviter les fuites de mémoire.
 
-3. **Puis-je intégrer Aspose.Imaging avec d'autres bibliothèques ?**
-   - Oui, il peut être intégré de manière transparente avec d’autres bibliothèques Java pour améliorer les fonctionnalités.
+**Puis-je intégrer Aspose.Imaging avec d'autres bibliothèques ?**  
+Oui, il peut être intégré de manière transparente avec d’autres bibliothèques Java pour améliorer les fonctionnalités.
 
-4. **Quels sont les problèmes courants lors du dessin sur WMF ?**
-   - Assurez-vous que les chemins sont corrects et vérifiez que toutes les dépendances sont correctement configurées.
+**Quels sont les problèmes courants lors du dessin sur WMF ?**  
+Assurez-vous que les chemins sont corrects et vérifiez que toutes les dépendances sont correctement configurées.
 
-5. **Où puis-je trouver plus de ressources ou de soutien ?**
-   - Visitez le [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/java/) pour des guides détaillés et des forums communautaires d'assistance.
+**Où puis-je trouver plus de ressources ou de soutien ?**  
+Visitez le [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/java/) pour des guides détaillés et des forums communautaires d'assistance.
 
 ## Ressources
 

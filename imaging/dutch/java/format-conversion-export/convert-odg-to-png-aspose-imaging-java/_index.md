@@ -160,23 +160,6 @@ image.save(outFileName, new PngOptions() {
 | *Licentie niet toegepast* | Controleer het licentiebestandspad en dat de `License`‑klasse is geïnitialiseerd vóór enige imaging‑aanroepen. |
 | *OutOfMemoryError* | Verwerk bestanden sequentieel en overweeg de JVM‑heap‑grootte (`-Xmx`) te verhogen. |
 
-## Veelgestelde vragen
-
-1. **Hoe krijg ik een tijdelijke licentie voor Aspose.Imaging?**  
-   - Bezoek de [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
-
-2. **Kan ik afbeeldingen in bulk converteren met Aspose.Imaging?**  
-   - Ja, je kunt door een map met ODG‑bestanden itereren en dezelfde conversielogica op elk bestand toepassen.
-
-3. **Wat als de kwaliteit van mijn PNG‑uitvoer niet naar verwachting is?**  
-   - Bekijk de rasterisatie‑instellingen (paginagrootte, DPI) en zorg dat ze overeenkomen met de bronafmetingen.
-
-4. **Is Aspose.Imaging voor Java gratis te gebruiken?**  
-   - Er is een proefversie beschikbaar, maar een licentie is vereist voor volledige functionaliteit en productiegebruik.
-
-5. **Waar kan ik meer documentatie over Aspose.Imaging vinden?**  
-   - Uitgebreide handleidingen en API‑referenties zijn beschikbaar op [Aspose Documentatie](https://reference.aspose.com/imaging/java/).
-
 ## Aanvullende veelgestelde vragen
 
 **Q: Kan ik deze code in een Maven‑project gebruiken zonder Gradle?**  
@@ -193,6 +176,21 @@ A: Plaats de laad‑, rasterisatie‑ en opslaglogica in een lus die over bestan
 
 **Q: Welke versie is getest voor deze tutorial?**  
 A: De code is getest met Aspose.Imaging voor Java 25.5.
+
+**Q: Hoe krijg ik een tijdelijke licentie voor Aspose.Imaging?**  
+A: Bezoek de [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
+
+**Q: Kan ik afbeeldingen in bulk converteren met Aspose.Imaging?**  
+A: Ja, je kunt door een map met ODG‑bestanden itereren en dezelfde conversielogica op elk bestand toepassen.
+
+**Q: Wat als de kwaliteit van mijn PNG‑uitvoer niet naar verwachting is?**  
+A: Bekijk de rasterisatie‑instellingen (paginagrootte, DPI) en zorg dat ze overeenkomen met de bronafmetingen.
+
+**Q: Is Aspose.Imaging voor Java gratis te gebruiken?**  
+A: Er is een proefversie beschikbaar, maar een licentie is vereist voor volledige functionaliteit en productiegebruik.
+
+**Q: Waar kan ik meer documentatie over Aspose.Imaging vinden?**  
+A: Uitgebreide handleidingen en API‑referenties zijn beschikbaar op [Aspose Documentatie](https://reference.aspose.com/imaging/java/).
 
 ## Bronnen
 

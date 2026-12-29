@@ -151,20 +151,20 @@ Gotowy do wdrożenia tych rozwiązań? Wypróbuj je w swoim następnym projekcie
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Imaging dla Java za pomocą Maven?**
-   - Dodaj zależność do swojego `pom.xml` jak pokazano wcześniej.
-   
-2. **Czy mogę zapisywać obrazy w różnych formatach za pomocą Aspose.Imaging?**
-   - Tak, Aspose.Imaging obsługuje wiele formatów obrazów. Więcej szczegółów znajdziesz w dokumentacji.
+**Jak zainstalować Aspose.Imaging dla Java za pomocą Maven?**  
+Dodaj zależność do swojego `pom.xml` jak pokazano wcześniej.
 
-3. **Co się stanie, jeśli podczas ładowania obrazu ścieżka do pliku będzie nieprawidłowa?**
-   - Upewnij się, że ścieżki do katalogów są poprawnie określone i dostępne.
+**Czy mogę zapisywać obrazy w różnych formatach za pomocą Aspose.Imaging?**  
+Tak, Aspose.Imaging obsługuje wiele formatów obrazów. Więcej szczegółów znajdziesz w dokumentacji.
 
-4. **Jak obsługiwać wyjątki podczas operacji na plikach?**
-   - Skutecznie zarządzaj potencjalnymi błędami za pomocą bloków try-catch.
+**Co się stanie, jeśli podczas ładowania obrazu ścieżka do pliku będzie nieprawidłowa?**  
+Upewnij się, że ścieżki do katalogów są poprawnie określone i dostępne.
 
-5. **Czy istnieje ograniczenie rozmiaru obrazu, który Aspose.Imaging może przetworzyć?**
-   - Biblioteka sprawnie obsługuje duże obrazy. Aby uzyskać optymalną wydajność, należy zapewnić odpowiednie zasoby systemowe.
+**Jak obsługiwać wyjątki podczas operacji na plikach?**  
+Skutecznie zarządzaj potencjalnymi błędami za pomocą bloków try-catch.
+
+**Czy istnieje ograniczenie rozmiaru obrazu, który Aspose.Imaging może przetworzyć?**  
+Biblioteka sprawnie obsługuje duże obrazy. Aby uzyskać optymalną wydajność, należy zapewnić odpowiednie zasoby systemowe.
 
 ## Zasoby
 

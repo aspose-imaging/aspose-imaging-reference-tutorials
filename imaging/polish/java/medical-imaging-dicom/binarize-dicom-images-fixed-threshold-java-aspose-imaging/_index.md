@@ -146,20 +146,20 @@ Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoim projekcie już dzi�
 
 ## Sekcja FAQ
 
-1. **Czym jest binaryzacja DICOM?**
-   - Binaryzacja polega na konwersji obrazów w skali szarości do formatu binarnego (czarno-białego), często stosowanego w obrazowaniu medycznym w celu zwiększenia przejrzystości.
+**Czym jest binaryzacja DICOM?**  
+Binaryzacja polega na konwersji obrazów w skali szarości do formatu binarnego (czarno-białego), często stosowanego w obrazowaniu medycznym w celu zwiększenia przejrzystości.
 
-2. **Dlaczego warto używać Aspose.Imaging dla Java?**
-   - Oferuje solidne możliwości przetwarzania obrazu odpowiednie do skomplikowanych zadań, jak np. obsługa standardów DICOM, przy minimalnej konfiguracji.
+**Dlaczego warto używać Aspose.Imaging dla Java?**  
+Oferuje solidne możliwości przetwarzania obrazu odpowiednie do skomplikowanych zadań, jak np. obsługa standardów DICOM, przy minimalnej konfiguracji.
 
-3. **Czy mogę zmienić format wyjściowy na JPEG lub PNG?**
-   - Tak, możesz dostosować `image.save` parametry metody umożliwiające określenie innych formatów obsługiwanych przez Aspose.Imaging.
+**Czy mogę zmienić format wyjściowy na JPEG lub PNG?**  
+Tak, możesz dostosować `image.save` parametry metody umożliwiające określenie innych formatów obsługiwanych przez Aspose.Imaging.
 
-4. **Jak wydajnie obsługiwać bardzo duże pliki DICOM?**
-   - Zoptymalizuj swoje środowisko i kod pod kątem zarządzania pamięcią, skutecznie wykorzystując funkcję zbierania śmieci języka Java.
+**Jak wydajnie obsługiwać bardzo duże pliki DICOM?**  
+Zoptymalizuj swoje środowisko i kod pod kątem zarządzania pamięcią, skutecznie wykorzystując funkcję zbierania śmieci języka Java.
 
-5. **Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**
-   - Możesz szukać pomocy na [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14).
+**Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**  
+Możesz szukać pomocy na [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14).
 
 ## Zasoby
 

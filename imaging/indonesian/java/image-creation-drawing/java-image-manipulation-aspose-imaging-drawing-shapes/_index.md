@@ -208,20 +208,20 @@ Siap untuk melangkah ke tahap berikutnya? Cobalah menerapkan keterampilan ini da
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Imaging for Java digunakan?**
-   - Ini adalah pustaka yang hebat untuk manipulasi gambar, mendukung berbagai format dan menawarkan alat menggambar yang luas.
-   
-2. **Bisakah saya menyesuaikan kedalaman warna dengan Aspose.Imaging?**
-   - Ya! Dengan mengatur bit per piksel menggunakan `setBitsPerPixel()`, Anda dapat menentukan kualitas warna gambar Anda.
+**Untuk apa Aspose.Imaging for Java digunakan?**  
+Ini adalah pustaka yang hebat untuk manipulasi gambar, mendukung berbagai format dan menawarkan alat menggambar yang luas.
 
-3. **Bagaimana cara menangani beberapa bentuk dalam satu gambar?**
-   - Menggunakan `GraphicsPath` Dan `Figure` untuk mengatur dan mengelola berbagai bentuk secara efisien.
+**Bisakah saya menyesuaikan kedalaman warna dengan Aspose.Imaging?**  
+Ya! Dengan mengatur bit per piksel menggunakan `setBitsPerPixel()`, Anda dapat menentukan kualitas warna gambar Anda.
 
-4. **Apakah mungkin untuk mengisi jalur dengan pola yang berbeda?**
-   - Tentu saja! `HatchBrush` memungkinkan berbagai warna latar belakang, warna latar depan, dan gaya arsir.
+**Bagaimana cara menangani beberapa bentuk dalam satu gambar?**  
+Menggunakan `GraphicsPath` Dan `Figure` untuk mengatur dan mengelola berbagai bentuk secara efisien.
 
-5. **Apa praktik terbaik untuk menyimpan gambar di Aspose.Imaging?**
-   - Pastikan spesifikasi jalur berkas yang benar dan kelola sumber daya secara efektif menggunakan try-with-resources.
+**Apakah mungkin untuk mengisi jalur dengan pola yang berbeda?**  
+Tentu saja! `HatchBrush` memungkinkan berbagai warna latar belakang, warna latar depan, dan gaya arsir.
+
+**Apa praktik terbaik untuk menyimpan gambar di Aspose.Imaging?**  
+Pastikan spesifikasi jalur berkas yang benar dan kelola sumber daya secara efektif menggunakan try-with-resources.
 
 ## Sumber daya
 

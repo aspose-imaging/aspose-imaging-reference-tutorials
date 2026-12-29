@@ -168,20 +168,20 @@ Les prochaines étapes pourraient inclure l’exploration de fonctionnalités pl
 
 ## Section FAQ (H2)
 
-1. **Comment puis-je m'assurer que mes polices se chargent correctement ?**
-   - Assurez-vous que le répertoire des polices est accessible et que les chemins sont corrects.
-   
-2. **Que se passe-t-il si une police personnalisée n'est pas trouvée ?**
-   - La bibliothèque peut revenir aux polices système par défaut, ce qui peut entraîner des incohérences potentielles.
+**Comment puis-je m'assurer que mes polices se chargent correctement ?**  
+Assurez-vous que le répertoire des polices est accessible et que les chemins sont corrects.
 
-3. **Cette fonctionnalité peut-elle gérer efficacement les fichiers image volumineux ?**
-   - Oui, avec une gestion appropriée des ressources, Aspose.Imaging gère bien les fichiers volumineux.
+**Que se passe-t-il si une police personnalisée n'est pas trouvée ?**  
+La bibliothèque peut revenir aux polices système par défaut, ce qui peut entraîner des incohérences potentielles.
 
-4. **Est-il possible d'utiliser d'autres formats de fichiers en plus d'EMF ?**
-   - Absolument ! Aspose.Imaging prend en charge une variété de formats vectoriels et raster.
+**Cette fonctionnalité peut-elle gérer efficacement les fichiers image volumineux ?**  
+Oui, avec une gestion appropriée des ressources, Aspose.Imaging gère bien les fichiers volumineux.
 
-5. **Comment résoudre les problèmes de chargement ?**
-   - Vérifiez vos chemins de polices et assurez-vous que les polices sont dans un format lisible (par exemple, TTF, OTF).
+**Est-il possible d'utiliser d'autres formats de fichiers en plus d'EMF ?**  
+Absolument ! Aspose.Imaging prend en charge une variété de formats vectoriels et raster.
+
+**Comment résoudre les problèmes de chargement ?**  
+Vérifiez vos chemins de polices et assurez-vous que les polices sont dans un format lisible (par exemple, TTF, OTF).
 
 ## Ressources
 

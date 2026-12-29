@@ -111,20 +111,20 @@ Um Ihr Wissen weiter zu erweitern, erkunden Sie die anderen von Aspose.Imaging a
 
 ## FAQ-Bereich
 
-1. **Was ist Gammakorrektur?**
-   - Die Gammakorrektur passt die Helligkeit und den Kontrast von Bildern an, um eine bessere visuelle Klarheit zu erzielen.
+**Was ist Gammakorrektur?**  
+Die Gammakorrektur passt die Helligkeit und den Kontrast von Bildern an, um eine bessere visuelle Klarheit zu erzielen.
 
-2. **Wie installiere ich Aspose.Imaging?**
-   - Verwenden Sie .NET CLI, Package Manager oder NuGet UI wie in diesem Handbuch beschrieben.
+**Wie installiere ich Aspose.Imaging?**  
+Verwenden Sie .NET CLI, Package Manager oder NuGet UI wie in diesem Handbuch beschrieben.
 
-3. **Kann ich neben Gamma auch andere Bildeigenschaften anpassen?**
-   - Ja, Aspose.Imaging bietet verschiedene Methoden zur Manipulation von Bildattributen.
+**Kann ich neben Gamma auch andere Bildeigenschaften anpassen?**  
+Ja, Aspose.Imaging bietet verschiedene Methoden zur Manipulation von Bildattributen.
 
-4. **Welche Lizenzoptionen gibt es für Aspose.Imaging?**
-   - Zu den Optionen gehören eine kostenlose Testversion, temporäre Lizenzen und der vollständige Kauf.
+**Welche Lizenzoptionen gibt es für Aspose.Imaging?**  
+Zu den Optionen gehören eine kostenlose Testversion, temporäre Lizenzen und der vollständige Kauf.
 
-5. **Wie kann ich die Leistung bei der Verarbeitung mehrerer Bilder optimieren?**
-   - Erwägen Sie die Verwendung paralleler Aufgaben und effizienter Dateiverwaltungsverfahren.
+**Wie kann ich die Leistung bei der Verarbeitung mehrerer Bilder optimieren?**  
+Erwägen Sie die Verwendung paralleler Aufgaben und effizienter Dateiverwaltungsverfahren.
 
 ## Ressourcen
 

@@ -128,16 +128,21 @@ Anda kini telah mempelajari cara memuat, mengakses, dan memanipulasi data piksel
 **Langkah Berikutnya:** Cobalah memadukan teknik-teknik ini ke dalam proyek dunia nyata untuk melihat bagaimana teknik-teknik ini dapat memperlancar proses pengembangan Anda!
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.Imaging untuk format gambar lain?**
-   - Ya, ia mendukung berbagai format termasuk JPEG, BMP, GIF, dan TIFF.
-2. **Bagaimana cara menangani pengecualian selama pemrosesan gambar?**
-   - Bungkus kode Anda dalam blok try-catch untuk mengelola potensi kesalahan dengan baik.
-3. **Apakah ada batasan ukuran atau resolusi gambar saat menggunakan Aspose.Imaging?**
-   - Pustaka tersebut secara efisien menangani berkas besar, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem.
-4. **Dapatkah saya menyesuaikan manipulasi piksel lebih jauh dari perubahan warna dasar?**
-   - Tentu saja! Anda dapat menerapkan algoritma yang rumit untuk mengubah data piksel sesuai kebutuhan.
-5. **Bagaimana cara memastikan kompatibilitas di berbagai versi .NET?**
-   - Periksa dokumentasi Aspose.Imaging untuk persyaratan versi spesifik dan panduan pengujian.
+
+**Dapatkah saya menggunakan Aspose.Imaging untuk format gambar lain?**  
+Ya, ia mendukung berbagai format termasuk JPEG, BMP, GIF, dan TIFF.
+
+**Bagaimana cara menangani pengecualian selama pemrosesan gambar?**  
+Bungkus kode Anda dalam blok try-catch untuk mengelola potensi kesalahan dengan baik.
+
+**Apakah ada batasan ukuran atau resolusi gambar saat menggunakan Aspose.Imaging?**  
+Pustaka tersebut secara efisien menangani berkas besar, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem.
+
+**Dapatkah saya menyesuaikan manipulasi piksel lebih jauh dari perubahan warna dasar?**  
+Tentu saja! Anda dapat menerapkan algoritma yang rumit untuk mengubah data piksel sesuai kebutuhan.
+
+**Bagaimana cara memastikan kompatibilitas di berbagai versi .NET?**  
+Periksa dokumentasi Aspose.Imaging untuk persyaratan versi spesifik dan panduan pengujian.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/)

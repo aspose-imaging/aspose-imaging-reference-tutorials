@@ -167,20 +167,20 @@ Aspose.Imaging 的功能遠不止於基本任務。以下是一些實際應用�
 
 ## 常見問題部分
 
-1. **如何處理大圖像而不耗盡記憶體？**
-   - 使用 `setBufferSizeHint()` 有效地管理記憶體使用情況。
+**如何處理大圖像而不耗盡記憶體？**  
+使用 `setBufferSizeHint()` 有效地管理記憶體使用情況。
 
-2. **Aspose.Imaging 可以用於批次嗎？**
-   - 是的，您可以循環遍歷多個文件並應用相同的處理步驟。
+**Aspose.Imaging 可以用於批次嗎？**  
+是的，您可以循環遍歷多個文件並應用相同的處理步驟。
 
-3. **使用 FloydSteinberg 抖動有什麼好處？**
-   - 它可以減少色帶並在影像中創建更平滑的漸層。
+**使用 FloydSteinberg 抖動有什麼好處？**  
+它可以減少色帶並在影像中創建更平滑的漸層。
 
-4. **Aspose.Imaging 適合即時應用嗎？**
-   - 雖然針對效能進行了最佳化，但在即時場景中使用時仍要考慮資源限制。
+**Aspose.Imaging 適合即時應用嗎？**  
+雖然針對效能進行了最佳化，但在即時場景中使用時仍要考慮資源限制。
 
-5. **如何獲得臨時測試許可證？**
-   - 訪問 [Aspose 網站](https://purchase.aspose.com/temporary-license/) 申請臨時執照。
+**如何獲得臨時測試許可證？**  
+訪問 [Aspose 網站](https://purchase.aspose.com/temporary-license/) 申請臨時執照。
 
 ## 資源
 

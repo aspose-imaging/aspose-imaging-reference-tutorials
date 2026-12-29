@@ -130,16 +130,21 @@ Opanowałeś już mieszanie alfa za pomocą Aspose.Imaging dla .NET! Ta potężn
 - Poznaj inne funkcje pakietu Aspose.Imaging, takie jak przycinanie lub zmiana rozmiaru obrazów.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Imaging?** 
-   Kompleksowa biblioteka .NET do przetwarzania obrazów, obejmująca konwersję formatów i manipulację nimi.
-2. **Czy mogę wykorzystać ten kod w projekcie komercyjnym?**
-   Tak, ale upewnij się, że posiadasz odpowiednią licencję od Aspose.
-3. **Jak postępować ze zdjęciami o różnych rozmiarach podczas łączenia?**
-   Przed połączeniem zmień rozmiar nakładki lub tła tak, aby odpowiadał wymiarom.
-4. **Jakie formaty plików obsługuje Aspose.Imaging?**
-   Obsługuje szeroki zakres formatów, w tym JPEG, PNG, BMP i wiele innych.
-5. **Czy mieszanie alfa wymaga dużych zasobów?**
-   Zależy to od rozmiaru obrazu. Jeśli to możliwe, należy zoptymalizować obraz poprzez zmianę jego rozmiaru.
+
+**Czym jest Aspose.Imaging?**  
+Kompleksowa biblioteka .NET do przetwarzania obrazów, obejmująca konwersję formatów i manipulację nimi.
+
+**Czy mogę wykorzystać ten kod w projekcie komercyjnym?**  
+Tak, ale upewnij się, że posiadasz odpowiednią licencję od Aspose.
+
+**Jak postępować ze zdjęciami o różnych rozmiarach podczas łączenia?**  
+Przed połączeniem zmień rozmiar nakładki lub tła tak, aby odpowiadał wymiarom.
+
+**Jakie formaty plików obsługuje Aspose.Imaging?**  
+Obsługuje szeroki zakres formatów, w tym JPEG, PNG, BMP i wiele innych.
+
+**Czy mieszanie alfa wymaga dużych zasobów?**  
+Zależy to od rozmiaru obrazu. Jeśli to możliwe, należy zoptymalizować obraz poprzez zmianę jego rozmiaru.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/imaging/net/)

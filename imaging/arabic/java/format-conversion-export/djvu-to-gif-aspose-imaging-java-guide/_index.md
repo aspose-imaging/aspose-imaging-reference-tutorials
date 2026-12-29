@@ -228,20 +228,20 @@ image.save("YOUR_OUTPUT_DIRECTORY/ConvertDjvuPagesToGif_out.gif", exportOptions)
 
 ## قسم الأسئلة المتكررة
 
-1. **ما هو استخدام Aspose.Imaging للـ Java؟**  
-   إنها مكتبة مصممة لمهام معالجة الصور المتقدمة والتحويل عبر صيغ ملفات متعددة.
+**ما هو استخدام Aspose.Imaging للـ Java؟**  
+إنها مكتبة مصممة لمهام معالجة الصور المتقدمة والتحويل عبر صيغ ملفات متعددة.
 
-2. **كيف يمكنني الحصول على ترخيص تجريبي مجاني لـ Aspose.Imaging؟**  
-   زر [Aspose website](https://purchase.aspose.com/temporary-license/) لتقديم طلب للحصول على ترخيص مؤقت.
+**كيف يمكنني الحصول على ترخيص تجريبي مجاني لـ Aspose.Imaging؟**  
+زر [Aspose website](https://purchase.aspose.com/temporary-license/) لتقديم طلب للحصول على ترخيص مؤقت.
 
-3. **ما هي بعض المشكلات الشائعة عند تحويل الصور باستخدام Aspose.Imaging؟**  
-   تشمل التحديات الشائعة إدارة استهلاك الذاكرة وضمان تثبيت التبعيات بشكل صحيح.
+**ما هي بعض المشكلات الشائعة عند تحويل الصور باستخدام Aspose.Imaging؟**  
+تشمل التحديات الشائعة إدارة استهلاك الذاكرة وضمان تثبيت التبعيات بشكل صحيح.
 
-4. **هل يمكنني تحويل صيغ صور أخرى باستخدام Aspose.Imaging؟**  
-   نعم، يدعم مجموعة واسعة من صيغ ملفات الصور بخلاف DjVu و GIF.
+**هل يمكنني تحويل صيغ صور أخرى باستخدام Aspose.Imaging؟**  
+نعم، يدعم مجموعة واسعة من صيغ ملفات الصور بخلاف DjVu و GIF.
 
-5. **أين يمكنني العثور على وثائق أكثر تفصيلاً حول ميزات Aspose.Imaging؟**  
-   تتوفر معلومات مفصلة في [Aspose.Imaging for Java Documentation](https://reference.aspose.com/imaging/java/).
+**أين يمكنني العثور على وثائق أكثر تفصيلاً حول ميزات Aspose.Imaging؟**  
+تتوفر معلومات مفصلة في [Aspose.Imaging for Java Documentation](https://reference.aspose.com/imaging/java/).
 
 **أسئلة إضافية**
 

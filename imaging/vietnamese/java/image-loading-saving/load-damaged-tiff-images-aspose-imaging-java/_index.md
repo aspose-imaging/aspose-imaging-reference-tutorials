@@ -128,20 +128,20 @@ Hãy thử triển khai giải pháp này vào dự án của bạn ngay hôm na
 
 ## Phần Câu hỏi thường gặp
 
-1. **Chế độ khôi phục dữ liệu là gì?**
-   - Đây là tùy chọn để chỉ định cách Aspose.Imaging cố gắng khôi phục dữ liệu hình ảnh bị hỏng.
+**Chế độ khôi phục dữ liệu là gì?**  
+Đây là tùy chọn để chỉ định cách Aspose.Imaging cố gắng khôi phục dữ liệu hình ảnh bị hỏng.
 
-2. **Tôi có thể sử dụng màu nền khác không?**
-   - Có, bất kỳ màu nào từ `Color` lớp có thể được sử dụng như một `DataBackgroundColor`.
+**Tôi có thể sử dụng màu nền khác không?**  
+Có, bất kỳ màu nào từ `Color` lớp có thể được sử dụng như một `DataBackgroundColor`.
 
-3. **Aspose.Imaging xử lý các tập tin bị hỏng không thể khắc phục như thế nào?**
-   - Công cụ này đã cố gắng hết sức nhưng có thể không khôi phục được toàn bộ thông tin chi tiết nếu lỗi quá nghiêm trọng.
+**Aspose.Imaging xử lý các tập tin bị hỏng không thể khắc phục như thế nào?**  
+Công cụ này đã cố gắng hết sức nhưng có thể không khôi phục được toàn bộ thông tin chi tiết nếu lỗi quá nghiêm trọng.
 
-4. **Có hỗ trợ các định dạng hình ảnh khác không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng như JPEG, PNG, v.v.
+**Có hỗ trợ các định dạng hình ảnh khác không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng như JPEG, PNG, v.v.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Imaging ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/imaging/java/) hoặc khám phá phần tải xuống tại [Trang phát hành Aspose](https://releases.aspose.com/imaging/java/).
+**Tôi có thể tìm thêm tài nguyên về Aspose.Imaging ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/imaging/java/) hoặc khám phá phần tải xuống tại [Trang phát hành Aspose](https://releases.aspose.com/imaging/java/).
 
 ## Tài nguyên
 

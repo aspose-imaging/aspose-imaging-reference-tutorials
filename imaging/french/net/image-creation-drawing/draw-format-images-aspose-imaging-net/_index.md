@@ -137,16 +137,20 @@ Dans ce guide, vous avez découvert comment dessiner des rectangles sur une imag
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging ?**
-   - Une bibliothèque puissante pour le traitement d'images dans les applications .NET.
-2. **Comment installer Aspose.Imaging pour .NET ?**
-   - Utilisez le gestionnaire de packages NuGet, l’interface de ligne de commande .NET ou la console du gestionnaire de packages comme indiqué ci-dessus.
-3. **Puis-je utiliser Aspose.Imaging gratuitement ?**
-   - Oui, une version d'essai est disponible avec des fonctionnalités limitées.
-4. **Quels formats d'image sont pris en charge par Aspose.Imaging ?**
-   - Il prend en charge une large gamme de formats, notamment BMP, PNG, JPEG, etc.
-5. **Comment puis-je optimiser les performances lors du traitement des images ?**
-   - Suivez les meilleures pratiques en matière de gestion de la mémoire et envisagez d’utiliser des techniques de programmation parallèle.
+**Qu'est-ce qu'Aspose.Imaging ?**  
+Une bibliothèque puissante pour le traitement d'images dans les applications .NET.
+
+**Comment installer Aspose.Imaging pour .NET ?**  
+Utilisez le gestionnaire de packages NuGet, l’interface de ligne de commande .NET ou la console du gestionnaire de packages comme indiqué ci-dessus.
+
+**Puis-je utiliser Aspose.Imaging gratuitement ?**  
+Oui, une version d'essai est disponible avec des fonctionnalités limitées.
+
+**Quels formats d'image sont pris en charge par Aspose.Imaging ?**  
+Il prend en charge une large gamme de formats, notamment BMP, PNG, JPEG, etc.
+
+**Comment puis-je optimiser les performances lors du traitement des images ?**  
+Suivez les meilleures pratiques en matière de gestion de la mémoire et envisagez d’utiliser des techniques de programmation parallèle.
 
 ## Ressources
 - [Documentation d'Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

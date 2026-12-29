@@ -133,20 +133,20 @@ Aspose.Imaging 提供了多種將 SVG 處理整合到實際應用程式中的方
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Imaging for Java？**
-   - Aspose.Imaging for Java 是一個功能強大的函式庫，提供全面的影像處理功能，包括 SVG 處理。
+**什麼是 Aspose.Imaging for Java？**  
+Aspose.Imaging for Java 是一個功能強大的函式庫，提供全面的影像處理功能，包括 SVG 處理。
 
-2. **如何開始使用 Aspose.Imaging？**
-   - 首先設定您的環境並透過 Maven 或 Gradle 新增必要的依賴項。
+**如何開始使用 Aspose.Imaging？**  
+首先設定您的環境並透過 Maven 或 Gradle 新增必要的依賴項。
 
-3. **我可以使用 Aspose.Imaging 轉換其他圖像格式嗎？**
-   - 是的，Aspose.Imaging 支援除 SVG 和 PNG 之外的多種格式。
+**我可以使用 Aspose.Imaging 轉換其他圖像格式嗎？**  
+是的，Aspose.Imaging 支援除 SVG 和 PNG 之外的多種格式。
 
-4. **載入圖片時有哪些常見問題？**
-   - 常見問題包括檔案路徑不正確或檔案類型不受支援。請確保您的檔案存在於指定的目錄中。
+**載入圖片時有哪些常見問題？**  
+常見問題包括檔案路徑不正確或檔案類型不受支援。請確保您的檔案存在於指定的目錄中。
 
-5. **在哪裡可以找到更多有關 Aspose.Imaging for Java 的資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/imaging/java/) 並探索社區論壇以獲得支援。
+**在哪裡可以找到更多有關 Aspose.Imaging for Java 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/imaging/java/) 並探索社區論壇以獲得支援。
 
 ## 資源
 

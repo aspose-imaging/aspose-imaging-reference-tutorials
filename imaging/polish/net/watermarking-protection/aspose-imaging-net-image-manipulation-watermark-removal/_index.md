@@ -141,20 +141,21 @@ W tym samouczku zbadaliśmy, jak wykorzystać Aspose.Imaging dla .NET do wykonyw
 W kolejnym kroku rozważ eksperymentowanie z innymi zaawansowanymi funkcjami Aspose.Imaging lub integrację tych możliwości z większymi aplikacjami.
 
 ## Sekcja FAQ
-**1. Czym jest Aspose.Imaging dla .NET?**
-- Jest to biblioteka udostępniająca kompleksowe funkcje do obróbki obrazów w środowisku .NET.
 
-**2. Jak zainstalować Aspose.Imaging?**
-- Zainstaluj go za pomocą .NET CLI, Menedżera pakietów lub interfejsu użytkownika NuGet, jak pokazano powyżej.
+**1. Czym jest Aspose.Imaging dla .NET?**  
+Jest to biblioteka udostępniająca kompleksowe funkcje do obróbki obrazów w środowisku .NET.
 
-**3. Czy mogę używać Aspose.Imaging w projektach komercyjnych?**
-- Tak, ale po zakończeniu bezpłatnego okresu próbnego musisz zakupić licencję.
+**2. Jak zainstalować Aspose.Imaging?**  
+Zainstaluj go za pomocą .NET CLI, Menedżera pakietów lub interfejsu użytkownika NuGet, jak pokazano powyżej.
 
-**4. Jakie formaty obrazów obsługuje Aspose.Imaging?**
-- Obsługuje różne formaty, w tym PNG, JPEG, BMP i inne.
+**3. Czy mogę używać Aspose.Imaging w projektach komercyjnych?**  
+Tak, ale po zakończeniu bezpłatnego okresu próbnego musisz zakupić licencję.
 
-**5. Jak usunąć znaki wodne ze zdjęć za pomocą Aspose.Imaging?**
-- Użyj `ContentAwareFillWatermarkOptions` z maską graficzną umożliwiającą wyszukiwanie i usuwanie niechcianych znaków wodnych.
+**4. Jakie formaty obrazów obsługuje Aspose.Imaging?**  
+Obsługuje różne formaty, w tym PNG, JPEG, BMP i inne.
+
+**5. Jak usunąć znaki wodne ze zdjęć za pomocą Aspose.Imaging?**  
+Użyj `ContentAwareFillWatermarkOptions` z maską graficzną umożliwiającą wyszukiwanie i usuwanie niechcianych znaków wodnych.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Imaging .NET Dokumentacja](https://reference.aspose.com/imaging/net/)

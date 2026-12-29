@@ -165,20 +165,20 @@ Du har nu ett komplett, produktionsklart arbetsflöde för att **change PNG bit 
 
 ## FAQ Section
 
-1. **What is the best way to handle large PNG files in Java?**  
-   Use streaming options and process images in smaller segments if necessary.
+**What is the best way to handle large PNG files in Java?**  
+Use streaming options and process images in smaller segments if necessary.
 
-2. **Can I modify other properties besides bit depth with Aspose.Imaging?**  
-   Yes, you can adjust resolution, color profiles, metadata, and more.
+**Can I modify other properties besides bit depth with Aspose.Imaging?**  
+Yes, you can adjust resolution, color profiles, metadata, and more.
 
-3. **How do I troubleshoot common issues with image processing in Java?**  
-   Verify file paths, ensure the library version matches your runtime, and consult the official documentation for error codes.
+**How do I troubleshoot common issues with image processing in Java?**  
+Verify file paths, ensure the library version matches your runtime, and consult the official documentation for error codes.
 
-4. **Is there a cost to using Aspose.Imaging for Java?**  
-   A free trial is available; purchase options are detailed on the [Aspose website](https://purchase.aspose.com/buy).
+**Is there a cost to using Aspose.Imaging for Java?**  
+A free trial is available; purchase options are detailed on the [Aspose website](https://purchase.aspose.com/buy).
 
-5. **What should I do if my image modifications aren’t visible?**  
-   Confirm that the image is being saved to the expected location and that you’re opening the newly saved file.
+**What should I do if my image modifications aren’t visible?**  
+Confirm that the image is being saved to the expected location and that you’re opening the newly saved file.
 
 ## Resources
 

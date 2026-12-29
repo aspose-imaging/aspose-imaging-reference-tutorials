@@ -189,20 +189,20 @@ Essayez d’implémenter cette solution dans votre prochain projet pour voir com
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un chemin de détourage et pourquoi est-il important ?**
-   - Un tracé de détourage définit la forme d'un objet dans une image pour une retouche ou un recadrage précis. Il est essentiel à une intégration fluide avec les logiciels de conception graphique.
+**Qu'est-ce qu'un chemin de détourage et pourquoi est-il important ?**  
+Un tracé de détourage définit la forme d'un objet dans une image pour une retouche ou un recadrage précis. Il est essentiel à une intégration fluide avec les logiciels de conception graphique.
 
-2. **Comment installer Aspose.Imaging pour .NET ?**
-   - Vous pouvez utiliser l’interface de ligne de commande .NET, la console du gestionnaire de packages ou l’interface utilisateur NuGet pour ajouter Aspose.Imaging en tant que dépendance.
+**Comment installer Aspose.Imaging pour .NET ?**  
+Vous pouvez utiliser l’interface de ligne de commande .NET, la console du gestionnaire de packages ou l’interface utilisateur NuGet pour ajouter Aspose.Imaging en tant que dépendance.
 
-3. **Puis-je extraire des chemins de n’importe quelle image TIFF ?**
-   - Les chemins peuvent être extraits s'ils existent dans les ressources de chemin du fichier TIFF. Toutes les images ne contiennent pas ces ressources par défaut.
+**Puis-je extraire des chemins de n’importe quelle image TIFF ?**  
+Les chemins peuvent être extraits s'ils existent dans les ressources de chemin du fichier TIFF. Toutes les images ne contiennent pas ces ressources par défaut.
 
-4. **Quels sont les problèmes courants lors de la création de chemins de détourage ?**
-   - Des valeurs de coordonnées incorrectes ou des enregistrements de chemin mal configurés peuvent entraîner des erreurs. Assurez-vous que vos coordonnées forment un chemin valide.
+**Quels sont les problèmes courants lors de la création de chemins de détourage ?**  
+Des valeurs de coordonnées incorrectes ou des enregistrements de chemin mal configurés peuvent entraîner des erreurs. Assurez-vous que vos coordonnées forment un chemin valide.
 
-5. **Comment optimiser les performances avec Aspose.Imaging ?**
-   - Gérez efficacement la mémoire, utilisez le traitement asynchrone lorsque cela est possible et envisagez des opérations par lots pour les grands ensembles de données.
+**Comment optimiser les performances avec Aspose.Imaging ?**  
+Gérez efficacement la mémoire, utilisez le traitement asynchrone lorsque cela est possible et envisagez des opérations par lots pour les grands ensembles de données.
 
 ## Ressources
 - **Documentation:** [Référence Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

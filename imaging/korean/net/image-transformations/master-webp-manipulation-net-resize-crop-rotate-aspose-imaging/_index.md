@@ -194,16 +194,20 @@ Aspose.Imaging을 사용할 때 최적의 성능을 보장하려면:
 
 ## FAQ 섹션
 
-1. **.NET용 Aspose.Imaging을 어떻게 설치하나요?**
-   - 위에 설명된 대로 .NET CLI, 패키지 관리자 콘솔 또는 NuGet 패키지 관리자 UI를 사용하세요.
-2. **품질 저하 없이 이미지 크기를 조절할 수 있나요?**
-   - 네, 고품질 리샘플링 방법을 사용하면 이미지 품질 저하가 최소화됩니다.
-3. **Aspose.Imaging은 어떤 파일 형식을 지원하나요?**
-   - WebP, JPEG, PNG 등 다양한 형식을 지원합니다.
-4. **Aspose.Imaging의 무료 평가판 라이선스를 받으려면 어떻게 해야 하나요?**
-   - 방문하세요 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 임시 면허를 신청합니다.
-5. **일괄 모드에서 이미지 처리를 자동화하는 것이 가능합니까?**
-   - 네, 파일을 반복하고 변환을 적용하여 여러 이미지를 프로그래밍 방식으로 처리할 수 있습니다.
+**.NET용 Aspose.Imaging을 어떻게 설치하나요?**  
+위에 설명된 대로 .NET CLI, 패키지 관리자 콘솔 또는 NuGet 패키지 관리자 UI를 사용하세요.
+
+**품질 저하 없이 이미지 크기를 조절할 수 있나요?**  
+네, 고품질 리샘플링 방법을 사용하면 이미지 품질 저하가 최소화됩니다.
+
+**Aspose.Imaging은 어떤 파일 형식을 지원하나요?**  
+WebP, JPEG, PNG 등 다양한 형식을 지원합니다.
+
+**Aspose.Imaging의 무료 평가판 라이선스를 받으려면 어떻게 해야 하나요?**  
+방문하세요 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 임시 면허를 신청합니다.
+
+**일괄 모드에서 이미지 처리를 자동화하는 것이 가능합니까?**  
+네, 파일을 반복하고 변환을 적용하여 여러 이미지를 프로그래밍 방식으로 처리할 수 있습니다.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Imaging 문서](https://reference.aspose.com/imaging/net/)

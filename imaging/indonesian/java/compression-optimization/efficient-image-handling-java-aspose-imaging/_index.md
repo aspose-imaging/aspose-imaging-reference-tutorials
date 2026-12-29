@@ -238,19 +238,17 @@ A4: Gunakan kelas opsi khusus seperti `PngOptions`, `JpegOptions`, dll., untuk m
 **Q5: Apa yang harus saya lakukan jika aplikasi pemrosesan gambar saya lambat?**  
 A5: Pastikan Anda meng‑cache gambar setelah dimuat, ubah ukuran secara efisien menggunakan metode proporsional, dan kelola memori secara efektif dengan membuang sumber daya tepat waktu.
 
-## Pertanyaan yang Sering Diajukan
+**Q6: Apakah Aspose.Imaging cocok untuk pemrosesan batch berskala besar?**  
+A6: Tentu saja. Dengan menggabungkan caching dan API streaming, Anda dapat memproses ribuan gambar dengan overhead memori yang minimal.
 
-**Q: Apakah Aspose.Imaging cocok untuk pemrosesan batch berskala besar?**  
-A: Tentu saja. Dengan menggabungkan caching dan API streaming, Anda dapat memproses ribuan gambar dengan overhead memori yang minimal.
+**Q7: Apakah perpustakaan ini mendukung pengubahan ukuran GIF animasi?**  
+A7: Ya, Aspose.Imaging dapat menangani format animasi sambil mempertahankan data frame selama operasi pengubahan ukuran.
 
-**Q: Apakah perpustakaan ini mendukung pengubahan ukuran GIF animasi?**  
-A: Ya, Aspose.Imaging dapat menangani format animasi sambil mempertahankan data frame selama operasi pengubahan ukuran.
+**Q8: Bisakah saya mengintegrasikan alur kerja ini ke dalam layanan Spring Boot?**  
+A8: Tentu. Cukup injeksikan kode penanganan gambar ke dalam bean layanan dan ekspos endpoint REST untuk optimasi on‑the‑fly.
 
-**Q: Bisakah saya mengintegrasikan alur kerja ini ke dalam layanan Spring Boot?**  
-A: Tentu. Cukup injeksikan kode penanganan gambar ke dalam bean layanan dan ekspos endpoint REST untuk optimasi on‑the‑fly.
-
-**Q: Apakah ada pembatasan lisensi untuk pengembangan vs. produksi?**  
-A: Versi percobaan bebas batas untuk pengembangan dan pengujian. Deploymen produksi memerlukan lisensi yang dibeli atau lisensi sementara untuk evaluasi jangka pendek.
+**Q9: Apakah ada pembatasan lisensi untuk pengembangan vs. produksi?**  
+A9: Versi percobaan bebas batas untuk pengembangan dan pengujian. Deploymen produksi memerlukan lisensi yang dibeli atau lisensi sementara untuk evaluasi jangka pendek.
 
 ## Kesimpulan
 

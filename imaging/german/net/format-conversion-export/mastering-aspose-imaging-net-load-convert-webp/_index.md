@@ -200,20 +200,20 @@ Sie haben gelernt, wie Sie WebP-Bilder mit Aspose.Imaging für .NET laden und ko
 
 ## FAQ-Bereich
 
-1. **Was ist der Vorteil der Verwendung des WebP-Formats?**
-   - WebP bietet eine hervorragende Komprimierung und reduziert die Dateigröße ohne Qualitätsverlust.
+**Was ist der Vorteil der Verwendung des WebP-Formats?**  
+WebP bietet eine hervorragende Komprimierung und reduziert die Dateigröße ohne Qualitätsverlust.
 
-2. **Wie erhalte ich eine kostenlose Lizenz für Aspose.Imaging?**
-   - Fordern Sie eine temporäre Lizenz an von [Asposes Website](https://purchase.aspose.com/temporary-license/).
+**Wie erhalte ich eine kostenlose Lizenz für Aspose.Imaging?**  
+Fordern Sie eine temporäre Lizenz an von [Asposes Website](https://purchase.aspose.com/temporary-license/).
 
-3. **Kann Aspose.Imaging neben WebP und GIF auch andere Bildformate verarbeiten?**
-   - Ja, es unterstützt mehrere Formate, darunter JPEG, PNG, BMP, TIFF und mehr.
+**Kann Aspose.Imaging neben WebP und GIF auch andere Bildformate verarbeiten?**  
+Ja, es unterstützt mehrere Formate, darunter JPEG, PNG, BMP, TIFF und mehr.
 
-4. **Was soll ich tun, wenn meine Anwendung während der Bildverarbeitung abstürzt?**
-   - Sorgen Sie für eine ordnungsgemäße Speicherverwaltung mit `using` -Anweisungen und prüfen Sie Ihren Code auf Ausnahmen.
+**Was soll ich tun, wenn meine Anwendung während der Bildverarbeitung abstürzt?**  
+Sorgen Sie für eine ordnungsgemäße Speicherverwaltung mit `using` -Anweisungen und prüfen Sie Ihren Code auf Ausnahmen.
 
-5. **Wie kann ich die Geschwindigkeit der Bildkonvertierungen mit Aspose.Imaging verbessern?**
-   - Nutzen Sie Stapelverarbeitung und asynchrone Vorgänge, um die Leistung zu verbessern.
+**Wie kann ich die Geschwindigkeit der Bildkonvertierungen mit Aspose.Imaging verbessern?**  
+Nutzen Sie Stapelverarbeitung und asynchrone Vorgänge, um die Leistung zu verbessern.
 
 ## Ressourcen
 

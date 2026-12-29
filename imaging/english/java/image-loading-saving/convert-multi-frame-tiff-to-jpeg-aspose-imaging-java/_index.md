@@ -236,20 +236,20 @@ Ready to implement this solution? Give it a try and see how it enhances your ima
 
 ## FAQ Section
 
-1. **What is Aspose.Imaging for Java?**  
-   It's a comprehensive library designed for robust image manipulation in Java applications, supporting multiple formats including TIFF and JPEG.
+**What is Aspose.Imaging for Java?**  
+It's a comprehensive library designed for robust image manipulation in Java applications, supporting multiple formats including TIFF and JPEG.
 
-2. **Can I convert other image formats using Aspose.Imaging?**  
-   Yes, Aspose.Imaging supports a wide range of formats beyond just TIFF and JPEG, such as PNG, BMP, GIF, and more.
+**Can I convert other image formats using Aspose.Imaging?**  
+Yes, Aspose.Imaging supports a wide range of formats beyond just TIFF and JPEG, such as PNG, BMP, GIF, and more.
 
-3. **What are the system requirements for using Aspose.Imaging in Java?**  
-   The library requires Java 8 or later to run effectively.
+**What are the system requirements for using Aspose.Imaging in Java?**  
+The library requires Java 8 or later to run effectively.
 
-4. **How do I handle large TIFF files without running into memory issues?**  
-   Process one frame at a time and ensure your JVM has sufficient heap space configured to manage larger images efficiently.
+**How do I handle large TIFF files without running into memory issues?**  
+Process one frame at a time and ensure your JVM has sufficient heap space configured to manage larger images efficiently.
 
-5. **Is there support for batch processing of multiple TIFF files?**  
-   Absolutely! You can loop through directories containing multiple TIFF files and apply the same conversion logic to each file sequentially.
+**Is there support for batch processing of multiple TIFF files?**  
+Absolutely! You can loop through directories containing multiple TIFF files and apply the same conversion logic to each file sequentially.
 
 ## Resources
 

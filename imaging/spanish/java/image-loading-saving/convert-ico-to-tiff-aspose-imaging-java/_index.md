@@ -154,20 +154,20 @@ En este tutorial, aprendiste a cargar una imagen ICO y guardarla como TIFF con A
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Imaging para Java?**
-   - Aspose.Imaging para Java es una biblioteca versátil para procesar imágenes en varios formatos, ideal para desarrolladores que necesitan funciones robustas de manipulación de imágenes.
+**¿Para qué se utiliza Aspose.Imaging para Java?**  
+Aspose.Imaging para Java es una biblioteca versátil para procesar imágenes en varios formatos, ideal para desarrolladores que necesitan funciones robustas de manipulación de imágenes.
 
-2. **¿Puedo convertir otros formatos de imagen usando Aspose.Imaging?**
-   - Sí, Aspose.Imaging admite una amplia gama de formatos de imagen más allá de ICO y TIFF.
+**¿Puedo convertir otros formatos de imagen usando Aspose.Imaging?**  
+Sí, Aspose.Imaging admite una amplia gama de formatos de imagen más allá de ICO y TIFF.
 
-3. **¿Existe soporte para el procesamiento de imágenes por lotes?**
-   - Aspose.Imaging proporciona herramientas para gestionar múltiples archivos de manera eficiente a través de capacidades de procesamiento por lotes.
+**¿Existe soporte para el procesamiento de imágenes por lotes?**  
+Aspose.Imaging proporciona herramientas para gestionar múltiples archivos de manera eficiente a través de capacidades de procesamiento por lotes.
 
-4. **¿Cómo manejo imágenes grandes con Aspose.Imaging?**
-   - Utilice técnicas de gestión de memoria eficientes, como la transmisión de datos o el uso de tamaños de imagen optimizados.
+**¿Cómo manejo imágenes grandes con Aspose.Imaging?**  
+Utilice técnicas de gestión de memoria eficientes, como la transmisión de datos o el uso de tamaños de imagen optimizados.
 
-5. **¿Cuáles son algunas limitaciones de la versión de prueba gratuita?**
-   - La prueba gratuita puede imponer límites de uso en ciertas funciones; obtener una licencia temporal puede proporcionar acceso completo durante la prueba.
+**¿Cuáles son algunas limitaciones de la versión de prueba gratuita?**  
+La prueba gratuita puede imponer límites de uso en ciertas funciones; obtener una licencia temporal puede proporcionar acceso completo durante la prueba.
 
 ## Recursos
 

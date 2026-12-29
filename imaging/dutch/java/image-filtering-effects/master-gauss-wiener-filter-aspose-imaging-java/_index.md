@@ -185,20 +185,20 @@ Je hebt nu geleerd hoe je Aspose.Imaging voor Java kunt gebruiken om afbeeldinge
 
 ## FAQ-sectie
 
-1. **Wat is het primaire gebruik van Aspose.Imaging voor Java?**
-   - Het wordt gebruikt voor uitgebreide beeldmanipulatie, waaronder het laden, bewerken, filteren en opslaan van afbeeldingen in verschillende formaten.
+**Wat is het primaire gebruik van Aspose.Imaging voor Java?**  
+Het wordt gebruikt voor uitgebreide beeldmanipulatie, waaronder het laden, bewerken, filteren en opslaan van afbeeldingen in verschillende formaten.
 
-2. **Kan ik meerdere filters op een afbeelding toepassen met Aspose.Imaging?**
-   - Ja, u kunt meerdere filterbewerkingen op een rij zetten `RasterImage`.
+**Kan ik meerdere filters op een afbeelding toepassen met Aspose.Imaging?**  
+Ja, u kunt meerdere filterbewerkingen op een rij zetten `RasterImage`.
 
-3. **Hoe ga ik om met niet-ondersteunde afbeeldingsformaten met Aspose.Imaging?**
-   - Controleer de documentatie van de bibliotheek voor ondersteunde formaten en gebruik de juiste foutverwerking in uw code.
+**Hoe ga ik om met niet-ondersteunde afbeeldingsformaten met Aspose.Imaging?**  
+Controleer de documentatie van de bibliotheek voor ondersteunde formaten en gebruik de juiste foutverwerking in uw code.
 
-4. **Zijn er kosten verbonden aan het gebruik van Aspose.Imaging voor Java?**
-   - Hoewel er een commerciële versie is, kunt u beginnen met een gratis proefversie of tijdelijke licentie.
+**Zijn er kosten verbonden aan het gebruik van Aspose.Imaging voor Java?**  
+Hoewel er een commerciële versie is, kunt u beginnen met een gratis proefversie of tijdelijke licentie.
 
-5. **Wat moet ik doen als het casten van de afbeelding mislukt?**
-   - Zorg ervoor dat het invoerformaat casten naar ondersteunt `RasterImage` en controleer of er fouten zijn bij het laden van het afbeeldingsbestand.
+**Wat moet ik doen als het casten van de afbeelding mislukt?**  
+Zorg ervoor dat het invoerformaat casten naar ondersteunt `RasterImage` en controleer of er fouten zijn bij het laden van het afbeeldingsbestand.
 
 ## Bronnen
 

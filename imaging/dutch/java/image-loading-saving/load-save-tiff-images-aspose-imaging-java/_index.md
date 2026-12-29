@@ -144,20 +144,20 @@ In deze tutorial hebben we onderzocht hoe je TIFF-afbeeldingen effectief kunt la
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Imaging Java vooral gebruikt?**
-   - Het wordt gebruikt voor geavanceerde beeldverwerking, waaronder het laden, bewerken en opslaan van afbeeldingen in verschillende formaten.
+**Waarvoor wordt Aspose.Imaging Java vooral gebruikt?**  
+Het wordt gebruikt voor geavanceerde beeldverwerking, waaronder het laden, bewerken en opslaan van afbeeldingen in verschillende formaten.
 
-2. **Hoe verwerk ik grote TIFF-bestanden efficiënt?**
-   - Maak gebruik van geheugenefficiënte methoden zoals streaming en batchverwerking.
+**Hoe verwerk ik grote TIFF-bestanden efficiënt?**  
+Maak gebruik van geheugenefficiënte methoden zoals streaming en batchverwerking.
 
-3. **Kan ik Aspose.Imaging Java gebruiken zonder licentie?**
-   - Ja, maar met beperkingen. Overweeg een aanvraag in te dienen voor een tijdelijke of volledige licentie voor uitgebreidere mogelijkheden.
+**Kan ik Aspose.Imaging Java gebruiken zonder licentie?**  
+Ja, maar met beperkingen. Overweeg een aanvraag in te dienen voor een tijdelijke of volledige licentie voor uitgebreidere mogelijkheden.
 
-4. **Welke andere formaten ondersteunt Aspose.Imaging?**
-   - Het ondersteunt talloze afbeeldingsformaten, waaronder PNG, JPEG, BMP en meer.
+**Welke andere formaten ondersteunt Aspose.Imaging?**  
+Het ondersteunt talloze afbeeldingsformaten, waaronder PNG, JPEG, BMP en meer.
 
-5. **Waar kan ik meer documentatie vinden over TiffOptions-configuraties?**
-   - Bezoek de [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/java/) voor gedetailleerde handleidingen en API-referenties.
+**Waar kan ik meer documentatie vinden over TiffOptions-configuraties?**  
+Bezoek de [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/java/) voor gedetailleerde handleidingen en API-referenties.
 
 ## Bronnen
 

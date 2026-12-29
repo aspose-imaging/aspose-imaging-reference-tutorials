@@ -184,20 +184,20 @@ En este tutorial, hemos cubierto los aspectos básicos de la carga, copia y guar
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Imaging para Java?**
-   - Siga la guía de configuración utilizando Maven, Gradle o descarga directa.
+**¿Cómo instalo Aspose.Imaging para Java?**  
+Siga la guía de configuración utilizando Maven, Gradle o descarga directa.
 
-2. **¿Cuáles son algunos problemas comunes al cargar imágenes TIFF?**
-   - Asegúrese de que las rutas de los archivos sean correctas y de que gestione las excepciones adecuadamente para administrar los errores relacionados con la transmisión.
+**¿Cuáles son algunos problemas comunes al cargar imágenes TIFF?**  
+Asegúrese de que las rutas de los archivos sean correctas y de que gestione las excepciones adecuadamente para administrar los errores relacionados con la transmisión.
 
-3. **¿Puedo manipular varios fotogramas a la vez?**
-   - Sí, Aspose.Imaging admite el procesamiento por lotes de fotogramas para un manejo eficiente.
+**¿Puedo manipular varios fotogramas a la vez?**  
+Sí, Aspose.Imaging admite el procesamiento por lotes de fotogramas para un manejo eficiente.
 
-4. **¿Cómo optimizo el rendimiento con imágenes grandes?**
-   - Utilice las opciones de transmisión y los métodos de uso eficiente de la memoria proporcionados por la biblioteca.
+**¿Cómo optimizo el rendimiento con imágenes grandes?**  
+Utilice las opciones de transmisión y los métodos de uso eficiente de la memoria proporcionados por la biblioteca.
 
-5. **¿Dónde puedo encontrar más documentación sobre la manipulación de fotogramas TIFF?**
-   - Visita [Documentación de Java de Aspose.Imaging](https://reference.aspose.com/imaging/java/) para guías detalladas y referencias API.
+**¿Dónde puedo encontrar más documentación sobre la manipulación de fotogramas TIFF?**  
+Visita [Documentación de Java de Aspose.Imaging](https://reference.aspose.com/imaging/java/) para guías detalladas y referencias API.
 
 ## Recursos
 

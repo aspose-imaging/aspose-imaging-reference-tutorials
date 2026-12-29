@@ -144,20 +144,20 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan lehet hatékonyan betölten
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging Java elsődleges felhasználási módja?**
-   - Fejlett képfeldolgozásra használják, beleértve a képek betöltését, manipulálását és mentését különböző formátumokban.
+**Mi az Aspose.Imaging Java elsődleges felhasználási módja?**  
+Fejlett képfeldolgozásra használják, beleértve a képek betöltését, manipulálását és mentését különböző formátumokban.
 
-2. **Hogyan kezelhetem hatékonyan a nagy TIFF fájlokat?**
-   - Használjon memóriahatékony módszereket, például streamelést és kötegelt feldolgozást.
+**Hogyan kezelhetem hatékonyan a nagy TIFF fájlokat?**  
+Használjon memóriahatékony módszereket, például streamelést és kötegelt feldolgozást.
 
-3. **Használhatom az Aspose.Imaging Java-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Fontolja meg ideiglenes vagy teljes licenc igénylését a kibővített funkciók érdekében.
+**Használhatom az Aspose.Imaging Java-t licenc nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg ideiglenes vagy teljes licenc igénylését a kibővített funkciók érdekében.
 
-4. **Milyen más formátumokat támogat az Aspose.Imaging?**
-   - Számos képformátumot támogat, beleértve a PNG-t, JPEG-et, BMP-t és egyebeket.
+**Milyen más formátumokat támogat az Aspose.Imaging?**  
+Számos képformátumot támogat, beleértve a PNG-t, JPEG-et, BMP-t és egyebeket.
 
-5. **Hol találok további dokumentációt a TiffOptions konfigurációiról?**
-   - Látogassa meg a [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/) részletes útmutatókért és API-referenciákért.
+**Hol találok további dokumentációt a TiffOptions konfigurációiról?**  
+Látogassa meg a [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 

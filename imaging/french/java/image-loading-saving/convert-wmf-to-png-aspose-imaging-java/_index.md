@@ -167,20 +167,20 @@ Découvrez davantage de fonctionnalités offertes par Aspose.Imaging, telles que
 
 ## Section FAQ
 
-1. **Quels sont les avantages de la conversion de WMF en PNG ?**
-   - Le format PNG offre une compression sans perte et est largement pris en charge sur toutes les plateformes, ce qui le rend idéal pour une utilisation sur le Web.
-   
-2. **Puis-je personnaliser davantage les paramètres de rastérisation ?**
-   - Oui, Aspose.Imaging fournit diverses options pour affiner les paramètres de rastérisation.
+**Quels sont les avantages de la conversion de WMF en PNG ?**  
+Le format PNG offre une compression sans perte et est largement pris en charge sur toutes les plateformes, ce qui le rend idéal pour une utilisation sur le Web.
 
-3. **Existe-t-il une limite de taille ou de résolution d'image lors de la conversion ?**
-   - Bien qu'Aspose.Imaging gère efficacement les images volumineuses, assurez-vous que votre système dispose de ressources adéquates pour les conversions haute résolution.
-   
-4. **Comment gérer les exceptions lors de la conversion ?**
-   - Implémentez des blocs try-catch appropriés pour gérer les IOExceptions potentielles et autres exceptions.
+**Puis-je personnaliser davantage les paramètres de rastérisation ?**  
+Oui, Aspose.Imaging fournit diverses options pour affiner les paramètres de rastérisation.
 
-5. **Ce processus peut-il être automatisé en mode batch ?**
-   - Absolument ! Vous pouvez créer des scripts ou des applications qui parcourent les répertoires pour automatiser le processus de conversion.
+**Existe-t-il une limite de taille ou de résolution d'image lors de la conversion ?**  
+Bien qu'Aspose.Imaging gère efficacement les images volumineuses, assurez-vous que votre système dispose de ressources adéquates pour les conversions haute résolution.
+
+**Comment gérer les exceptions lors de la conversion ?**  
+Implémentez des blocs try-catch appropriés pour gérer les IOExceptions potentielles et autres exceptions.
+
+**Ce processus peut-il être automatisé en mode batch ?**  
+Absolument ! Vous pouvez créer des scripts ou des applications qui parcourent les répertoires pour automatiser le processus de conversion.
 
 ## Ressources
 

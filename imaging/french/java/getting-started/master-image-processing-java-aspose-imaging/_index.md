@@ -143,20 +143,20 @@ Prêt à passer au niveau supérieur en matière de traitement d'images ? Essay
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un indice de taille de tampon dans Aspose.Imaging pour Java ?**  
-   Il définit la limite de mémoire lors du chargement d'une image, garantissant une utilisation efficace des ressources.
-   
-2. **Comment appliquer différents filtres à l'aide d'Aspose.Imaging ?**  
-   Explorez le `com.aspose.imaging.imagefilters` package pour diverses options de filtrage au-delà du filtrage médian.
+**Qu'est-ce qu'un indice de taille de tampon dans Aspose.Imaging pour Java ?**  
+Il définit la limite de mémoire lors du chargement d'une image, garantissant une utilisation efficace des ressources.
 
-3. **Puis-je utiliser Aspose.Imaging avec d’autres frameworks Java comme Spring Boot ?**  
-   Oui, intégrez-le de manière transparente dans vos applications Java existantes.
+**Comment appliquer différents filtres à l'aide d'Aspose.Imaging ?**  
+Explorez le `com.aspose.imaging.imagefilters` package pour diverses options de filtrage au-delà du filtrage médian.
 
-4. **Quels sont les avantages de l’utilisation d’un filtre médian dans le traitement d’image ?**  
-   Il réduit efficacement le bruit et lisse les images sans flouter significativement les bords.
+**Puis-je utiliser Aspose.Imaging avec d’autres frameworks Java comme Spring Boot ?**  
+Oui, intégrez-le de manière transparente dans vos applications Java existantes.
 
-5. **Où puis-je trouver plus de documentation sur Aspose.Imaging ?**  
-   Visite [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/java/) pour des guides complets et des références API.
+**Quels sont les avantages de l’utilisation d’un filtre médian dans le traitement d’image ?**  
+Il réduit efficacement le bruit et lisse les images sans flouter significativement les bords.
+
+**Où puis-je trouver plus de documentation sur Aspose.Imaging ?**  
+Visite [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/java/) pour des guides complets et des références API.
 
 ## Ressources
 

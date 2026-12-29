@@ -169,16 +169,20 @@ Yeni kazandığınız becerilerinizi uygulamaya koymaya hazır mısınız? Bu ö
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for .NET ne için kullanılır?**
-   - .NET uygulamalarında biçim dönüştürme, düzenleme ve işleme de dahil olmak üzere görüntü işleme için çok yönlü bir kütüphanedir.
-2. **Aspose.Imaging kullanarak diğer formatları nasıl dönüştürebilirim?**
-   - WMF'den WebP'ye benzer şekilde, istenen çıktı biçimi için belirli rasterleştirme seçeneklerini yapılandırın ve uygun olanı kullanın `ImageOptionsBase` sınıflar.
-3. **Aspose.Imaging toplu resim dönüştürmelerini gerçekleştirebilir mi?**
-   - Evet, bir resim dizininde döngüye girebilir ve her dosyaya programlı olarak dönüştürme mantığını uygulayabilirsiniz.
-4. **.NET'te resim yüklemeyle ilgili yaygın sorunlar nelerdir?**
-   - Sorunlar genellikle yanlış yollardan veya desteklenmeyen formatlardan kaynaklanır; kurulumunuzun kütüphanenin gereksinimleriyle uyumlu olduğundan emin olun.
-5. **Aspose.Imaging ticari projeler için uygun mudur?**
-   - Kesinlikle, çok çeşitli özellikleri destekliyor ve farklı proje ölçeklerine uyacak şekilde çeşitli lisanslama seçenekleriyle sunuluyor.
+**Aspose.Imaging for .NET ne için kullanılır?**  
+.NET uygulamalarında biçim dönüştürme, düzenleme ve işleme de dahil olmak üzere görüntü işleme için çok yönlü bir kütüphanedir.
+
+**Aspose.Imaging kullanarak diğer formatları nasıl dönüştürebilirim?**  
+WMF'den WebP'ye benzer şekilde, istenen çıktı biçimi için belirli rasterleştirme seçeneklerini yapılandırın ve uygun olanı kullanın `ImageOptionsBase` sınıflar.
+
+**Aspose.Imaging toplu resim dönüştürmelerini gerçekleştirebilir mi?**  
+Evet, bir resim dizininde döngüye girebilir ve her dosyaya programlı olarak dönüştürme mantığını uygulayabilirsiniz.
+
+**.NET'te resim yüklemeyle ilgili yaygın sorunlar nelerdir?**  
+Sorunlar genellikle yanlış yollardan veya desteklenmeyen formatlardan kaynaklanır; kurulumunuzun kütüphanenin gereksinimleriyle uyumlu olduğundan emin olun.
+
+**Aspose.Imaging ticari projeler için uygun mudur?**  
+Kesinlikle, çok çeşitli özellikleri destekliyor ve farklı proje ölçeklerine uyacak şekilde çeşitli lisanslama seçenekleriyle sunuluyor.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/imaging/net/)

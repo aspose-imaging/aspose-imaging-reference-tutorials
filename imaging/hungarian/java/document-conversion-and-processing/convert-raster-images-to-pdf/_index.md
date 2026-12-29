@@ -112,21 +112,19 @@ A4: A PDF kimenetet testreszabhatja különböző beállítások, például kép
 ### Q5. Elérhető technikai támogatás az Aspose.Imaging for Java felhasználók számára?
 A5: Igen, az Aspose technikai támogatást nyújt termékeihez, beleértve az Aspose.Imaging for Java‑t is. A támogatási csapatukhoz a [fórumukon](https://forum.aspose.com/) fordulhat segítségért.
 
-## Gyakran Ismételt Kérdések
-
-**Q: Hogyan konvertálhatok GIF‑et PDF‑be anélkül, hogy elveszíteném az animációt?**  
+### Hogyan konvertálhatok GIF‑et PDF‑be anélkül, hogy elveszíteném az animációt?
 A: Az Aspose.Imaging csak az animált GIF első keretét konvertálja. Az egyes keretek megőrzéséhez vonja ki őket különálló képekként, majd kombinálja a keletkezett PDF‑eket.
 
-**Q: Beállíthatok egyedi oldalméretet konvertáláskor?**  
+### Beállíthatok egyedi oldalméretet konvertáláskor?
 A: Igen. Használja a `PdfOptions.setPageSize()`‑t a méretek, például A4, Letter vagy egyedi méret megadásához.
 
-**Q: Van mód egy mappában lévő képek kötegelt feldolgozására?**  
+### Van mód egy mappában lévő képek kötegelt feldolgozására?
 A: Természetesen. Iteráljon a könyvtár fájljain, alkalmazza ugyanazt a konverziós logikát, és szükség esetén a PDF‑eket később egyesítse.
 
-**Q: Mi a teendő, ha metaadatokat kell beágyazni a PDF‑be?**  
+### Mi a teendő, ha metaadatokat kell beágyazni a PDF‑be?
 A: Mentés után használhatja az Aspose.PDF‑t a generált PDF megnyitásához, és metaadatokat, például címet, szerzőt és kulcsszavakat adhat hozzá.
 
-**Q: Támogatja a könyvtár a nagy felbontású TIFF fájlokat?**  
+### Támogatja a könyvtár a nagy felbontású TIFF fájlokat?
 A: Igen, az Aspose.Imaging kezeli a többoldalas TIFF‑eket, és minden oldalt külön PDF‑oldallá konvertálhat.
 
 ---

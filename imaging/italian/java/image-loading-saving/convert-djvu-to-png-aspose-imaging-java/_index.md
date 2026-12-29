@@ -186,20 +186,20 @@ Pronti ad approfondire? Provate a implementare queste soluzioni nei vostri proge
 
 ## Sezione FAQ
 
-1. **Qual è il modo migliore per gestire file DJVU di grandi dimensioni con Aspose.Imaging Java?**
-   - Ottimizza l'utilizzo della memoria regolando i suggerimenti sulla dimensione del buffer e assicurando uno spazio heap JVM adeguato.
+**Qual è il modo migliore per gestire file DJVU di grandi dimensioni con Aspose.Imaging Java?**  
+Ottimizza l'utilizzo della memoria regolando i suggerimenti sulla dimensione del buffer e assicurando uno spazio heap JVM adeguato.
 
-2. **Posso utilizzare Aspose.Imaging Java su una piattaforma cloud?**
-   - Sì, puoi distribuire le tue applicazioni Java che utilizzano Aspose.Imaging su qualsiasi servizio cloud che supporti la JVM.
+**Posso utilizzare Aspose.Imaging Java su una piattaforma cloud?**  
+Sì, puoi distribuire le tue applicazioni Java che utilizzano Aspose.Imaging su qualsiasi servizio cloud che supporti la JVM.
 
-3. **Come posso risolvere gli errori di caricamento delle immagini in Aspose.Imaging?**
-   - Verificare i percorsi e le autorizzazioni dei file e assicurarsi che la libreria sia configurata correttamente nelle dipendenze del progetto.
+**Come posso risolvere gli errori di caricamento delle immagini in Aspose.Imaging?**  
+Verificare i percorsi e le autorizzazioni dei file e assicurarsi che la libreria sia configurata correttamente nelle dipendenze del progetto.
 
-4. **È possibile convertire altri formati utilizzando Aspose.Imaging Java?**
-   - Assolutamente sì! Aspose.Imaging supporta un'ampia gamma di formati immagine oltre a DJVU e PNG.
+**È possibile convertire altri formati utilizzando Aspose.Imaging Java?**  
+Assolutamente sì! Aspose.Imaging supporta un'ampia gamma di formati immagine oltre a DJVU e PNG.
 
-5. **Come posso ottenere una licenza di prova gratuita per Aspose.Imaging?**
-   - Visita il [Sito web di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea.
+**Come posso ottenere una licenza di prova gratuita per Aspose.Imaging?**  
+Visita il [Sito web di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea.
 
 ## Risorse
 

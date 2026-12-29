@@ -155,16 +155,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách chuyển đổi t�
 **Các bước tiếp theo**: Hãy cân nhắc khám phá các tính năng khác của Aspose.Imaging như chỉnh sửa hình ảnh hoặc chuyển đổi định dạng để nâng cao hơn nữa các ứng dụng của bạn. Để biết tài liệu toàn diện, hãy truy cập [Tài liệu Aspose](https://reference.aspose.com/imaging/net/).
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để khắc phục sự cố đường dẫn tệp?**
-   - Đảm bảo đường dẫn chính xác và có thể truy cập được bằng cách kiểm tra quyền.
-2. **Aspose.Imaging có thể xử lý các tệp CDR lớn một cách hiệu quả không?**
-   - Có, với các kỹ thuật quản lý bộ nhớ phù hợp, nó có thể xử lý các tệp lớn một cách hiệu quả.
-3. **Có giới hạn số trang tôi có thể chuyển đổi cùng một lúc không?**
-   - Thư viện hỗ trợ chuyển đổi nhiều trang, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
-4. **Phải làm sao nếu tệp PDF đã chuyển đổi của tôi trông khác so với tệp CDR gốc?**
-   - Kiểm tra cài đặt rasterization và đảm bảo chúng phù hợp với yêu cầu của bạn về cấu hình màu và kích thước.
-5. **Tôi có thể sử dụng Aspose.Imaging trong ứng dụng thương mại không?**
-   - Chắc chắn rồi! Hãy xin giấy phép để sử dụng đầy đủ mà không bị hạn chế.
+
+**Làm thế nào để khắc phục sự cố đường dẫn tệp?**  
+Đảm bảo đường dẫn chính xác và có thể truy cập được bằng cách kiểm tra quyền.
+
+**Aspose.Imaging có thể xử lý các tệp CDR lớn một cách hiệu quả không?**  
+Có, với các kỹ thuật quản lý bộ nhớ phù hợp, nó có thể xử lý các tệp lớn một cách hiệu quả.
+
+**Có giới hạn số trang tôi có thể chuyển đổi cùng một lúc không?**  
+Thư viện hỗ trợ chuyển đổi nhiều trang, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
+
+**Phải làm sao nếu tệp PDF đã chuyển đổi của tôi trông khác so với tệp CDR gốc?**  
+Kiểm tra cài đặt rasterization và đảm bảo chúng phù hợp với yêu cầu của bạn về cấu hình màu và kích thước.
+
+**Tôi có thể sử dụng Aspose.Imaging trong ứng dụng thương mại không?**  
+Chắc chắn rồi! Hãy xin giấy phép để sử dụng đầy đủ mà không bị hạn chế.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose Imaging .NET](https://reference.aspose.com/imaging/net/)

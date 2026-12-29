@@ -163,20 +163,20 @@ Som nästa steg kan du överväga att utforska ytterligare funktioner som storle
 
 ## FAQ-sektion
 
-**F1: Hur kommer jag igång med Aspose.Imaging för Java?**
-- Börja med att lägga till det som ett beroende med hjälp av Maven eller Gradle och ladda ner den nödvändiga licensfilen från deras officiella webbplats.
+**F1: Hur kommer jag igång med Aspose.Imaging för Java?**  
+Börja med att lägga till det som ett beroende med hjälp av Maven eller Gradle och ladda ner den nödvändiga licensfilen från deras officiella webbplats.
 
-**F2: Vilka är några vanliga problem vid cachning av bilder?**
-- Se till att du har tillräckligt med minne tillgängligt, särskilt när du hanterar bilder med hög upplösning. Cachning kan öka minnesanvändningen avsevärt.
+**F2: Vilka är några vanliga problem vid cachning av bilder?**  
+Se till att du har tillräckligt med minne tillgängligt, särskilt när du hanterar bilder med hög upplösning. Cachning kan öka minnesanvändningen avsevärt.
 
-**F3: Kan jag använda Aspose.Imaging för batchbehandling av flera bilder?**
-- Ja, biblioteket stöder batchåtgärder genom att iterera över bildsamlingar och tillämpa önskade transformationer eller cachningsstrategier.
+**F3: Kan jag använda Aspose.Imaging för batchbehandling av flera bilder?**  
+Ja, biblioteket stöder batchåtgärder genom att iterera över bildsamlingar och tillämpa önskade transformationer eller cachningsstrategier.
 
-**F4: Är Aspose.Imaging gratis att använda?**
-- Du kan ladda ner en testversion med begränsade funktioner. För full funktionalitet behöver du skaffa en licens.
+**F4: Är Aspose.Imaging gratis att använda?**  
+Du kan ladda ner en testversion med begränsade funktioner. För full funktionalitet behöver du skaffa en licens.
 
-**F5: Hur hanterar jag bilder i olika format med Aspose.Imaging?**
-- Biblioteket stöder många format direkt ur lådan, vilket möjliggör sömlös konvertering och manipulation oavsett källformat.
+**F5: Hur hanterar jag bilder i olika format med Aspose.Imaging?**  
+Biblioteket stöder många format direkt ur lådan, vilket möjliggör sömlös konvertering och manipulation oavsett källformat.
 
 ## Resurser
 

@@ -138,20 +138,20 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara memuat
 
 ## Bagian FAQ
 
-1. **Apa kegunaan utama menyimpan bingkai TIFF sebagai PNG?**
-   - Ideal untuk skenario yang memerlukan analisis atau tampilan bingkai individual, seperti pencitraan medis dan manajemen dokumen.
+**Apa kegunaan utama menyimpan bingkai TIFF sebagai PNG?**  
+Ideal untuk skenario yang memerlukan analisis atau tampilan bingkai individual, seperti pencitraan medis dan manajemen dokumen.
 
-2. **Bagaimana cara mengelola file TIFF berukuran besar secara efisien dengan Aspose.Imaging?**
-   - Gunakan pemrosesan batch dan optimalkan penggunaan memori dengan memanfaatkan uji coba dengan sumber daya.
+**Bagaimana cara mengelola file TIFF berukuran besar secara efisien dengan Aspose.Imaging?**  
+Gunakan pemrosesan batch dan optimalkan penggunaan memori dengan memanfaatkan uji coba dengan sumber daya.
 
-3. **Dapatkah saya menyesuaikan kualitas keluaran PNG saat menyimpan bingkai?**
-   - Ya, sesuaikan `PngOptions` pengaturan untuk menyempurnakan kompresi dan kualitas gambar.
+**Dapatkah saya menyesuaikan kualitas keluaran PNG saat menyimpan bingkai?**  
+Ya, sesuaikan `PngOptions` pengaturan untuk menyempurnakan kompresi dan kualitas gambar.
 
-4. **Apakah mungkin untuk mengotomatisasi ekstraksi bingkai TIFF untuk file massal?**
-   - Tentu saja, Anda dapat membuat skrip pemrosesan batch menggunakan API Aspose.Imaging yang tangguh.
+**Apakah mungkin untuk mengotomatisasi ekstraksi bingkai TIFF untuk file massal?**  
+Tentu saja, Anda dapat membuat skrip pemrosesan batch menggunakan API Aspose.Imaging yang tangguh.
 
-5. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Imaging?**
-   - Mengunjungi [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk mendaftar dan memulai dengan cepat.
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Imaging?**  
+Mengunjungi [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk mendaftar dan memulai dengan cepat.
 
 ## Sumber daya
 

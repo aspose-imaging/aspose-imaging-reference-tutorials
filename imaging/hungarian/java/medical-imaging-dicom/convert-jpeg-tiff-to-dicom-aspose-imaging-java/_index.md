@@ -144,20 +144,20 @@ Most már rendelkezik az eszközökkel JPEG és TIFF képek DICOM formátumba ko
 
 ## GYIK szekció
 
-1. **Mi a DICOM elsődleges felhasználási módja?**
-   - A DICOM-ot az orvosi képalkotásban használják az információk hatékony tárolására, cseréjére és továbbítására.
-   
-2. **Konvertálhatok képeket licenc vásárlása nélkül?**
-   - Igen, az Aspose.Imaging ingyenes próbaverzióját használhatod tesztelési célokra.
+**Mi a DICOM elsődleges felhasználási módja?**  
+A DICOM-ot az orvosi képalkotásban használják az információk hatékony tárolására, cseréjére és továbbítására.
 
-3. **Hogyan kezeljem a konvertálás során fellépő hibákat?**
-   - Implementálj try-catch blokkokat a kódod köré a kivételek hatékony kezelése érdekében.
+**Konvertálhatok képeket licenc vásárlása nélkül?**  
+Igen, az Aspose.Imaging ingyenes próbaverzióját használhatod tesztelési célokra.
 
-4. **Milyen formátumokat tud az Aspose.Imaging DICOM formátumra konvertálni a JPEG és TIFF mellett?**
-   - Számos képformátumot támogat, beleértve a BMP-t, PNG-t, GIF-et stb.
+**Hogyan kezeljem a konvertálás során fellépő hibákat?**  
+Implementálj try-catch blokkokat a kódod köré a kivételek hatékony kezelése érdekében.
 
-5. **Van támogatás a felhőalapú tárhely integrációjához az Aspose.Imaginggel?**
-   - Igen, a könyvtár képességeit kihasználva integrálható különféle felhőszolgáltatásokkal.
+**Milyen formátumokat tud az Aspose.Imaging DICOM formátumra konvertálni a JPEG és TIFF mellett?**  
+Számos képformátumot támogat, beleértve a BMP-t, PNG-t, GIF-et stb.
+
+**Van támogatás a felhőalapú tárhely integrációjához az Aspose.Imaginggel?**  
+Igen, a könyvtár képességeit kihasználva integrálható különféle felhőszolgáltatásokkal.
 
 ## Erőforrás
 

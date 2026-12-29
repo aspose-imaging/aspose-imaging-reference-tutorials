@@ -184,20 +184,20 @@ Sonraki adımlar arasında farklı dosya formatlarını yönetme veya bu teknikl
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Imaging nedir?**
-   - Çeşitli formatları destekleyen, görüntüleri programlı olarak düzenlemek için güçlü bir kütüphane.
-   
-2. **Projemde Aspose.Imaging'i nasıl kurarım?**
-   - Yukarıda belirtildiği gibi Maven, Gradle kullanın veya doğrudan indirin.
+**Java için Aspose.Imaging nedir?**  
+Çeşitli formatları destekleyen, görüntüleri programlı olarak düzenlemek için güçlü bir kütüphane.
 
-3. **Bu kütüphane ile çizgi dışında şekiller de çizebilir miyim?**
-   - Evet, Aspose.Imaging dikdörtgenler, daireler ve daha karmaşık yollar çizmeyi destekler.
+**Projemde Aspose.Imaging'i nasıl kurarım?**  
+Yukarıda belirtildiği gibi Maven, Gradle kullanın veya doğrudan indirin.
 
-4. **Aspose.Imaging kullanırken görüntü boyutunda bir sınır var mı?**
-   - Sınır, esas olarak sisteminizin bellek kapasitesiyle sınırlıdır.
+**Bu kütüphane ile çizgi dışında şekiller de çizebilir miyim?**  
+Evet, Aspose.Imaging dikdörtgenler, daireler ve daha karmaşık yollar çizmeyi destekler.
 
-5. **Aspose.Imaging ile performansı optimize etmek için en iyi uygulamalar nelerdir?**
-   - Try-with-resources ile görseller üzerindeki işlemleri en aza indirin, verimli veri yapıları kullanın ve kaynakları doğru şekilde yönetin.
+**Aspose.Imaging kullanırken görüntü boyutunda bir sınır var mı?**  
+Sınır, esas olarak sisteminizin bellek kapasitesiyle sınırlıdır.
+
+**Aspose.Imaging ile performansı optimize etmek için en iyi uygulamalar nelerdir?**  
+Try-with-resources ile görseller üzerindeki işlemleri en aza indirin, verimli veri yapıları kullanın ve kaynakları doğru şekilde yönetin.
 
 ## Kaynaklar
 

@@ -143,20 +143,20 @@ image.save("YOUR_OUTPUT_DIRECTORY/SampleTiff1.out.tiff");
 
 ## 常见问题解答部分
 
-1. **Aspose.Imaging for Java 中的缓冲区大小提示是什么？**  
-   它在加载图像时设置内存限制，确保高效使用资源。
-   
-2. **如何使用 Aspose.Imaging 应用不同的过滤器？**  
-   探索 `com.aspose.imaging.imagefilters` 除中值滤波之外的各种过滤选项的包。
+**Aspose.Imaging for Java 中的缓冲区大小提示是什么？**  
+它在加载图像时设置内存限制，确保高效使用资源。
 
-3. **我可以将 Aspose.Imaging 与其他 Java 框架（如 Spring Boot）一起使用吗？**  
-   是的，将其无缝集成到您现有的 Java 应用程序中。
+**如何使用 Aspose.Imaging 应用不同的过滤器？**  
+探索 `com.aspose.imaging.imagefilters` 除中值滤波之外的各种过滤选项的包。
 
-4. **在图像处理中使用中值滤波器有什么好处？**  
-   它有效地降低了噪音并使图像平滑，而不会明显模糊边缘。
+**我可以将 Aspose.Imaging 与其他 Java 框架（如 Spring Boot）一起使用吗？**  
+是的，将其无缝集成到您现有的 Java 应用程序中。
 
-5. **在哪里可以找到有关 Aspose.Imaging 的更多文档？**  
-   访问 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/java/) 以获得全面的指南和 API 参考。
+**在图像处理中使用中值滤波器有什么好处？**  
+它有效地降低了噪音并使图像平滑，而不会明显模糊边缘。
+
+**在哪里可以找到有关 Aspose.Imaging 的更多文档？**  
+访问 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/java/) 以获得全面的指南和 API 参考。
 
 ## 资源
 

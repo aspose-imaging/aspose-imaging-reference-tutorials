@@ -150,20 +150,20 @@ Ebben az oktatóanyagban az Aspose.Imaging for .NET segítségével fix küszöb
 
 ## GYIK szekció
 
-1. **Mi az a fix küszöbérték?**
-   - Egy előre definiált szint, amely szürkeárnyalatos képek bináris formátumba konvertálására szolgál, bizonyos jellemzők kiemelésére vagy az elemzés egyszerűsítésére.
+**Mi az a fix küszöbérték?**  
+Egy előre definiált szint, amely szürkeárnyalatos képek bináris formátumba konvertálására szolgál, bizonyos jellemzők kiemelésére vagy az elemzés egyszerűsítésére.
 
-2. **Használhatom az Aspose.Imaging for .NET-et kereskedelmi alkalmazásokban?**
-   - Igen, de licencet kell vásárolnia, ha a projektje túlmutat az ingyenes próbaverzió keretein.
+**Használhatom az Aspose.Imaging for .NET-et kereskedelmi alkalmazásokban?**  
+Igen, de licencet kell vásárolnia, ha a projektje túlmutat az ingyenes próbaverzió keretein.
 
-3. **Milyen gyakori problémák vannak a DICOM képfeldolgozással?**
-   - helytelen fájlelérési útvonalak és küszöbérték-beállítások váratlan eredményekhez vezethetnek; győződjön meg arról, hogy ezek megfelelően vannak konfigurálva.
+**Milyen gyakori problémák vannak a DICOM képfeldolgozással?**  
+helytelen fájlelérési útvonalak és küszöbérték-beállítások váratlan eredményekhez vezethetnek; győződjön meg arról, hogy ezek megfelelően vannak konfigurálva.
 
-4. **Hogyan oldhatom meg a licencelési problémákat a fejlesztés során?**
-   - Ellenőrizd még egyszer, hogy helyesen igényelted-e a jogosítványodat, vagy fontold meg egy ideiglenes engedély beszerzését a hosszabb teszteléshez.
+**Hogyan oldhatom meg a licencelési problémákat a fejlesztés során?**  
+Ellenőrizd még egyszer, hogy helyesen igényelted-e a jogosítványodat, vagy fontold meg egy ideiglenes engedély beszerzését a hosszabb teszteléshez.
 
-5. **Vannak alternatívái az Aspose.Imaging for .NET-nek?**
-   - Míg sok könyvtár képes a képfeldolgozásra, az Aspose.Imaging átfogó funkciókészletéről és a .NET környezetben való könnyű használhatóságáról ismert.
+**Vannak alternatívái az Aspose.Imaging for .NET-nek?**  
+Míg sok könyvtár képes a képfeldolgozásra, az Aspose.Imaging átfogó funkciókészletéről és a .NET környezetben való könnyű használhatóságáról ismert.
 
 ## Erőforrás
 - [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/)

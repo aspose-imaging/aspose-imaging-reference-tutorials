@@ -146,20 +146,20 @@ N'hésitez pas à essayer d'implémenter ces étapes dans votre propre environne
 
 ## Section FAQ
 
-1. **Puis-je convertir d’autres formats d’image à l’aide d’Aspose.Imaging ?**
-   - Oui, Aspose.Imaging prend en charge une large gamme de formats, notamment PNG, JPEG, TIFF, etc.
+**Puis-je convertir d’autres formats d’image à l’aide d’Aspose.Imaging ?**  
+Oui, Aspose.Imaging prend en charge une large gamme de formats, notamment PNG, JPEG, TIFF, etc.
 
-2. **Que faire si mon fichier WebP est corrompu ou illisible ?**
-   - Assurez l’intégrité de vos fichiers sources avant de les traiter avec Aspose.Imaging.
+**Que faire si mon fichier WebP est corrompu ou illisible ?**  
+Assurez l’intégrité de vos fichiers sources avant de les traiter avec Aspose.Imaging.
 
-3. **Comment gérer efficacement les conversions d’images volumineuses ?**
-   - Envisagez d’utiliser des techniques de traitement par lots pour gérer efficacement les ressources système.
+**Comment gérer efficacement les conversions d’images volumineuses ?**  
+Envisagez d’utiliser des techniques de traitement par lots pour gérer efficacement les ressources système.
 
-4. **Est-il possible de convertir des images sans perte de qualité ?**
-   - Oui, Aspose.Imaging maintient des normes de conversion de haute qualité dans différents formats.
+**Est-il possible de convertir des images sans perte de qualité ?**  
+Oui, Aspose.Imaging maintient des normes de conversion de haute qualité dans différents formats.
 
-5. **Où puis-je trouver des fonctionnalités plus avancées de la bibliothèque ?**
-   - Visite [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/java/) pour des détails approfondis sur les fonctionnalités supplémentaires.
+**Où puis-je trouver des fonctionnalités plus avancées de la bibliothèque ?**  
+Visite [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/java/) pour des détails approfondis sur les fonctionnalités supplémentaires.
 
 ## Ressources
 

@@ -146,20 +146,20 @@ Siap untuk mencobanya? Terapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
 
-1. **Apa itu binarisasi DICOM?**
-   - Binarisasi mengubah gambar skala abu-abu menjadi format biner (hitam dan putih), sering digunakan dalam pencitraan medis untuk peningkatan kejelasan.
+**Apa itu binarisasi DICOM?**  
+Binarisasi mengubah gambar skala abu-abu menjadi format biner (hitam dan putih), sering digunakan dalam pencitraan medis untuk peningkatan kejelasan.
 
-2. **Mengapa menggunakan Aspose.Imaging untuk Java?**
-   - Ia menawarkan kemampuan pemrosesan gambar tangguh yang cocok untuk tugas-tugas kompleks seperti manipulasi DICOM dengan pengaturan minimal.
+**Mengapa menggunakan Aspose.Imaging untuk Java?**  
+Ia menawarkan kemampuan pemrosesan gambar tangguh yang cocok untuk tugas-tugas kompleks seperti manipulasi DICOM dengan pengaturan minimal.
 
-3. **Bisakah saya mengubah format output ke JPEG atau PNG?**
-   - Ya, Anda dapat menyesuaikan `image.save` parameter metode untuk menentukan format lain yang didukung oleh Aspose.Imaging.
+**Bisakah saya mengubah format output ke JPEG atau PNG?**  
+Ya, Anda dapat menyesuaikan `image.save` parameter metode untuk menentukan format lain yang didukung oleh Aspose.Imaging.
 
-4. **Bagaimana cara menangani file DICOM yang sangat besar secara efisien?**
-   - Optimalkan lingkungan dan kode Anda untuk manajemen memori, menggunakan pengumpulan sampah Java secara efektif.
+**Bagaimana cara menangani file DICOM yang sangat besar secara efisien?**  
+Optimalkan lingkungan dan kode Anda untuk manajemen memori, menggunakan pengumpulan sampah Java secara efektif.
 
-5. **Apakah ada dukungan yang tersedia jika saya mengalami masalah?**
-   - Anda dapat mencari bantuan di [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14).
+**Apakah ada dukungan yang tersedia jika saya mengalami masalah?**  
+Anda dapat mencari bantuan di [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14).
 
 ## Sumber daya
 

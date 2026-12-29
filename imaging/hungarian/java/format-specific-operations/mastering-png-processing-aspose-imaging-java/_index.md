@@ -175,20 +175,20 @@ Készen állsz arra, hogy továbbfejleszd a képességeidet? Próbáld ki ezeket
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Imaging for Java-t?**
-   - Átfogó képfeldolgozó eszközöket kínál, beleértve a formátumkonvertálást, a szerkesztést és a vízjelezést.
+**Mire használják az Aspose.Imaging for Java-t?**  
+Átfogó képfeldolgozó eszközöket kínál, beleértve a formátumkonvertálást, a szerkesztést és a vízjelezést.
 
-2. **Hogyan szerezhetek ingyenes próbalicencet az Aspose.Imaginghez?**
-   - Látogassa meg a [Aspose oldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni értékelési célokra.
+**Hogyan szerezhetek ingyenes próbalicencet az Aspose.Imaginghez?**  
+Látogassa meg a [Aspose oldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni értékelési célokra.
 
-3. **Az Aspose.Imaging a PNG-n kívül más formátumokat is képes kezelni?**
-   - Igen, számos képformátumot támogat, beleértve a JPEG, TIFF, GIF és BMP fájlokat.
+**Az Aspose.Imaging a PNG-n kívül más formátumokat is képes kezelni?**  
+Igen, számos képformátumot támogat, beleértve a JPEG, TIFF, GIF és BMP fájlokat.
 
-4. **Milyen gyakori problémák merülnek fel képek Aspose.Imaging segítségével történő betöltésekor?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy rendelkezik a szükséges olvasási jogosultságokkal a könyvtárhoz.
+**Milyen gyakori problémák merülnek fel képek Aspose.Imaging segítségével történő betöltésekor?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy rendelkezik a szükséges olvasási jogosultságokkal a könyvtárhoz.
 
-5. **Hogyan optimalizálhatom a teljesítményt nagyméretű képek feldolgozásakor?**
-   - Fontolja meg hatékony memóriakezelési gyakorlatok alkalmazását, és ahol lehetséges, a többszálú feldolgozás kihasználását.
+**Hogyan optimalizálhatom a teljesítményt nagyméretű képek feldolgozásakor?**  
+Fontolja meg hatékony memóriakezelési gyakorlatok alkalmazását, és ahol lehetséges, a többszálú feldolgozás kihasználását.
 
 ## Erőforrás
 

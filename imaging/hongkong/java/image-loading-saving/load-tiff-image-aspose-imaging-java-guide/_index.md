@@ -169,20 +169,20 @@ try-with-resources 語句確保資源在使用後自動釋放。此步驟初始�
 
 ## 常見問題部分
 
-1. **我可以使用 Aspose.Imaging 處理大於 4GB 的 TIFF 檔案嗎？**
-   - 是的，Aspose.Imaging 旨在高效處理大文件。
+**我可以使用 Aspose.Imaging 處理大於 4GB 的 TIFF 檔案嗎？**  
+是的，Aspose.Imaging 旨在高效處理大文件。
 
-2. **使用 Aspose.Imaging 是否需要付費？**
-   - 雖然圖書館提供免費試用，但試用期結束後繼續使用則需要購買許可證。
+**使用 Aspose.Imaging 是否需要付費？**  
+雖然圖書館提供免費試用，但試用期結束後繼續使用則需要購買許可證。
 
-3. **如何解決載入 TIFF 映像時出現的錯誤？**
-   - 確保檔案路徑正確，並且已正確安裝所有相依性。檢查執行過程中是否拋出任何異常。
+**如何解決載入 TIFF 映像時出現的錯誤？**  
+確保檔案路徑正確，並且已正確安裝所有相依性。檢查執行過程中是否拋出任何異常。
 
-4. **Aspose.Imaging 除了 TIFF 之外還能處理其他影像格式嗎？**
-   - 當然！ Aspose.Imaging 支援多種圖片格式，包括 JPEG、PNG、BMP 等。
+**Aspose.Imaging 除了 TIFF 之外還能處理其他影像格式嗎？**  
+當然！ Aspose.Imaging 支援多種圖片格式，包括 JPEG、PNG、BMP 等。
 
-5. **在 Java 中使用 Aspose.Imaging 的系統需求是什麼？**
-   - 需要相容的 JDK 以及 IDE 或命令列工具來運行 Java 應用程式。
+**在 Java 中使用 Aspose.Imaging 的系統需求是什麼？**  
+需要相容的 JDK 以及 IDE 或命令列工具來運行 Java 應用程式。
 
 ## 資源
 

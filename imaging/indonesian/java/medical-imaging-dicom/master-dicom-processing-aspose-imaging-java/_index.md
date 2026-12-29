@@ -148,20 +148,20 @@ Ambillah risiko dan coba terapkan solusi ini hari ini!
 
 ## Bagian FAQ
 
-1. **Apa itu DICOM?**
-   - DICOM adalah singkatan dari Digital Imaging and Communications in Medicine, sebuah standar untuk menangani, menyimpan, mencetak, dan mengirimkan informasi dalam pencitraan medis.
+**Apa itu DICOM?**  
+DICOM adalah singkatan dari Digital Imaging and Communications in Medicine, sebuah standar untuk menangani, menyimpan, mencetak, dan mengirimkan informasi dalam pencitraan medis.
 
-2. **Bagaimana cara memulai dengan Aspose.Imaging untuk Java?**
-   - Mulailah dengan mengunduh perpustakaan dari situs resmi [Halaman rilis Aspose.Imaging](https://releases.aspose.com/imaging/java/) dan ikuti petunjuk pengaturan yang disediakan di atas.
+**Bagaimana cara memulai dengan Aspose.Imaging untuk Java?**  
+Mulailah dengan mengunduh perpustakaan dari situs resmi [Halaman rilis Aspose.Imaging](https://releases.aspose.com/imaging/java/) dan ikuti petunjuk pengaturan yang disediakan di atas.
 
-3. **Bisakah saya memproses format gambar lain menggunakan Aspose.Imaging?**
-   - Ya, Aspose.Imaging mendukung berbagai format gambar selain DICOM, termasuk JPEG, PNG, GIF, TIFF, dan banyak lagi.
+**Bisakah saya memproses format gambar lain menggunakan Aspose.Imaging?**  
+Ya, Aspose.Imaging mendukung berbagai format gambar selain DICOM, termasuk JPEG, PNG, GIF, TIFF, dan banyak lagi.
 
-4. **Apa saja masalah umum saat memuat gambar DICOM?**
-   - Pastikan jalur berkas benar dan Anda memiliki izin baca yang tepat untuk berkas DICOM.
+**Apa saja masalah umum saat memuat gambar DICOM?**  
+Pastikan jalur berkas benar dan Anda memiliki izin baca yang tepat untuk berkas DICOM.
 
-5. **Bagaimana cara mengoptimalkan kinerja di Aspose.Imaging?**
-   - Manfaatkan praktik manajemen memori yang efisien dan pertimbangkan pemrosesan tugas secara bersamaan untuk meningkatkan kinerja.
+**Bagaimana cara mengoptimalkan kinerja di Aspose.Imaging?**  
+Manfaatkan praktik manajemen memori yang efisien dan pertimbangkan pemrosesan tugas secara bersamaan untuk meningkatkan kinerja.
 
 ## Sumber daya
 

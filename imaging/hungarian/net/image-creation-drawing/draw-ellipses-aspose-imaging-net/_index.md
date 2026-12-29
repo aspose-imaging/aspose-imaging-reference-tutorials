@@ -139,16 +139,20 @@ A következő lépések magukban foglalhatják a funkció integrálását egy na
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Imaging for .NET-et?**
-   - Használja a .NET CLI-t, a Package Manager Console-t vagy a NuGet felhasználói felületét a projekthez való hozzáadáshoz.
-2. **Rajzolhatok más alakzatokat az Aspose.Imaging segítségével?**
-   - Igen, téglalapokat, vonalakat és egyebeket rajzolhatsz a Grafikus objektummal.
-3. **Milyen gyakori problémák merülnek fel a képek rajzolásakor?**
-   - Gyakori problémák közé tartoznak a helytelen fájlelérési utak és a grafikus objektumok nem megfelelő használata.
-4. **Lehetséges az ellipszis stílusok további testreszabása?**
-   - Természetesen! Szabja testre a tollbeállításokat a különböző vonalstílusokhoz vagy vastagságokhoz.
-5. **Hogyan kezeljem hatékonyan a nagy képfájlokat?**
-   - Használjon hatékony memóriakezelési technikákat, például a fel nem használt erőforrások azonnali megsemmisítését.
+**Hogyan telepíthetem az Aspose.Imaging for .NET-et?**  
+Használja a .NET CLI-t, a Package Manager Console-t vagy a NuGet felhasználói felületét a projekthez való hozzáadáshoz.
+
+**Rajzolhatok más alakzatokat az Aspose.Imaging segítségével?**  
+Igen, téglalapokat, vonalakat és egyebeket rajzolhatsz a Grafikus objektummal.
+
+**Milyen gyakori problémák merülnek fel a képek rajzolásakor?**  
+Gyakori problémák közé tartoznak a helytelen fájlelérési utak és a grafikus objektumok nem megfelelő használata.
+
+**Lehetséges az ellipszis stílusok további testreszabása?**  
+Természetesen! Szabja testre a tollbeállításokat a különböző vonalstílusokhoz vagy vastagságokhoz.
+
+**Hogyan kezeljem hatékonyan a nagy képfájlokat?**  
+Használjon hatékony memóriakezelési technikákat, például a fel nem használt erőforrások azonnali megsemmisítését.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/imaging/net/)

@@ -138,16 +138,20 @@ Sie haben nun erfahren, wie Sie Aspose.Imaging für .NET nutzen können, um benu
 
 ## FAQ-Bereich
 
-1. **Wie fange ich mit Aspose.Imaging an?**
-   - Installieren Sie es über NuGet und richten Sie eine Lizenz ein, wie in diesem Handbuch beschrieben.
-2. **Kann ich Aspose.Imaging zur Stapelverarbeitung von Bildern verwenden?**
-   - Ja, es unterstützt Batch-Operationen effizient.
-3. **Welche Bildformate werden unterstützt?**
-   - Eine große Auswahl, einschließlich JPEG, PNG, GIF, TIFF und mehr.
-4. **Gibt es eine kostenlose Version von Aspose.Imaging?**
-   - Sie können mit einer 30-tägigen kostenlosen Testversion beginnen, um die Funktionen auszuprobieren.
-5. **Wie verarbeite ich große Bilddateien, ohne dass es zu Speicherproblemen kommt?**
-   - Nutzen `using` Hinweise zur ordnungsgemäßen Entsorgung und eine stückweise Verarbeitung sind zu berücksichtigen.
+**Wie fange ich mit Aspose.Imaging an?**  
+Installieren Sie es über NuGet und richten Sie eine Lizenz ein, wie in diesem Handbuch beschrieben.
+
+**Kann ich Aspose.Imaging zur Stapelverarbeitung von Bildern verwenden?**  
+Ja, es unterstützt Batch-Operationen effizient.
+
+**Welche Bildformate werden unterstützt?**  
+Eine große Auswahl, einschließlich JPEG, PNG, GIF, TIFF und mehr.
+
+**Gibt es eine kostenlose Version von Aspose.Imaging?**  
+Sie können mit einer 30-tägigen kostenlosen Testversion beginnen, um die Funktionen auszuprobieren.
+
+**Wie verarbeite ich große Bilddateien, ohne dass es zu Speicherproblemen kommt?**  
+Nutzen `using` Hinweise zur ordnungsgemäßen Entsorgung und eine stückweise Verarbeitung sind zu berücksichtigen.
 
 ## Ressourcen
 - [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/net/)

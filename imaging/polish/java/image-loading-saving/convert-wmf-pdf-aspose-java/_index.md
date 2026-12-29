@@ -176,20 +176,20 @@ W tym samouczku nauczyłeś się, jak konwertować pliki WMF do PDF za pomocą A
 
 ## Sekcja FAQ
 
-1. **Co zrobić, jeśli plik PDF jest zniekształcony?**
-   - Upewnij się, że wymiary rasteryzacji odpowiadają proporcjom pliku WMF.
-   
-2. **Czy mogę konwertować inne formaty wektorowe za pomocą Aspose.Imaging?**
-   - Tak, Aspose.Imaging obsługuje wiele formatów obrazów i grafik wektorowych.
+**Co zrobić, jeśli plik PDF jest zniekształcony?**  
+Upewnij się, że wymiary rasteryzacji odpowiadają proporcjom pliku WMF.
 
-3. **Jak mogę zmienić kolor tła w pliku PDF?**
-   - Używać `wmfRasterizationOptions.setBackgroundColor(Color.YOUR_CHOICE)` dostosować.
+**Czy mogę konwertować inne formaty wektorowe za pomocą Aspose.Imaging?**  
+Tak, Aspose.Imaging obsługuje wiele formatów obrazów i grafik wektorowych.
 
-4. **Czy można przeprowadzić konwersję wsadową wielu plików WMF?**
-   - Tak, możesz przejrzeć katalog plików WMF i zastosować ten sam proces konwersji.
+**Jak mogę zmienić kolor tła w pliku PDF?**  
+Używać `wmfRasterizationOptions.setBackgroundColor(Color.YOUR_CHOICE)` dostosować.
 
-5. **Jak poradzić sobie z błędami występującymi podczas ładowania lub zapisywania obrazu?**
-   - Zaimplementuj bloki try-catch wokół operacji na plikach, aby sprawnie zarządzać wyjątkami.
+**Czy można przeprowadzić konwersję wsadową wielu plików WMF?**  
+Tak, możesz przejrzeć katalog plików WMF i zastosować ten sam proces konwersji.
+
+**Jak poradzić sobie z błędami występującymi podczas ładowania lub zapisywania obrazu?**  
+Zaimplementuj bloki try-catch wokół operacji na plikach, aby sprawnie zarządzać wyjątkami.
 
 ## Zasoby
 

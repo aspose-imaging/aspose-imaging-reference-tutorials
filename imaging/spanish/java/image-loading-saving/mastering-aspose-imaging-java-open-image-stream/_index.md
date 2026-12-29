@@ -131,20 +131,20 @@ En este tutorial, exploramos cómo abrir y procesar imágenes mediante secuencia
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el beneficio principal de usar streams para abrir imágenes?**
-   - Los flujos permiten el procesamiento directo sin almacenamiento intermedio, ahorrando tiempo y recursos.
-   
-2. **¿Puedo usar Aspose.Imaging con otros marcos de Java como Spring Boot?**
-   - Sí, la integración de Aspose.Imaging en una aplicación Spring Boot sigue prácticas estándar de gestión de dependencias.
+**¿Cuál es el beneficio principal de usar streams para abrir imágenes?**  
+Los flujos permiten el procesamiento directo sin almacenamiento intermedio, ahorrando tiempo y recursos.
 
-3. **¿Cómo manejo archivos de imágenes grandes en entornos con memoria limitada?**
-   - Utilice transmisiones en búfer y procese imágenes en fragmentos para optimizar el uso de la memoria.
+**¿Puedo usar Aspose.Imaging con otros marcos de Java como Spring Boot?**  
+Sí, la integración de Aspose.Imaging en una aplicación Spring Boot sigue prácticas estándar de gestión de dependencias.
 
-4. **¿Cuáles son los formatos de imagen compatibles con Aspose.Imaging para Java?**
-   - Aspose.Imaging admite una amplia gama de formatos, incluidos BMP, JPEG, PNG, GIF, TIFF y más.
+**¿Cómo manejo archivos de imágenes grandes en entornos con memoria limitada?**  
+Utilice transmisiones en búfer y procese imágenes en fragmentos para optimizar el uso de la memoria.
 
-5. **¿Es posible modificar una imagen antes de guardarla en el disco?**
-   - ¡Por supuesto! Usa los métodos de manipulación de Aspose.Imaging para editar imágenes después de cargarlas desde streams.
+**¿Cuáles son los formatos de imagen compatibles con Aspose.Imaging para Java?**  
+Aspose.Imaging admite una amplia gama de formatos, incluidos BMP, JPEG, PNG, GIF, TIFF y más.
+
+**¿Es posible modificar una imagen antes de guardarla en el disco?**  
+¡Por supuesto! Usa los métodos de manipulación de Aspose.Imaging para editar imágenes después de cargarlas desde streams.
 
 ## Recursos
 

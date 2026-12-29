@@ -126,16 +126,21 @@ Vous savez désormais comment charger des images à l'aide de polices personnali
 Prêt à mettre en œuvre ces solutions dans vos projets ? Essayez-les !
 
 ## Section FAQ
-1. **Comment installer Aspose.Imaging pour .NET ?**
-   - Vous pouvez l’installer à l’aide de l’interface de ligne de commande .NET, de la console du gestionnaire de packages ou de l’interface utilisateur NuGet.
-2. **Quels sont les avantages de l’utilisation de polices personnalisées avec des images ?**
-   - Les polices personnalisées offrent des opportunités uniques de typographie et de branding dans le traitement d'images.
-3. **Puis-je utiliser cette fonctionnalité pour le traitement de gros lots ?**
-   - Oui, assurez une gestion optimale de la mémoire pour gérer efficacement les opérations en masse.
-4. **Comment gérer les licences pour Aspose.Imaging ?**
-   - Vous pouvez commencer par un essai gratuit ou obtenir une licence temporaire pour une utilisation prolongée.
-5. **Quelles sont les options de rendu disponibles dans Aspose.Imaging ?**
-   - Les options incluent des conseils de rendu de texte et des modes de lissage, qui affectent la qualité de sortie.
+
+**Comment installer Aspose.Imaging pour .NET ?**  
+Vous pouvez l’installer à l’aide de l’interface de ligne de commande .NET, de la console du gestionnaire de packages ou de l’interface utilisateur NuGet.
+
+**Quels sont les avantages de l’utilisation de polices personnalisées avec des images ?**  
+Les polices personnalisées offrent des opportunités uniques de typographie et de branding dans le traitement d'images.
+
+**Puis-je utiliser cette fonctionnalité pour le traitement de gros lots ?**  
+Oui, assurez une gestion optimale de la mémoire pour gérer efficacement les opérations en masse.
+
+**Comment gérer les licences pour Aspose.Imaging ?**  
+Vous pouvez commencer par un essai gratuit ou obtenir une licence temporaire pour une utilisation prolongée.
+
+**Quelles sont les options de rendu disponibles dans Aspose.Imaging ?**  
+Les options incluent des conseils de rendu de texte et des modes de lissage, qui affectent la qualité de sortie.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/imaging/net/)

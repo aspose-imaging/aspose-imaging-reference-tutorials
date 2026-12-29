@@ -142,16 +142,21 @@ Ya domina la aplicación de la binarización por umbralización de Otsu en imág
 Explore características adicionales de Aspose.Imaging para mejorar aún más sus proyectos o integrar esta solución en flujos de trabajo más grandes.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar Aspose.Imaging gratis?**
-   - Sí, hay una prueba gratuita disponible. Sin embargo, para uso comercial, necesitarás comprar una licencia.
-2. **¿Qué formatos de imagen admite Aspose.Imaging?**
-   - Admite más de 20 formatos de imagen, incluidos DICOM, BMP, PNG y más.
-3. **¿Es compatible .NET Core?**
-   - Sí, Aspose.Imaging es compatible con .NET Framework y .NET Core.
-4. **¿Cómo puedo manejar imágenes grandes sin quedarme sin memoria?**
-   - Utilice las técnicas de gestión de memoria integradas de Aspose para optimizar el rendimiento.
-5. **¿Puede esto integrarse en los sistemas existentes?**
-   - ¡Por supuesto! Aspose.Imaging se integra fácilmente en diversas aplicaciones, mejorando así sus capacidades de procesamiento de imágenes.
+
+**¿Puedo utilizar Aspose.Imaging gratis?**  
+Sí, hay una prueba gratuita disponible. Sin embargo, para uso comercial, necesitarás comprar una licencia.
+
+**¿Qué formatos de imagen admite Aspose.Imaging?**  
+Admite más de 20 formatos de imagen, incluidos DICOM, BMP, PNG y más.
+
+**¿Es compatible .NET Core?**  
+Sí, Aspose.Imaging es compatible con .NET Framework y .NET Core.
+
+**¿Cómo puedo manejar imágenes grandes sin quedarme sin memoria?**  
+Utilice las técnicas de gestión de memoria integradas de Aspose para optimizar el rendimiento.
+
+**¿Puede esto integrarse en los sistemas existentes?**  
+¡Por supuesto! Aspose.Imaging se integra fácilmente en diversas aplicaciones, mejorando así sus capacidades de procesamiento de imágenes.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/imaging/net/)

@@ -168,20 +168,20 @@ Aspose.Imaging for Java 功能多樣，適用於各種用例：
 
 ## 常見問題部分
 
-1. **如何使用 Aspose.Imaging 處理不同的圖像格式？**
-   - Aspose.Imaging 支援多種格式，讓您可以載入和儲存 JPEG、PNG、BMP 等格式的圖片。
+**如何使用 Aspose.Imaging 處理不同的圖像格式？**  
+Aspose.Imaging 支援多種格式，讓您可以載入和儲存 JPEG、PNG、BMP 等格式的圖片。
 
-2. **我可以在 Web 應用程式中使用 Aspose.Imaging for Java 嗎？**
-   - 當然！它與伺服器端 Java 應用程式無縫整合。
+**我可以在 Web 應用程式中使用 Aspose.Imaging for Java 嗎？**  
+當然！它與伺服器端 Java 應用程式無縫整合。
 
-3. **如果我的圖片載入失敗，我該怎麼辦？**
-   - 檢查檔案路徑並確保您的應用程式具有存取該檔案的必要權限。
+**如果我的圖片載入失敗，我該怎麼辦？**  
+檢查檔案路徑並確保您的應用程式具有存取該檔案的必要權限。
 
-4. **是否支援批次處理影像？**
-   - 是的，您可以循環遍歷多個文件並批量應用操作。
+**是否支援批次處理影像？**  
+是的，您可以循環遍歷多個文件並批量應用操作。
 
-5. **在哪裡可以找到更多使用 Aspose.Imaging 的範例？**
-   - 訪問 [Aspose.Imaging GitHub 倉庫](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) 以獲取程式碼範例和教程。
+**在哪裡可以找到更多使用 Aspose.Imaging 的範例？**  
+訪問 [Aspose.Imaging GitHub 倉庫](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) 以獲取程式碼範例和教程。
 
 ## 資源
 

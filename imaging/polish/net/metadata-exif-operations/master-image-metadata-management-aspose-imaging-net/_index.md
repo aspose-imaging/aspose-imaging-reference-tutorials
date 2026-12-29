@@ -173,16 +173,21 @@ Kolejne kroki obejmują integrację tych rozwiązań w ramach większych projekt
 
 ## Sekcja FAQ
 ### Często zadawane pytania
-1. **Jak radzić sobie z dużymi plikami DICOM?**
-   - Stosuj efektywne techniki zarządzania pamięcią, aby przetwarzać duże pliki bez wyczerpywania zasobów.
-2. **Czy mogę modyfikować inne typy metadanych oprócz Exif?**
-   - Tak, zapoznaj się z właściwościami dostępnymi za pośrednictwem interfejsu API Aspose.Imaging dla różnych typów metadanych.
-3. **Co zrobić, jeśli mój obraz nie ma danych Exif?**
-   - Kod modyfikacji pominie zmiany, jeśli nie ma danych Exif, co zapewni płynny proces.
-4. **Czy można zautomatyzować zadania związane z zarządzaniem metadanymi?**
-   - Oczywiście! Zautomatyzuj te procesy za pomocą skryptów lub zintegruj je z większymi przepływami pracy.
-5. **Jak rozwiązywać problemy z Aspose.Imaging?**
-   - Porady dotyczące rozwiązywania problemów i wsparcie społeczności znajdziesz w oficjalnej dokumentacji i na forach.
+
+**Jak radzić sobie z dużymi plikami DICOM?**  
+Stosuj efektywne techniki zarządzania pamięcią, aby przetwarzać duże pliki bez wyczerpywania zasobów.
+
+**Czy mogę modyfikować inne typy metadanych oprócz Exif?**  
+Tak, zapoznaj się z właściwościami dostępnymi za pośrednictwem interfejsu API Aspose.Imaging dla różnych typów metadanych.
+
+**Co zrobić, jeśli mój obraz nie ma danych Exif?**  
+Kod modyfikacji pominie zmiany, jeśli nie ma danych Exif, co zapewni płynny proces.
+
+**Czy można zautomatyzować zadania związane z zarządzaniem metadanymi?**  
+Oczywiście! Zautomatyzuj te procesy za pomocą skryptów lub zintegruj je z większymi przepływami pracy.
+
+**Jak rozwiązywać problemy z Aspose.Imaging?**  
+Porady dotyczące rozwiązywania problemów i wsparcie społeczności znajdziesz w oficjalnej dokumentacji i na forach.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

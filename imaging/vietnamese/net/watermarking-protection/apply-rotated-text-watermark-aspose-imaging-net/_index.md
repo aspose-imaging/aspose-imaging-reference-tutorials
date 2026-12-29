@@ -137,16 +137,21 @@ Bạn đã học thành công cách áp dụng hình mờ văn bản xoay vào h
 **Các bước tiếp theo**Hãy thử nghiệm với các phông chữ, màu sắc hoặc góc xoay khác nhau để xem chúng ảnh hưởng đến kết quả cuối cùng như thế nào. Khám phá thêm các tính năng do Aspose.Imaging cung cấp để làm phong phú thêm các ứng dụng của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Hình mờ văn bản xoay là gì?**
-   - Hình mờ xuất hiện ở một góc trên hình ảnh, thường được sử dụng để làm thương hiệu hoặc bảo vệ.
-2. **Tôi có thể áp dụng phương pháp này cho các loại hình ảnh khác không?**
-   - Có, nó hoạt động với nhiều định dạng khác nhau được Aspose.Imaging hỗ trợ.
-3. **Làm thế nào để thay đổi màu chữ trong hình mờ của tôi?**
-   - Sửa đổi `Color` tài sản của bạn `SolidBrush`.
-4. **Nếu đường dẫn hình ảnh của tôi không chính xác thì sao?**
-   - Đảm bảo đường dẫn tệp của bạn chính xác và có thể truy cập được từ ứng dụng.
-5. **Tôi có thể sử dụng phương pháp này để xử lý hàng loạt hình ảnh không?**
-   - Có, bạn có thể lặp qua nhiều tệp và áp dụng hình mờ cho từng tệp.
+
+**Hình mờ văn bản xoay là gì?**  
+Hình mờ xuất hiện ở một góc trên hình ảnh, thường được sử dụng để làm thương hiệu hoặc bảo vệ.
+
+**Tôi có thể áp dụng phương pháp này cho các loại hình ảnh khác không?**  
+Có, nó hoạt động với nhiều định dạng khác nhau được Aspose.Imaging hỗ trợ.
+
+**Làm thế nào để thay đổi màu chữ trong hình mờ của tôi?**  
+Sửa đổi `Color` tài sản của bạn `SolidBrush`.
+
+**Nếu đường dẫn hình ảnh của tôi không chính xác thì sao?**  
+Đảm bảo đường dẫn tệp của bạn chính xác và có thể truy cập được từ ứng dụng.
+
+**Tôi có thể sử dụng phương pháp này để xử lý hàng loạt hình ảnh không?**  
+Có, bạn có thể lặp qua nhiều tệp và áp dụng hình mờ cho từng tệp.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/imaging/net/)

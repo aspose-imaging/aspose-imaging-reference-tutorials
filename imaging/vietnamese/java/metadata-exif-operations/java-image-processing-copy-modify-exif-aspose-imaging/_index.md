@@ -180,20 +180,20 @@ Thử nghiệm với các trường EXIF khác nhau và khám phá các tính n�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Imaging cho hình ảnh không phải JPEG không?**
-   - Có, nó hỗ trợ nhiều định dạng hình ảnh bao gồm PNG, BMP, TIFF, v.v.
-   
-2. **Tôi phải xử lý các ngoại lệ trong quá trình xử lý tệp như thế nào?**
-   - Sử dụng khối try-catch để quản lý `IOException` và các lỗi tiềm ẩn khác.
+**Tôi có thể sử dụng Aspose.Imaging cho hình ảnh không phải JPEG không?**  
+Có, nó hỗ trợ nhiều định dạng hình ảnh bao gồm PNG, BMP, TIFF, v.v.
 
-3. **Dữ liệu EXIF trong hình ảnh được sử dụng để làm gì?**
-   - Nó lưu trữ siêu dữ liệu như cài đặt máy ảnh, thông tin GPS, dấu thời gian, v.v., hữu ích cho việc sắp xếp và xử lý các tệp hình ảnh.
+**Tôi phải xử lý các ngoại lệ trong quá trình xử lý tệp như thế nào?**  
+Sử dụng khối try-catch để quản lý `IOException` và các lỗi tiềm ẩn khác.
 
-4. **Aspose.Imaging có phù hợp cho các ứng dụng quy mô lớn không?**
-   - Chắc chắn rồi, nó được thiết kế để xử lý hiệu quả các yêu cầu hiệu suất cao.
+**Dữ liệu EXIF trong hình ảnh được sử dụng để làm gì?**  
+Nó lưu trữ siêu dữ liệu như cài đặt máy ảnh, thông tin GPS, dấu thời gian, v.v., hữu ích cho việc sắp xếp và xử lý các tệp hình ảnh.
 
-5. **Tôi có thể đóng góp cho cộng đồng hoặc tìm kiếm sự trợ giúp để giải quyết vấn đề như thế nào?**
-   - Tham gia [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14) để đặt câu hỏi và chia sẻ hiểu biết.
+**Aspose.Imaging có phù hợp cho các ứng dụng quy mô lớn không?**  
+Chắc chắn rồi, nó được thiết kế để xử lý hiệu quả các yêu cầu hiệu suất cao.
+
+**Tôi có thể đóng góp cho cộng đồng hoặc tìm kiếm sự trợ giúp để giải quyết vấn đề như thế nào?**  
+Tham gia [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14) để đặt câu hỏi và chia sẻ hiểu biết.
 
 ## Tài nguyên
 

@@ -186,20 +186,20 @@ Daha derine dalmaya hazır mısınız? Bu çözümleri bugün projelerinizde uyg
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging Java ile büyük DJVU dosyalarını yönetmenin en iyi yolu nedir?**
-   - Arabellek boyutu ipuçlarını ayarlayarak ve yeterli JVM yığın alanı sağlayarak bellek kullanımını optimize edin.
+**Aspose.Imaging Java ile büyük DJVU dosyalarını yönetmenin en iyi yolu nedir?**  
+Arabellek boyutu ipuçlarını ayarlayarak ve yeterli JVM yığın alanı sağlayarak bellek kullanımını optimize edin.
 
-2. **Aspose.Imaging Java'yı bulut platformunda kullanabilir miyim?**
-   - Evet, Aspose.Imaging'i kullanan Java uygulamalarınızı JVM'yi destekleyen herhangi bir bulut hizmetine dağıtabilirsiniz.
+**Aspose.Imaging Java'yı bulut platformunda kullanabilir miyim?**  
+Evet, Aspose.Imaging'i kullanan Java uygulamalarınızı JVM'yi destekleyen herhangi bir bulut hizmetine dağıtabilirsiniz.
 
-3. **Aspose.Imaging'de görüntü yükleme hatalarını nasıl giderebilirim?**
-   - Dosya yollarını ve izinleri doğrulayın ve kitaplığın proje bağımlılıklarınızda doğru şekilde yapılandırıldığından emin olun.
+**Aspose.Imaging'de görüntü yükleme hatalarını nasıl giderebilirim?**  
+Dosya yollarını ve izinleri doğrulayın ve kitaplığın proje bağımlılıklarınızda doğru şekilde yapılandırıldığından emin olun.
 
-4. **Aspose.Imaging Java kullanarak diğer formatları dönüştürmek mümkün müdür?**
-   - Kesinlikle! Aspose.Imaging, DJVU ve PNG'nin ötesinde çok çeşitli görüntü formatlarını destekler.
+**Aspose.Imaging Java kullanarak diğer formatları dönüştürmek mümkün müdür?**  
+Kesinlikle! Aspose.Imaging, DJVU ve PNG'nin ötesinde çok çeşitli görüntü formatlarını destekler.
 
-5. **Aspose.Imaging için ücretsiz deneme lisansını nasıl alabilirim?**
-   - Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) geçici lisans talebinde bulunmak.
+**Aspose.Imaging için ücretsiz deneme lisansını nasıl alabilirim?**  
+Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) geçici lisans talebinde bulunmak.
 
 ## Kaynaklar
 

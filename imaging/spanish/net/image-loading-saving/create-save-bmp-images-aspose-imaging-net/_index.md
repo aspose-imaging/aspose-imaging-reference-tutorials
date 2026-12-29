@@ -126,16 +126,21 @@ Este tutorial le enseñó a configurar las opciones BMP y a crear imágenes con 
 A continuación, considere explorar más funciones de Aspose.Imaging o profundizar en otros formatos de imágenes compatibles con la biblioteca. Si tiene más preguntas o necesita ayuda, consulte nuestra [foro de soporte](https://forum.aspose.com/c/imaging/14).
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Imaging para .NET?**
-   - Es una potente biblioteca diseñada para tareas de procesamiento de imágenes en aplicaciones .NET.
-2. **¿Puedo usar Aspose.Imaging con .NET Core?**
-   - Sí, es compatible con .NET Core y versiones posteriores.
-3. **¿Cómo administrar el uso de la memoria de manera eficiente?**
-   - Deseche los objetos después de usarlos y haga uso de ellos. `using` declaraciones para manejar automáticamente la limpieza de recursos.
-4. **¿Existe un límite en el tamaño de las imágenes que se pueden procesar?**
-   - Aspose.Imaging está optimizado para manejar imágenes grandes, pero siempre considere los recursos de su sistema.
-5. **¿Qué otros formatos admite Aspose.Imaging?**
-   - Admite una amplia gama de formatos, incluidos JPEG, PNG, GIF y más.
+
+**¿Qué es Aspose.Imaging para .NET?**  
+Es una potente biblioteca diseñada para tareas de procesamiento de imágenes en aplicaciones .NET.
+
+**¿Puedo usar Aspose.Imaging con .NET Core?**  
+Sí, es compatible con .NET Core y versiones posteriores.
+
+**¿Cómo administrar el uso de la memoria de manera eficiente?**  
+Deseche los objetos después de usarlos y haga uso de ellos. `using` declaraciones para manejar automáticamente la limpieza de recursos.
+
+**¿Existe un límite en el tamaño de las imágenes que se pueden procesar?**  
+Aspose.Imaging está optimizado para manejar imágenes grandes, pero siempre considere los recursos de su sistema.
+
+**¿Qué otros formatos admite Aspose.Imaging?**  
+Admite una amplia gama de formatos, incluidos JPEG, PNG, GIF y más.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

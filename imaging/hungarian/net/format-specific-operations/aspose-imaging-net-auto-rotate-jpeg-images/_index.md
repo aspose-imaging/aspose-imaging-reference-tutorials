@@ -169,20 +169,20 @@ Készen állsz egy lépéssel továbbmenni? Próbáld ki ezeket a technikákat a
 
 ## GYIK szekció
 
-1. **Mik azok az EXIF adatok?**
-   - Az Exchangeable Image File Format (EXIF) metaadatok tartalmazzák a kamera beállításait, a tájolási információkat és egyebeket, amelyek elengedhetetlenek a képek automatikus forgatásához.
+**Mik azok az EXIF adatok?**  
+Az Exchangeable Image File Format (EXIF) metaadatok tartalmazzák a kamera beállításait, a tájolási információkat és egyebeket, amelyek elengedhetetlenek a képek automatikus forgatásához.
 
-2. **Használhatom az Aspose.Imaging-et .NET Core-ral?**
-   - Igen, az Aspose.Imaging zökkenőmentesen támogatja a .NET Core alkalmazásokat.
+**Használhatom az Aspose.Imaging-et .NET Core-ral?**  
+Igen, az Aspose.Imaging zökkenőmentesen támogatja a .NET Core alkalmazásokat.
 
-3. **Hogyan kezeljem a hiányzó EXIF adatokat?**
-   - Alapértelmezett tájolási logika alkalmazása, vagy a kép manuális javítására felszólítás.
+**Hogyan kezeljem a hiányzó EXIF adatokat?**  
+Alapértelmezett tájolási logika alkalmazása, vagy a kép manuális javítására felszólítás.
 
-4. **Van-e teljesítménybeli hatása, ha nagy képeken használom az automatikus forgatást?**
-   - Az optimális teljesítmény érdekében érdemes kötegelt feldolgozást és aszinkron metódusok használatát fontolóra venni.
+**Van-e teljesítménybeli hatása, ha nagy képeken használom az automatikus forgatást?**  
+Az optimális teljesítmény érdekében érdemes kötegelt feldolgozást és aszinkron metódusok használatát fontolóra venni.
 
-5. **Használható az Aspose.Imaging kereskedelmi alkalmazásokban?**
-   - Igen, de győződjön meg arról, hogy rendelkezik a felhasználási igényeinek megfelelő licenccel.
+**Használható az Aspose.Imaging kereskedelmi alkalmazásokban?**  
+Igen, de győződjön meg arról, hogy rendelkezik a felhasználási igényeinek megfelelő licenccel.
 
 ## Erőforrás
 

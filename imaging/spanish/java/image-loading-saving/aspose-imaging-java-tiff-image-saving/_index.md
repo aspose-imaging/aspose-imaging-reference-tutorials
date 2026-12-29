@@ -148,20 +148,20 @@ Explore otras características de Aspose.Imaging o intégrelo en sus proyectos e
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Cómo obtengo una licencia temporal para Aspose.Imaging?**
-   - Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno.
+**¿Cómo obtengo una licencia temporal para Aspose.Imaging?**  
+Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno.
 
-2. **¿Puedo utilizar esta biblioteca con otros formatos de imagen además de TIFF?**
-   - Sí, Aspose.Imaging admite una amplia gama de formatos de imagen, incluidos JPEG, PNG y BMP.
+**¿Puedo utilizar esta biblioteca con otros formatos de imagen además de TIFF?**  
+Sí, Aspose.Imaging admite una amplia gama de formatos de imagen, incluidos JPEG, PNG y BMP.
 
-3. **¿Qué debo hacer si mi aplicación se queda sin memoria mientras procesa imágenes?**
-   - Aumente el tamaño del montón de su JVM u optimice su código para manejar archivos grandes de manera más eficiente.
+**¿Qué debo hacer si mi aplicación se queda sin memoria mientras procesa imágenes?**  
+Aumente el tamaño del montón de su JVM u optimice su código para manejar archivos grandes de manera más eficiente.
 
-4. **¿Existe soporte para procesamiento de imágenes simultáneo?**
-   - Aspose.Imaging es seguro para subprocesos, lo que le permite procesar múltiples imágenes simultáneamente.
+**¿Existe soporte para procesamiento de imágenes simultáneo?**  
+Aspose.Imaging es seguro para subprocesos, lo que le permite procesar múltiples imágenes simultáneamente.
 
-5. **¿Cómo puedo contribuir al proyecto Aspose.Imaging?**
-   - Explora el [Repositorio de GitHub de Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) para oportunidades de contribuir.
+**¿Cómo puedo contribuir al proyecto Aspose.Imaging?**  
+Explora el [Repositorio de GitHub de Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) para oportunidades de contribuir.
 
 ## Recursos
 

@@ -188,20 +188,20 @@ Aspose.Imaging を使った Java 画像処理の基礎を習得しました。�
 
 ## FAQセクション
 
-1. **Aspose.Imaging の無料トライアルを入手するにはどうすればよいですか?**
-   - 訪問 [無料トライアルページ](https://releases.aspose.com/imaging/java/) 始めましょう。
-   
-2. **TIFF以外の形式の画像を処理できますか？**
-   - はい、Aspose.Imaging はさまざまな画像形式をサポートしています。
+**Aspose.Imaging の無料トライアルを入手するにはどうすればよいですか?**  
+訪問 [無料トライアルページ](https://releases.aspose.com/imaging/java/) 始めましょう。
 
-3. **画像を読み込むときによくある問題は何ですか?**
-   - ファイル パスが正しいこと、および権限が適切に設定されていることを確認します。
+**TIFF以外の形式の画像を処理できますか？**  
+はい、Aspose.Imaging はさまざまな画像形式をサポートしています。
 
-4. **Aspose.Imaging を使用して明るさを調整するにはどうすればよいですか?**
-   - 使用 `adjustBrightness()` 方法 `RasterImage`。
+**画像を読み込むときによくある問題は何ですか?**  
+ファイル パスが正しいこと、および権限が適切に設定されていることを確認します。
 
-5. **より詳細なドキュメントはどこで見つかりますか?**
-   - 参照 [Aspose.Imaging ドキュメント](https://reference。aspose.com/imaging/java/).
+**Aspose.Imaging を使用して明るさを調整するにはどうすればよいですか?**  
+使用 `adjustBrightness()` 方法 `RasterImage`。
+
+**より詳細なドキュメントはどこで見つかりますか?**  
+参照 [Aspose.Imaging ドキュメント](https://reference。aspose.com/imaging/java/).
 
 ## リソース
 

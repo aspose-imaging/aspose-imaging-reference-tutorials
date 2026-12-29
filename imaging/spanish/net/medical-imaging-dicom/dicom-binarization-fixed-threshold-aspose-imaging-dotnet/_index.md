@@ -150,20 +150,20 @@ En este tutorial, explicamos cómo implementar la binarización DICOM mediante u
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un valor umbral fijo?**
-   - Un nivel predefinido que se utiliza para convertir imágenes en escala de grises a formato binario, mejorando ciertas características o simplificando el análisis.
+**¿Qué es un valor umbral fijo?**  
+Un nivel predefinido que se utiliza para convertir imágenes en escala de grises a formato binario, mejorando ciertas características o simplificando el análisis.
 
-2. **¿Puedo utilizar Aspose.Imaging for .NET en aplicaciones comerciales?**
-   - Sí, pero necesitarás comprar una licencia si tu proyecto va más allá del alcance de la prueba gratuita.
+**¿Puedo utilizar Aspose.Imaging for .NET en aplicaciones comerciales?**  
+Sí, pero necesitarás comprar una licencia si tu proyecto va más allá del alcance de la prueba gratuita.
 
-3. **¿Cuáles son los problemas comunes con el procesamiento de imágenes DICOM?**
-   - Las rutas de archivo y las configuraciones de umbral incorrectas pueden generar resultados inesperados; asegúrese de que estén configurados correctamente.
+**¿Cuáles son los problemas comunes con el procesamiento de imágenes DICOM?**  
+Las rutas de archivo y las configuraciones de umbral incorrectas pueden generar resultados inesperados; asegúrese de que estén configurados correctamente.
 
-4. **¿Cómo puedo solucionar problemas de licencia durante el desarrollo?**
-   - Verifique nuevamente que haya solicitado su licencia correctamente o considere adquirir una temporal para realizar pruebas prolongadas.
+**¿Cómo puedo solucionar problemas de licencia durante el desarrollo?**  
+Verifique nuevamente que haya solicitado su licencia correctamente o considere adquirir una temporal para realizar pruebas prolongadas.
 
-5. **¿Existen alternativas a Aspose.Imaging para .NET?**
-   - Si bien muchas bibliotecas pueden manejar el procesamiento de imágenes, Aspose.Imaging es conocida por su conjunto integral de características y facilidad de uso en el entorno .NET.
+**¿Existen alternativas a Aspose.Imaging para .NET?**  
+Si bien muchas bibliotecas pueden manejar el procesamiento de imágenes, Aspose.Imaging es conocida por su conjunto integral de características y facilidad de uso en el entorno .NET.
 
 ## Recursos
 - [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/)

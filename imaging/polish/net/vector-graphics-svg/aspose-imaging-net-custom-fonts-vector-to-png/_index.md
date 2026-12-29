@@ -194,17 +194,17 @@ Następne kroki? Spróbuj zintegrować te funkcje z przykładowym projektem lub 
 
 ## Sekcja FAQ
 
-**1. Jak poradzić sobie z brakującymi czcionkami w katalogach niestandardowych?**
-- Sprawdź, czy wszystkie wymagane czcionki znajdują się w określonym folderze; w przeciwnym razie renderowanie tekstu może nie odbywać się zgodnie z oczekiwaniami.
+**1. Jak poradzić sobie z brakującymi czcionkami w katalogach niestandardowych?**  
+Sprawdź, czy wszystkie wymagane czcionki znajdują się w określonym folderze; w przeciwnym razie renderowanie tekstu może nie odbywać się zgodnie z oczekiwaniami.
 
-**2. Czy mogę eksportować pliki SVG bezpośrednio za pomocą Aspose.Imaging?**
-- Tak, Aspose.Imaging obsługuje bezpośrednią konwersję z formatu SVG do PNG i innych formatów.
+**2. Czy mogę eksportować pliki SVG bezpośrednio za pomocą Aspose.Imaging?**  
+Tak, Aspose.Imaging obsługuje bezpośrednią konwersję z formatu SVG do PNG i innych formatów.
 
-**3. Co zrobić, jeśli po konwersji plik PNG będzie zniekształcony?**
-- Sprawdź ustawienia rasteryzacji wektorowej, takie jak wymiary strony i rozdzielczość; dostosuj je tak, aby odpowiadały skali oryginalnego pliku.
+**3. Co zrobić, jeśli po konwersji plik PNG będzie zniekształcony?**  
+Sprawdź ustawienia rasteryzacji wektorowej, takie jak wymiary strony i rozdzielczość; dostosuj je tak, aby odpowiadały skali oryginalnego pliku.
 
-**4. Czy możliwe jest użycie wielu niestandardowych czcionek w jednym projekcie?**
-- Tak, Aspose.Imaging pozwala na określenie różnych folderów czcionek dla różnych potrzeb Twojej aplikacji.
+**4. Czy możliwe jest użycie wielu niestandardowych czcionek w jednym projekcie?**  
+Tak, Aspose.Imaging pozwala na określenie różnych folderów czcionek dla różnych potrzeb Twojej aplikacji.
 
-**5. Co zrobić, jeśli wyeksportowane pliki PNG są rozmazane lub pikselowate?**
-- Zwiększ ustawienia rozdzielczości w `PngOptions` aby poprawić przejrzystość obrazu.
+**5. Co zrobić, jeśli wyeksportowane pliki PNG są rozmazane lub pikselowate?**  
+Zwiększ ustawienia rozdzielczości w `PngOptions` aby poprawić przejrzystość obrazu.

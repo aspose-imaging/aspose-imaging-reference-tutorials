@@ -190,20 +190,20 @@ Sonraki adımlar? Bu teknikleri projelerinizde uygulamaya çalışın ve Aspose.
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Imaging nedir?**
-   - Java uygulamalarında görüntü işleme görevlerini gerçekleştirmek için tasarlanmış kapsamlı bir kütüphanedir.
+**Java için Aspose.Imaging nedir?**  
+Java uygulamalarında görüntü işleme görevlerini gerçekleştirmek için tasarlanmış kapsamlı bir kütüphanedir.
 
-2. **Lisans satın almadan Aspose.Imaging'i kullanabilir miyim?**
-   - Evet, değerlendirme amaçlı ücretsiz deneme veya geçici lisansla başlayabilirsiniz.
+**Lisans satın almadan Aspose.Imaging'i kullanabilir miyim?**  
+Evet, değerlendirme amaçlı ücretsiz deneme veya geçici lisansla başlayabilirsiniz.
 
-3. **Resim yüklemeyle ilgili sorunları nasıl giderebilirim?**
-   - Dosya yolunuzun doğru olduğundan ve gerekli izinlere sahip olduğunuzdan emin olun.
+**Resim yüklemeyle ilgili sorunları nasıl giderebilirim?**  
+Dosya yolunuzun doğru olduğundan ve gerekli izinlere sahip olduğunuzdan emin olun.
 
-4. **Hangi tür EXIF verilerine ulaşılabilir?**
-   - Yaygın EXIF verileri arasında kamera ayarları, zaman damgaları, GPS koordinatları vb. yer alır.
+**Hangi tür EXIF verilerine ulaşılabilir?**  
+Yaygın EXIF verileri arasında kamera ayarları, zaman damgaları, GPS koordinatları vb. yer alır.
 
-5. **Aspose.Imaging yüksek performanslı uygulamalar için uygun mudur?**
-   - Evet, doğru optimizasyon teknikleriyle büyük ölçekli görüntü işlemeyi verimli bir şekilde gerçekleştirebilir.
+**Aspose.Imaging yüksek performanslı uygulamalar için uygun mudur?**  
+Evet, doğru optimizasyon teknikleriyle büyük ölçekli görüntü işlemeyi verimli bir şekilde gerçekleştirebilir.
 
 ## Kaynaklar
 

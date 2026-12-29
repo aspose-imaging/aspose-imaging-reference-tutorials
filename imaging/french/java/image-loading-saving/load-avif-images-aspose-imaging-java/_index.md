@@ -169,20 +169,20 @@ Prêt à propulser vos projets Java au niveau supérieur ? Lancez-vous et comme
 
 ## Section FAQ
 
-**Q1 : Comment gérer les exceptions lors du chargement d'une image AVIF avec Aspose.Imaging ?**
-- Utilisez des blocs try-catch autour de votre `Image.load()` méthode pour capturer et gérer toutes les erreurs qui surviennent lors de la lecture du fichier.
+**Q1: Comment gérer les exceptions lors du chargement d'une image AVIF avec Aspose.Imaging ?**  
+Utilisez des blocs try-catch autour de votre `Image.load()` méthode pour capturer et gérer toutes les erreurs qui surviennent lors de la lecture du fichier.
 
-**Q2 : Aspose.Imaging peut-il traiter d’autres formats d’image en plus d’AVIF ?**
-- Oui, Aspose.Imaging prend en charge un large éventail de formats, notamment JPEG, PNG, TIFF, etc. Consultez la documentation pour plus de détails sur chaque format.
+**Q2: Aspose.Imaging peut-il traiter d’autres formats d’image en plus d’AVIF ?**  
+Oui, Aspose.Imaging prend en charge un large éventail de formats, notamment JPEG, PNG, TIFF, etc. Consultez la documentation pour plus de détails sur chaque format.
 
-**Q3 : Existe-t-il un support pour le traitement par lots d’images avec Aspose.Imaging ?**
-- Absolument ! Vous pouvez traiter plusieurs images en boucle, en appliquant la même logique à chaque fichier individuellement.
+**Q3: Existe-t-il un support pour le traitement par lots d’images avec Aspose.Imaging ?**  
+Absolument ! Vous pouvez traiter plusieurs images en boucle, en appliquant la même logique à chaque fichier individuellement.
 
-**Q4 : Comment puis-je m’assurer que mon application est optimisée lorsque j’utilise Aspose.Imaging ?**
-- Surveillez l'utilisation de la mémoire et optimisez votre code en utilisant des flux mis en mémoire tampon et en gérant efficacement les ressources dans les instructions try-with-resources.
+**Q4: Comment puis-je m’assurer que mon application est optimisée lorsque j’utilise Aspose.Imaging ?**  
+Surveillez l'utilisation de la mémoire et optimisez votre code en utilisant des flux mis en mémoire tampon et en gérant efficacement les ressources dans les instructions try-with-resources.
 
-**Q5 : Où puis-je trouver d’autres exemples d’utilisation d’Aspose.Imaging pour Java ?**
-- Le [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/java/) fournit de nombreux exemples et cas d'utilisation pour vous aider à démarrer avec diverses tâches de traitement d'images.
+**Q5: Où puis-je trouver d’autres exemples d’utilisation d’Aspose.Imaging pour Java ?**  
+Le [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/java/) fournit de nombreux exemples et cas d'utilisation pour vous aider à démarrer avec diverses tâches de traitement d'images.
 
 ## Ressources
 

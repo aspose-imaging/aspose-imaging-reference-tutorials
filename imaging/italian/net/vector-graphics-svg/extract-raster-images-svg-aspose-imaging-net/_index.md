@@ -124,11 +124,21 @@ In questo tutorial, hai imparato come estrarre immagini raster da file SVG utili
 Pronti a provarla? Implementate questa soluzione nel vostro prossimo progetto e scoprite come migliora il vostro flusso di lavoro!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Imaging per .NET?** Si tratta di una libreria che offre funzionalità avanzate di elaborazione delle immagini, tra cui la possibilità di lavorare con i file SVG.
-2. **Posso utilizzare Aspose.Imaging senza acquistare subito una licenza?** Sì, puoi iniziare con una prova gratuita per valutarne le funzionalità.
-3. **È possibile estrarre immagini non raster da SVG utilizzando questo metodo?** Questa implementazione specifica si concentra sulle immagini raster; altri tipi potrebbero richiedere approcci diversi.
-4. **Come posso gestire in modo efficiente i file SVG di grandi dimensioni?** Elaborarli in batch e assicurarsi che vengano seguite pratiche efficienti di gestione della memoria.
-5. **Aspose.Imaging può essere integrato senza problemi con i progetti .NET esistenti?** Sì, può essere aggiunto tramite NuGet o altri gestori di pacchetti e funziona bene nell'ecosistema .NET.
+
+**Che cos'è Aspose.Imaging per .NET?**  
+Si tratta di una libreria che offre funzionalità avanzate di elaborazione delle immagini, tra cui la possibilità di lavorare con i file SVG.
+
+**Posso utilizzare Aspose.Imaging senza acquistare subito una licenza?**  
+Sì, puoi iniziare con una prova gratuita per valutarne le funzionalità.
+
+**È possibile estrarre immagini non raster da SVG utilizzando questo metodo?**  
+Questa implementazione specifica si concentra sulle immagini raster; altri tipi potrebbero richiedere approcci diversi.
+
+**Come posso gestire in modo efficiente i file SVG di grandi dimensioni?**  
+Elaborarli in batch e assicurarsi che vengano seguite pratiche efficienti di gestione della memoria.
+
+**Aspose.Imaging può essere integrato senza problemi con i progetti .NET esistenti?**  
+Sì, può essere aggiunto tramite NuGet o altri gestori di pacchetti e funziona bene nell'ecosistema .NET.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose Imaging](https://reference.aspose.com/imaging/net/)

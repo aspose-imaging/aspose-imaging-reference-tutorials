@@ -194,16 +194,20 @@ Implementieren Sie diese Lösungen noch heute in Ihren Projekten!
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Imaging für .NET?**
-   - Verwenden Sie die .NET-CLI, die Paket-Manager-Konsole oder die NuGet-Paket-Manager-Benutzeroberfläche wie oben beschrieben.
-2. **Kann ich die Größe von Bildern ohne Qualitätsverlust ändern?**
-   - Ja, durch die Verwendung hochwertiger Resampling-Methoden wird ein minimaler Verlust der Bildqualität gewährleistet.
-3. **Welche Dateiformate unterstützt Aspose.Imaging?**
-   - Es unterstützt eine Vielzahl von Formaten, darunter WebP, JPEG, PNG und mehr.
-4. **Wie erhalte ich eine kostenlose Testlizenz für Aspose.Imaging?**
-   - Besuchen Sie die [Aspose-Website](https://purchase.aspose.com/temporary-license/) um eine vorläufige Lizenz zu beantragen.
-5. **Ist es möglich, die Bildverarbeitung im Stapelmodus zu automatisieren?**
-   - Ja, Sie können mehrere Bilder programmgesteuert verarbeiten, indem Sie die Dateien durchlaufen und Transformationen anwenden.
+**Wie installiere ich Aspose.Imaging für .NET?**  
+Verwenden Sie die .NET-CLI, die Paket-Manager-Konsole oder die NuGet-Paket-Manager-Benutzeroberfläche wie oben beschrieben.
+
+**Kann ich die Größe von Bildern ohne Qualitätsverlust ändern?**  
+Ja, durch die Verwendung hochwertiger Resampling-Methoden wird ein minimaler Verlust der Bildqualität gewährleistet.
+
+**Welche Dateiformate unterstützt Aspose.Imaging?**  
+Es unterstützt eine Vielzahl von Formaten, darunter WebP, JPEG, PNG und mehr.
+
+**Wie erhalte ich eine kostenlose Testlizenz für Aspose.Imaging?**  
+Besuchen Sie die [Aspose-Website](https://purchase.aspose.com/temporary-license/) um eine vorläufige Lizenz zu beantragen.
+
+**Ist es möglich, die Bildverarbeitung im Stapelmodus zu automatisieren?**  
+Ja, Sie können mehrere Bilder programmgesteuert verarbeiten, indem Sie die Dateien durchlaufen und Transformationen anwenden.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/net/)

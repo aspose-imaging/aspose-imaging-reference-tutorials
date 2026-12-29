@@ -235,23 +235,6 @@ Im Verlauf dieses Tutorials haben Sie gelernt, wie Sie **png in tga konvertieren
 - Erkunden Sie weitere Aspose.Imaging‑Funktionen wie Größenänderung, Zuschneiden und Filterung.
 - Experimentieren Sie mit verschiedenen von Aspose.Imaging unterstützten Bildformaten für unterschiedliche Anwendungen.
 
-## FAQ‑Abschnitt
-
-1. **Was ist das beste Bildformat für verlustfreie Qualität?**  
-   - TGA ist eine ausgezeichnete Wahl, um die Bildqualität ohne Kompressionsartefakte zu erhalten.
-
-2. **Wie gehe ich in Java mit großen Bildern um?**  
-   - Verwenden Sie effiziente Speicherverwaltungstechniken und erwägen Sie die Verarbeitung von Bildern in kleineren Segmenten.
-
-3. **Kann Aspose.Imaging andere Formate neben JPEG und PNG in TGA konvertieren?**  
-   - Ja, es unterstützt eine breite Palette von Formaten; siehe die Dokumentation für weitere Details.
-
-4. **Was sind häufige Probleme bei der Bildkonvertierung?**  
-   - Stellen Sie korrekte Dateipfade sicher und behandeln Sie Ausnahmen während des Ladens/Speicherns.
-
-5. **Wie erwerbe ich eine Lizenz für Aspose.Imaging Java?**  
-   - Besuchen Sie [Aspose's Purchase Page](https://purchase.aspose.com/buy), um Lizenzoptionen zu erkunden.
-
 ## Weitere häufig gestellte Fragen
 
 **Q: Unterstützt Aspose.Imaging die Stapelkonvertierung mehrerer PNG‑Dateien zu TGA?**  
@@ -262,6 +245,21 @@ A: Obwohl TGA eigene Header‑Felder verwendet, stellt Aspose.Imaging ein einhei
 
 **Q: Gibt es eine Grenze für die Bildgröße, die ich verarbeiten kann?**  
 A: Aspose.Imaging kann Bilder von mehreren hundert Megabyte durch Streaming verarbeiten, sodass Sie selten an eine harte Grenze stoßen, es sei denn, Sie überschreiten den verfügbaren JVM‑Heap‑Speicher.
+
+**Q: Was ist das beste Bildformat für verlustfreie Qualität?**  
+A: TGA ist eine ausgezeichnete Wahl, um die Bildqualität ohne Kompressionsartefakte zu erhalten.
+
+**Q: Wie gehe ich in Java mit großen Bildern um?**  
+A: Verwenden Sie effiziente Speicherverwaltungstechniken und erwägen Sie die Verarbeitung von Bildern in kleineren Segmenten.
+
+**Q: Kann Aspose.Imaging andere Formate neben JPEG und PNG in TGA konvertieren?**  
+A: Ja, es unterstützt eine breite Palette von Formaten; siehe die Dokumentation für weitere Details.
+
+**Q: Was sind häufige Probleme bei der Bildkonvertierung?**  
+A: Stellen Sie korrekte Dateipfade sicher und behandeln Sie Ausnahmen während des Ladens/Speicherns.
+
+**Q: Wie erwerbe ich eine Lizenz für Aspose.Imaging Java?**  
+A: Besuchen Sie [Aspose's Purchase Page](https://purchase.aspose.com/buy), um Lizenzoptionen zu erkunden.
 
 ## Ressourcen
 

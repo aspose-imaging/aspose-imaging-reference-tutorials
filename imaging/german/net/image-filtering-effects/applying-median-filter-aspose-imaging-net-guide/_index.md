@@ -147,11 +147,21 @@ In diesem Tutorial haben wir untersucht, wie man mit Aspose.Imaging für .NET ei
 Bereit zum Start? Führen Sie diese Schritte aus und erleben Sie noch heute eine verbesserte Bildqualität!
 
 ## FAQ-Bereich
-1. **Was ist ein Medianfilter und warum wird er verwendet?** Ein Medianfilter reduziert das Rauschen und erhält gleichzeitig die Kanten, indem er den Wert jedes Pixels durch den Median der Werte benachbarter Pixel ersetzt.
-2. **Wie richte ich Aspose.Imaging für .NET auf meinem Computer ein?** Installieren Sie über NuGet mithilfe der .NET-CLI oder der Paket-Manager-Konsole, wie im Abschnitt „Setup“ beschrieben.
-3. **Kann ich einen Medianfilter auf Farbbilder anwenden?** Ja, allerdings wird es auf jeden Kanal (RGB) separat angewendet.
-4. **Welche alternativen Filter sind in Aspose.Imaging für .NET verfügbar?** Zu den weiteren Filtern zählen unter anderem Gaußscher Weichzeichner, bilaterale Filter und Schärfungsfilter.
-5. **Wie optimiere ich die Leistung bei der Verarbeitung großer Bilder?** Passen Sie die Größe von Bildern vor dem Filtern an, verarbeiten Sie Dateien stapelweise und verwalten Sie den Speicher effektiv, indem Sie Objekte nach der Verwendung entsorgen.
+
+**Was ist ein Medianfilter und warum wird er verwendet?**  
+Ein Medianfilter reduziert das Rauschen und erhält gleichzeitig die Kanten, indem er den Wert jedes Pixels durch den Median der Werte benachbarter Pixel ersetzt.
+
+**Wie richte ich Aspose.Imaging für .NET auf meinem Computer ein?**  
+Installieren Sie über NuGet mithilfe der .NET-CLI oder der Paket-Manager-Konsole, wie im Abschnitt „Setup“ beschrieben.
+
+**Kann ich einen Medianfilter auf Farbbilder anwenden?**  
+Ja, allerdings wird es auf jeden Kanal (RGB) separat angewendet.
+
+**Welche alternativen Filter sind in Aspose.Imaging für .NET verfügbar?**  
+Zu den weiteren Filtern zählen unter anderem Gaußscher Weichzeichner, bilaterale Filter und Schärfungsfilter.
+
+**Wie optimiere ich die Leistung bei der Verarbeitung großer Bilder?**  
+Passen Sie die Größe von Bildern vor dem Filtern an, verarbeiten Sie Dateien stapelweise und verwalten Sie den Speicher effektiv, indem Sie Objekte nach der Verwendung entsorgen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

@@ -160,16 +160,20 @@ Készen áll a megoldások megvalósítására? Fedezze fel a lehetőségeket to
 
 ## GYIK szekció
 
-1. **Hogyan állíthatom be a képkocka időtartamát csak bizonyos képkockákhoz?**
-   - Használat `((GifFrameBlock)image.Pages[frameIndex]).FrameTime = milliseconds;` hogy egyes képkockákat célozzon meg.
-2. **Használhatom az Aspose.Imaging-et kezdetben licenc nélkül?**
-   - Igen, kezdje egy ingyenes próbaverzióval, majd szükség szerint szerezzen be ideiglenes vagy teljes licencet.
-3. **Milyen előnyei vannak a ciklusszám beállításának a GIF-ekben?**
-   - Lehetővé teszi az animációk lejátszási idejének pontos szabályozását, ami hasznos ismétlődő vizuális jelzések esetén.
-4. **Lehetséges programozottan törölni a fájlokat a feldolgozás után?**
-   - Igen, ellenőrizze a fájl létezését és használatát `File.Delete()` hogy automatikusan eltávolítsa őket.
-5. **Mit kell figyelembe vennem a teljesítmény szempontjából, amikor Aspose.Imaging-et használok nagy projektekben?**
-   - Optimalizálja az erőforrás-felhasználást a memória hatékony kezelésével és a .NET irányelveinek betartásával.
+**Hogyan állíthatom be a képkocka időtartamát csak bizonyos képkockákhoz?**  
+Használat `((GifFrameBlock)image.Pages[frameIndex]).FrameTime = milliseconds;` hogy egyes képkockákat célozzon meg.
+
+**Használhatom az Aspose.Imaging-et kezdetben licenc nélkül?**  
+Igen, kezdje egy ingyenes próbaverzióval, majd szükség szerint szerezzen be ideiglenes vagy teljes licencet.
+
+**Milyen előnyei vannak a ciklusszám beállításának a GIF-ekben?**  
+Lehetővé teszi az animációk lejátszási idejének pontos szabályozását, ami hasznos ismétlődő vizuális jelzések esetén.
+
+**Lehetséges programozottan törölni a fájlokat a feldolgozás után?**  
+Igen, ellenőrizze a fájl létezését és használatát `File.Delete()` hogy automatikusan eltávolítsa őket.
+
+**Mit kell figyelembe vennem a teljesítmény szempontjából, amikor Aspose.Imaging-et használok nagy projektekben?**  
+Optimalizálja az erőforrás-felhasználást a memória hatékony kezelésével és a .NET irányelveinek betartásával.
 
 ## Erőforrás
 

@@ -107,16 +107,22 @@ Teraz wiesz, jak zmieniać rozmiar obrazów proporcjonalnie, używając Aspose.I
 - Rozważ integrację tych technik w większych projektach.
 Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoim następnym projekcie!
 ## Sekcja FAQ
-1. **Jaki format obrazu jest najlepszy w przypadku proporcjonalnej zmiany rozmiaru?**
-   - JPEG i PNG to powszechnie używane formaty ze względu na równowagę między jakością i rozmiarem pliku.
-2. **Jak mogę zoptymalizować wydajność podczas zmiany rozmiaru wielu obrazów?**
-   - Rozważ wykorzystanie technik przetwarzania wsadowego i strategii buforowania.
-3. **Czy Aspose.Imaging obsługuje wszystkie wersje .NET?**
-   - Tak, obsługuje szeroką gamę środowisk .NET, co zapewnia kompatybilność z większością projektów.
-4. **Czy Aspose.Imaging może wydajnie obsługiwać duże pliki obrazów?**
-   - Tak, wydajne zarządzanie pamięcią pozwala na płynne przetwarzanie dużych obrazów.
-5. **Jakie są najczęstsze błędy przy proporcjonalnej zmianie rozmiaru i jak mogę je naprawić?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i nieobsługiwane formaty. Aby zapewnić płynne działanie, należy upewnić się, że konfiguracja jest prawidłowa.
+
+**Jaki format obrazu jest najlepszy w przypadku proporcjonalnej zmiany rozmiaru?**  
+JPEG i PNG to powszechnie używane formaty ze względu na równowagę między jakością i rozmiarem pliku.
+
+**Jak mogę zoptymalizować wydajność podczas zmiany rozmiaru wielu obrazów?**  
+Rozważ wykorzystanie technik przetwarzania wsadowego i strategii buforowania.
+
+**Czy Aspose.Imaging obsługuje wszystkie wersje .NET?**  
+Tak, obsługuje szeroką gamę środowisk .NET, co zapewnia kompatybilność z większością projektów.
+
+**Czy Aspose.Imaging może wydajnie obsługiwać duże pliki obrazów?**  
+Tak, wydajne zarządzanie pamięcią pozwala na płynne przetwarzanie dużych obrazów.
+
+**Jakie są najczęstsze błędy przy proporcjonalnej zmianie rozmiaru i jak mogę je naprawić?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i nieobsługiwane formaty. Aby zapewnić płynne działanie, należy upewnić się, że konfiguracja jest prawidłowa.
+
 ## Zasoby
 - [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - [Pobierz Aspose.Imaging](https://releases.aspose.com/imaging/net/)

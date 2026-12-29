@@ -115,16 +115,22 @@ Aspose.Imaging 的無損 CMYK 轉換功能有利於：
 ## 結論
 透過本教學課程，您學習如何使用 Aspose.Imaging for .NET 將 JPEG 影像儲存為無損 CMYK 格式，並將其轉換為 PNG 格式。這些技能對於在不同平台和應用程式中保持影像品質至關重要。您可以考慮探索 Aspose.Imaging 的其他高級功能，或將其與其他系統集成，以增強您的專案。
 ## 常見問題部分
-**1. 將 JPEG 轉換為 CMYK 有什麼好處？**
+
+**1. 將 JPEG 轉換為 CMYK 有什麼好處？**  
 將 JPEG 影像轉換為 CMYK 格式對於印刷媒體至關重要，可確保色彩準確性和高品質輸出。
-**2.無損壓縮如何影響影像品質？**
+
+**2.無損壓縮如何影響影像品質？**  
 無損壓縮保留所有原始數據，防止檔案大小減少過程中影像品質下降。
-**3. Aspose.Imaging 除了 JPEG 和 PNG 之外還能處理其他影像格式嗎？**
+
+**3. Aspose.Imaging 除了 JPEG 和 PNG 之外還能處理其他影像格式嗎？**  
 是的，Aspose.Imaging 支援多種格式，包括 TIFF、BMP、GIF 等。
-**4. 使用 Aspose.Imaging for .NET 是否需要付費？**
+
+**4. 使用 Aspose.Imaging for .NET 是否需要付費？**  
 雖然可以免費試用，但延長使用時間可能需要購買許可證或獲得臨時許可證。
-**5. 在哪裡可以找到更多有關 Aspose.Imaging 的資源？**
+
+**5. 在哪裡可以找到更多有關 Aspose.Imaging 的資源？**  
 查看資源部分中的官方文件和下載連結以獲得全面的指導。
+
 ## 資源
 - **文件**： [Aspose.Imaging .NET文檔](https://reference.aspose.com/imaging/net/)
 - **下載**： [Aspose.Imaging 下載](https://releases.aspose.com/imaging/net/)

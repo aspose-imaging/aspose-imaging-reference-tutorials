@@ -184,22 +184,20 @@ By mastering **how to load image java** with Aspose.Imaging, you can significant
 **5. Where can I find more detailed examples of Aspose.Imaging features?**  
    - Visit the [Aspose.Imaging GitHub repository](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) for comprehensive code samples and use cases.
 
-## Frequently Asked Questions
+**How can I convert SVG to raster in Java?**  
+Use the appropriate `SvgRasterizationOptions` class, set the desired dimensions, and save the result with `PngOptions`.
 
-**Q: How can I convert SVG to raster in Java?**  
-A: Use the appropriate `SvgRasterizationOptions` class, set the desired dimensions, and save the result with `PngOptions`.
+**What is the best way to save an image as PNG in Java?**  
+Configure a `PngOptions` instance, assign any vector rasterization options, and call `image.save("output.png", pngOptions)`.
 
-**Q: What is the best way to save an image as PNG in Java?**  
-A: Configure a `PngOptions` instance, assign any vector rasterization options, and call `image.save("output.png", pngOptions)`.
+**Does Aspose.Imaging support multi‑page PDFs?**  
+Yes, you can load multi‑page documents and process each page individually using the provided rasterization options.
 
-**Q: Does Aspose.Imaging support multi‑page PDFs?**  
-A: Yes, you can load multi‑page documents and process each page individually using the provided rasterization options.
+**Can I adjust DPI settings during rasterization?**  
+Absolutely—set the `ResolutionX` and `ResolutionY` properties on the rasterization options to control DPI.
 
-**Q: Can I adjust DPI settings during rasterization?**  
-A: Absolutely—set the `ResolutionX` and `ResolutionY` properties on the rasterization options to control DPI.
-
-**Q: Is there a free trial available?**  
-A: Yes, Aspose offers a free temporary license for evaluation purposes.
+**Is there a free trial available?**  
+Yes, Aspose offers a free temporary license for evaluation purposes.
 
 ---
 

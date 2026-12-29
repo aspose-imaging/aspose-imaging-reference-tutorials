@@ -168,20 +168,20 @@ Aspose.Imaging을 사용할 때 성능을 최적화하려면:
 
 ## FAQ 섹션
 
-1. **Aspose.Imaging을 사용하여 다양한 이미지 형식을 어떻게 처리하나요?**
-   - Aspose.Imaging은 다양한 포맷을 지원하므로 JPEG, PNG, BMP 등의 포맷으로 이미지를 로드하고 저장할 수 있습니다.
+**Aspose.Imaging을 사용하여 다양한 이미지 형식을 어떻게 처리하나요?**  
+Aspose.Imaging은 다양한 포맷을 지원하므로 JPEG, PNG, BMP 등의 포맷으로 이미지를 로드하고 저장할 수 있습니다.
 
-2. **웹 애플리케이션에서 Aspose.Imaging for Java를 사용할 수 있나요?**
-   - 물론입니다! 서버 측 Java 애플리케이션과 완벽하게 통합됩니다.
+**웹 애플리케이션에서 Aspose.Imaging for Java를 사용할 수 있나요?**  
+물론입니다! 서버 측 Java 애플리케이션과 완벽하게 통합됩니다.
 
-3. **이미지 로딩에 실패하면 어떻게 해야 하나요?**
-   - 파일 경로를 확인하고 애플리케이션에 해당 파일에 액세스하는 데 필요한 권한이 있는지 확인하세요.
+**이미지 로딩에 실패하면 어떻게 해야 하나요?**  
+파일 경로를 확인하고 애플리케이션에 해당 파일에 액세스하는 데 필요한 권한이 있는지 확인하세요.
 
-4. **일괄 처리 이미지에 대한 지원이 있나요?**
-   - 네, 여러 파일을 반복하여 대량으로 작업을 적용할 수 있습니다.
+**일괄 처리 이미지에 대한 지원이 있나요?**  
+네, 여러 파일을 반복하여 대량으로 작업을 적용할 수 있습니다.
 
-5. **Aspose.Imaging을 사용한 더 많은 예는 어디에서 볼 수 있나요?**
-   - 방문하세요 [Aspose.Imaging GitHub 저장소](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) 코드 샘플과 튜토리얼을 확인하세요.
+**Aspose.Imaging을 사용한 더 많은 예는 어디에서 볼 수 있나요?**  
+방문하세요 [Aspose.Imaging GitHub 저장소](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) 코드 샘플과 튜토리얼을 확인하세요.
 
 ## 자원
 

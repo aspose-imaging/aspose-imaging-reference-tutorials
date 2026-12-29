@@ -154,20 +154,20 @@ Saat Anda semakin nyaman dengan Aspose.Imaging, pertimbangkan untuk menjelajahi 
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging untuk .NET?**
-   - Ini adalah pustaka pemrosesan gambar komprehensif yang mendukung berbagai operasi, termasuk menggambar busur.
+**Apa itu Aspose.Imaging untuk .NET?**  
+Ini adalah pustaka pemrosesan gambar komprehensif yang mendukung berbagai operasi, termasuk menggambar busur.
 
-2. **Dapatkah saya menggunakan Aspose.Imaging di Linux atau macOS?**
-   - Ya, ini lintas platform dan dapat digunakan dengan lingkungan apa pun yang mendukung .NET Core.
+**Dapatkah saya menggunakan Aspose.Imaging di Linux atau macOS?**  
+Ya, ini lintas platform dan dapat digunakan dengan lingkungan apa pun yang mendukung .NET Core.
 
-3. **Bagaimana cara mengelola lisensi untuk Aspose.Imaging?**
-   - Mulailah dengan uji coba gratis dan ajukan permohonan lisensi sementara jika diperlukan. Untuk proyek komersial, beli lisensi.
+**Bagaimana cara mengelola lisensi untuk Aspose.Imaging?**  
+Mulailah dengan uji coba gratis dan ajukan permohonan lisensi sementara jika diperlukan. Untuk proyek komersial, beli lisensi.
 
-4. **Format gambar apa yang didukung oleh Aspose.Imaging?**
-   - Mendukung BMP, PNG, JPEG, GIF, TIFF, dan banyak lagi.
+**Format gambar apa yang didukung oleh Aspose.Imaging?**  
+Mendukung BMP, PNG, JPEG, GIF, TIFF, dan banyak lagi.
 
-5. **Bagaimana saya dapat mengoptimalkan kinerja saat menggunakan Aspose.Imaging?**
-   - Buang objek segera dan ikuti praktik terbaik manajemen memori .NET.
+**Bagaimana saya dapat mengoptimalkan kinerja saat menggunakan Aspose.Imaging?**  
+Buang objek segera dan ikuti praktik terbaik manajemen memori .NET.
 
 ## Sumber daya
 

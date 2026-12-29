@@ -135,16 +135,21 @@ Ahora has aprendido a aprovechar **Aspose.Imaging para .NET** Cargar y guardar i
 Experimente con diferentes formatos de imagen compatibles con Aspose.Imaging o profundice en sus funciones avanzadas como la transformación de imágenes y la manipulación de metadatos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Imaging para .NET?**
-   - Una biblioteca que permite a los desarrolladores gestionar imágenes en aplicaciones .NET de manera efectiva.
-2. **¿Cómo administro archivos TIFF grandes con esta biblioteca?**
-   - Utilice los métodos de transmisión proporcionados por la biblioteca para procesar eficientemente imágenes grandes.
-3. **¿Puedo modificar los metadatos de una imagen usando Aspose.Imaging?**
-   - Sí, proporciona opciones integrales para leer y editar metadatos.
-4. **¿Hay soporte para otros formatos de imagen además de TIFF?**
-   - ¡Por supuesto! Aspose.Imaging admite una amplia gama de formatos, como JPEG, PNG, BMP y más.
-5. **¿Cuáles son los requisitos de licencia para utilizar Aspose.Imaging?**
-   - Hay una licencia temporal disponible para fines de evaluación y para su uso completo es necesario adquirir una licencia.
+
+**¿Qué es Aspose.Imaging para .NET?**  
+Una biblioteca que permite a los desarrolladores gestionar imágenes en aplicaciones .NET de manera efectiva.
+
+**¿Cómo administro archivos TIFF grandes con esta biblioteca?**  
+Utilice los métodos de transmisión proporcionados por la biblioteca para procesar eficientemente imágenes grandes.
+
+**¿Puedo modificar los metadatos de una imagen usando Aspose.Imaging?**  
+Sí, proporciona opciones integrales para leer y editar metadatos.
+
+**¿Hay soporte para otros formatos de imagen además de TIFF?**  
+¡Por supuesto! Aspose.Imaging admite una amplia gama de formatos, como JPEG, PNG, BMP y más.
+
+**¿Cuáles son los requisitos de licencia para utilizar Aspose.Imaging?**  
+Hay una licencia temporal disponible para fines de evaluación y para su uso completo es necesario adquirir una licencia.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

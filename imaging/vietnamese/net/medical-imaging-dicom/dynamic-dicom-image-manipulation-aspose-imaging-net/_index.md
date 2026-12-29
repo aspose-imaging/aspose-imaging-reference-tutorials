@@ -191,20 +191,20 @@ Sẵn sàng nâng cao kỹ năng của bạn? Hãy thử áp dụng các kỹ th
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi có được giấy phép dùng thử miễn phí cho Aspose.Imaging?**
-   - Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu giấy phép đánh giá miễn phí.
+**Làm thế nào để tôi có được giấy phép dùng thử miễn phí cho Aspose.Imaging?**  
+Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu giấy phép đánh giá miễn phí.
 
-2. **Tôi có thể vẽ các hình dạng tùy chỉnh trên hình ảnh DICOM bằng Aspose.Imaging không?**
-   - Có, bạn có thể tạo các đối tượng đồ họa tùy chỉnh và xác định logic vẽ của riêng mình.
+**Tôi có thể vẽ các hình dạng tùy chỉnh trên hình ảnh DICOM bằng Aspose.Imaging không?**  
+Có, bạn có thể tạo các đối tượng đồ họa tùy chỉnh và xác định logic vẽ của riêng mình.
 
-3. **Yêu cầu hệ thống để sử dụng Aspose.Imaging là gì?**
-   - Cần có môi trường .NET tương thích (phiên bản 3.1 trở lên) để sử dụng Aspose.Imaging hiệu quả.
+**Yêu cầu hệ thống để sử dụng Aspose.Imaging là gì?**  
+Cần có môi trường .NET tương thích (phiên bản 3.1 trở lên) để sử dụng Aspose.Imaging hiệu quả.
 
-4. **Làm thế nào để xử lý các tệp DICOM lớn một cách hiệu quả bằng Aspose.Imaging?**
-   - Sử dụng phương pháp xử lý phát trực tuyến và không đồng bộ để quản lý việc sử dụng bộ nhớ tốt hơn.
+**Làm thế nào để xử lý các tệp DICOM lớn một cách hiệu quả bằng Aspose.Imaging?**  
+Sử dụng phương pháp xử lý phát trực tuyến và không đồng bộ để quản lý việc sử dụng bộ nhớ tốt hơn.
 
-5. **Có thể tích hợp Aspose.Imaging với các thư viện hình ảnh khác không?**
-   - Có, Aspose.Imaging có thể được kết hợp với các công cụ hình ảnh tương thích .NET khác để tăng cường chức năng.
+**Có thể tích hợp Aspose.Imaging với các thư viện hình ảnh khác không?**  
+Có, Aspose.Imaging có thể được kết hợp với các công cụ hình ảnh tương thích .NET khác để tăng cường chức năng.
 
 ## Tài nguyên
 

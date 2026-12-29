@@ -143,16 +143,21 @@ Dans ce tutoriel, vous avez appris à charger une image PNG, à extraire et mani
 Essayez d'implémenter ces fonctionnalités dans votre prochain projet pour découvrir comment Aspose.Imaging pour .NET peut simplifier les tâches de traitement d'images. Partagez vos expériences ou posez vos questions dans la section [Forum Aspose](https://forum.aspose.com/c/imaging/14) si vous rencontrez des difficultés.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Imaging pour .NET ?**
-   - Une bibliothèque complète conçue pour gérer diverses tâches de traitement d'image, prenant en charge de nombreux formats, notamment PNG avec transparence.
-2. **Puis-je utiliser Aspose.Imaging dans des projets commerciaux ?**
-   - Oui, mais assurez-vous de disposer de la licence appropriée pour une utilisation en production.
-3. **Comment installer Aspose.Imaging via l'interface utilisateur du gestionnaire de packages NuGet ?**
-   - Recherchez « Aspose.Imaging » et cliquez sur le bouton Installer pour l'ajouter à votre projet.
-4. **Quelle est la configuration système requise pour utiliser Aspose.Imaging ?**
-   - .NET Framework ou Core version 3.0+ est requis, selon les notes de compatibilité de la documentation d'Aspose.
-5. **Comment appliquer les paramètres de transparence dans une image PNG ?**
-   - Utiliser `PngImage` pour définir des couleurs transparentes et les enregistrer en conséquence avec les paramètres ajustés.
+
+**Qu'est-ce qu'Aspose.Imaging pour .NET ?**  
+Une bibliothèque complète conçue pour gérer diverses tâches de traitement d'image, prenant en charge de nombreux formats, notamment PNG avec transparence.
+
+**Puis-je utiliser Aspose.Imaging dans des projets commerciaux ?**  
+Oui, mais assurez-vous de disposer de la licence appropriée pour une utilisation en production.
+
+**Comment installer Aspose.Imaging via l'interface utilisateur du gestionnaire de packages NuGet ?**  
+Recherchez « Aspose.Imaging » et cliquez sur le bouton Installer pour l'ajouter à votre projet.
+
+**Quelle est la configuration système requise pour utiliser Aspose.Imaging ?**  
+.NET Framework ou Core version 3.0+ est requis, selon les notes de compatibilité de la documentation d'Aspose.
+
+**Comment appliquer les paramètres de transparence dans une image PNG ?**  
+Utiliser `PngImage` pour définir des couleurs transparentes et les enregistrer en conséquence avec les paramètres ajustés.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/imaging/net/)

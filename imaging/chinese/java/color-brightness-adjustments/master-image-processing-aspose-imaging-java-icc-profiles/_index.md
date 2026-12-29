@@ -164,23 +164,6 @@ try (JpegImage image = (JpegImage) Image.load(dataDir + "aspose-logo_tn.jpg")) {
 
 Happy coding!
 
-## FAQ Section
-
-1. **What is an ICC profile?**  
-   - ICC 配置文件是一组数据，用于 **描述** 颜色输入或输出设备，确保在不同设备之间实现一致的颜色再现。
-
-2. **Can I use Aspose.Imaging for batch processing images?**  
-   - 可以，Aspose.Imaging 支持批量操作，允许您同时处理多张图像。
-
-3. **How do I handle exceptions when loading images?**  
-   - 使用 try‑catch 块处理特定异常，如 `FileNotFoundException`，确保代码能够优雅地失败。
-
-4. **Is there a performance difference between RGB and CMYK profiles?**  
-   - 差异很小；两者都针对各自的使用场景（显示 vs. 打印）进行了优化。
-
-5. **Can I combine multiple ICC profiles in one image?**  
-   - 通常情况下，一张图像只能包含一个 RGB **或** CMYK 配置文件，以保持颜色准确性。
-
 ## Frequently Asked Questions
 
 **Q: Do I need a paid license for production use?**  
@@ -194,6 +177,21 @@ A: 使用 `ImageOptions` 仅加载所需层，并始终通过 try‑with‑resou
 
 **Q: Can I embed both RGB and CMYK profiles in the same file?**  
 A: 不能——图像应仅包含一个与其预期输出介质匹配的配置文件。
+
+**Q: What is an ICC profile?**  
+A: ICC 配置文件是一组数据，用于 **描述** 颜色输入或输出设备，确保在不同设备之间实现一致的颜色再现。
+
+**Q: Can I use Aspose.Imaging for batch processing images?**  
+A: 可以，Aspose.Imaging 支持批量操作，允许您同时处理多张图像。
+
+**Q: How do I handle exceptions when loading images?**  
+A: 使用 try‑catch 块处理特定异常，如 `FileNotFoundException`，确保代码能够优雅地失败。
+
+**Q: Is there a performance difference between RGB and CMYK profiles?**  
+A: 差异很小；两者都针对各自的使用场景（显示 vs. 打印）进行了优化。
+
+**Q: Can I combine multiple ICC profiles in one image?**  
+A: 通常情况下，一张图像只能包含一个 RGB **或** CMYK 配置文件，以保持颜色准确性。
 
 ## Resources
 

@@ -160,20 +160,20 @@ Gotowy, aby to wypróbować? Wdróż rozwiązanie w swoim projekcie już dziś!
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Imaging dla .NET?**
-   Można użyć Menedżera pakietów NuGet lub poleceń .NET CLI, jak pokazano wcześniej.
+**Jak zainstalować Aspose.Imaging dla .NET?**  
+Można użyć Menedżera pakietów NuGet lub poleceń .NET CLI, jak pokazano wcześniej.
 
-2. **Jakie formaty plików obsługuje Aspose.Imaging?**
-   Obsługuje ponad 100 formatów plików, w tym popularne PNG, JPEG, SVG i inne.
+**Jakie formaty plików obsługuje Aspose.Imaging?**  
+Obsługuje ponad 100 formatów plików, w tym popularne PNG, JPEG, SVG i inne.
 
-3. **Czy mogę modyfikować istniejące pliki SVG za pomocą obrazów rastrowych, korzystając z tej metody?**
-   Tak, możesz załadować istniejący plik SVG i narysować na nim obrazy rastrowe, jak pokazano na zdjęciu.
+**Czy mogę modyfikować istniejące pliki SVG za pomocą obrazów rastrowych, korzystając z tej metody?**  
+Tak, możesz załadować istniejący plik SVG i narysować na nim obrazy rastrowe, jak pokazano na zdjęciu.
 
-4. **Czy istnieje ograniczenie rozmiaru obrazów, które mogę przetwarzać?**
-   Chociaż Aspose.Imaging sprawnie obsługuje duże pliki, należy zawsze brać pod uwagę ograniczenia pamięci systemowej podczas pracy z obrazami o bardzo wysokiej rozdzielczości.
+**Czy istnieje ograniczenie rozmiaru obrazów, które mogę przetwarzać?**  
+Chociaż Aspose.Imaging sprawnie obsługuje duże pliki, należy zawsze brać pod uwagę ograniczenia pamięci systemowej podczas pracy z obrazami o bardzo wysokiej rozdzielczości.
 
-5. **Jak radzić sobie z błędami podczas przetwarzania obrazu?**
-   Stosuj bloki try-catch w kodzie, aby zarządzać wyjątkami i zapewnić właściwe usuwanie zasobów.
+**Jak radzić sobie z błędami podczas przetwarzania obrazu?**  
+Stosuj bloki try-catch w kodzie, aby zarządzać wyjątkami i zapewnić właściwe usuwanie zasobów.
 
 ## Zasoby
 

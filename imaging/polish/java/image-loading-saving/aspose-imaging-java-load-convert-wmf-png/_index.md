@@ -184,20 +184,20 @@ Gotowy do wdrożenia tych rozwiązań? Zanurz się w świecie zaawansowanego prz
 
 ## Sekcja FAQ
 
-1. **Czym jest plik WMF i dlaczego warto go przekonwertować do formatu PNG?**
-   - Windows Metafile (WMF) przechowuje grafikę wektorową dla aplikacji Windows. Konwersja plików WMF do PNG zapewnia zgodność między platformami.
+**Czym jest plik WMF i dlaczego warto go przekonwertować do formatu PNG?**  
+Windows Metafile (WMF) przechowuje grafikę wektorową dla aplikacji Windows. Konwersja plików WMF do PNG zapewnia zgodność między platformami.
 
-2. **Jak rozwiązywać problemy z ładowaniem w Aspose.Imaging?**
-   - Sprawdź, czy ścieżki plików są poprawne i czy biblioteka została poprawnie zainicjowana przy użyciu ważnej licencji.
+**Jak rozwiązywać problemy z ładowaniem w Aspose.Imaging?**  
+Sprawdź, czy ścieżki plików są poprawne i czy biblioteka została poprawnie zainicjowana przy użyciu ważnej licencji.
 
-3. **Czy mogę konwertować inne formaty obrazów za pomocą Aspose.Imaging?**
-   - Tak, Aspose.Imaging obsługuje szeroką gamę formatów, w tym JPEG, TIFF, BMP i inne.
+**Czy mogę konwertować inne formaty obrazów za pomocą Aspose.Imaging?**  
+Tak, Aspose.Imaging obsługuje szeroką gamę formatów, w tym JPEG, TIFF, BMP i inne.
 
-4. **Jakie są najlepsze praktyki optymalizacji wydajności konwersji?**
-   - Podczas przetwarzania wsadowego należy używać odpowiednich ustawień rasteryzacji i monitorować zasoby systemowe.
+**Jakie są najlepsze praktyki optymalizacji wydajności konwersji?**  
+Podczas przetwarzania wsadowego należy używać odpowiednich ustawień rasteryzacji i monitorować zasoby systemowe.
 
-5. **Jak uzyskać pomoc w razie problemów?**
-   - Odwiedź [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging/14) aby uzyskać wsparcie społeczności lub skontaktować się z ich profesjonalnym zespołem wsparcia.
+**Jak uzyskać pomoc w razie problemów?**  
+Odwiedź [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging/14) aby uzyskać wsparcie społeczności lub skontaktować się z ich profesjonalnym zespołem wsparcia.
 
 ## Zasoby
 

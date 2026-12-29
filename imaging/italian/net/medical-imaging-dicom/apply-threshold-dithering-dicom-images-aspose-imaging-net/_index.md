@@ -127,20 +127,20 @@ Pronti a migliorare ulteriormente le vostre competenze di elaborazione delle imm
 
 ## Sezione FAQ
 
-1. **Cos'è il dithering di soglia nell'elaborazione delle immagini?**
-   - È una tecnica utilizzata per simulare molteplici tonalità di grigio variando la distribuzione dei pixel.
+**Cos'è il dithering di soglia nell'elaborazione delle immagini?**  
+È una tecnica utilizzata per simulare molteplici tonalità di grigio variando la distribuzione dei pixel.
 
-2. **Come faccio a installare Aspose.Imaging per .NET?**
-   - Utilizzare NuGet Package Manager o .NET CLI come descritto sopra.
+**Come faccio a installare Aspose.Imaging per .NET?**  
+Utilizzare NuGet Package Manager o .NET CLI come descritto sopra.
 
-3. **Posso applicarlo ad altri formati di immagine?**
-   - Sì, Aspose.Imaging supporta vari formati di immagine oltre a DICOM.
+**Posso applicarlo ad altri formati di immagine?**  
+Sì, Aspose.Imaging supporta vari formati di immagine oltre a DICOM.
 
-4. **Quali sono alcuni problemi comuni durante l'elaborazione di immagini di grandi dimensioni?**
-   - La gestione della memoria è fondamentale: assicurati di smaltire i flussi correttamente.
+**Quali sono alcuni problemi comuni durante l'elaborazione di immagini di grandi dimensioni?**  
+La gestione della memoria è fondamentale: assicurati di smaltire i flussi correttamente.
 
-5. **Dove posso trovare supporto se riscontro dei problemi?**
-   - Per suggerimenti sulla risoluzione dei problemi, visita i forum di Aspose o consulta la relativa documentazione.
+**Dove posso trovare supporto se riscontro dei problemi?**  
+Per suggerimenti sulla risoluzione dei problemi, visita i forum di Aspose o consulta la relativa documentazione.
 
 ## Risorse
 

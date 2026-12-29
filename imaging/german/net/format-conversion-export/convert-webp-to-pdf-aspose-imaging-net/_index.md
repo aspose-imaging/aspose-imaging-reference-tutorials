@@ -133,20 +133,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie WebP-Bilder mit Aspose.Imaging f�
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Imaging?**
-   - Eine leistungsstarke .NET-Bibliothek zum Verarbeiten und Konvertieren von Bildern in verschiedenen Formaten, einschließlich WebP und PDF.
+**Was ist Aspose.Imaging?**  
+Eine leistungsstarke .NET-Bibliothek zum Verarbeiten und Konvertieren von Bildern in verschiedenen Formaten, einschließlich WebP und PDF.
 
-2. **Wie fange ich mit Aspose.Imaging an?**
-   - Installieren Sie es über NuGet oder den Paketmanager Ihrer Wahl und folgen Sie diesem Tutorial für eine grundlegende Konvertierungsaufgabe.
+**Wie fange ich mit Aspose.Imaging an?**  
+Installieren Sie es über NuGet oder den Paketmanager Ihrer Wahl und folgen Sie diesem Tutorial für eine grundlegende Konvertierungsaufgabe.
 
-3. **Kann ich Aspose.Imaging in Produktionsumgebungen verwenden?**
-   - Ja, nach dem Erwerb einer gültigen Lizenz, um die volle Funktionalität ohne Einschränkungen sicherzustellen.
+**Kann ich Aspose.Imaging in Produktionsumgebungen verwenden?**  
+Ja, nach dem Erwerb einer gültigen Lizenz, um die volle Funktionalität ohne Einschränkungen sicherzustellen.
 
-4. **Welche Probleme treten häufig beim Konvertieren von Bildern mit Aspose.Imaging auf?**
-   - Stellen Sie sicher, dass die Eingabedatei richtig formatiert ist und die Pfade genau eingerichtet sind, um Fehler während der Konvertierung zu vermeiden.
+**Welche Probleme treten häufig beim Konvertieren von Bildern mit Aspose.Imaging auf?**  
+Stellen Sie sicher, dass die Eingabedatei richtig formatiert ist und die Pfade genau eingerichtet sind, um Fehler während der Konvertierung zu vermeiden.
 
-5. **Wie kann ich die Leistung mit Aspose.Imaging optimieren?**
-   - Entsorgen Sie Objekte ordnungsgemäß, aktualisieren Sie Ihre Bibliothek regelmäßig und verwalten Sie die Speichernutzung in .NET-Anwendungen effektiv.
+**Wie kann ich die Leistung mit Aspose.Imaging optimieren?**  
+Entsorgen Sie Objekte ordnungsgemäß, aktualisieren Sie Ihre Bibliothek regelmäßig und verwalten Sie die Speichernutzung in .NET-Anwendungen effektiv.
 
 ## Ressourcen
 

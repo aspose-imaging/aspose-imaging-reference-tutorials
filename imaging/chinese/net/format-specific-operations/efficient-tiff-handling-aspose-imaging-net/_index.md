@@ -167,20 +167,20 @@ image.Save(outputPath, new TiffOptions(TiffExpectedFormat.Default));
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Imaging for .NET？**
-   - 它是一个用于在 .NET 应用程序中处理图像的强大库，支持包括 TIFF 在内的多种格式。
+**什么是 Aspose.Imaging for .NET？**  
+它是一个用于在 .NET 应用程序中处理图像的强大库，支持包括 TIFF 在内的多种格式。
 
-2. **如何在加载图像时设置缓冲区大小提示？**
-   - 使用 `LoadOptions { BufferSizeHint = <size> }` 通话时 `Image。Load`.
+**如何在加载图像时设置缓冲区大小提示？**  
+使用 `LoadOptions { BufferSizeHint = <size> }` 通话时 `Image。Load`.
 
-3. **Aspose.Imaging 除了 TIFF 之外还能处理其他图像格式吗？**
-   - 是的，它支持多种图像格式，包括 JPEG、PNG、BMP 等。
+**Aspose.Imaging 除了 TIFF 之外还能处理其他图像格式吗？**  
+是的，它支持多种图像格式，包括 JPEG、PNG、BMP 等。
 
-4. **使用 Aspose.Imaging 是否需要付费？**
-   - 您可以从免费试用开始，但要使用全部功能，您可能需要购买许可证。
+**使用 Aspose.Imaging 是否需要付费？**  
+您可以从免费试用开始，但要使用全部功能，您可能需要购买许可证。
 
-5. **使用默认选项保存 TIFF 图像有哪些好处？**
-   - 它确保您的图像保持兼容性和质量，而无需大量配置。
+**使用默认选项保存 TIFF 图像有哪些好处？**  
+它确保您的图像保持兼容性和质量，而无需大量配置。
 
 ## 资源
 - [Aspose.Imaging 文档](https://reference.aspose.com/imaging/net/)

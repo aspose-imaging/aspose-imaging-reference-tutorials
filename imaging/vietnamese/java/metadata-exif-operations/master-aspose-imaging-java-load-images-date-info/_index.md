@@ -147,20 +147,20 @@ Bây giờ bạn đã học cách tải hình ảnh và lấy ngày sửa đổi
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging cho Java là gì?**
-   - Đây là thư viện mạnh mẽ để xử lý hình ảnh trong các ứng dụng Java, hỗ trợ nhiều định dạng và thao tác hình ảnh khác nhau.
+**Aspose.Imaging cho Java là gì?**  
+Đây là thư viện mạnh mẽ để xử lý hình ảnh trong các ứng dụng Java, hỗ trợ nhiều định dạng và thao tác hình ảnh khác nhau.
 
-2. **Làm thế nào để bắt đầu sử dụng Aspose.Imaging?**
-   - Tải xuống qua Maven hoặc Gradle, thiết lập môi trường của bạn và sử dụng các ví dụ được cung cấp để bắt đầu viết mã.
+**Làm thế nào để bắt đầu sử dụng Aspose.Imaging?**  
+Tải xuống qua Maven hoặc Gradle, thiết lập môi trường của bạn và sử dụng các ví dụ được cung cấp để bắt đầu viết mã.
 
-3. **Tôi có thể xử lý nhiều định dạng hình ảnh bằng Aspose.Imaging không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh bao gồm JPEG, PNG, GIF, BMP, v.v.
+**Tôi có thể xử lý nhiều định dạng hình ảnh bằng Aspose.Imaging không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh bao gồm JPEG, PNG, GIF, BMP, v.v.
 
-4. **Có thể lấy được siêu dữ liệu khác ngoài ngày sửa đổi không?**
-   - Chắc chắn rồi! Bạn có thể truy cập nhiều loại siêu dữ liệu khác nhau như dữ liệu EXIF, IPTC và XMP.
+**Có thể lấy được siêu dữ liệu khác ngoài ngày sửa đổi không?**  
+Chắc chắn rồi! Bạn có thể truy cập nhiều loại siêu dữ liệu khác nhau như dữ liệu EXIF, IPTC và XMP.
 
-5. **Tôi phải làm gì nếu ứng dụng của tôi hết bộ nhớ khi xử lý hình ảnh?**
-   - Đảm bảo bạn đang loại bỏ các đối tượng hình ảnh đúng cách, cân nhắc xử lý hình ảnh theo từng đợt nhỏ hơn hoặc tăng kích thước heap của JVM.
+**Tôi phải làm gì nếu ứng dụng của tôi hết bộ nhớ khi xử lý hình ảnh?**  
+Đảm bảo bạn đang loại bỏ các đối tượng hình ảnh đúng cách, cân nhắc xử lý hình ảnh theo từng đợt nhỏ hơn hoặc tăng kích thước heap của JVM.
 
 ## Tài nguyên
 

@@ -131,16 +131,21 @@ Vous maîtrisez le chargement d'images DJVU et la conversion de leurs pages au f
 **Appel à l'action**:Implémentez cette solution dans votre projet et partagez vos expériences ou questions sur les forums communautaires !
 
 ## Section FAQ
-1. **Qu'est-ce qu'un fichier DJVU ?**
-   - Un format de stockage de documents numérisés avec une compression efficace et un stockage multipage.
-2. **Puis-je convertir l'intégralité du document DJVU en PNG en une seule fois ?**
-   - Oui, en parcourant toutes les pages comme indiqué ci-dessus.
-3. **Comment puis-je ajuster la qualité des fichiers PNG de sortie ?**
-   - Modifier `PngOptions` des propriétés telles que `CompressionLevel` et `ColorType`.
-4. **Que faire si mon application doit gérer d’autres formats comme PDF ou TIFF ?**
-   - Aspose.Imaging prend en charge une large gamme de formats, notamment PDF et TIFF.
-5. **Où puis-je trouver une documentation plus détaillée sur Aspose.Imaging pour .NET ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/imaging/net/) pour des guides complets et des références API.
+
+**Qu'est-ce qu'un fichier DJVU ?**  
+Un format de stockage de documents numérisés avec une compression efficace et un stockage multipage.
+
+**Puis-je convertir l'intégralité du document DJVU en PNG en une seule fois ?**  
+Oui, en parcourant toutes les pages comme indiqué ci-dessus.
+
+**Comment puis-je ajuster la qualité des fichiers PNG de sortie ?**  
+Modifier `PngOptions` des propriétés telles que `CompressionLevel` et `ColorType`.
+
+**Que faire si mon application doit gérer d’autres formats comme PDF ou TIFF ?**  
+Aspose.Imaging prend en charge une large gamme de formats, notamment PDF et TIFF.
+
+**Où puis-je trouver une documentation plus détaillée sur Aspose.Imaging pour .NET ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/imaging/net/) pour des guides complets et des références API.
 
 ## Ressources
 - **Documentation**: Explorez à [Documents d'imagerie Aspose](https://reference.aspose.com/imaging/net/).

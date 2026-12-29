@@ -214,20 +214,20 @@ Você aprendeu a utilizar a biblioteca Aspose.Imaging para desenhar linhas, form
 
 ## Seção de perguntas frequentes
 
-1. **Como começo a usar o Aspose.Imaging para Java?**
-   - Comece configurando seu ambiente com as bibliotecas necessárias e obtendo uma licença para funcionalidade completa.
+**Como começo a usar o Aspose.Imaging para Java?**  
+Comece configurando seu ambiente com as bibliotecas necessárias e obtendo uma licença para funcionalidade completa.
 
-2. **Posso desenhar formas complexas usando o Aspose.Imaging?**
-   - Sim, você pode usar `EmfRecorderGraphics2D` para criar designs complexos com vários estilos e padrões.
+**Posso desenhar formas complexas usando o Aspose.Imaging?**  
+Sim, você pode usar `EmfRecorderGraphics2D` para criar designs complexos com vários estilos e padrões.
 
-3. **Quais são alguns problemas comuns ao desenhar gráficos?**
-   - Problemas comuns incluem configurações incorretas da caneta ou dimensões da tela mal configuradas. Certifique-se de que todos os parâmetros correspondam às especificações do seu design.
+**Quais são alguns problemas comuns ao desenhar gráficos?**  
+Problemas comuns incluem configurações incorretas da caneta ou dimensões da tela mal configuradas. Certifique-se de que todos os parâmetros correspondam às especificações do seu design.
 
-4. **Como faço para salvar meus gráficos como PDF?**
-   - Use o `EmfImage.save()` método com opções apropriadas para exportar sua arte em diferentes formatos.
+**Como faço para salvar meus gráficos como PDF?**  
+Use o `EmfImage.save()` método com opções apropriadas para exportar sua arte em diferentes formatos.
 
-5. **O Aspose.Imaging é adequado para aplicações de alto desempenho?**
-   - Sim, ele é otimizado para desempenho; no entanto, certifique-se de seguir as práticas recomendadas para gerenciamento de memória e recursos.
+**O Aspose.Imaging é adequado para aplicações de alto desempenho?**  
+Sim, ele é otimizado para desempenho; no entanto, certifique-se de seguir as práticas recomendadas para gerenciamento de memória e recursos.
 
 ## Recursos
 

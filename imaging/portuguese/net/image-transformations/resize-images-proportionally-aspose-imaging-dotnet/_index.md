@@ -107,16 +107,22 @@ Agora você aprendeu a redimensionar imagens proporcionalmente usando o Aspose.I
 - Explore a integração dessas técnicas em projetos maiores.
 Pronto para experimentar? Implemente esta solução no seu próximo projeto!
 ## Seção de perguntas frequentes
-1. **Qual é o melhor formato de imagem para redimensionamento proporcional?**
-   - JPEG e PNG são formatos comumente usados devido ao equilíbrio entre qualidade e tamanho de arquivo.
-2. **Como posso otimizar o desempenho ao redimensionar várias imagens?**
-   - Considere usar técnicas de processamento em lote e estratégias de cache.
-3. **O Aspose.Imaging suporta todas as versões do .NET?**
-   - Sim, ele suporta uma ampla variedade de frameworks .NET, garantindo compatibilidade com a maioria dos projetos.
-4. **O Aspose.Imaging pode lidar com arquivos de imagem grandes de forma eficiente?**
-   - Sim, seu gerenciamento de memória eficiente ajuda a processar imagens grandes sem problemas.
-5. **Quais são alguns erros comuns no redimensionamento proporcional e como posso corrigi-los?**
-   - Problemas comuns incluem caminhos de arquivo incorretos ou formatos não suportados; certifique-se de que sua configuração esteja correta para uma operação tranquila.
+
+**Qual é o melhor formato de imagem para redimensionamento proporcional?**  
+JPEG e PNG são formatos comumente usados devido ao equilíbrio entre qualidade e tamanho de arquivo.
+
+**Como posso otimizar o desempenho ao redimensionar várias imagens?**  
+Considere usar técnicas de processamento em lote e estratégias de cache.
+
+**O Aspose.Imaging suporta todas as versões do .NET?**  
+Sim, ele suporta uma ampla variedade de frameworks .NET, garantindo compatibilidade com a maioria dos projetos.
+
+**O Aspose.Imaging pode lidar com arquivos de imagem grandes de forma eficiente?**  
+Sim, seu gerenciamento de memória eficiente ajuda a processar imagens grandes sem problemas.
+
+**Quais são alguns erros comuns no redimensionamento proporcional e como posso corrigi-los?**  
+Problemas comuns incluem caminhos de arquivo incorretos ou formatos não suportados; certifique-se de que sua configuração esteja correta para uma operação tranquila.
+
 ## Recursos
 - [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - [Baixar Aspose.Imaging](https://releases.aspose.com/imaging/net/)

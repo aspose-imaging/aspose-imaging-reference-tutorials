@@ -151,20 +151,20 @@ You now have the tools to convert JPEG and TIFF images into DICOM format using A
 
 ## FAQ Section
 
-1. **What is the primary use of DICOM?**
-   - DICOM is used in medical imaging to store, exchange, and transmit information efficiently.
-   
-2. **Can I convert images without purchasing a license?**
-   - Yes, you can utilize Aspose.Imaging's free trial for testing purposes.
+**What is the primary use of DICOM?**  
+DICOM is used in medical imaging to store, exchange, and transmit information efficiently.
 
-3. **How do I handle errors during conversion?**
-   - Implement try-catch blocks around your code to manage exceptions effectively.
+**Can I convert images without purchasing a license?**  
+Yes, you can utilize Aspose.Imaging's free trial for testing purposes.
 
-4. **What formats can Aspose.Imaging convert to DICOM besides JPEG and TIFF?**
-   - It supports a wide range of image formats including BMP, PNG, GIF, etc.
+**How do I handle errors during conversion?**  
+Implement try-catch blocks around your code to manage exceptions effectively.
 
-5. **Is there support for cloud storage integration with Aspose.Imaging?**
-   - Yes, you can integrate with various cloud services using the library's capabilities.
+**What formats can Aspose.Imaging convert to DICOM besides JPEG and TIFF?**  
+It supports a wide range of image formats including BMP, PNG, GIF, etc.
+
+**Is there support for cloud storage integration with Aspose.Imaging?**  
+Yes, you can integrate with various cloud services using the library's capabilities.
 
 ## Resources
 

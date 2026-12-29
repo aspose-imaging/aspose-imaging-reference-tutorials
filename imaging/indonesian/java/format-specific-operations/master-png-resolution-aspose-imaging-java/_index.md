@@ -251,23 +251,6 @@ Dengan menguasai langkah-langkah untuk **how to set png** resolusi, mengekstrak 
 
 **Langkah selanjutnya** – bereksperimen dengan nilai DPI yang berbeda, menggabungkan pendekatan ini dengan konversi ruang warna, atau mengintegrasikannya ke dalam microservice yang memproses gambar yang diunggah pengguna secara langsung.
 
-## Bagian FAQ
-
-1. **Bagaimana cara menangani format gambar yang berbeda dengan Aspose.Imaging?**  
-   Gunakan kelas khusus format seperti `PngImage`, `JpegImage`, atau `RasterImage` generik untuk sebagian besar format raster.
-
-2. **Bagaimana jika resolusi gambar saya tidak teratur dengan benar setelah menyimpan?**  
-   Pastikan `setResolutionSettings()` menerima nilai DPI yang dimaksud dan Anda menyimpan gambar dengan instance `PngOptions` yang sama.
-
-3. **Bisakah saya memanipulasi gambar tanpa memuatnya sepenuhnya ke memori?**  
-   Ya – Aspose.Imaging menyediakan opsi streaming melalui `ImageLoadOptions` untuk bekerja dengan file besar secara efisien.
-
-4. **Apakah ada dukungan untuk bahasa pemrograman lain selain Java?**  
-   Aspose.Imaging juga menawarkan perpustakaan untuk .NET, C++, dan platform lainnya.
-
-5. **Bagaimana cara mengintegrasikan Aspose.Imaging dengan layanan cloud?**  
-   Jelajahi [Aspose Cloud APIs](https://products.aspose.cloud/imaging/family/) untuk pemrosesan gambar RESTful di cloud.
-
 ## Pertanyaan yang Sering Diajukan
 
 **T: Apakah mengatur DPI memengaruhi dimensi gambar?**  
@@ -284,6 +267,21 @@ J: Tentu – Aspose.Imaging murni Java dan tidak bergantung pada lingkungan graf
 
 **T: Berapa banyak file PNG yang dapat saya proses secara paralel?**  
 J: Perpustakaan ini thread‑safe; Anda dapat memproses puluhan secara bersamaan, terbatas hanya oleh CPU dan memori server Anda.
+
+**T: Bagaimana cara menangani format gambar yang berbeda dengan Aspose.Imaging?**  
+J: Gunakan kelas khusus format seperti `PngImage`, `JpegImage`, atau `RasterImage` generik untuk sebagian besar format raster.
+
+**T: Bagaimana jika resolusi gambar saya tidak teratur dengan benar setelah menyimpan?**  
+J: Pastikan `setResolutionSettings()` menerima nilai DPI yang dimaksud dan Anda menyimpan gambar dengan instance `PngOptions` yang sama.
+
+**T: Bisakah saya memanipulasi gambar tanpa memuatnya sepenuhnya ke memori?**  
+J: Ya – Aspose.Imaging menyediakan opsi streaming melalui `ImageLoadOptions` untuk bekerja dengan file besar secara efisien.
+
+**T: Apakah ada dukungan untuk bahasa pemrograman lain selain Java?**  
+J: Aspose.Imaging juga menawarkan perpustakaan untuk .NET, C++, dan platform lainnya.
+
+**T: Bagaimana cara mengintegrasikan Aspose.Imaging dengan layanan cloud?**  
+J: Jelajahi [Aspose Cloud APIs](https://products.aspose.cloud/imaging/family/) untuk pemrosesan gambar RESTful di cloud.
 
 ## Sumber Daya
 

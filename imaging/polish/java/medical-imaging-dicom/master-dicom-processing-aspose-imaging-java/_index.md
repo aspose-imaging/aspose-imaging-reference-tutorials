@@ -148,20 +148,20 @@ Podejmij ryzyko i wypróbuj to rozwiązanie już dziś!
 
 ## Sekcja FAQ
 
-1. **Czym jest DICOM?**
-   - DICOM to skrót od Digital Imaging and Communications in Medicine, czyli standardu dotyczącego przetwarzania, przechowywania, drukowania i przesyłania informacji w obrazowaniu medycznym.
+**Czym jest DICOM?**  
+DICOM to skrót od Digital Imaging and Communications in Medicine, czyli standardu dotyczącego przetwarzania, przechowywania, drukowania i przesyłania informacji w obrazowaniu medycznym.
 
-2. **Jak rozpocząć pracę z Aspose.Imaging dla Java?**
-   - Zacznij od pobrania biblioteki z oficjalnej strony [Strona z informacjami o wydaniu Aspose.Imaging](https://releases.aspose.com/imaging/java/) i postępuj zgodnie z instrukcjami konfiguracji podanymi powyżej.
+**Jak rozpocząć pracę z Aspose.Imaging dla Java?**  
+Zacznij od pobrania biblioteki z oficjalnej strony [Strona z informacjami o wydaniu Aspose.Imaging](https://releases.aspose.com/imaging/java/) i postępuj zgodnie z instrukcjami konfiguracji podanymi powyżej.
 
-3. **Czy mogę przetwarzać inne formaty obrazów za pomocą Aspose.Imaging?**
-   - Tak, Aspose.Imaging obsługuje szeroką gamę formatów obrazów wykraczających poza DICOM, w tym JPEG, PNG, GIF, TIFF i inne.
+**Czy mogę przetwarzać inne formaty obrazów za pomocą Aspose.Imaging?**  
+Tak, Aspose.Imaging obsługuje szeroką gamę formatów obrazów wykraczających poza DICOM, w tym JPEG, PNG, GIF, TIFF i inne.
 
-4. **Jakie są najczęstsze problemy występujące przy ładowaniu obrazów DICOM?**
-   - Sprawdź, czy ścieżka do pliku jest prawidłowa i czy masz odpowiednie uprawnienia do odczytu plików DICOM.
+**Jakie są najczęstsze problemy występujące przy ładowaniu obrazów DICOM?**  
+Sprawdź, czy ścieżka do pliku jest prawidłowa i czy masz odpowiednie uprawnienia do odczytu plików DICOM.
 
-5. **Jak zoptymalizować wydajność w Aspose.Imaging?**
-   - Stosuj efektywne metody zarządzania pamięcią i rozważ jednoczesne przetwarzanie zadań w celu zwiększenia wydajności.
+**Jak zoptymalizować wydajność w Aspose.Imaging?**  
+Stosuj efektywne metody zarządzania pamięcią i rozważ jednoczesne przetwarzanie zadań w celu zwiększenia wydajności.
 
 ## Zasoby
 

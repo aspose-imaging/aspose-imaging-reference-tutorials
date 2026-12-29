@@ -162,20 +162,20 @@ Je hebt nu geleerd hoe je meerdere afbeeldingen kunt combineren tot één afbeel
 
 ## FAQ-sectie
 
-1. **Welke formaten ondersteunt Aspose.Imaging?**
-   - Het ondersteunt een breed scala aan bestanden, waaronder BMP, JPEG, PNG, TIFF, GIF en meer.
+**Welke formaten ondersteunt Aspose.Imaging?**  
+Het ondersteunt een breed scala aan bestanden, waaronder BMP, JPEG, PNG, TIFF, GIF en meer.
 
-2. **Kan ik meer dan twee afbeeldingen tegelijk combineren?**
-   - Ja, u kunt de logica uitbreiden om meerdere afbeeldingen te kunnen weergeven door de coördinaten en afmetingen dienovereenkomstig aan te passen.
+**Kan ik meer dan twee afbeeldingen tegelijk combineren?**  
+Ja, u kunt de logica uitbreiden om meerdere afbeeldingen te kunnen weergeven door de coördinaten en afmetingen dienovereenkomstig aan te passen.
 
-3. **Hoe ga ik om met fouten tijdens de beeldverwerking?**
-   - Gebruik try-catch-blokken voor foutverwerking en -registratie, zodat de uitvoering soepel verloopt.
+**Hoe ga ik om met fouten tijdens de beeldverwerking?**  
+Gebruik try-catch-blokken voor foutverwerking en -registratie, zodat de uitvoering soepel verloopt.
 
-4. **Is Aspose.Imaging platformonafhankelijk?**
-   - Absoluut! Het ondersteunt elk platform waarop .NET kan worden uitgevoerd, inclusief Windows, Linux en macOS.
+**Is Aspose.Imaging platformonafhankelijk?**  
+Absoluut! Het ondersteunt elk platform waarop .NET kan worden uitgevoerd, inclusief Windows, Linux en macOS.
 
-5. **Wat zijn de licentiekosten?**
-   - De prijzen variëren afhankelijk van het gebruik; houd rekening met hun [aankooppagina](https://purchase.aspose.com/buy) voor gedetailleerde plannen.
+**Wat zijn de licentiekosten?**  
+De prijzen variëren afhankelijk van het gebruik; houd rekening met hun [aankooppagina](https://purchase.aspose.com/buy) voor gedetailleerde plannen.
 
 ## Bronnen
 

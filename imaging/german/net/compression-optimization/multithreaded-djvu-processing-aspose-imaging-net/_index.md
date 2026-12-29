@@ -163,20 +163,20 @@ Durch die Implementierung der Multithread-DJVU-Verarbeitung mit Aspose.Imaging .
 
 ## FAQ-Bereich
 
-1. **Was ist Multithreading und warum sollte man es mit DJVU-Dateien verwenden?**
-   - Multithreading ermöglicht die gleichzeitige Ausführung von Aufgaben und beschleunigt die Bildverarbeitung durch die Nutzung mehrerer CPU-Kerne erheblich.
+**Was ist Multithreading und warum sollte man es mit DJVU-Dateien verwenden?**  
+Multithreading ermöglicht die gleichzeitige Ausführung von Aufgaben und beschleunigt die Bildverarbeitung durch die Nutzung mehrerer CPU-Kerne erheblich.
 
-2. **Wie behandle ich Ausnahmen während der Multithread-Verarbeitung?**
-   - Verwenden Sie Try-Catch-Blöcke innerhalb jeder Aufgabe, um etwaige Fehler ordnungsgemäß zu behandeln, ohne andere Threads zu beeinträchtigen.
+**Wie behandle ich Ausnahmen während der Multithread-Verarbeitung?**  
+Verwenden Sie Try-Catch-Blöcke innerhalb jeder Aufgabe, um etwaige Fehler ordnungsgemäß zu behandeln, ohne andere Threads zu beeinträchtigen.
 
-3. **Kann ich mit dieser Methode Nicht-DJVU-Bilder verarbeiten?**
-   - Ja, Aspose.Imaging unterstützt verschiedene Formate. Passen Sie den Code nach Bedarf an verschiedene Eingabetypen an.
+**Kann ich mit dieser Methode Nicht-DJVU-Bilder verarbeiten?**  
+Ja, Aspose.Imaging unterstützt verschiedene Formate. Passen Sie den Code nach Bedarf an verschiedene Eingabetypen an.
 
-4. **Was sind die Systemanforderungen für eine optimale Leistung?**
-   - Empfohlen werden ein Mehrkernprozessor und ausreichend RAM, um mehrere Aufgaben gleichzeitig zu bewältigen.
+**Was sind die Systemanforderungen für eine optimale Leistung?**  
+Empfohlen werden ein Mehrkernprozessor und ausreichend RAM, um mehrere Aufgaben gleichzeitig zu bewältigen.
 
-5. **Wie kann ich das Problem beheben, wenn meine Anwendung während der Verarbeitung abstürzt?**
-   - Überprüfen Sie die Thread-Anzahl, stellen Sie eine ordnungsgemäße Ressourcenverwaltung sicher und implementieren Sie zur Fehlerbehebung eine detaillierte Protokollierung in jeder Aufgabe.
+**Wie kann ich das Problem beheben, wenn meine Anwendung während der Verarbeitung abstürzt?**  
+Überprüfen Sie die Thread-Anzahl, stellen Sie eine ordnungsgemäße Ressourcenverwaltung sicher und implementieren Sie zur Fehlerbehebung eine detaillierte Protokollierung in jeder Aufgabe.
 
 ## Ressourcen
 - [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/net/)

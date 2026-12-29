@@ -150,20 +150,20 @@ Ready to try it out? Implement this solution in your project and see how it stre
 
 ## FAQ Section
 
-1. **What is the purpose of adding a thumbnail to EXIF data?**
-   - Embedding thumbnails directly into EXIF enhances metadata management, allowing for faster previews without accessing full-sized images.
+**What is the purpose of adding a thumbnail to EXIF data?**  
+Embedding thumbnails directly into EXIF enhances metadata management, allowing for faster previews without accessing full-sized images.
 
-2. **How do I handle memory efficiently when processing images with Aspose.Imaging?**
-   - Use `using` statements and dispose of resources promptly after use.
+**How do I handle memory efficiently when processing images with Aspose.Imaging?**  
+Use `using` statements and dispose of resources promptly after use.
 
-3. **Can I process images in bulk using Aspose.Imaging?**
-   - Yes, batch processing is supported for efficient image handling.
+**Can I process images in bulk using Aspose.Imaging?**  
+Yes, batch processing is supported for efficient image handling.
 
-4. **Is a license required to use Aspose.Imaging?**
-   - While a free trial or temporary license is available for evaluation, production usage requires purchasing a full license.
+**Is a license required to use Aspose.Imaging?**  
+While a free trial or temporary license is available for evaluation, production usage requires purchasing a full license.
 
-5. **What are the benefits of using MemoryStream for image handling?**
-   - It allows in-memory processing without writing files to disk, enhancing performance and security.
+**What are the benefits of using MemoryStream for image handling?**  
+It allows in-memory processing without writing files to disk, enhancing performance and security.
 
 ## Resources
 

@@ -217,11 +217,14 @@ Aspose.Imaging'in ek özelliklerini keşfedin veya görüntü işleme yetenekler
 
 ## SSS Bölümü
 
-1. **RLE4 sıkıştırması nedir?**  
-   - RLE4 (Çalışma Uzunluğu Kodlaması), kaliteyi düşürmeden dosya boyutunu azaltarak görüntüleri sıkıştırır; 16 renkli paletler için idealdir.
-2. **Aspose.Imaging'i ücretsiz kullanabilir miyim?**  
-   - Evet, tüm özellikleri keşfetmek için ücretsiz deneme veya geçici lisansla başlayabilirsiniz.
-3. **BMP dışındaki resim formatlarını nasıl işlerim?**  
-   - Aspose.Imaging çok sayıda formatı destekler; bkz. [Aspose'un belgeleri](https://reference.aspose.com/imaging/net/) Belirli yöntemler için.
-4. **RLE4 sıkıştırması yüksek çözünürlüklü görüntüler için uygun mudur?**  
-   - Simgeler veya diyagramlar gibi sınırlı renk paletlerine sahip görseller için en uygunudur.
+**RLE4 sıkıştırması nedir?**  
+RLE4 (Çalışma Uzunluğu Kodlaması), kaliteyi düşürmeden dosya boyutunu azaltarak görüntüleri sıkıştırır; 16 renkli paletler için idealdir.
+
+**Aspose.Imaging'i ücretsiz kullanabilir miyim?**  
+Evet, tüm özellikleri keşfetmek için ücretsiz deneme veya geçici lisansla başlayabilirsiniz.
+
+**BMP dışındaki resim formatlarını nasıl işlerim?**  
+Aspose.Imaging çok sayıda formatı destekler; bkz. [Aspose'un belgeleri](https://reference.aspose.com/imaging/net/) Belirli yöntemler için.
+
+**RLE4 sıkıştırması yüksek çözünürlüklü görüntüler için uygun mudur?**  
+Simgeler veya diyagramlar gibi sınırlı renk paletlerine sahip görseller için en uygunudur.

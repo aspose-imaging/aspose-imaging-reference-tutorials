@@ -169,16 +169,20 @@ Klaar om je nieuwe vaardigheden in de praktijk te brengen? Probeer deze functies
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Imaging voor .NET gebruikt?**
-   - Het is een veelzijdige bibliotheek voor beeldmanipulatie, inclusief formaatconversie, bewerking en verwerking in .NET-toepassingen.
-2. **Hoe converteer ik andere formaten met Aspose.Imaging?**
-   - Vergelijkbaar met WMF naar WebP configureert u specifieke rasteropties voor het gewenste uitvoerformaat en gebruikt u de juiste `ImageOptionsBase` klassen.
-3. **Kan Aspose.Imaging batchgewijs afbeeldingen converteren?**
-   - Ja, u kunt door een map met afbeeldingen heen loopen en conversielogica programmatisch op elk bestand toepassen.
-4. **Wat zijn veelvoorkomende problemen bij het laden van afbeeldingen in .NET?**
-   - Problemen ontstaan vaak door onjuiste paden of niet-ondersteunde formaten. Zorg ervoor dat uw instellingen voldoen aan de vereisten van de bibliotheek.
-5. **Is Aspose.Imaging geschikt voor commerciële projecten?**
-   - Jazeker, het ondersteunt een breed scala aan functies en is beschikbaar onder verschillende licentieopties, afhankelijk van de omvang van projecten.
+**Waarvoor wordt Aspose.Imaging voor .NET gebruikt?**  
+Het is een veelzijdige bibliotheek voor beeldmanipulatie, inclusief formaatconversie, bewerking en verwerking in .NET-toepassingen.
+
+**Hoe converteer ik andere formaten met Aspose.Imaging?**  
+Vergelijkbaar met WMF naar WebP configureert u specifieke rasteropties voor het gewenste uitvoerformaat en gebruikt u de juiste `ImageOptionsBase` klassen.
+
+**Kan Aspose.Imaging batchgewijs afbeeldingen converteren?**  
+Ja, u kunt door een map met afbeeldingen heen loopen en conversielogica programmatisch op elk bestand toepassen.
+
+**Wat zijn veelvoorkomende problemen bij het laden van afbeeldingen in .NET?**  
+Problemen ontstaan vaak door onjuiste paden of niet-ondersteunde formaten. Zorg ervoor dat uw instellingen voldoen aan de vereisten van de bibliotheek.
+
+**Is Aspose.Imaging geschikt voor commerciële projecten?**  
+Jazeker, het ondersteunt een breed scala aan functies en is beschikbaar onder verschillende licentieopties, afhankelijk van de omvang van projecten.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/imaging/net/)

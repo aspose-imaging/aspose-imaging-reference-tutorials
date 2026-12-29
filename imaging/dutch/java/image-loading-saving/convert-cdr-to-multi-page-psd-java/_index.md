@@ -179,20 +179,20 @@ In deze tutorial hebben we uitgelegd hoe je Aspose.Imaging voor Java kunt gebrui
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Imaging voor Java?**
-   - Een krachtige beeldverwerkingsbibliotheek die verschillende bestandsindelingen ondersteunt en geavanceerde bewerkingen in Java-toepassingen mogelijk maakt.
+**Wat is Aspose.Imaging voor Java?**  
+Een krachtige beeldverwerkingsbibliotheek die verschillende bestandsindelingen ondersteunt en geavanceerde bewerkingen in Java-toepassingen mogelijk maakt.
 
-2. **Hoe ga ik om met licentieproblemen met Aspose.Imaging?**
-   - U kunt beginnen met een gratis proefperiode door een tijdelijke licentie aan te vragen via de [Aspose-website](https://purchase.aspose.com/temporary-license/).
+**Hoe ga ik om met licentieproblemen met Aspose.Imaging?**  
+U kunt beginnen met een gratis proefperiode door een tijdelijke licentie aan te vragen via de [Aspose-website](https://purchase.aspose.com/temporary-license/).
 
-3. **Kan Aspose.Imaging zeer grote afbeeldingen verwerken?**
-   - Ja, maar overweeg om uw workflow te optimaliseren om het geheugengebruik effectief te beheren.
+**Kan Aspose.Imaging zeer grote afbeeldingen verwerken?**  
+Ja, maar overweeg om uw workflow te optimaliseren om het geheugengebruik effectief te beheren.
 
-4. **Ondersteunt Aspose.Imaging andere bestandsformaten voor conversie?**
-   - Absoluut! Het ondersteunt een breed scala aan afbeeldingsformaten, naast CDR en PSD.
+**Ondersteunt Aspose.Imaging andere bestandsformaten voor conversie?**  
+Absoluut! Het ondersteunt een breed scala aan afbeeldingsformaten, naast CDR en PSD.
 
-5. **Hoe kan ik problemen met het laden of opslaan van afbeeldingen oplossen?**
-   - Controleer de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14) voor veelvoorkomende oplossingen en zorg ervoor dat uw bibliotheekversie up-to-date is.
+**Hoe kan ik problemen met het laden of opslaan van afbeeldingen oplossen?**  
+Controleer de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14) voor veelvoorkomende oplossingen en zorg ervoor dat uw bibliotheekversie up-to-date is.
 
 ## Bronnen
 

@@ -107,16 +107,22 @@ Anda kini telah mempelajari cara mengubah ukuran gambar secara proporsional meng
 - Jelajahi pengintegrasian teknik-teknik ini ke dalam proyek yang lebih besar.
 Siap untuk mencobanya? Terapkan solusi ini pada proyek Anda berikutnya!
 ## Bagian FAQ
-1. **Apa format gambar terbaik untuk pengubahan ukuran proporsional?**
-   - JPEG dan PNG adalah format yang umum digunakan karena keseimbangan antara kualitas dan ukuran file.
-2. **Bagaimana saya dapat mengoptimalkan kinerja saat mengubah ukuran banyak gambar?**
-   - Pertimbangkan untuk menggunakan teknik pemrosesan batch dan strategi caching.
-3. **Apakah Aspose.Imaging mendukung semua versi .NET?**
-   - Ya, ia mendukung berbagai kerangka kerja .NET, memastikan kompatibilitas dengan sebagian besar proyek.
-4. **Bisakah Aspose.Imaging menangani berkas gambar besar secara efisien?**
-   - Ya, manajemen memorinya yang efisien membantu memproses gambar besar dengan lancar.
-5. **Apa saja kesalahan umum dalam pengubahan ukuran proporsional dan bagaimana cara memperbaikinya?**
-   - Masalah umum meliputi jalur file yang salah atau format yang tidak didukung; pastikan pengaturan Anda benar agar operasi berjalan lancar.
+
+**Apa format gambar terbaik untuk pengubahan ukuran proporsional?**  
+JPEG dan PNG adalah format yang umum digunakan karena keseimbangan antara kualitas dan ukuran file.
+
+**Bagaimana saya dapat mengoptimalkan kinerja saat mengubah ukuran banyak gambar?**  
+Pertimbangkan untuk menggunakan teknik pemrosesan batch dan strategi caching.
+
+**Apakah Aspose.Imaging mendukung semua versi .NET?**  
+Ya, ia mendukung berbagai kerangka kerja .NET, memastikan kompatibilitas dengan sebagian besar proyek.
+
+**Bisakah Aspose.Imaging menangani berkas gambar besar secara efisien?**  
+Ya, manajemen memorinya yang efisien membantu memproses gambar besar dengan lancar.
+
+**Apa saja kesalahan umum dalam pengubahan ukuran proporsional dan bagaimana cara memperbaikinya?**  
+Masalah umum meliputi jalur file yang salah atau format yang tidak didukung; pastikan pengaturan Anda benar agar operasi berjalan lancar.
+
 ## Sumber daya
 - [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - [Unduh Aspose.Imaging](https://releases.aspose.com/imaging/net/)

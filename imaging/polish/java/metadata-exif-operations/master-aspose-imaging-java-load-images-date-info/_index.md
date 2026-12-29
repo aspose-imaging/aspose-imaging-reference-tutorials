@@ -147,20 +147,20 @@ Teraz wiesz, jak ładować obrazy i pobierać daty ostatniej modyfikacji za pomo
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Imaging dla Java?**
-   - Jest to potężna biblioteka do przetwarzania obrazów w aplikacjach Java, obsługująca różne formaty obrazów i operacje.
+**Czym jest Aspose.Imaging dla Java?**  
+Jest to potężna biblioteka do przetwarzania obrazów w aplikacjach Java, obsługująca różne formaty obrazów i operacje.
 
-2. **Jak rozpocząć korzystanie z Aspose.Imaging?**
-   - Pobierz go za pomocą Maven lub Gradle, skonfiguruj środowisko i zacznij kodować, korzystając z udostępnionych przykładów.
+**Jak rozpocząć korzystanie z Aspose.Imaging?**  
+Pobierz go za pomocą Maven lub Gradle, skonfiguruj środowisko i zacznij kodować, korzystając z udostępnionych przykładów.
 
-3. **Czy za pomocą Aspose.Imaging mogę przetwarzać wiele formatów obrazów?**
-   - Tak, Aspose.Imaging obsługuje szeroką gamę formatów obrazów, w tym JPEG, PNG, GIF, BMP i inne.
+**Czy za pomocą Aspose.Imaging mogę przetwarzać wiele formatów obrazów?**  
+Tak, Aspose.Imaging obsługuje szeroką gamę formatów obrazów, w tym JPEG, PNG, GIF, BMP i inne.
 
-4. **Czy można pobrać inne metadane oprócz dat modyfikacji?**
-   - Oczywiście! Możesz uzyskać dostęp do różnych typów metadanych, takich jak dane EXIF, IPTC i XMP.
+**Czy można pobrać inne metadane oprócz dat modyfikacji?**  
+Oczywiście! Możesz uzyskać dostęp do różnych typów metadanych, takich jak dane EXIF, IPTC i XMP.
 
-5. **Co powinienem zrobić, jeśli podczas przetwarzania obrazów w mojej aplikacji zabraknie pamięci?**
-   - Upewnij się, że poprawnie pozbywasz się obiektów obrazów, rozważ przetwarzanie obrazów w mniejszych partiach lub zwiększ rozmiar sterty maszyny wirtualnej Java (JVM).
+**Co powinienem zrobić, jeśli podczas przetwarzania obrazów w mojej aplikacji zabraknie pamięci?**  
+Upewnij się, że poprawnie pozbywasz się obiektów obrazów, rozważ przetwarzanie obrazów w mniejszych partiach lub zwiększ rozmiar sterty maszyny wirtualnej Java (JVM).
 
 ## Zasoby
 

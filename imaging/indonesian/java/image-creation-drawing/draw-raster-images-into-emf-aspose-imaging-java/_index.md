@@ -187,20 +187,20 @@ Siap menerapkan apa yang telah Anda pelajari? Cobalah menerapkan teknik-teknik i
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani gambar besar secara efisien?**
-   - Pra-proses gambar untuk pengurangan ukuran sebelum memuatnya ke dalam `RasterImage` obyek.
+**Bagaimana cara menangani gambar besar secara efisien?**  
+Pra-proses gambar untuk pengurangan ukuran sebelum memuatnya ke dalam `RasterImage` obyek.
 
-2. **Bisakah saya menggambar beberapa gambar pada satu file EMF?**
-   - Ya, gunakan beberapa `drawImage` panggilan dalam konteks grafis Anda untuk melapisi gambar.
+**Bisakah saya menggambar beberapa gambar pada satu file EMF?**  
+Ya, gunakan beberapa `drawImage` panggilan dalam konteks grafis Anda untuk melapisi gambar.
 
-3. **Bagaimana jika gambar raster saya tidak dimuat dengan benar?**
-   - Pastikan jalurnya benar dan format file didukung oleh Aspose.Imaging.
+**Bagaimana jika gambar raster saya tidak dimuat dengan benar?**  
+Pastikan jalurnya benar dan format file didukung oleh Aspose.Imaging.
 
-4. **Bagaimana cara memperbarui EMF yang ada dengan gambar baru?**
-   - Muat EMF yang ada, gambar gambar baru menggunakan `EmfRecorderGraphics2D`, lalu simpan lagi.
+**Bagaimana cara memperbarui EMF yang ada dengan gambar baru?**  
+Muat EMF yang ada, gambar gambar baru menggunakan `EmfRecorderGraphics2D`, lalu simpan lagi.
 
-5. **Apa sajakah kasus penggunaan umum untuk fitur ini?**
-   - Mengintegrasikan elemen raster ke dalam diagram vektor, membuat templat siap cetak, dan mengotomatiskan hamparan grafis dalam sistem pemrosesan dokumen.
+**Apa sajakah kasus penggunaan umum untuk fitur ini?**  
+Mengintegrasikan elemen raster ke dalam diagram vektor, membuat templat siap cetak, dan mengotomatiskan hamparan grafis dalam sistem pemrosesan dokumen.
 
 ## Sumber daya
 

@@ -192,20 +192,20 @@ You've now learned how to leverage Aspose.Imaging for Java to load images, cast 
 
 ## FAQ Section
 
-1. **What is the primary use of Aspose.Imaging for Java?**
-   - It’s used for comprehensive image manipulation, including loading, editing, filtering, and saving images in various formats.
+**What is the primary use of Aspose.Imaging for Java?**  
+It’s used for comprehensive image manipulation, including loading, editing, filtering, and saving images in various formats.
 
-2. **Can I apply multiple filters to an image using Aspose.Imaging?**
-   - Yes, you can chain multiple filter operations on a `RasterImage`.
+**Can I apply multiple filters to an image using Aspose.Imaging?**  
+Yes, you can chain multiple filter operations on a `RasterImage`.
 
-3. **How do I handle unsupported image formats with Aspose.Imaging?**
-   - Check the library’s documentation for supported formats and use proper error handling in your code.
+**How do I handle unsupported image formats with Aspose.Imaging?**  
+Check the library’s documentation for supported formats and use proper error handling in your code.
 
-4. **Is there a cost to using Aspose.Imaging for Java?**
-   - While there is a commercial version, you can start with a free trial or temporary license.
+**Is there a cost to using Aspose.Imaging for Java?**  
+While there is a commercial version, you can start with a free trial or temporary license.
 
-5. **What should I do if image casting fails?**
-   - Ensure the input format supports casting to `RasterImage` and check for any errors in loading the image file.
+**What should I do if image casting fails?**  
+Ensure the input format supports casting to `RasterImage` and check for any errors in loading the image file.
 
 ## Resources
 

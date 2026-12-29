@@ -111,20 +111,20 @@ Bạn đã học cách điều chỉnh gamma trong hình ảnh DICOM và lưu ch
 
 ## Phần Câu hỏi thường gặp
 
-1. **Hiệu chỉnh gamma là gì?**
-   - Hiệu chỉnh gamma điều chỉnh độ sáng và độ tương phản của hình ảnh để có hình ảnh rõ nét hơn.
+**Hiệu chỉnh gamma là gì?**  
+Hiệu chỉnh gamma điều chỉnh độ sáng và độ tương phản của hình ảnh để có hình ảnh rõ nét hơn.
 
-2. **Làm thế nào để cài đặt Aspose.Imaging?**
-   - Sử dụng .NET CLI, Package Manager hoặc NuGet UI như mô tả trong hướng dẫn này.
+**Làm thế nào để cài đặt Aspose.Imaging?**  
+Sử dụng .NET CLI, Package Manager hoặc NuGet UI như mô tả trong hướng dẫn này.
 
-3. **Tôi có thể điều chỉnh các thuộc tính hình ảnh khác ngoài gamma không?**
-   - Có, Aspose.Imaging cung cấp nhiều phương pháp khác nhau để thao tác các thuộc tính hình ảnh.
+**Tôi có thể điều chỉnh các thuộc tính hình ảnh khác ngoài gamma không?**  
+Có, Aspose.Imaging cung cấp nhiều phương pháp khác nhau để thao tác các thuộc tính hình ảnh.
 
-4. **Có những tùy chọn cấp phép nào cho Aspose.Imaging?**
-   - Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời và mua đầy đủ.
+**Có những tùy chọn cấp phép nào cho Aspose.Imaging?**  
+Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời và mua đầy đủ.
 
-5. **Làm thế nào để tối ưu hóa hiệu suất khi xử lý nhiều hình ảnh?**
-   - Hãy cân nhắc sử dụng các tác vụ song song và các biện pháp xử lý tệp hiệu quả.
+**Làm thế nào để tối ưu hóa hiệu suất khi xử lý nhiều hình ảnh?**  
+Hãy cân nhắc sử dụng các tác vụ song song và các biện pháp xử lý tệp hiệu quả.
 
 ## Tài nguyên
 

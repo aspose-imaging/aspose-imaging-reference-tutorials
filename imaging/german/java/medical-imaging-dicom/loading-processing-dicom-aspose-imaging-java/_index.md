@@ -155,20 +155,20 @@ Um weiter zu erkunden, was Aspose.Imaging zu bieten hat, sollten Sie andere Funk
 
 ## FAQ-Bereich
 
-1. **Was ist eine DICOM-Datei?**
-   - In einer DICOM-Datei (Digital Imaging and Communications in Medicine) werden medizinische Bildinformationen zusammen mit Patientendaten gespeichert.
+**Was ist eine DICOM-Datei?**  
+In einer DICOM-Datei (Digital Imaging and Communications in Medicine) werden medizinische Bildinformationen zusammen mit Patientendaten gespeichert.
 
-2. **Warum sollte man Otsus Methode zur Binärisierung verwenden?**
-   - Die Schwellenwertfunktion von Otsu berechnet automatisch einen optimalen globalen Schwellenwert, der sich ideal zum Trennen von Vordergrund und Hintergrund eignet.
+**Warum sollte man Otsus Methode zur Binärisierung verwenden?**  
+Die Schwellenwertfunktion von Otsu berechnet automatisch einen optimalen globalen Schwellenwert, der sich ideal zum Trennen von Vordergrund und Hintergrund eignet.
 
-3. **Kann ich mehrere Bilder gleichzeitig verarbeiten?**
-   - Ja, Sie können Verzeichnisse durchlaufen und diese Methoden auf die Stapelverarbeitung von Bildern anwenden.
+**Kann ich mehrere Bilder gleichzeitig verarbeiten?**  
+Ja, Sie können Verzeichnisse durchlaufen und diese Methoden auf die Stapelverarbeitung von Bildern anwenden.
 
-4. **Wie gehe ich mit Fehlern bei der Bildbearbeitung um?**
-   - Implementieren Sie Try-Catch-Blöcke um Ihren Code, um Ausnahmen elegant zu verwalten.
+**Wie gehe ich mit Fehlern bei der Bildbearbeitung um?**  
+Implementieren Sie Try-Catch-Blöcke um Ihren Code, um Ausnahmen elegant zu verwalten.
 
-5. **Ist Aspose.Imaging für Java für medizinische Bildgebungsanwendungen mit hohem Volumen geeignet?**
-   - Absolut! Es ist auf Leistung optimiert und eignet sich daher ideal für die effiziente Verarbeitung großer Bildmengen.
+**Ist Aspose.Imaging für Java für medizinische Bildgebungsanwendungen mit hohem Volumen geeignet?**  
+Absolut! Es ist auf Leistung optimiert und eignet sich daher ideal für die effiziente Verarbeitung großer Bildmengen.
 
 ## Ressourcen
 

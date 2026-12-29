@@ -185,20 +185,20 @@ Per migliorare ulteriormente le tue competenze, valuta l'opportunità di esplora
 
 ## Sezione FAQ
 
-1. **Qual è la differenza tra mascheramento manuale e automatico?**
-   - Il mascheramento automatico automatizza la rimozione dello sfondo utilizzando algoritmi come Graph Cut, risparmiando tempo e garantendo la coerenza tra le immagini.
+**Qual è la differenza tra mascheramento manuale e automatico?**  
+Il mascheramento automatico automatizza la rimozione dello sfondo utilizzando algoritmi come Graph Cut, risparmiando tempo e garantendo la coerenza tra le immagini.
 
-2. **Aspose.Imaging può gestire formati di immagini non RGB?**
-   - Sì, supporta numerosi formati, tra cui PNG, JPEG, BMP, TIFF e altri.
+**Aspose.Imaging può gestire formati di immagini non RGB?**  
+Sì, supporta numerosi formati, tra cui PNG, JPEG, BMP, TIFF e altri.
 
-3. **Come posso risolvere i problemi più comuni relativi al caricamento delle immagini?**
-   - Assicurati che i percorsi dei file siano corretti, controlla le autorizzazioni dei file e verifica che le immagini siano supportate da Aspose.Imaging.
+**Come posso risolvere i problemi più comuni relativi al caricamento delle immagini?**  
+Assicurati che i percorsi dei file siano corretti, controlla le autorizzazioni dei file e verifica che le immagini siano supportate da Aspose.Imaging.
 
-4. **Quali opzioni di licenza offre Aspose.Imaging per uso commerciale?**
-   - È possibile acquistare una licenza o iniziare con una prova gratuita per valutarne le funzionalità prima di impegnarsi.
+**Quali opzioni di licenza offre Aspose.Imaging per uso commerciale?**  
+È possibile acquistare una licenza o iniziare con una prova gratuita per valutarne le funzionalità prima di impegnarsi.
 
-5. **Come posso integrare Aspose.Imaging con altri framework Java?**
-   - Si integra perfettamente con i progetti Spring Boot, Apache Maven e Gradle, tra gli altri.
+**Come posso integrare Aspose.Imaging con altri framework Java?**  
+Si integra perfettamente con i progetti Spring Boot, Apache Maven e Gradle, tra gli altri.
 
 ## Risorse
 

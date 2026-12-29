@@ -166,20 +166,20 @@ Gotowy na wdrożenie tego potężnego rozwiązania? Zanurz się w Aspose.Imaging
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Imaging dla Java?**
-   - Kompleksowa biblioteka do przetwarzania obrazów obsługująca różne formaty, w tym PSD.
+**Czym jest Aspose.Imaging dla Java?**  
+Kompleksowa biblioteka do przetwarzania obrazów obsługująca różne formaty, w tym PSD.
 
-2. **Jak skonfigurować Aspose.Imaging za pomocą Maven lub Gradle?**
-   - Dodaj określoną zależność do swojego `pom.xml` Lub `build.gradle`.
+**Jak skonfigurować Aspose.Imaging za pomocą Maven lub Gradle?**  
+Dodaj określoną zależność do swojego `pom.xml` Lub `build.gradle`.
 
-3. **Czy mogę zapisywać obrazy w formacie innym niż BMP, korzystając z tej metody?**
-   - Tak, Aspose.Imaging obsługuje wiele formatów obrazów do ładowania i zapisywania.
+**Czy mogę zapisywać obrazy w formacie innym niż BMP, korzystając z tej metody?**  
+Tak, Aspose.Imaging obsługuje wiele formatów obrazów do ładowania i zapisywania.
 
-4. **Co zrobić, jeśli podczas zapisywania wystąpi wyjątek IOException?**
-   - Upewnij się, że katalog wyjściowy jest zapisywalny i sprawdź uprawnienia do pliku.
+**Co zrobić, jeśli podczas zapisywania wystąpi wyjątek IOException?**  
+Upewnij się, że katalog wyjściowy jest zapisywalny i sprawdź uprawnienia do pliku.
 
-5. **Gdzie mogę uzyskać licencję na użytkowanie długoterminowe?**
-   - Kup od [Strona internetowa Aspose](https://purchase.aspose.com/buy) lub poproś o tymczasową licencję próbną.
+**Gdzie mogę uzyskać licencję na użytkowanie długoterminowe?**  
+Kup od [Strona internetowa Aspose](https://purchase.aspose.com/buy) lub poproś o tymczasową licencję próbną.
 
 ## Zasoby
 

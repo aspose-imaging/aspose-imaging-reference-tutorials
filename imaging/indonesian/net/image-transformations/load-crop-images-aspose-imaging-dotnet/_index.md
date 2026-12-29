@@ -158,16 +158,20 @@ Untuk lebih mengembangkan keterampilan Anda, pertimbangkan untuk menjelajahi fit
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani format gambar yang berbeda dengan Aspose.Imaging?**
-   - Menggunakan `Image.Load` untuk berbagai format seperti PNG atau BMP hanya dengan menentukan jalur file.
-2. **Dapatkah saya menggunakan Aspose.Imaging dalam aplikasi web?**
-   - Ya, ini terintegrasi secara mulus ke dalam aplikasi ASP.NET untuk pemrosesan gambar sisi server.
-3. **Apa sajakah kiat performa saat bekerja dengan gambar besar?**
-   - Menyimpan gambar dalam cache dan memprosesnya dalam potongan jika diperlukan untuk mengelola memori secara efektif.
-4. **Apakah ada biaya yang terkait dengan penggunaan Aspose.Imaging?**
-   - Uji coba gratis tersedia, tetapi pembelian lisensi mungkin diperlukan untuk penggunaan jangka panjang.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Imaging?**
-   - Jelajahi [Dokumentasi Aspose](https://reference.aspose.com/imaging/net/) dan forum untuk wawasan tambahan dan dukungan komunitas.
+**Bagaimana cara menangani format gambar yang berbeda dengan Aspose.Imaging?**  
+Menggunakan `Image.Load` untuk berbagai format seperti PNG atau BMP hanya dengan menentukan jalur file.
+
+**Dapatkah saya menggunakan Aspose.Imaging dalam aplikasi web?**  
+Ya, ini terintegrasi secara mulus ke dalam aplikasi ASP.NET untuk pemrosesan gambar sisi server.
+
+**Apa sajakah kiat performa saat bekerja dengan gambar besar?**  
+Menyimpan gambar dalam cache dan memprosesnya dalam potongan jika diperlukan untuk mengelola memori secara efektif.
+
+**Apakah ada biaya yang terkait dengan penggunaan Aspose.Imaging?**  
+Uji coba gratis tersedia, tetapi pembelian lisensi mungkin diperlukan untuk penggunaan jangka panjang.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Imaging?**  
+Jelajahi [Dokumentasi Aspose](https://reference.aspose.com/imaging/net/) dan forum untuk wawasan tambahan dan dukungan komunitas.
 
 ## Sumber daya
 - **Dokumentasi:** https://reference.aspose.com/imaging/net/

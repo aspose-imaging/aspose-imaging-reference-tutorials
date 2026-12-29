@@ -196,20 +196,20 @@ try (TiffImage outputImage = (TiffImage) Image.create(tiffOptions, 0, 0)) {
 
 ## 常見問題
 
-1. **使用 Aspose.Imaging Java 的前置條件是什麼？**  
-   您需要 JDK 8 以上與基本的 Java 知識；建議使用相容 Maven 的 IDE。
+**使用 Aspose.Imaging Java 的前置條件是什麼？**  
+您需要 JDK 8 以上與基本的 Java 知識；建議使用相容 Maven 的 IDE。
 
-2. **可以在沒有授權的情況下使用 Aspose.Imaging 嗎？**  
-   可以，提供免費試用，但會有評估限制，例如浮水印與頁數限制。
+**可以在沒有授權的情況下使用 Aspose.Imaging 嗎？**  
+可以，提供免費試用，但會有評估限制，例如浮水印與頁數限制。
 
-3. **如何有效處理大型 TIFF 檔案？**  
-   使用函式庫的串流 API，必要時增大 JVM 堆積，並將檔案分批處理。
+**如何有效處理大型 TIFF 檔案？**  
+使用函式庫的串流 API，必要時增大 JVM 堆積，並將檔案分批處理。
 
-4. **可以自訂 TIFF 影像的壓縮類型嗎？**  
-   當然可以 — 依需求將 `TiffOptions.setCompression` 設為 `LZW`、`CCITT4`、`Deflate` 或 `None`。
+**可以自訂 TIFF 影像的壓縮類型嗎？**  
+當然可以 — 依需求將 `TiffOptions.setCompression` 設為 `LZW`、`CCITT4`、`Deflate` 或 `None`。
 
-5. **在串接 TIFF 畫格時常見的問題是什麼？**  
-   錯誤的檔案路徑、尺寸不匹配或不支援的色彩空間都可能導致失敗；合併前務必驗證來源檔案。
+**在串接 TIFF 畫格時常見的問題是什麼？**  
+錯誤的檔案路徑、尺寸不匹配或不支援的色彩空間都可能導致失敗；合併前務必驗證來源檔案。
 
 **其他問答**
 

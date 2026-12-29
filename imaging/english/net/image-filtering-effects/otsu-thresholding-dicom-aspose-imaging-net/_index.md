@@ -147,16 +147,21 @@ You’ve now mastered applying Otsu thresholding binarization on DICOM images us
 Explore additional features of Aspose.Imaging to further enhance your projects or integrate this solution into larger workflows.
 
 ## FAQ Section
-1. **Can I use Aspose.Imaging for free?**
-   - Yes, a free trial is available. However, for commercial use, you’ll need to purchase a license.
-2. **What image formats does Aspose.Imaging support?**
-   - It supports over 20 image formats including DICOM, BMP, PNG, and more.
-3. **Is .NET Core supported?**
-   - Yes, Aspose.Imaging is compatible with both .NET Framework and .NET Core.
-4. **How do I handle large images without running out of memory?**
-   - Use Aspose's built-in memory management techniques to optimize performance.
-5. **Can this be integrated into existing systems?**
-   - Absolutely! Aspose.Imaging can be incorporated into various applications with ease, enhancing your current image processing capabilities.
+
+**Can I use Aspose.Imaging for free?**  
+Yes, a free trial is available. However, for commercial use, you’ll need to purchase a license.
+
+**What image formats does Aspose.Imaging support?**  
+It supports over 20 image formats including DICOM, BMP, PNG, and more.
+
+**Is .NET Core supported?**  
+Yes, Aspose.Imaging is compatible with both .NET Framework and .NET Core.
+
+**How do I handle large images without running out of memory?**  
+Use Aspose's built-in memory management techniques to optimize performance.
+
+**Can this be integrated into existing systems?**  
+Absolutely! Aspose.Imaging can be incorporated into various applications with ease, enhancing your current image processing capabilities.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/imaging/net/)

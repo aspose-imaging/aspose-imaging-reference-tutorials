@@ -147,20 +147,20 @@ Agora você aprendeu a carregar imagens e recuperar as datas da última modifica
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Imaging para Java?**
-   - É uma biblioteca poderosa para processamento de imagens em aplicativos Java, suportando vários formatos e operações de imagem.
+**O que é Aspose.Imaging para Java?**  
+É uma biblioteca poderosa para processamento de imagens em aplicativos Java, suportando vários formatos e operações de imagem.
 
-2. **Como começo a usar o Aspose.Imaging?**
-   - Baixe-o via Maven ou Gradle, configure seu ambiente e use os exemplos fornecidos para começar a codificar.
+**Como começo a usar o Aspose.Imaging?**  
+Baixe-o via Maven ou Gradle, configure seu ambiente e use os exemplos fornecidos para começar a codificar.
 
-3. **Posso processar vários formatos de imagem com o Aspose.Imaging?**
-   - Sim, o Aspose.Imaging suporta uma ampla variedade de formatos de imagem, incluindo JPEG, PNG, GIF, BMP e muito mais.
+**Posso processar vários formatos de imagem com o Aspose.Imaging?**  
+Sim, o Aspose.Imaging suporta uma ampla variedade de formatos de imagem, incluindo JPEG, PNG, GIF, BMP e muito mais.
 
-4. **É possível recuperar outros metadados além das datas de modificação?**
-   - Com certeza! Você pode acessar vários tipos de metadados, como dados EXIF, IPTC e XMP.
+**É possível recuperar outros metadados além das datas de modificação?**  
+Com certeza! Você pode acessar vários tipos de metadados, como dados EXIF, IPTC e XMP.
 
-5. **O que devo fazer se meu aplicativo ficar sem memória durante o processamento de imagens?**
-   - Certifique-se de descartar os objetos de imagem corretamente, considere processar imagens em lotes menores ou aumente o tamanho do heap da sua JVM.
+**O que devo fazer se meu aplicativo ficar sem memória durante o processamento de imagens?**  
+Certifique-se de descartar os objetos de imagem corretamente, considere processar imagens em lotes menores ou aumente o tamanho do heap da sua JVM.
 
 ## Recursos
 

@@ -236,23 +236,6 @@ try (TgaImage image = (TgaImage) Image.load(inputFile)) {
 - 探索 Aspose.Imaging 其他功能，如調整大小、裁切與濾鏡。
 - 嘗試不同的影像格式，以滿足多樣化的應用需求。
 
-## 常見問答
-
-1. **哪種影像格式最適合無損品質？**  
-   - TGA 是保持影像品質且不產生壓縮雜訊的絕佳選擇。
-
-2. **如何在 Java 中處理大型影像？**  
-   - 使用有效的記憶體管理技巧，並考慮將影像分段處理。
-
-3. **Aspose.Imaging 能將除 JPEG、PNG 之外的格式轉換為 TGA 嗎？**  
-   - 能，支援多種格式，詳情請參考文件說明。
-
-4. **影像轉換常見問題有哪些？**  
-   - 請確保檔案路徑正確，並在載入/儲存過程中妥善處理例外。
-
-5. **如何取得 Aspose.Imaging Java 的授權？**  
-   - 前往 [Aspose 購買頁面](https://purchase.aspose.com/buy) 了解授權選項。
-
 ## 其他常見問題
 
 **Q: Aspose.Imaging 支援批次將多個 PNG 檔案轉換為 TGA 嗎？**  
@@ -263,6 +246,21 @@ A: 雖然 TGA 使用自有的標頭欄位，Aspose.Imaging 提供統一的 `Imag
 
 **Q: 處理的影像大小有上限嗎？**  
 A: Aspose.Imaging 可透過串流方式處理數百 MB 大小的影像，除非超過 JVM 可用堆疊空間，否則不會有硬性上限。
+
+**Q: 哪種影像格式最適合無損品質？**  
+A: TGA 是保持影像品質且不產生壓縮雜訊的絕佳選擇。
+
+**Q: 如何在 Java 中處理大型影像？**  
+A: 使用有效的記憶體管理技巧，並考慮將影像分段處理。
+
+**Q: Aspose.Imaging 能將除 JPEG、PNG 之外的格式轉換為 TGA 嗎？**  
+A: 能，支援多種格式，詳情請參考文件說明。
+
+**Q: 影像轉換常見問題有哪些？**  
+A: 請確保檔案路徑正確，並在載入/儲存過程中妥善處理例外。
+
+**Q: 如何取得 Aspose.Imaging Java 的授權？**  
+A: 前往 [Aspose 購買頁面](https://purchase.aspose.com/buy) 了解授權選項。
 
 ## 資源
 

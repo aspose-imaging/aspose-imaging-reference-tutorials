@@ -133,20 +133,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging là gì?**
-   - Một thư viện .NET mạnh mẽ được thiết kế để xử lý và chuyển đổi hình ảnh sang nhiều định dạng khác nhau, bao gồm WebP và PDF.
+**Aspose.Imaging là gì?**  
+Một thư viện .NET mạnh mẽ được thiết kế để xử lý và chuyển đổi hình ảnh sang nhiều định dạng khác nhau, bao gồm WebP và PDF.
 
-2. **Làm thế nào để bắt đầu sử dụng Aspose.Imaging?**
-   - Cài đặt thông qua NuGet hoặc trình quản lý gói bạn chọn và làm theo hướng dẫn này để thực hiện tác vụ chuyển đổi cơ bản.
+**Làm thế nào để bắt đầu sử dụng Aspose.Imaging?**  
+Cài đặt thông qua NuGet hoặc trình quản lý gói bạn chọn và làm theo hướng dẫn này để thực hiện tác vụ chuyển đổi cơ bản.
 
-3. **Tôi có thể sử dụng Aspose.Imaging trong môi trường sản xuất không?**
-   - Có, sau khi có được giấy phép hợp lệ để đảm bảo đầy đủ chức năng mà không có giới hạn.
+**Tôi có thể sử dụng Aspose.Imaging trong môi trường sản xuất không?**  
+Có, sau khi có được giấy phép hợp lệ để đảm bảo đầy đủ chức năng mà không có giới hạn.
 
-4. **Những vấn đề thường gặp khi chuyển đổi hình ảnh bằng Aspose.Imaging là gì?**
-   - Đảm bảo tệp đầu vào được định dạng đúng và đường dẫn được thiết lập chính xác để tránh lỗi trong quá trình chuyển đổi.
+**Những vấn đề thường gặp khi chuyển đổi hình ảnh bằng Aspose.Imaging là gì?**  
+Đảm bảo tệp đầu vào được định dạng đúng và đường dẫn được thiết lập chính xác để tránh lỗi trong quá trình chuyển đổi.
 
-5. **Làm thế nào tôi có thể tối ưu hóa hiệu suất khi sử dụng Aspose.Imaging?**
-   - Xử lý các đối tượng đúng cách, cập nhật thư viện thường xuyên và quản lý việc sử dụng bộ nhớ hiệu quả trong các ứng dụng .NET.
+**Làm thế nào tôi có thể tối ưu hóa hiệu suất khi sử dụng Aspose.Imaging?**  
+Xử lý các đối tượng đúng cách, cập nhật thư viện thường xuyên và quản lý việc sử dụng bộ nhớ hiệu quả trong các ứng dụng .NET.
 
 ## Tài nguyên
 

@@ -152,25 +152,20 @@ Hãy hành động ngay hôm nay bằng cách thử nghiệm những kỹ thuậ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Chuẩn hóa biểu đồ histogram là gì?**
+**Chuẩn hóa biểu đồ histogram là gì?**  
+Chuẩn hóa biểu đồ phân phối lại các giá trị cường độ điểm ảnh trên toàn bộ phạm vi, cải thiện độ tương phản và độ sáng trong hình ảnh.
 
-   Chuẩn hóa biểu đồ phân phối lại các giá trị cường độ điểm ảnh trên toàn bộ phạm vi, cải thiện độ tương phản và độ sáng trong hình ảnh.
+**Có thể sử dụng Aspose.Imaging Java để xử lý hàng loạt hình ảnh không?**  
+Có, nó có thể xử lý nhiều hình ảnh một cách hiệu quả bằng cách sử dụng cấu trúc lặp hoặc phương pháp xử lý song song.
 
-2. **Có thể sử dụng Aspose.Imaging Java để xử lý hàng loạt hình ảnh không?**
+**Có giới hạn kích thước hình ảnh khi sử dụng Aspose.Imaging Java không?**  
+Thư viện hỗ trợ hình ảnh lớn; tuy nhiên, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống có sẵn.
 
-   Có, nó có thể xử lý nhiều hình ảnh một cách hiệu quả bằng cách sử dụng cấu trúc lặp hoặc phương pháp xử lý song song.
+**Làm thế nào để tôi có được giấy phép tạm thời để đánh giá đầy đủ tính năng?**  
+Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
 
-3. **Có giới hạn kích thước hình ảnh khi sử dụng Aspose.Imaging Java không?**
-
-   Thư viện hỗ trợ hình ảnh lớn; tuy nhiên, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống có sẵn.
-
-4. **Làm thế nào để tôi có được giấy phép tạm thời để đánh giá đầy đủ tính năng?**
-
-   Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
-
-5. **Một số vấn đề phổ biến khi xử lý hình ảnh trong Java là gì?**
-
-   Các vấn đề thường gặp bao gồm rò rỉ bộ nhớ do xử lý tài nguyên không đúng cách và cấu hình đường dẫn không chính xác dẫn đến lỗi truy cập tệp.
+**Một số vấn đề phổ biến khi xử lý hình ảnh trong Java là gì?**  
+Các vấn đề thường gặp bao gồm rò rỉ bộ nhớ do xử lý tài nguyên không đúng cách và cấu hình đường dẫn không chính xác dẫn đến lỗi truy cập tệp.
 
 ## Tài nguyên
 

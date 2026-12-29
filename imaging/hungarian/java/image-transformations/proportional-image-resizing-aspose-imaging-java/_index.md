@@ -175,20 +175,20 @@ Készen állsz kipróbálni? Látogass el ide: [Aspose.Imaging dokumentáció](h
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging Java-hoz?**
-   - Ez egy nagy teljesítményű képfeldolgozó könyvtár, amely különféle formátumokat és műveleteket támogat.
-   
-2. **Hogyan szerezhetek ideiglenes jogosítványt?**
-   - Látogatás [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+**Mi az Aspose.Imaging Java-hoz?**  
+Ez egy nagy teljesítményű képfeldolgozó könyvtár, amely különféle formátumokat és műveleteket támogat.
 
-3. **Átméretezhetem a képeket tömegesen az Aspose.Imaging segítségével?**
-   - Igen, kötegelt feldolgozási technikákkal több képet is hatékonyan feldolgozhat.
+**Hogyan szerezhetek ideiglenes jogosítványt?**  
+Látogatás [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
 
-4. **Milyen rendszerkövetelmények szükségesek az Aspose.Imaging használatához?**
-   - JDK 8 vagy újabb és kompatibilis Java IDE.
+**Átméretezhetem a képeket tömegesen az Aspose.Imaging segítségével?**  
+Igen, kötegelt feldolgozási technikákkal több képet is hatékonyan feldolgozhat.
 
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   - Csatlakozz a [Aspose Fórum](https://forum.aspose.com/c/imaging/14) a közösségi és hivatalos támogatásért.
+**Milyen rendszerkövetelmények szükségesek az Aspose.Imaging használatához?**  
+JDK 8 vagy újabb és kompatibilis Java IDE.
+
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Csatlakozz a [Aspose Fórum](https://forum.aspose.com/c/imaging/14) a közösségi és hivatalos támogatásért.
 
 ## Erőforrás
 

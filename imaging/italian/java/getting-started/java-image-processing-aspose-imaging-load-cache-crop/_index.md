@@ -163,20 +163,20 @@ Come passaggi successivi, valuta la possibilità di esplorare funzionalità aggi
 
 ## Sezione FAQ
 
-**D1: Come posso iniziare a usare Aspose.Imaging per Java?**
-- Per prima cosa aggiungilo come dipendenza tramite Maven o Gradle e scarica il file di licenza necessario dal loro sito ufficiale.
+**D1: Come posso iniziare a usare Aspose.Imaging per Java?**  
+Per prima cosa aggiungilo come dipendenza tramite Maven o Gradle e scarica il file di licenza necessario dal loro sito ufficiale.
 
-**D2: Quali sono alcuni problemi comuni durante la memorizzazione nella cache delle immagini?**
-- Assicuratevi di avere memoria disponibile sufficiente, soprattutto quando si gestiscono immagini ad alta risoluzione. La memorizzazione nella cache può aumentare significativamente l'utilizzo della memoria.
+**D2: Quali sono alcuni problemi comuni durante la memorizzazione nella cache delle immagini?**  
+Assicuratevi di avere memoria disponibile sufficiente, soprattutto quando si gestiscono immagini ad alta risoluzione. La memorizzazione nella cache può aumentare significativamente l'utilizzo della memoria.
 
-**D3: Posso utilizzare Aspose.Imaging per l'elaborazione in batch di più immagini?**
-- Sì, la libreria supporta operazioni batch iterando sulle raccolte di immagini e applicando le trasformazioni desiderate o le strategie di memorizzazione nella cache.
+**D3: Posso utilizzare Aspose.Imaging per l'elaborazione in batch di più immagini?**  
+Sì, la libreria supporta operazioni batch iterando sulle raccolte di immagini e applicando le trasformazioni desiderate o le strategie di memorizzazione nella cache.
 
-**D4: Aspose.Imaging è gratuito?**
-- È possibile scaricare una versione di prova con funzionalità limitate. Per sfruttare tutte le funzionalità, è necessario acquistare una licenza.
+**D4: Aspose.Imaging è gratuito?**  
+È possibile scaricare una versione di prova con funzionalità limitate. Per sfruttare tutte le funzionalità, è necessario acquistare una licenza.
 
-**D5: Come posso gestire le immagini in formati diversi utilizzando Aspose.Imaging?**
-- La libreria supporta numerosi formati predefiniti, consentendo una conversione e una manipolazione fluide indipendentemente dal formato di origine.
+**D5: Come posso gestire le immagini in formati diversi utilizzando Aspose.Imaging?**  
+La libreria supporta numerosi formati predefiniti, consentendo una conversione e una manipolazione fluide indipendentemente dal formato di origine.
 
 ## Risorse
 

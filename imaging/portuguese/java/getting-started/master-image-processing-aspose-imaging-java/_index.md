@@ -189,19 +189,19 @@ Agora você domina como redimensionar imagens JPG e criar arquivos TIFF multiqua
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Imaging?**  
-   Uma biblioteca poderosa para lidar com diversas tarefas de processamento de imagens em aplicativos Java.
+**O que é Aspose.Imaging?**  
+Uma biblioteca poderosa para lidar com diversas tarefas de processamento de imagens em aplicativos Java.
 
-2. **Como instalo o Aspose.Imaging para Java usando o Maven?**  
-   Adicione o snippet de dependência fornecido acima ao seu `pom.xml`.
+**Como instalo o Aspose.Imaging para Java usando o Maven?**  
+Adicione o snippet de dependência fornecido acima ao seu `pom.xml`.
 
-3. **Posso redimensionar imagens que não sejam JPGs?**  
-   Sim, o Aspose.Imaging suporta vários formatos, incluindo PNG e BMP.
+**Posso redimensionar imagens que não sejam JPGs?**  
+Sim, o Aspose.Imaging suporta vários formatos, incluindo PNG e BMP.
 
-4. **O que é reamostragem do vizinho mais próximo?**  
-   Um método que preserva bordas rígidas selecionando o valor de pixel mais próximo durante o redimensionamento.
+**O que é reamostragem do vizinho mais próximo?**  
+Um método que preserva bordas rígidas selecionando o valor de pixel mais próximo durante o redimensionamento.
 
-5. **Como os quadros TIFF melhoram o gerenciamento de imagens?**  
-   Consolidando várias imagens em um único arquivo, fica mais fácil manipular e distribuir grandes coleções de imagens relacionadas.
+**Como os quadros TIFF melhoram o gerenciamento de imagens?**  
+Consolidando várias imagens em um único arquivo, fica mais fácil manipular e distribuir grandes coleções de imagens relacionadas.
 
 Para mais recursos, consulte o Aspose.Imaging [documentação](https://reference.aspose.com/imaging/java/) e explorar seus [página de download](https://releases.aspose.com/imaging/java/) para obter as atualizações mais recentes. Para qualquer dúvida de suporte, visite o [Fórum Aspose](https://forum.aspose.com/c/imaging/14).

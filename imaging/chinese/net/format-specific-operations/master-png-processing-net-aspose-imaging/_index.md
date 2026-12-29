@@ -179,16 +179,21 @@ namespace CSharp.ModifyingAndConvertingImages.PNG
 - 将这些技术整合到更大的项目中。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Imaging for .NET？**
-   - 一个强大的库，用于处理各种图像格式，包括 PNG、JPEG 和 GIF。
-2. **如何在我的项目中设置 Aspose.Imaging？**
-   - 通过 NuGet 包管理器或 .NET CLI 安装，如上所示。
-3. **我可以免费使用 Aspose.Imaging 吗？**
-   - 是的，可以免费试用，但有使用限制。
-4. **PNG 中的索引颜色是什么？**
-   - 索引调色板通过限制唯一颜色的数量来减小文件大小。
-5. **压缩级别如何影响图像质量？**
-   - 较高的压缩级别会减小文件大小，但可能会降低图像清晰度。
+
+**什么是 Aspose.Imaging for .NET？**  
+一个强大的库，用于处理各种图像格式，包括 PNG、JPEG 和 GIF。
+
+**如何在我的项目中设置 Aspose.Imaging？**  
+通过 NuGet 包管理器或 .NET CLI 安装，如上所示。
+
+**我可以免费使用 Aspose.Imaging 吗？**  
+是的，可以免费试用，但有使用限制。
+
+**PNG 中的索引颜色是什么？**  
+索引调色板通过限制唯一颜色的数量来减小文件大小。
+
+**压缩级别如何影响图像质量？**  
+较高的压缩级别会减小文件大小，但可能会降低图像清晰度。
 
 ## 资源
 - [Aspose.Imaging 文档](https://reference.aspose.com/imaging/net/)

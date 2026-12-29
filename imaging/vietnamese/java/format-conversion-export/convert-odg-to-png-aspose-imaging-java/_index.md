@@ -160,23 +160,6 @@ image.save(outFileName, new PngOptions() {
 | *Giấy phép không được áp dụng* | Xác nhận đường dẫn tệp giấy phép và lớp `License` đã được khởi tạo trước bất kỳ lời gọi imaging nào. |
 | *OutOfMemoryError* | Xử lý tệp tuần tự và cân nhắc tăng kích thước heap JVM (`-Xmx`). |
 
-## Phần Câu hỏi thường gặp
-
-1. **Làm sao để lấy giấy phép tạm thời cho Aspose.Imaging?**  
-   - Truy cập [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để đăng ký.
-
-2. **Có thể chuyển đổi hàng loạt ảnh bằng Aspose.Imaging không?**  
-   - Có, bạn có thể lặp qua một thư mục chứa các tệp ODG và áp dụng cùng một logic chuyển đổi cho mỗi tệp.
-
-3. **Nếu chất lượng PNG không như mong đợi thì sao?**  
-   - Xem lại các thiết lập rasterization (kích thước trang, DPI) và đảm bảo chúng phù hợp với kích thước nguồn.
-
-4. **Aspose.Imaging cho Java có miễn phí không?**  
-   - Có phiên bản dùng thử, nhưng cần giấy phép để truy cập đầy đủ tính năng và sử dụng trong môi trường sản xuất.
-
-5. **Tôi có thể tìm tài liệu chi tiết về Aspose.Imaging ở đâu?**  
-   - Các hướng dẫn và tham chiếu API đầy đủ có tại [Aspose Documentation](https://reference.aspose.com/imaging/java/).
-
 ## Các câu hỏi thường gặp bổ sung
 
 **H: Tôi có thể dùng đoạn mã này trong dự án Maven mà không cần Gradle không?**  
@@ -193,6 +176,21 @@ image.save(outFileName, new PngOptions() {
 
 **H: Phiên bản nào đã được kiểm thử cho hướng dẫn này?**  
 Đ: Mã đã được kiểm thử với Aspose.Imaging cho Java 25.5.
+
+**H: Làm sao để lấy giấy phép tạm thời cho Aspose.Imaging?**  
+Đ: Truy cập [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để đăng ký.
+
+**H: Có thể chuyển đổi hàng loạt ảnh bằng Aspose.Imaging không?**  
+Đ: Có, bạn có thể lặp qua một thư mục chứa các tệp ODG và áp dụng cùng một logic chuyển đổi cho mỗi tệp.
+
+**H: Nếu chất lượng PNG không như mong đợi thì sao?**  
+Đ: Xem lại các thiết lập rasterization (kích thước trang, DPI) và đảm bảo chúng phù hợp với kích thước nguồn.
+
+**H: Aspose.Imaging cho Java có miễn phí không?**  
+Đ: Có phiên bản dùng thử, nhưng cần giấy phép để truy cập đầy đủ tính năng và sử dụng trong môi trường sản xuất.
+
+**H: Tôi có thể tìm tài liệu chi tiết về Aspose.Imaging ở đâu?**  
+Đ: Các hướng dẫn và tham chiếu API đầy đủ có tại [Aspose Documentation](https://reference.aspose.com/imaging/java/).
 
 ## Tài nguyên
 

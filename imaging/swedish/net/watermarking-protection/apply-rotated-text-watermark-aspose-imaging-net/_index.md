@@ -137,16 +137,21 @@ Du har framgångsrikt lärt dig hur man applicerar en roterad textvattenstämpel
 **Nästa steg**Experimentera med olika teckensnitt, färger eller rotationsvinklar för att se hur de påverkar slutresultatet. Utforska fler funktioner som erbjuds av Aspose.Imaging för att ytterligare berika dina applikationer.
 
 ## FAQ-sektion
-1. **Vad är ett roterat textvattenmärke?**
-   - Ett vattenmärke som visas i en vinkel på en bild, ofta används för varumärkesbyggande eller skydd.
-2. **Kan jag tillämpa den här metoden på andra typer av bilder?**
-   - Ja, det fungerar med olika format som stöds av Aspose.Imaging.
-3. **Hur ändrar jag teckenfärgen i mitt vattenmärke?**
-   - Ändra `Color` din egendom `SolidBrush`.
-4. **Vad händer om min bildsökväg är felaktig?**
-   - Se till att dina filsökvägar är korrekta och tillgängliga från ditt program.
-5. **Kan jag använda den här metoden för batchbearbetning av bilder?**
-   - Ja, du kan loopa igenom flera filer och lägga till vattenstämpeln på var och en.
+
+**Vad är ett roterat textvattenmärke?**  
+Ett vattenmärke som visas i en vinkel på en bild, ofta används för varumärkesbyggande eller skydd.
+
+**Kan jag tillämpa den här metoden på andra typer av bilder?**  
+Ja, det fungerar med olika format som stöds av Aspose.Imaging.
+
+**Hur ändrar jag teckenfärgen i mitt vattenmärke?**  
+Ändra `Color` din egendom `SolidBrush`.
+
+**Vad händer om min bildsökväg är felaktig?**  
+Se till att dina filsökvägar är korrekta och tillgängliga från ditt program.
+
+**Kan jag använda den här metoden för batchbearbetning av bilder?**  
+Ja, du kan loopa igenom flera filer och lägga till vattenstämpeln på var och en.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

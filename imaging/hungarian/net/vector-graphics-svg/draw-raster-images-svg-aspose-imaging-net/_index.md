@@ -160,20 +160,20 @@ Készen állsz kipróbálni? Alkalmazd a megoldást a projektedben még ma!
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Imaging for .NET-et?**
-   A NuGet Package Manager vagy a .NET CLI parancsokat a korábban bemutatott módon használhatja.
+**Hogyan telepíthetem az Aspose.Imaging for .NET-et?**  
+A NuGet Package Manager vagy a .NET CLI parancsokat a korábban bemutatott módon használhatja.
 
-2. **Milyen fájlformátumokat támogat az Aspose.Imaging?**
-   Több mint 100 fájlformátumot támogat, beleértve a népszerű PNG, JPEG, SVG és egyebeket.
+**Milyen fájlformátumokat támogat az Aspose.Imaging?**  
+Több mint 100 fájlformátumot támogat, beleértve a népszerű PNG, JPEG, SVG és egyebeket.
 
-3. **Módosíthatom a meglévő SVG fájlokat raszteres képekkel ezzel a módszerrel?**
-   Igen, betölthetsz egy meglévő SVG-t, és raszteres képeket rajzolhatsz rá a bemutatott módon.
+**Módosíthatom a meglévő SVG fájlokat raszteres képekkel ezzel a módszerrel?**  
+Igen, betölthetsz egy meglévő SVG-t, és raszteres képeket rajzolhatsz rá a bemutatott módon.
 
-4. **Van-e korlátozás a feldolgozható képek méretére vonatkozóan?**
-   Bár az Aspose.Imaging hatékonyan kezeli a nagy fájlokat, mindig vegye figyelembe a rendszermemória korlátait, amikor nagyon nagy felbontású képekkel dolgozik.
+**Van-e korlátozás a feldolgozható képek méretére vonatkozóan?**  
+Bár az Aspose.Imaging hatékonyan kezeli a nagy fájlokat, mindig vegye figyelembe a rendszermemória korlátait, amikor nagyon nagy felbontású képekkel dolgozik.
 
-5. **Hogyan kezeljem a képfeldolgozás során fellépő hibákat?**
-   Használj try-catch blokkokat a kódod körül a kivételek kezeléséhez és a megfelelő erőforrás-eldobás biztosításához.
+**Hogyan kezeljem a képfeldolgozás során fellépő hibákat?**  
+Használj try-catch blokkokat a kódod körül a kivételek kezeléséhez és a megfelelő erőforrás-eldobás biztosításához.
 
 ## Erőforrás
 

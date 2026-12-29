@@ -228,20 +228,20 @@ DjVu 이미지를 GIF로 변환하는 것은 다양한 실제 시나리오에서
 
 ## FAQ 섹션
 
-1. **Aspose.Imaging for Java는 무엇에 사용되나요?**  
-   고급 이미지 처리 및 다중 파일 형식 간 변환 작업을 위해 설계된 라이브러리입니다.
+**Aspose.Imaging for Java는 무엇에 사용되나요?**  
+고급 이미지 처리 및 다중 파일 형식 간 변환 작업을 위해 설계된 라이브러리입니다.
 
-2. **Aspose.Imaging의 무료 체험 라이선스는 어떻게 얻나요?**  
-   [Aspose website](https://purchase.aspose.com/temporary-license/)에서 임시 라이선스를 신청하십시오.
+**Aspose.Imaging의 무료 체험 라이선스는 어떻게 얻나요?**  
+[Aspose website](https://purchase.aspose.com/temporary-license/)에서 임시 라이선스를 신청하십시오.
 
-3. **Aspose.Imaging으로 이미지를 변환할 때 흔히 발생하는 문제는 무엇인가요?**  
-   일반적인 문제는 메모리 사용량 관리와 종속성 설치가 올바르게 이루어졌는지 확인하는 것입니다.
+**Aspose.Imaging으로 이미지를 변환할 때 흔히 발생하는 문제는 무엇인가요?**  
+일반적인 문제는 메모리 사용량 관리와 종속성 설치가 올바르게 이루어졌는지 확인하는 것입니다.
 
-4. **Aspose.Imaging으로 다른 이미지 형식도 변환할 수 있나요?**  
-   예, DjVu와 GIF 외에도 다양한 이미지 파일 형식을 지원합니다.
+**Aspose.Imaging으로 다른 이미지 형식도 변환할 수 있나요?**  
+예, DjVu와 GIF 외에도 다양한 이미지 파일 형식을 지원합니다.
 
-5. **Aspose.Imaging 기능에 대한 자세한 문서는 어디서 찾을 수 있나요?**  
-   자세한 정보는 [Aspose.Imaging for Java Documentation](https://reference.aspose.com/imaging/java/)에서 확인할 수 있습니다.
+**Aspose.Imaging 기능에 대한 자세한 문서는 어디서 찾을 수 있나요?**  
+자세한 정보는 [Aspose.Imaging for Java Documentation](https://reference.aspose.com/imaging/java/)에서 확인할 수 있습니다.
 
 **추가 질문**
 

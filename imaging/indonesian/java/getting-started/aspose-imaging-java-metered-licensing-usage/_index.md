@@ -182,20 +182,20 @@ Langkah selanjutnya termasuk mengeksplorasi fungsionalitas tambahan dari pustaka
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memperoleh lisensi sementara?**
-   - Mengunjungi [Lisensi Sementara](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
-   
-2. **Lisensi terukur membantu mengelola apa?**
-   - Membantu melacak dan mengontrol penggunaan API, memastikan operasi yang hemat biaya.
+**Bagaimana cara memperoleh lisensi sementara?**  
+Mengunjungi [Lisensi Sementara](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
 
-3. **Dapatkah saya mengintegrasikan Aspose.Imaging dengan kerangka kerja Java lainnya?**
-   - Ya, ini terintegrasi secara mulus dengan kerangka kerja populer seperti Spring Boot atau Jakarta EE.
+**Lisensi terukur membantu mengelola apa?**  
+Membantu melacak dan mengontrol penggunaan API, memastikan operasi yang hemat biaya.
 
-4. **Bagaimana cara memantau konsumsi API secara efektif?**
-   - Gunakan `Metered.getConsumptionQuantity()` metode sebelum dan sesudah memproses gambar untuk melacak penggunaan.
+**Dapatkah saya mengintegrasikan Aspose.Imaging dengan kerangka kerja Java lainnya?**  
+Ya, ini terintegrasi secara mulus dengan kerangka kerja populer seperti Spring Boot atau Jakarta EE.
 
-5. **Apakah ada dukungan yang tersedia jika saya mengalami masalah?**
-   - Mengunjungi [Forum Aspose](https://forum.aspose.com/c/imaging/14) untuk bantuan dari pakar komunitas.
+**Bagaimana cara memantau konsumsi API secara efektif?**  
+Gunakan `Metered.getConsumptionQuantity()` metode sebelum dan sesudah memproses gambar untuk melacak penggunaan.
+
+**Apakah ada dukungan yang tersedia jika saya mengalami masalah?**  
+Mengunjungi [Forum Aspose](https://forum.aspose.com/c/imaging/14) untuk bantuan dari pakar komunitas.
 
 ## Sumber daya
 

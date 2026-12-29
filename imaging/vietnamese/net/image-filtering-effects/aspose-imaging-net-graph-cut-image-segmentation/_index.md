@@ -157,16 +157,20 @@ Các bước tiếp theo? Thử nghiệm với các cấu hình khác nhau hoặ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phân đoạn Graph Cut trong Aspose.Imaging là gì?**
-   - Đây là một kỹ thuật được sử dụng để phân đoạn hình ảnh dựa trên lý thuyết đồ thị, phân lập hiệu quả các phần hình ảnh cụ thể.
-2. **Làm thế nào để xử lý các tệp lớn bằng Aspose.Imaging?**
-   - Hãy cân nhắc việc chia nhỏ các nhiệm vụ và tối ưu hóa các thiết lập như `FeatheringRadius` để có hiệu suất tốt hơn.
-3. **Aspose.Imaging có thể được sử dụng trong các dự án thương mại không?**
-   - Có, nhưng hãy đảm bảo bạn có giấy phép phù hợp sau khi thời gian dùng thử kết thúc.
-4. **Có thể thay đổi các tham số phân đoạn một cách linh hoạt không?**
-   - Chắc chắn rồi! Điều chỉnh các tùy chọn như `CalculateDefaultStrokes` Và `FeatheringRadius` dựa trên nhu cầu của bạn.
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Imaging ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/imaging/net/) để biết hướng dẫn chi tiết và mẫu mã.
+**Phân đoạn Graph Cut trong Aspose.Imaging là gì?**  
+Đây là một kỹ thuật được sử dụng để phân đoạn hình ảnh dựa trên lý thuyết đồ thị, phân lập hiệu quả các phần hình ảnh cụ thể.
+
+**Làm thế nào để xử lý các tệp lớn bằng Aspose.Imaging?**  
+Hãy cân nhắc việc chia nhỏ các nhiệm vụ và tối ưu hóa các thiết lập như `FeatheringRadius` để có hiệu suất tốt hơn.
+
+**Aspose.Imaging có thể được sử dụng trong các dự án thương mại không?**  
+Có, nhưng hãy đảm bảo bạn có giấy phép phù hợp sau khi thời gian dùng thử kết thúc.
+
+**Có thể thay đổi các tham số phân đoạn một cách linh hoạt không?**  
+Chắc chắn rồi! Điều chỉnh các tùy chọn như `CalculateDefaultStrokes` Và `FeatheringRadius` dựa trên nhu cầu của bạn.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Imaging ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/imaging/net/) để biết hướng dẫn chi tiết và mẫu mã.
 
 ## Tài nguyên
 

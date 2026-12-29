@@ -151,20 +151,20 @@ Artık Aspose.Imaging for .NET kullanarak EMF dosyalarını çeşitli raster for
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for .NET kullanmanın faydası nedir?**
-   - Çeşitli formatlardaki görüntüleri kolaylıkla düzenlemek için sağlam ve esnek bir yol sağlar.
+**Aspose.Imaging for .NET kullanmanın faydası nedir?**  
+Çeşitli formatlardaki görüntüleri kolaylıkla düzenlemek için sağlam ve esnek bir yol sağlar.
 
-2. **EMF dosyalarını toplu modda dönüştürebilir miyim?**
-   - Evet, bu kodu bir dizindeki birden fazla dosyayı işleyecek şekilde değiştirebilirsiniz.
+**EMF dosyalarını toplu modda dönüştürebilir miyim?**  
+Evet, bu kodu bir dizindeki birden fazla dosyayı işleyecek şekilde değiştirebilirsiniz.
 
-3. **Dönüştürme sırasında büyük resim dosyalarını nasıl işlerim?**
-   - Belleği verimli kullanan uygulamaları kullanmayı düşünün ve gerekirse rasterleştirme ayarlarını düzenleyin.
+**Dönüştürme sırasında büyük resim dosyalarını nasıl işlerim?**  
+Belleği verimli kullanan uygulamaları kullanmayı düşünün ve gerekirse rasterleştirme ayarlarını düzenleyin.
 
-4. **Aspose.Imaging .NET için sistem gereksinimleri nelerdir?**
-   - .NET Framework ve .NET Core/5+/6+ ortamlarıyla uyumludur.
+**Aspose.Imaging .NET için sistem gereksinimleri nelerdir?**  
+.NET Framework ve .NET Core/5+/6+ ortamlarıyla uyumludur.
 
-5. **Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Evet, topluluk forumlarına ve resmi destek kanallarına şu şekilde erişebilirsiniz: [Aspose Desteği](https://forum.aspose.com/c/imaging/14).
+**Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Evet, topluluk forumlarına ve resmi destek kanallarına şu şekilde erişebilirsiniz: [Aspose Desteği](https://forum.aspose.com/c/imaging/14).
 
 ## Kaynaklar
 

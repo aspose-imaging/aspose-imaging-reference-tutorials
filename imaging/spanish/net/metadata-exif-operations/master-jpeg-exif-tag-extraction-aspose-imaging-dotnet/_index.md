@@ -161,16 +161,20 @@ Ya dominas la carga de imágenes JPEG y la extracción de sus etiquetas EXIF con
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo manejar imágenes sin datos EXIF?**
-   - Asegúrese de comprobar si `exif` es nulo antes de acceder a sus propiedades para evitar excepciones.
-2. **¿Puedo extraer otros tipos de metadatos usando Aspose.Imaging?**
-   - Sí, Aspose.Imaging admite varios formatos de metadatos más allá de EXIF.
-3. **¿Es posible modificar los datos EXIF en imágenes JPEG?**
-   - ¡Claro! Puedes editar y guardar los cambios en el archivo de imagen.
-4. **¿Cuáles son los errores comunes al trabajar con Aspose.Imaging para .NET?**
-   - Los problemas comunes incluyen licencias faltantes, rutas incorrectas o uso de versiones de biblioteca obsoletas.
-5. **¿Cómo puedo garantizar la compatibilidad entre diferentes formatos de imagen?**
-   - Utilice clases específicas como `JpegImage` para operaciones específicas de JPEG y explorar clases similares para otros formatos compatibles con Aspose.Imaging.
+**¿Cómo puedo manejar imágenes sin datos EXIF?**  
+Asegúrese de comprobar si `exif` es nulo antes de acceder a sus propiedades para evitar excepciones.
+
+**¿Puedo extraer otros tipos de metadatos usando Aspose.Imaging?**  
+Sí, Aspose.Imaging admite varios formatos de metadatos más allá de EXIF.
+
+**¿Es posible modificar los datos EXIF en imágenes JPEG?**  
+¡Claro! Puedes editar y guardar los cambios en el archivo de imagen.
+
+**¿Cuáles son los errores comunes al trabajar con Aspose.Imaging para .NET?**  
+Los problemas comunes incluyen licencias faltantes, rutas incorrectas o uso de versiones de biblioteca obsoletas.
+
+**¿Cómo puedo garantizar la compatibilidad entre diferentes formatos de imagen?**  
+Utilice clases específicas como `JpegImage` para operaciones específicas de JPEG y explorar clases similares para otros formatos compatibles con Aspose.Imaging.
 
 ## Recursos
 - [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/)

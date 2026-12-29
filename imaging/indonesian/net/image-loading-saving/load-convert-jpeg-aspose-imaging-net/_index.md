@@ -133,20 +133,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara mengelola profil warn
 Siap untuk mencobanya? Unduh dan uji solusinya dalam proyek Anda hari ini!
 
 ## Bagian FAQ (H2)
-1. **Apa itu profil ICC, dan mengapa itu penting?**
-   - Profil ICC membantu memastikan konsistensi warna di berbagai perangkat dengan menentukan bagaimana warna harus ditafsirkan.
 
-2. **Bagaimana saya dapat menangani kesalahan saat memuat gambar dengan Aspose.Imaging?**
-   - Gunakan blok try-catch untuk mengelola pengecualian dan memberikan pesan kesalahan atau solusi yang berarti.
+**Apa itu profil ICC, dan mengapa itu penting?**  
+Profil ICC membantu memastikan konsistensi warna di berbagai perangkat dengan menentukan bagaimana warna harus ditafsirkan.
 
-3. **Apakah mungkin untuk memproses beberapa file JPEG secara batch menggunakan metode ini?**
-   - Ya, Anda dapat mengulang direktori gambar dan menerapkan langkah pemrosesan yang sama ke setiap berkas.
+**Bagaimana saya dapat menangani kesalahan saat memuat gambar dengan Aspose.Imaging?**  
+Gunakan blok try-catch untuk mengelola pengecualian dan memberikan pesan kesalahan atau solusi yang berarti.
 
-4. **Bisakah saya mengonversi profil selain RGB dan CMYK?**
-   - Aspose.Imaging mendukung berbagai ruang warna; periksa dokumentasinya untuk detail lebih lanjut.
+**Apakah mungkin untuk memproses beberapa file JPEG secara batch menggunakan metode ini?**  
+Ya, Anda dapat mengulang direktori gambar dan menerapkan langkah pemrosesan yang sama ke setiap berkas.
 
-5. **Apa saja praktik terbaik saat bekerja dengan berkas gambar di .NET?**
-   - Selalu kelola sumber daya secara efisien, gunakan alat pembuatan profil untuk mengoptimalkan kinerja, dan uji di berbagai lingkungan.
+**Bisakah saya mengonversi profil selain RGB dan CMYK?**  
+Aspose.Imaging mendukung berbagai ruang warna; periksa dokumentasinya untuk detail lebih lanjut.
+
+**Apa saja praktik terbaik saat bekerja dengan berkas gambar di .NET?**  
+Selalu kelola sumber daya secara efisien, gunakan alat pembuatan profil untuk mengoptimalkan kinerja, dan uji di berbagai lingkungan.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/)

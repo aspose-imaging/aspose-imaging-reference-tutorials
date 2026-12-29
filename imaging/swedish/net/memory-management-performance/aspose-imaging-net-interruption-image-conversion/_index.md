@@ -189,16 +189,20 @@ I den här handledningen har vi utforskat hur man implementerar avbrott i bildko
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Imaging .NET?**
-   - Ett kraftfullt bibliotek för att hantera olika bildbehandlingsuppgifter inom .NET-applikationer.
-2. **Hur hanterar jag fel under bildkonvertering?**
-   - Implementera try-catch-block runt kritiska avsnitt för att fånga och hantera undantag effektivt.
-3. **Kan jag konvertera flera bilder samtidigt?**
-   - Ja, genom att hantera separata trådar eller använda asynkrona metoder kan du bearbeta flera bilder samtidigt.
-4. **Vilka är systemkraven för att köra Aspose.Imaging?**
-   - Se till att .NET Framework 4.6.1+ är installerat på din dator för kompatibilitet med Aspose.Imaging.
-5. **Hur uppgraderar jag till en nyare version av Aspose.Imaging?**
-   - Använd NuGet-pakethanteraren i Visual Studio för att uppdatera till den senaste versionen.
+**Vad är Aspose.Imaging .NET?**  
+Ett kraftfullt bibliotek för att hantera olika bildbehandlingsuppgifter inom .NET-applikationer.
+
+**Hur hanterar jag fel under bildkonvertering?**  
+Implementera try-catch-block runt kritiska avsnitt för att fånga och hantera undantag effektivt.
+
+**Kan jag konvertera flera bilder samtidigt?**  
+Ja, genom att hantera separata trådar eller använda asynkrona metoder kan du bearbeta flera bilder samtidigt.
+
+**Vilka är systemkraven för att köra Aspose.Imaging?**  
+Se till att .NET Framework 4.6.1+ är installerat på din dator för kompatibilitet med Aspose.Imaging.
+
+**Hur uppgraderar jag till en nyare version av Aspose.Imaging?**  
+Använd NuGet-pakethanteraren i Visual Studio för att uppdatera till den senaste versionen.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

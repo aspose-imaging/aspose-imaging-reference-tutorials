@@ -142,16 +142,21 @@ dicomImage.Save(outputPath, new BmpOptions());
 探索 Aspose.Imaging 的其他功能，以进一步增强您的项目或将此解决方案集成到更大的工作流程中。
 
 ## 常见问题解答部分
-1. **我可以免费使用 Aspose.Imaging 吗？**
-   - 是的，可以免费试用。但是，如果要用于商业用途，则需要购买许可证。
-2. **Aspose.Imaging 支持哪些图像格式？**
-   - 它支持超过 20 种图像格式，包括 DICOM、BMP、PNG 等。
-3. **是否支持 .NET Core？**
-   - 是的，Aspose.Imaging 与 .NET Framework 和 .NET Core 兼容。
-4. **如何处理大图像而不耗尽内存？**
-   - 使用 Aspose 的内置内存管理技术来优化性能。
-5. **这可以集成到现有系统中吗？**
-   - 当然！Aspose.Imaging 可以轻松集成到各种应用程序中，增强您现有的图像处理能力。
+
+**我可以免费使用 Aspose.Imaging 吗？**  
+是的，可以免费试用。但是，如果要用于商业用途，则需要购买许可证。
+
+**Aspose.Imaging 支持哪些图像格式？**  
+它支持超过 20 种图像格式，包括 DICOM、BMP、PNG 等。
+
+**是否支持 .NET Core？**  
+是的，Aspose.Imaging 与 .NET Framework 和 .NET Core 兼容。
+
+**如何处理大图像而不耗尽内存？**  
+使用 Aspose 的内置内存管理技术来优化性能。
+
+**这可以集成到现有系统中吗？**  
+当然！Aspose.Imaging 可以轻松集成到各种应用程序中，增强您现有的图像处理能力。
 
 ## 资源
 - [文档](https://reference.aspose.com/imaging/net/)

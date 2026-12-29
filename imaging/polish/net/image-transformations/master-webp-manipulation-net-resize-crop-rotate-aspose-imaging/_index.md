@@ -194,16 +194,20 @@ Wdróż te rozwiązania w swoich projektach już dziś!
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Imaging dla .NET?**
-   - Użyj interfejsu wiersza poleceń .NET CLI, konsoli Menedżera pakietów lub interfejsu użytkownika Menedżera pakietów NuGet, jak opisano powyżej.
-2. **Czy mogę zmieniać rozmiar obrazów bez utraty jakości?**
-   - Tak, korzystanie z wysokiej jakości metod ponownego próbkowania zapewnia minimalną utratę jakości obrazu.
-3. **Jakie formaty plików obsługuje Aspose.Imaging?**
-   - Obsługuje szeroką gamę formatów, w tym WebP, JPEG, PNG i inne.
-4. **Jak uzyskać bezpłatną licencję próbną na Aspose.Imaging?**
-   - Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) aby ubiegać się o tymczasową licencję.
-5. **Czy można zautomatyzować przetwarzanie obrazów w trybie wsadowym?**
-   - Tak, można przetwarzać wiele obrazów programowo, iterując po plikach i stosując przekształcenia.
+**Jak zainstalować Aspose.Imaging dla .NET?**  
+Użyj interfejsu wiersza poleceń .NET CLI, konsoli Menedżera pakietów lub interfejsu użytkownika Menedżera pakietów NuGet, jak opisano powyżej.
+
+**Czy mogę zmieniać rozmiar obrazów bez utraty jakości?**  
+Tak, korzystanie z wysokiej jakości metod ponownego próbkowania zapewnia minimalną utratę jakości obrazu.
+
+**Jakie formaty plików obsługuje Aspose.Imaging?**  
+Obsługuje szeroką gamę formatów, w tym WebP, JPEG, PNG i inne.
+
+**Jak uzyskać bezpłatną licencję próbną na Aspose.Imaging?**  
+Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) aby ubiegać się o tymczasową licencję.
+
+**Czy można zautomatyzować przetwarzanie obrazów w trybie wsadowym?**  
+Tak, można przetwarzać wiele obrazów programowo, iterując po plikach i stosując przekształcenia.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/)

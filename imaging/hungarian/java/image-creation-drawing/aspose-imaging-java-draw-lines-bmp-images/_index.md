@@ -184,20 +184,20 @@ A következő lépések közé tartozik a fejlettebb funkciók feltárása, mint
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging Java-hoz?**
-   - Egy hatékony könyvtár a képek programozott kezeléséhez, különféle formátumokat támogatva.
-   
-2. **Hogyan tudom beállítani az Aspose.Imaging-et a projektemben?**
-   - Használja a Mavent, a Gradle-t vagy a közvetlen letöltést a fent leírtak szerint.
+**Mi az Aspose.Imaging Java-hoz?**  
+Egy hatékony könyvtár a képek programozott kezeléséhez, különféle formátumokat támogatva.
 
-3. **Rajzolhatok vonalakon kívül más alakzatokat is ezzel a könyvtárral?**
-   - Igen, az Aspose.Imaging támogatja a téglalapok, körök és összetettebb útvonalak rajzolását.
+**Hogyan tudom beállítani az Aspose.Imaging-et a projektemben?**  
+Használja a Mavent, a Gradle-t vagy a közvetlen letöltést a fent leírtak szerint.
 
-4. **Van képméret-korlát az Aspose.Imaging használatakor?**
-   - A korlátot elsősorban a rendszer memóriakapacitása szabja meg.
+**Rajzolhatok vonalakon kívül más alakzatokat is ezzel a könyvtárral?**  
+Igen, az Aspose.Imaging támogatja a téglalapok, körök és összetettebb útvonalak rajzolását.
 
-5. **Milyen bevált gyakorlatok vannak a teljesítmény optimalizálására az Aspose.Imaging használatával?**
-   - Minimalizálja a képfájlokon végzett műveleteket, használjon hatékony adatszerkezeteket, és kezelje megfelelően az erőforrásokat a try-with-resources segítségével.
+**Van képméret-korlát az Aspose.Imaging használatakor?**  
+A korlátot elsősorban a rendszer memóriakapacitása szabja meg.
+
+**Milyen bevált gyakorlatok vannak a teljesítmény optimalizálására az Aspose.Imaging használatával?**  
+Minimalizálja a képfájlokon végzett műveleteket, használjon hatékony adatszerkezeteket, és kezelje megfelelően az erőforrásokat a try-with-resources segítségével.
 
 ## Erőforrás
 

@@ -227,20 +227,20 @@ image.save("YOUR_OUTPUT_DIRECTORY/ConvertDjvuPagesToGif_out.gif", exportOptions)
 
 ## 常见问题
 
-1. **Aspose.Imaging for Java 用于什么？**  
-   它是一个用于跨多种文件格式进行高级图像处理和转换任务的库。
+**Aspose.Imaging for Java 用于什么？**  
+它是一个用于跨多种文件格式进行高级图像处理和转换任务的库。
 
-2. **如何获取 Aspose.Imaging 的免费试用许可证？**  
-   访问 [Aspose website](https://purchase.aspose.com/temporary-license/) 申请临时许可证。
+**如何获取 Aspose.Imaging 的免费试用许可证？**  
+访问 [Aspose website](https://purchase.aspose.com/temporary-license/) 申请临时许可证。
 
-3. **使用 Aspose.Imaging 转换图像时常见的问题有哪些？**  
-   常见挑战包括内存使用管理以及确保依赖项正确安装。
+**使用 Aspose.Imaging 转换图像时常见的问题有哪些？**  
+常见挑战包括内存使用管理以及确保依赖项正确安装。
 
-4. **我可以使用 Aspose.Imaging 转换其他图像格式吗？**  
-   可以，它支持除 DjVu 和 GIF 之外的广泛图像文件格式。
+**我可以使用 Aspose.Imaging 转换其他图像格式吗？**  
+可以，它支持除 DjVu 和 GIF 之外的广泛图像文件格式。
 
-5. **在哪里可以找到 Aspose.Imaging 功能的更详细文档？**  
-   详细信息可在 [Aspose.Imaging for Java Documentation](https://reference.aspose.com/imaging/java/) 中找到。
+**在哪里可以找到 Aspose.Imaging 功能的更详细文档？**  
+详细信息可在 [Aspose.Imaging for Java Documentation](https://reference.aspose.com/imaging/java/) 中找到。
 
 **其他问题**
 

@@ -200,20 +200,20 @@ Bạn đã học cách tải và chuyển đổi hình ảnh WebP bằng Aspose.
 
 ## Phần Câu hỏi thường gặp
 
-1. **Ưu điểm của việc sử dụng định dạng WebP là gì?**
-   - WebP cung cấp khả năng nén vượt trội, giúp giảm kích thước tệp mà không làm giảm chất lượng.
+**Ưu điểm của việc sử dụng định dạng WebP là gì?**  
+WebP cung cấp khả năng nén vượt trội, giúp giảm kích thước tệp mà không làm giảm chất lượng.
 
-2. **Làm thế nào để tôi có được giấy phép miễn phí cho Aspose.Imaging?**
-   - Yêu cầu cấp giấy phép tạm thời từ [Trang web của Aspose](https://purchase.aspose.com/temporary-license/).
+**Làm thế nào để tôi có được giấy phép miễn phí cho Aspose.Imaging?**  
+Yêu cầu cấp giấy phép tạm thời từ [Trang web của Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **Aspose.Imaging có thể xử lý các định dạng hình ảnh khác ngoài WebP và GIF không?**
-   - Có, nó hỗ trợ nhiều định dạng bao gồm JPEG, PNG, BMP, TIFF, v.v.
+**Aspose.Imaging có thể xử lý các định dạng hình ảnh khác ngoài WebP và GIF không?**  
+Có, nó hỗ trợ nhiều định dạng bao gồm JPEG, PNG, BMP, TIFF, v.v.
 
-4. **Tôi phải làm gì nếu ứng dụng của tôi gặp sự cố trong quá trình xử lý hình ảnh?**
-   - Đảm bảo quản lý bộ nhớ phù hợp bằng cách sử dụng `using` các câu lệnh và kiểm tra các ngoại lệ trong mã của bạn.
+**Tôi phải làm gì nếu ứng dụng của tôi gặp sự cố trong quá trình xử lý hình ảnh?**  
+Đảm bảo quản lý bộ nhớ phù hợp bằng cách sử dụng `using` các câu lệnh và kiểm tra các ngoại lệ trong mã của bạn.
 
-5. **Làm thế nào tôi có thể cải thiện tốc độ chuyển đổi hình ảnh bằng Aspose.Imaging?**
-   - Sử dụng xử lý hàng loạt và hoạt động không đồng bộ để nâng cao hiệu suất.
+**Làm thế nào tôi có thể cải thiện tốc độ chuyển đổi hình ảnh bằng Aspose.Imaging?**  
+Sử dụng xử lý hàng loạt và hoạt động không đồng bộ để nâng cao hiệu suất.
 
 ## Tài nguyên
 

@@ -157,16 +157,20 @@ Bây giờ bạn đã nắm vững những điều cơ bản về tải, chuyể
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging dành cho .NET là gì?**
-   - Đây là thư viện xử lý hình ảnh toàn diện, bao gồm chuyển đổi định dạng và chỉnh sửa.
-2. **Tôi có thể sử dụng Aspose.Imaging cho mục đích thương mại không?**
-   - Có, hãy mua giấy phép để sử dụng cho mục đích thương mại mà không bị hạn chế.
-3. **Làm thế nào để xử lý hình ảnh lớn bằng Aspose.Imaging?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng và cân nhắc xử lý hàng loạt.
-4. **Có hỗ trợ các định dạng hình ảnh khác ngoài TIFF không?**
-   - Chắc chắn rồi! Aspose.Imaging hỗ trợ nhiều định dạng khác nhau bao gồm JPEG, PNG, BMP, v.v.
-5. **Nếu độ phân giải không khớp hoàn toàn sau khi gọi thì sao? `AlignResolutions()`?**
-   - Kiểm tra thuộc tính của tệp đầu vào và đảm bảo nó đáp ứng các yêu cầu cơ bản; tham khảo diễn đàn hỗ trợ để biết các vấn đề phức tạp.
+**Aspose.Imaging dành cho .NET là gì?**  
+Đây là thư viện xử lý hình ảnh toàn diện, bao gồm chuyển đổi định dạng và chỉnh sửa.
+
+**Tôi có thể sử dụng Aspose.Imaging cho mục đích thương mại không?**  
+Có, hãy mua giấy phép để sử dụng cho mục đích thương mại mà không bị hạn chế.
+
+**Làm thế nào để xử lý hình ảnh lớn bằng Aspose.Imaging?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng và cân nhắc xử lý hàng loạt.
+
+**Có hỗ trợ các định dạng hình ảnh khác ngoài TIFF không?**  
+Chắc chắn rồi! Aspose.Imaging hỗ trợ nhiều định dạng khác nhau bao gồm JPEG, PNG, BMP, v.v.
+
+**Nếu độ phân giải không khớp hoàn toàn sau khi gọi thì sao? `AlignResolutions()`?**  
+Kiểm tra thuộc tính của tệp đầu vào và đảm bảo nó đáp ứng các yêu cầu cơ bản; tham khảo diễn đàn hỗ trợ để biết các vấn đề phức tạp.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/imaging/net/)

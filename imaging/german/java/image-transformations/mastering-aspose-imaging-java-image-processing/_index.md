@@ -164,17 +164,16 @@ for (int hint : textRenderingHints) {
 **5. Wo finde ich detailliertere Beispiele für Aspose.Imaging‑Funktionen?**  
    - Besuchen Sie das [Aspose.Imaging GitHub‑Repository](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) für umfassende Code‑Beispiele und Anwendungsfälle.
 
-## Häufig gestellte Fragen
+**Wie kann ich SVG in ein Rasterbild in Java konvertieren?**  
+Verwenden Sie die passende `SvgRasterizationOptions`‑Klasse, setzen Sie die gewünschten Abmessungen undngOptions`.
 
-**Q: Wie kann ich SVG in ein Rasterbild in Java konvertieren?**  
-A: Verwenden Sie die passende `SvgRasterizationOptions`‑Klasse, setzen Sie die gewünschten Abmessungen undngOptions`.
-
-**Q: Was ist der beste Weg, ein Bild in Java als PNG zu speichern?**  
-A: Konfigurieren Sie eine `PngOptions`‑Instanz, weisen Sie ggf. Vektor‑Rasterisierungs‑Optionen zu und rufen Sie `image.save("output**Q: Unterstützt Aspose.Imaging mehrseitige PDFs?**  
+**Was ist der beste Weg, ein Bild in Java als PNG zu speichern?**  
+Konfigurieren Sie eine `PngOptions`‑Instanz, weisen Sie ggf. Vektor‑Rasterisierungs‑Optionen zu und rufen Sie `image.save("output**Q: Unterstützt Aspose.Imaging mehrseitige PDFs?**  
 A: Ja, Sie können mehrseitige Dokumente laden und jede Seite einzeln mit den bereitgestellten Rasterisierungs‑Optionen verarbeiten.
 
-**Q: Kann ich DPI‑Einstellungen während der Rasterisierung anpassen?**  
-A: Absolut – setzen Sie die Eigenschaften `ResolutionX` und `ResolutionY` in den Rasterisierungs‑Option DPI zu steuern.
+**Kann ich DPI‑Einstellungen während der Rasterisierung anpassen?**  
+Absolut – setzen Sie die Eigenschaften `ResolutionX` und `ResolutionY` in den Rasterisierungs‑Option DPI zu steuern.
 
-**Q: mit:** Aspose.Imaging 25.5 für Java  
+**mit:**  
+Aspose.Imaging 25.5 für Java
 **Autor:** Aspose  

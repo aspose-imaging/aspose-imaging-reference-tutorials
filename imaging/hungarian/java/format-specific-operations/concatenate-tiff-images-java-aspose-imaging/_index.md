@@ -198,20 +198,20 @@ Most már rendelkezik egy teljes, termelésre kész módszerrel a **több TIFF f
 
 ## Gyakran Ismételt Kérdések
 
-1. **Mik a előfeltételek az Aspose.Imaging Java használatához?**  
-   Szüksége van JDK 8+ és alap Java ismeretekre; egy Maven‑kompatibilis IDE ajánlott.
+**Mik a előfeltételek az Aspose.Imaging Java használatához?**  
+Szüksége van JDK 8+ és alap Java ismeretekre; egy Maven‑kompatibilis IDE ajánlott.
 
-2. **Használhatom az Aspose.Imaging-et licenc nélkül?**  
-   Igen, elérhető egy ingyenes próba, de korlátozza a kiértékelést, például vízjelek és korlátozott oldalszámok.
+**Használhatom az Aspose.Imaging-et licenc nélkül?**  
+Igen, elérhető egy ingyenes próba, de korlátozza a kiértékelést, például vízjelek és korlátozott oldalszámok.
 
-3. **Hogyan kezeljem hatékonyan a nagy TIFF fájlokat?**  
-   Használja a könyvtár streaming API-ját, növelje a JVM heap méretét ha szükséges, és dolgozzon a fájlokkal kötegekben.
+**Hogyan kezeljem hatékonyan a nagy TIFF fájlokat?**  
+Használja a könyvtár streaming API-ját, növelje a JVM heap méretét ha szükséges, és dolgozzon a fájlokkal kötegekben.
 
-4. **Lehet testre szabni a TIFF képek tömörítési típusát?**  
-   Teljesen – állítsa be a `TiffOptions.setCompression`‑t `LZW`, `CCITT4`, `Deflate` vagy `None` értékre, ahogy szükséges.
+**Lehet testre szabni a TIFF képek tömörítési típusát?**  
+Teljesen – állítsa be a `TiffOptions.setCompression`‑t `LZW`, `CCITT4`, `Deflate` vagy `None` értékre, ahogy szükséges.
 
-5. **Milyen gyakori problémák merülnek fel a TIFF keretek összefűzésekor?**  
-   Hibás fájlútvonalak, nem egyező képméretek vagy nem támogatott színtér okozhat hibákat; mindig ellenőrizze a forrásfájlokat az egyesítés előtt.
+**Milyen gyakori problémák merülnek fel a TIFF keretek összefűzésekor?**  
+Hibás fájlútvonalak, nem egyező képméretek vagy nem támogatott színtér okozhat hibákat; mindig ellenőrizze a forrásfájlokat az egyesítés előtt.
 
 **További Kérdések és Válaszok**
 

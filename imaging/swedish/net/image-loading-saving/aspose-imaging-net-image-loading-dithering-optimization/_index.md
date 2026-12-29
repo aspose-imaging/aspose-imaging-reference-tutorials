@@ -137,16 +137,20 @@ Redo att komma igång? Fördjupa dig i att implementera dessa lösningar och se 
 
 ## FAQ-sektion
 
-1. **Vad är minnesoptimering vid bildinläsning?**
-   - Det innebär att man sätter gränser för minnesanvändningen under bildbehandling för att förbättra effektiviteten.
-2. **Hur förbättrar dithering bildkvaliteten?**
-   - Dithering hjälper till att simulera färger som inte finns i bildens palett, vilket förbättrar den visuella återgivningen.
-3. **Kan jag använda Aspose.Imaging för kommersiella projekt?**
-   - Ja, men du behöver en giltig licens för långvarig användning.
-4. **Vilka är några vanliga problem när man laddar bilder med minnesbegränsningar?**
-   - Vanliga problem inkluderar felaktiga filsökvägar och otillräckliga buffertstorlekar.
-5. **Hur felsöker jag ditheringfel i Aspose.Imaging?**
-   - Säkerställ att bildformatet stöder de avsedda färgtransformationerna och verifiera algoritmkompatibilitet.
+**Vad är minnesoptimering vid bildinläsning?**  
+Det innebär att man sätter gränser för minnesanvändningen under bildbehandling för att förbättra effektiviteten.
+
+**Hur förbättrar dithering bildkvaliteten?**  
+Dithering hjälper till att simulera färger som inte finns i bildens palett, vilket förbättrar den visuella återgivningen.
+
+**Kan jag använda Aspose.Imaging för kommersiella projekt?**  
+Ja, men du behöver en giltig licens för långvarig användning.
+
+**Vilka är några vanliga problem när man laddar bilder med minnesbegränsningar?**  
+Vanliga problem inkluderar felaktiga filsökvägar och otillräckliga buffertstorlekar.
+
+**Hur felsöker jag ditheringfel i Aspose.Imaging?**  
+Säkerställ att bildformatet stöder de avsedda färgtransformationerna och verifiera algoritmkompatibilitet.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Imaging .NET-dokumentation](https://reference.aspose.com/imaging/net/)

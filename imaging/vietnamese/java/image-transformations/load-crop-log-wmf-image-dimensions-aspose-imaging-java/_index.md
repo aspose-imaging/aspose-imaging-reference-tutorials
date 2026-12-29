@@ -141,20 +141,20 @@ Các bước tiếp theo có thể bao gồm khám phá các định dạng hìn
 
 ## Phần Câu hỏi thường gặp
 
-1. **Công dụng chính của hình ảnh WMF là gì?**
-   - Tệp WMF thường được sử dụng cho đồ họa vector trong các hệ thống chạy trên Windows.
+**Công dụng chính của hình ảnh WMF là gì?**  
+Tệp WMF thường được sử dụng cho đồ họa vector trong các hệ thống chạy trên Windows.
 
-2. **Làm thế nào để xử lý khối lượng hình ảnh lớn một cách hiệu quả?**
-   - Xử lý chúng theo nhóm nhỏ hơn và đảm bảo giải phóng tài nguyên kịp thời.
+**Làm thế nào để xử lý khối lượng hình ảnh lớn một cách hiệu quả?**  
+Xử lý chúng theo nhóm nhỏ hơn và đảm bảo giải phóng tài nguyên kịp thời.
 
-3. **Aspose.Imaging có thể xử lý các định dạng hình ảnh khác không?**
-   - Có, nó hỗ trợ nhiều định dạng khác nhau như PNG, JPEG, BMP, v.v.
+**Aspose.Imaging có thể xử lý các định dạng hình ảnh khác không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau như PNG, JPEG, BMP, v.v.
 
-4. **Tôi phải làm gì nếu diện tích cắt không như mong đợi?**
-   - Kiểm tra lại tọa độ hình chữ nhật để đảm bảo chúng nhắm đúng vào phần hình ảnh.
+**Tôi phải làm gì nếu diện tích cắt không như mong đợi?**  
+Kiểm tra lại tọa độ hình chữ nhật để đảm bảo chúng nhắm đúng vào phần hình ảnh.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Imaging ở đâu?**
-   - Thăm nom [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Imaging ở đâu?**  
+Thăm nom [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 

@@ -181,20 +181,20 @@ Envisagez d'expérimenter différents formats d'image et d'explorer des biblioth
 
 ## Section FAQ
 
-**Q1 : Puis-je utiliser Aspose.Imaging pour d’autres formats d’image ?**
-- Oui, Aspose.Imaging prend en charge une large gamme de formats d'image au-delà de DICOM et PNG.
+**Q1: Puis-je utiliser Aspose.Imaging pour d’autres formats d’image ?**  
+Oui, Aspose.Imaging prend en charge une large gamme de formats d'image au-delà de DICOM et PNG.
 
-**Q2 : Comment gérer les erreurs lors du chargement des images ?**
-- Utilisez les blocs try-catch pour gérer efficacement les exceptions pendant le processus de chargement de l'image.
+**Q2: Comment gérer les erreurs lors du chargement des images ?**  
+Utilisez les blocs try-catch pour gérer efficacement les exceptions pendant le processus de chargement de l'image.
 
-**Q3 : Existe-t-il un support pour le traitement par lots des fichiers DICOM ?**
-- Le traitement par lots peut être mis en œuvre en itérant sur un répertoire de fichiers DICOM à l'aide de techniques de gestion de fichiers Java standard.
+**Q3: Existe-t-il un support pour le traitement par lots des fichiers DICOM ?**  
+Le traitement par lots peut être mis en œuvre en itérant sur un répertoire de fichiers DICOM à l'aide de techniques de gestion de fichiers Java standard.
 
-**Q4 : Quels sont les coûts de licence pour Aspose.Imaging ?**
-- Les détails des licences et les informations sur les prix peuvent être trouvés sur le [Page d'achat Aspose](https://purchase.aspose.com/buy).
+**Q4: Quels sont les coûts de licence pour Aspose.Imaging ?**  
+Les détails des licences et les informations sur les prix peuvent être trouvés sur le [Page d'achat Aspose](https://purchase.aspose.com/buy).
 
-**Q5 : Existe-t-il une configuration système requise pour exécuter Aspose.Imaging ?**
-- Assurez-vous d'avoir installé un JDK compatible. Aucune contrainte de système d'exploitation spécifique n'est imposée, ce qui le rend polyvalent sur différentes plateformes.
+**Q5: Existe-t-il une configuration système requise pour exécuter Aspose.Imaging ?**  
+Assurez-vous d'avoir installé un JDK compatible. Aucune contrainte de système d'exploitation spécifique n'est imposée, ce qui le rend polyvalent sur différentes plateformes.
 
 ## Ressources
 

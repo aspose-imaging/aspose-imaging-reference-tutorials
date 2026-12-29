@@ -142,20 +142,20 @@ Ontdek meer functies van Aspose.Imaging of integreer deze mogelijkheden in uw be
 
 ## FAQ-sectie
 
-1. **Wat is het verschil tussen het kopiëren en hernoemen van een TIFF-bestand?**  
-   Als u kopieert, wordt er een exacte kopie gemaakt. Als u de naam wijzigt, wordt er een nieuwe naam gemaakt voor een betere organisatie, zonder dat de inhoud wordt gewijzigd.
+**Wat is het verschil tussen het kopiëren en hernoemen van een TIFF-bestand?**  
+Als u kopieert, wordt er een exacte kopie gemaakt. Als u de naam wijzigt, wordt er een nieuwe naam gemaakt voor een betere organisatie, zonder dat de inhoud wordt gewijzigd.
 
-2. **Kan ik andere afbeeldingformaten wijzigen met Aspose.Imaging .NET?**  
-   Ja, het ondersteunt verschillende formaten, waaronder JPEG, PNG, GIF, BMP en meer.
+**Kan ik andere afbeeldingformaten wijzigen met Aspose.Imaging .NET?**  
+Ja, het ondersteunt verschillende formaten, waaronder JPEG, PNG, GIF, BMP en meer.
 
-3. **Hoe verwerk ik grote TIFF-bestanden efficiënt?**  
-   Gebruik de geheugenbeheerfuncties van Aspose.Imaging om grote afbeeldingen te verwerken zonder dat hierbij teveel bronnen worden verbruikt.
+**Hoe verwerk ik grote TIFF-bestanden efficiënt?**  
+Gebruik de geheugenbeheerfuncties van Aspose.Imaging om grote afbeeldingen te verwerken zonder dat hierbij teveel bronnen worden verbruikt.
 
-4. **Is er een manier om meerdere TIFF-afbeeldingen batchgewijs te verwerken?**  
-   Ja, implementeer lussen of parallelle verwerking voor het verwerken van batches afbeeldingen.
+**Is er een manier om meerdere TIFF-afbeeldingen batchgewijs te verwerken?**  
+Ja, implementeer lussen of parallelle verwerking voor het verwerken van batches afbeeldingen.
 
-5. **Wat als ik fouten tegenkom tijdens het wijzigen van de afbeelding?**  
-   Controleer de bestandsrechten en zorg ervoor dat alle paden correct zijn. Raadpleeg de documentatie van Aspose voor tips voor probleemoplossing.
+**Wat als ik fouten tegenkom tijdens het wijzigen van de afbeelding?**  
+Controleer de bestandsrechten en zorg ervoor dat alle paden correct zijn. Raadpleeg de documentatie van Aspose voor tips voor probleemoplossing.
 
 ## Bronnen
 - [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/)

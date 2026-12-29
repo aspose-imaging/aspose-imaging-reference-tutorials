@@ -218,20 +218,20 @@ Sepanjang panduan ini, kami telah membahas cara memuat gambar secara efektif, me
 
 ## Bagian FAQ
 
-1. **Apa itu tanda air teks?**
-   - Tanda air teks adalah hamparan teks pada gambar yang digunakan untuk pencitraan merek atau perlindungan terhadap penggunaan tidak sah.
-   
-2. **Bagaimana cara mengubah ukuran font tanda air saya?**
-   - Sesuaikan `Font` parameter konstruktor objek untuk menambah atau mengurangi ukuran.
+**Apa itu tanda air teks?**  
+Tanda air teks adalah hamparan teks pada gambar yang digunakan untuk pencitraan merek atau perlindungan terhadap penggunaan tidak sah.
 
-3. **Bisakah saya menambahkan beberapa tanda air ke satu gambar?**
-   - Ya, dengan mengulangi operasi menggambar dengan posisi dan gaya yang berbeda untuk setiap tanda air.
+**Bagaimana cara mengubah ukuran font tanda air saya?**  
+Sesuaikan `Font` parameter konstruktor objek untuk menambah atau mengurangi ukuran.
 
-4. **Berapa tingkat opasitas terbaik untuk tanda air?**
-   - Tingkat opasitas bergantung pada preferensi Anda; namun, 50-100 biasanya cukup untuk visibilitas tanpa menutupi konten utama.
+**Bisakah saya menambahkan beberapa tanda air ke satu gambar?**  
+Ya, dengan mengulangi operasi menggambar dengan posisi dan gaya yang berbeda untuk setiap tanda air.
 
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.Imaging?**
-   - Mengunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/java/) untuk panduan terperinci dan referensi API.
+**Berapa tingkat opasitas terbaik untuk tanda air?**  
+Tingkat opasitas bergantung pada preferensi Anda; namun, 50-100 biasanya cukup untuk visibilitas tanpa menutupi konten utama.
+
+**Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.Imaging?**  
+Mengunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/java/) untuk panduan terperinci dan referensi API.
 
 ## Sumber daya
 

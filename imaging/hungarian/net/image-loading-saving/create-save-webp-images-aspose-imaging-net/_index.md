@@ -162,20 +162,20 @@ Készen állsz arra, hogy továbbfejleszd a képességeidet? Alkalmazd ezeket a 
 
 ## GYIK szekció
 
-1. **Mi az a WebP, és miért érdemes használni?**
-   - WebP egy modern képformátum, amely kiváló tömörítést biztosít a weben található képek számára a minőség feláldozása nélkül.
+**Mi az a WebP, és miért érdemes használni?**  
+WebP egy modern képformátum, amely kiváló tömörítést biztosít a weben található képek számára a minőség feláldozása nélkül.
 
-2. **Hogyan telepíthetem az Aspose.Imaging for .NET-et?**
-   - A csomag projekthez való hozzáadásához használd a .NET CLI-t vagy a Package Manager Console-t.
+**Hogyan telepíthetem az Aspose.Imaging for .NET-et?**  
+A csomag projekthez való hozzáadásához használd a .NET CLI-t vagy a Package Manager Console-t.
 
-3. **Ingyenesen használhatom az Aspose.Imaging-et?**
-   - Igen, ingyenes próbaverzióval kezdheted, és felfedezheted a funkcióit.
+**Ingyenesen használhatom az Aspose.Imaging-et?**  
+Igen, ingyenes próbaverzióval kezdheted, és felfedezheted a funkcióit.
 
-4. **Mi a pufferméret-tipp a WebP beállításokban?**
-   - Szabályozza a memóriahasználatot a képfeldolgozás során, segítve a teljesítmény optimalizálását.
+**Mi a pufferméret-tipp a WebP beállításokban?**  
+Szabályozza a memóriahasználatot a képfeldolgozás során, segítve a teljesítmény optimalizálását.
 
-5. **Hogyan oldhatom meg a képfájl-létrehozással kapcsolatos problémákat?**
-   - Ellenőrizze a könyvtárak elérési útját, győződjön meg arról, hogy elegendő memória áll rendelkezésre, és szükség szerint állítsa be a pufferméreteket.
+**Hogyan oldhatom meg a képfájl-létrehozással kapcsolatos problémákat?**  
+Ellenőrizze a könyvtárak elérési útját, győződjön meg arról, hogy elegendő memória áll rendelkezésre, és szükség szerint állítsa be a pufferméreteket.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Imaging .NET dokumentáció](https://reference.aspose.com/imaging/net/)

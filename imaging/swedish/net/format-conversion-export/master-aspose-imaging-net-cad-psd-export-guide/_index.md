@@ -154,16 +154,21 @@ Med den här guiden har du bemästrat hur du laddar och exporterar CAD-filer med
 **Nästa steg**Experimentera med olika konfigurationer eller integrera dessa funktioner i större applikationer.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Imaging?**
-   - Använd .NET CLI, Package Manager-konsolen eller NuGet-gränssnittet enligt beskrivningen ovan.
-2. **Kan jag exportera CAD-filer till andra format än PSD?**
-   - Ja, Aspose.Imaging stöder olika utdataformat; kontrollera [Aspose-dokumentation](https://reference.aspose.com/imaging/net/) för detaljer.
-3. **Vad ska jag göra om mitt program får slut på minne?**
-   - Se till att du gör dig av med föremålen med hjälp av `.Dispose()` och överväg att bearbeta bilder i mindre omgångar.
-4. **Finns det en gräns för storleken på CAD-filer jag kan bearbeta?**
-   - Bearbetning av stora filer kan kräva mer minne; optimera efter behov baserat på systemets kapacitet.
-5. **Var kan jag hitta stöd om jag stöter på problem?**
-   - Besök [Aspose Supportforum](https://forum.aspose.com/c/imaging/14) för hjälp och samhällsrådgivning.
+
+**Hur installerar jag Aspose.Imaging?**  
+Använd .NET CLI, Package Manager-konsolen eller NuGet-gränssnittet enligt beskrivningen ovan.
+
+**Kan jag exportera CAD-filer till andra format än PSD?**  
+Ja, Aspose.Imaging stöder olika utdataformat; kontrollera [Aspose-dokumentation](https://reference.aspose.com/imaging/net/) för detaljer.
+
+**Vad ska jag göra om mitt program får slut på minne?**  
+Se till att du gör dig av med föremålen med hjälp av `.Dispose()` och överväg att bearbeta bilder i mindre omgångar.
+
+**Finns det en gräns för storleken på CAD-filer jag kan bearbeta?**  
+Bearbetning av stora filer kan kräva mer minne; optimera efter behov baserat på systemets kapacitet.
+
+**Var kan jag hitta stöd om jag stöter på problem?**  
+Besök [Aspose Supportforum](https://forum.aspose.com/c/imaging/14) för hjälp och samhällsrådgivning.
 
 ## Resurser
 - **Dokumentation**Utforska hela [Aspose.Imaging .NET-dokumentation](https://reference.aspose.com/imaging/net/)

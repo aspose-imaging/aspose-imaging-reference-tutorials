@@ -193,20 +193,20 @@ W tym samouczku przyjrzeliśmy się sposobowi ładowania, przycinania i zapisywa
 
 ## Sekcja FAQ
 
-1. **Jakie jest główne zastosowanie obrazów DICOM w Javie?**
-   - Obrazy DICOM są szeroko stosowane w obrazowaniu medycznym do przechowywania i przetwarzania informacji diagnostycznych.
+**Jakie jest główne zastosowanie obrazów DICOM w Javie?**  
+Obrazy DICOM są szeroko stosowane w obrazowaniu medycznym do przechowywania i przetwarzania informacji diagnostycznych.
 
-2. **Jak rozwiązywać problemy występujące podczas ładowania plików DICOM?**
-   - Sprawdź, czy ścieżka do pliku jest prawidłowa i czy format pliku jest obsługiwany przez program Aspose.Imaging.
+**Jak rozwiązywać problemy występujące podczas ładowania plików DICOM?**  
+Sprawdź, czy ścieżka do pliku jest prawidłowa i czy format pliku jest obsługiwany przez program Aspose.Imaging.
 
-3. **Czy mogę używać Aspose.Imaging do przetwarzania wsadowego obrazów?**
-   - Tak, można przetwarzać wiele obrazów w pętli, stosując do każdego z nich te same operacje.
+**Czy mogę używać Aspose.Imaging do przetwarzania wsadowego obrazów?**  
+Tak, można przetwarzać wiele obrazów w pętli, stosując do każdego z nich te same operacje.
 
-4. **Jakie są opcje licencjonowania Aspose.Imaging?**
-   - Możesz zacząć od bezpłatnego okresu próbnego lub zakupić licencję dającą pełny dostęp do funkcji.
+**Jakie są opcje licencjonowania Aspose.Imaging?**  
+Możesz zacząć od bezpłatnego okresu próbnego lub zakupić licencję dającą pełny dostęp do funkcji.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Imaging?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/imaging/java/) oraz na ich forach wsparcia, gdzie znajdziesz dodatkowe informacje i pomoc.
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Imaging?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/imaging/java/) oraz na ich forach wsparcia, gdzie znajdziesz dodatkowe informacje i pomoc.
 
 ## Zasoby
 

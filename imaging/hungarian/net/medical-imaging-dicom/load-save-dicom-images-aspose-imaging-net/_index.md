@@ -105,16 +105,22 @@ File.Delete(Path.Combine(dataDir, "output.png"));
 Ezzel az oktatóanyaggal megtanultad, hogyan tölthetsz be és menthetsz DICOM képeket az Aspose.Imaging for .NET használatával. Ezek a funkciók különösen hasznosak az egészségügyi alkalmazásokban, mivel rugalmasabb képkezelést tesznek lehetővé.
 További felfedezéshez érdemes lehet mélyebben is elmélyülni az Aspose.Imaging könyvtár által kínált további funkciókban, például a képmanipulációban vagy a tömörítési technikákban.
 ## GYIK szekció
+
 **1. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű DICOM fájlokat?**  
-A1: Használjon memóriahatékony módszereket és folyamatos feldolgozást az erőforrások hatékony kezeléséhez.
+Használjon memóriahatékony módszereket és folyamatos feldolgozást az erőforrások hatékony kezeléséhez.
+
 **2. kérdés: Konvertálhatok más orvosi képformátumokat az Aspose.Imaging segítségével?**  
-A2: Igen, a könyvtár a DICOM-on kívül számos képformátumot támogat.
+Igen, a könyvtár a DICOM-on kívül számos képformátumot támogat.
+
 **3. kérdés: Milyen gyakori hibák fordulnak elő képek betöltésekor?**  
 3. válasz: Tipikus problémák lehetnek a helytelen fájlelérési utak és a hiányzó függőségek. Győződjön meg róla, hogy a beállítások megfelelőek.
+
 **4. kérdés: Hogyan optimalizálhatom tovább a teljesítményt nagyméretű alkalmazások esetén?**  
 4. válasz: Fontolja meg az aszinkron feldolgozás használatát és a .NET szemétgyűjtő beállításainak optimalizálását.
+
 **5. kérdés: Támogatja az Aspose.Imaging a felhőalapú környezeteket?**  
-V5: Igen, az Aspose.Imaging támogatja a felhőalapú környezeteket, lehetővé téve a különféle SaaS platformokba való integrációt.
+Igen, az Aspose.Imaging támogatja a felhőalapú környezeteket, lehetővé téve a különféle SaaS platformokba való integrációt.
+
 ## Erőforrás
 - [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/)
 - [Aspose.Imaging letöltése](https://releases.aspose.com/imaging/net/)

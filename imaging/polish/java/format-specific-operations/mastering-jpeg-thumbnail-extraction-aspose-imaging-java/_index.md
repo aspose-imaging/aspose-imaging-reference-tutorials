@@ -175,20 +175,20 @@ Gotowy do rozpoczęcia wdrażania? Przejdź do [Dokumentacja Aspose.Imaging](htt
 
 ## Sekcja FAQ
 
-1. **Jaka jest najnowsza wersja Aspose.Imaging dla Java?**  
-   - W chwili pisania tego tekstu najnowszą wersją jest 25.5, ale sprawdzaj oficjalną stronę, aby być na bieżąco z aktualizacjami.
+**Jaka jest najnowsza wersja Aspose.Imaging dla Java?**  
+W chwili pisania tego tekstu najnowszą wersją jest 25.5, ale sprawdzaj oficjalną stronę, aby być na bieżąco z aktualizacjami.
 
-2. **Jak efektywnie obsługiwać duże pliki obrazów w Javie?**  
-   - Stosuj techniki oszczędzające pamięć, takie jak przetwarzanie obrazów w blokach i ostrożne zarządzanie zasobami.
+**Jak efektywnie obsługiwać duże pliki obrazów w Javie?**  
+Stosuj techniki oszczędzające pamięć, takie jak przetwarzanie obrazów w blokach i ostrożne zarządzanie zasobami.
 
-3. **Czy Aspose.Imaging można używać z innymi frameworkami Java?**  
-   - Tak, dobrze integruje się ze Spring Boot, Java EE i innymi.
+**Czy Aspose.Imaging można używać z innymi frameworkami Java?**  
+Tak, dobrze integruje się ze Spring Boot, Java EE i innymi.
 
-4. **Jakie są opcje licencji dla Aspose.Imaging?**  
-   - Możesz uzyskać tymczasową licencję na potrzeby ewaluacji lub zakupić pełną licencję do użytku produkcyjnego.
+**Jakie są opcje licencji dla Aspose.Imaging?**  
+Możesz uzyskać tymczasową licencję na potrzeby ewaluacji lub zakupić pełną licencję do użytku produkcyjnego.
 
-5. **Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**  
-   - Odwiedź [Forum Aspose](https://forum.aspose.com/c/imaging/14) o wsparcie społeczności i władz.
+**Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**  
+Odwiedź [Forum Aspose](https://forum.aspose.com/c/imaging/14) o wsparcie społeczności i władz.
 
 ## Zasoby
 

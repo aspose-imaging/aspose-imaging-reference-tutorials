@@ -172,20 +172,20 @@ Prêt à propulser vos projets Java au niveau supérieur ? Lancez-vous dès auj
 
 ## Section FAQ
 
-1. **Comment résoudre les erreurs « Image non trouvée » ?**
-   - Assurez-vous que les chemins d’accès aux fichiers sont correctement spécifiés et accessibles.
-  
-2. **Aspose.Imaging peut-il gérer d'autres formats d'image en dehors de SVG ?**
-   - Oui, il prend en charge une large gamme de formats, notamment JPEG, PNG, BMP, etc.
+**Comment résoudre les erreurs « Image non trouvée » ?**  
+Assurez-vous que les chemins d’accès aux fichiers sont correctement spécifiés et accessibles.
 
-3. **Que dois-je faire si la bibliothèque ne se charge pas correctement dans mon projet ?**
-   - Vérifiez que la configuration de votre outil de build (Maven/Gradle) est correcte et que les dépendances sont résolues.
+**Aspose.Imaging peut-il gérer d'autres formats d'image en dehors de SVG ?**  
+Oui, il prend en charge une large gamme de formats, notamment JPEG, PNG, BMP, etc.
 
-4. **Comment puis-je optimiser les performances lors du traitement d’images volumineuses ?**
-   - Envisagez d’utiliser la compression d’image, le traitement par blocs ou les capacités multithreading de Java.
+**Que dois-je faire si la bibliothèque ne se charge pas correctement dans mon projet ?**  
+Vérifiez que la configuration de votre outil de build (Maven/Gradle) est correcte et que les dépendances sont résolues.
 
-5. **L’utilisation d’Aspose.Imaging pour Java est-elle payante ?**
-   - Un essai gratuit est disponible. Pour une utilisation prolongée, l'achat d'une licence peut être nécessaire.
+**Comment puis-je optimiser les performances lors du traitement d’images volumineuses ?**  
+Envisagez d’utiliser la compression d’image, le traitement par blocs ou les capacités multithreading de Java.
+
+**L’utilisation d’Aspose.Imaging pour Java est-elle payante ?**  
+Un essai gratuit est disponible. Pour une utilisation prolongée, l'achat d'une licence peut être nécessaire.
 
 ## Ressources
 

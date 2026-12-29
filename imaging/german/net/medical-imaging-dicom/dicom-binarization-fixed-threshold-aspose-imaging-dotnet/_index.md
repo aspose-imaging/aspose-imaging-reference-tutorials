@@ -150,20 +150,20 @@ In diesem Tutorial haben wir die Implementierung der DICOM-Binarisierung mit ein
 
 ## FAQ-Bereich
 
-1. **Was ist ein fester Schwellenwert?**
-   - Eine vordefinierte Ebene, die zum Konvertieren von Graustufenbildern in ein Binärformat verwendet wird, um bestimmte Funktionen zu verbessern oder die Analyse zu vereinfachen.
+**Was ist ein fester Schwellenwert?**  
+Eine vordefinierte Ebene, die zum Konvertieren von Graustufenbildern in ein Binärformat verwendet wird, um bestimmte Funktionen zu verbessern oder die Analyse zu vereinfachen.
 
-2. **Kann ich Aspose.Imaging für .NET in kommerziellen Anwendungen verwenden?**
-   - Ja, aber Sie müssen eine Lizenz erwerben, wenn Ihr Projekt über den Umfang der kostenlosen Testversion hinausgeht.
+**Kann ich Aspose.Imaging für .NET in kommerziellen Anwendungen verwenden?**  
+Ja, aber Sie müssen eine Lizenz erwerben, wenn Ihr Projekt über den Umfang der kostenlosen Testversion hinausgeht.
 
-3. **Welche Probleme treten häufig bei der DICOM-Bildverarbeitung auf?**
-   - Falsche Dateipfade und Schwellenwerteinstellungen können zu unerwarteten Ergebnissen führen. Stellen Sie sicher, dass diese richtig konfiguriert sind.
+**Welche Probleme treten häufig bei der DICOM-Bildverarbeitung auf?**  
+Falsche Dateipfade und Schwellenwerteinstellungen können zu unerwarteten Ergebnissen führen. Stellen Sie sicher, dass diese richtig konfiguriert sind.
 
-4. **Wie behebe ich Lizenzprobleme während der Entwicklung?**
-   - Überprüfen Sie noch einmal, ob Sie Ihre Lizenz richtig angewendet haben, oder ziehen Sie den Erwerb einer temporären Lizenz für längere Testzwecke in Erwägung.
+**Wie behebe ich Lizenzprobleme während der Entwicklung?**  
+Überprüfen Sie noch einmal, ob Sie Ihre Lizenz richtig angewendet haben, oder ziehen Sie den Erwerb einer temporären Lizenz für längere Testzwecke in Erwägung.
 
-5. **Gibt es Alternativen zu Aspose.Imaging für .NET?**
-   - Während viele Bibliotheken die Bildverarbeitung übernehmen können, ist Aspose.Imaging für seinen umfassenden Funktionsumfang und seine Benutzerfreundlichkeit in der .NET-Umgebung bekannt.
+**Gibt es Alternativen zu Aspose.Imaging für .NET?**  
+Während viele Bibliotheken die Bildverarbeitung übernehmen können, ist Aspose.Imaging für seinen umfassenden Funktionsumfang und seine Benutzerfreundlichkeit in der .NET-Umgebung bekannt.
 
 ## Ressourcen
 - [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/net/)

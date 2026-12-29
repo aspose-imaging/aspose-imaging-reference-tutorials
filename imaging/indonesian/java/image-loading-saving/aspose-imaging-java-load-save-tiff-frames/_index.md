@@ -184,20 +184,20 @@ Dalam tutorial ini, kami telah membahas hal-hal penting dalam memuat, menyalin, 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Imaging untuk Java?**
-   - Ikuti panduan pengaturan menggunakan Maven, Gradle, atau unduhan langsung.
+**Bagaimana cara menginstal Aspose.Imaging untuk Java?**  
+Ikuti panduan pengaturan menggunakan Maven, Gradle, atau unduhan langsung.
 
-2. **Apa saja masalah umum saat memuat gambar TIFF?**
-   - Pastikan jalur berkas sudah benar dan Anda menangani pengecualian dengan benar untuk mengelola kesalahan terkait aliran.
+**Apa saja masalah umum saat memuat gambar TIFF?**  
+Pastikan jalur berkas sudah benar dan Anda menangani pengecualian dengan benar untuk mengelola kesalahan terkait aliran.
 
-3. **Bisakah saya memanipulasi beberapa frame sekaligus?**
-   - Ya, Aspose.Imaging mendukung pemrosesan batch frame untuk penanganan yang efisien.
+**Bisakah saya memanipulasi beberapa frame sekaligus?**  
+Ya, Aspose.Imaging mendukung pemrosesan batch frame untuk penanganan yang efisien.
 
-4. **Bagaimana cara mengoptimalkan kinerja dengan gambar besar?**
-   - Gunakan opsi streaming dan metode hemat memori yang disediakan oleh perpustakaan.
+**Bagaimana cara mengoptimalkan kinerja dengan gambar besar?**  
+Gunakan opsi streaming dan metode hemat memori yang disediakan oleh perpustakaan.
 
-5. **Di mana saya dapat menemukan dokumentasi lebih lanjut tentang manipulasi bingkai TIFF?**
-   - Mengunjungi [Dokumentasi Java Aspose.Imaging](https://reference.aspose.com/imaging/java/) untuk panduan terperinci dan referensi API.
+**Di mana saya dapat menemukan dokumentasi lebih lanjut tentang manipulasi bingkai TIFF?**  
+Mengunjungi [Dokumentasi Java Aspose.Imaging](https://reference.aspose.com/imaging/java/) untuk panduan terperinci dan referensi API.
 
 ## Sumber daya
 

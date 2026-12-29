@@ -117,20 +117,20 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Imaging for
 
 ## GYIK szekció (H2)
 
-1. **Mik azok az EXIF adatok?**
-   - Az EXIF-adatok metaadatokat tartalmaznak a fényképről, beleértve a kamera beállításait és az időbélyegeket.
+**Mik azok az EXIF adatok?**  
+Az EXIF-adatok metaadatokat tartalmaznak a fényképről, beleértve a kamera beállításait és az időbélyegeket.
 
-2. **Hogyan kezdjem el használni az Aspose.Imaging-et Java-ban?**
-   - Telepítsd a könyvtárat Maven vagy Gradle segítségével, vagy töltsd le közvetlenül az Aspose weboldaláról.
+**Hogyan kezdjem el használni az Aspose.Imaging-et Java-ban?**  
+Telepítsd a könyvtárat Maven vagy Gradle segítségével, vagy töltsd le közvetlenül az Aspose weboldaláról.
 
-3. **Ki tudom nyerni az EXIF adatokat a JPEG-től eltérő formátumokból?**
-   - Igen, de az egyes funkciók a fájlformátumok képességeitől függően változhatnak.
+**Ki tudom nyerni az EXIF adatokat a JPEG-től eltérő formátumokból?**  
+Igen, de az egyes funkciók a fájlformátumok képességeitől függően változhatnak.
 
-4. **Van-e költsége az Aspose.Imaging Java-ban való használatának?**
-   - Ingyenes próbaverzió érhető el, és szükség szerint licenceket vásárolhat.
+**Van-e költsége az Aspose.Imaging Java-ban való használatának?**  
+Ingyenes próbaverzió érhető el, és szükség szerint licenceket vásárolhat.
 
-5. **Hol találok további információt vagy támogatást?**
-   - Látogassa meg a [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/) vagy csatlakozz a közösségi fórumaikhoz támogatásért.
+**Hol találok további információt vagy támogatást?**  
+Látogassa meg a [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/) vagy csatlakozz a közösségi fórumaikhoz támogatásért.
 
 ## Erőforrás
 

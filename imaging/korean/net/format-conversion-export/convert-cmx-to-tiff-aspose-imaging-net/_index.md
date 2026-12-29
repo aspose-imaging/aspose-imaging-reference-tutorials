@@ -168,16 +168,21 @@ image.Save(outputFilePath, tiffOptions);
 이 기술을 실제로 활용해 볼 준비가 되셨나요? 지금 바로 Aspose.Imaging의 기능을 자세히 살펴보세요!
 
 ## FAQ 섹션
-1. **TIFF 형식은 무엇이고, 이미지 변환에 왜 사용하나요?**
-   - TIFF(Tagged Image File Format)는 단일 파일에서 여러 이미지를 지원하고 손실 없는 압축이 가능하기 때문에 선호됩니다.
-2. **Aspose.Imaging을 사용하여 대용량 CMX 파일을 처리하려면 어떻게 해야 하나요?**
-   - 다음과 같은 효율적인 메모리 관리 기술을 사용하세요. `using` 자원이 신속하게 방출되도록 하는 성명입니다.
-3. **Aspose.Imaging을 사용하여 다른 형식을 변환할 수 있나요?**
-   - 네, Aspose.Imaging은 변환 및 처리를 위한 다양한 이미지 형식을 지원합니다.
-4. **TIFF 파일을 변환한 후 손상된 것으로 나타나면 어떻게 해야 합니까?**
-   - 래스터화 옵션이 이미지 요구 사항과 일치하는지 확인하고 파일 경로에 오류가 있는지 확인하세요.
-5. **Aspose.Imaging에서 문제가 발생하면 지원을 받을 수 있나요?**
-   - 네, 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/imaging/14) 커뮤니티 지원을 요청하거나 지원팀에 직접 문의하세요.
+
+**TIFF 형식은 무엇이고, 이미지 변환에 왜 사용하나요?**  
+TIFF(Tagged Image File Format)는 단일 파일에서 여러 이미지를 지원하고 손실 없는 압축이 가능하기 때문에 선호됩니다.
+
+**Aspose.Imaging을 사용하여 대용량 CMX 파일을 처리하려면 어떻게 해야 하나요?**  
+다음과 같은 효율적인 메모리 관리 기술을 사용하세요. `using` 자원이 신속하게 방출되도록 하는 성명입니다.
+
+**Aspose.Imaging을 사용하여 다른 형식을 변환할 수 있나요?**  
+네, Aspose.Imaging은 변환 및 처리를 위한 다양한 이미지 형식을 지원합니다.
+
+**TIFF 파일을 변환한 후 손상된 것으로 나타나면 어떻게 해야 합니까?**  
+래스터화 옵션이 이미지 요구 사항과 일치하는지 확인하고 파일 경로에 오류가 있는지 확인하세요.
+
+**Aspose.Imaging에서 문제가 발생하면 지원을 받을 수 있나요?**  
+네, 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/imaging/14) 커뮤니티 지원을 요청하거나 지원팀에 직접 문의하세요.
 
 ## 자원
 - [Aspose.Imaging 문서](https://reference.aspose.com/imaging/net/)

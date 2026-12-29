@@ -187,20 +187,20 @@ Sebagai langkah selanjutnya, jelajahi fitur yang lebih canggih di [dokumentasi r
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengubah kedalaman warna gambar BMP saya?**
-   - Sesuaikan `BitsPerPixel` milik anda `BmpOptions`.
+**Bagaimana cara mengubah kedalaman warna gambar BMP saya?**  
+Sesuaikan `BitsPerPixel` milik anda `BmpOptions`.
 
-2. **Bisakah saya menggambar bentuk rumit menggunakan Aspose.Imaging?**
-   - Ya, gunakan `GraphicsPath` untuk menggabungkan beberapa bentuk menjadi bentuk yang rumit.
+**Bisakah saya menggambar bentuk rumit menggunakan Aspose.Imaging?**  
+Ya, gunakan `GraphicsPath` untuk menggabungkan beberapa bentuk menjadi bentuk yang rumit.
 
-3. **Apa saja masalah umum saat menggunakan HatchBrush?**
-   - Pastikan gaya dan warna kuas diatur dengan benar untuk menghindari hasil yang tidak diharapkan.
+**Apa saja masalah umum saat menggunakan HatchBrush?**  
+Pastikan gaya dan warna kuas diatur dengan benar untuk menghindari hasil yang tidak diharapkan.
 
-4. **Bagaimana cara mengelola memori secara efisien dengan gambar besar?**
-   - Buang objek gambar segera setelah diproses untuk membebaskan sumber daya.
+**Bagaimana cara mengelola memori secara efisien dengan gambar besar?**  
+Buang objek gambar segera setelah diproses untuk membebaskan sumber daya.
 
-5. **Apakah Aspose.Imaging cocok untuk aplikasi waktu nyata?**
-   - Meskipun canggih, kinerjanya bergantung pada kemampuan sistem dan kompleksitas gambar.
+**Apakah Aspose.Imaging cocok untuk aplikasi waktu nyata?**  
+Meskipun canggih, kinerjanya bergantung pada kemampuan sistem dan kompleksitas gambar.
 
 ## Sumber daya
 

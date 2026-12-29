@@ -144,20 +144,20 @@ Masz teraz narzędzia do konwersji obrazów JPEG i TIFF do formatu DICOM przy u�
 
 ## Sekcja FAQ
 
-1. **Jakie jest główne zastosowanie standardu DICOM?**
-   - Standard DICOM stosuje się w obrazowaniu medycznym do wydajnego przechowywania, wymiany i przesyłania informacji.
-   
-2. **Czy mogę konwertować obrazy bez zakupu licencji?**
-   - Tak, możesz wykorzystać bezpłatną wersję próbną Aspose.Imaging w celach testowych.
+**Jakie jest główne zastosowanie standardu DICOM?**  
+Standard DICOM stosuje się w obrazowaniu medycznym do wydajnego przechowywania, wymiany i przesyłania informacji.
 
-3. **Jak radzić sobie z błędami podczas konwersji?**
-   - Zaimplementuj w kodzie bloki try-catch, aby skutecznie zarządzać wyjątkami.
+**Czy mogę konwertować obrazy bez zakupu licencji?**  
+Tak, możesz wykorzystać bezpłatną wersję próbną Aspose.Imaging w celach testowych.
 
-4. **Jakie formaty oprócz JPEG i TIFF Aspose.Imaging może konwertować do DICOM?**
-   - Obsługuje szeroką gamę formatów obrazów, w tym BMP, PNG, GIF itp.
+**Jak radzić sobie z błędami podczas konwersji?**  
+Zaimplementuj w kodzie bloki try-catch, aby skutecznie zarządzać wyjątkami.
 
-5. **Czy Aspose.Imaging obsługuje integrację pamięci masowej w chmurze?**
-   - Tak, możesz zintegrować się z różnymi usługami w chmurze, wykorzystując możliwości biblioteki.
+**Jakie formaty oprócz JPEG i TIFF Aspose.Imaging może konwertować do DICOM?**  
+Obsługuje szeroką gamę formatów obrazów, w tym BMP, PNG, GIF itp.
+
+**Czy Aspose.Imaging obsługuje integrację pamięci masowej w chmurze?**  
+Tak, możesz zintegrować się z różnymi usługami w chmurze, wykorzystując możliwości biblioteki.
 
 ## Zasoby
 

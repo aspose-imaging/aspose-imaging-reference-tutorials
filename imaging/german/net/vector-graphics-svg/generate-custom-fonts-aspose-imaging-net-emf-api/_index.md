@@ -155,20 +155,20 @@ Sind Sie bereit, Ihre Fähigkeiten zu erweitern? Implementieren Sie diese Techni
 
 ## FAQ-Bereich
 
-1. **Was ist der Hauptzweck der Angabe benutzerdefinierter Schriftarten in EMF-Bildern?**
-   - Durch die benutzerdefinierte Schriftartdarstellung ist eine präzise Kontrolle über das Erscheinungsbild des Textes möglich, was für die Marken- und Designkonsistenz über verschiedene Medien hinweg von entscheidender Bedeutung ist.
+**Was ist der Hauptzweck der Angabe benutzerdefinierter Schriftarten in EMF-Bildern?**  
+Durch die benutzerdefinierte Schriftartdarstellung ist eine präzise Kontrolle über das Erscheinungsbild des Textes möglich, was für die Marken- und Designkonsistenz über verschiedene Medien hinweg von entscheidender Bedeutung ist.
 
-2. **Kann ich mit Aspose.Imaging jede Schriftart verwenden?**
-   - Ja, solange die Schriftartdatei in Ihrem definierten Schriftartenordner zugänglich ist und mit den Schriftartenverarbeitungsfunktionen von .NET kompatibel ist.
+**Kann ich mit Aspose.Imaging jede Schriftart verwenden?**  
+Ja, solange die Schriftartdatei in Ihrem definierten Schriftartenordner zugänglich ist und mit den Schriftartenverarbeitungsfunktionen von .NET kompatibel ist.
 
-3. **Was soll ich tun, wenn mein gerendertes Bild verzerrt aussieht?**
-   - Überprüfen Sie Schrifteigenschaften wie Größe und Glyphenindizes auf Inkonsistenzen oder Konfigurationsfehler.
+**Was soll ich tun, wenn mein gerendertes Bild verzerrt aussieht?**  
+Überprüfen Sie Schrifteigenschaften wie Größe und Glyphenindizes auf Inkonsistenzen oder Konfigurationsfehler.
 
-4. **Wie kann ich die Leistung bei der Verarbeitung einer großen Anzahl von Bildern optimieren?**
-   - Implementieren Sie Caching, nutzen Sie Streaming-Techniken und stellen Sie die ordnungsgemäße Verteilung der Ressourcen sicher, um den Speicher effizient zu verwalten.
+**Wie kann ich die Leistung bei der Verarbeitung einer großen Anzahl von Bildern optimieren?**  
+Implementieren Sie Caching, nutzen Sie Streaming-Techniken und stellen Sie die ordnungsgemäße Verteilung der Ressourcen sicher, um den Speicher effizient zu verwalten.
 
-5. **Gibt es Beschränkungen hinsichtlich der Anzahl der Schriftarten, die ich verwenden kann?**
-   - Es gibt keine inhärente Begrenzung, aber die Ressourcenverwaltung wird entscheidend, wenn Sie Ihre Schriftartennutzung erhöhen.
+**Gibt es Beschränkungen hinsichtlich der Anzahl der Schriftarten, die ich verwenden kann?**  
+Es gibt keine inhärente Begrenzung, aber die Ressourcenverwaltung wird entscheidend, wenn Sie Ihre Schriftartennutzung erhöhen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

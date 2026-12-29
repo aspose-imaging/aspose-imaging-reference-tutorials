@@ -130,20 +130,20 @@ Sẵn sàng triển khai giải pháp này? Hãy bắt đầu thử nghiệm v�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Công dụng chính của Aspose.Imaging trong Java là gì?**
-   - Nó đơn giản hóa các tác vụ xử lý hình ảnh phức tạp trong các ứng dụng Java.
+**Công dụng chính của Aspose.Imaging trong Java là gì?**  
+Nó đơn giản hóa các tác vụ xử lý hình ảnh phức tạp trong các ứng dụng Java.
 
-2. **Làm thế nào để đảm bảo khả năng tương thích trên nhiều định dạng hình ảnh khác nhau?**
-   - Sử dụng kiểm tra có điều kiện để áp dụng các hoạt động cụ thể theo định dạng như đã trình bày.
+**Làm thế nào để đảm bảo khả năng tương thích trên nhiều định dạng hình ảnh khác nhau?**  
+Sử dụng kiểm tra có điều kiện để áp dụng các hoạt động cụ thể theo định dạng như đã trình bày.
 
-3. **Tôi có thể tích hợp Aspose.Imaging với các dịch vụ đám mây không?**
-   - Có, có thể kết hợp với lưu trữ đám mây để tạo ra giải pháp có khả năng mở rộng.
+**Tôi có thể tích hợp Aspose.Imaging với các dịch vụ đám mây không?**  
+Có, có thể kết hợp với lưu trữ đám mây để tạo ra giải pháp có khả năng mở rộng.
 
-4. **Yêu cầu hệ thống để sử dụng Aspose.Imaging là gì?**
-   - Bộ công cụ phát triển Java (JDK) và IDE tương thích.
+**Yêu cầu hệ thống để sử dụng Aspose.Imaging là gì?**  
+Bộ công cụ phát triển Java (JDK) và IDE tương thích.
 
-5. **Có hỗ trợ nào để khắc phục sự cố không?**
-   - Thăm nom [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14) để được hỗ trợ.
+**Có hỗ trợ nào để khắc phục sự cố không?**  
+Thăm nom [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14) để được hỗ trợ.
 
 ## Tài nguyên
 

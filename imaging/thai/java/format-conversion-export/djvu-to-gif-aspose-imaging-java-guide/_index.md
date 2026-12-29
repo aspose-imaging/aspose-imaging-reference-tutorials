@@ -224,20 +224,20 @@ image.save("YOUR_OUTPUT_DIRECTORY/ConvertDjvuPagesToGif_out.gif", exportOptions)
 
 ## ส่วนคำถามที่พบบ่อย
 
-1. **Aspose.Imaging for Java ใช้ทำอะไร?**  
-   เป็นไลบรารีที่ออกแบบมาสำหรับการประมวลผลและแปลงภาพขั้นสูงในหลายรูปแบบไฟล์.
+**Aspose.Imaging for Java ใช้ทำอะไร?**  
+เป็นไลบรารีที่ออกแบบมาสำหรับการประมวลผลและแปลงภาพขั้นสูงในหลายรูปแบบไฟล์.
 
-2. **ฉันจะขอรับใบอนุญาตทดลองใช้ฟรีสำหรับ Aspose.Imaging ได้อย่างไร?**  
-   Visit the [Aspose website](https://purchase.aspose.com/temporary-license/) to apply for a temporary license.
+**ฉันจะขอรับใบอนุญาตทดลองใช้ฟรีสำหรับ Aspose.Imaging ได้อย่างไร?**  
+Visit the [Aspose website](https://purchase.aspose.com/temporary-license/) to apply for a temporary license.
 
-3. **ปัญหาทั่วไปที่พบเมื่อแปลงภาพด้วย Aspose.Imaging มีอะไรบ้าง?**  
-   ความท้าทายทั่วไปรวมถึงการจัดการการใช้หน่วยความจำและการตรวจสอบให้แน่ใจว่าการติดตั้ง dependencies ถูกต้อง.
+**ปัญหาทั่วไปที่พบเมื่อแปลงภาพด้วย Aspose.Imaging มีอะไรบ้าง?**  
+ความท้าทายทั่วไปรวมถึงการจัดการการใช้หน่วยความจำและการตรวจสอบให้แน่ใจว่าการติดตั้ง dependencies ถูกต้อง.
 
-4. **ฉันสามารถแปลงรูปแบบภาพอื่นด้วย Aspose.Imaging ได้หรือไม่?**  
-   ใช่, รองรับรูปแบบไฟล์ภาพหลากหลายนอกเหนือจาก DjVu และ GIF.
+**ฉันสามารถแปลงรูปแบบภาพอื่นด้วย Aspose.Imaging ได้หรือไม่?**  
+ใช่, รองรับรูปแบบไฟล์ภาพหลากหลายนอกเหนือจาก DjVu และ GIF.
 
-5. **ฉันจะหาเอกสารรายละเอียดเพิ่มเติมเกี่ยวกับคุณสมบัติของ Aspose.Imaging ได้จากที่ไหน?**  
-   Detailed information is available in the [Aspose.Imaging for Java Documentation](https://reference.aspose.com/imaging/java/).
+**ฉันจะหาเอกสารรายละเอียดเพิ่มเติมเกี่ยวกับคุณสมบัติของ Aspose.Imaging ได้จากที่ไหน?**  
+Detailed information is available in the [Aspose.Imaging for Java Documentation](https://reference.aspose.com/imaging/java/).
 
 **Additional Questions**
 

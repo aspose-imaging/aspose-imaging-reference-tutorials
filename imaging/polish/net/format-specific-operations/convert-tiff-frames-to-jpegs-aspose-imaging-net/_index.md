@@ -218,7 +218,8 @@ Teraz wiesz, jak skutecznie konwertować klatki TIFF na JPEG za pomocą Aspose.I
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Imaging dla .NET?**
-   - To potężna biblioteka, która upraszcza manipulację obrazami, w tym zadania związane z konwersją i edycją.
-2. **Czy mogę konwertować obrazy TIFF do formatów innych niż JPEG za pomocą Aspose.Imaging?**
-   - Tak, Aspose.Imaging obsługuje szeroką gamę formatów obrazów na potrzeby konwersji.
+**Czym jest Aspose.Imaging dla .NET?**  
+To potężna biblioteka, która upraszcza manipulację obrazami, w tym zadania związane z konwersją i edycją.
+
+**Czy mogę konwertować obrazy TIFF do formatów innych niż JPEG za pomocą Aspose.Imaging?**  
+Tak, Aspose.Imaging obsługuje szeroką gamę formatów obrazów na potrzeby konwersji.

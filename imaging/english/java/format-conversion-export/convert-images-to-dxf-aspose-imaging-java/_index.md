@@ -162,23 +162,6 @@ Utils.deleteFile(outDir + "output.dxf");
 | **Text appears as blocks** | Set `options.setTextAsLines(true)` and `options.setConvertTextBeziers(true)` to improve text rendering. |
 | **Out‑of‑Memory errors** | Increase JVM heap size or process images in smaller chunks. |
 
-## FAQ Section
-
-1. **Can I use Aspose.Imaging with other file formats?**  
-   - Yes! Aspose.Imaging supports dozens of raster and vector formats beyond DXF.
-
-2. **What if my image doesn't convert properly?**  
-   - Double‑check the DXF options and confirm that the source image type is supported.
-
-3. **How do I handle large batches of images?**  
-   - Wrap the sample code in a loop and reuse a single `DxfOptions` instance to improve performance.
-
-4. **Is there a limit to the size of images I can convert?**  
-   - The limit is bound by available JVM memory; allocate more heap for larger files.
-
-5. **Can I customize DXF output further?**  
-   - Absolutely. Explore additional properties of `DxfOptions` such as `setExportLayers` and `setExportText`.
-
 ## Frequently Asked Questions
 
 **Q: Does this method work for PNG or JPEG files?**  
@@ -192,6 +175,21 @@ A: Create a list of file paths and iterate over the loading, option configuratio
 
 **Q: Do I need a separate license for each deployment environment?**  
 A: One license covers all environments where the application runs, as long as you adhere to the licensing terms.
+
+**Q: Can I use Aspose.Imaging with other file formats?**  
+A: Yes! Aspose.Imaging supports dozens of raster and vector formats beyond DXF.
+
+**Q: What if my image doesn't convert properly?**  
+A: Double‑check the DXF options and confirm that the source image type is supported.
+
+**Q: How do I handle large batches of images?**  
+A: Wrap the sample code in a loop and reuse a single `DxfOptions` instance to improve performance.
+
+**Q: Is there a limit to the size of images I can convert?**  
+A: The limit is bound by available JVM memory; allocate more heap for larger files.
+
+**Q: Can I customize DXF output further?**  
+A: Absolutely. Explore additional properties of `DxfOptions` such as `setExportLayers` and `setExportText`.
 
 ## Resources
 

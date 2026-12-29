@@ -128,16 +128,21 @@ In this tutorial, you've learned how to apply lossy GIF compression using Aspose
 **Call-to-Action**: Try implementing this solution in your next project! The benefits of optimized images are substantial, especially for web-based applications.
 
 ## FAQ Section
-1. **What is lossy GIF compression?**
-   - It's a method to reduce GIF file sizes by allowing minor quality degradation through controlled pixel differences.
-2. **How does Aspose.Imaging handle large image files efficiently?**
-   - The library provides memory-efficient methods and supports batch processing for optimal performance.
-3. **Can I adjust the level of lossiness in compression?**
-   - Yes, by modifying the `MaxDiff` parameter within the `GifOptions`.
-4. **What are the benefits of using Aspose.Imaging for .NET?**
-   - It offers robust image manipulation capabilities and integrates easily into various development environments.
-5. **Where can I find more resources on Aspose.Imaging?**
-   - Visit [Aspose Documentation](https://reference.aspose.com/imaging/net/) for detailed guides and API references.
+
+**What is lossy GIF compression?**  
+It's a method to reduce GIF file sizes by allowing minor quality degradation through controlled pixel differences.
+
+**How does Aspose.Imaging handle large image files efficiently?**  
+The library provides memory-efficient methods and supports batch processing for optimal performance.
+
+**Can I adjust the level of lossiness in compression?**  
+Yes, by modifying the `MaxDiff` parameter within the `GifOptions`.
+
+**What are the benefits of using Aspose.Imaging for .NET?**  
+It offers robust image manipulation capabilities and integrates easily into various development environments.
+
+**Where can I find more resources on Aspose.Imaging?**  
+Visit [Aspose Documentation](https://reference.aspose.com/imaging/net/) for detailed guides and API references.
 
 ## Resources
 - **Documentation**: [Learn More](https://reference.aspose.com/imaging/net/)

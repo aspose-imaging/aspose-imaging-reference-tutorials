@@ -130,16 +130,20 @@ Bây giờ bạn đã biết cách tải hình ảnh AVIF bằng Aspose.Imaging 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Lợi ích chính của việc sử dụng AVIF so với các định dạng hình ảnh khác là gì?**
-   - AVIF cung cấp khả năng nén vượt trội mà không làm giảm chất lượng, lý tưởng để sử dụng trên web.
-2. **Làm thế nào để xử lý các tệp AVIF lớn một cách hiệu quả bằng Aspose.Imaging?**
-   - Sử dụng xử lý không đồng bộ và tối ưu hóa quản lý bộ nhớ để xử lý các tệp lớn một cách hiệu quả.
-3. **Tôi có thể chuyển đổi hình ảnh AVIF sang các định dạng khác bằng Aspose.Imaging không?**
-   - Có, bạn có thể chuyển đổi hình ảnh AVIF sang nhiều định dạng khác như JPEG, PNG hoặc BMP.
-4. **Tôi phải làm gì nếu hình ảnh không tải được vào ứng dụng của tôi?**
-   - Kiểm tra đường dẫn tệp, đảm bảo quyền chính xác và xác minh rằng môi trường của bạn được thiết lập đúng để xử lý tệp AVIF.
-5. **Aspose.Imaging có phù hợp cho các ứng dụng cấp doanh nghiệp không?**
-   - Chắc chắn rồi! Bộ tính năng mạnh mẽ của nó khiến nó trở nên lý tưởng cho cả các dự án nhỏ và các giải pháp doanh nghiệp quy mô lớn.
+**Lợi ích chính của việc sử dụng AVIF so với các định dạng hình ảnh khác là gì?**  
+AVIF cung cấp khả năng nén vượt trội mà không làm giảm chất lượng, lý tưởng để sử dụng trên web.
+
+**Làm thế nào để xử lý các tệp AVIF lớn một cách hiệu quả bằng Aspose.Imaging?**  
+Sử dụng xử lý không đồng bộ và tối ưu hóa quản lý bộ nhớ để xử lý các tệp lớn một cách hiệu quả.
+
+**Tôi có thể chuyển đổi hình ảnh AVIF sang các định dạng khác bằng Aspose.Imaging không?**  
+Có, bạn có thể chuyển đổi hình ảnh AVIF sang nhiều định dạng khác như JPEG, PNG hoặc BMP.
+
+**Tôi phải làm gì nếu hình ảnh không tải được vào ứng dụng của tôi?**  
+Kiểm tra đường dẫn tệp, đảm bảo quyền chính xác và xác minh rằng môi trường của bạn được thiết lập đúng để xử lý tệp AVIF.
+
+**Aspose.Imaging có phù hợp cho các ứng dụng cấp doanh nghiệp không?**  
+Chắc chắn rồi! Bộ tính năng mạnh mẽ của nó khiến nó trở nên lý tưởng cho cả các dự án nhỏ và các giải pháp doanh nghiệp quy mô lớn.
 
 ## Tài nguyên
 

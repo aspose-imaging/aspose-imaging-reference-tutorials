@@ -155,20 +155,20 @@ Trong hướng dẫn này, bạn đã học cách tải hình ảnh DICOM, áp d
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tệp DICOM là gì?**
-   - Tệp hình ảnh kỹ thuật số và truyền thông trong y học (DICOM) lưu trữ thông tin hình ảnh y tế cùng với dữ liệu bệnh nhân.
+**Tệp DICOM là gì?**  
+Tệp hình ảnh kỹ thuật số và truyền thông trong y học (DICOM) lưu trữ thông tin hình ảnh y tế cùng với dữ liệu bệnh nhân.
 
-2. **Tại sao sử dụng phương pháp Otsu để nhị phân hóa?**
-   - Ngưỡng của Otsu tự động tính toán giá trị ngưỡng toàn cục tối ưu, lý tưởng để tách tiền cảnh khỏi hậu cảnh.
+**Tại sao sử dụng phương pháp Otsu để nhị phân hóa?**  
+Ngưỡng của Otsu tự động tính toán giá trị ngưỡng toàn cục tối ưu, lý tưởng để tách tiền cảnh khỏi hậu cảnh.
 
-3. **Tôi có thể xử lý nhiều hình ảnh cùng một lúc không?**
-   - Có, bạn có thể lặp qua các thư mục và áp dụng những phương pháp này để xử lý hàng loạt hình ảnh.
+**Tôi có thể xử lý nhiều hình ảnh cùng một lúc không?**  
+Có, bạn có thể lặp qua các thư mục và áp dụng những phương pháp này để xử lý hàng loạt hình ảnh.
 
-4. **Tôi phải xử lý lỗi trong quá trình xử lý hình ảnh như thế nào?**
-   - Triển khai các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ một cách khéo léo.
+**Tôi phải xử lý lỗi trong quá trình xử lý hình ảnh như thế nào?**  
+Triển khai các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ một cách khéo léo.
 
-5. **Aspose.Imaging for Java có phù hợp với các ứng dụng hình ảnh y tế khối lượng lớn không?**
-   - Chắc chắn rồi! Nó được tối ưu hóa về hiệu suất, lý tưởng để xử lý khối lượng hình ảnh lớn một cách hiệu quả.
+**Aspose.Imaging for Java có phù hợp với các ứng dụng hình ảnh y tế khối lượng lớn không?**  
+Chắc chắn rồi! Nó được tối ưu hóa về hiệu suất, lý tưởng để xử lý khối lượng hình ảnh lớn một cách hiệu quả.
 
 ## Tài nguyên
 

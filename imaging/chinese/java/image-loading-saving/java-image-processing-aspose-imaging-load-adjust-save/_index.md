@@ -188,20 +188,20 @@ rasterImage.save(outputDir, tiffOptions);
 
 ## 常见问题解答部分
 
-1. **如何获得 Aspose.Imaging 的免费试用版？**
-   - 访问 [免费试用页面](https://releases.aspose.com/imaging/java/) 开始吧。
-   
-2. **我可以处理 TIFF 以外格式的图像吗？**
-   - 是的，Aspose.Imaging 支持各种图像格式。
+**如何获得 Aspose.Imaging 的免费试用版？**  
+访问 [免费试用页面](https://releases.aspose.com/imaging/java/) 开始吧。
 
-3. **加载图像时常见问题有哪些？**
-   - 确保文件路径正确且权限设置正确。
+**我可以处理 TIFF 以外格式的图像吗？**  
+是的，Aspose.Imaging 支持各种图像格式。
 
-4. **如何使用 Aspose.Imaging 调整亮度？**
-   - 使用 `adjustBrightness()` 方法 `RasterImage`。
+**加载图像时常见问题有哪些？**  
+确保文件路径正确且权限设置正确。
 
-5. **在哪里可以找到更详细的文档？**
-   - 参考 [Aspose.Imaging 文档](https://reference。aspose.com/imaging/java/).
+**如何使用 Aspose.Imaging 调整亮度？**  
+使用 `adjustBrightness()` 方法 `RasterImage`。
+
+**在哪里可以找到更详细的文档？**  
+参考 [Aspose.Imaging 文档](https://reference。aspose.com/imaging/java/).
 
 ## 资源
 

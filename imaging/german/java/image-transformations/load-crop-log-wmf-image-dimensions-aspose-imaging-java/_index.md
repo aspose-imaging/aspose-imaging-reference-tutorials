@@ -141,20 +141,20 @@ Nächste Schritte könnten die Erkundung anderer von Aspose.Imaging unterstützt
 
 ## FAQ-Bereich
 
-1. **Was ist der Hauptzweck von WMF-Bildern?**
-   - WMF-Dateien werden häufig für Vektorgrafiken in Windows-basierten Systemen verwendet.
+**Was ist der Hauptzweck von WMF-Bildern?**  
+WMF-Dateien werden häufig für Vektorgrafiken in Windows-basierten Systemen verwendet.
 
-2. **Wie verarbeite ich große Bildstapel effizient?**
-   - Bearbeiten Sie sie in kleineren Gruppen und stellen Sie sicher, dass die Ressourcen umgehend freigegeben werden.
+**Wie verarbeite ich große Bildstapel effizient?**  
+Bearbeiten Sie sie in kleineren Gruppen und stellen Sie sicher, dass die Ressourcen umgehend freigegeben werden.
 
-3. **Kann Aspose.Imaging andere Bildformate verarbeiten?**
-   - Ja, es unterstützt verschiedene Formate wie PNG, JPEG, BMP und mehr.
+**Kann Aspose.Imaging andere Bildformate verarbeiten?**  
+Ja, es unterstützt verschiedene Formate wie PNG, JPEG, BMP und mehr.
 
-4. **Was soll ich tun, wenn der zugeschnittene Bereich nicht meinen Erwartungen entspricht?**
-   - Überprüfen Sie die Koordinaten Ihres Rechtecks noch einmal, um sicherzustellen, dass sie auf den richtigen Teil des Bildes zeigen.
+**Was soll ich tun, wenn der zugeschnittene Bereich nicht meinen Erwartungen entspricht?**  
+Überprüfen Sie die Koordinaten Ihres Rechtecks noch einmal, um sicherzustellen, dass sie auf den richtigen Teil des Bildes zeigen.
 
-5. **Wo finde ich zusätzliche Ressourcen zu Aspose.Imaging?**
-   - Besuchen [Aspose.Imaging-Dokumentation](https://reference.aspose.com/imaging/java/) für umfassende Anleitungen und API-Referenzen.
+**Wo finde ich zusätzliche Ressourcen zu Aspose.Imaging?**  
+Besuchen [Aspose.Imaging-Dokumentation](https://reference.aspose.com/imaging/java/) für umfassende Anleitungen und API-Referenzen.
 
 ## Ressourcen
 

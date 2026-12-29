@@ -167,20 +167,20 @@ Explore mais recursos oferecidos pelo Aspose.Imaging em seu [documentação ofic
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a vantagem de usar a otimização de cache?**
-   - A otimização do cache reduz o uso de disco e memória, melhorando o desempenho durante tarefas de processamento de imagem.
-   
-2. **Posso criar GIFs com mais de 256 cores?**
-   - Embora você possa definir uma paleta personalizada com até 256 cores no Aspose.Imaging for .NET, é crucial equilibrar a qualidade e o tamanho do arquivo.
+**Qual é a vantagem de usar a otimização de cache?**  
+A otimização do cache reduz o uso de disco e memória, melhorando o desempenho durante tarefas de processamento de imagem.
 
-3. **Como lidar com processamento de imagens em larga escala de forma eficiente?**
-   - Use as configurações de cache para gerenciar a alocação de recursos de forma eficaz e considere técnicas de processamento em lote.
+**Posso criar GIFs com mais de 256 cores?**  
+Embora você possa definir uma paleta personalizada com até 256 cores no Aspose.Imaging for .NET, é crucial equilibrar a qualidade e o tamanho do arquivo.
 
-4. **Há algum suporte disponível se eu tiver problemas com o Aspose.Imaging?**
-   - Sim, você pode encontrar assistência no [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14).
+**Como lidar com processamento de imagens em larga escala de forma eficiente?**  
+Use as configurações de cache para gerenciar a alocação de recursos de forma eficaz e considere técnicas de processamento em lote.
 
-5. **Quais são algumas práticas recomendadas para usar paletas personalizadas em GIFs?**
-   - Escolha cores que combinem com seus objetivos de design e teste diferentes combinações para alcançar resultados ideais.
+**Há algum suporte disponível se eu tiver problemas com o Aspose.Imaging?**  
+Sim, você pode encontrar assistência no [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14).
+
+**Quais são algumas práticas recomendadas para usar paletas personalizadas em GIFs?**  
+Escolha cores que combinem com seus objetivos de design e teste diferentes combinações para alcançar resultados ideais.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

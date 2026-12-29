@@ -126,20 +126,21 @@ Bây giờ bạn đã biết cách tải và lưu tệp EMF bằng Aspose.Imagin
 Bạn đã sẵn sàng triển khai giải pháp này vào dự án của mình chưa? Hãy tham gia Aspose.Imaging ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-**Q1: Tôi có thể sử dụng Aspose.Imaging miễn phí không?**
-- Có, bạn có thể sử dụng phiên bản dùng thử. Để có khả năng mở rộng, hãy cân nhắc mua giấy phép.
 
-**Câu hỏi 2: Aspose.Imaging hỗ trợ những định dạng nào ngoài EMF?**
-- Aspose.Imaging hỗ trợ hơn 50 định dạng hình ảnh bao gồm PNG, JPEG, TIFF, v.v.
+**Tôi có thể sử dụng Aspose.Imaging miễn phí không?**  
+Có, bạn có thể sử dụng phiên bản dùng thử. Để có khả năng mở rộng, hãy cân nhắc mua giấy phép.
 
-**Câu hỏi 3: Làm thế nào để xử lý các tệp EMF lớn một cách hiệu quả trong .NET?**
-- Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và kỹ thuật xử lý hàng loạt để tối ưu hóa hiệu suất.
+**Câu hỏi 2: Aspose.Imaging hỗ trợ những định dạng nào ngoài EMF?**  
+Aspose.Imaging hỗ trợ hơn 50 định dạng hình ảnh bao gồm PNG, JPEG, TIFF, v.v.
 
-**Câu hỏi 4: Có giới hạn số lượng hình ảnh tôi có thể xử lý bằng Aspose.Imaging không?**
-- Aspose.Imaging không áp đặt bất kỳ giới hạn cụ thể nào, nhưng khả năng xử lý phụ thuộc vào tài nguyên hệ thống của bạn.
+**Câu hỏi 3: Làm thế nào để xử lý các tệp EMF lớn một cách hiệu quả trong .NET?**  
+Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và kỹ thuật xử lý hàng loạt để tối ưu hóa hiệu suất.
 
-**Câu hỏi 5: Làm thế nào để khắc phục sự cố khi tải tệp EMF?**
-- Kiểm tra đường dẫn tệp và quyền. Đảm bảo tệp không bị hỏng và tương thích với định dạng Aspose.Imaging.
+**Câu hỏi 4: Có giới hạn số lượng hình ảnh tôi có thể xử lý bằng Aspose.Imaging không?**  
+Aspose.Imaging không áp đặt bất kỳ giới hạn cụ thể nào, nhưng khả năng xử lý phụ thuộc vào tài nguyên hệ thống của bạn.
+
+**Câu hỏi 5: Làm thế nào để khắc phục sự cố khi tải tệp EMF?**  
+Kiểm tra đường dẫn tệp và quyền. Đảm bảo tệp không bị hỏng và tương thích với định dạng Aspose.Imaging.
 
 ## Tài nguyên
 - **Tài liệu:** [Aspose.Imaging cho .NET](https://reference.aspose.com/imaging/net/)

@@ -200,20 +200,20 @@ Megtanultad, hogyan tölthetsz be és konvertálhatsz WebP képeket az Aspose.Im
 
 ## GYIK szekció
 
-1. **Mi az előnye a WebP formátum használatának?**
-   - A WebP kiváló tömörítést kínál, csökkentve a fájlméretet a minőség romlása nélkül.
+**Mi az előnye a WebP formátum használatának?**  
+A WebP kiváló tömörítést kínál, csökkentve a fájlméretet a minőség romlása nélkül.
 
-2. **Hogyan szerezhetek ingyenes licencet az Aspose.Imaginghez?**
-   - Kérjen ideiglenes engedélyt a [Aspose weboldala](https://purchase.aspose.com/temporary-license/).
+**Hogyan szerezhetek ingyenes licencet az Aspose.Imaginghez?**  
+Kérjen ideiglenes engedélyt a [Aspose weboldala](https://purchase.aspose.com/temporary-license/).
 
-3. **Az Aspose.Imaging a WebP és a GIF mellett más képformátumokat is tud kezelni?**
-   - Igen, több formátumot is támogat, beleértve a JPEG, PNG, BMP, TIFF és egyebeket.
+**Az Aspose.Imaging a WebP és a GIF mellett más képformátumokat is tud kezelni?**  
+Igen, több formátumot is támogat, beleértve a JPEG, PNG, BMP, TIFF és egyebeket.
 
-4. **Mit tegyek, ha az alkalmazásom összeomlik képfeldolgozás közben?**
-   - Biztosítsa a megfelelő memóriakezelést a következő használatával: `using` utasításokat, és ellenőrizze a kódjában található kivételeket.
+**Mit tegyek, ha az alkalmazásom összeomlik képfeldolgozás közben?**  
+Biztosítsa a megfelelő memóriakezelést a következő használatával: `using` utasításokat, és ellenőrizze a kódjában található kivételeket.
 
-5. **Hogyan javíthatom a képkonverziók sebességét az Aspose.Imaging segítségével?**
-   - Használja a kötegelt feldolgozást és az aszinkron műveleteket a teljesítmény növelése érdekében.
+**Hogyan javíthatom a képkonverziók sebességét az Aspose.Imaging segítségével?**  
+Használja a kötegelt feldolgozást és az aszinkron műveleteket a teljesítmény növelése érdekében.
 
 ## Erőforrás
 

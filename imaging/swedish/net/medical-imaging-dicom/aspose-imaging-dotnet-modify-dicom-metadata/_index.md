@@ -160,20 +160,20 @@ Den här handledningen har guidat dig genom hur du laddar, modifierar, sparar oc
 
 ## FAQ-sektion
 
-1. **Vad är DICOM?**
-   - DICOM står för Digital Imaging and Communications in Medicine, en standard för hantering, lagring, utskrift och överföring av information inom medicinsk avbildning.
+**Vad är DICOM?**  
+DICOM står för Digital Imaging and Communications in Medicine, en standard för hantering, lagring, utskrift och överföring av information inom medicinsk avbildning.
 
-2. **Kan jag modifiera flera DICOM-filer samtidigt med Aspose.Imaging?**
-   - Ja, batchbehandlingsfunktioner låter dig hantera flera filer effektivt.
+**Kan jag modifiera flera DICOM-filer samtidigt med Aspose.Imaging?**  
+Ja, batchbehandlingsfunktioner låter dig hantera flera filer effektivt.
 
-3. **Hur får jag en licens för Aspose.Imaging?**
-   - Besök [Aspose-licenssidan](https://purchase.aspose.com/buy) att köpa eller begära en tillfällig licens.
+**Hur får jag en licens för Aspose.Imaging?**  
+Besök [Aspose-licenssidan](https://purchase.aspose.com/buy) att köpa eller begära en tillfällig licens.
 
-4. **Vilka är några vanliga problem när man arbetar med DICOM-metadata?**
-   - Vanliga problem inkluderar felaktiga filsökvägar, felaktiga dataformat och otillräckliga behörigheter.
+**Vilka är några vanliga problem när man arbetar med DICOM-metadata?**  
+Vanliga problem inkluderar felaktiga filsökvägar, felaktiga dataformat och otillräckliga behörigheter.
 
-5. **Var kan jag hitta fler resurser om Aspose.Imaging?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/imaging/net/) för detaljerade guider och API-referenser.
+**Var kan jag hitta fler resurser om Aspose.Imaging?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/imaging/net/) för detaljerade guider och API-referenser.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Imaging för .NET-dokumentation](https://reference.aspose.com/imaging/net/)

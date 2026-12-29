@@ -161,11 +161,15 @@ Artık Aspose.Imaging for .NET'i kullanarak görüntü dosyalarını etkili bir 
 - Daha gelişmiş kullanım durumları için Aspose.Imaging'in ek özelliklerini keşfedin.
 Becerilerinizi daha da ileri götürmeye hazır mısınız? Kapsamlı bir şekilde dalın [Aspose.Görüntüleme belgeleri](https://reference.aspose.com/imaging/net/) Daha fazla bilgi ve örnek için.
 ## SSS Bölümü
-1. **Aspose.Imaging nedir ve neden kullanmalıyım?**
-   - Aspose.Imaging, .NET uygulamalarında görüntü işleme için format dönüştürme, düzenleme ve iyileştirme gibi özellikler sunan sağlam bir kütüphane sağlar.
-2. **Aspose.Imaging ile farklı dosya formatlarını nasıl işlerim?**
-   - Belirli sınıfları kullanın (örneğin, `OdImage`) çeşitli dosya tiplerini uygun şekilde kontrol etmek ve işlemek.
-3. **Görüntülerin toplu işlenmesi için Aspose.Imaging'i kullanabilir miyim?**
-   - Evet, birden fazla görselin bir döngü halinde veya paralel görevler kullanarak yüklenmesini, işlenmesini ve kaydedilmesini otomatikleştirebilirsiniz.
-4. **Aspose.Imaging ile bellek yönetimi için en iyi uygulamalar nelerdir?**
-   - Kaynakları serbest bırakmak için görüntü nesnelerini kullandıktan hemen sonra atın.
+
+**Aspose.Imaging nedir ve neden kullanmalıyım?**  
+Aspose.Imaging, .NET uygulamalarında görüntü işleme için format dönüştürme, düzenleme ve iyileştirme gibi özellikler sunan sağlam bir kütüphane sağlar.
+
+**Aspose.Imaging ile farklı dosya formatlarını nasıl işlerim?**  
+Belirli sınıfları kullanın (örneğin, `OdImage`) çeşitli dosya tiplerini uygun şekilde kontrol etmek ve işlemek.
+
+**Görüntülerin toplu işlenmesi için Aspose.Imaging'i kullanabilir miyim?**  
+Evet, birden fazla görselin bir döngü halinde veya paralel görevler kullanarak yüklenmesini, işlenmesini ve kaydedilmesini otomatikleştirebilirsiniz.
+
+**Aspose.Imaging ile bellek yönetimi için en iyi uygulamalar nelerdir?**  
+Kaynakları serbest bırakmak için görüntü nesnelerini kullandıktan hemen sonra atın.

@@ -209,20 +209,20 @@ Considere explorar mais recursos do Aspose.Imaging para liberar ainda mais poten
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Imaging para Java?**
-   - Uma poderosa biblioteca de imagens que fornece recursos avançados de manipulação de imagens, incluindo suporte para uma ampla variedade de formatos.
+**O que é Aspose.Imaging para Java?**  
+Uma poderosa biblioteca de imagens que fornece recursos avançados de manipulação de imagens, incluindo suporte para uma ampla variedade de formatos.
 
-2. **Posso converter outros formatos vetoriais além de SVG usando o Aspose.Imaging?**
-   - Sim, ele suporta vários formatos de imagem vetorial e raster, como EPS, EMF, BMP, TIFF e muito mais.
+**Posso converter outros formatos vetoriais além de SVG usando o Aspose.Imaging?**  
+Sim, ele suporta vários formatos de imagem vetorial e raster, como EPS, EMF, BMP, TIFF e muito mais.
 
-3. **Como lidar com problemas de licenciamento com o Aspose.Imaging?**
-   - Você pode obter uma licença temporária para avaliação ou comprar uma assinatura diretamente do site deles.
+**Como lidar com problemas de licenciamento com o Aspose.Imaging?**  
+Você pode obter uma licença temporária para avaliação ou comprar uma assinatura diretamente do site deles.
 
-4. **Quais são as armadilhas comuns ao converter imagens?**
-   - Certifique-se de que os caminhos dos arquivos de entrada estejam corretos e gerencie os recursos de memória com eficiência para evitar vazamentos.
+**Quais são as armadilhas comuns ao converter imagens?**  
+Certifique-se de que os caminhos dos arquivos de entrada estejam corretos e gerencie os recursos de memória com eficiência para evitar vazamentos.
 
-5. **É possível personalizar a qualidade da imagem durante a conversão?**
-   - Sim, ajustando opções de rasterização, como resolução e profundidade de cor, para obter resultados ideais.
+**É possível personalizar a qualidade da imagem durante a conversão?**  
+Sim, ajustando opções de rasterização, como resolução e profundidade de cor, para obter resultados ideais.
 
 ## Recursos
 

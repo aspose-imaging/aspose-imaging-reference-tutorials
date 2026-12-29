@@ -125,22 +125,25 @@ A4: Sie können die PDF‑Ausgabe anpassen, indem Sie verschiedene Optionen wie 
 
 A5: Ja, Aspose bietet technischen Support für seine Produkte, einschließlich Aspose.Imaging für Java. Sie können sich über ihr [Forum](https://forum.aspose.com/) an das Support‑Team wenden.
 
-## Häufig gestellte Fragen
+### Q6: Wie konvertiere ich ein GIF in PDF, ohne die Animation zu verlieren?
 
-**Q: Wie konvertiere ich ein GIF in PDF, ohne die Animation zu verlieren?**  
-A: Aspose.Imaging konvertiert nur das erste Bild eines animierten GIFs. Um jedes Bild zu erhalten, extrahieren Sie die Frames als separate Bilder und kombinieren anschließend die resultierenden PDFs.
+A6: Aspose.Imaging konvertiert nur das erste Bild eines animierten GIFs. Um jedes Bild zu erhalten, extrahieren Sie die Frames als separate Bilder und kombinieren anschließend die resultierenden PDFs.
 
-**Q: Kann ich eine benutzerdefinierte Seitengröße beim Konvertieren festlegen?**  
-A: Ja. Verwenden Sie `PdfOptions.setPageSize()`, um Dimensionen wie A4, Letter oder eine benutzerdefinierte Größe anzugeben.
+### Q7: Kann ich eine benutzerdefinierte Seitengröße beim Konvertieren festlegen?
 
-**Q: Gibt es eine Möglichkeit, einen Ordner mit Bildern stapelweise zu verarbeiten?**  
-A: Absolut. Durchlaufen Sie die Dateien in einem Verzeichnis, wenden Sie dieselbe Konvertierungslogik an und fügen Sie optional die PDFs anschließend zusammen.
+A7: Ja. Verwenden Sie `PdfOptions.setPageSize()`, um Dimensionen wie A4, Letter oder eine benutzerdefinierte Größe anzugeben.
 
-**Q: Was, wenn ich Metadaten in das PDF einbetten muss?**  
-A: Nach dem Speichern können Sie Aspose.PDF verwenden, um das erzeugte PDF zu öffnen und Metadaten wie Titel, Autor und Schlüsselwörter hinzuzufügen.
+### Q8: Gibt es eine Möglichkeit, einen Ordner mit Bildern stapelweise zu verarbeiten?
 
-**Q: Unterstützt die Bibliothek hochauflösende TIFF‑Dateien?**  
-A: Ja, Aspose.Imaging verarbeitet mehrseitige TIFFs und kann jede Seite in eine separate PDF‑Seite konvertieren.
+A8: Absolut. Durchlaufen Sie die Dateien in einem Verzeichnis, wenden Sie dieselbe Konvertierungslogik an und fügen Sie optional die PDFs anschließend zusammen.
+
+### Q9: Was, wenn ich Metadaten in das PDF einbetten muss?
+
+A9: Nach dem Speichern können Sie Aspose.PDF verwenden, um das erzeugte PDF zu öffnen und Metadaten wie Titel, Autor und Schlüsselwörter hinzuzufügen.
+
+### Q10: Unterstützt die Bibliothek hochauflösende TIFF‑Dateien?
+
+A10: Ja, Aspose.Imaging verarbeitet mehrseitige TIFFs und kann jede Seite in eine separate PDF‑Seite konvertieren.
 
 ---
 

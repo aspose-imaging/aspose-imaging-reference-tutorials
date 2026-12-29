@@ -168,16 +168,21 @@ En suivant ce guide, vous avez appris à convertir efficacement des images CMX e
 Prêt à mettre ces compétences en pratique ? Découvrez dès aujourd'hui les fonctionnalités d'Aspose.Imaging !
 
 ## Section FAQ
-1. **Qu'est-ce que le format TIFF et pourquoi l'utiliser pour les conversions d'images ?**
-   - Le format TIFF (Tagged Image File Format) est privilégié pour sa prise en charge de plusieurs images dans un seul fichier et sa compression sans perte.
-2. **Comment gérer les fichiers CMX volumineux avec Aspose.Imaging ?**
-   - Utilisez des techniques efficaces de gestion de la mémoire comme `using` déclaration visant à garantir que les ressources sont libérées rapidement.
-3. **Puis-je convertir d'autres formats à l'aide d'Aspose.Imaging ?**
-   - Oui, Aspose.Imaging prend en charge une large gamme de formats d'image pour la conversion et le traitement.
-4. **Que dois-je faire si mes fichiers TIFF semblent corrompus après la conversion ?**
-   - Vérifiez que les options de rastérisation correspondent aux exigences de votre image et vérifiez les chemins de fichiers pour détecter les erreurs.
-5. **Existe-t-il une assistance disponible si je rencontre des problèmes avec Aspose.Imaging ?**
-   - Oui, visitez le [Forum Aspose](https://forum.aspose.com/c/imaging/14) pour obtenir de l'aide auprès de la communauté ou contactez directement leur équipe d'assistance.
+
+**Qu'est-ce que le format TIFF et pourquoi l'utiliser pour les conversions d'images ?**  
+Le format TIFF (Tagged Image File Format) est privilégié pour sa prise en charge de plusieurs images dans un seul fichier et sa compression sans perte.
+
+**Comment gérer les fichiers CMX volumineux avec Aspose.Imaging ?**  
+Utilisez des techniques efficaces de gestion de la mémoire comme `using` déclaration visant à garantir que les ressources sont libérées rapidement.
+
+**Puis-je convertir d'autres formats à l'aide d'Aspose.Imaging ?**  
+Oui, Aspose.Imaging prend en charge une large gamme de formats d'image pour la conversion et le traitement.
+
+**Que dois-je faire si mes fichiers TIFF semblent corrompus après la conversion ?**  
+Vérifiez que les options de rastérisation correspondent aux exigences de votre image et vérifiez les chemins de fichiers pour détecter les erreurs.
+
+**Existe-t-il une assistance disponible si je rencontre des problèmes avec Aspose.Imaging ?**  
+Oui, visitez le [Forum Aspose](https://forum.aspose.com/c/imaging/14) pour obtenir de l'aide auprès de la communauté ou contactez directement leur équipe d'assistance.
 
 ## Ressources
 - [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/)

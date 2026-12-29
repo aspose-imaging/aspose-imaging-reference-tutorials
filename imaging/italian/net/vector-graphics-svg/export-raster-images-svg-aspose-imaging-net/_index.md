@@ -141,20 +141,21 @@ Hai imparato a convertire le immagini raster in SVG utilizzando Aspose.Imaging p
 Pronti a implementarlo? Iniziate a convertire le vostre immagini oggi stesso!
 
 ## Sezione FAQ (H2)
-1. **Quali formati di file possono essere convertiti utilizzando Aspose.Imaging per .NET?**
-   - Vari formati tra cui JPEG, PNG, GIF e altri.
 
-2. **Posso convertire più immagini contemporaneamente?**
-   - Sì, eseguendo l'iterazione su una matrice di percorsi di immagini come illustrato nella guida.
+**Quali formati di file possono essere convertiti utilizzando Aspose.Imaging per .NET?**  
+Vari formati tra cui JPEG, PNG, GIF e altri.
 
-3. **Esiste un limite alle dimensioni dell'immagine quando si converte in SVG?**
-   - In genere no; tuttavia, le prestazioni potrebbero essere compromesse con file di grandi dimensioni.
+**Posso convertire più immagini contemporaneamente?**  
+Sì, eseguendo l'iterazione su una matrice di percorsi di immagini come illustrato nella guida.
 
-4. **Come gestisco gli errori durante la conversione?**
-   - Utilizzare blocchi try-catch per catturare eccezioni e registrare messaggi di errore dettagliati per la risoluzione dei problemi.
+**Esiste un limite alle dimensioni dell'immagine quando si converte in SVG?**  
+In genere no; tuttavia, le prestazioni potrebbero essere compromesse con file di grandi dimensioni.
 
-5. **Aspose.Imaging supporta l'elaborazione batch per progetti di grandi dimensioni?**
-   - Sì, può gestire in modo efficiente più immagini in un ciclo o in un processo batch.
+**Come gestisco gli errori durante la conversione?**  
+Utilizzare blocchi try-catch per catturare eccezioni e registrare messaggi di errore dettagliati per la risoluzione dei problemi.
+
+**Aspose.Imaging supporta l'elaborazione batch per progetti di grandi dimensioni?**  
+Sì, può gestire in modo efficiente più immagini in un ciclo o in un processo batch.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/imaging/net/)

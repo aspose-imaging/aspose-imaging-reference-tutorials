@@ -179,20 +179,20 @@ Pronto para colocar esse conhecimento em prática? Mergulhe fundo no [Documenta�
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a vantagem de usar Aspose.Imaging para Java em relação a outras bibliotecas?**  
-   - Aspose.Imaging oferece suporte abrangente para vários formatos de imagem, incluindo DjVu, com opções avançadas de personalização.
+**Qual é a vantagem de usar Aspose.Imaging para Java em relação a outras bibliotecas?**  
+Aspose.Imaging oferece suporte abrangente para vários formatos de imagem, incluindo DjVu, com opções avançadas de personalização.
 
-2. **Posso converter imagens em lote?**  
-   - Sim, você pode usar loops ou multithreading para processar vários arquivos simultaneamente.
+**Posso converter imagens em lote?**  
+Sim, você pode usar loops ou multithreading para processar vários arquivos simultaneamente.
 
-3. **Existe um limite no tamanho dos arquivos DjVu que o Aspose.Imaging pode manipular?**  
-   - Embora não haja um limite explícito de tamanho de arquivo, o desempenho pode variar de acordo com os recursos do seu sistema.
+**Existe um limite no tamanho dos arquivos DjVu que o Aspose.Imaging pode manipular?**  
+Embora não haja um limite explícito de tamanho de arquivo, o desempenho pode variar de acordo com os recursos do seu sistema.
 
-4. **Como faço para solucionar problemas se minha conversão falhar?**  
-   - Verifique se há exceções e certifique-se de que todas as configurações necessárias estejam definidas corretamente. Consulte a documentação ou os fóruns de suporte para obter assistência.
+**Como faço para solucionar problemas se minha conversão falhar?**  
+Verifique se há exceções e certifique-se de que todas as configurações necessárias estejam definidas corretamente. Consulte a documentação ou os fóruns de suporte para obter assistência.
 
-5. **O Aspose.Imaging pode ser usado em uma aplicação comercial?**  
-   - Sim, mas você precisará adquirir uma licença para uso comercial. Um teste gratuito está disponível para fins de avaliação.
+**O Aspose.Imaging pode ser usado em uma aplicação comercial?**  
+Sim, mas você precisará adquirir uma licença para uso comercial. Um teste gratuito está disponível para fins de avaliação.
 
 ## Recursos
 

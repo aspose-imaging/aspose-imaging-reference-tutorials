@@ -141,20 +141,21 @@ File.Delete(Path.Combine(dataDir, "ball.png")); // 필요한 경우 원본 파�
 다음 단계로 Aspose.Imaging의 다른 고급 기능을 실험하거나 이러한 기능을 대규모 애플리케이션에 통합하는 것을 고려하세요.
 
 ## FAQ 섹션
-**1. Aspose.Imaging for .NET이란 무엇인가요?**
-- .NET 환경에서 포괄적인 이미지 조작 기능을 제공하는 라이브러리입니다.
 
-**2. Aspose.Imaging을 어떻게 설치하나요?**
-- 위에 설명한 대로 .NET CLI, 패키지 관리자 또는 NuGet UI를 통해 설치합니다.
+**1. Aspose.Imaging for .NET이란 무엇인가요?**  
+.NET 환경에서 포괄적인 이미지 조작 기능을 제공하는 라이브러리입니다.
 
-**3. Aspose.Imaging을 상업용 프로젝트에 사용할 수 있나요?**
-- 네, 하지만 무료 체험 기간이 끝나면 라이선스를 구매해야 합니다.
+**2. Aspose.Imaging을 어떻게 설치하나요?**  
+위에 설명한 대로 .NET CLI, 패키지 관리자 또는 NuGet UI를 통해 설치합니다.
 
-**4. Aspose.Imaging은 어떤 이미지 형식을 지원하나요?**
-- PNG, JPEG, BMP 등 다양한 형식을 지원합니다.
+**3. Aspose.Imaging을 상업용 프로젝트에 사용할 수 있나요?**  
+네, 하지만 무료 체험 기간이 끝나면 라이선스를 구매해야 합니다.
 
-**5. Aspose.Imaging을 사용하여 이미지에서 워터마크를 제거하려면 어떻게 해야 하나요?**
-- 사용하세요 `ContentAwareFillWatermarkOptions` 그래픽 마스크를 사용하여 원치 않는 워터마크를 제거합니다.
+**4. Aspose.Imaging은 어떤 이미지 형식을 지원하나요?**  
+PNG, JPEG, BMP 등 다양한 형식을 지원합니다.
+
+**5. Aspose.Imaging을 사용하여 이미지에서 워터마크를 제거하려면 어떻게 해야 하나요?**  
+사용하세요 `ContentAwareFillWatermarkOptions` 그래픽 마스크를 사용하여 원치 않는 워터마크를 제거합니다.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Imaging .NET 참조](https://reference.aspose.com/imaging/net/)

@@ -141,20 +141,21 @@ Je hebt geleerd hoe je rasterafbeeldingen naar SVG kunt converteren met Aspose.I
 Klaar om te implementeren? Begin vandaag nog met het converteren van uw afbeeldingen!
 
 ## FAQ-sectie (H2)
-1. **Welke bestandsindelingen kunnen worden geconverteerd met Aspose.Imaging voor .NET?**
-   - Verschillende formaten, waaronder JPEG, PNG, GIF en meer.
 
-2. **Kan ik meerdere afbeeldingen tegelijk converteren?**
-   - Ja, door over een reeks afbeeldingspaden te itereren zoals gedemonstreerd in de handleiding.
+**Welke bestandsindelingen kunnen worden geconverteerd met Aspose.Imaging voor .NET?**  
+Verschillende formaten, waaronder JPEG, PNG, GIF en meer.
 
-3. **Is er een limiet aan de afbeeldingsgrootte of -afmetingen bij het converteren naar SVG?**
-   - Normaal gesproken niet, maar bij zeer grote bestanden kunnen de prestaties wel slechter zijn.
+**Kan ik meerdere afbeeldingen tegelijk converteren?**  
+Ja, door over een reeks afbeeldingspaden te itereren zoals gedemonstreerd in de handleiding.
 
-4. **Hoe ga ik om met fouten tijdens de conversie?**
-   - Gebruik try-catch-blokken om uitzonderingen op te vangen en gedetailleerde foutmeldingen te loggen voor probleemoplossing.
+**Is er een limiet aan de afbeeldingsgrootte of -afmetingen bij het converteren naar SVG?**  
+Normaal gesproken niet, maar bij zeer grote bestanden kunnen de prestaties wel slechter zijn.
 
-5. **Ondersteunt Aspose.Imaging batchverwerking voor grotere projecten?**
-   - Ja, het kan meerdere afbeeldingen efficiënt verwerken in een lus- of batchprocesopstelling.
+**Hoe ga ik om met fouten tijdens de conversie?**  
+Gebruik try-catch-blokken om uitzonderingen op te vangen en gedetailleerde foutmeldingen te loggen voor probleemoplossing.
+
+**Ondersteunt Aspose.Imaging batchverwerking voor grotere projecten?**  
+Ja, het kan meerdere afbeeldingen efficiënt verwerken in een lus- of batchprocesopstelling.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/imaging/net/)

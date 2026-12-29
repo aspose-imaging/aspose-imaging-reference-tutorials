@@ -173,16 +173,21 @@ Képfeldolgozás során a következőket kell figyelembe venni:
 Mostanra már alaposan ismerned kell a képmaszkok létrehozásának és manipulálásának módját az Aspose.Imaging for .NET segítségével. Ez a hatékony eszköz számos olyan funkciót kínál, amelyek jelentősen javíthatják projektjeidet. Folytasd a dokumentáció böngészését és kísérletezz különböző beállításokkal a készségeid további finomítása érdekében.
 
 ## GYIK szekció
-1. **Mi az Aspose.Imaging?**
-   - Átfogó könyvtár a .NET alkalmazások képmanipulációjához.
-2. **Hogyan kezdjem el az Aspose.Imaging használatát?**
-   - Telepítsd a NuGet-en keresztül, állítsd be a licencelést, és kezdj el kódolni a fent látható módon.
-3. **Használhatom az Aspose.Imaging-et bármilyen platformon?**
-   - Igen, kompatibilis a különféle .NET környezetekkel.
-4. **Mi van, ha a maszkkezelésem lassú?**
-   - Optimalizálja a beállításokat és biztosítsa a hatékony erőforrás-gazdálkodást.
-5. **Hol találok további információt?**
-   - Látogassa meg a [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/).
+
+**Mi az Aspose.Imaging?**  
+Átfogó könyvtár a .NET alkalmazások képmanipulációjához.
+
+**Hogyan kezdjem el az Aspose.Imaging használatát?**  
+Telepítsd a NuGet-en keresztül, állítsd be a licencelést, és kezdj el kódolni a fent látható módon.
+
+**Használhatom az Aspose.Imaging-et bármilyen platformon?**  
+Igen, kompatibilis a különféle .NET környezetekkel.
+
+**Mi van, ha a maszkkezelésem lassú?**  
+Optimalizálja a beállításokat és biztosítsa a hatékony erőforrás-gazdálkodást.
+
+**Hol találok további információt?**  
+Látogassa meg a [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/).
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Imaging .NET-hez](https://reference.aspose.com/imaging/net/)

@@ -139,20 +139,20 @@ Készen áll a megoldás megvalósítására? Merüljön el mélyebben a külön
 
 ## GYIK szekció
 
-1. **Mi az előnye az AdobeDeflate tömörítés használatának TIFF képek esetén?**  
-   - Egyensúlyt kínál a tömörítési hatékonyság és a képminőség között, így ideális választás különféle alkalmazásokhoz.
+**Mi az előnye az AdobeDeflate tömörítés használatának TIFF képek esetén?**  
+Egyensúlyt kínál a tömörítési hatékonyság és a képminőség között, így ideális választás különféle alkalmazásokhoz.
 
-2. **Hogyan kezeljem a nagy TIFF fájlokat a memóriaproblémák elkerülése érdekében?**  
-   - Dolgozd fel a képet darabokban, vagy használd az Aspose.Imaging által biztosított streamelési technikákat.
+**Hogyan kezeljem a nagy TIFF fájlokat a memóriaproblémák elkerülése érdekében?**  
+Dolgozd fel a képet darabokban, vagy használd az Aspose.Imaging által biztosított streamelési technikákat.
 
-3. **Konfigurálhatok más fotometriai beállításokat is a Palette-n kívül?**  
-   - Igen, fedezd fel `TiffPhotometrics` olyan opciókhoz, mint a MinIsBlack és az RGB, amelyek különböző igényeket elégítenek ki.
+**Konfigurálhatok más fotometriai beállításokat is a Palette-n kívül?**  
+Igen, fedezd fel `TiffPhotometrics` olyan opciókhoz, mint a MinIsBlack és az RGB, amelyek különböző igényeket elégítenek ki.
 
-4. **Mi van, ha a TIFF fájlom nem töltődik be megfelelően?**  
-   - Győződjön meg róla, hogy a elérési út helyes, és ellenőrizze, hogy az Aspose.Imaging támogatja-e a képformátumot.
+**Mi van, ha a TIFF fájlom nem töltődik be megfelelően?**  
+Győződjön meg róla, hogy a elérési út helyes, és ellenőrizze, hogy az Aspose.Imaging támogatja-e a képformátumot.
 
-5. **Hogyan integrálhatom ezeket a metódusokat egy webes alkalmazásba?**  
-   - Használjon szervleteket vagy keretrendszereket, mint például a Spring Boot, a képfeldolgozás kezeléséhez a Java-alapú webalkalmazásaiban.
+**Hogyan integrálhatom ezeket a metódusokat egy webes alkalmazásba?**  
+Használjon szervleteket vagy keretrendszereket, mint például a Spring Boot, a képfeldolgozás kezeléséhez a Java-alapú webalkalmazásaiban.
 
 ## Erőforrás
 

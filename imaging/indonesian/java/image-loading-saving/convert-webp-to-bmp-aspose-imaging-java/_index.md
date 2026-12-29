@@ -146,20 +146,20 @@ Jangan ragu untuk mencoba menerapkan langkah-langkah ini dalam lingkungan pengem
 
 ## Bagian FAQ
 
-1. **Bisakah saya mengonversi format gambar lain menggunakan Aspose.Imaging?**
-   - Ya, Aspose.Imaging mendukung berbagai format termasuk PNG, JPEG, TIFF, dan banyak lagi.
+**Bisakah saya mengonversi format gambar lain menggunakan Aspose.Imaging?**  
+Ya, Aspose.Imaging mendukung berbagai format termasuk PNG, JPEG, TIFF, dan banyak lagi.
 
-2. **Bagaimana jika berkas WebP saya rusak atau tidak dapat dibaca?**
-   - Pastikan integritas file sumber Anda sebelum memprosesnya dengan Aspose.Imaging.
+**Bagaimana jika berkas WebP saya rusak atau tidak dapat dibaca?**  
+Pastikan integritas file sumber Anda sebelum memprosesnya dengan Aspose.Imaging.
 
-3. **Bagaimana cara menangani konversi gambar besar secara efisien?**
-   - Pertimbangkan untuk menggunakan teknik pemrosesan batch untuk mengelola sumber daya sistem secara efektif.
+**Bagaimana cara menangani konversi gambar besar secara efisien?**  
+Pertimbangkan untuk menggunakan teknik pemrosesan batch untuk mengelola sumber daya sistem secara efektif.
 
-4. **Apakah mungkin untuk mengonversi gambar tanpa kehilangan kualitas?**
-   - Ya, Aspose.Imaging mempertahankan standar konversi berkualitas tinggi di berbagai format.
+**Apakah mungkin untuk mengonversi gambar tanpa kehilangan kualitas?**  
+Ya, Aspose.Imaging mempertahankan standar konversi berkualitas tinggi di berbagai format.
 
-5. **Di mana saya dapat menemukan fitur perpustakaan yang lebih canggih?**
-   - Mengunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/java/) untuk rincian mendalam tentang fungsi tambahan.
+**Di mana saya dapat menemukan fitur perpustakaan yang lebih canggih?**  
+Mengunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/java/) untuk rincian mendalam tentang fungsi tambahan.
 
 ## Sumber daya
 

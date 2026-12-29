@@ -128,16 +128,21 @@ Du har nu bemästrat grunderna i att skapa indexerade PSD-filer med Aspose.Imagi
 Redo att utforska mer? Försök att implementera lösningen i ett verkligt scenario!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Imaging för .NET?**
-   - Ett kraftfullt bibliotek som gör det möjligt för utvecklare att manipulera bildformat, inklusive PSD-filer.
-2. **Kan jag använda Aspose.Imaging för kommersiella projekt?**
-   - Ja, men du måste skaffa rätt licens från [Aspose](https://purchase.aspose.com/buy).
-3. **Hur minskar jag storleken på en PSD-fil med Aspose.Imaging?**
-   - Använd RLE-komprimering och indexerade färger för att minimera filstorlekar effektivt.
-4. **Vilka alternativ finns det till Aspose.Imaging för .NET?**
-   - Överväg bibliotek som ImageMagick eller Magick.NET, beroende på dina specifika behov.
-5. **Hur kan jag hantera stora bilder med Aspose.Imaging?**
-   - Optimera minnesanvändningen genom att kassera objekt på rätt sätt och använda effektiva komprimeringsmetoder.
+
+**Vad är Aspose.Imaging för .NET?**  
+Ett kraftfullt bibliotek som gör det möjligt för utvecklare att manipulera bildformat, inklusive PSD-filer.
+
+**Kan jag använda Aspose.Imaging för kommersiella projekt?**  
+Ja, men du måste skaffa rätt licens från [Aspose](https://purchase.aspose.com/buy).
+
+**Hur minskar jag storleken på en PSD-fil med Aspose.Imaging?**  
+Använd RLE-komprimering och indexerade färger för att minimera filstorlekar effektivt.
+
+**Vilka alternativ finns det till Aspose.Imaging för .NET?**  
+Överväg bibliotek som ImageMagick eller Magick.NET, beroende på dina specifika behov.
+
+**Hur kan jag hantera stora bilder med Aspose.Imaging?**  
+Optimera minnesanvändningen genom att kassera objekt på rätt sätt och använda effektiva komprimeringsmetoder.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Imaging för .NET](https://reference.aspose.com/imaging/net/)

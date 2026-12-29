@@ -156,20 +156,20 @@ Como próximos passos, considere explorar os recursos adicionais de manipulaçã
 
 ## Seção de perguntas frequentes
 
-**P1: Posso ajustar outras propriedades da imagem além do brilho?**
-- Sim, o Aspose.Imaging for .NET suporta uma variedade de manipulações de imagem, incluindo ajustes de contraste e redimensionamento.
+**Posso ajustar outras propriedades da imagem além do brilho?**  
+Sim, o Aspose.Imaging for .NET suporta uma variedade de manipulações de imagem, incluindo ajustes de contraste e redimensionamento.
 
-**P2: Como lidar com arquivos DICOM grandes de forma eficiente?**
-- Use práticas eficientes de gerenciamento de memória, como descartar objetos e fluxos após o uso, e considere processar imagens em blocos, se aplicável.
+**Como lidar com arquivos DICOM grandes de forma eficiente?**  
+Use práticas eficientes de gerenciamento de memória, como descartar objetos e fluxos após o uso, e considere processar imagens em blocos, se aplicável.
 
-**Q3: Quais são as implicações de licenciamento para projetos comerciais que usam o Aspose.Imaging?**
-- Para uso comercial, você precisará adquirir uma licença. Licenças de teste permitem avaliação, mas apresentam limitações.
+**Quais são as implicações de licenciamento para projetos comerciais que usam o Aspose.Imaging?**  
+Para uso comercial, você precisará adquirir uma licença. Licenças de teste permitem avaliação, mas apresentam limitações.
 
-**Q4: Há suporte disponível caso eu encontre problemas?**
-- Sim, a Aspose oferece fóruns comunitários e opções de suporte profissional. Visite o site deles [página de suporte](https://forum.aspose.com/c/imaging/14) para maiores informações.
+**Há suporte disponível caso eu encontre problemas?**  
+Sim, a Aspose oferece fóruns comunitários e opções de suporte profissional. Visite o site deles [página de suporte](https://forum.aspose.com/c/imaging/14) para maiores informações.
 
-**P5: Posso integrar essa funcionalidade em um aplicativo web?**
-- Com certeza! A biblioteca é compatível com frameworks .NET usados em aplicações web, permitindo uma integração perfeita.
+**Posso integrar essa funcionalidade em um aplicativo web?**  
+Com certeza! A biblioteca é compatível com frameworks .NET usados em aplicações web, permitindo uma integração perfeita.
 
 ## Recursos
 

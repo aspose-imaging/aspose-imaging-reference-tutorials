@@ -150,20 +150,20 @@ Hãy thử áp dụng những kỹ thuật này vào dự án tiếp theo của 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Ưu điểm chính của việc sử dụng Aspose.Imaging cho Java là gì?**
-   - Nó cung cấp nhiều khả năng xử lý hình ảnh một cách dễ dàng.
+**Ưu điểm chính của việc sử dụng Aspose.Imaging cho Java là gì?**  
+Nó cung cấp nhiều khả năng xử lý hình ảnh một cách dễ dàng.
 
-2. **Tôi có thể tải hình ảnh trực tiếp từ URL không?**
-   - Có, nhưng hãy đảm bảo bạn xử lý các ngoại lệ liên quan đến mạng một cách phù hợp.
+**Tôi có thể tải hình ảnh trực tiếp từ URL không?**  
+Có, nhưng hãy đảm bảo bạn xử lý các ngoại lệ liên quan đến mạng một cách phù hợp.
 
-3. **Tôi phải xử lý các định dạng hình ảnh khác nhau như thế nào?**
-   - Aspose.Imaging hỗ trợ nhiều định dạng; tham khảo tài liệu để biết thông tin chi tiết.
+**Tôi phải xử lý các định dạng hình ảnh khác nhau như thế nào?**  
+Aspose.Imaging hỗ trợ nhiều định dạng; tham khảo tài liệu để biết thông tin chi tiết.
 
-4. **Tôi phải làm gì nếu ứng dụng của tôi hết bộ nhớ khi xử lý hình ảnh lớn?**
-   - Hãy cân nhắc việc tối ưu hóa mã của bạn và sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả.
+**Tôi phải làm gì nếu ứng dụng của tôi hết bộ nhớ khi xử lý hình ảnh lớn?**  
+Hãy cân nhắc việc tối ưu hóa mã của bạn và sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả.
 
-5. **Có cách nào để áp dụng bộ lọc hoặc chuyển đổi cho hình ảnh sau khi tải chúng không?**
-   - Đúng vậy, Aspose.Imaging cung cấp nhiều phương pháp chỉnh sửa hình ảnh khác nhau.
+**Có cách nào để áp dụng bộ lọc hoặc chuyển đổi cho hình ảnh sau khi tải chúng không?**  
+Đúng vậy, Aspose.Imaging cung cấp nhiều phương pháp chỉnh sửa hình ảnh khác nhau.
 
 ## Tài nguyên
 

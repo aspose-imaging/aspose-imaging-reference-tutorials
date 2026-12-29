@@ -142,20 +142,20 @@ Poznaj więcej funkcji Aspose.Imaging lub zintegruj te możliwości ze swoimi is
 
 ## Sekcja FAQ
 
-1. **Jaka jest różnica między kopiowaniem a zmianą nazwy pliku TIFF?**  
-   Kopiowanie powoduje utworzenie dokładnego duplikatu, natomiast zmiana nazwy powoduje utworzenie nowej nazwy, co pozwala na lepszą organizację bez zmiany zawartości.
+**Jaka jest różnica między kopiowaniem a zmianą nazwy pliku TIFF?**  
+Kopiowanie powoduje utworzenie dokładnego duplikatu, natomiast zmiana nazwy powoduje utworzenie nowej nazwy, co pozwala na lepszą organizację bez zmiany zawartości.
 
-2. **Czy mogę modyfikować inne formaty obrazów za pomocą Aspose.Imaging .NET?**  
-   Tak, obsługuje różne formaty, w tym JPEG, PNG, GIF, BMP i inne.
+**Czy mogę modyfikować inne formaty obrazów za pomocą Aspose.Imaging .NET?**  
+Tak, obsługuje różne formaty, w tym JPEG, PNG, GIF, BMP i inne.
 
-3. **Jak wydajnie obsługiwać duże pliki TIFF?**  
-   Wykorzystaj funkcje zarządzania pamięcią programu Aspose.Imaging do przetwarzania dużych obrazów bez zużywania nadmiernej ilości zasobów.
+**Jak wydajnie obsługiwać duże pliki TIFF?**  
+Wykorzystaj funkcje zarządzania pamięcią programu Aspose.Imaging do przetwarzania dużych obrazów bez zużywania nadmiernej ilości zasobów.
 
-4. **Czy istnieje sposób na przetwarzanie wsadowe wielu obrazów TIFF?**  
-   Tak, wdróż pętle lub przetwarzanie równoległe do obsługi partii obrazów.
+**Czy istnieje sposób na przetwarzanie wsadowe wielu obrazów TIFF?**  
+Tak, wdróż pętle lub przetwarzanie równoległe do obsługi partii obrazów.
 
-5. **Co zrobić, jeśli podczas modyfikacji obrazu wystąpią błędy?**  
-   Sprawdź uprawnienia plików i upewnij się, że wszystkie ścieżki są poprawne. Zapoznaj się z dokumentacją Aspose, aby uzyskać wskazówki dotyczące rozwiązywania problemów.
+**Co zrobić, jeśli podczas modyfikacji obrazu wystąpią błędy?**  
+Sprawdź uprawnienia plików i upewnij się, że wszystkie ścieżki są poprawne. Zapoznaj się z dokumentacją Aspose, aby uzyskać wskazówki dotyczące rozwiązywania problemów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/)

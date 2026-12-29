@@ -149,16 +149,20 @@ Teraz powinieneś mieć solidne zrozumienie, jak binaryzować obrazy BMP za pomo
 
 ## Sekcja FAQ
 
-1. **Czym jest algorytm progu Bradleya?**
-   - To lokalna technika binaryzacji, która dostosowuje progi na podstawie sąsiedztwa pikseli w celu uzyskania lepszych rezultatów.
-2. **Czy mogę używać Aspose.Imaging z innymi wersjami .NET?**
-   - Tak, obsługuje wiele wersji .NET Framework i .NET Core.
-3. **Jak wydajnie obsługiwać duże pliki graficzne?**
-   - Rozważ przetwarzanie obrazów w mniejszych fragmentach lub optymalizację zasobów sprzętowych.
-4. **Jakie są opcje licencjonowania Aspose.Imaging?**
-   - Dostępne opcje to bezpłatny okres próbny, licencja tymczasowa lub zakup pełnej licencji.
-5. **Gdzie mogę znaleźć dokumentację zaawansowanych funkcji?**
-   - Odwiedzać [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+**Czym jest algorytm progu Bradleya?**  
+To lokalna technika binaryzacji, która dostosowuje progi na podstawie sąsiedztwa pikseli w celu uzyskania lepszych rezultatów.
+
+**Czy mogę używać Aspose.Imaging z innymi wersjami .NET?**  
+Tak, obsługuje wiele wersji .NET Framework i .NET Core.
+
+**Jak wydajnie obsługiwać duże pliki graficzne?**  
+Rozważ przetwarzanie obrazów w mniejszych fragmentach lub optymalizację zasobów sprzętowych.
+
+**Jakie są opcje licencjonowania Aspose.Imaging?**  
+Dostępne opcje to bezpłatny okres próbny, licencja tymczasowa lub zakup pełnej licencji.
+
+**Gdzie mogę znaleźć dokumentację zaawansowanych funkcji?**  
+Odwiedzać [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

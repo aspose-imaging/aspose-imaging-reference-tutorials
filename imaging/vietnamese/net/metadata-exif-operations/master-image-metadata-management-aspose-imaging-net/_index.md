@@ -173,16 +173,21 @@ Các bước tiếp theo bao gồm tích hợp các giải pháp này vào các 
 
 ## Phần Câu hỏi thường gặp
 ### Những câu hỏi thường gặp
-1. **Tôi phải xử lý các tệp DICOM lớn như thế nào?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả để xử lý các tệp lớn mà không hết tài nguyên.
-2. **Tôi có thể sửa đổi các loại siêu dữ liệu khác ngoài Exif không?**
-   - Có, hãy khám phá các thuộc tính có sẵn thông qua API của Aspose.Imaging cho các loại siêu dữ liệu khác nhau.
-3. **Nếu ảnh của tôi không có dữ liệu Exif thì sao?**
-   - Mã sửa đổi sẽ bỏ qua các thay đổi nếu không có dữ liệu Exif, đảm bảo quá trình diễn ra suôn sẻ.
-4. **Có thể tự động hóa các tác vụ quản lý siêu dữ liệu không?**
-   - Hoàn toàn có thể! Tự động hóa các quy trình này bằng cách sử dụng tập lệnh hoặc tích hợp chúng vào quy trình làm việc lớn hơn.
-5. **Tôi có thể khắc phục sự cố với Aspose.Imaging như thế nào?**
-   - Tham khảo tài liệu chính thức và diễn đàn để biết mẹo khắc phục sự cố và được cộng đồng hỗ trợ.
+
+**Tôi phải xử lý các tệp DICOM lớn như thế nào?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả để xử lý các tệp lớn mà không hết tài nguyên.
+
+**Tôi có thể sửa đổi các loại siêu dữ liệu khác ngoài Exif không?**  
+Có, hãy khám phá các thuộc tính có sẵn thông qua API của Aspose.Imaging cho các loại siêu dữ liệu khác nhau.
+
+**Nếu ảnh của tôi không có dữ liệu Exif thì sao?**  
+Mã sửa đổi sẽ bỏ qua các thay đổi nếu không có dữ liệu Exif, đảm bảo quá trình diễn ra suôn sẻ.
+
+**Có thể tự động hóa các tác vụ quản lý siêu dữ liệu không?**  
+Hoàn toàn có thể! Tự động hóa các quy trình này bằng cách sử dụng tập lệnh hoặc tích hợp chúng vào quy trình làm việc lớn hơn.
+
+**Tôi có thể khắc phục sự cố với Aspose.Imaging như thế nào?**  
+Tham khảo tài liệu chính thức và diễn đàn để biết mẹo khắc phục sự cố và được cộng đồng hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

@@ -207,20 +207,20 @@ En este tutorial, exploramos cómo configurar opciones de mapa de bits y dibujar
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el propósito de configurar bits por píxel en las opciones de mapa de bits?**
-   - Define la profundidad y la calidad del color, lo que permite obtener imágenes más ricas con transparencia alfa cuando se establece en 32.
+**¿Cuál es el propósito de configurar bits por píxel en las opciones de mapa de bits?**  
+Define la profundidad y la calidad del color, lo que permite obtener imágenes más ricas con transparencia alfa cuando se establece en 32.
 
-2. **¿Cómo puedo optimizar el rendimiento al dibujar varias líneas?**
-   - Usar `beginUpdate()` Antes de empezar y `endUpdate()` después de completar las operaciones de dibujo.
+**¿Cómo puedo optimizar el rendimiento al dibujar varias líneas?**  
+Usar `beginUpdate()` Antes de empezar y `endUpdate()` después de completar las operaciones de dibujo.
 
-3. **¿Cuál es la importancia de utilizar diferentes pinceles en los dibujos lineales?**
-   - Los pinceles te permiten personalizar el estilo, como rellenos sólidos o estampados para las líneas.
+**¿Cuál es la importancia de utilizar diferentes pinceles en los dibujos lineales?**  
+Los pinceles te permiten personalizar el estilo, como rellenos sólidos o estampados para las líneas.
 
-4. **¿Puedo integrar Aspose.Imaging con otras bibliotecas Java?**
-   - Sí, se puede integrar perfectamente en proyectos que utilizan bibliotecas y marcos de Java populares.
+**¿Puedo integrar Aspose.Imaging con otras bibliotecas Java?**  
+Sí, se puede integrar perfectamente en proyectos que utilizan bibliotecas y marcos de Java populares.
 
-5. **¿Cómo puedo solucionar errores al guardar una imagen?**
-   - Asegúrese de que el directorio de salida esté correctamente especificado y sea modificable. Compruebe si hay excepciones durante el proceso de guardado.
+**¿Cómo puedo solucionar errores al guardar una imagen?**  
+Asegúrese de que el directorio de salida esté correctamente especificado y sea modificable. Compruebe si hay excepciones durante el proceso de guardado.
 
 ## Recursos
 

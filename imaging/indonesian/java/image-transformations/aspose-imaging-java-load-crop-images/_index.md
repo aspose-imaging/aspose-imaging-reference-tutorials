@@ -130,20 +130,20 @@ Siap menerapkan solusi ini? Mulailah bereksperimen dengan berbagai jenis dan kon
 
 ## Bagian FAQ
 
-1. **Apa kegunaan utama Aspose.Imaging di Java?**
-   - Ini menyederhanakan tugas pemrosesan gambar yang rumit dalam aplikasi Java.
+**Apa kegunaan utama Aspose.Imaging di Java?**  
+Ini menyederhanakan tugas pemrosesan gambar yang rumit dalam aplikasi Java.
 
-2. **Bagaimana cara memastikan kompatibilitas di berbagai format gambar?**
-   - Gunakan pemeriksaan bersyarat untuk menerapkan operasi format spesifik seperti yang ditunjukkan.
+**Bagaimana cara memastikan kompatibilitas di berbagai format gambar?**  
+Gunakan pemeriksaan bersyarat untuk menerapkan operasi format spesifik seperti yang ditunjukkan.
 
-3. **Dapatkah saya mengintegrasikan Aspose.Imaging dengan layanan cloud?**
-   - Ya, dapat dikombinasikan dengan penyimpanan cloud untuk solusi yang dapat diskalakan.
+**Dapatkah saya mengintegrasikan Aspose.Imaging dengan layanan cloud?**  
+Ya, dapat dikombinasikan dengan penyimpanan cloud untuk solusi yang dapat diskalakan.
 
-4. **Apa persyaratan sistem untuk menggunakan Aspose.Imaging?**
-   - Java Development Kit (JDK) dan IDE yang kompatibel.
+**Apa persyaratan sistem untuk menggunakan Aspose.Imaging?**  
+Java Development Kit (JDK) dan IDE yang kompatibel.
 
-5. **Apakah ada dukungan yang tersedia untuk memecahkan masalah?**
-   - Mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14) untuk bantuan.
+**Apakah ada dukungan yang tersedia untuk memecahkan masalah?**  
+Mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14) untuk bantuan.
 
 ## Sumber daya
 

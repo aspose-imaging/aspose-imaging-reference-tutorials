@@ -218,7 +218,8 @@ Bây giờ bạn đã học cách chuyển đổi hiệu quả các khung TIFF t
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging dành cho .NET là gì?**
-   - Đây là một thư viện mạnh mẽ giúp đơn giản hóa thao tác chỉnh sửa hình ảnh, bao gồm cả chuyển đổi và chỉnh sửa.
-2. **Tôi có thể chuyển đổi hình ảnh TIFF sang định dạng khác ngoài JPEG bằng Aspose.Imaging không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh để chuyển đổi.
+**Aspose.Imaging dành cho .NET là gì?**  
+Đây là một thư viện mạnh mẽ giúp đơn giản hóa thao tác chỉnh sửa hình ảnh, bao gồm cả chuyển đổi và chỉnh sửa.
+
+**Tôi có thể chuyển đổi hình ảnh TIFF sang định dạng khác ngoài JPEG bằng Aspose.Imaging không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh để chuyển đổi.

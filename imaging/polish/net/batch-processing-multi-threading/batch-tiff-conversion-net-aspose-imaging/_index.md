@@ -127,16 +127,21 @@ Aby zbadać tę możliwość dokładniej, rozważ integrację tej funkcjonalnoś
 Gotowy, aby przetestować swoje nowe umiejętności? Wdróż to rozwiązanie w swoim kolejnym projekcie i poczuj różnicę na własnej skórze!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Imaging for .NET?**
-   - Jest to biblioteka przeznaczona do zadań przetwarzania obrazu, w tym do konwersji wsadowej obrazów TIFF.
-2. **Czy mogę obracać strony TIFF pod kątem innym niż 90 stopni?**
-   - Tak, możesz modyfikować kąt obrotu w kodzie według potrzeb.
-3. **Czy za pomocą Aspose.Imaging można przetwarzać pliki w formatach innych niż TIFF?**
-   - Oczywiście! Aspose.Imaging obsługuje szeroki zakres formatów obrazów poza TIFF.
-4. **Jak wydajnie obsługiwać duże pliki TIFF?**
-   - Wprowadź przetwarzanie wsadowe i upewnij się, że wdrożono odpowiednie techniki zarządzania pamięcią.
-5. **Gdzie mogę znaleźć więcej materiałów dotyczących korzystania z Aspose.Imaging dla .NET?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/imaging/net/) oraz inne udostępnione linki do kompleksowych przewodników i wsparcia.
+
+**Do czego służy Aspose.Imaging for .NET?**  
+Jest to biblioteka przeznaczona do zadań przetwarzania obrazu, w tym do konwersji wsadowej obrazów TIFF.
+
+**Czy mogę obracać strony TIFF pod kątem innym niż 90 stopni?**  
+Tak, możesz modyfikować kąt obrotu w kodzie według potrzeb.
+
+**Czy za pomocą Aspose.Imaging można przetwarzać pliki w formatach innych niż TIFF?**  
+Oczywiście! Aspose.Imaging obsługuje szeroki zakres formatów obrazów poza TIFF.
+
+**Jak wydajnie obsługiwać duże pliki TIFF?**  
+Wprowadź przetwarzanie wsadowe i upewnij się, że wdrożono odpowiednie techniki zarządzania pamięcią.
+
+**Gdzie mogę znaleźć więcej materiałów dotyczących korzystania z Aspose.Imaging dla .NET?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/imaging/net/) oraz inne udostępnione linki do kompleksowych przewodników i wsparcia.
 
 ## Zasoby
 - Dokumentacja: [Aspose.Imaging .NET Dokumentacja](https://reference.aspose.com/imaging/net/)

@@ -144,16 +144,21 @@ Bây giờ bạn đã có hướng dẫn toàn diện về cách chuyển đổi
 Để khám phá sâu hơn, hãy cân nhắc tìm hiểu các tính năng khác của Aspose.Imaging hoặc tích hợp chức năng này với các kiến trúc hệ thống rộng hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Imaging dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ cho phép các nhà phát triển thao tác các định dạng hình ảnh trong các ứng dụng .NET.
-2. **Tôi có thể sử dụng Aspose.Imaging mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí và sau đó xin giấy phép tạm thời hoặc vĩnh viễn nếu cần.
-3. **Aspose.Imaging hỗ trợ chuyển đổi những định dạng tệp nào?**
-   - Nó hỗ trợ nhiều định dạng khác nhau bao gồm JPEG, PNG, TIFF, BMP và EMF.
-4. **Tôi phải xử lý các tệp EMF lớn như thế nào trong quá trình chuyển đổi?**
-   - Sử dụng các biện pháp quản lý bộ nhớ hiệu quả để đảm bảo xử lý trơn tru.
-5. **Có hạn chế nào khi chuyển đổi EMF sang PDF không?**
-   - Đảm bảo rằng EMF nguồn là hợp lệ; nếu không, thư viện có thể đưa ra ngoại lệ.
+
+**Aspose.Imaging dành cho .NET là gì?**  
+Một thư viện mạnh mẽ cho phép các nhà phát triển thao tác các định dạng hình ảnh trong các ứng dụng .NET.
+
+**Tôi có thể sử dụng Aspose.Imaging mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí và sau đó xin giấy phép tạm thời hoặc vĩnh viễn nếu cần.
+
+**Aspose.Imaging hỗ trợ chuyển đổi những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng khác nhau bao gồm JPEG, PNG, TIFF, BMP và EMF.
+
+**Tôi phải xử lý các tệp EMF lớn như thế nào trong quá trình chuyển đổi?**  
+Sử dụng các biện pháp quản lý bộ nhớ hiệu quả để đảm bảo xử lý trơn tru.
+
+**Có hạn chế nào khi chuyển đổi EMF sang PDF không?**  
+Đảm bảo rằng EMF nguồn là hợp lệ; nếu không, thư viện có thể đưa ra ngoại lệ.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/imaging/net/)

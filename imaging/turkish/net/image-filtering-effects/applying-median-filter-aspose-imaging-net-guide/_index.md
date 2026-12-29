@@ -147,11 +147,21 @@ Bu eğitimde, Aspose.Imaging for .NET kullanarak görüntüleri gürültüden ar
 Başlamaya hazır mısınız? Bu adımları uygulayın ve bugün gelişmiş görüntü kalitesini deneyimleyin!
 
 ## SSS Bölümü
-1. **Medyan filtresi nedir ve neden kullanılır?** Medyan filtresi, her pikselin değerini komşu piksellerin değerlerinin medyanı ile değiştirerek kenarları korurken gürültüyü azaltır.
-2. **Bilgisayarımda Aspose.Imaging for .NET'i nasıl kurarım?** Kurulum bölümünde açıklandığı gibi .NET CLI veya Paket Yöneticisi Konsolu'nu kullanarak NuGet üzerinden kurulum yapın.
-3. **Renkli görsellere medyan filtresi uygulayabilir miyim?** Evet, ancak her kanala (RGB) ayrı ayrı uygulanır.
-4. **Aspose.Imaging for .NET'te hangi alternatif filtreler mevcuttur?** Diğer filtreler arasında Gauss bulanıklığı, çift taraflı filtre ve keskinleştirme filtreleri bulunur.
-5. **Büyük resimleri işlerken performansı nasıl optimize edebilirim?** Filtrelemeden önce görsellerin boyutunu değiştirin, dosyaları toplu olarak işleyin ve nesneleri kullandıktan sonra atarak belleği etkili bir şekilde yönetin.
+
+**Medyan filtresi nedir ve neden kullanılır?**  
+Medyan filtresi, her pikselin değerini komşu piksellerin değerlerinin medyanı ile değiştirerek kenarları korurken gürültüyü azaltır.
+
+**Bilgisayarımda Aspose.Imaging for .NET'i nasıl kurarım?**  
+Kurulum bölümünde açıklandığı gibi .NET CLI veya Paket Yöneticisi Konsolu'nu kullanarak NuGet üzerinden kurulum yapın.
+
+**Renkli görsellere medyan filtresi uygulayabilir miyim?**  
+Evet, ancak her kanala (RGB) ayrı ayrı uygulanır.
+
+**Aspose.Imaging for .NET'te hangi alternatif filtreler mevcuttur?**  
+Diğer filtreler arasında Gauss bulanıklığı, çift taraflı filtre ve keskinleştirme filtreleri bulunur.
+
+**Büyük resimleri işlerken performansı nasıl optimize edebilirim?**  
+Filtrelemeden önce görsellerin boyutunu değiştirin, dosyaları toplu olarak işleyin ve nesneleri kullandıktan sonra atarak belleği etkili bir şekilde yönetin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/imaging/net/)

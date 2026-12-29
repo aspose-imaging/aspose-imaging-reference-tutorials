@@ -151,16 +151,20 @@ W tym samouczku dowiedziałeś się, jak konwertować pliki CDR do PNG za pomoc�
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Imaging?**
-   - Kompleksowa biblioteka do przetwarzania obrazów w środowisku .NET, obsługująca szeroki zakres formatów, w tym CDR i PNG.
-2. **Czy można konwertować inne formaty wektorowe za pomocą tej metody?**
-   - Tak, Aspose.Imaging obsługuje różne formaty plików wektorowych poza CDR, takie jak AI i SVG.
-3. **Czy mogę używać Aspose.Imaging w projektach komercyjnych?**
-   - Oczywiście! Po uzyskaniu licencji możesz zintegrować Aspose.Imaging zarówno z aplikacjami typu open-source, jak i komercyjnymi.
-4. **Jak mogę wydajnie obsługiwać duże konwersje wsadowe?**
-   - Wykorzystaj wielowątkowość lub metody asynchroniczne do przetwarzania obrazów równolegle, co skróci ogólny czas konwersji.
-5. **Co zrobić, jeśli po konwersji plik PNG nie będzie miał przezroczystości?**
-   - Zapewnić `PngOptions.ColorType` jest ustawiony na `TruecolorWithAlpha` aby zachować przejrzystość pliku CDR.
+**Czym jest Aspose.Imaging?**  
+Kompleksowa biblioteka do przetwarzania obrazów w środowisku .NET, obsługująca szeroki zakres formatów, w tym CDR i PNG.
+
+**Czy można konwertować inne formaty wektorowe za pomocą tej metody?**  
+Tak, Aspose.Imaging obsługuje różne formaty plików wektorowych poza CDR, takie jak AI i SVG.
+
+**Czy mogę używać Aspose.Imaging w projektach komercyjnych?**  
+Oczywiście! Po uzyskaniu licencji możesz zintegrować Aspose.Imaging zarówno z aplikacjami typu open-source, jak i komercyjnymi.
+
+**Jak mogę wydajnie obsługiwać duże konwersje wsadowe?**  
+Wykorzystaj wielowątkowość lub metody asynchroniczne do przetwarzania obrazów równolegle, co skróci ogólny czas konwersji.
+
+**Co zrobić, jeśli po konwersji plik PNG nie będzie miał przezroczystości?**  
+Zapewnić `PngOptions.ColorType` jest ustawiony na `TruecolorWithAlpha` aby zachować przejrzystość pliku CDR.
 
 ## Zasoby
 

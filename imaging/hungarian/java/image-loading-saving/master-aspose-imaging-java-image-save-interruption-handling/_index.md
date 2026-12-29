@@ -213,20 +213,20 @@ Ezzel az oktatóanyaggal megtanultad, hogyan implementálhatod az Aspose.Imaging
 
 ## GYIK szekció
 
-1. **Mi az az OperationInterruptedException?**
-   - Ez a kivétel akkor keletkezik, amikor megszakítás történik egy hosszú ideig futó művelet során, lehetővé téve az ilyen események szabályos kezelését.
+**Mi az az OperationInterruptedException?**  
+Ez a kivétel akkor keletkezik, amikor megszakítás történik egy hosszú ideig futó művelet során, lehetővé téve az ilyen események szabályos kezelését.
 
-2. **Hogyan biztosíthatom, hogy a képfeldolgozási feladataim szálbiztosak legyenek?**
-   - Használat `InterruptMonitor` és megfelelően kezelje a szál-lokális példányokat a műveletek szálbiztonságának biztosítása érdekében.
+**Hogyan biztosíthatom, hogy a képfeldolgozási feladataim szálbiztosak legyenek?**  
+Használat `InterruptMonitor` és megfelelően kezelje a szál-lokális példányokat a műveletek szálbiztonságának biztosítása érdekében.
 
-3. **Az Aspose.Imaging a PNG-n kívül más képformátumokat is tud kezelni?**
-   - Igen, különféle formátumokat támogat, mint például a JPEG, BMP, GIF, TIFF és egyebek, mindegyiknek megvannak a saját beállítási osztályai.
+**Az Aspose.Imaging a PNG-n kívül más képformátumokat is tud kezelni?**  
+Igen, különféle formátumokat támogat, mint például a JPEG, BMP, GIF, TIFF és egyebek, mindegyiknek megvannak a saját beállítási osztályai.
 
-4. **Mit tegyek, ha az alkalmazásomnak egyszerre nagyszámú képet kell feldolgoznia?**
-   - Fontolja meg a szálkészletek és a hatékony erőforrás-kezelési gyakorlatok bevezetését a magas párhuzamosság kezelése érdekében.
+**Mit tegyek, ha az alkalmazásomnak egyszerre nagyszámú képet kell feldolgoznia?**  
+Fontolja meg a szálkészletek és a hatékony erőforrás-kezelési gyakorlatok bevezetését a magas párhuzamosság kezelése érdekében.
 
-5. **Hogyan tudom elhárítani az Aspose.Imaging használatakor felmerülő gyakori problémákat?**
-   - Ellenőrizze a hivatalos [dokumentáció](https://reference.aspose.com/imaging/java/) részletes útmutatókért, vagy látogassa meg a [Aspose fórumok](https://forum.aspose.com/c/imaging/14) közösségi támogatásért.
+**Hogyan tudom elhárítani az Aspose.Imaging használatakor felmerülő gyakori problémákat?**  
+Ellenőrizze a hivatalos [dokumentáció](https://reference.aspose.com/imaging/java/) részletes útmutatókért, vagy látogassa meg a [Aspose fórumok](https://forum.aspose.com/c/imaging/14) közösségi támogatásért.
 
 ## Erőforrás
 

@@ -137,20 +137,21 @@ Vous avez appris à convertir des images en fichiers JPEG en niveaux de gris à 
 Prêt à aller plus loin ? Essayez ces techniques dès aujourd'hui !
 
 ## Section FAQ
-1. **Puis-je convertir des images dans des formats autres que JPEG à l'aide d'Aspose.Imaging ?**
-   Oui, Aspose.Imaging prend en charge divers formats d'image, notamment PNG, BMP, TIFF, etc.
 
-2. **Comment gérer les exceptions lors de la conversion d'image ?**
-   Utilisez des blocs try-catch autour de votre code de traitement d'image pour une gestion élégante des erreurs.
+**Puis-je convertir des images dans des formats autres que JPEG à l'aide d'Aspose.Imaging ?**  
+Oui, Aspose.Imaging prend en charge divers formats d'image, notamment PNG, BMP, TIFF, etc.
 
-3. **Quelle est la configuration système requise pour exécuter Aspose.Imaging ?**
-   Assurez-vous que .NET Framework ou .NET Core est installé avec suffisamment de ressources mémoire.
+**Comment gérer les exceptions lors de la conversion d'image ?**  
+Utilisez des blocs try-catch autour de votre code de traitement d'image pour une gestion élégante des erreurs.
 
-4. **Aspose.Imaging peut-il être utilisé dans un environnement commercial ?**
-   Oui, il peut être utilisé dans n’importe quel environnement de production après l’achat d’une licence.
+**Quelle est la configuration système requise pour exécuter Aspose.Imaging ?**  
+Assurez-vous que .NET Framework ou .NET Core est installé avec suffisamment de ressources mémoire.
 
-5. **Existe-t-il une assistance disponible pour résoudre les problèmes liés à Aspose.Imaging ?**
-   Oui, vous pouvez demander de l'aide auprès du [Forums Aspose](https://forum.aspose.com/c/imaging/14).
+**Aspose.Imaging peut-il être utilisé dans un environnement commercial ?**  
+Oui, il peut être utilisé dans n’importe quel environnement de production après l’achat d’une licence.
+
+**Existe-t-il une assistance disponible pour résoudre les problèmes liés à Aspose.Imaging ?**  
+Oui, vous pouvez demander de l'aide auprès du [Forums Aspose](https://forum.aspose.com/c/imaging/14).
 
 ## Ressources
 - **Documentation:** https://reference.aspose.com/imaging/net/

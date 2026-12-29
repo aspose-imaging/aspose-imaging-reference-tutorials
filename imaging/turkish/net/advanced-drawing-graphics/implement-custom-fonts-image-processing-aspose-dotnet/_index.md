@@ -138,16 +138,20 @@ Artık Aspose.Imaging for .NET'i kullanarak özel yazı tipleri ayarlamayı ve g
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging'i kullanmaya nasıl başlarım?**
-   - NuGet üzerinden kurulum yapın ve bu kılavuzda anlatıldığı gibi bir lisans ayarlayın.
-2. **Görüntüleri toplu olarak işlemek için Aspose.Imaging'i kullanabilir miyim?**
-   - Evet, toplu işlemleri etkin bir şekilde destekliyor.
-3. **Desteklenen resim formatları nelerdir?**
-   - JPEG, PNG, GIF, TIFF ve daha fazlasını içeren geniş bir yelpaze.
-4. **Aspose.Imaging'in ücretsiz bir sürümü var mı?**
-   - Özellikleri test etmek için 30 günlük ücretsiz denemeyle başlayabilirsiniz.
-5. **Bellek sorunları yaşamadan büyük resim dosyalarını nasıl işleyebilirim?**
-   - Faydalanmak `using` uygun şekilde bertaraf edilmesi için ifadeler ve parçalar halinde işlenmesi dikkate alınır.
+**Aspose.Imaging'i kullanmaya nasıl başlarım?**  
+NuGet üzerinden kurulum yapın ve bu kılavuzda anlatıldığı gibi bir lisans ayarlayın.
+
+**Görüntüleri toplu olarak işlemek için Aspose.Imaging'i kullanabilir miyim?**  
+Evet, toplu işlemleri etkin bir şekilde destekliyor.
+
+**Desteklenen resim formatları nelerdir?**  
+JPEG, PNG, GIF, TIFF ve daha fazlasını içeren geniş bir yelpaze.
+
+**Aspose.Imaging'in ücretsiz bir sürümü var mı?**  
+Özellikleri test etmek için 30 günlük ücretsiz denemeyle başlayabilirsiniz.
+
+**Bellek sorunları yaşamadan büyük resim dosyalarını nasıl işleyebilirim?**  
+Faydalanmak `using` uygun şekilde bertaraf edilmesi için ifadeler ve parçalar halinde işlenmesi dikkate alınır.
 
 ## Kaynaklar
 - [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/)

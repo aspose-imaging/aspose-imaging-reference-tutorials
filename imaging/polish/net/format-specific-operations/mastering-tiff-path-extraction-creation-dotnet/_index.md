@@ -189,20 +189,20 @@ Spróbuj wdrożyć to rozwiązanie w swoim kolejnym projekcie i zobacz, jak zmie
 
 ## Sekcja FAQ
 
-1. **Czym jest ścieżka przycinająca i dlaczego jest ważna?**
-   - Ścieżka przycinająca definiuje kształt obiektu na obrazie w celu precyzyjnej edycji lub przycinania. Jest ona kluczowa dla bezproblemowej integracji z oprogramowaniem do projektowania graficznego.
+**Czym jest ścieżka przycinająca i dlaczego jest ważna?**  
+Ścieżka przycinająca definiuje kształt obiektu na obrazie w celu precyzyjnej edycji lub przycinania. Jest ona kluczowa dla bezproblemowej integracji z oprogramowaniem do projektowania graficznego.
 
-2. **Jak zainstalować Aspose.Imaging dla .NET?**
-   - Aby dodać Aspose.Imaging jako zależność, można użyć interfejsu wiersza poleceń .NET, konsoli Menedżera pakietów lub interfejsu użytkownika NuGet.
+**Jak zainstalować Aspose.Imaging dla .NET?**  
+Aby dodać Aspose.Imaging jako zależność, można użyć interfejsu wiersza poleceń .NET, konsoli Menedżera pakietów lub interfejsu użytkownika NuGet.
 
-3. **Czy mogę wyodrębnić ścieżki z dowolnego obrazu TIFF?**
-   - Ścieżki można wyodrębnić, jeśli istnieją w zasobach ścieżki pliku TIFF. Nie wszystkie obrazy domyślnie zawierają te zasoby.
+**Czy mogę wyodrębnić ścieżki z dowolnego obrazu TIFF?**  
+Ścieżki można wyodrębnić, jeśli istnieją w zasobach ścieżki pliku TIFF. Nie wszystkie obrazy domyślnie zawierają te zasoby.
 
-4. **Jakie są najczęstsze problemy występujące przy tworzeniu ścieżek przycinających?**
-   - Nieprawidłowe wartości współrzędnych lub błędnie skonfigurowane rekordy ścieżki mogą prowadzić do błędów. Upewnij się, że współrzędne tworzą prawidłową ścieżkę.
+**Jakie są najczęstsze problemy występujące przy tworzeniu ścieżek przycinających?**  
+Nieprawidłowe wartości współrzędnych lub błędnie skonfigurowane rekordy ścieżki mogą prowadzić do błędów. Upewnij się, że współrzędne tworzą prawidłową ścieżkę.
 
-5. **Jak zoptymalizować wydajność za pomocą Aspose.Imaging?**
-   - Zarządzaj pamięcią efektywnie, wykorzystuj przetwarzanie asynchroniczne, gdy jest to możliwe, i rozważ wykonywanie operacji wsadowych w przypadku dużych zbiorów danych.
+**Jak zoptymalizować wydajność za pomocą Aspose.Imaging?**  
+Zarządzaj pamięcią efektywnie, wykorzystuj przetwarzanie asynchroniczne, gdy jest to możliwe, i rozważ wykonywanie operacji wsadowych w przypadku dużych zbiorów danych.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Imaging .NET Dokumentacja](https://reference.aspose.com/imaging/net/)

@@ -145,20 +145,20 @@ Denemeye hazır mısınız? Bu çözümü projenize uygulayın ve iş akışın�
 
 ## SSS Bölümü
 
-1. **EXIF verilerine küçük resim eklemenin amacı nedir?**
-   - Küçük resimlerin doğrudan EXIF'e gömülmesi, meta veri yönetimini iyileştirerek tam boyutlu resimlere erişmeden daha hızlı önizleme yapılmasına olanak tanır.
+**EXIF verilerine küçük resim eklemenin amacı nedir?**  
+Küçük resimlerin doğrudan EXIF'e gömülmesi, meta veri yönetimini iyileştirerek tam boyutlu resimlere erişmeden daha hızlı önizleme yapılmasına olanak tanır.
 
-2. **Aspose.Imaging ile görüntüleri işlerken belleği nasıl verimli bir şekilde kullanabilirim?**
-   - Kullanmak `using` ifadelerini kullanın ve kaynakları kullandıktan hemen sonra imha edin.
+**Aspose.Imaging ile görüntüleri işlerken belleği nasıl verimli bir şekilde kullanabilirim?**  
+Kullanmak `using` ifadelerini kullanın ve kaynakları kullandıktan hemen sonra imha edin.
 
-3. **Aspose.Imaging kullanarak görüntüleri toplu olarak işleyebilir miyim?**
-   - Evet, verimli görüntü işleme için toplu işlem desteklenmektedir.
+**Aspose.Imaging kullanarak görüntüleri toplu olarak işleyebilir miyim?**  
+Evet, verimli görüntü işleme için toplu işlem desteklenmektedir.
 
-4. **Aspose.Imaging'i kullanmak için lisansa ihtiyaç var mı?**
-   - Değerlendirme için ücretsiz deneme veya geçici lisans mevcutken, üretim amaçlı kullanım için tam lisans satın alınması gerekiyor.
+**Aspose.Imaging'i kullanmak için lisansa ihtiyaç var mı?**  
+Değerlendirme için ücretsiz deneme veya geçici lisans mevcutken, üretim amaçlı kullanım için tam lisans satın alınması gerekiyor.
 
-5. **Görüntü işleme için MemoryStream kullanmanın faydaları nelerdir?**
-   - Dosyaları diske yazmadan bellek içi işleme olanak tanır, performansı ve güvenliği artırır.
+**Görüntü işleme için MemoryStream kullanmanın faydaları nelerdir?**  
+Dosyaları diske yazmadan bellek içi işleme olanak tanır, performansı ve güvenliği artırır.
 
 ## Kaynaklar
 

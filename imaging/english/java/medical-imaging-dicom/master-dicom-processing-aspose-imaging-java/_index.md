@@ -155,20 +155,20 @@ Take the plunge and try implementing this solution today!
 
 ## FAQ Section
 
-1. **What is DICOM?**
-   - DICOM stands for Digital Imaging and Communications in Medicine, a standard for handling, storing, printing, and transmitting information in medical imaging.
+**What is DICOM?**  
+DICOM stands for Digital Imaging and Communications in Medicine, a standard for handling, storing, printing, and transmitting information in medical imaging.
 
-2. **How do I get started with Aspose.Imaging for Java?**
-   - Begin by downloading the library from the official [Aspose.Imaging releases page](https://releases.aspose.com/imaging/java/) and follow the setup instructions provided above.
+**How do I get started with Aspose.Imaging for Java?**  
+Begin by downloading the library from the official [Aspose.Imaging releases page](https://releases.aspose.com/imaging/java/) and follow the setup instructions provided above.
 
-3. **Can I process other image formats using Aspose.Imaging?**
-   - Yes, Aspose.Imaging supports a wide range of image formats beyond DICOM, including JPEG, PNG, GIF, TIFF, and more.
+**Can I process other image formats using Aspose.Imaging?**  
+Yes, Aspose.Imaging supports a wide range of image formats beyond DICOM, including JPEG, PNG, GIF, TIFF, and more.
 
-4. **What are some common issues when loading DICOM images?**
-   - Ensure the file path is correct and that you have proper read permissions for the DICOM files.
+**What are some common issues when loading DICOM images?**  
+Ensure the file path is correct and that you have proper read permissions for the DICOM files.
 
-5. **How do I optimize performance in Aspose.Imaging?**
-   - Utilize efficient memory management practices and consider processing tasks concurrently to enhance performance.
+**How do I optimize performance in Aspose.Imaging?**  
+Utilize efficient memory management practices and consider processing tasks concurrently to enhance performance.
 
 ## Resources
 

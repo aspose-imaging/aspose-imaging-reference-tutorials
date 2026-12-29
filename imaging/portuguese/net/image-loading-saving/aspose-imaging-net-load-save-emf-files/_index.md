@@ -126,20 +126,21 @@ Para aprimorar suas habilidades, explore o [Documentação do Aspose.Imaging](ht
 Pronto para começar a implementar esta solução em seus projetos? Mergulhe no Aspose.Imaging hoje mesmo!
 
 ## Seção de perguntas frequentes
-**P1: Posso usar o Aspose.Imaging gratuitamente?**
-- Sim, você pode usar uma versão de teste. Para recursos mais abrangentes, considere adquirir uma licença.
 
-**P2: Quais formatos o Aspose.Imaging suporta além do EMF?**
-- O Aspose.Imaging suporta mais de 50 formatos de imagem, incluindo PNG, JPEG, TIFF e muito mais.
+**Posso usar o Aspose.Imaging gratuitamente?**  
+Sim, você pode usar uma versão de teste. Para recursos mais abrangentes, considere adquirir uma licença.
 
-**T3: Como lidar com arquivos EMF grandes de forma eficiente no .NET?**
-- Use práticas eficientes de gerenciamento de memória e técnicas de processamento em lote para otimizar o desempenho.
+**Quais formatos o Aspose.Imaging suporta além do EMF?**  
+O Aspose.Imaging suporta mais de 50 formatos de imagem, incluindo PNG, JPEG, TIFF e muito mais.
 
-**P4: Existe um limite para o número de imagens que posso processar com o Aspose.Imaging?**
-- Nenhum limite específico é imposto pelo Aspose.Imaging, mas a capacidade de processamento depende dos recursos do seu sistema.
+**Como lidar com arquivos EMF grandes de forma eficiente no .NET?**  
+Use práticas eficientes de gerenciamento de memória e técnicas de processamento em lote para otimizar o desempenho.
 
-**P5: Como soluciono problemas com o carregamento de arquivos EMF?**
-- Verifique os caminhos e permissões dos arquivos. Certifique-se de que o arquivo não esteja corrompido e seja compatível com os formatos Aspose.Imaging.
+**Existe um limite para o número de imagens que posso processar com o Aspose.Imaging?**  
+Nenhum limite específico é imposto pelo Aspose.Imaging, mas a capacidade de processamento depende dos recursos do seu sistema.
+
+**Como soluciono problemas com o carregamento de arquivos EMF?**  
+Verifique os caminhos e permissões dos arquivos. Certifique-se de que o arquivo não esteja corrompido e seja compatível com os formatos Aspose.Imaging.
 
 ## Recursos
 - **Documentação:** [Aspose.Imaging para .NET](https://reference.aspose.com/imaging/net/)

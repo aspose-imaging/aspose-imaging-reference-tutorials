@@ -141,20 +141,21 @@ Aspose.Imaging for .NET kullanarak raster görüntüleri SVG'ye nasıl dönüşt
 Uygulamaya hazır mısınız? Görsellerinizi bugün dönüştürmeye başlayın!
 
 ## SSS Bölümü (H2)
-1. **Aspose.Imaging for .NET kullanılarak hangi dosya formatları dönüştürülebilir?**
-   - JPEG, PNG, GIF ve daha fazlası dahil olmak üzere çeşitli formatlar.
 
-2. **Birden fazla resmi aynı anda dönüştürebilir miyim?**
-   - Evet, kılavuzda gösterildiği gibi bir dizi görüntü yolu üzerinde yineleme yaparak.
+**Aspose.Imaging for .NET kullanılarak hangi dosya formatları dönüştürülebilir?**  
+JPEG, PNG, GIF ve daha fazlası dahil olmak üzere çeşitli formatlar.
 
-3. **SVG'ye dönüştürürken resim boyutu veya boyutlarında bir sınırlama var mı?**
-   - Genellikle hayır; ancak çok büyük dosyalarda performans etkilenebilir.
+**Birden fazla resmi aynı anda dönüştürebilir miyim?**  
+Evet, kılavuzda gösterildiği gibi bir dizi görüntü yolu üzerinde yineleme yaparak.
 
-4. **Dönüştürme sırasında oluşan hataları nasıl düzeltebilirim?**
-   - Sorun giderme için istisnaları yakalamak ve ayrıntılı hata mesajlarını günlüğe kaydetmek için try-catch bloklarını kullanın.
+**SVG'ye dönüştürürken resim boyutu veya boyutlarında bir sınırlama var mı?**  
+Genellikle hayır; ancak çok büyük dosyalarda performans etkilenebilir.
 
-5. **Aspose.Imaging daha büyük projeler için toplu işlemeyi destekliyor mu?**
-   - Evet, bir döngü veya toplu işlem kurulumunda birden fazla görüntüyü verimli bir şekilde işleyebilir.
+**Dönüştürme sırasında oluşan hataları nasıl düzeltebilirim?**  
+Sorun giderme için istisnaları yakalamak ve ayrıntılı hata mesajlarını günlüğe kaydetmek için try-catch bloklarını kullanın.
+
+**Aspose.Imaging daha büyük projeler için toplu işlemeyi destekliyor mu?**  
+Evet, bir döngü veya toplu işlem kurulumunda birden fazla görüntüyü verimli bir şekilde işleyebilir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/imaging/net/)

@@ -139,16 +139,20 @@ Om verder te experimenteren, kunt u overwegen om te experimenteren met andere fu
 
 ## FAQ-sectie
 
-1. **Welke bestandsformaten ondersteunt Aspose.Imaging?** 
-   Het ondersteunt een breed scala aan afbeeldingformaten, waaronder TIFF, GIF, PNG, JPEG, BMP, enz.
-2. **Hoe kan ik de prestaties van grote afbeeldingen optimaliseren?**
-   Maak gebruik van efficiënte geheugenbeheertechnieken en overweeg om afbeeldingen, indien mogelijk, in kleinere delen te verwerken.
-3. **Is het mogelijk om tekst over een afbeelding heen te leggen?**
-   Ja, u kunt de `Graphics.DrawString` Methode voor het toevoegen van tekstoverlays.
-4. **Kan Aspose.Imaging commercieel gebruikt worden?**
-   Absoluut! Vraag via hun website een commerciële licentie aan voor langdurig gebruik.
-5. **Wat moet ik doen als mijn afbeeldingen niet laden?**
-   Controleer de bestandspaden en zorg dat uw toepassing toestemming heeft om toegang te krijgen tot deze mappen.
+**Welke bestandsformaten ondersteunt Aspose.Imaging?**  
+Het ondersteunt een breed scala aan afbeeldingformaten, waaronder TIFF, GIF, PNG, JPEG, BMP, enz.
+
+**Hoe kan ik de prestaties van grote afbeeldingen optimaliseren?**  
+Maak gebruik van efficiënte geheugenbeheertechnieken en overweeg om afbeeldingen, indien mogelijk, in kleinere delen te verwerken.
+
+**Is het mogelijk om tekst over een afbeelding heen te leggen?**  
+Ja, u kunt de `Graphics.DrawString` Methode voor het toevoegen van tekstoverlays.
+
+**Kan Aspose.Imaging commercieel gebruikt worden?**  
+Absoluut! Vraag via hun website een commerciële licentie aan voor langdurig gebruik.
+
+**Wat moet ik doen als mijn afbeeldingen niet laden?**  
+Controleer de bestandspaden en zorg dat uw toepassing toestemming heeft om toegang te krijgen tot deze mappen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/imaging/net/)

@@ -171,20 +171,20 @@ Gotowy na więcej? Wdróż te techniki w swoim następnym projekcie!
 
 ## Sekcja FAQ
 
-1. **Jak wydajnie obsługiwać duże pliki JPEG?**
-   - Użyj przetwarzania wsadowego i zapewnij odpowiednią alokację pamięci, aby skutecznie zarządzać wykorzystaniem zasobów.
+**Jak wydajnie obsługiwać duże pliki JPEG?**  
+Użyj przetwarzania wsadowego i zapewnij odpowiednią alokację pamięci, aby skutecznie zarządzać wykorzystaniem zasobów.
 
-2. **Czy Aspose.Imaging można używać również do obrazów PNG?**
-   - Tak, Aspose.Imaging obsługuje różne formaty, w tym PNG, co pozwala na wszechstronną manipulację obrazami.
+**Czy Aspose.Imaging można używać również do obrazów PNG?**  
+Tak, Aspose.Imaging obsługuje różne formaty, w tym PNG, co pozwala na wszechstronną manipulację obrazami.
 
-3. **Jakie są najczęstsze pułapki przy manipulowaniu danymi EXIF?**
-   - Przed nadpisaniem danych EXIF należy wykonać kopię zapasową oryginalnych danych EXIF, aby zapobiec utracie ważnych informacji.
+**Jakie są najczęstsze pułapki przy manipulowaniu danymi EXIF?**  
+Przed nadpisaniem danych EXIF należy wykonać kopię zapasową oryginalnych danych EXIF, aby zapobiec utracie ważnych informacji.
 
-4. **Czy można dodać wiele miniatur na raz?**
-   - Chociaż Aspose.Imaging obsługuje ustawienie pojedynczej miniatury, możesz zarządzać wieloma obrazami, przeglądając je i zapisując sekwencyjnie.
+**Czy można dodać wiele miniatur na raz?**  
+Chociaż Aspose.Imaging obsługuje ustawienie pojedynczej miniatury, możesz zarządzać wieloma obrazami, przeglądając je i zapisując sekwencyjnie.
 
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Imaging Java?**
-   - Odkryj [Przykłady Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) aby uzyskać kompleksowe przewodniki i fragmenty kodu.
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Imaging Java?**  
+Odkryj [Przykłady Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) aby uzyskać kompleksowe przewodniki i fragmenty kodu.
 
 ## Zasoby
 

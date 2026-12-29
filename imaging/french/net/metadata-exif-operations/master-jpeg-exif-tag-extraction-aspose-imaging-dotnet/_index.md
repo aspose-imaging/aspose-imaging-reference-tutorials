@@ -161,16 +161,20 @@ Vous maîtrisez désormais le chargement d'images JPEG et l'extraction de leurs 
 
 ## Section FAQ
 
-1. **Comment puis-je gérer des images sans données EXIF ?**
-   - Assurez-vous de vérifier si `exif` est nul avant d'accéder à ses propriétés pour éviter les exceptions.
-2. **Puis-je extraire d’autres types de métadonnées à l’aide d’Aspose.Imaging ?**
-   - Oui, Aspose.Imaging prend en charge divers formats de métadonnées au-delà d'EXIF.
-3. **Est-il possible de modifier les données EXIF dans les images JPEG ?**
-   - Absolument ! Vous pouvez modifier et enregistrer les modifications apportées au fichier image.
-4. **Quelles sont les erreurs courantes lors de l’utilisation d’Aspose.Imaging pour .NET ?**
-   - Les problèmes courants incluent des licences manquantes, des chemins incorrects ou l'utilisation de versions de bibliothèque obsolètes.
-5. **Comment garantir la compatibilité entre différents formats d’image ?**
-   - Utilisez des classes spécifiques comme `JpegImage` pour les opérations spécifiques au JPEG et explorez des classes similaires pour d'autres formats pris en charge par Aspose.Imaging.
+**Comment puis-je gérer des images sans données EXIF ?**  
+Assurez-vous de vérifier si `exif` est nul avant d'accéder à ses propriétés pour éviter les exceptions.
+
+**Puis-je extraire d’autres types de métadonnées à l’aide d’Aspose.Imaging ?**  
+Oui, Aspose.Imaging prend en charge divers formats de métadonnées au-delà d'EXIF.
+
+**Est-il possible de modifier les données EXIF dans les images JPEG ?**  
+Absolument ! Vous pouvez modifier et enregistrer les modifications apportées au fichier image.
+
+**Quelles sont les erreurs courantes lors de l’utilisation d’Aspose.Imaging pour .NET ?**  
+Les problèmes courants incluent des licences manquantes, des chemins incorrects ou l'utilisation de versions de bibliothèque obsolètes.
+
+**Comment garantir la compatibilité entre différents formats d’image ?**  
+Utilisez des classes spécifiques comme `JpegImage` pour les opérations spécifiques au JPEG et explorez des classes similaires pour d'autres formats pris en charge par Aspose.Imaging.
 
 ## Ressources
 - [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/)

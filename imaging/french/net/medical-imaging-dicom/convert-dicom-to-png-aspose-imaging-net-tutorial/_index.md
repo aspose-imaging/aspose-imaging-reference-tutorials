@@ -125,20 +125,20 @@ Explorez les fonctionnalités supplémentaires d'Aspose.Imaging, telles que la t
 
 ## Section FAQ
 
-**Q1 : Quelle est la meilleure façon de gérer les fichiers DICOM volumineux ?**
-- Utilisez des techniques efficaces de gestion de la mémoire et envisagez de traiter les images par morceaux si nécessaire.
+**Q1: Quelle est la meilleure façon de gérer les fichiers DICOM volumineux ?**  
+Utilisez des techniques efficaces de gestion de la mémoire et envisagez de traiter les images par morceaux si nécessaire.
 
-**Q2 : Puis-je convertir plusieurs pages DICOM à la fois ?**
-- Oui, Aspose.Imaging prend en charge les fichiers DICOM multi-images. Vous pouvez parcourir les images et les enregistrer individuellement ou dans un ensemble d'images plus vaste.
+**Q2: Puis-je convertir plusieurs pages DICOM à la fois ?**  
+Oui, Aspose.Imaging prend en charge les fichiers DICOM multi-images. Vous pouvez parcourir les images et les enregistrer individuellement ou dans un ensemble d'images plus vaste.
 
-**Q3 : Que dois-je faire si la conversion échoue ?**
-- Vérifiez les erreurs lors du chargement et de l'enregistrement des fichiers. Assurez-vous que vos fichiers DICOM sont accessibles et non corrompus.
+**Q3: Que dois-je faire si la conversion échoue ?**  
+Vérifiez les erreurs lors du chargement et de l'enregistrement des fichiers. Assurez-vous que vos fichiers DICOM sont accessibles et non corrompus.
 
-**Q4 : Comment puis-je optimiser davantage la qualité de sortie PNG ?**
-- Ajuster `PngOptions` paramètres tels que la profondeur de couleur, le niveau de compression et la résolution pour répondre à vos besoins.
+**Q4: Comment puis-je optimiser davantage la qualité de sortie PNG ?**  
+Ajuster `PngOptions` paramètres tels que la profondeur de couleur, le niveau de compression et la résolution pour répondre à vos besoins.
 
-**Q5 : Est-il possible d'intégrer cette conversion dans une application Web ?**
-- Absolument. Aspose.Imaging pour .NET fonctionne bien dans les environnements ASP.NET, permettant le traitement des images côté serveur.
+**Q5: Est-il possible d'intégrer cette conversion dans une application Web ?**  
+Absolument. Aspose.Imaging pour .NET fonctionne bien dans les environnements ASP.NET, permettant le traitement des images côté serveur.
 
 ## Ressources
 

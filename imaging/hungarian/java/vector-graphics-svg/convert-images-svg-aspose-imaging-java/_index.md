@@ -174,20 +174,20 @@ Ez az oktatóanyag felvértezte Önt azzal a tudással, amellyel több képform�
 
 ## GYIK szekció
 
-1. **Mi az SVG, és miért érdemes ebbe a formátumba konvertálni a képeimet?**
-   - Az SVG a Scalable Vector Graphics (méretezhető vektorgrafika) rövidítése. Ideális olyan kiváló minőségű vizuális elemekhez, amelyeket át kell méretezni az élesség elvesztése nélkül.
+**Mi az SVG, és miért érdemes ebbe a formátumba konvertálni a képeimet?**  
+Az SVG a Scalable Vector Graphics (méretezhető vektorgrafika) rövidítése. Ideális olyan kiváló minőségű vizuális elemekhez, amelyeket át kell méretezni az élesség elvesztése nélkül.
 
-2. **Az Aspose.Imaging képes kezelni az összes képformátumot?**
-   - Igen, az Aspose.Imaging számos raszteres és vektoros formátumot támogat. Ellenőrizze a [dokumentáció](https://reference.aspose.com/imaging/java/) a részletekért.
+**Az Aspose.Imaging képes kezelni az összes képformátumot?**  
+Igen, az Aspose.Imaging számos raszteres és vektoros formátumot támogat. Ellenőrizze a [dokumentáció](https://reference.aspose.com/imaging/java/) a részletekért.
 
-3. **Hogyan szerezhetek ingyenes próbalicencet az Aspose.Imaginghez?**
-   - Látogatás [Az Aspose kiadási oldala](https://releases.aspose.com/imaging/java/) próbaverzió letöltéséhez.
+**Hogyan szerezhetek ingyenes próbalicencet az Aspose.Imaginghez?**  
+Látogatás [Az Aspose kiadási oldala](https://releases.aspose.com/imaging/java/) próbaverzió letöltéséhez.
 
-4. **Mit tegyek, ha az SVG kimenetem nem a vártnak megfelelő?**
-   - Ellenőrizze a raszterezési beállításokat, és győződjön meg arról, hogy azok megfelelnek a kép méreteinek.
+**Mit tegyek, ha az SVG kimenetem nem a vártnak megfelelő?**  
+Ellenőrizze a raszterezési beállításokat, és győződjön meg arról, hogy azok megfelelnek a kép méreteinek.
 
-5. **Alkalmas az Aspose.Imaging képek kötegelt feldolgozására?**
-   - Abszolút! Az Aspose.Imaging több kép hatékony kezelésére van optimalizálva.
+**Alkalmas az Aspose.Imaging képek kötegelt feldolgozására?**  
+Abszolút! Az Aspose.Imaging több kép hatékony kezelésére van optimalizálva.
 
 ## Erőforrás
 

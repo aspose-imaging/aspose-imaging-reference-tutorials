@@ -149,16 +149,20 @@ A estas alturas, ya deberías tener una sólida comprensión de cómo binarizar 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es el algoritmo de umbral de Bradley?**
-   - Es una técnica de binarización local que adapta los umbrales en función de los vecindarios de píxeles para obtener mejores resultados.
-2. **¿Puedo utilizar Aspose.Imaging con otras versiones de .NET?**
-   - Sí, es compatible con varias versiones de .NET Framework y .NET Core.
-3. **¿Cómo puedo manejar archivos de imágenes grandes de manera eficiente?**
-   - Considere procesar imágenes en fragmentos más pequeños u optimizar sus recursos de hardware.
-4. **¿Cuáles son las opciones de licencia para Aspose.Imaging?**
-   - Las opciones incluyen una prueba gratuita, una licencia temporal o la compra de una licencia completa.
-5. **¿Dónde puedo encontrar documentación sobre funciones avanzadas?**
-   - Visita [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/) para guías completas y referencias API.
+**¿Qué es el algoritmo de umbral de Bradley?**  
+Es una técnica de binarización local que adapta los umbrales en función de los vecindarios de píxeles para obtener mejores resultados.
+
+**¿Puedo utilizar Aspose.Imaging con otras versiones de .NET?**  
+Sí, es compatible con varias versiones de .NET Framework y .NET Core.
+
+**¿Cómo puedo manejar archivos de imágenes grandes de manera eficiente?**  
+Considere procesar imágenes en fragmentos más pequeños u optimizar sus recursos de hardware.
+
+**¿Cuáles son las opciones de licencia para Aspose.Imaging?**  
+Las opciones incluyen una prueba gratuita, una licencia temporal o la compra de una licencia completa.
+
+**¿Dónde puedo encontrar documentación sobre funciones avanzadas?**  
+Visita [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/) para guías completas y referencias API.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

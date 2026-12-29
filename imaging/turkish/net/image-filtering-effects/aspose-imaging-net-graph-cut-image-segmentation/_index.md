@@ -157,16 +157,20 @@ Sonraki adımlar? Farklı yapılandırmaları deneyin veya bu özelliği tam pot
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging'de Graph Cut segmentasyonu nedir?**
-   - Grafik teorisine dayalı olarak görüntüleri segmentlere ayırmak ve belirli görüntü parçalarını etkili bir şekilde izole etmek için kullanılan bir tekniktir.
-2. **Aspose.Imaging ile büyük dosyaları nasıl işlerim?**
-   - Görevleri parçalara ayırmayı ve ayarları şu şekilde optimize etmeyi düşünün: `FeatheringRadius` Daha iyi performans için.
-3. **Aspose.Imaging ticari projelerde kullanılabilir mi?**
-   - Evet, ancak deneme süreniz bittikten sonra uygun lisansa sahip olduğunuzdan emin olun.
-4. **Segmentasyon parametrelerini dinamik olarak değiştirmek mümkün müdür?**
-   - Kesinlikle! Şu gibi seçenekleri ayarlayın: `CalculateDefaultStrokes` Ve `FeatheringRadius` ihtiyaçlarınıza göre.
-5. **Aspose.Imaging kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/imaging/net/) Ayrıntılı kılavuzlar ve kod örnekleri için.
+**Aspose.Imaging'de Graph Cut segmentasyonu nedir?**  
+Grafik teorisine dayalı olarak görüntüleri segmentlere ayırmak ve belirli görüntü parçalarını etkili bir şekilde izole etmek için kullanılan bir tekniktir.
+
+**Aspose.Imaging ile büyük dosyaları nasıl işlerim?**  
+Görevleri parçalara ayırmayı ve ayarları şu şekilde optimize etmeyi düşünün: `FeatheringRadius` Daha iyi performans için.
+
+**Aspose.Imaging ticari projelerde kullanılabilir mi?**  
+Evet, ancak deneme süreniz bittikten sonra uygun lisansa sahip olduğunuzdan emin olun.
+
+**Segmentasyon parametrelerini dinamik olarak değiştirmek mümkün müdür?**  
+Kesinlikle! Şu gibi seçenekleri ayarlayın: `CalculateDefaultStrokes` Ve `FeatheringRadius` ihtiyaçlarınıza göre.
+
+**Aspose.Imaging kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/imaging/net/) Ayrıntılı kılavuzlar ve kod örnekleri için.
 
 ## Kaynaklar
 

@@ -143,20 +143,20 @@ Redo att ta din bildbehandling till nästa nivå? Testa att implementera den hä
 
 ## FAQ-sektion
 
-1. **Vad är en buffertstorlekshint i Aspose.Imaging för Java?**  
-   Den ställer in minnesgränsen när en bild laddas, vilket säkerställer effektiv resursanvändning.
-   
-2. **Hur använder jag olika filter med Aspose.Imaging?**  
-   Utforska `com.aspose.imaging.imagefilters` paket för olika filteralternativ utöver medianfiltrering.
+**Vad är en buffertstorlekshint i Aspose.Imaging för Java?**  
+Den ställer in minnesgränsen när en bild laddas, vilket säkerställer effektiv resursanvändning.
 
-3. **Kan jag använda Aspose.Imaging med andra Java-ramverk som Spring Boot?**  
-   Ja, integrera det sömlöst i dina befintliga Java-applikationer.
+**Hur använder jag olika filter med Aspose.Imaging?**  
+Utforska `com.aspose.imaging.imagefilters` paket för olika filteralternativ utöver medianfiltrering.
 
-4. **Vilka är fördelarna med att använda ett medianfilter i bildbehandling?**  
-   Den minskar effektivt brus och jämnar ut bilder utan att kanterna blir avsevärt suddiga.
+**Kan jag använda Aspose.Imaging med andra Java-ramverk som Spring Boot?**  
+Ja, integrera det sömlöst i dina befintliga Java-applikationer.
 
-5. **Var kan jag hitta mer dokumentation för Aspose.Imaging?**  
-   Besök [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/java/) för omfattande guider och API-referenser.
+**Vilka är fördelarna med att använda ett medianfilter i bildbehandling?**  
+Den minskar effektivt brus och jämnar ut bilder utan att kanterna blir avsevärt suddiga.
+
+**Var kan jag hitta mer dokumentation för Aspose.Imaging?**  
+Besök [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/java/) för omfattande guider och API-referenser.
 
 ## Resurser
 

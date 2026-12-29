@@ -263,20 +263,20 @@ By leveraging Aspose.Imaging Java, you can effectively manage SVGs with ease. Th
 
 ## FAQ Section
 
-**Q1: Can I use Aspose.Imaging Java for other image formats?**
-- Yes, Aspose.Imaging supports a wide range of formats including PNG, JPEG, TIFF, and more.
+**Q1: Can I use Aspose.Imaging Java for other image formats?**  
+Yes, Aspose.Imaging supports a wide range of formats including PNG, JPEG, TIFF, and more.
 
-**Q2: How do I handle errors during SVG export?**
-- Implement try-catch blocks around critical operations to manage exceptions effectively.
+**Q2: How do I handle errors during SVG export?**  
+Implement try-catch blocks around critical operations to manage exceptions effectively.
 
-**Q3: Is it possible to convert SVGs to other vector formats using Aspose.Imaging Java?**
-- While direct conversion might not be supported, you can save images in different rasterized formats.
+**Q3: Is it possible to convert SVGs to other vector formats using Aspose.Imaging Java?**  
+While direct conversion might not be supported, you can save images in different rasterized formats.
 
-**Q4: What are the benefits of embedding resources in an SVG?**
-- Embedding ensures that all assets are contained within a single file, simplifying distribution and display across various platforms.
+**Q4: What are the benefits of embedding resources in an SVG?**  
+Embedding ensures that all assets are contained within a single file, simplifying distribution and display across various platforms.
 
-**Q5: How does exporting resources affect performance?**
-- Exporting can reduce initial load times by allowing asynchronous loading of images, improving application responsiveness.
+**Q5: How does exporting resources affect performance?**  
+Exporting can reduce initial load times by allowing asynchronous loading of images, improving application responsiveness.
 
 ## Resources
 

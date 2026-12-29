@@ -126,16 +126,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie BMP-Optionen einrichten und Bilder
 Als Nächstes können Sie weitere Funktionen von Aspose.Imaging erkunden oder tiefer in andere von der Bibliothek unterstützte Bildformate eintauchen. Wenn Sie weitere Fragen haben oder Hilfe benötigen, wenden Sie sich an unsere [Support-Forum](https://forum.aspose.com/c/imaging/14).
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Imaging für .NET?**
-   - Es handelt sich um eine leistungsstarke Bibliothek, die für Bildverarbeitungsaufgaben in .NET-Anwendungen entwickelt wurde.
-2. **Kann ich Aspose.Imaging mit .NET Core verwenden?**
-   - Ja, es unterstützt .NET Core und spätere Versionen.
-3. **Wie verwalte ich die Speichernutzung effizient?**
-   - Entsorgen Sie Gegenstände nach Gebrauch und nutzen Sie `using` Anweisungen zur automatischen Ressourcenbereinigung.
-4. **Gibt es eine Begrenzung für die Größe der zu verarbeitenden Bilder?**
-   - Aspose.Imaging ist für die Verarbeitung großer Bilder optimiert, berücksichtigen Sie jedoch immer die Ressourcen Ihres Systems.
-5. **Welche anderen Formate unterstützt Aspose.Imaging?**
-   - Es unterstützt eine Vielzahl von Formaten, darunter JPEG, PNG, GIF und mehr.
+
+**Was ist Aspose.Imaging für .NET?**  
+Es handelt sich um eine leistungsstarke Bibliothek, die für Bildverarbeitungsaufgaben in .NET-Anwendungen entwickelt wurde.
+
+**Kann ich Aspose.Imaging mit .NET Core verwenden?**  
+Ja, es unterstützt .NET Core und spätere Versionen.
+
+**Wie verwalte ich die Speichernutzung effizient?**  
+Entsorgen Sie Gegenstände nach Gebrauch und nutzen Sie `using` Anweisungen zur automatischen Ressourcenbereinigung.
+
+**Gibt es eine Begrenzung für die Größe der zu verarbeitenden Bilder?**  
+Aspose.Imaging ist für die Verarbeitung großer Bilder optimiert, berücksichtigen Sie jedoch immer die Ressourcen Ihres Systems.
+
+**Welche anderen Formate unterstützt Aspose.Imaging?**  
+Es unterstützt eine Vielzahl von Formaten, darunter JPEG, PNG, GIF und mehr.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Imaging .NET Dokumentation](https://reference.aspose.com/imaging/net/)

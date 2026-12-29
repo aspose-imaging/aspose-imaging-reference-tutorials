@@ -167,20 +167,20 @@ Siap untuk meningkatkan keterampilan pemrosesan gambar Anda ke tingkat berikutny
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani gambar besar tanpa kehabisan memori?**
-   - Menggunakan `setBufferSizeHint()` untuk mengelola penggunaan memori secara efektif.
+**Bagaimana cara menangani gambar besar tanpa kehabisan memori?**  
+Menggunakan `setBufferSizeHint()` untuk mengelola penggunaan memori secara efektif.
 
-2. **Bisakah Aspose.Imaging digunakan untuk pemrosesan batch?**
-   - Ya, Anda dapat mengulang beberapa berkas dan menerapkan langkah pemrosesan yang sama.
+**Bisakah Aspose.Imaging digunakan untuk pemrosesan batch?**  
+Ya, Anda dapat mengulang beberapa berkas dan menerapkan langkah pemrosesan yang sama.
 
-3. **Apa keuntungan menggunakan dithering FloydSteinberg?**
-   - Ini mengurangi pita warna dan menciptakan gradien yang lebih halus pada gambar.
+**Apa keuntungan menggunakan dithering FloydSteinberg?**  
+Ini mengurangi pita warna dan menciptakan gradien yang lebih halus pada gambar.
 
-4. **Apakah Aspose.Imaging cocok untuk aplikasi waktu nyata?**
-   - Meskipun dioptimalkan untuk kinerja, pertimbangkan batasan sumber daya saat digunakan dalam skenario waktu nyata.
+**Apakah Aspose.Imaging cocok untuk aplikasi waktu nyata?**  
+Meskipun dioptimalkan untuk kinerja, pertimbangkan batasan sumber daya saat digunakan dalam skenario waktu nyata.
 
-5. **Bagaimana cara memperoleh lisensi sementara untuk pengujian?**
-   - Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta lisensi sementara.
+**Bagaimana cara memperoleh lisensi sementara untuk pengujian?**  
+Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta lisensi sementara.
 
 ## Sumber daya
 

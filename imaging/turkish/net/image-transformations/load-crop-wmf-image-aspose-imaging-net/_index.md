@@ -164,16 +164,21 @@ Bu öğreticiyi takip ederek, Aspose.Imaging for .NET kullanarak WMF resimlerini
 Sonraki adımlar arasında Aspose.Imaging tarafından desteklenen farklı görüntü formatlarını denemek veya otomatik rapor oluşturma gibi belirli kullanım durumları için iş akışlarını optimize etmek yer alabilir.
 
 ## SSS Bölümü
-1. **WMF dosyası nedir?**
-   - Windows Meta Dosyası (WMF), öncelikle Microsoft Windows uygulamalarında kullanılan bir vektör grafik biçimidir.
-2. **Aspose.Imaging ile dikdörtgen olmayan şekilleri kırpabilir miyim?**
-   - Aspose.Imaging, basitlik açısından dikdörtgen kırpmayı destekler; ancak kırpma sonrası görüntüleri maskeleyebilir veya dönüştürebilirsiniz.
-3. **Hafızam dolmadan büyük resimleri nasıl işleyebilirim?**
-   - Kaynakları etkili bir şekilde yönetmek için operasyonları daha küçük görevlere bölün ve nesneleri derhal elden çıkarın.
-4. **Aspose.Imaging tüm .NET sürümleriyle uyumlu mudur?**
-   - Evet, .NET Core ve .NET 5/6 dahil olmak üzere çoğu modern .NET platformunda desteklenmektedir.
-5. **Görüntü dönüştürmede rasterleştirme seçenekleri nelerdir?**
-   - Bu ayarlar, vektörel resimlerin PNG veya JPEG gibi raster formatlarına nasıl dönüştürüleceğini kontrol eder.
+
+**WMF dosyası nedir?**  
+Windows Meta Dosyası (WMF), öncelikle Microsoft Windows uygulamalarında kullanılan bir vektör grafik biçimidir.
+
+**Aspose.Imaging ile dikdörtgen olmayan şekilleri kırpabilir miyim?**  
+Aspose.Imaging, basitlik açısından dikdörtgen kırpmayı destekler; ancak kırpma sonrası görüntüleri maskeleyebilir veya dönüştürebilirsiniz.
+
+**Hafızam dolmadan büyük resimleri nasıl işleyebilirim?**  
+Kaynakları etkili bir şekilde yönetmek için operasyonları daha küçük görevlere bölün ve nesneleri derhal elden çıkarın.
+
+**Aspose.Imaging tüm .NET sürümleriyle uyumlu mudur?**  
+Evet, .NET Core ve .NET 5/6 dahil olmak üzere çoğu modern .NET platformunda desteklenmektedir.
+
+**Görüntü dönüştürmede rasterleştirme seçenekleri nelerdir?**  
+Bu ayarlar, vektörel resimlerin PNG veya JPEG gibi raster formatlarına nasıl dönüştürüleceğini kontrol eder.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Imaging for .NET Belgeleri](https://reference.aspose.com/imaging/net/)

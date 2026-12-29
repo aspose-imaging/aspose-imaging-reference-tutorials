@@ -188,9 +188,12 @@ Ebben az útmutatóban az Aspose.Imaging for .NET használatával hatékonyan be
 Készen állsz kipróbálni? Kezdd el bevezetni ezeket a megoldásokat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Imaging for .NET-et?**
-   - Ez egy könyvtár képek betöltésére, feldolgozására és mentésére különböző formátumokban .NET alkalmazásokon belül.
-2. **Átméretezhetem a képeket minőségromlás nélkül az Aspose.Imaging segítségével?**
-   - Igen, a megfelelő újramintavételezési módszerek, például a Lanczos vagy a Legközelebbi szomszéd igényeinek megfelelő kiválasztásával.
-3. **Vannak-e költségek az Aspose.Imaging for .NET használatának?**
-   - Bár ingyenes próbaverziót kínál, a hosszú távú használathoz licencet kell vásárolni a weboldalukról.
+
+**Mire használják az Aspose.Imaging for .NET-et?**  
+Ez egy könyvtár képek betöltésére, feldolgozására és mentésére különböző formátumokban .NET alkalmazásokon belül.
+
+**Átméretezhetem a képeket minőségromlás nélkül az Aspose.Imaging segítségével?**  
+Igen, a megfelelő újramintavételezési módszerek, például a Lanczos vagy a Legközelebbi szomszéd igényeinek megfelelő kiválasztásával.
+
+**Vannak-e költségek az Aspose.Imaging for .NET használatának?**  
+Bár ingyenes próbaverziót kínál, a hosszú távú használathoz licencet kell vásárolni a weboldalukról.

@@ -151,20 +151,21 @@ En suivant ce guide, vous avez appris à charger et concaténer des images TIFF 
 - Explorez la documentation complète et les forums communautaires d'Aspose.Imaging pour une assistance supplémentaire.
 
 ## Section FAQ
-1. **Quelle est la meilleure façon de gérer les fichiers TIFF volumineux dans .NET ?**
-   - L'utilisation de FileStreams avec des bibliothèques comme Aspose.Imaging garantit une gestion efficace de la mémoire lors du traitement de fichiers TIFF volumineux.
 
-2. **Puis-je concaténer des images TIFF non identiques ?**
-   - Oui, mais assurez-vous que les trames sont compatibles pour la concaténation ; sinon, vous pourriez avoir besoin d’un traitement supplémentaire pour les standardiser.
+**Quelle est la meilleure façon de gérer les fichiers TIFF volumineux dans .NET ?**  
+L'utilisation de FileStreams avec des bibliothèques comme Aspose.Imaging garantit une gestion efficace de la mémoire lors du traitement de fichiers TIFF volumineux.
 
-3. **L'utilisation d'Aspose.Imaging .NET est-elle gratuite ?**
-   - Il propose un essai gratuit avec des fonctionnalités limitées. Pour bénéficier de toutes les fonctionnalités, pensez à acheter ou à obtenir une licence temporaire.
+**Puis-je concaténer des images TIFF non identiques ?**  
+Oui, mais assurez-vous que les trames sont compatibles pour la concaténation ; sinon, vous pourriez avoir besoin d’un traitement supplémentaire pour les standardiser.
 
-4. **Comment intégrer la manipulation TIFF dans une application .NET existante ?**
-   - Installez le package Aspose.Imaging et suivez ses directives API pour implémenter le chargement et le traitement des images dans la logique de votre application.
+**L'utilisation d'Aspose.Imaging .NET est-elle gratuite ?**  
+Il propose un essai gratuit avec des fonctionnalités limitées. Pour bénéficier de toutes les fonctionnalités, pensez à acheter ou à obtenir une licence temporaire.
 
-5. **Quelles sont les erreurs courantes lors de l’utilisation de fichiers TIFF à l’aide d’Aspose.Imaging ?**
-   - Les problèmes courants incluent des erreurs de chemin d'accès, des formats de fichiers incompatibles ou une mauvaise utilisation des méthodes de la bibliothèque. Assurez-vous que tous les chemins sont corrects et que vous suivez attentivement la documentation officielle.
+**Comment intégrer la manipulation TIFF dans une application .NET existante ?**  
+Installez le package Aspose.Imaging et suivez ses directives API pour implémenter le chargement et le traitement des images dans la logique de votre application.
+
+**Quelles sont les erreurs courantes lors de l’utilisation de fichiers TIFF à l’aide d’Aspose.Imaging ?**  
+Les problèmes courants incluent des erreurs de chemin d'accès, des formats de fichiers incompatibles ou une mauvaise utilisation des méthodes de la bibliothèque. Assurez-vous que tous les chemins sont corrects et que vous suivez attentivement la documentation officielle.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/imaging/net/)

@@ -213,20 +213,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách triển khai 
 
 ## Phần Câu hỏi thường gặp
 
-1. **OperationInterruptedException là gì?**
-   - Ngoại lệ này được đưa ra khi có sự gián đoạn xảy ra trong quá trình thực hiện một hoạt động dài, cho phép bạn xử lý các sự kiện như vậy một cách bình tĩnh.
+**OperationInterruptedException là gì?**  
+Ngoại lệ này được đưa ra khi có sự gián đoạn xảy ra trong quá trình thực hiện một hoạt động dài, cho phép bạn xử lý các sự kiện như vậy một cách bình tĩnh.
 
-2. **Làm thế nào để đảm bảo các tác vụ xử lý hình ảnh của tôi an toàn theo luồng?**
-   - Sử dụng `InterruptMonitor` và quản lý đúng các phiên bản cục bộ của luồng để đảm bảo tính an toàn của luồng trong hoạt động của bạn.
+**Làm thế nào để đảm bảo các tác vụ xử lý hình ảnh của tôi an toàn theo luồng?**  
+Sử dụng `InterruptMonitor` và quản lý đúng các phiên bản cục bộ của luồng để đảm bảo tính an toàn của luồng trong hoạt động của bạn.
 
-3. **Aspose.Imaging có thể xử lý các định dạng hình ảnh khác ngoài PNG không?**
-   - Có, nó hỗ trợ nhiều định dạng khác nhau như JPEG, BMP, GIF, TIFF, v.v., mỗi định dạng có các lớp tùy chọn cụ thể riêng.
+**Aspose.Imaging có thể xử lý các định dạng hình ảnh khác ngoài PNG không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau như JPEG, BMP, GIF, TIFF, v.v., mỗi định dạng có các lớp tùy chọn cụ thể riêng.
 
-4. **Tôi phải làm gì nếu ứng dụng của tôi cần xử lý số lượng lớn hình ảnh cùng lúc?**
-   - Hãy cân nhắc triển khai nhóm luồng và các biện pháp quản lý tài nguyên hiệu quả để xử lý tình trạng đồng thời cao.
+**Tôi phải làm gì nếu ứng dụng của tôi cần xử lý số lượng lớn hình ảnh cùng lúc?**  
+Hãy cân nhắc triển khai nhóm luồng và các biện pháp quản lý tài nguyên hiệu quả để xử lý tình trạng đồng thời cao.
 
-5. **Làm thế nào để khắc phục những sự cố thường gặp khi sử dụng Aspose.Imaging?**
-   - Kiểm tra chính thức [tài liệu](https://reference.aspose.com/imaging/java/) để biết hướng dẫn chi tiết hoặc truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14) để hỗ trợ cộng đồng.
+**Làm thế nào để khắc phục những sự cố thường gặp khi sử dụng Aspose.Imaging?**  
+Kiểm tra chính thức [tài liệu](https://reference.aspose.com/imaging/java/) để biết hướng dẫn chi tiết hoặc truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14) để hỗ trợ cộng đồng.
 
 ## Tài nguyên
 

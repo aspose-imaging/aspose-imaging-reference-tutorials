@@ -160,20 +160,20 @@ Klaar om het uit te proberen? Implementeer de oplossing vandaag nog in uw projec
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Imaging voor .NET?**
-   U kunt NuGet Package Manager of .NET CLI-opdrachten gebruiken zoals eerder getoond.
+**Hoe installeer ik Aspose.Imaging voor .NET?**  
+U kunt NuGet Package Manager of .NET CLI-opdrachten gebruiken zoals eerder getoond.
 
-2. **Welke bestandsformaten ondersteunt Aspose.Imaging?**
-   Het ondersteunt meer dan 100 bestandsformaten, waaronder populaire formaten als PNG, JPEG, SVG en meer.
+**Welke bestandsformaten ondersteunt Aspose.Imaging?**  
+Het ondersteunt meer dan 100 bestandsformaten, waaronder populaire formaten als PNG, JPEG, SVG en meer.
 
-3. **Kan ik bestaande SVG-bestanden met rasterafbeeldingen op deze manier wijzigen?**
-   Ja, u kunt een bestaande SVG laden en er rasterafbeeldingen op tekenen, zoals getoond.
+**Kan ik bestaande SVG-bestanden met rasterafbeeldingen op deze manier wijzigen?**  
+Ja, u kunt een bestaande SVG laden en er rasterafbeeldingen op tekenen, zoals getoond.
 
-4. **Zit er een limiet aan de bestandsgrootte van de afbeeldingen die ik kan verwerken?**
-   Hoewel Aspose.Imaging grote bestanden efficiënt verwerkt, moet u bij het werken met afbeeldingen met een zeer hoge resolutie altijd rekening houden met de limieten van het systeemgeheugen.
+**Zit er een limiet aan de bestandsgrootte van de afbeeldingen die ik kan verwerken?**  
+Hoewel Aspose.Imaging grote bestanden efficiënt verwerkt, moet u bij het werken met afbeeldingen met een zeer hoge resolutie altijd rekening houden met de limieten van het systeemgeheugen.
 
-5. **Hoe ga ik om met fouten tijdens de beeldverwerking?**
-   Gebruik try-catch-blokken in uw code om uitzonderingen te beheren en ervoor te zorgen dat bronnen op de juiste manier worden toegewezen.
+**Hoe ga ik om met fouten tijdens de beeldverwerking?**  
+Gebruik try-catch-blokken in uw code om uitzonderingen te beheren en ervoor te zorgen dat bronnen op de juiste manier worden toegewezen.
 
 ## Bronnen
 

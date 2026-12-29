@@ -147,11 +147,21 @@ En este tutorial, exploramos cómo aplicar un filtro de mediana para eliminar el
 ¿Listo para empezar? ¡Sigue estos pasos y disfruta de una calidad de imagen mejorada hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un filtro mediano y por qué utilizarlo?** Un filtro mediano reduce el ruido mientras preserva los bordes al reemplazar el valor de cada píxel con la mediana de los valores de los píxeles vecinos.
-2. **¿Cómo configuro Aspose.Imaging para .NET en mi máquina?** Instálelo a través de NuGet usando la CLI de .NET o la consola del administrador de paquetes como se describe en la sección de configuración.
-3. **¿Puedo aplicar un filtro mediano a las imágenes en color?** Sí, aunque se aplica por separado a cada canal (RGB).
-4. **¿Cuáles son algunos filtros alternativos disponibles en Aspose.Imaging para .NET?** Otros filtros incluyen desenfoque gaussiano, filtro bilateral y filtros de nitidez, entre otros.
-5. **¿Cómo optimizo el rendimiento al procesar imágenes grandes?** Cambie el tamaño de las imágenes antes de filtrarlas, procese archivos en lotes y administre la memoria de manera efectiva desechando objetos después de su uso.
+
+**¿Qué es un filtro mediano y por qué utilizarlo?**  
+Un filtro mediano reduce el ruido mientras preserva los bordes al reemplazar el valor de cada píxel con la mediana de los valores de los píxeles vecinos.
+
+**¿Cómo configuro Aspose.Imaging para .NET en mi máquina?**  
+Instálelo a través de NuGet usando la CLI de .NET o la consola del administrador de paquetes como se describe en la sección de configuración.
+
+**¿Puedo aplicar un filtro mediano a las imágenes en color?**  
+Sí, aunque se aplica por separado a cada canal (RGB).
+
+**¿Cuáles son algunos filtros alternativos disponibles en Aspose.Imaging para .NET?**  
+Otros filtros incluyen desenfoque gaussiano, filtro bilateral y filtros de nitidez, entre otros.
+
+**¿Cómo optimizo el rendimiento al procesar imágenes grandes?**  
+Cambie el tamaño de las imágenes antes de filtrarlas, procese archivos en lotes y administre la memoria de manera efectiva desechando objetos después de su uso.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/imaging/net/)

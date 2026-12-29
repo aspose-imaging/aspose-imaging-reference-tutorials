@@ -164,20 +164,20 @@ Um Ihre Fähigkeiten weiter zu erweitern, erkunden Sie zusätzliche Funktionen v
 
 ## FAQ-Bereich
 
-1. **Was ist eine BigTIFF-Datei?**
-   - Eine BigTIFF-Datei ist eine Erweiterung des TIFF-Formats, die durch die Unterstützung von 64-Bit-Offsets größere Dateigrößen ermöglicht.
+**Was ist eine BigTIFF-Datei?**  
+Eine BigTIFF-Datei ist eine Erweiterung des TIFF-Formats, die durch die Unterstützung von 64-Bit-Offsets größere Dateigrößen ermöglicht.
 
-2. **Wie installiere ich Aspose.Imaging für Java mit Maven oder Gradle?**
-   - Fügen Sie die Abhängigkeit zu Ihrem `pom.xml` oder `build.gradle` wie im Setup-Abschnitt gezeigt.
+**Wie installiere ich Aspose.Imaging für Java mit Maven oder Gradle?**  
+Fügen Sie die Abhängigkeit zu Ihrem `pom.xml` oder `build.gradle` wie im Setup-Abschnitt gezeigt.
 
-3. **Kann ich Aspose.Imaging ohne Lizenz verwenden?**
-   - Sie können mit einer kostenlosen Testversion beginnen, einige Funktionen sind jedoch möglicherweise eingeschränkt, bis Sie eine Volllizenz erwerben.
+**Kann ich Aspose.Imaging ohne Lizenz verwenden?**  
+Sie können mit einer kostenlosen Testversion beginnen, einige Funktionen sind jedoch möglicherweise eingeschränkt, bis Sie eine Volllizenz erwerben.
 
-4. **In welchen Formaten kann ich BigTIFF-Bilder mit Aspose.Imaging speichern?**
-   - Sie können BigTIFF-Bilder in verschiedene TIFF-Unterformate wie TiffLzwRgba sowie in andere von Aspose.Imaging unterstützte Bildformate konvertieren und speichern.
+**In welchen Formaten kann ich BigTIFF-Bilder mit Aspose.Imaging speichern?**  
+Sie können BigTIFF-Bilder in verschiedene TIFF-Unterformate wie TiffLzwRgba sowie in andere von Aspose.Imaging unterstützte Bildformate konvertieren und speichern.
 
-5. **Wie gehe ich mit Fehlern beim Laden oder Speichern von Bildern mit Aspose.Imaging um?**
-   - Verwenden Sie Try-Catch-Blöcke, um Ausnahmen effektiv zu verwalten und sicherzustellen, dass Ihre Anwendung dateibezogene Probleme ordnungsgemäß behandelt.
+**Wie gehe ich mit Fehlern beim Laden oder Speichern von Bildern mit Aspose.Imaging um?**  
+Verwenden Sie Try-Catch-Blöcke, um Ausnahmen effektiv zu verwalten und sicherzustellen, dass Ihre Anwendung dateibezogene Probleme ordnungsgemäß behandelt.
 
 ## Ressourcen
 

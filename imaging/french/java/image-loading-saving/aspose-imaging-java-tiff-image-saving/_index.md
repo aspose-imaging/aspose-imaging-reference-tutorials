@@ -148,20 +148,20 @@ Explorez d'autres fonctionnalités d'Aspose.Imaging ou intégrez-le à vos proje
 
 ## Section FAQ (H2)
 
-1. **Comment obtenir une licence temporaire pour Aspose.Imaging ?**
-   - Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un.
+**Comment obtenir une licence temporaire pour Aspose.Imaging ?**  
+Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un.
 
-2. **Puis-je utiliser cette bibliothèque avec d’autres formats d’image en plus du TIFF ?**
-   - Oui, Aspose.Imaging prend en charge une large gamme de formats d'image, notamment JPEG, PNG et BMP.
+**Puis-je utiliser cette bibliothèque avec d’autres formats d’image en plus du TIFF ?**  
+Oui, Aspose.Imaging prend en charge une large gamme de formats d'image, notamment JPEG, PNG et BMP.
 
-3. **Que dois-je faire si mon application manque de mémoire lors du traitement des images ?**
-   - Augmentez la taille du tas de votre JVM ou optimisez votre code pour gérer les fichiers volumineux plus efficacement.
+**Que dois-je faire si mon application manque de mémoire lors du traitement des images ?**  
+Augmentez la taille du tas de votre JVM ou optimisez votre code pour gérer les fichiers volumineux plus efficacement.
 
-4. **Existe-t-il un support pour le traitement d’images simultané ?**
-   - Aspose.Imaging est thread-safe, vous permettant de traiter plusieurs images simultanément.
+**Existe-t-il un support pour le traitement d’images simultané ?**  
+Aspose.Imaging est thread-safe, vous permettant de traiter plusieurs images simultanément.
 
-5. **Comment puis-je contribuer au projet Aspose.Imaging ?**
-   - Explorez le [Dépôt GitHub Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) pour contribuer aux opportunités.
+**Comment puis-je contribuer au projet Aspose.Imaging ?**  
+Explorez le [Dépôt GitHub Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) pour contribuer aux opportunités.
 
 ## Ressources
 

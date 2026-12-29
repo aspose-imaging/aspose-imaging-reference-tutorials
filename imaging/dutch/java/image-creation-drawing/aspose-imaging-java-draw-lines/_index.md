@@ -207,20 +207,20 @@ In deze tutorial hebben we besproken hoe je bitmapopties configureert en lijnen 
 
 ## FAQ-sectie
 
-1. **Wat is het doel van het instellen van bits per pixel in bitmapopties?**
-   - Hiermee worden de kleurdiepte en -kwaliteit gedefinieerd, wat zorgt voor rijkere beelden met alfatransparantie wanneer deze op 32 is ingesteld.
+**Wat is het doel van het instellen van bits per pixel in bitmapopties?**  
+Hiermee worden de kleurdiepte en -kwaliteit gedefinieerd, wat zorgt voor rijkere beelden met alfatransparantie wanneer deze op 32 is ingesteld.
 
-2. **Hoe kan ik de prestaties optimaliseren bij het tekenen van meerdere lijnen?**
-   - Gebruik `beginUpdate()` voordat u begint en `endUpdate()` nadat u uw tekenbewerkingen hebt voltooid.
+**Hoe kan ik de prestaties optimaliseren bij het tekenen van meerdere lijnen?**  
+Gebruik `beginUpdate()` voordat u begint en `endUpdate()` nadat u uw tekenbewerkingen hebt voltooid.
 
-3. **Wat is het belang van het gebruik van verschillende penselen bij lijntekeningen?**
-   - Met penselen kunt u de stijl aanpassen, bijvoorbeeld door lijnen effen of met een patroon op te vullen.
+**Wat is het belang van het gebruik van verschillende penselen bij lijntekeningen?**  
+Met penselen kunt u de stijl aanpassen, bijvoorbeeld door lijnen effen of met een patroon op te vullen.
 
-4. **Kan ik Aspose.Imaging integreren met andere Java-bibliotheken?**
-   - Ja, het kan naadloos worden geïntegreerd in projecten die gebruikmaken van populaire Java-frameworks en -bibliotheken.
+**Kan ik Aspose.Imaging integreren met andere Java-bibliotheken?**  
+Ja, het kan naadloos worden geïntegreerd in projecten die gebruikmaken van populaire Java-frameworks en -bibliotheken.
 
-5. **Hoe los ik fouten op bij het opslaan van een afbeelding?**
-   - Zorg ervoor dat de uitvoermap correct is gespecificeerd en schrijfbaar is. Controleer op uitzonderingen tijdens het opslaan.
+**Hoe los ik fouten op bij het opslaan van een afbeelding?**  
+Zorg ervoor dat de uitvoermap correct is gespecificeerd en schrijfbaar is. Controleer op uitzonderingen tijdens het opslaan.
 
 ## Bronnen
 

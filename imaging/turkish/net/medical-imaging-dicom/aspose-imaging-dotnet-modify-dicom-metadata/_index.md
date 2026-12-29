@@ -160,20 +160,20 @@ Bu eğitim, Aspose.Imaging for .NET kullanarak DICOM meta verilerini yükleme, d
 
 ## SSS Bölümü
 
-1. **DICOM nedir?**
-   - DICOM, tıbbi görüntülemede bilgi işleme, depolama, yazdırma ve iletme standardı olan Dijital Görüntüleme ve Tıpta İletişim anlamına gelir.
+**DICOM nedir?**  
+DICOM, tıbbi görüntülemede bilgi işleme, depolama, yazdırma ve iletme standardı olan Dijital Görüntüleme ve Tıpta İletişim anlamına gelir.
 
-2. **Aspose.Imaging ile birden fazla DICOM dosyasını aynı anda değiştirebilir miyim?**
-   - Evet, toplu işlem yetenekleri birden fazla dosyayı verimli bir şekilde işlemenize olanak tanır.
+**Aspose.Imaging ile birden fazla DICOM dosyasını aynı anda değiştirebilir miyim?**  
+Evet, toplu işlem yetenekleri birden fazla dosyayı verimli bir şekilde işlemenize olanak tanır.
 
-3. **Aspose.Imaging için lisans nasıl alabilirim?**
-   - Ziyaret edin [Aspose lisanslama sayfası](https://purchase.aspose.com/buy) Geçici lisans satın almak veya talep etmek.
+**Aspose.Imaging için lisans nasıl alabilirim?**  
+Ziyaret edin [Aspose lisanslama sayfası](https://purchase.aspose.com/buy) Geçici lisans satın almak veya talep etmek.
 
-4. **DICOM meta verileriyle çalışırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış dosya yolları, uyumsuz veri biçimleri ve yetersiz izinler yer alır.
+**DICOM meta verileriyle çalışırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları, uyumsuz veri biçimleri ve yetersiz izinler yer alır.
 
-5. **Aspose.Imaging hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/imaging/net/) Ayrıntılı kılavuzlar ve API referansları için.
+**Aspose.Imaging hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/imaging/net/) Ayrıntılı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Imaging for .NET Belgeleri](https://reference.aspose.com/imaging/net/)

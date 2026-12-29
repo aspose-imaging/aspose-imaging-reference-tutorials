@@ -188,20 +188,20 @@ Opanowałeś już podstawy przetwarzania obrazów Java za pomocą Aspose.Imaging
 
 ## Sekcja FAQ
 
-1. **Jak mogę uzyskać bezpłatną wersję próbną Aspose.Imaging?**
-   - Odwiedź [strona z bezpłatną wersją próbną](https://releases.aspose.com/imaging/java/) aby zacząć.
-   
-2. **Czy mogę przetwarzać obrazy w formatach innych niż TIFF?**
-   - Tak, Aspose.Imaging obsługuje różne formaty obrazów.
+**Jak mogę uzyskać bezpłatną wersję próbną Aspose.Imaging?**  
+Odwiedź [strona z bezpłatną wersją próbną](https://releases.aspose.com/imaging/java/) aby zacząć.
 
-3. **Jakie są najczęstsze problemy przy ładowaniu obrazów?**
-   - Sprawdź, czy ścieżki plików są poprawne i czy uprawnienia są właściwie ustawione.
+**Czy mogę przetwarzać obrazy w formatach innych niż TIFF?**  
+Tak, Aspose.Imaging obsługuje różne formaty obrazów.
 
-4. **Jak dostosować jasność za pomocą Aspose.Imaging?**
-   - Użyj `adjustBrightness()` metoda na `RasterImage`.
+**Jakie są najczęstsze problemy przy ładowaniu obrazów?**  
+Sprawdź, czy ścieżki plików są poprawne i czy uprawnienia są właściwie ustawione.
 
-5. **Gdzie mogę znaleźć bardziej szczegółową dokumentację?**
-   - Odnieś się do [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/java/).
+**Jak dostosować jasność za pomocą Aspose.Imaging?**  
+Użyj `adjustBrightness()` metoda na `RasterImage`.
+
+**Gdzie mogę znaleźć bardziej szczegółową dokumentację?**  
+Odnieś się do [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/java/).
 
 ## Zasoby
 

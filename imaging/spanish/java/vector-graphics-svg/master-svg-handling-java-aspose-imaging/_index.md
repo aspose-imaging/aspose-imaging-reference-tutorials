@@ -256,20 +256,20 @@ Al aprovechar Aspose.Imaging Java, podrá gestionar archivos SVG de forma eficaz
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Puedo usar Aspose.Imaging Java para otros formatos de imagen?**
-- Sí, Aspose.Imaging admite una amplia gama de formatos, incluidos PNG, JPEG, TIFF y más.
+**¿Puedo usar Aspose.Imaging Java para otros formatos de imagen?**  
+Sí, Aspose.Imaging admite una amplia gama de formatos, incluidos PNG, JPEG, TIFF y más.
 
-**P2: ¿Cómo manejo los errores durante la exportación de SVG?**
-- Implemente bloques try-catch alrededor de operaciones críticas para gestionar excepciones de manera efectiva.
+**¿Cómo manejo los errores durante la exportación de SVG?**  
+Implemente bloques try-catch alrededor de operaciones críticas para gestionar excepciones de manera efectiva.
 
-**P3: ¿Es posible convertir archivos SVG a otros formatos vectoriales utilizando Aspose.Imaging Java?**
-- Si bien es posible que no se admita la conversión directa, puedes guardar imágenes en diferentes formatos rasterizados.
+**¿Es posible convertir archivos SVG a otros formatos vectoriales utilizando Aspose.Imaging Java?**  
+Si bien es posible que no se admita la conversión directa, puedes guardar imágenes en diferentes formatos rasterizados.
 
-**P4: ¿Cuáles son los beneficios de incrustar recursos en un SVG?**
-- La incrustación garantiza que todos los activos estén contenidos en un solo archivo, lo que simplifica la distribución y visualización en varias plataformas.
+**¿Cuáles son los beneficios de incrustar recursos en un SVG?**  
+La incrustación garantiza que todos los activos estén contenidos en un solo archivo, lo que simplifica la distribución y visualización en varias plataformas.
 
-**Q5: ¿Cómo afecta la exportación de recursos al rendimiento?**
-- La exportación puede reducir los tiempos de carga iniciales al permitir la carga asincrónica de imágenes, mejorando la capacidad de respuesta de la aplicación.
+**¿Cómo afecta la exportación de recursos al rendimiento?**  
+La exportación puede reducir los tiempos de carga iniciales al permitir la carga asincrónica de imágenes, mejorando la capacidad de respuesta de la aplicación.
 
 ## Recursos
 

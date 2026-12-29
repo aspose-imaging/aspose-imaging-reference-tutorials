@@ -131,20 +131,20 @@ image.close();
 
 ## 常見問題部分
 
-1. **使用串流打開影像的主要好處是什麼？**
-   - 流允許直接處理而無需中間存儲，從而節省時間和資源。
-   
-2. **我可以將 Aspose.Imaging 與其他 Java 框架（如 Spring Boot）一起使用嗎？**
-   - 是的，將 Aspose.Imaging 整合到 Spring Boot 應用程式中遵循標準的依賴管理實務。
+**使用串流打開影像的主要好處是什麼？**  
+流允許直接處理而無需中間存儲，從而節省時間和資源。
 
-3. **如何在記憶體受限的環境中處理大型影像檔案？**
-   - 使用緩衝流並分塊處理影像以優化記憶體使用。
+**我可以將 Aspose.Imaging 與其他 Java 框架（如 Spring Boot）一起使用嗎？**  
+是的，將 Aspose.Imaging 整合到 Spring Boot 應用程式中遵循標準的依賴管理實務。
 
-4. **Aspose.Imaging for Java 支援哪些圖像格式？**
-   - Aspose.Imaging 支援多種格式，包括 BMP、JPEG、PNG、GIF、TIFF 等。
+**如何在記憶體受限的環境中處理大型影像檔案？**  
+使用緩衝流並分塊處理影像以優化記憶體使用。
 
-5. **在將映像保存回磁碟之前可以修改它嗎？**
-   - 當然！使用 Aspose.Imaging 的操作方法從流載入影像後進行編輯。
+**Aspose.Imaging for Java 支援哪些圖像格式？**  
+Aspose.Imaging 支援多種格式，包括 BMP、JPEG、PNG、GIF、TIFF 等。
+
+**在將映像保存回磁碟之前可以修改它嗎？**  
+當然！使用 Aspose.Imaging 的操作方法從流載入影像後進行編輯。
 
 ## 資源
 

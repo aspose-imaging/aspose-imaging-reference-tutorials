@@ -128,20 +128,20 @@ En este tutorial, aprendiste a convertir fotogramas individuales de un GIF a for
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Imaging para .NET?**
-   - Es una potente biblioteca de procesamiento de imágenes que admite varios formatos y ofrece capacidades de manipulación avanzadas.
-   
-2. **¿Cómo puedo probar Aspose.Imaging antes de comprarlo?**
-   - Puede descargar una versión de prueba gratuita desde [Sitio web de Aspose](https://releases.aspose.com/imaging/net/).
+**¿Qué es Aspose.Imaging para .NET?**  
+Es una potente biblioteca de procesamiento de imágenes que admite varios formatos y ofrece capacidades de manipulación avanzadas.
 
-3. **¿Puedo procesar varios GIF a la vez con esta biblioteca?**
-   - Sí, el procesamiento por lotes es posible iterando sobre directorios de imágenes.
+**¿Cómo puedo probar Aspose.Imaging antes de comprarlo?**  
+Puede descargar una versión de prueba gratuita desde [Sitio web de Aspose](https://releases.aspose.com/imaging/net/).
 
-4. **¿Qué formatos admite Aspose.Imaging además de GIF y TIFF?**
-   - Admite una amplia gama de formatos, incluidos JPEG, PNG, BMP y más.
+**¿Puedo procesar varios GIF a la vez con esta biblioteca?**  
+Sí, el procesamiento por lotes es posible iterando sobre directorios de imágenes.
 
-5. **¿Cómo manejo los errores al utilizar Aspose.Imaging?**
-   - Utilice bloques try-catch para administrar excepciones y asegurarse de tener la última versión de la biblioteca para corregir errores.
+**¿Qué formatos admite Aspose.Imaging además de GIF y TIFF?**  
+Admite una amplia gama de formatos, incluidos JPEG, PNG, BMP y más.
+
+**¿Cómo manejo los errores al utilizar Aspose.Imaging?**  
+Utilice bloques try-catch para administrar excepciones y asegurarse de tener la última versión de la biblioteca para corregir errores.
 
 ## Recursos
 

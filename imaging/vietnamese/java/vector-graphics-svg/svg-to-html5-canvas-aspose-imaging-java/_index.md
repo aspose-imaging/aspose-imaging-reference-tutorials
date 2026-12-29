@@ -142,20 +142,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging cho Java là gì?**
-   - Một thư viện toàn diện để xử lý hình ảnh bằng Java, hỗ trợ nhiều định dạng hình ảnh.
-   
-2. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Imaging?**
-   - Bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời; các tùy chọn mua có sẵn trên trang web của họ.
+**Aspose.Imaging cho Java là gì?**  
+Một thư viện toàn diện để xử lý hình ảnh bằng Java, hỗ trợ nhiều định dạng hình ảnh.
 
-3. **Tôi có thể chuyển đổi các loại tệp khác bằng Aspose.Imaging không?**
-   - Có, nó hỗ trợ nhiều định dạng khác nhau ngoài SVG và HTML5 canvas.
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Imaging?**  
+Bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời; các tùy chọn mua có sẵn trên trang web của họ.
 
-4. **Yêu cầu hệ thống để sử dụng Aspose.Imaging là gì?**
-   - Phiên bản Java (JDK) tương thích và môi trường phát triển có khả năng chạy mã của bạn.
+**Tôi có thể chuyển đổi các loại tệp khác bằng Aspose.Imaging không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau ngoài SVG và HTML5 canvas.
 
-5. **Làm thế nào để khắc phục những sự cố thường gặp khi chuyển đổi hình ảnh?**
-   - Xem lại thông báo lỗi, đảm bảo đường dẫn tệp chính xác và tham khảo tài liệu hoặc diễn đàn Aspose.Imaging.
+**Yêu cầu hệ thống để sử dụng Aspose.Imaging là gì?**  
+Phiên bản Java (JDK) tương thích và môi trường phát triển có khả năng chạy mã của bạn.
+
+**Làm thế nào để khắc phục những sự cố thường gặp khi chuyển đổi hình ảnh?**  
+Xem lại thông báo lỗi, đảm bảo đường dẫn tệp chính xác và tham khảo tài liệu hoặc diễn đàn Aspose.Imaging.
 
 ## Tài nguyên
 

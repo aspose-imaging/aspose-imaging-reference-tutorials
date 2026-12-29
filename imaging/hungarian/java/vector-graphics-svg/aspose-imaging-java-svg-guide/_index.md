@@ -172,20 +172,20 @@ Készen állsz, hogy Java projektjeidet a következő szintre emeld? Merülj el 
 
 ## GYIK szekció
 
-1. **Hogyan oldhatom meg a „Kép nem található” hibákat?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesen vannak megadva és elérhetők.
-  
-2. **Az Aspose.Imaging az SVG-n kívül más képformátumokat is képes kezelni?**
-   - Igen, számos formátumot támogat, beleértve a JPEG, PNG, BMP és egyebeket.
+**Hogyan oldhatom meg a „Kép nem található” hibákat?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesen vannak megadva és elérhetők.
 
-3. **Mit tegyek, ha a könyvtár nem töltődik be megfelelően a projektemben?**
-   - Ellenőrizd, hogy a build eszköz konfigurációja (Maven/Gradle) helyes-e, és hogy a függőségek fel vannak-e oldva.
+**Az Aspose.Imaging az SVG-n kívül más képformátumokat is képes kezelni?**  
+Igen, számos formátumot támogat, beleértve a JPEG, PNG, BMP és egyebeket.
 
-4. **Hogyan optimalizálhatom a teljesítményt nagyméretű képek feldolgozásakor?**
-   - Fontolja meg a képtömörítés, a darabfeldolgozás vagy a Java többszálú feldolgozási képességeinek használatát.
+**Mit tegyek, ha a könyvtár nem töltődik be megfelelően a projektemben?**  
+Ellenőrizd, hogy a build eszköz konfigurációja (Maven/Gradle) helyes-e, és hogy a függőségek fel vannak-e oldva.
 
-5. **Van-e költsége az Aspose.Imaging Java-ban való használatának?**
-   - Ingyenes próbaverzió érhető el. Hosszabb távú használathoz licenc vásárlása válhat szükségessé.
+**Hogyan optimalizálhatom a teljesítményt nagyméretű képek feldolgozásakor?**  
+Fontolja meg a képtömörítés, a darabfeldolgozás vagy a Java többszálú feldolgozási képességeinek használatát.
+
+**Van-e költsége az Aspose.Imaging Java-ban való használatának?**  
+Ingyenes próbaverzió érhető el. Hosszabb távú használathoz licenc vásárlása válhat szükségessé.
 
 ## Erőforrás
 

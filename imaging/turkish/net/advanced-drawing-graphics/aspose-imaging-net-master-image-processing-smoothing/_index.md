@@ -147,16 +147,21 @@ Bu tekniklerde ustalaşarak, .NET uygulamalarındaki görüntü işleme iş akı
 **Sonraki Adımlar**:Bu çözümü örnek bir projede uygulayın veya gelişmiş görüntü dönüşümleri gibi ek özellikleri keşfedin.
 
 ## SSS Bölümü
-1. **Desteklenmeyen resim formatlarını nasıl idare edebilirim?**
-   - Kullanın `else` Desteklenmeyen türler için istisnaları fırlatan blok.
-2. **Özel rasterleştirme ayarlarını uygulayabilir miyim?**
-   - Evet, her bir özel öğenin özelliklerini yapılandırın `RasterizationOptions`.
-3. **SmoothingMode.AntiAlias ile SmoothingMode.None arasındaki fark nedir?**
-   - AntiAlias kenarları yumuşatarak görsel kaliteyi artırırken, Hiçbiri orijinal keskinliği korur.
-4. **Projemde Aspose.Imaging'i nasıl güncellerim?**
-   - En son sürüme yükseltmek için paket yöneticisi komutlarını kullanın.
-5. **Birden fazla dizini toplu olarak işlemenin bir yolu var mı?**
-   - Evet, dizinler arasında dolaşın ve aynı mantığı yinelemeli olarak uygulayın.
+
+**Desteklenmeyen resim formatlarını nasıl idare edebilirim?**  
+Kullanın `else` Desteklenmeyen türler için istisnaları fırlatan blok.
+
+**Özel rasterleştirme ayarlarını uygulayabilir miyim?**  
+Evet, her bir özel öğenin özelliklerini yapılandırın `RasterizationOptions`.
+
+**SmoothingMode.AntiAlias ile SmoothingMode.None arasındaki fark nedir?**  
+AntiAlias kenarları yumuşatarak görsel kaliteyi artırırken, Hiçbiri orijinal keskinliği korur.
+
+**Projemde Aspose.Imaging'i nasıl güncellerim?**  
+En son sürüme yükseltmek için paket yöneticisi komutlarını kullanın.
+
+**Birden fazla dizini toplu olarak işlemenin bir yolu var mı?**  
+Evet, dizinler arasında dolaşın ve aynı mantığı yinelemeli olarak uygulayın.
 
 ## Kaynaklar
 - [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/)

@@ -166,20 +166,20 @@ Most már egy teljes, termelés‑kész munkafolyamatod van a **PNG bitmélység
 
 ## GyIK szekció
 
-1. **Mi a legjobb módja a nagy PNG fájlok Java‑ban történő kezelésének?**  
-   Használj streaming opciókat, és szükség esetén dolgozz a képeket kisebb szegmensekben.  
+**Mi a legjobb módja a nagy PNG fájlok Java‑ban történő kezelésének?**  
+Használj streaming opciókat, és szükség esetén dolgozz a képeket kisebb szegmensekben.  
 
-2. **Módosíthatok más tulajdonságokat is a bitmélység mellett az Aspose.Imaging‑el?**  
-   Igen, módosíthatod a felbontást, színprofilokat, metaadatokat és még sok mást.  
+**Módosíthatok más tulajdonságokat is a bitmélység mellett az Aspose.Imaging‑el?**  
+Igen, módosíthatod a felbontást, színprofilokat, metaadatokat és még sok mást.  
 
-3. **Hogyan hárítsam el a gyakori képfeldolgozási problémákat Java‑ban?**  
-   Ellenőrizd a fájlútvonalakat, győződj meg róla, hogy a könyvtár verziója megfelel a futtatókörnyezetnek, és tekintsd meg a hivatalos dokumentációt a hiba‑kódokért.  
+**Hogyan hárítsam el a gyakori képfeldolgozási problémákat Java‑ban?**  
+Ellenőrizd a fájlútvonalakat, győződj meg róla, hogy a könyvtár verziója megfelel a futtatókörnyezetnek, és tekintsd meg a hivatalos dokumentációt a hiba‑kódokért.  
 
-4. **Van költsége az Aspose.Imaging Java‑hoz való használatnak?**  
-   Ingyenes próba elérhető; a vásárlási lehetőségek a [Aspose website](https://purchase.aspose.com/buy) oldalon találhatók.  
+**Van költsége az Aspose.Imaging Java‑hoz való használatnak?**  
+Ingyenes próba elérhető; a vásárlási lehetőségek a [Aspose website](https://purchase.aspose.com/buy) oldalon találhatók.  
 
-5. **Mit tegyek, ha a kép módosításai nem látszanak?**  
-   Győződj meg róla, hogy a kép a várt helyre lett mentve, és hogy a frissen mentett fájlt nyitod meg.  
+**Mit tegyek, ha a kép módosításai nem látszanak?**  
+Győződj meg róla, hogy a kép a várt helyre lett mentve, és hogy a frissen mentett fájlt nyitod meg.  
 
 ## Források
 

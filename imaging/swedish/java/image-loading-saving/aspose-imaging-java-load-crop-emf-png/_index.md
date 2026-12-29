@@ -182,20 +182,20 @@ Du har nu bemästrat hur man laddar, beskär EMF-filer och konverterar dem till 
 
 ## FAQ-sektion
 
-1. **Vilket är det bästa sättet att hantera stora bilder?**
-   - Använd effektiva minneshanteringstekniker och optimera rasteriseringsinställningarna.
-   
-2. **Hur får jag en tillfällig licens för Aspose.Imaging Java?**
-   - Ansök via deras hemsida [här](https://purchase.aspose.com/temporary-license/).
+**Vilket är det bästa sättet att hantera stora bilder?**  
+Använd effektiva minneshanteringstekniker och optimera rasteriseringsinställningarna.
 
-3. **Kan Aspose.Imaging hantera andra format än EMF och PNG?**
-   - Ja, den stöder ett brett utbud av bildformat, inklusive JPEG, TIFF, BMP och mer.
+**Hur får jag en tillfällig licens för Aspose.Imaging Java?**  
+Ansök via deras hemsida [här](https://purchase.aspose.com/temporary-license/).
 
-4. **Vilka är några vanliga problem med att beskära bilder med Aspose.Imaging?**
-   - Se till att förskjutningsvärdena inte överskrider bildens dimensioner för att undvika fel.
+**Kan Aspose.Imaging hantera andra format än EMF och PNG?**  
+Ja, den stöder ett brett utbud av bildformat, inklusive JPEG, TIFF, BMP och mer.
 
-5. **Hur integrerar jag Aspose.Imaging i ett befintligt Java-projekt?**
-   - Inkludera det som ett beroende i ditt byggsystem (Maven eller Gradle) och initiera det med en giltig licens.
+**Vilka är några vanliga problem med att beskära bilder med Aspose.Imaging?**  
+Se till att förskjutningsvärdena inte överskrider bildens dimensioner för att undvika fel.
+
+**Hur integrerar jag Aspose.Imaging i ett befintligt Java-projekt?**  
+Inkludera det som ett beroende i ditt byggsystem (Maven eller Gradle) och initiera det med en giltig licens.
 
 ## Resurser
 

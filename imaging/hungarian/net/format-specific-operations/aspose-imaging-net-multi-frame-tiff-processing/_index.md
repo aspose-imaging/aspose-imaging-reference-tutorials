@@ -145,16 +145,20 @@ Most már elsajátítottad a TIFF képkockák betöltését és mentését az As
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a nagy TIFF fájlokat?**
-   - Bontsa le a feldolgozási munkaterhelést hatékony memóriakezelési technikákkal, és szükség esetén fontolja meg a többszálú feldolgozást.
-2. **Használhatom ezt a módszert TIFF képkockák más formátumokba konvertálására?**
-   - Igen, az Aspose.Imaging különféle képformátumok konvertálását támogatja.
-3. **Milyen gyakori hibák fordulhatnak elő TIFF fájlok betöltésekor?**
-   - Ellenőrizd a fájl elérési útját, és győződj meg arról, hogy a fájl nem sérült vagy nem támogatott formátumú.
-4. **Hogyan optimalizálhatom tovább a teljesítményt?**
-   - Használjon pufferelt adatfolyamokat, és dolgozza fel a képeket párhuzamosan, ha az a felhasználási esetére alkalmazható.
-5. **Vannak-e támogatások más képformátumokhoz a TIFF-en kívül?**
-   - Természetesen az Aspose.Imaging számos formátumot támogat, például PNG, JPEG, BMP stb.
+**Hogyan kezeljem a nagy TIFF fájlokat?**  
+Bontsa le a feldolgozási munkaterhelést hatékony memóriakezelési technikákkal, és szükség esetén fontolja meg a többszálú feldolgozást.
+
+**Használhatom ezt a módszert TIFF képkockák más formátumokba konvertálására?**  
+Igen, az Aspose.Imaging különféle képformátumok konvertálását támogatja.
+
+**Milyen gyakori hibák fordulhatnak elő TIFF fájlok betöltésekor?**  
+Ellenőrizd a fájl elérési útját, és győződj meg arról, hogy a fájl nem sérült vagy nem támogatott formátumú.
+
+**Hogyan optimalizálhatom tovább a teljesítményt?**  
+Használjon pufferelt adatfolyamokat, és dolgozza fel a képeket párhuzamosan, ha az a felhasználási esetére alkalmazható.
+
+**Vannak-e támogatások más képformátumokhoz a TIFF-en kívül?**  
+Természetesen az Aspose.Imaging számos formátumot támogat, például PNG, JPEG, BMP stb.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Imaging .NET referencia](https://reference.aspose.com/imaging/net/)

@@ -134,16 +134,21 @@ Tutorial ini memandu Anda melalui dasar-dasar pembuatan dan penggambaran pada ga
 Siap untuk mulai membuat gambar BMP yang menakjubkan? Terapkan langkah-langkah ini hari ini dan manfaatkan potensi penuh Aspose.Imaging dalam aplikasi .NET Anda!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Imaging untuk .NET?**
-   - Pustaka yang menyediakan kemampuan pemrosesan gambar yang luas, termasuk konversi format, manipulasi, dan pembuatan.
-2. **Bisakah saya membuat jenis gambar lain dengan Aspose.Imaging?**
-   - Ya, ia mendukung berbagai format seperti PNG, JPEG, TIFF, dll., selain BMP.
-3. **Bagaimana cara saya menangani perizinan untuk penggunaan komersial?**
-   - Dapatkan lisensi melalui saluran pembelian resmi untuk memastikan kepatuhan dan layanan tanpa gangguan.
-4. **Bagaimana jika hasil gambar saya tidak sesuai harapan?**
-   - Periksa ulang pengaturan konfigurasi seperti `BitsPerPixel` atau spesifikasi warna dalam perintah gambar Anda.
-5. **Apakah Aspose.Imaging cocok untuk pemrosesan gambar bervolume tinggi?**
-   - Ya, tetapi optimalkan penggunaan sumber daya dan pertimbangkan pemrosesan paralel untuk menangani batch besar secara efisien.
+
+**Apa itu Aspose.Imaging untuk .NET?**  
+Pustaka yang menyediakan kemampuan pemrosesan gambar yang luas, termasuk konversi format, manipulasi, dan pembuatan.
+
+**Bisakah saya membuat jenis gambar lain dengan Aspose.Imaging?**  
+Ya, ia mendukung berbagai format seperti PNG, JPEG, TIFF, dll., selain BMP.
+
+**Bagaimana cara saya menangani perizinan untuk penggunaan komersial?**  
+Dapatkan lisensi melalui saluran pembelian resmi untuk memastikan kepatuhan dan layanan tanpa gangguan.
+
+**Bagaimana jika hasil gambar saya tidak sesuai harapan?**  
+Periksa ulang pengaturan konfigurasi seperti `BitsPerPixel` atau spesifikasi warna dalam perintah gambar Anda.
+
+**Apakah Aspose.Imaging cocok untuk pemrosesan gambar bervolume tinggi?**  
+Ya, tetapi optimalkan penggunaan sumber daya dan pertimbangkan pemrosesan paralel untuk menangani batch besar secara efisien.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

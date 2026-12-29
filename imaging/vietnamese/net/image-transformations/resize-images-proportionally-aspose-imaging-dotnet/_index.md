@@ -107,16 +107,22 @@ Bây giờ bạn đã biết cách thay đổi kích thước hình ảnh theo t
 - Khám phá việc tích hợp các kỹ thuật này vào các dự án lớn hơn.
 Sẵn sàng thử chưa? Triển khai giải pháp này vào dự án tiếp theo của bạn!
 ## Phần Câu hỏi thường gặp
-1. **Định dạng hình ảnh nào là tốt nhất để thay đổi kích thước theo tỷ lệ?**
-   - JPEG và PNG là những định dạng được sử dụng phổ biến vì chúng cân bằng giữa chất lượng và kích thước tệp.
-2. **Làm thế nào để tối ưu hóa hiệu suất khi thay đổi kích thước nhiều hình ảnh?**
-   - Hãy cân nhắc sử dụng các kỹ thuật xử lý hàng loạt và chiến lược lưu trữ đệm.
-3. **Aspose.Imaging có hỗ trợ tất cả các phiên bản .NET không?**
-   - Có, nó hỗ trợ nhiều loại .NET framework, đảm bảo khả năng tương thích với hầu hết các dự án.
-4. **Aspose.Imaging có thể xử lý các tệp hình ảnh lớn một cách hiệu quả không?**
-   - Có, khả năng quản lý bộ nhớ hiệu quả giúp xử lý hình ảnh lớn một cách mượt mà.
-5. **Một số lỗi thường gặp khi thay đổi kích thước theo tỷ lệ là gì và tôi có thể khắc phục chúng như thế nào?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng hoặc định dạng không được hỗ trợ; hãy đảm bảo thiết lập của bạn chính xác để hoạt động trơn tru.
+
+**Định dạng hình ảnh nào là tốt nhất để thay đổi kích thước theo tỷ lệ?**  
+JPEG và PNG là những định dạng được sử dụng phổ biến vì chúng cân bằng giữa chất lượng và kích thước tệp.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi thay đổi kích thước nhiều hình ảnh?**  
+Hãy cân nhắc sử dụng các kỹ thuật xử lý hàng loạt và chiến lược lưu trữ đệm.
+
+**Aspose.Imaging có hỗ trợ tất cả các phiên bản .NET không?**  
+Có, nó hỗ trợ nhiều loại .NET framework, đảm bảo khả năng tương thích với hầu hết các dự án.
+
+**Aspose.Imaging có thể xử lý các tệp hình ảnh lớn một cách hiệu quả không?**  
+Có, khả năng quản lý bộ nhớ hiệu quả giúp xử lý hình ảnh lớn một cách mượt mà.
+
+**Một số lỗi thường gặp khi thay đổi kích thước theo tỷ lệ là gì và tôi có thể khắc phục chúng như thế nào?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng hoặc định dạng không được hỗ trợ; hãy đảm bảo thiết lập của bạn chính xác để hoạt động trơn tru.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - [Tải xuống Aspose.Imaging](https://releases.aspose.com/imaging/net/)

@@ -150,25 +150,20 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Cobalah menerapkan solusi
 
 ## Bagian FAQ
 
-1. **Apa persyaratan sistem untuk menggunakan Aspose.Imaging untuk Java?**
+**Apa persyaratan sistem untuk menggunakan Aspose.Imaging untuk Java?**  
+Pastikan Anda memiliki JDK 8 atau yang lebih baru dan IDE yang kompatibel telah disiapkan di komputer Anda.
 
-   Pastikan Anda memiliki JDK 8 atau yang lebih baru dan IDE yang kompatibel telah disiapkan di komputer Anda.
+**Bisakah saya memuat gambar dari format berbeda dengan Aspose.Imaging?**  
+Ya, Aspose.Imaging mendukung berbagai format gambar seperti BMP, JPEG, PNG, GIF, dll.
 
-2. **Bisakah saya memuat gambar dari format berbeda dengan Aspose.Imaging?**
+**Bagaimana cara menangani pengecualian saat pemuatan gambar gagal?**  
+Gunakan blok try-catch untuk mengelola kesalahan file tidak ditemukan atau masalah IO lainnya dengan baik.
 
-   Ya, Aspose.Imaging mendukung berbagai format gambar seperti BMP, JPEG, PNG, GIF, dll.
+**Apakah mungkin untuk mengintegrasikan Aspose.Imaging dengan layanan cloud?**  
+Ya, Anda dapat menggunakan Aspose.Imaging API bersama dengan solusi penyimpanan cloud untuk skalabilitas yang ditingkatkan.
 
-3. **Bagaimana cara menangani pengecualian saat pemuatan gambar gagal?**
-
-   Gunakan blok try-catch untuk mengelola kesalahan file tidak ditemukan atau masalah IO lainnya dengan baik.
-
-4. **Apakah mungkin untuk mengintegrasikan Aspose.Imaging dengan layanan cloud?**
-
-   Ya, Anda dapat menggunakan Aspose.Imaging API bersama dengan solusi penyimpanan cloud untuk skalabilitas yang ditingkatkan.
-
-5. **Apa keuntungan menggunakan lisensi sementara untuk Aspose.Imaging?**
-
-   Lisensi sementara menyediakan akses ke semua fitur tanpa tanda air, memungkinkan pengujian menyeluruh sebelum pembelian.
+**Apa keuntungan menggunakan lisensi sementara untuk Aspose.Imaging?**  
+Lisensi sementara menyediakan akses ke semua fitur tanpa tanda air, memungkinkan pengujian menyeluruh sebelum pembelian.
 
 ## Sumber daya
 

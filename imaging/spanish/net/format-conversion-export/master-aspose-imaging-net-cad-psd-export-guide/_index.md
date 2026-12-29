@@ -154,16 +154,21 @@ Con esta guía, dominará la carga y exportación de archivos CAD con Aspose.Ima
 **Próximos pasos**:Experimente con diferentes configuraciones o integre estas funcionalidades en aplicaciones más grandes.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Imaging?**
-   - Utilice la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario de NuGet como se describe anteriormente.
-2. **¿Puedo exportar archivos CAD a formatos distintos a PSD?**
-   - Sí, Aspose.Imaging admite varios formatos de salida; verificar [Documentación de Aspose](https://reference.aspose.com/imaging/net/) Para más detalles.
-3. **¿Qué debo hacer si mi aplicación se queda sin memoria?**
-   - Asegúrese de desechar los objetos utilizando `.Dispose()` y considere procesar imágenes en lotes más pequeños.
-4. **¿Existe un límite en el tamaño de los archivos CAD que puedo procesar?**
-   - El procesamiento de archivos grandes puede requerir más memoria; optimice según sea necesario en función de las capacidades de su sistema.
-5. **¿Dónde puedo encontrar ayuda si tengo problemas?**
-   - Visita [Foro de soporte de Aspose](https://forum.aspose.com/c/imaging/14) para asistencia y asesoramiento comunitario.
+
+**¿Cómo instalo Aspose.Imaging?**  
+Utilice la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario de NuGet como se describe anteriormente.
+
+**¿Puedo exportar archivos CAD a formatos distintos a PSD?**  
+Sí, Aspose.Imaging admite varios formatos de salida; verificar [Documentación de Aspose](https://reference.aspose.com/imaging/net/) Para más detalles.
+
+**¿Qué debo hacer si mi aplicación se queda sin memoria?**  
+Asegúrese de desechar los objetos utilizando `.Dispose()` y considere procesar imágenes en lotes más pequeños.
+
+**¿Existe un límite en el tamaño de los archivos CAD que puedo procesar?**  
+El procesamiento de archivos grandes puede requerir más memoria; optimice según sea necesario en función de las capacidades de su sistema.
+
+**¿Dónde puedo encontrar ayuda si tengo problemas?**  
+Visita [Foro de soporte de Aspose](https://forum.aspose.com/c/imaging/14) para asistencia y asesoramiento comunitario.
 
 ## Recursos
 - **Documentación**:Explora la completa [Documentación de Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

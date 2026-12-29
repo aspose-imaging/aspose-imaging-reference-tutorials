@@ -136,20 +136,20 @@ Prêt à faire passer votre développement Java au niveau supérieur ? Essayez 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging pour Java ?**
-   - Une bibliothèque complète permettant un traitement et une manipulation d'images robustes dans les applications Java.
+**Qu'est-ce qu'Aspose.Imaging pour Java ?**  
+Une bibliothèque complète permettant un traitement et une manipulation d'images robustes dans les applications Java.
 
-2. **Puis-je utiliser Aspose.Imaging avec n'importe quel IDE ?**
-   - Oui, cela fonctionne de manière transparente sur les IDE populaires comme IntelliJ IDEA et Eclipse.
+**Puis-je utiliser Aspose.Imaging avec n'importe quel IDE ?**  
+Oui, cela fonctionne de manière transparente sur les IDE populaires comme IntelliJ IDEA et Eclipse.
 
-3. **Existe-t-il une version gratuite d'Aspose.Imaging ?**
-   - Vous pouvez commencer par un essai gratuit pour explorer ses fonctionnalités.
+**Existe-t-il une version gratuite d'Aspose.Imaging ?**  
+Vous pouvez commencer par un essai gratuit pour explorer ses fonctionnalités.
 
-4. **Comment gérer les formats d’image non pris en charge ?**
-   - Assurez-vous que votre format est pris en charge en vérifiant la documentation officielle ou en convertissant les images au préalable.
+**Comment gérer les formats d’image non pris en charge ?**  
+Assurez-vous que votre format est pris en charge en vérifiant la documentation officielle ou en convertissant les images au préalable.
 
-5. **Quelles sont les meilleures pratiques pour gérer les images volumineuses ?**
-   - Redimensionnez et optimisez les images, utilisez des techniques efficaces de gestion de la mémoire et envisagez le traitement par lots.
+**Quelles sont les meilleures pratiques pour gérer les images volumineuses ?**  
+Redimensionnez et optimisez les images, utilisez des techniques efficaces de gestion de la mémoire et envisagez le traitement par lots.
 
 ## Ressources
 

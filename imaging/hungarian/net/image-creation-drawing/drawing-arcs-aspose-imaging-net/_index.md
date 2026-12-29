@@ -154,20 +154,20 @@ Ahogy egyre jobban megismered az Aspose.Imaging használatát, érdemes lehet m�
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging .NET-hez?**
-   - Ez egy átfogó képfeldolgozó könyvtár, amely különféle műveleteket támogat, beleértve az ívek rajzolását is.
+**Mi az Aspose.Imaging .NET-hez?**  
+Ez egy átfogó képfeldolgozó könyvtár, amely különféle műveleteket támogat, beleértve az ívek rajzolását is.
 
-2. **Használhatom az Aspose.Imaging-et Linuxon vagy macOS-en?**
-   - Igen, többplatformos, és bármilyen .NET Core-t támogató környezetben használható.
+**Használhatom az Aspose.Imaging-et Linuxon vagy macOS-en?**  
+Igen, többplatformos, és bármilyen .NET Core-t támogató környezetben használható.
 
-3. **Hogyan kezelhetem az Aspose.Imaging licencelését?**
-   - Kezdj egy ingyenes próbaverzióval, és szükség esetén igényelj ideiglenes licencet. Kereskedelmi projektekhez vásárolj licencet.
+**Hogyan kezelhetem az Aspose.Imaging licencelését?**  
+Kezdj egy ingyenes próbaverzióval, és szükség esetén igényelj ideiglenes licencet. Kereskedelmi projektekhez vásárolj licencet.
 
-4. **Milyen képformátumokat támogat az Aspose.Imaging?**
-   - Támogatja a BMP, PNG, JPEG, GIF, TIFF és egyebeket.
+**Milyen képformátumokat támogat az Aspose.Imaging?**  
+Támogatja a BMP, PNG, JPEG, GIF, TIFF és egyebeket.
 
-5. **Hogyan optimalizálhatom a teljesítményt az Aspose.Imaging használatakor?**
-   - Az objektumokat azonnal selejtezzük ki, és kövessük a .NET memóriakezelési legjobb gyakorlatait.
+**Hogyan optimalizálhatom a teljesítményt az Aspose.Imaging használatakor?**  
+Az objektumokat azonnal selejtezzük ki, és kövessük a .NET memóriakezelési legjobb gyakorlatait.
 
 ## Erőforrás
 

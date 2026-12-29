@@ -128,16 +128,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie Aspose.Imaging einrichten und verw
 Entdecken Sie zusätzliche Funktionen von Aspose.Imaging oder integrieren Sie andere Bildverarbeitungstechniken, um die Funktionen Ihrer Anwendung zu erweitern.
 
 ## FAQ-Bereich
-1. **Wie lassen sich große DICOM-Dateien mit Aspose.Imaging am besten verarbeiten?**
-   - Verwenden Sie speichereffiziente Streaming- und Stapelverarbeitungstechniken.
-2. **Kann ich Bilder in andere Formate als BMP konvertieren?**
-   - Ja, Aspose.Imaging unterstützt verschiedene Ausgabeformate wie JPEG und PNG.
-3. **Wie behebe ich Probleme während der Bildkonvertierung?**
-   - Überprüfen Sie die Dateipfade, stellen Sie sicher, dass die richtige Bibliotheksversion verwendet wird, und beachten Sie [Asposes Support-Forum](https://forum.aspose.com/c/imaging/14).
-4. **Ist Aspose.Imaging für Echtzeitanwendungen geeignet?**
-   - Obwohl robust, sollten Sie Leistungsoptimierungen für Echtzeitverarbeitungsanforderungen in Betracht ziehen.
-5. **Was sind einige gängige Anwendungsfälle für die DICOM-Graustufenkonvertierung?**
-   - Medizinische Forschung, Patientendatenmanagement und Telemedizinplattformen profitieren von einer optimierten Bildverarbeitung.
+
+**Wie lassen sich große DICOM-Dateien mit Aspose.Imaging am besten verarbeiten?**  
+Verwenden Sie speichereffiziente Streaming- und Stapelverarbeitungstechniken.
+
+**Kann ich Bilder in andere Formate als BMP konvertieren?**  
+Ja, Aspose.Imaging unterstützt verschiedene Ausgabeformate wie JPEG und PNG.
+
+**Wie behebe ich Probleme während der Bildkonvertierung?**  
+Überprüfen Sie die Dateipfade, stellen Sie sicher, dass die richtige Bibliotheksversion verwendet wird, und beachten Sie [Asposes Support-Forum](https://forum.aspose.com/c/imaging/14).
+
+**Ist Aspose.Imaging für Echtzeitanwendungen geeignet?**  
+Obwohl robust, sollten Sie Leistungsoptimierungen für Echtzeitverarbeitungsanforderungen in Betracht ziehen.
+
+**Was sind einige gängige Anwendungsfälle für die DICOM-Graustufenkonvertierung?**  
+Medizinische Forschung, Patientendatenmanagement und Telemedizinplattformen profitieren von einer optimierten Bildverarbeitung.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

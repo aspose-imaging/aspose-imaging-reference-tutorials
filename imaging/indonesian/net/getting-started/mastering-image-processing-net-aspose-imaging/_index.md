@@ -161,11 +161,15 @@ Anda kini telah menguasai dasar-dasar penggunaan Aspose.Imaging untuk .NET guna 
 - Jelajahi fitur tambahan Aspose.Imaging untuk kasus penggunaan yang lebih lanjut.
 Siap untuk mengembangkan keterampilan Anda lebih jauh? Pelajari lebih lanjut [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/) untuk lebih banyak wawasan dan contoh.
 ## Bagian FAQ
-1. **Apa itu Aspose.Imaging, dan mengapa saya harus menggunakannya?**
-   - Aspose.Imaging menyediakan pustaka yang tangguh untuk pemrosesan gambar dalam aplikasi .NET, menawarkan fitur-fitur seperti konversi format, manipulasi, dan pengoptimalan.
-2. **Bagaimana cara menangani format file yang berbeda dengan Aspose.Imaging?**
-   - Gunakan kelas tertentu (misalnya, `OdImage`) untuk memeriksa dan memproses berbagai jenis berkas dengan tepat.
-3. **Dapatkah saya menggunakan Aspose.Imaging untuk pemrosesan gambar secara batch?**
-   - Ya, Anda dapat mengotomatiskan pemuatan, pemrosesan, dan penyimpanan beberapa gambar dalam satu putaran atau menggunakan tugas paralel.
-4. **Apa praktik terbaik untuk manajemen memori dengan Aspose.Imaging?**
-   - Buang objek gambar segera setelah digunakan untuk mengosongkan sumber daya.
+
+**Apa itu Aspose.Imaging, dan mengapa saya harus menggunakannya?**  
+Aspose.Imaging menyediakan pustaka yang tangguh untuk pemrosesan gambar dalam aplikasi .NET, menawarkan fitur-fitur seperti konversi format, manipulasi, dan pengoptimalan.
+
+**Bagaimana cara menangani format file yang berbeda dengan Aspose.Imaging?**  
+Gunakan kelas tertentu (misalnya, `OdImage`) untuk memeriksa dan memproses berbagai jenis berkas dengan tepat.
+
+**Dapatkah saya menggunakan Aspose.Imaging untuk pemrosesan gambar secara batch?**  
+Ya, Anda dapat mengotomatiskan pemuatan, pemrosesan, dan penyimpanan beberapa gambar dalam satu putaran atau menggunakan tugas paralel.
+
+**Apa praktik terbaik untuk manajemen memori dengan Aspose.Imaging?**  
+Buang objek gambar segera setelah digunakan untuk mengosongkan sumber daya.

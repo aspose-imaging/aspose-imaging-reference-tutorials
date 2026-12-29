@@ -197,20 +197,20 @@ Artık Aspose.Imaging for Java kullanarak **birden fazla tiff dosyasını** birl
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging Java kullanmak için önkoşullar nelerdir?**  
-   JDK 8+ ve temel Java bilgisine ihtiyacınız var; Maven‑uyumlu bir IDE önerilir.
+**Aspose.Imaging Java kullanmak için önkoşullar nelerdir?**  
+JDK 8+ ve temel Java bilgisine ihtiyacınız var; Maven‑uyumlu bir IDE önerilir.
 
-2. **Aspose.Imaging'i lisans olmadan kullanabilir miyim?**  
-   Evet, ücretsiz bir deneme sürümü mevcuttur, ancak su işaretleri ve sınırlı sayfa sayısı gibi değerlendirme kısıtlamaları getirir.
+**Aspose.Imaging'i lisans olmadan kullanabilir miyim?**  
+Evet, ücretsiz bir deneme sürümü mevcuttur, ancak su işaretleri ve sınırlı sayfa sayısı gibi değerlendirme kısıtlamaları getirir.
 
-3. **Büyük TIFF dosyalarını verimli bir şekilde nasıl yönetirim?**  
-   Kütüphanenin akış API'sini kullanın, gerekirse JVM yığınını artırın ve dosyaları partiler halinde işleyin.
+**Büyük TIFF dosyalarını verimli bir şekilde nasıl yönetirim?**  
+Kütüphanenin akış API'sini kullanın, gerekirse JVM yığınını artırın ve dosyaları partiler halinde işleyin.
 
-4. **TIFF görüntülerinde sıkıştırma türünü özelleştirmek mümkün mü?**  
-   Kesinlikle—`TiffOptions.setCompression` metodunu ihtiyacınıza göre `LZW`, `CCITT4`, `Deflate` veya `None` olarak ayarlayabilirsiniz.
+**TIFF görüntülerinde sıkıştırma türünü özelleştirmek mümkün mü?**  
+Kesinlikle—`TiffOptions.setCompression` metodunu ihtiyacınıza göre `LZW`, `CCITT4`, `Deflate` veya `None` olarak ayarlayabilirsiniz.
 
-5. **TIFF çerçevelerini birleştirirken ortaya çıkan yaygın sorunlar nelerdir?**  
-   Yanlış dosya yolları, uyumsuz görüntü boyutları veya desteklenmeyen renk uzayları hatalara neden olabilir; birleştirmeden önce her zaman kaynak dosyaları doğrulayın.
+**TIFF çerçevelerini birleştirirken ortaya çıkan yaygın sorunlar nelerdir?**  
+Yanlış dosya yolları, uyumsuz görüntü boyutları veya desteklenmeyen renk uzayları hatalara neden olabilir; birleştirmeden önce her zaman kaynak dosyaları doğrulayın.
 
 **Ek Soru‑Cevap**
 

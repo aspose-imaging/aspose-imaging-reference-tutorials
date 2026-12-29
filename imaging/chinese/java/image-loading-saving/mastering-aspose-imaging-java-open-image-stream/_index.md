@@ -131,20 +131,20 @@ image.close();
 
 ## 常见问题解答部分
 
-1. **使用流打开图像的主要好处是什么？**
-   - 流允许直接处理而无需中间存储，从而节省时间和资源。
-   
-2. **我可以将 Aspose.Imaging 与其他 Java 框架（如 Spring Boot）一起使用吗？**
-   - 是的，将 Aspose.Imaging 集成到 Spring Boot 应用程序中遵循标准的依赖管理实践。
+**使用流打开图像的主要好处是什么？**  
+流允许直接处理而无需中间存储，从而节省时间和资源。
 
-3. **如何在内存受限的环境中处理大型图像文件？**
-   - 使用缓冲流并分块处理图像以优化内存使用。
+**我可以将 Aspose.Imaging 与其他 Java 框架（如 Spring Boot）一起使用吗？**  
+是的，将 Aspose.Imaging 集成到 Spring Boot 应用程序中遵循标准的依赖管理实践。
 
-4. **Aspose.Imaging for Java 支持哪些图像格式？**
-   - Aspose.Imaging 支持多种格式，包括 BMP、JPEG、PNG、GIF、TIFF 等。
+**如何在内存受限的环境中处理大型图像文件？**  
+使用缓冲流并分块处理图像以优化内存使用。
 
-5. **在将图像保存回磁盘之前可以修改它吗？**
-   - 当然！使用 Aspose.Imaging 的操作方法从流加载图像后进行编辑。
+**Aspose.Imaging for Java 支持哪些图像格式？**  
+Aspose.Imaging 支持多种格式，包括 BMP、JPEG、PNG、GIF、TIFF 等。
+
+**在将图像保存回磁盘之前可以修改它吗？**  
+当然！使用 Aspose.Imaging 的操作方法从流加载图像后进行编辑。
 
 ## 资源
 

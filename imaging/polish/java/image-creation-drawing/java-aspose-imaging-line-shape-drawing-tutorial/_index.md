@@ -214,20 +214,20 @@ Nauczyłeś się, jak korzystać z biblioteki Aspose.Imaging do rysowania linii,
 
 ## Sekcja FAQ
 
-1. **Jak rozpocząć pracę z Aspose.Imaging dla Java?**
-   - Na początek skonfiguruj środowisko, dodając niezbędne biblioteki i kup licencję zapewniającą pełną funkcjonalność.
+**Jak rozpocząć pracę z Aspose.Imaging dla Java?**  
+Na początek skonfiguruj środowisko, dodając niezbędne biblioteki i kup licencję zapewniającą pełną funkcjonalność.
 
-2. **Czy mogę rysować złożone kształty za pomocą Aspose.Imaging?**
-   - Tak, możesz użyć `EmfRecorderGraphics2D` tworzyć skomplikowane projekty w różnych stylach i wzorach.
+**Czy mogę rysować złożone kształty za pomocą Aspose.Imaging?**  
+Tak, możesz użyć `EmfRecorderGraphics2D` tworzyć skomplikowane projekty w różnych stylach i wzorach.
 
-3. **Jakie są najczęstsze problemy przy rysowaniu grafiki?**
-   - Typowe problemy obejmują nieprawidłowe ustawienia pióra lub źle skonfigurowane wymiary płótna. Upewnij się, że wszystkie parametry są zgodne ze specyfikacjami projektu.
+**Jakie są najczęstsze problemy przy rysowaniu grafiki?**  
+Typowe problemy obejmują nieprawidłowe ustawienia pióra lub źle skonfigurowane wymiary płótna. Upewnij się, że wszystkie parametry są zgodne ze specyfikacjami projektu.
 
-4. **Jak zapisać grafikę w formacie PDF?**
-   - Użyj `EmfImage.save()` metodę z odpowiednimi opcjami eksportowania Twoich prac w różnych formatach.
+**Jak zapisać grafikę w formacie PDF?**  
+Użyj `EmfImage.save()` metodę z odpowiednimi opcjami eksportowania Twoich prac w różnych formatach.
 
-5. **Czy Aspose.Imaging nadaje się do zastosowań wymagających wysokiej wydajności?**
-   - Tak, jest on zoptymalizowany pod kątem wydajności, jednak należy upewnić się, że przestrzega się najlepszych praktyk dotyczących zarządzania pamięcią i zasobami.
+**Czy Aspose.Imaging nadaje się do zastosowań wymagających wysokiej wydajności?**  
+Tak, jest on zoptymalizowany pod kątem wydajności, jednak należy upewnić się, że przestrzega się najlepszych praktyk dotyczących zarządzania pamięcią i zasobami.
 
 ## Zasoby
 

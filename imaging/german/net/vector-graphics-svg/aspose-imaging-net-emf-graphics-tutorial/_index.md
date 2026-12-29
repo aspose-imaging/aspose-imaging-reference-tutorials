@@ -127,16 +127,21 @@ In diesem Tutorial erfahren Sie, wie Sie mit Aspose.Imaging für .NET Text auf E
 Bereit zum Einstieg? Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren!
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Imaging für .NET?**
-   - Installieren Sie es mithilfe der .NET-CLI, des Paket-Managers oder der NuGet-Benutzeroberfläche, wie oben beschrieben.
-2. **Kann ich Aspose.Imaging ohne Lizenz verwenden?**
-   - Ja, mit Einschränkungen. Für erweiterte Funktionen sollten Sie eine temporäre oder Volllizenz erwerben.
-3. **Wofür werden EMF-Dateien verwendet?**
-   - EMF-Dateien sind Vektorgrafikformate, die in Windows-Umgebungen häufig für hochwertige Bilder und den Dokumentdruck verwendet werden.
-4. **Wie kann ich die Textfarbe beim Zeichnen auf einer EMF-Grafik ändern?**
-   - Verwenden Sie die `Color` Parameter innerhalb der `DrawString()` Methode, um die gewünschte Farbe anzugeben.
-5. **Welche Leistungstipps gibt es für die Verwendung von Aspose.Imaging?**
-   - Optimieren Sie die Auflösungseinstellungen, verwalten Sie den Speicher durch die ordnungsgemäße Anordnung von Objekten und ziehen Sie bei großen Aufgaben die Stapelverarbeitung in Betracht.
+
+**Wie installiere ich Aspose.Imaging für .NET?**  
+Installieren Sie es mithilfe der .NET-CLI, des Paket-Managers oder der NuGet-Benutzeroberfläche, wie oben beschrieben.
+
+**Kann ich Aspose.Imaging ohne Lizenz verwenden?**  
+Ja, mit Einschränkungen. Für erweiterte Funktionen sollten Sie eine temporäre oder Volllizenz erwerben.
+
+**Wofür werden EMF-Dateien verwendet?**  
+EMF-Dateien sind Vektorgrafikformate, die in Windows-Umgebungen häufig für hochwertige Bilder und den Dokumentdruck verwendet werden.
+
+**Wie kann ich die Textfarbe beim Zeichnen auf einer EMF-Grafik ändern?**  
+Verwenden Sie die `Color` Parameter innerhalb der `DrawString()` Methode, um die gewünschte Farbe anzugeben.
+
+**Welche Leistungstipps gibt es für die Verwendung von Aspose.Imaging?**  
+Optimieren Sie die Auflösungseinstellungen, verwalten Sie den Speicher durch die ordnungsgemäße Anordnung von Objekten und ziehen Sie bei großen Aufgaben die Stapelverarbeitung in Betracht.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

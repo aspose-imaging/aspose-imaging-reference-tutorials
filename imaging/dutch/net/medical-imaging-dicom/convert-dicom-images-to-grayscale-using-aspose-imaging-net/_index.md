@@ -128,16 +128,21 @@ In deze tutorial heb je geleerd hoe je Aspose.Imaging instelt en gebruikt voor h
 Ontdek de extra functies van Aspose.Imaging of integreer andere beeldverwerkingstechnieken om de mogelijkheden van uw toepassing uit te breiden.
 
 ## FAQ-sectie
-1. **Wat is de beste manier om grote DICOM-bestanden te verwerken met Aspose.Imaging?**
-   - Gebruik geheugenefficiënte streaming- en batchverwerkingstechnieken.
-2. **Kan ik afbeeldingen converteren naar andere formaten dan BMP?**
-   - Ja, Aspose.Imaging ondersteunt verschillende uitvoerformaten zoals JPEG en PNG.
-3. **Hoe los ik problemen op tijdens het converteren van afbeeldingen?**
-   - Controleer de bestandspaden, zorg ervoor dat de juiste bibliotheekversie wordt gebruikt en raadpleeg [Aspose's ondersteuningsforum](https://forum.aspose.com/c/imaging/14).
-4. **Is Aspose.Imaging geschikt voor real-time toepassingen?**
-   - Hoewel robuust, kunt u ook rekening houden met prestatie-optimalisaties voor realtimeverwerkingsbehoeften.
-5. **Wat zijn enkele veelvoorkomende toepassingsgevallen voor DICOM-grijswaardenconversie?**
-   - Medisch onderzoek, patiëntgegevensbeheer en telegeneeskundeplatformen profiteren van gestroomlijnde beeldverwerking.
+
+**Wat is de beste manier om grote DICOM-bestanden te verwerken met Aspose.Imaging?**  
+Gebruik geheugenefficiënte streaming- en batchverwerkingstechnieken.
+
+**Kan ik afbeeldingen converteren naar andere formaten dan BMP?**  
+Ja, Aspose.Imaging ondersteunt verschillende uitvoerformaten zoals JPEG en PNG.
+
+**Hoe los ik problemen op tijdens het converteren van afbeeldingen?**  
+Controleer de bestandspaden, zorg ervoor dat de juiste bibliotheekversie wordt gebruikt en raadpleeg [Aspose's ondersteuningsforum](https://forum.aspose.com/c/imaging/14).
+
+**Is Aspose.Imaging geschikt voor real-time toepassingen?**  
+Hoewel robuust, kunt u ook rekening houden met prestatie-optimalisaties voor realtimeverwerkingsbehoeften.
+
+**Wat zijn enkele veelvoorkomende toepassingsgevallen voor DICOM-grijswaardenconversie?**  
+Medisch onderzoek, patiëntgegevensbeheer en telegeneeskundeplatformen profiteren van gestroomlijnde beeldverwerking.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/imaging/net/)

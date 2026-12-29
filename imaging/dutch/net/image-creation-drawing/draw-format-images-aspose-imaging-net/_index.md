@@ -137,16 +137,20 @@ In deze gids hebt u onderzocht hoe u rechthoeken op een afbeelding kunt tekenen 
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Imaging?**
-   - Een krachtige bibliotheek voor beeldverwerking in .NET-toepassingen.
-2. **Hoe installeer ik Aspose.Imaging voor .NET?**
-   - Gebruik NuGet Package Manager, .NET CLI of de Package Manager Console zoals hierboven weergegeven.
-3. **Kan ik Aspose.Imaging gratis gebruiken?**
-   - Ja, er is een proefversie beschikbaar met beperkte functies.
-4. **Welke afbeeldingformaten ondersteunt Aspose.Imaging?**
-   - Het ondersteunt een breed scala aan formaten, waaronder BMP, PNG, JPEG en meer.
-5. **Hoe kan ik de prestaties optimaliseren bij het verwerken van afbeeldingen?**
-   - Volg de aanbevolen procedures voor geheugenbeheer en overweeg het gebruik van parallelle programmeertechnieken.
+**Wat is Aspose.Imaging?**  
+Een krachtige bibliotheek voor beeldverwerking in .NET-toepassingen.
+
+**Hoe installeer ik Aspose.Imaging voor .NET?**  
+Gebruik NuGet Package Manager, .NET CLI of de Package Manager Console zoals hierboven weergegeven.
+
+**Kan ik Aspose.Imaging gratis gebruiken?**  
+Ja, er is een proefversie beschikbaar met beperkte functies.
+
+**Welke afbeeldingformaten ondersteunt Aspose.Imaging?**  
+Het ondersteunt een breed scala aan formaten, waaronder BMP, PNG, JPEG en meer.
+
+**Hoe kan ik de prestaties optimaliseren bij het verwerken van afbeeldingen?**  
+Volg de aanbevolen procedures voor geheugenbeheer en overweeg het gebruik van parallelle programmeertechnieken.
 
 ## Bronnen
 - [Aspose.Imaging .NET-documentatie](https://reference.aspose.com/imaging/net/)

@@ -175,20 +175,20 @@ try (Image image = Image.load(imageFilePath)) {
 
 ## 常見問題部分
 
-1. **Aspose.Imaging for Java 用於什麼？**
-   - 它提供了一套全面的影像處理工具，包括格式轉換、編輯和浮水印。
+**Aspose.Imaging for Java 用於什麼？**  
+它提供了一套全面的影像處理工具，包括格式轉換、編輯和浮水印。
 
-2. **如何獲得 Aspose.Imaging 的免費試用許可證？**
-   - 訪問 [Aspose 網站](https://purchase.aspose.com/temporary-license/) 申請臨時許可證以用於評估目的。
+**如何獲得 Aspose.Imaging 的免費試用許可證？**  
+訪問 [Aspose 網站](https://purchase.aspose.com/temporary-license/) 申請臨時許可證以用於評估目的。
 
-3. **Aspose.Imaging 可以處理 PNG 以外的格式嗎？**
-   - 是的，它支援多種影像格式，包括 JPEG、TIFF、GIF 和 BMP。
+**Aspose.Imaging 可以處理 PNG 以外的格式嗎？**  
+是的，它支援多種影像格式，包括 JPEG、TIFF、GIF 和 BMP。
 
-4. **使用 Aspose.Imaging 載入圖片時有哪些常見問題？**
-   - 確保檔案路徑正確並且您對該目錄具有必要的讀取權限。
+**使用 Aspose.Imaging 載入圖片時有哪些常見問題？**  
+確保檔案路徑正確並且您對該目錄具有必要的讀取權限。
 
-5. **處理大圖像時如何優化效能？**
-   - 考慮使用高效的記憶體管理實踐並儘可能利用多執行緒。
+**處理大圖像時如何優化效能？**  
+考慮使用高效的記憶體管理實踐並儘可能利用多執行緒。
 
 ## 資源
 

@@ -163,20 +163,20 @@ By following this guide, you've learned how to effectively use Aspose.Imaging fo
 
 ## FAQ Section
 
-1. **How do I handle large images efficiently?**
-   - Use buffered streams and manage memory carefully to avoid performance bottlenecks.
+**How do I handle large images efficiently?**  
+Use buffered streams and manage memory carefully to avoid performance bottlenecks.
 
-2. **Can I draw other shapes besides rectangles?**
-   - Yes, explore methods like `drawEllipse()` or `drawLine()` for additional functionalities.
+**Can I draw other shapes besides rectangles?**  
+Yes, explore methods like `drawEllipse()` or `drawLine()` for additional functionalities.
 
-3. **What if the image doesn't save correctly?**
-   - Ensure that your output directory is valid and accessible, and check file permissions.
+**What if the image doesn't save correctly?**  
+Ensure that your output directory is valid and accessible, and check file permissions.
 
-4. **How do I change rectangle colors dynamically?**
-   - Modify pen or brush objects with different color values before drawing.
+**How do I change rectangle colors dynamically?**  
+Modify pen or brush objects with different color values before drawing.
 
-5. **Can Aspose.Imaging be used in web applications?**
-   - Yes, integrate it into Java-based web services for server-side image processing tasks.
+**Can Aspose.Imaging be used in web applications?**  
+Yes, integrate it into Java-based web services for server-side image processing tasks.
 
 ## Resources
 

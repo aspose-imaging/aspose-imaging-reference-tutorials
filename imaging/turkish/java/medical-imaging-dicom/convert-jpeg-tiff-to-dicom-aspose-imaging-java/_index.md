@@ -144,20 +144,20 @@ Artık Aspose.Imaging for Java kullanarak JPEG ve TIFF görüntülerini DICOM fo
 
 ## SSS Bölümü
 
-1. **DICOM’un birincil kullanım amacı nedir?**
-   - DICOM, tıbbi görüntülemede bilgiyi etkin bir şekilde depolamak, değiştirmek ve iletmek için kullanılır.
-   
-2. **Lisans satın almadan görselleri dönüştürebilir miyim?**
-   - Evet, Aspose.Imaging'in ücretsiz deneme sürümünü test amaçlı kullanabilirsiniz.
+**DICOM’un birincil kullanım amacı nedir?**  
+DICOM, tıbbi görüntülemede bilgiyi etkin bir şekilde depolamak, değiştirmek ve iletmek için kullanılır.
 
-3. **Dönüştürme sırasında oluşan hataları nasıl düzeltebilirim?**
-   - İstisnaları etkili bir şekilde yönetmek için kodunuzun etrafına try-catch blokları uygulayın.
+**Lisans satın almadan görselleri dönüştürebilir miyim?**  
+Evet, Aspose.Imaging'in ücretsiz deneme sürümünü test amaçlı kullanabilirsiniz.
 
-4. **Aspose.Imaging JPEG ve TIFF dışında hangi formatları DICOM'a dönüştürebilir?**
-   - BMP, PNG, GIF gibi çok çeşitli resim formatlarını destekler.
+**Dönüştürme sırasında oluşan hataları nasıl düzeltebilirim?**  
+İstisnaları etkili bir şekilde yönetmek için kodunuzun etrafına try-catch blokları uygulayın.
 
-5. **Aspose.Imaging ile bulut depolama entegrasyonu desteği var mı?**
-   - Evet, kütüphanenin olanaklarını kullanarak çeşitli bulut hizmetleriyle entegrasyon sağlayabilirsiniz.
+**Aspose.Imaging JPEG ve TIFF dışında hangi formatları DICOM'a dönüştürebilir?**  
+BMP, PNG, GIF gibi çok çeşitli resim formatlarını destekler.
+
+**Aspose.Imaging ile bulut depolama entegrasyonu desteği var mı?**  
+Evet, kütüphanenin olanaklarını kullanarak çeşitli bulut hizmetleriyle entegrasyon sağlayabilirsiniz.
 
 ## Kaynaklar
 

@@ -138,20 +138,20 @@ Bây giờ, bạn đã hiểu rõ cách tải hình ảnh TIFF và lưu từng k
 
 ## Phần Câu hỏi thường gặp
 
-1. **Mục đích sử dụng chính của việc lưu khung TIFF dưới dạng PNG là gì?**
-   - Lý tưởng cho các tình huống yêu cầu phân tích hoặc hiển thị từng khung hình riêng lẻ, chẳng hạn như quản lý hình ảnh y tế và tài liệu.
+**Mục đích sử dụng chính của việc lưu khung TIFF dưới dạng PNG là gì?**  
+Lý tưởng cho các tình huống yêu cầu phân tích hoặc hiển thị từng khung hình riêng lẻ, chẳng hạn như quản lý hình ảnh y tế và tài liệu.
 
-2. **Làm thế nào để quản lý các tệp TIFF lớn một cách hiệu quả bằng Aspose.Imaging?**
-   - Sử dụng xử lý hàng loạt và tối ưu hóa việc sử dụng bộ nhớ bằng cách tận dụng tính năng thử với tài nguyên.
+**Làm thế nào để quản lý các tệp TIFF lớn một cách hiệu quả bằng Aspose.Imaging?**  
+Sử dụng xử lý hàng loạt và tối ưu hóa việc sử dụng bộ nhớ bằng cách tận dụng tính năng thử với tài nguyên.
 
-3. **Tôi có thể tùy chỉnh chất lượng PNG đầu ra khi lưu khung hình không?**
-   - Vâng, điều chỉnh `PngOptions` cài đặt để tinh chỉnh độ nén và chất lượng hình ảnh.
+**Tôi có thể tùy chỉnh chất lượng PNG đầu ra khi lưu khung hình không?**  
+Vâng, điều chỉnh `PngOptions` cài đặt để tinh chỉnh độ nén và chất lượng hình ảnh.
 
-4. **Có thể tự động trích xuất khung TIFF cho các tệp lớn không?**
-   - Hoàn toàn có thể, bạn có thể lập trình xử lý hàng loạt bằng API mạnh mẽ của Aspose.Imaging.
+**Có thể tự động trích xuất khung TIFF cho các tệp lớn không?**  
+Hoàn toàn có thể, bạn có thể lập trình xử lý hàng loạt bằng API mạnh mẽ của Aspose.Imaging.
 
-5. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Imaging?**
-   - Thăm nom [Trang Giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để nộp đơn và bắt đầu nhanh chóng.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Imaging?**  
+Thăm nom [Trang Giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để nộp đơn và bắt đầu nhanh chóng.
 
 ## Tài nguyên
 

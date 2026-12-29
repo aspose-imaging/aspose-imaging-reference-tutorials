@@ -130,16 +130,20 @@ Agora você aprendeu a carregar imagens AVIF usando o Aspose.Imaging para .NET. 
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o principal benefício de usar AVIF em relação a outros formatos de imagem?**
-   - AVIF oferece compressão superior sem perda de qualidade, tornando-o ideal para uso na web.
-2. **Como posso lidar com arquivos AVIF grandes de forma eficiente com o Aspose.Imaging?**
-   - Use o processamento assíncrono e otimize o gerenciamento de memória para lidar com arquivos maiores de forma eficaz.
-3. **Posso converter imagens AVIF para outros formatos usando o Aspose.Imaging?**
-   - Sim, você pode converter imagens AVIF para vários outros formatos, como JPEG, PNG ou BMP.
-4. **O que devo fazer se uma imagem não for carregada no meu aplicativo?**
-   - Verifique o caminho do arquivo, garanta as permissões corretas e verifique se o seu ambiente está configurado corretamente para manipular arquivos AVIF.
-5. **O Aspose.Imaging é adequado para aplicações de nível empresarial?**
-   - Com certeza! Seu robusto conjunto de recursos o torna ideal tanto para pequenos projetos quanto para soluções empresariais de grande porte.
+**Qual é o principal benefício de usar AVIF em relação a outros formatos de imagem?**  
+AVIF oferece compressão superior sem perda de qualidade, tornando-o ideal para uso na web.
+
+**Como posso lidar com arquivos AVIF grandes de forma eficiente com o Aspose.Imaging?**  
+Use o processamento assíncrono e otimize o gerenciamento de memória para lidar com arquivos maiores de forma eficaz.
+
+**Posso converter imagens AVIF para outros formatos usando o Aspose.Imaging?**  
+Sim, você pode converter imagens AVIF para vários outros formatos, como JPEG, PNG ou BMP.
+
+**O que devo fazer se uma imagem não for carregada no meu aplicativo?**  
+Verifique o caminho do arquivo, garanta as permissões corretas e verifique se o seu ambiente está configurado corretamente para manipular arquivos AVIF.
+
+**O Aspose.Imaging é adequado para aplicações de nível empresarial?**  
+Com certeza! Seu robusto conjunto de recursos o torna ideal tanto para pequenos projetos quanto para soluções empresariais de grande porte.
 
 ## Recursos
 

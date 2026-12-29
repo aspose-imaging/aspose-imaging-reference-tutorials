@@ -167,20 +167,20 @@ Explore mais recursos oferecidos pelo Aspose.Imaging, como conversão de formato
 
 ## Seção de perguntas frequentes
 
-1. **Quais são os benefícios de converter WMF para PNG?**
-   - O PNG oferece compactação sem perdas e é amplamente suportado em todas as plataformas, o que o torna ideal para uso na web.
-   
-2. **Posso personalizar ainda mais as configurações de rasterização?**
-   - Sim, o Aspose.Imaging oferece várias opções para ajuste fino dos parâmetros de rasterização.
+**Quais são os benefícios de converter WMF para PNG?**  
+O PNG oferece compactação sem perdas e é amplamente suportado em todas as plataformas, o que o torna ideal para uso na web.
 
-3. **Existe algum limite no tamanho ou resolução da imagem durante a conversão?**
-   - Embora o Aspose.Imaging lide com imagens grandes de forma eficiente, certifique-se de que seu sistema tenha recursos adequados para conversões de alta resolução.
-   
-4. **Como lidar com exceções durante a conversão?**
-   - Implemente blocos try-catch apropriados para gerenciar potenciais IOExceptions e outras exceções.
+**Posso personalizar ainda mais as configurações de rasterização?**  
+Sim, o Aspose.Imaging oferece várias opções para ajuste fino dos parâmetros de rasterização.
 
-5. **Esse processo pode ser automatizado em lote?**
-   - Com certeza! Você pode criar scripts ou aplicativos que percorram diretórios para automatizar o processo de conversão.
+**Existe algum limite no tamanho ou resolução da imagem durante a conversão?**  
+Embora o Aspose.Imaging lide com imagens grandes de forma eficiente, certifique-se de que seu sistema tenha recursos adequados para conversões de alta resolução.
+
+**Como lidar com exceções durante a conversão?**  
+Implemente blocos try-catch apropriados para gerenciar potenciais IOExceptions e outras exceções.
+
+**Esse processo pode ser automatizado em lote?**  
+Com certeza! Você pode criar scripts ou aplicativos que percorram diretórios para automatizar o processo de conversão.
 
 ## Recursos
 

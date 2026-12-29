@@ -88,7 +88,25 @@ weight: 1
 - 将处理后的图像转换为 JPG 并写入磁盘。  
 - WebP‑to‑JPG 转换有用的实际场景。
 
-## 常见问题快速解答
+## 常见问题
+
+**问：我可以将动画 WebP 文件转换为动画 JPEG 吗？**  
+**答：** JPEG 不支持动画；Aspose.Imaging 默认提取第一帧。若需动画输出，请使用 PNG 或 GIF。
+
+**问：该库需要本机依赖吗？**  
+**答：** 不需要，Aspose.Imaging 纯 Java 实现，可在任何兼容 JDK 的平台上运行。
+
+**问：将图像转换为 JPEG 时如何处理透明度？**  
+**答：** JPEG 不支持 alpha 通道；Aspose.Imaging 会使用可配置的背景色（默认白色）填充透明像素。
+
+**问：我可以处理的 WebP 文件大小是否有限制？**  
+**答：** 只要采用流式处理并拥有足够的堆内存，库可处理超过 500 MB 的文件。
+
+**问：我可以在 Spring Boot 微服务中使用此代码吗？**  
+**答：** 完全可以——只需加入 Maven/Gradle 依赖并将转换逻辑注入到 REST 控制器中即可。
+
+**需要更多帮助？** 访问 [Aspose Support Forum](https://forum.aspose.com/c/imaging/14) 获取社区支持。
+
 - **Aspose.Imaging 能将 WebP 转换为 JPG 吗？** 是的，库支持这两种格式之间的直接转换。  
 - **需要多少行代码？** 完整的加载‑处理‑保存循环大约需要 10‑15 行代码。  
 - **转换是无损的吗？** 将图像转换为 JPG 本质上是有损的；您可以通过 `JpegOptions` 控制质量。  
@@ -264,25 +282,6 @@ image.save("output.jpg", jpegOptions);
 您现在拥有使用 Aspose.Imaging 在 Java 中 **convert WebP to JPG** 的完整、可投入生产的方案。从加载源文件、可选编辑到保存高质量 JPEG，库抽象了底层细节，同时提供速度和可靠性。
 
 **下一步：** 将此代码集成到更大的服务中，为批量转换添加并行处理，或探索 Aspose.Imaging 的其他功能，如水印或格式无关的批量操作。
-
-## 常见问题
-
-**问：我可以将动画 WebP 文件转换为动画 JPEG 吗？**  
-**答：** JPEG 不支持动画；Aspose.Imaging 默认提取第一帧。若需动画输出，请使用 PNG 或 GIF。
-
-**问：该库需要本机依赖吗？**  
-**答：** 不需要，Aspose.Imaging 纯 Java 实现，可在任何兼容 JDK 的平台上运行。
-
-**问：将图像转换为 JPEG 时如何处理透明度？**  
-**答：** JPEG 不支持 alpha 通道；Aspose.Imaging 会使用可配置的背景色（默认白色）填充透明像素。
-
-**问：我可以处理的 WebP 文件大小是否有限制？**  
-**答：** 只要采用流式处理并拥有足够的堆内存，库可处理超过 500 MB 的文件。
-
-**问：我可以在 Spring Boot 微服务中使用此代码吗？**  
-**答：** 完全可以——只需加入 Maven/Gradle 依赖并将转换逻辑注入到 REST 控制器中即可。
-
-**需要更多帮助？** 访问 [Aspose Support Forum](https://forum.aspose.com/c/imaging/14) 获取社区支持。
 
 ---
 

@@ -105,16 +105,22 @@ rasterCachedImage.Save(outputPath + "/BinarizationWithOtsuThreshold_out.jpg");
 이 튜토리얼에서는 Aspose.Imaging for .NET을 활용하여 Otsu 임계값 이진화를 적용하면서 이미지를 효율적으로 로드하고 캐시하는 방법을 알아보았습니다. 이러한 기법은 애플리케이션의 성능과 이미지 선명도를 모두 향상시킵니다.
 더 자세히 알아보려면 Aspose.Imaging의 광범위한 문서를 살펴보거나 라이브러리 내에서 사용 가능한 다른 이미지 처리 기능을 실험해 보세요.
 ## FAQ 섹션
-**1. Aspose.Imaging for .NET이란 무엇인가요?**
+
+**1. Aspose.Imaging for .NET이란 무엇인가요?**  
 .NET용 Aspose.Imaging은 .NET 애플리케이션에서 다양한 이미지 처리 작업을 효율적으로 처리하도록 설계된 강력한 라이브러리입니다.
-**2. Aspose.Imaging을 사용하여 이미지를 캐시하려면 어떻게 해야 하나요?**
+
+**2. Aspose.Imaging을 사용하여 이미지를 캐시하려면 어떻게 해야 하나요?**  
 이미지가 캐시되었는지 확인하세요 `IsCached` 그리고 사용하다 `CacheData()` 일시적으로 저장합니다.
-**3. 오츠 임계값 설정은 어떤 역할을 하나요?**
+
+**3. 오츠 임계값 설정은 어떤 역할을 하나요?**  
 오츠 임계값 설정은 회색조 이미지를 이진 형식으로 변환하여 대비를 높여 더 나은 분석을 가능하게 합니다.
-**4. 회색조가 아닌 이미지에도 이진화를 적용할 수 있나요?**
+
+**4. 회색조가 아닌 이미지에도 이진화를 적용할 수 있나요?**  
 네, 하지만 먼저 Aspose.Imaging의 변환 기능을 사용하여 회색조로 변환해야 합니다.
-**5. .NET 애플리케이션에서 캐시된 이미지를 사용하면 어떤 이점이 있나요?**
+
+**5. .NET 애플리케이션에서 캐시된 이미지를 사용하면 어떤 이점이 있나요?**  
 캐싱은 로드 시간과 리소스 사용량을 줄여 애플리케이션 성능을 크게 향상시킵니다.
+
 ## 자원
 - **선적 서류 비치**: [.NET용 Aspose.Imaging 문서](https://reference.aspose.com/imaging/net/)
 - **다운로드**: [Aspose.Imaging for .NET 출시](https://releases.aspose.com/imaging/net/)

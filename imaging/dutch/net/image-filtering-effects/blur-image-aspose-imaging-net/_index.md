@@ -127,20 +127,20 @@ Je hebt geleerd hoe je een afbeelding kunt vervagen met Aspose.Imaging voor .NET
 
 ## FAQ-sectie
 
-1. **Hoe los ik problemen op met het laden van afbeeldingen?**
-   - Controleer of het bestandspad juist en toegankelijk is en of het bestand niet beschadigd is.
+**Hoe los ik problemen op met het laden van afbeeldingen?**  
+Controleer of het bestandspad juist en toegankelijk is en of het bestand niet beschadigd is.
 
-2. **Kan ik de intensiteit van de vervaging dynamisch aanpassen?**
-   - Ja, wijzig de `GaussianBlurFilterOptions` straalwaarden om verschillende effecten te bereiken.
+**Kan ik de intensiteit van de vervaging dynamisch aanpassen?**  
+Ja, wijzig de `GaussianBlurFilterOptions` straalwaarden om verschillende effecten te bereiken.
 
-3. **Is Aspose.Imaging geschikt voor grootschalige beeldverwerking?**
-   - Absoluut! Het is ontworpen voor prestaties en efficiëntie in professionele omgevingen.
+**Is Aspose.Imaging geschikt voor grootschalige beeldverwerking?**  
+Absoluut! Het is ontworpen voor prestaties en efficiëntie in professionele omgevingen.
 
-4. **Wat moet ik doen als mijn applicatie crasht nadat ik filters heb toegepast?**
-   - Controleer het geheugengebruik en zorg ervoor dat alle bronnen na bewerkingen op de juiste manier worden verwijderd.
+**Wat moet ik doen als mijn applicatie crasht nadat ik filters heb toegepast?**  
+Controleer het geheugengebruik en zorg ervoor dat alle bronnen na bewerkingen op de juiste manier worden verwijderd.
 
-5. **Hoe kan ik meer te weten komen over andere Aspose.Imaging-functies?**
-   - Ontdek de [officiële documentatie](https://reference.aspose.com/imaging/net/) voor uitgebreide handleidingen over extra mogelijkheden.
+**Hoe kan ik meer te weten komen over andere Aspose.Imaging-functies?**  
+Ontdek de [officiële documentatie](https://reference.aspose.com/imaging/net/) voor uitgebreide handleidingen over extra mogelijkheden.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Imaging .NET-referentie](https://reference.aspose.com/imaging/net/)

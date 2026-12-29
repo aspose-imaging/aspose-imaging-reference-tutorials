@@ -180,20 +180,20 @@ Experimenteer met verschillende EXIF-velden en ontdek de geavanceerdere functies
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Imaging gebruiken voor niet-JPEG-afbeeldingen?**
-   - Ja, het ondersteunt verschillende afbeeldingformaten, waaronder PNG, BMP, TIFF, etc.
-   
-2. **Hoe ga ik om met uitzonderingen tijdens bestandsbewerkingen?**
-   - Gebruik try-catch-blokken om te beheren `IOException` en andere mogelijke fouten.
+**Kan ik Aspose.Imaging gebruiken voor niet-JPEG-afbeeldingen?**  
+Ja, het ondersteunt verschillende afbeeldingformaten, waaronder PNG, BMP, TIFF, etc.
 
-3. **Waarvoor worden EXIF-gegevens in afbeeldingen gebruikt?**
-   - Het slaat metadata op, zoals camera-instellingen, GPS-informatie, tijdstempels en dergelijke. Dit is handig voor het organiseren en verwerken van afbeeldingsbestanden.
+**Hoe ga ik om met uitzonderingen tijdens bestandsbewerkingen?**  
+Gebruik try-catch-blokken om te beheren `IOException` en andere mogelijke fouten.
 
-4. **Is Aspose.Imaging geschikt voor grootschalige toepassingen?**
-   - Absoluut, het is ontworpen om effectief aan hoge prestatievereisten te voldoen.
+**Waarvoor worden EXIF-gegevens in afbeeldingen gebruikt?**  
+Het slaat metadata op, zoals camera-instellingen, GPS-informatie, tijdstempels en dergelijke. Dit is handig voor het organiseren en verwerken van afbeeldingsbestanden.
 
-5. **Hoe kan ik een bijdrage leveren aan de gemeenschap of hulp zoeken bij problemen?**
-   - Doe mee met de [Aspose-forum](https://forum.aspose.com/c/imaging/14) om vragen te stellen en inzichten te delen.
+**Is Aspose.Imaging geschikt voor grootschalige toepassingen?**  
+Absoluut, het is ontworpen om effectief aan hoge prestatievereisten te voldoen.
+
+**Hoe kan ik een bijdrage leveren aan de gemeenschap of hulp zoeken bij problemen?**  
+Doe mee met de [Aspose-forum](https://forum.aspose.com/c/imaging/14) om vragen te stellen en inzichten te delen.
 
 ## Bronnen
 

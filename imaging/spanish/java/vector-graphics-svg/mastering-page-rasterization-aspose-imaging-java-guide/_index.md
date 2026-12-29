@@ -183,20 +183,20 @@ Para un rendimiento óptimo al utilizar Aspose.Imaging:
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Imaging para Java?**  
-   Es una biblioteca robusta para procesar y manipular imágenes en aplicaciones Java, compatible con varios formatos y operaciones.
+**¿Qué es Aspose.Imaging para Java?**  
+Es una biblioteca robusta para procesar y manipular imágenes en aplicaciones Java, compatible con varios formatos y operaciones.
 
-2. **¿Cómo configuro Aspose.Imaging en mi proyecto?**  
-   Utilice las dependencias de Maven o Gradle como se mostró anteriormente para integrarlo perfectamente en su proceso de compilación.
+**¿Cómo configuro Aspose.Imaging en mi proyecto?**  
+Utilice las dependencias de Maven o Gradle como se mostró anteriormente para integrarlo perfectamente en su proceso de compilación.
 
-3. **¿Puedo utilizar Aspose.Imaging sin una licencia?**  
-   Sí, puedes comenzar con una prueba gratuita, pero para obtener una funcionalidad completa, considera adquirir una licencia temporal o permanente.
+**¿Puedo utilizar Aspose.Imaging sin una licencia?**  
+Sí, puedes comenzar con una prueba gratuita, pero para obtener una funcionalidad completa, considera adquirir una licencia temporal o permanente.
 
-4. **¿Qué son las imágenes vectoriales multipágina?**  
-   Son archivos de imagen que contienen varias páginas de gráficos vectoriales, a menudo utilizados en documentos e ilustraciones que requieren escalabilidad.
+**¿Qué son las imágenes vectoriales multipágina?**  
+Son archivos de imagen que contienen varias páginas de gráficos vectoriales, a menudo utilizados en documentos e ilustraciones que requieren escalabilidad.
 
-5. **¿Cómo manejo las excepciones al crear opciones de rasterización?**  
-   Utilice bloques try-catch para administrar `InstantiationException` y `IllegalAccessException`, asegurando que su aplicación siga siendo sólida.
+**¿Cómo manejo las excepciones al crear opciones de rasterización?**  
+Utilice bloques try-catch para administrar `InstantiationException` y `IllegalAccessException`, asegurando que su aplicación siga siendo sólida.
 
 ## Recursos
 

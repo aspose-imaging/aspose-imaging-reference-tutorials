@@ -187,20 +187,20 @@ Kapsamlı belgelerine dalarak Aspose.Imaging kütüphanesinin daha fazla özelli
 
 ## SSS Bölümü
 
-1. **Büyük görselleri nasıl verimli bir şekilde kullanabilirim?**
-   - Yüklemeden önce görüntüleri boyut küçültme için ön işleme tabi tutun `RasterImage` nesne.
+**Büyük görselleri nasıl verimli bir şekilde kullanabilirim?**  
+Yüklemeden önce görüntüleri boyut küçültme için ön işleme tabi tutun `RasterImage` nesne.
 
-2. **Tek bir EMF dosyasına birden fazla resim çizebilir miyim?**
-   - Evet, birden fazla kullanın `drawImage` Grafik bağlamınızda görselleri katmanlara ayırmanızı sağlar.
+**Tek bir EMF dosyasına birden fazla resim çizebilir miyim?**  
+Evet, birden fazla kullanın `drawImage` Grafik bağlamınızda görselleri katmanlara ayırmanızı sağlar.
 
-3. **Raster görüntüm düzgün yüklenmiyorsa ne yapmalıyım?**
-   - Yolun doğru olduğundan ve dosya biçiminin Aspose.Imaging tarafından desteklendiğinden emin olun.
+**Raster görüntüm düzgün yüklenmiyorsa ne yapmalıyım?**  
+Yolun doğru olduğundan ve dosya biçiminin Aspose.Imaging tarafından desteklendiğinden emin olun.
 
-4. **Mevcut bir EMF'yi yeni görüntülerle nasıl güncellerim?**
-   - Mevcut EMF'yi yükleyin, kullanarak yeni görüntüler çizin `EmfRecorderGraphics2D`, sonra tekrar kaydedin.
+**Mevcut bir EMF'yi yeni görüntülerle nasıl güncellerim?**  
+Mevcut EMF'yi yükleyin, kullanarak yeni görüntüler çizin `EmfRecorderGraphics2D`, sonra tekrar kaydedin.
 
-5. **Bu özelliğin yaygın kullanım örnekleri nelerdir?**
-   - Raster elemanlarının vektör diyagramlarına entegre edilmesi, baskıya hazır şablonların oluşturulması ve belge işleme sistemlerinde grafik katmanların otomatikleştirilmesi.
+**Bu özelliğin yaygın kullanım örnekleri nelerdir?**  
+Raster elemanlarının vektör diyagramlarına entegre edilmesi, baskıya hazır şablonların oluşturulması ve belge işleme sistemlerinde grafik katmanların otomatikleştirilmesi.
 
 ## Kaynaklar
 

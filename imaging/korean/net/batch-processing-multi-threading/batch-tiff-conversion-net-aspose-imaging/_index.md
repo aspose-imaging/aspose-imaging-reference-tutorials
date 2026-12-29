@@ -127,16 +127,21 @@ tiffImage.Save(outputFileNameTif);
 새로 배운 기술을 시험해 볼 준비가 되셨나요? 다음 프로젝트에 이 솔루션을 적용하여 그 차이를 직접 경험해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Imaging for .NET은 무엇에 사용되나요?**
-   - TIFF 이미지의 일괄 변환을 포함한 이미지 처리 작업을 위해 설계된 라이브러리입니다.
-2. **TIFF 페이지를 90도가 아닌 다른 각도로 회전할 수 있나요?**
-   - 네, 필요에 따라 코드에서 회전 각도를 수정할 수 있습니다.
-3. **Aspose.Imaging으로 TIFF가 아닌 포맷을 처리할 수 있나요?**
-   - 물론입니다! Aspose.Imaging은 TIFF 외에도 다양한 이미지 형식을 지원합니다.
-4. **대용량 TIFF 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 일괄 처리를 구현하고 적절한 메모리 관리 기술이 적용되어 있는지 확인합니다.
-5. **.NET에서 Aspose.Imaging을 사용하는 데 필요한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/imaging/net/) 그리고 포괄적인 가이드와 지원을 위한 다른 제공된 링크도 있습니다.
+
+**Aspose.Imaging for .NET은 무엇에 사용되나요?**  
+TIFF 이미지의 일괄 변환을 포함한 이미지 처리 작업을 위해 설계된 라이브러리입니다.
+
+**TIFF 페이지를 90도가 아닌 다른 각도로 회전할 수 있나요?**  
+네, 필요에 따라 코드에서 회전 각도를 수정할 수 있습니다.
+
+**Aspose.Imaging으로 TIFF가 아닌 포맷을 처리할 수 있나요?**  
+물론입니다! Aspose.Imaging은 TIFF 외에도 다양한 이미지 형식을 지원합니다.
+
+**대용량 TIFF 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+일괄 처리를 구현하고 적절한 메모리 관리 기술이 적용되어 있는지 확인합니다.
+
+**.NET에서 Aspose.Imaging을 사용하는 데 필요한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/imaging/net/) 그리고 포괄적인 가이드와 지원을 위한 다른 제공된 링크도 있습니다.
 
 ## 자원
 - 선적 서류 비치: [Aspose.Imaging .NET 참조](https://reference.aspose.com/imaging/net/)

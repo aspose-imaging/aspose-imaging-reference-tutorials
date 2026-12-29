@@ -217,20 +217,20 @@ Aspose.Imaging 的 EMF 文字渲染功能可用於各種場景：
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Imaging for Java？**
-   - Aspose.Imaging for Java 是一個提供高階成像功能的函式庫，可讓開發人員以程式設計方式建立、修改和處理影像。
+**什麼是 Aspose.Imaging for Java？**  
+Aspose.Imaging for Java 是一個提供高階成像功能的函式庫，可讓開發人員以程式設計方式建立、修改和處理影像。
 
-2. **如何處理 Aspose.Imaging 字體的錯誤？**
-   - 確保字體目錄路徑正確且可存取。檢查字體是否與系統的編碼設定相容。
+**如何處理 Aspose.Imaging 字體的錯誤？**  
+確保字體目錄路徑正確且可存取。檢查字體是否與系統的編碼設定相容。
 
-3. **Aspose.Imaging 可以用於商業應用嗎？**
-   - 是的，您可以在購買的許可證或試用許可證下將其用於開發和測試目的。
+**Aspose.Imaging 可以用於商業應用嗎？**  
+是的，您可以在購買的許可證或試用許可證下將其用於開發和測試目的。
 
-4. **Aspose.Imaging 中的 EMU 單位是什麼？**
-   - EMU（英制公制單位）是 Windows 圖形程式設計中使用的測量單位，其中 1 EMU 等於 0.25 微米。
+**Aspose.Imaging 中的 EMU 單位是什麼？**  
+EMU（英制公制單位）是 Windows 圖形程式設計中使用的測量單位，其中 1 EMU 等於 0.25 微米。
 
-5. **如何將此解決方案與其他 Java 庫整合？**
-   - 使用依賴管理工具（如 Maven 或 Gradle）來管理和解決 Aspose.Imaging 與其他程式庫之間的依賴關係。
+**如何將此解決方案與其他 Java 庫整合？**  
+使用依賴管理工具（如 Maven 或 Gradle）來管理和解決 Aspose.Imaging 與其他程式庫之間的依賴關係。
 
 ## 資源
 

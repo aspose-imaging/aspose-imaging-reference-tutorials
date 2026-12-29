@@ -167,16 +167,20 @@ Készen állsz arra, hogy új készségeidet a gyakorlatban is alkalmazd? Prób�
 
 ## GYIK szekció
 
-1. **Hogyan kezeli az Aspose.Imaging a nagy képeket a konvertálás során?** 
-   Hatékonyan kezeli a memóriát, de a feldolgozás előtt érdemes optimalizálni a képméreteket.
-2. **Konvertálhatok más formátumokat az Aspose.Imaging segítségével?**
-   Igen, az EMF-en és az SVG-n kívül számos formátumot támogat.
-3. **Mi van, ha a kimeneti SVG nem felel meg az elvárásaimnak?**
-   Módosítsa a raszterizálási beállításokat, például `PageWidth` és `PageHeight` jobb eredmények érdekében.
-4. **Alkalmas az Aspose.Imaging kereskedelmi projektekhez?**
-   Abszolút, úgy tervezték, hogy megfeleljen mind a vállalati, mind az egyéni igényeknek.
-5. **Hogyan oldhatom meg a konvertálás során felmerülő gyakori problémákat?**
-   A gyakori problémák megoldásaiért tekintse meg a hivatalos dokumentációt vagy a közösségi fórumokat.
+**Hogyan kezeli az Aspose.Imaging a nagy képeket a konvertálás során?**  
+Hatékonyan kezeli a memóriát, de a feldolgozás előtt érdemes optimalizálni a képméreteket.
+
+**Konvertálhatok más formátumokat az Aspose.Imaging segítségével?**  
+Igen, az EMF-en és az SVG-n kívül számos formátumot támogat.
+
+**Mi van, ha a kimeneti SVG nem felel meg az elvárásaimnak?**  
+Módosítsa a raszterizálási beállításokat, például `PageWidth` és `PageHeight` jobb eredmények érdekében.
+
+**Alkalmas az Aspose.Imaging kereskedelmi projektekhez?**  
+Abszolút, úgy tervezték, hogy megfeleljen mind a vállalati, mind az egyéni igényeknek.
+
+**Hogyan oldhatom meg a konvertálás során felmerülő gyakori problémákat?**  
+A gyakori problémák megoldásaiért tekintse meg a hivatalos dokumentációt vagy a közösségi fórumokat.
 
 ## Erőforrás
 - [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/)

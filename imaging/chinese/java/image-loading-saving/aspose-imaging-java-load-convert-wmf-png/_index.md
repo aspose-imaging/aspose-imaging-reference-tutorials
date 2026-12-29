@@ -184,20 +184,20 @@ public class SaveWMFAsPNG {
 
 ## 常见问题解答部分
 
-1. **什么是 WMF 文件，为什么要将其转换为 PNG？**
-   - Windows 图元文件 (WMF) 存储 Windows 应用程序的矢量图形。将 WMF 转换为 PNG 可确保跨平台兼容性。
+**什么是 WMF 文件，为什么要将其转换为 PNG？**  
+Windows 图元文件 (WMF) 存储 Windows 应用程序的矢量图形。将 WMF 转换为 PNG 可确保跨平台兼容性。
 
-2. **如何解决 Aspose.Imaging 中的加载错误？**
-   - 确保您的文件路径正确并且库已使用有效许可证正确初始化。
+**如何解决 Aspose.Imaging 中的加载错误？**  
+确保您的文件路径正确并且库已使用有效许可证正确初始化。
 
-3. **我可以使用 Aspose.Imaging 转换其他图像格式吗？**
-   - 是的，Aspose.Imaging 支持多种格式，包括 JPEG、TIFF、BMP 等。
+**我可以使用 Aspose.Imaging 转换其他图像格式吗？**  
+是的，Aspose.Imaging 支持多种格式，包括 JPEG、TIFF、BMP 等。
 
-4. **优化转化效果的最佳做法是什么？**
-   - 在批处理期间使用适当的光栅化设置并监控系统资源。
+**优化转化效果的最佳做法是什么？**  
+在批处理期间使用适当的光栅化设置并监控系统资源。
 
-5. **如果遇到问题，如何获得支持？**
-   - 访问 [Aspose.Imaging 论坛](https://forum.aspose.com/c/imaging/14) 寻求社区支持或联系他们的专业支持团队。
+**如果遇到问题，如何获得支持？**  
+访问 [Aspose.Imaging 论坛](https://forum.aspose.com/c/imaging/14) 寻求社区支持或联系他们的专业支持团队。
 
 ## 资源
 

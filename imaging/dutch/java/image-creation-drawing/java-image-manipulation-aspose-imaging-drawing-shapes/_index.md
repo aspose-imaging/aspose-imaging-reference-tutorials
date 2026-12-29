@@ -208,20 +208,20 @@ Klaar voor de volgende stap? Probeer deze vaardigheden in je eigen projecten of 
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Imaging voor Java gebruikt?**
-   - Het is een krachtige bibliotheek voor beeldmanipulatie, die diverse formaten ondersteunt en uitgebreide tekenhulpmiddelen biedt.
-   
-2. **Kan ik de kleurdiepte aanpassen met Aspose.Imaging?**
-   - Ja! Door bits per pixel in te stellen met `setBitsPerPixel()`, kunt u de kleurkwaliteit van uw afbeeldingen definiëren.
+**Waarvoor wordt Aspose.Imaging voor Java gebruikt?**  
+Het is een krachtige bibliotheek voor beeldmanipulatie, die diverse formaten ondersteunt en uitgebreide tekenhulpmiddelen biedt.
 
-3. **Hoe kan ik meerdere vormen in één afbeelding verwerken?**
-   - Gebruik `GraphicsPath` En `Figure` om meerdere vormen efficiënt te organiseren en beheren.
+**Kan ik de kleurdiepte aanpassen met Aspose.Imaging?**  
+Ja! Door bits per pixel in te stellen met `setBitsPerPixel()`, kunt u de kleurkwaliteit van uw afbeeldingen definiëren.
 
-4. **Is het mogelijk om paden met verschillende patronen te vullen?**
-   - Absoluut! De `HatchBrush` maakt verschillende achtergrond- en voorgrondkleuren en arceerstijlen mogelijk.
+**Hoe kan ik meerdere vormen in één afbeelding verwerken?**  
+Gebruik `GraphicsPath` En `Figure` om meerdere vormen efficiënt te organiseren en beheren.
 
-5. **Wat zijn de beste werkwijzen voor het opslaan van afbeeldingen in Aspose.Imaging?**
-   - Zorg voor een correcte padspecificatie en beheer bronnen effectief met try-with-resources.
+**Is het mogelijk om paden met verschillende patronen te vullen?**  
+Absoluut! De `HatchBrush` maakt verschillende achtergrond- en voorgrondkleuren en arceerstijlen mogelijk.
+
+**Wat zijn de beste werkwijzen voor het opslaan van afbeeldingen in Aspose.Imaging?**  
+Zorg voor een correcte padspecificatie en beheer bronnen effectief met try-with-resources.
 
 ## Bronnen
 

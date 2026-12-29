@@ -176,20 +176,20 @@ Bu çözümü uygulamaya hazır mısınız? Deneyin ve projelerinizi nasıl geli
 
 ## SSS Bölümü
 
-1. **Büyük DICOM dosyalarını nasıl işlerim?**
-   - Verimli bellek yönetimi tekniklerini kullanın ve işlemeyi daha küçük görevlere bölmeyi düşünün.
+**Büyük DICOM dosyalarını nasıl işlerim?**  
+Verimli bellek yönetimi tekniklerini kullanın ve işlemeyi daha küçük görevlere bölmeyi düşünün.
 
-2. **Aspose.Imaging'i kullanarak diğer görüntü özelliklerini ayarlayabilir miyim?**
-   - Evet, parlaklığı, kontrastı değiştirebilir ve filtreler uygulayabilirsiniz.
+**Aspose.Imaging'i kullanarak diğer görüntü özelliklerini ayarlayabilir miyim?**  
+Evet, parlaklığı, kontrastı değiştirebilir ve filtreler uygulayabilirsiniz.
 
-3. **Aspose.Imaging'i kurumsal sistemlere entegre etmek için en iyi uygulamalar nelerdir?**
-   - Sağlam hata yönetimi sağlayın, performansı optimize edin ve düzenli olarak en son kitaplık sürümlerine güncelleyin.
+**Aspose.Imaging'i kurumsal sistemlere entegre etmek için en iyi uygulamalar nelerdir?**  
+Sağlam hata yönetimi sağlayın, performansı optimize edin ve düzenli olarak en son kitaplık sürümlerine güncelleyin.
 
-4. **Aspose.Imaging ile ilgili lisanslama maliyetleri var mı?**
-   - Ücretsiz deneme sürümü mevcut olsa da, kapsamlı kullanım için lisans satın almayı düşünebilirsiniz.
+**Aspose.Imaging ile ilgili lisanslama maliyetleri var mı?**  
+Ücretsiz deneme sürümü mevcut olsa da, kapsamlı kullanım için lisans satın almayı düşünebilirsiniz.
 
-5. **Resim yüklemeyle ilgili yaygın sorunları nasıl giderebilirim?**
-   - Dosya yollarını doğrulayın, doğru dosya biçimlerini sağlayın ve yükleme işlemi sırasında herhangi bir istisna olup olmadığını kontrol edin.
+**Resim yüklemeyle ilgili yaygın sorunları nasıl giderebilirim?**  
+Dosya yollarını doğrulayın, doğru dosya biçimlerini sağlayın ve yükleme işlemi sırasında herhangi bir istisna olup olmadığını kontrol edin.
 
 ## Kaynaklar
 

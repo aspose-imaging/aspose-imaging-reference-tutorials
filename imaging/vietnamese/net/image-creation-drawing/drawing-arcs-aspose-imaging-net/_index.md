@@ -154,20 +154,20 @@ Khi bạn cảm thấy thoải mái hơn với Aspose.Imaging, hãy cân nhắc 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging dành cho .NET là gì?**
-   - Đây là thư viện xử lý hình ảnh toàn diện hỗ trợ nhiều thao tác khác nhau, bao gồm cả vẽ cung tròn.
+**Aspose.Imaging dành cho .NET là gì?**  
+Đây là thư viện xử lý hình ảnh toàn diện hỗ trợ nhiều thao tác khác nhau, bao gồm cả vẽ cung tròn.
 
-2. **Tôi có thể sử dụng Aspose.Imaging trên Linux hoặc macOS không?**
-   - Có, nó hỗ trợ đa nền tảng và có thể sử dụng với bất kỳ môi trường nào hỗ trợ .NET Core.
+**Tôi có thể sử dụng Aspose.Imaging trên Linux hoặc macOS không?**  
+Có, nó hỗ trợ đa nền tảng và có thể sử dụng với bất kỳ môi trường nào hỗ trợ .NET Core.
 
-3. **Tôi quản lý cấp phép cho Aspose.Imaging như thế nào?**
-   - Bắt đầu bằng bản dùng thử miễn phí và đăng ký giấy phép tạm thời nếu cần. Đối với các dự án thương mại, hãy mua giấy phép.
+**Tôi quản lý cấp phép cho Aspose.Imaging như thế nào?**  
+Bắt đầu bằng bản dùng thử miễn phí và đăng ký giấy phép tạm thời nếu cần. Đối với các dự án thương mại, hãy mua giấy phép.
 
-4. **Aspose.Imaging hỗ trợ những định dạng hình ảnh nào?**
-   - Nó hỗ trợ BMP, PNG, JPEG, GIF, TIFF và nhiều định dạng khác.
+**Aspose.Imaging hỗ trợ những định dạng hình ảnh nào?**  
+Nó hỗ trợ BMP, PNG, JPEG, GIF, TIFF và nhiều định dạng khác.
 
-5. **Làm thế nào tôi có thể tối ưu hóa hiệu suất khi sử dụng Aspose.Imaging?**
-   - Loại bỏ các đối tượng ngay lập tức và tuân thủ các biện pháp quản lý bộ nhớ .NET tốt nhất.
+**Làm thế nào tôi có thể tối ưu hóa hiệu suất khi sử dụng Aspose.Imaging?**  
+Loại bỏ các đối tượng ngay lập tức và tuân thủ các biện pháp quản lý bộ nhớ .NET tốt nhất.
 
 ## Tài nguyên
 

@@ -143,16 +143,21 @@ Bu eğitimde, Aspose.Imaging for .NET kullanarak bir PNG görüntüsünü nasıl
 Aspose.Imaging for .NET'in görüntü işleme görevlerini nasıl kolaylaştırabileceğini görmek için bu özellikleri bir sonraki projenizde uygulamaya çalışın. Deneyimlerinizi paylaşın veya şurada sorular sorun: [Aspose forumu](https://forum.aspose.com/c/imaging/14) Herhangi bir zorlukla karşılaşırsanız.
 
 ## SSS Bölümü
-1. **Aspose.Imaging for .NET nedir?**
-   - PNG'nin şeffaflık da dahil olduğu çok sayıda formatı destekleyen, çeşitli görüntü işleme görevlerini yerine getirmek üzere tasarlanmış kapsamlı bir kütüphane.
-2. **Aspose.Imaging'i ticari projelerde kullanabilir miyim?**
-   - Evet, ancak üretim amaçlı kullanım için uygun lisansa sahip olduğunuzdan emin olun.
-3. **Aspose.Imaging'i NuGet Paket Yöneticisi kullanıcı arayüzü üzerinden nasıl yüklerim?**
-   - "Aspose.Imaging"i arayın ve projenize eklemek için Yükle düğmesine tıklayın.
-4. **Aspose.Imaging'i kullanmak için sistem gereksinimleri nelerdir?**
-   - Aspose'un belgelerindeki uyumluluk notlarına bağlı olarak .NET Framework veya Core sürüm 3.0+ gereklidir.
-5. **PNG resminde şeffaflık ayarlarını nasıl uygularım?**
-   - Kullanmak `PngImage` şeffaf renkleri ayarlamak ve ayarlanan ayarlara göre kaydetmek.
+
+**Aspose.Imaging for .NET nedir?**  
+PNG'nin şeffaflık da dahil olduğu çok sayıda formatı destekleyen, çeşitli görüntü işleme görevlerini yerine getirmek üzere tasarlanmış kapsamlı bir kütüphane.
+
+**Aspose.Imaging'i ticari projelerde kullanabilir miyim?**  
+Evet, ancak üretim amaçlı kullanım için uygun lisansa sahip olduğunuzdan emin olun.
+
+**Aspose.Imaging'i NuGet Paket Yöneticisi kullanıcı arayüzü üzerinden nasıl yüklerim?**  
+"Aspose.Imaging"i arayın ve projenize eklemek için Yükle düğmesine tıklayın.
+
+**Aspose.Imaging'i kullanmak için sistem gereksinimleri nelerdir?**  
+Aspose'un belgelerindeki uyumluluk notlarına bağlı olarak .NET Framework veya Core sürüm 3.0+ gereklidir.
+
+**PNG resminde şeffaflık ayarlarını nasıl uygularım?**  
+Kullanmak `PngImage` şeffaf renkleri ayarlamak ve ayarlanan ayarlara göre kaydetmek.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/imaging/net/)

@@ -166,23 +166,6 @@ try (JpegImage image = (JpegImage) Image.load(dataDir + "aspose-logo_tn.jpg")) {
 
 Happy coding!
 
-## FAQ Section
-
-1. **What is an ICC profile?**  
-   - An ICC profile is a set of data that characterizes a color input or output device, ensuring consistent color reproduction across different devices.
-
-2. **Can I use Aspose.Imaging for batch processing images?**  
-   - Yes, Aspose.Imaging supports batch operations, allowing you to process multiple images simultaneously.
-
-3. **How do I handle exceptions when loading images?**  
-   - Use try‑catch blocks to manage specific exceptions like `FileNotFoundException` and ensure your code fails gracefully.
-
-4. **Is there a performance difference between RGB and CMYK profiles?**  
-   - The difference is minimal; both are optimized for their respective use cases (display vs. print).
-
-5. **Can I combine multiple ICC profiles in one image?**  
-   - Typically, an image holds either an RGB **or** a CMYK profile at a time to maintain color accuracy.
-
 ## Frequently Asked Questions
 
 **Q: Do I need a paid license for production use?**  
@@ -196,6 +179,21 @@ A: Use `ImageOptions` to load only required layers, and always dispose of images
 
 **Q: Can I embed both RGB and CMYK profiles in the same file?**  
 A: No—an image should contain a single profile that matches its intended output medium.
+
+**Q: What is an ICC profile?**  
+A: An ICC profile is a set of data that characterizes a color input or output device, ensuring consistent color reproduction across different devices.
+
+**Q: Can I use Aspose.Imaging for batch processing images?**  
+A: Yes, Aspose.Imaging supports batch operations, allowing you to process multiple images simultaneously.
+
+**Q: How do I handle exceptions when loading images?**  
+A: Use try‑catch blocks to manage specific exceptions like `FileNotFoundException` and ensure your code fails gracefully.
+
+**Q: Is there a performance difference between RGB and CMYK profiles?**  
+A: The difference is minimal; both are optimized for their respective use cases (display vs. print).
+
+**Q: Can I combine multiple ICC profiles in one image?**  
+A: Typically, an image holds either an RGB **or** a CMYK profile at a time to maintain color accuracy.
 
 ## Resources
 

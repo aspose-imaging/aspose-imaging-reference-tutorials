@@ -133,20 +133,20 @@ Pronto para se aprofundar? Experimente implementar essas soluções no seu próx
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Imaging para Java?**
-   - Aspose.Imaging para Java é uma biblioteca poderosa que fornece recursos abrangentes de processamento de imagens, incluindo manipulação de SVG.
+**O que é Aspose.Imaging para Java?**  
+Aspose.Imaging para Java é uma biblioteca poderosa que fornece recursos abrangentes de processamento de imagens, incluindo manipulação de SVG.
 
-2. **Como começo a usar o Aspose.Imaging?**
-   - Comece configurando seu ambiente e adicionando as dependências necessárias via Maven ou Gradle.
+**Como começo a usar o Aspose.Imaging?**  
+Comece configurando seu ambiente e adicionando as dependências necessárias via Maven ou Gradle.
 
-3. **Posso converter outros formatos de imagem com o Aspose.Imaging?**
-   - Sim, o Aspose.Imaging suporta uma ampla variedade de formatos além de SVG e PNG.
+**Posso converter outros formatos de imagem com o Aspose.Imaging?**  
+Sim, o Aspose.Imaging suporta uma ampla variedade de formatos além de SVG e PNG.
 
-4. **Quais são alguns problemas comuns ao carregar imagens?**
-   - Problemas comuns incluem caminhos de arquivo incorretos ou tipos de arquivo não suportados. Certifique-se de que seus arquivos existam no diretório especificado.
+**Quais são alguns problemas comuns ao carregar imagens?**  
+Problemas comuns incluem caminhos de arquivo incorretos ou tipos de arquivo não suportados. Certifique-se de que seus arquivos existam no diretório especificado.
 
-5. **Onde posso encontrar mais recursos sobre Aspose.Imaging para Java?**
-   - Visita [Documentação Aspose](https://reference.aspose.com/imaging/java/) e explore fóruns da comunidade para obter suporte.
+**Onde posso encontrar mais recursos sobre Aspose.Imaging para Java?**  
+Visita [Documentação Aspose](https://reference.aspose.com/imaging/java/) e explore fóruns da comunidade para obter suporte.
 
 ## Recursos
 

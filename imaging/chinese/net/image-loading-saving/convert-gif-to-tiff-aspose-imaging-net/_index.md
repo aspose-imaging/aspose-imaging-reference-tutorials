@@ -128,20 +128,20 @@ frame.Save(tiffOutputPath, new TiffOptions(TiffExpectedFormat.Default));
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Imaging for .NET？**
-   - 它是一个强大的图像处理库，支持各种格式并提供高级处理功能。
-   
-2. **购买前如何测试 Aspose.Imaging？**
-   - 您可以从 [Aspose 网站](https://releases。aspose.com/imaging/net/).
+**什么是 Aspose.Imaging for .NET？**  
+它是一个强大的图像处理库，支持各种格式并提供高级处理功能。
 
-3. **我可以使用该库一次处理多个 GIF 吗？**
-   - 是的，通过迭代图像目录可以进行批处理。
+**购买前如何测试 Aspose.Imaging？**  
+您可以从 [Aspose 网站](https://releases。aspose.com/imaging/net/).
 
-4. **除了 GIF 和 TIFF 之外，Aspose.Imaging 还支持哪些格式？**
-   - 它支持多种格式，包括 JPEG、PNG、BMP 等。
+**我可以使用该库一次处理多个 GIF 吗？**  
+是的，通过迭代图像目录可以进行批处理。
 
-5. **使用 Aspose.Imaging 时如何处理错误？**
-   - 使用 try-catch 块来管理异常并确保您拥有最新的库版本以修复错误。
+**除了 GIF 和 TIFF 之外，Aspose.Imaging 还支持哪些格式？**  
+它支持多种格式，包括 JPEG、PNG、BMP 等。
+
+**使用 Aspose.Imaging 时如何处理错误？**  
+使用 try-catch 块来管理异常并确保您拥有最新的库版本以修复错误。
 
 ## 资源
 

@@ -176,20 +176,20 @@ Ya domina los conceptos básicos de carga, ajuste y almacenamiento de imágenes 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo archivos DICOM grandes?**
-   - Utilice técnicas de gestión de memoria eficientes y considere dividir el procesamiento en tareas más pequeñas.
+**¿Cómo manejo archivos DICOM grandes?**  
+Utilice técnicas de gestión de memoria eficientes y considere dividir el procesamiento en tareas más pequeñas.
 
-2. **¿Puedo ajustar otras propiedades de imagen usando Aspose.Imaging?**
-   - Sí, puedes manipular el brillo, el contraste y aplicar filtros.
+**¿Puedo ajustar otras propiedades de imagen usando Aspose.Imaging?**  
+Sí, puedes manipular el brillo, el contraste y aplicar filtros.
 
-3. **¿Cuáles son las mejores prácticas para integrar Aspose.Imaging en sistemas empresariales?**
-   - Garantice un manejo sólido de errores, optimice el rendimiento y actualice periódicamente a las últimas versiones de la biblioteca.
+**¿Cuáles son las mejores prácticas para integrar Aspose.Imaging en sistemas empresariales?**  
+Garantice un manejo sólido de errores, optimice el rendimiento y actualice periódicamente a las últimas versiones de la biblioteca.
 
-4. **¿Existen costos de licencia asociados al uso de Aspose.Imaging?**
-   - Si bien hay una prueba gratuita disponible, considere comprar una licencia para un uso extensivo.
+**¿Existen costos de licencia asociados al uso de Aspose.Imaging?**  
+Si bien hay una prueba gratuita disponible, considere comprar una licencia para un uso extensivo.
 
-5. **¿Cómo puedo solucionar problemas comunes con la carga de imágenes?**
-   - Verifique las rutas de archivos, asegúrese de que los formatos de archivo sean correctos y verifique si hay excepciones durante el proceso de carga.
+**¿Cómo puedo solucionar problemas comunes con la carga de imágenes?**  
+Verifique las rutas de archivos, asegúrese de que los formatos de archivo sean correctos y verifique si hay excepciones durante el proceso de carga.
 
 ## Recursos
 

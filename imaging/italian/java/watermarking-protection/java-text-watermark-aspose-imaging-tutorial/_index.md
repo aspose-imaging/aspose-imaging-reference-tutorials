@@ -218,20 +218,20 @@ In questa guida abbiamo spiegato come caricare efficacemente un'immagine, disegn
 
 ## Sezione FAQ
 
-1. **Cos'è una filigrana di testo?**
-   - Una filigrana di testo è una sovrapposizione di testo su un'immagine utilizzata per il branding o per proteggere da un utilizzo non autorizzato.
-   
-2. **Come faccio a modificare la dimensione del carattere della mia filigrana?**
-   - Regolare il `Font` parametro costruttore dell'oggetto per aumentare o diminuire la dimensione.
+**Cos'è una filigrana di testo?**  
+Una filigrana di testo è una sovrapposizione di testo su un'immagine utilizzata per il branding o per proteggere da un utilizzo non autorizzato.
 
-3. **Posso aggiungere più filigrane a un'immagine?**
-   - Sì, ripetendo le operazioni di disegno con posizioni e stili diversi per ogni filigrana.
+**Come faccio a modificare la dimensione del carattere della mia filigrana?**  
+Regolare il `Font` parametro costruttore dell'oggetto per aumentare o diminuire la dimensione.
 
-4. **Qual è il livello di opacità migliore per una filigrana?**
-   - livelli di opacità dipendono dalle preferenze; tuttavia, in genere 50-100 sono sufficienti per garantire la visibilità senza mettere in ombra il contenuto principale.
+**Posso aggiungere più filigrane a un'immagine?**  
+Sì, ripetendo le operazioni di disegno con posizioni e stili diversi per ogni filigrana.
 
-5. **Dove posso trovare maggiori informazioni sulle funzionalità di Aspose.Imaging?**
-   - Visita [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/java/) per guide dettagliate e riferimenti API.
+**Qual è il livello di opacità migliore per una filigrana?**  
+livelli di opacità dipendono dalle preferenze; tuttavia, in genere 50-100 sono sufficienti per garantire la visibilità senza mettere in ombra il contenuto principale.
+
+**Dove posso trovare maggiori informazioni sulle funzionalità di Aspose.Imaging?**  
+Visita [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/java/) per guide dettagliate e riferimenti API.
 
 ## Risorse
 

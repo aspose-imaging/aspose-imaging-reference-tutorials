@@ -145,20 +145,20 @@ Siap untuk mencobanya? Terapkan solusi ini dalam proyek Anda dan lihat bagaimana
 
 ## Bagian FAQ
 
-1. **Apa tujuan menambahkan gambar mini ke data EXIF?**
-   - Menanamkan gambar mini langsung ke EXIF meningkatkan manajemen metadata, memungkinkan pratinjau yang lebih cepat tanpa mengakses gambar berukuran penuh.
+**Apa tujuan menambahkan gambar mini ke data EXIF?**  
+Menanamkan gambar mini langsung ke EXIF meningkatkan manajemen metadata, memungkinkan pratinjau yang lebih cepat tanpa mengakses gambar berukuran penuh.
 
-2. **Bagaimana cara menangani memori secara efisien saat memproses gambar dengan Aspose.Imaging?**
-   - Menggunakan `using` pernyataan dan membuang sumber daya segera setelah digunakan.
+**Bagaimana cara menangani memori secara efisien saat memproses gambar dengan Aspose.Imaging?**  
+Menggunakan `using` pernyataan dan membuang sumber daya segera setelah digunakan.
 
-3. **Bisakah saya memproses gambar secara massal menggunakan Aspose.Imaging?**
-   - Ya, pemrosesan batch didukung untuk penanganan gambar yang efisien.
+**Bisakah saya memproses gambar secara massal menggunakan Aspose.Imaging?**  
+Ya, pemrosesan batch didukung untuk penanganan gambar yang efisien.
 
-4. **Apakah lisensi diperlukan untuk menggunakan Aspose.Imaging?**
-   - Meskipun uji coba gratis atau lisensi sementara tersedia untuk evaluasi, penggunaan produksi memerlukan pembelian lisensi penuh.
+**Apakah lisensi diperlukan untuk menggunakan Aspose.Imaging?**  
+Meskipun uji coba gratis atau lisensi sementara tersedia untuk evaluasi, penggunaan produksi memerlukan pembelian lisensi penuh.
 
-5. **Apa manfaat menggunakan MemoryStream untuk penanganan gambar?**
-   - Memungkinkan pemrosesan dalam memori tanpa menulis berkas ke disk, meningkatkan kinerja dan keamanan.
+**Apa manfaat menggunakan MemoryStream untuk penanganan gambar?**  
+Memungkinkan pemrosesan dalam memori tanpa menulis berkas ke disk, meningkatkan kinerja dan keamanan.
 
 ## Sumber daya
 

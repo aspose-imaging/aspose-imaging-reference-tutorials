@@ -152,16 +152,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak konwertować obr
 Zachęcamy do wdrożenia tego procesu konwersji w swoich projektach i zapoznania się z szerokimi możliwościami pakietu Aspose.Imaging dla platformy .NET!
 
 ## Sekcja FAQ
-1. **Czym jest plik DjVu?**
-   - Format DjVu jest zoptymalizowany do przechowywania zeskanowanych dokumentów, zwłaszcza tych zawierających obrazy, takie jak zdjęcia lub rysunki.
-2. **Czy mogę przekonwertować kolorowe pliki DjVu do formatu TIFF za pomocą tej metody?**
-   - Tak, dostosuj `TiffExpectedFormat` opcja w TiffOptions dotycząca kolorowych wyników.
-3. **Jak postępować z dużymi plikami DjVu podczas konwersji?**
-   - Jeśli to możliwe, przetwarzaj je w mniejszych sekcjach i upewnij się, że w systemie jest wystarczająca ilość dostępnej pamięci.
-4. **Jakie są korzyści z konwersji formatu DjVu do TIFF?**
-   - Lepsza kompatybilność z różnymi platformami i aplikacjami obsługującymi format TIFF.
-5. **Czy korzystanie z Aspose.Imaging jest bezpłatne?**
-   - Dostępna jest bezpłatna wersja próbna, jednak w przypadku użytkowania rozszerzonego lub komercyjnego może być wymagana licencja.
+
+**Czym jest plik DjVu?**  
+Format DjVu jest zoptymalizowany do przechowywania zeskanowanych dokumentów, zwłaszcza tych zawierających obrazy, takie jak zdjęcia lub rysunki.
+
+**Czy mogę przekonwertować kolorowe pliki DjVu do formatu TIFF za pomocą tej metody?**  
+Tak, dostosuj `TiffExpectedFormat` opcja w TiffOptions dotycząca kolorowych wyników.
+
+**Jak postępować z dużymi plikami DjVu podczas konwersji?**  
+Jeśli to możliwe, przetwarzaj je w mniejszych sekcjach i upewnij się, że w systemie jest wystarczająca ilość dostępnej pamięci.
+
+**Jakie są korzyści z konwersji formatu DjVu do TIFF?**  
+Lepsza kompatybilność z różnymi platformami i aplikacjami obsługującymi format TIFF.
+
+**Czy korzystanie z Aspose.Imaging jest bezpłatne?**  
+Dostępna jest bezpłatna wersja próbna, jednak w przypadku użytkowania rozszerzonego lub komercyjnego może być wymagana licencja.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/)

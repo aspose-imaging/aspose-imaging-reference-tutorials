@@ -145,20 +145,20 @@ Siguiendo esta guía, ha aprendido a agregar miniaturas al segmento EXIF de arch
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el propósito de agregar una miniatura a los datos EXIF?**
-   - La incorporación de miniaturas directamente en EXIF mejora la gestión de metadatos, lo que permite obtener vistas previas más rápidas sin acceder a imágenes de tamaño completo.
+**¿Cuál es el propósito de agregar una miniatura a los datos EXIF?**  
+La incorporación de miniaturas directamente en EXIF mejora la gestión de metadatos, lo que permite obtener vistas previas más rápidas sin acceder a imágenes de tamaño completo.
 
-2. **¿Cómo manejo la memoria de manera eficiente al procesar imágenes con Aspose.Imaging?**
-   - Usar `using` declaraciones y desechar los recursos inmediatamente después de su uso.
+**¿Cómo manejo la memoria de manera eficiente al procesar imágenes con Aspose.Imaging?**  
+Usar `using` declaraciones y desechar los recursos inmediatamente después de su uso.
 
-3. **¿Puedo procesar imágenes en masa usando Aspose.Imaging?**
-   - Sí, se admite el procesamiento por lotes para un manejo eficiente de imágenes.
+**¿Puedo procesar imágenes en masa usando Aspose.Imaging?**  
+Sí, se admite el procesamiento por lotes para un manejo eficiente de imágenes.
 
-4. **¿Se requiere una licencia para utilizar Aspose.Imaging?**
-   - Si bien está disponible una prueba gratuita o una licencia temporal para evaluación, el uso en producción requiere la compra de una licencia completa.
+**¿Se requiere una licencia para utilizar Aspose.Imaging?**  
+Si bien está disponible una prueba gratuita o una licencia temporal para evaluación, el uso en producción requiere la compra de una licencia completa.
 
-5. **¿Cuáles son los beneficios de utilizar MemoryStream para el manejo de imágenes?**
-   - Permite el procesamiento en memoria sin escribir archivos en el disco, lo que mejora el rendimiento y la seguridad.
+**¿Cuáles son los beneficios de utilizar MemoryStream para el manejo de imágenes?**  
+Permite el procesamiento en memoria sin escribir archivos en el disco, lo que mejora el rendimiento y la seguridad.
 
 ## Recursos
 

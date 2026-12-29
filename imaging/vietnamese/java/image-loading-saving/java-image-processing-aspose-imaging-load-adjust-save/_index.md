@@ -188,20 +188,20 @@ Bây giờ bạn đã nắm vững những điều cơ bản về xử lý hình
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi có thể nhận được bản dùng thử miễn phí Aspose.Imaging?**
-   - Ghé thăm [trang dùng thử miễn phí](https://releases.aspose.com/imaging/java/) để bắt đầu.
-   
-2. **Tôi có thể xử lý hình ảnh ở các định dạng khác ngoài TIFF không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh khác nhau.
+**Làm thế nào để tôi có thể nhận được bản dùng thử miễn phí Aspose.Imaging?**  
+Ghé thăm [trang dùng thử miễn phí](https://releases.aspose.com/imaging/java/) để bắt đầu.
 
-3. **Những vấn đề thường gặp khi tải hình ảnh là gì?**
-   - Đảm bảo đường dẫn tệp chính xác và quyền được thiết lập đúng cách.
+**Tôi có thể xử lý hình ảnh ở các định dạng khác ngoài TIFF không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh khác nhau.
 
-4. **Làm thế nào để điều chỉnh độ sáng bằng Aspose.Imaging?**
-   - Sử dụng `adjustBrightness()` phương pháp trên một `RasterImage`.
+**Những vấn đề thường gặp khi tải hình ảnh là gì?**  
+Đảm bảo đường dẫn tệp chính xác và quyền được thiết lập đúng cách.
 
-5. **Tôi có thể tìm tài liệu chi tiết hơn ở đâu?**
-   - Tham khảo [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/).
+**Làm thế nào để điều chỉnh độ sáng bằng Aspose.Imaging?**  
+Sử dụng `adjustBrightness()` phương pháp trên một `RasterImage`.
+
+**Tôi có thể tìm tài liệu chi tiết hơn ở đâu?**  
+Tham khảo [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/).
 
 ## Tài nguyên
 

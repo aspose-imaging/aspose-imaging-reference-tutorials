@@ -188,9 +188,11 @@ namespace AsposeImagingSetup
 
 ## قسم الأسئلة الشائعة
 
-1. **كيف أقوم بإعداد Aspose.Imaging لـ .NET؟**
-   - قم بتثبيته عبر NuGet Package Manager أو استخدم .NET CLI مع `dotnet add package Aspose.Imaging`.
-2. **هل يمكنني استعادة أي نوع من ملفات TIFF التالفة باستخدام Aspose.Imaging؟**
-   - على الرغم من أن Aspose.Imaging قوي، إلا أن فعاليته قد تختلف اعتمادًا على مدى وطبيعة الفساد.
-3. **هل يلزم الحصول على ترخيص لاستخدام Aspose.Imaging؟**
-   - يجب الحصول على ترخيص تجريبي أو شراء كامل للميزات غير التقييمية.
+**كيف أقوم بإعداد Aspose.Imaging لـ .NET؟**  
+قم بتثبيته عبر NuGet Package Manager أو استخدم .NET CLI مع `dotnet add package Aspose.Imaging`.
+
+**هل يمكنني استعادة أي نوع من ملفات TIFF التالفة باستخدام Aspose.Imaging؟**  
+على الرغم من أن Aspose.Imaging قوي، إلا أن فعاليته قد تختلف اعتمادًا على مدى وطبيعة الفساد.
+
+**هل يلزم الحصول على ترخيص لاستخدام Aspose.Imaging؟**  
+يجب الحصول على ترخيص تجريبي أو شراء كامل للميزات غير التقييمية.

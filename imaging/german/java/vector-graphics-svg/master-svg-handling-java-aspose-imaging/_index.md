@@ -256,20 +256,20 @@ Mit Aspose.Imaging Java können Sie SVGs einfach und effektiv verwalten. Dieses 
 
 ## FAQ-Bereich
 
-**F1: Kann ich Aspose.Imaging Java für andere Bildformate verwenden?**
-- Ja, Aspose.Imaging unterstützt eine Vielzahl von Formaten, darunter PNG, JPEG, TIFF und mehr.
+**F1: Kann ich Aspose.Imaging Java für andere Bildformate verwenden?**  
+Ja, Aspose.Imaging unterstützt eine Vielzahl von Formaten, darunter PNG, JPEG, TIFF und mehr.
 
-**F2: Wie gehe ich mit Fehlern beim SVG-Export um?**
-- Implementieren Sie Try-Catch-Blöcke um kritische Vorgänge, um Ausnahmen effektiv zu verwalten.
+**F2: Wie gehe ich mit Fehlern beim SVG-Export um?**  
+Implementieren Sie Try-Catch-Blöcke um kritische Vorgänge, um Ausnahmen effektiv zu verwalten.
 
-**F3: Ist es möglich, SVGs mit Aspose.Imaging Java in andere Vektorformate zu konvertieren?**
-- Während die direkte Konvertierung möglicherweise nicht unterstützt wird, können Sie Bilder in verschiedenen gerasterten Formaten speichern.
+**F3: Ist es möglich, SVGs mit Aspose.Imaging Java in andere Vektorformate zu konvertieren?**  
+Während die direkte Konvertierung möglicherweise nicht unterstützt wird, können Sie Bilder in verschiedenen gerasterten Formaten speichern.
 
-**F4: Welche Vorteile bietet das Einbetten von Ressourcen in ein SVG?**
-- Durch das Einbetten wird sichergestellt, dass alle Assets in einer einzigen Datei enthalten sind, was die Verteilung und Anzeige auf verschiedenen Plattformen vereinfacht.
+**F4: Welche Vorteile bietet das Einbetten von Ressourcen in ein SVG?**  
+Durch das Einbetten wird sichergestellt, dass alle Assets in einer einzigen Datei enthalten sind, was die Verteilung und Anzeige auf verschiedenen Plattformen vereinfacht.
 
-**F5: Welche Auswirkungen hat das Exportieren von Ressourcen auf die Leistung?**
-- Durch das Exportieren können die anfänglichen Ladezeiten verkürzt werden, da das asynchrone Laden von Bildern ermöglicht wird und die Reaktionsfähigkeit der Anwendung verbessert wird.
+**F5: Welche Auswirkungen hat das Exportieren von Ressourcen auf die Leistung?**  
+Durch das Exportieren können die anfänglichen Ladezeiten verkürzt werden, da das asynchrone Laden von Bildern ermöglicht wird und die Reaktionsfähigkeit der Anwendung verbessert wird.
 
 ## Ressourcen
 

@@ -177,20 +177,20 @@ Most már rendelkezel azzal a tudással, hogy különböző igazítású karakte
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging Java-hoz?**
-   - Egy könyvtár a Java alkalmazásokban végzett haladó képfeldolgozási és -manipulációs feladatokhoz.
+**Mi az Aspose.Imaging Java-hoz?**  
+Egy könyvtár a Java alkalmazásokban végzett haladó képfeldolgozási és -manipulációs feladatokhoz.
 
-2. **Hogyan tudom dinamikusan megváltoztatni a betűméretet?**
-   - Használjon különböző értékeket a `fontSizes` tömb a szöveg méreteinek szükség szerinti módosításához.
+**Hogyan tudom dinamikusan megváltoztatni a betűméretet?**  
+Használjon különböző értékeket a `fontSizes` tömb a szöveg méreteinek szükség szerinti módosításához.
 
-3. **Használhatok egyéni betűtípusokat ezzel a kóddal?**
-   - Igen, győződjön meg róla, hogy az egyéni betűtípusok telepítve vannak a rendszeren, vagy vegye fel azokat a projekt erőforrásai közé.
+**Használhatok egyéni betűtípusokat ezzel a kóddal?**  
+Igen, győződjön meg róla, hogy az egyéni betűtípusok telepítve vannak a rendszeren, vagy vegye fel azokat a projekt erőforrásai közé.
 
-4. **Mi van, ha a képkimenet homályos?**
-   - Ellenőrizd a képfelbontás beállításait, és győződj meg arról, hogy a kiváló minőségű renderelési beállítások engedélyezve vannak.
+**Mi van, ha a képkimenet homályos?**  
+Ellenőrizd a képfelbontás beállításait, és győződj meg arról, hogy a kiváló minőségű renderelési beállítások engedélyezve vannak.
 
-5. **Lehetséges a szöveg függőleges igazítása is?**
-   - Bár ez az oktatóanyag a vízszintes igazításra összpontosít, fedezze fel `StringFormatFlags` további formázási lehetőségekért.
+**Lehetséges a szöveg függőleges igazítása is?**  
+Bár ez az oktatóanyag a vízszintes igazításra összpontosít, fedezze fel `StringFormatFlags` további formázási lehetőségekért.
 
 ## Erőforrás
 

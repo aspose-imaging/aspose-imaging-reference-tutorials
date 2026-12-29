@@ -158,16 +158,20 @@ Para expandir ainda mais suas habilidades, considere explorar recursos adicionai
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com diferentes formatos de imagem com o Aspose.Imaging?**
-   - Usar `Image.Load` para vários formatos, como PNG ou BMP, simplesmente especificando o caminho do arquivo.
-2. **Posso usar o Aspose.Imaging em um aplicativo web?**
-   - Sim, ele se integra perfeitamente aos aplicativos ASP.NET para processamento de imagens no lado do servidor.
-3. **Quais são algumas dicas de desempenho ao trabalhar com imagens grandes?**
-   - Armazene imagens em cache e processe-as em blocos, se necessário, para gerenciar a memória de forma eficaz.
-4. **Existe algum custo associado ao uso do Aspose.Imaging?**
-   - Um teste gratuito está disponível, mas pode ser necessária a compra de uma licença para uso a longo prazo.
-5. **Onde posso encontrar mais recursos no Aspose.Imaging?**
-   - Explorar o [Documentação Aspose](https://reference.aspose.com/imaging/net/) e fóruns para insights adicionais e suporte da comunidade.
+**Como lidar com diferentes formatos de imagem com o Aspose.Imaging?**  
+Usar `Image.Load` para vários formatos, como PNG ou BMP, simplesmente especificando o caminho do arquivo.
+
+**Posso usar o Aspose.Imaging em um aplicativo web?**  
+Sim, ele se integra perfeitamente aos aplicativos ASP.NET para processamento de imagens no lado do servidor.
+
+**Quais são algumas dicas de desempenho ao trabalhar com imagens grandes?**  
+Armazene imagens em cache e processe-as em blocos, se necessário, para gerenciar a memória de forma eficaz.
+
+**Existe algum custo associado ao uso do Aspose.Imaging?**  
+Um teste gratuito está disponível, mas pode ser necessária a compra de uma licença para uso a longo prazo.
+
+**Onde posso encontrar mais recursos no Aspose.Imaging?**  
+Explorar o [Documentação Aspose](https://reference.aspose.com/imaging/net/) e fóruns para insights adicionais e suporte da comunidade.
 
 ## Recursos
 - **Documentação:** https://reference.aspose.com/imaging/net/

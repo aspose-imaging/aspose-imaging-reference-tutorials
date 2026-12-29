@@ -146,20 +146,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Khám phá các tài nguyên bên dư�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging for .NET được sử dụng để làm gì?**
-   - Đây là một thư viện đa năng để xử lý hình ảnh, cho phép bạn chuyển đổi hình ảnh sang nhiều định dạng khác nhau bao gồm WMF và PDF.
+**Aspose.Imaging for .NET được sử dụng để làm gì?**  
+Đây là một thư viện đa năng để xử lý hình ảnh, cho phép bạn chuyển đổi hình ảnh sang nhiều định dạng khác nhau bao gồm WMF và PDF.
 
-2. **Tôi phải xử lý các tệp WMF lớn như thế nào trong quá trình chuyển đổi?**
-   - Sử dụng các kỹ thuật xử lý hàng loạt và quản lý bộ nhớ để xử lý hiệu quả các tệp lớn hơn.
+**Tôi phải xử lý các tệp WMF lớn như thế nào trong quá trình chuyển đổi?**  
+Sử dụng các kỹ thuật xử lý hàng loạt và quản lý bộ nhớ để xử lý hiệu quả các tệp lớn hơn.
 
-3. **Tôi có thể tùy chỉnh định dạng PDF đầu ra không?**
-   - Có, bằng cách điều chỉnh `PdfOptions` Và `WmfRasterizationOptions`, bạn có thể kiểm soát nhiều khía cạnh khác nhau của tập tin đầu ra.
+**Tôi có thể tùy chỉnh định dạng PDF đầu ra không?**  
+Có, bằng cách điều chỉnh `PdfOptions` Và `WmfRasterizationOptions`, bạn có thể kiểm soát nhiều khía cạnh khác nhau của tập tin đầu ra.
 
-4. **Những lỗi thường gặp khi chuyển đổi WMF sang PDF là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng, tệp bị hỏng hoặc không đủ quyền trong quá trình lưu.
+**Những lỗi thường gặp khi chuyển đổi WMF sang PDF là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng, tệp bị hỏng hoặc không đủ quyền trong quá trình lưu.
 
-5. **Aspose.Imaging có miễn phí cho mục đích thương mại không?**
-   - Có phiên bản dùng thử, nhưng đối với các dự án thương mại, bạn phải mua giấy phép.
+**Aspose.Imaging có miễn phí cho mục đích thương mại không?**  
+Có phiên bản dùng thử, nhưng đối với các dự án thương mại, bạn phải mua giấy phép.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)

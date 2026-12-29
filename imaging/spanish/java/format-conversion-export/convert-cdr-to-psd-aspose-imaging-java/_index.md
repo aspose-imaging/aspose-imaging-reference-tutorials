@@ -189,8 +189,6 @@ R: Sí, Aspose.Imaging admite una amplia gama de formatos de imagen. Consulta la
 **P: ¿Dónde puedo obtener ayuda si encuentro problemas?**  
 R: Visita el [foro de soporte de Aspose](https://forum.aspose.com/c/imaging/14) para recibir asistencia de la comunidad y expertos de Aspose.
 
-## Preguntas frecuentes
-
 **P: ¿La conversión mantiene el texto editable?**  
 R: Cuando el CDR original contiene texto como objetos separados, Aspose.Imaging puede preservarlos como capas de texto editables en el PSD.
 

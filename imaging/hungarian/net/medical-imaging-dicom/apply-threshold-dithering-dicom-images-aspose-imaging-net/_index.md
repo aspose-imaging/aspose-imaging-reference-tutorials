@@ -127,20 +127,20 @@ Készen állsz, hogy továbbfejlesszd DICOM képfeldolgozási ismereteidet? Veze
 
 ## GYIK szekció
 
-1. **Mi a küszöbérték-dithering a képfeldolgozásban?**
-   - Ez egy olyan technika, amely a szürke több árnyalatát szimulálja a pixeleloszlás változtatásával.
+**Mi a küszöbérték-dithering a képfeldolgozásban?**  
+Ez egy olyan technika, amely a szürke több árnyalatát szimulálja a pixeleloszlás változtatásával.
 
-2. **Hogyan telepíthetem az Aspose.Imaging for .NET-et?**
-   - Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet a fent leírtak szerint.
+**Hogyan telepíthetem az Aspose.Imaging for .NET-et?**  
+Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet a fent leírtak szerint.
 
-3. **Alkalmazhatom ezt más képformátumokra is?**
-   - Igen, az Aspose.Imaging a DICOM-on kívül számos képformátumot támogat.
+**Alkalmazhatom ezt más képformátumokra is?**  
+Igen, az Aspose.Imaging a DICOM-on kívül számos képformátumot támogat.
 
-4. **Milyen gyakori problémák merülhetnek fel nagyméretű képek feldolgozásakor?**
-   - A memóriakezelés kulcsfontosságú; ügyelj a streamek megfelelő megsemmisítésére.
+**Milyen gyakori problémák merülhetnek fel nagyméretű képek feldolgozásakor?**  
+A memóriakezelés kulcsfontosságú; ügyelj a streamek megfelelő megsemmisítésére.
 
-5. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogass el az Aspose fórumokra, vagy nézd meg a dokumentációjukat a hibaelhárítási tippekért.
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogass el az Aspose fórumokra, vagy nézd meg a dokumentációjukat a hibaelhárítási tippekért.
 
 ## Erőforrás
 

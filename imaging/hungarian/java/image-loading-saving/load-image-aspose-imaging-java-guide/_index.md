@@ -152,20 +152,20 @@ Javasoljuk, hogy próbáld ki ennek a megoldásnak a megvalósítását, és fed
 
 ## GYIK szekció (H2)
 
-**1. Mi a minimális Java verzió, amire szüksége van az Aspose.Imaginghez?**
-- Az Aspose.Imaging hatékony Java használatához legalább Java 8 szükséges.
+**1. Mi a minimális Java verzió, amire szüksége van az Aspose.Imaginghez?**  
+Az Aspose.Imaging hatékony Java használatához legalább Java 8 szükséges.
 
-**2. Hogyan kezelhetem a kivételeket, ha egy kép betöltése sikertelen?**
-- Használj try-catch blokkokat a képbetöltési kódod körül a kivételek rögzítésére és megválaszolására.
+**2. Hogyan kezelhetem a kivételeket, ha egy kép betöltése sikertelen?**  
+Használj try-catch blokkokat a képbetöltési kódod körül a kivételek rögzítésére és megválaszolására.
 
-**3. Betölthetek képeket URL-ből az Aspose.Imaging használatával?**
-- Igen, de először le kell töltened a képet, mivel az Aspose.Imaging fájlelérési utakon működik.
+**3. Betölthetek képeket URL-ből az Aspose.Imaging használatával?**  
+Igen, de először le kell töltened a képet, mivel az Aspose.Imaging fájlelérési utakon működik.
 
-**4. Támogatott több kép egyidejű kötegelt feldolgozása?**
-- Bár az egyes fájlok betöltése egyszerű, érdemes lehet egyéni szkripteket vagy ciklusokat használni több fájl hatékony kezeléséhez.
+**4. Támogatott több kép egyidejű kötegelt feldolgozása?**  
+Bár az egyes fájlok betöltése egyszerű, érdemes lehet egyéni szkripteket vagy ciklusokat használni több fájl hatékony kezeléséhez.
 
-**5. Hol találok haladóbb oktatóanyagokat az Aspose.Imaging-ről?**
-- Látogatás [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/) átfogó útmutatókért és példákért.
+**5. Hol találok haladóbb oktatóanyagokat az Aspose.Imaging-ről?**  
+Látogatás [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 

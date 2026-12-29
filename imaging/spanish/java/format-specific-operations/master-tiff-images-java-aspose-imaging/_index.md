@@ -139,20 +139,20 @@ Ha aprendido a cargar, guardar y configurar imágenes TIFF de forma eficiente co
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la ventaja de utilizar la compresión AdobeDeflate para imágenes TIFF?**  
-   - Ofrece un equilibrio entre la eficiencia de compresión y la calidad de imagen, lo que lo hace ideal para diversas aplicaciones.
+**¿Cuál es la ventaja de utilizar la compresión AdobeDeflate para imágenes TIFF?**  
+Ofrece un equilibrio entre la eficiencia de compresión y la calidad de imagen, lo que lo hace ideal para diversas aplicaciones.
 
-2. **¿Cómo manejo archivos TIFF grandes para evitar problemas de memoria?**  
-   - Procese la imagen en fragmentos o utilice técnicas de transmisión proporcionadas por Aspose.Imaging.
+**¿Cómo manejo archivos TIFF grandes para evitar problemas de memoria?**  
+Procese la imagen en fragmentos o utilice técnicas de transmisión proporcionadas por Aspose.Imaging.
 
-3. **¿Puedo configurar otros ajustes fotométricos además de Paleta?**  
-   - Sí, explorar `TiffPhotometrics` para opciones como MinIsBlack y RGB que satisfacen diferentes necesidades.
+**¿Puedo configurar otros ajustes fotométricos además de Paleta?**  
+Sí, explorar `TiffPhotometrics` para opciones como MinIsBlack y RGB que satisfacen diferentes necesidades.
 
-4. **¿Qué pasa si mi archivo TIFF no se carga correctamente?**  
-   - Asegúrese de que la ruta sea correcta y verifique si el formato de imagen es compatible con Aspose.Imaging.
+**¿Qué pasa si mi archivo TIFF no se carga correctamente?**  
+Asegúrese de que la ruta sea correcta y verifique si el formato de imagen es compatible con Aspose.Imaging.
 
-5. **¿Cómo integro estos métodos en una aplicación web?**  
-   - Utilice servlets o marcos como Spring Boot para gestionar el procesamiento de imágenes dentro de sus aplicaciones web basadas en Java.
+**¿Cómo integro estos métodos en una aplicación web?**  
+Utilice servlets o marcos como Spring Boot para gestionar el procesamiento de imágenes dentro de sus aplicaciones web basadas en Java.
 
 ## Recursos
 

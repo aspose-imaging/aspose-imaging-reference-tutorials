@@ -144,20 +144,20 @@ image.save(outDir + "/TiffOptionsConfiguration_out.tiff", options); // 使用配
 
 ## 常见问题解答部分
 
-1. **Aspose.Imaging Java 的主要用途是什么？**
-   - 它用于高级图像处理，包括加载、处理和保存各种格式的图像。
+**Aspose.Imaging Java 的主要用途是什么？**  
+它用于高级图像处理，包括加载、处理和保存各种格式的图像。
 
-2. **如何有效地处理大型 TIFF 文件？**
-   - 利用流式处理和批处理等节省内存的方法。
+**如何有效地处理大型 TIFF 文件？**  
+利用流式处理和批处理等节省内存的方法。
 
-3. **我可以在没有许可证的情况下使用 Aspose.Imaging Java 吗？**
-   - 是的，但有限制。您可以考虑申请临时或正式许可证，以扩展功能。
+**我可以在没有许可证的情况下使用 Aspose.Imaging Java 吗？**  
+是的，但有限制。您可以考虑申请临时或正式许可证，以扩展功能。
 
-4. **Aspose.Imaging 还支持哪些其他格式？**
-   - 它支持多种图像格式，包括 PNG、JPEG、BMP 等。
+**Aspose.Imaging 还支持哪些其他格式？**  
+它支持多种图像格式，包括 PNG、JPEG、BMP 等。
 
-5. **在哪里可以找到有关 TiffOptions 配置的更多文档？**
-   - 访问 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/java/) 以获取详细指南和 API 参考。
+**在哪里可以找到有关 TiffOptions 配置的更多文档？**  
+访问 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/java/) 以获取详细指南和 API 参考。
 
 ## 资源
 

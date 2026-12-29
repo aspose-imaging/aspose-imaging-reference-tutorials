@@ -175,20 +175,20 @@ Gotowy, żeby to wypróbować? Przejdź do [Dokumentacja Aspose.Imaging](https:/
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Imaging dla Java?**
-   - To potężna biblioteka do przetwarzania obrazów, która obsługuje różne formaty i operacje.
-   
-2. **Jak uzyskać tymczasową licencję?**
-   - Odwiedzać [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
+**Czym jest Aspose.Imaging dla Java?**  
+To potężna biblioteka do przetwarzania obrazów, która obsługuje różne formaty i operacje.
 
-3. **Czy mogę zmieniać rozmiary obrazów hurtowo, korzystając z Aspose.Imaging?**
-   - Tak, można efektywnie przetwarzać wiele obrazów, korzystając z technik przetwarzania wsadowego.
+**Jak uzyskać tymczasową licencję?**  
+Odwiedzać [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
 
-4. **Jakie są wymagania systemowe dla korzystania z Aspose.Imaging?**
-   - JDK 8 lub nowszy i zgodne środowisko IDE Java.
+**Czy mogę zmieniać rozmiary obrazów hurtowo, korzystając z Aspose.Imaging?**  
+Tak, można efektywnie przetwarzać wiele obrazów, korzystając z technik przetwarzania wsadowego.
 
-5. **Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**
-   - Dołącz do [Forum Aspose](https://forum.aspose.com/c/imaging/14) o wsparcie społeczności i władz.
+**Jakie są wymagania systemowe dla korzystania z Aspose.Imaging?**  
+JDK 8 lub nowszy i zgodne środowisko IDE Java.
+
+**Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**  
+Dołącz do [Forum Aspose](https://forum.aspose.com/c/imaging/14) o wsparcie społeczności i władz.
 
 ## Zasoby
 

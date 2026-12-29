@@ -167,20 +167,20 @@ Redo att ta dina bildbehandlingskunskaper till nästa nivå? Försök att implem
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora bilder utan att minnet tar slut?**
-   - Använda `setBufferSizeHint()` för att hantera minnesanvändningen effektivt.
+**Hur hanterar jag stora bilder utan att minnet tar slut?**  
+Använda `setBufferSizeHint()` för att hantera minnesanvändningen effektivt.
 
-2. **Kan Aspose.Imaging användas för batchbearbetning?**
-   - Ja, du kan loopa igenom flera filer och tillämpa samma bearbetningssteg.
+**Kan Aspose.Imaging användas för batchbearbetning?**  
+Ja, du kan loopa igenom flera filer och tillämpa samma bearbetningssteg.
 
-3. **Vilka är fördelarna med att använda FloydSteinberg-dithring?**
-   - Det minskar färgränder och skapar jämnare övertoningar i bilder.
+**Vilka är fördelarna med att använda FloydSteinberg-dithring?**  
+Det minskar färgränder och skapar jämnare övertoningar i bilder.
 
-4. **Är Aspose.Imaging lämplig för realtidsapplikationer?**
-   - Även om det är optimerat för prestanda, bör du beakta resursbegränsningar när du använder det i realtidsscenarier.
+**Är Aspose.Imaging lämplig för realtidsapplikationer?**  
+Även om det är optimerat för prestanda, bör du beakta resursbegränsningar när du använder det i realtidsscenarier.
 
-5. **Hur får jag en tillfällig licens för testning?**
-   - Besök [Aspose webbplats](https://purchase.aspose.com/temporary-license/) att ansöka om ett tillfälligt körkort.
+**Hur får jag en tillfällig licens för testning?**  
+Besök [Aspose webbplats](https://purchase.aspose.com/temporary-license/) att ansöka om ett tillfälligt körkort.
 
 ## Resurser
 

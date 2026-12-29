@@ -151,20 +151,20 @@ Um Aspose.Imaging weiter zu erkunden, sollten Sie sich mit weiteren Funktionen w
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Imaging für Java?**
-   - Verwenden Sie Maven- oder Gradle-Abhängigkeiten oder laden Sie sie direkt von deren Website herunter.
+**Wie installiere ich Aspose.Imaging für Java?**  
+Verwenden Sie Maven- oder Gradle-Abhängigkeiten oder laden Sie sie direkt von deren Website herunter.
 
-2. **Welche Lizenzierungsoptionen gibt es für Aspose.Imaging?**
-   - Zu den Optionen gehören eine kostenlose Testversion, eine temporäre Lizenz und der Kauf einer Volllizenz.
+**Welche Lizenzierungsoptionen gibt es für Aspose.Imaging?**  
+Zu den Optionen gehören eine kostenlose Testversion, eine temporäre Lizenz und der Kauf einer Volllizenz.
 
-3. **Kann ich Aspose.Imaging mit anderen Programmiersprachen verwenden?**
-   - Ja, es unterstützt mehrere Sprachen, darunter .NET, C++ und andere.
+**Kann ich Aspose.Imaging mit anderen Programmiersprachen verwenden?**  
+Ja, es unterstützt mehrere Sprachen, darunter .NET, C++ und andere.
 
-4. **Wie gehe ich mit Ausnahmen beim Laden von Bildern um?**
-   - Verwenden Sie Try-Catch-Blöcke, um häufige Fehler wie „Datei nicht gefunden“ oder Leseprobleme zu verwalten.
+**Wie gehe ich mit Ausnahmen beim Laden von Bildern um?**  
+Verwenden Sie Try-Catch-Blöcke, um häufige Fehler wie „Datei nicht gefunden“ oder Leseprobleme zu verwalten.
 
-5. **Gibt es Einschränkungen hinsichtlich der SVG-Dateien, die geladen werden können?**
-   - Aspose.Imaging unterstützt eine breite Palette von SVG-Funktionen. Überprüfen Sie jedoch bei Bedarf immer die Kompatibilität mit bestimmten SVG-Versionen.
+**Gibt es Einschränkungen hinsichtlich der SVG-Dateien, die geladen werden können?**  
+Aspose.Imaging unterstützt eine breite Palette von SVG-Funktionen. Überprüfen Sie jedoch bei Bedarf immer die Kompatibilität mit bestimmten SVG-Versionen.
 
 ## Ressourcen
 

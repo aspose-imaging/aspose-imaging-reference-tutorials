@@ -128,16 +128,21 @@ Je beheerst nu de basisprincipes van het maken van geïndexeerde PSD-bestanden m
 Klaar om verder te ontdekken? Probeer de oplossing eens in een praktijkscenario!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Imaging voor .NET?**
-   - Een krachtige bibliotheek waarmee ontwikkelaars afbeeldingsformaten, waaronder PSD-bestanden, kunnen bewerken.
-2. **Kan ik Aspose.Imaging gebruiken voor commerciële projecten?**
-   - Ja, maar u moet de juiste licentie aanschaffen bij [Aspose](https://purchase.aspose.com/buy).
-3. **Hoe kan ik de PSD-bestandsgrootte verkleinen met Aspose.Imaging?**
-   - Gebruik RLE-compressie en geïndexeerde kleuren om bestandsgroottes effectief te minimaliseren.
-4. **Wat zijn enkele alternatieven voor Aspose.Imaging voor .NET?**
-   - Overweeg bibliotheken zoals ImageMagick of Magick.NET, afhankelijk van uw specifieke behoeften.
-5. **Hoe kan ik grote afbeeldingen verwerken met Aspose.Imaging?**
-   - Optimaliseer het geheugengebruik door objecten op de juiste manier te verwijderen en efficiënte compressiemethoden te gebruiken.
+
+**Wat is Aspose.Imaging voor .NET?**  
+Een krachtige bibliotheek waarmee ontwikkelaars afbeeldingsformaten, waaronder PSD-bestanden, kunnen bewerken.
+
+**Kan ik Aspose.Imaging gebruiken voor commerciële projecten?**  
+Ja, maar u moet de juiste licentie aanschaffen bij [Aspose](https://purchase.aspose.com/buy).
+
+**Hoe kan ik de PSD-bestandsgrootte verkleinen met Aspose.Imaging?**  
+Gebruik RLE-compressie en geïndexeerde kleuren om bestandsgroottes effectief te minimaliseren.
+
+**Wat zijn enkele alternatieven voor Aspose.Imaging voor .NET?**  
+Overweeg bibliotheken zoals ImageMagick of Magick.NET, afhankelijk van uw specifieke behoeften.
+
+**Hoe kan ik grote afbeeldingen verwerken met Aspose.Imaging?**  
+Optimaliseer het geheugengebruik door objecten op de juiste manier te verwijderen en efficiënte compressiemethoden te gebruiken.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Imaging voor .NET](https://reference.aspose.com/imaging/net/)

@@ -160,16 +160,20 @@ Redo att implementera dessa lösningar? Utforska vidare genom att experimentera 
 
 ## FAQ-sektion
 
-1. **Hur ställer jag in bildrutans längd endast för specifika bildrutor?**
-   - Använda `((GifFrameBlock)image.Pages[frameIndex]).FrameTime = milliseconds;` att rikta in sig på enskilda ramar.
-2. **Kan jag använda Aspose.Imaging utan licens från början?**
-   - Ja, börja med en gratis provperiod och skaffa senare en tillfällig eller fullständig licens efter behov.
-3. **Vilka är fördelarna med att ställa in loopantal i GIF-filer?**
-   - Det ger exakt kontroll över hur länge animationer spelas upp, vilket är användbart för repetitiva visuella signaler.
-4. **Är det möjligt att radera filer programmatiskt efter bearbetning?**
-   - Ja, kontrollera filens existens och användning `File.Delete()` att ta bort dem automatiskt.
-5. **Vad bör jag tänka på för prestanda när jag använder Aspose.Imaging i stora projekt?**
-   - Optimera resursanvändningen genom att hantera minne effektivt och följa .NET-riktlinjer.
+**Hur ställer jag in bildrutans längd endast för specifika bildrutor?**  
+Använda `((GifFrameBlock)image.Pages[frameIndex]).FrameTime = milliseconds;` att rikta in sig på enskilda ramar.
+
+**Kan jag använda Aspose.Imaging utan licens från början?**  
+Ja, börja med en gratis provperiod och skaffa senare en tillfällig eller fullständig licens efter behov.
+
+**Vilka är fördelarna med att ställa in loopantal i GIF-filer?**  
+Det ger exakt kontroll över hur länge animationer spelas upp, vilket är användbart för repetitiva visuella signaler.
+
+**Är det möjligt att radera filer programmatiskt efter bearbetning?**  
+Ja, kontrollera filens existens och användning `File.Delete()` att ta bort dem automatiskt.
+
+**Vad bör jag tänka på för prestanda när jag använder Aspose.Imaging i stora projekt?**  
+Optimera resursanvändningen genom att hantera minne effektivt och följa .NET-riktlinjer.
 
 ## Resurser
 

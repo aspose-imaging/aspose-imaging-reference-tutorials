@@ -206,11 +206,14 @@ This tutorial has guided you through implementing image loading and saving with 
 
 ## FAQ Section
 
-1. **What is the difference between image loading and saving progress events?**
-   - Image loading progress events track reading an image from disk, while saving progress events monitor writing to a file.
-2. **How can I customize JPEG quality during save operations?**
-   - Modify the `Quality` property in `JpegOptions` when calling the `Save` method.
-3. **What is Aspose.Imaging for .NET used for?**
-   - It's a powerful library for various image processing tasks, including format conversion, editing, and metadata manipulation.
-4. **Can I use Aspose.Imaging in a commercial project?**
-   - Yes, after purchasing a license. You can request a temporary license for evaluation.
+**What is the difference between image loading and saving progress events?**  
+Image loading progress events track reading an image from disk, while saving progress events monitor writing to a file.
+
+**How can I customize JPEG quality during save operations?**  
+Modify the `Quality` property in `JpegOptions` when calling the `Save` method.
+
+**What is Aspose.Imaging for .NET used for?**  
+It's a powerful library for various image processing tasks, including format conversion, editing, and metadata manipulation.
+
+**Can I use Aspose.Imaging in a commercial project?**  
+Yes, after purchasing a license. You can request a temporary license for evaluation.

@@ -150,7 +150,9 @@ Sie beherrschen nun die Implementierung der automatischen Bildmaskierung mit Asp
 Entdecken Sie weitere Funktionen von Aspose.Imaging, wie z. B. die Bildkonvertierung und -bearbeitung. Erwägen Sie die Integration in größere Systeme, um das volle Potenzial auszuschöpfen.
 Bereit, es auszuprobieren? Implementieren Sie diese Schritte in Ihren Projekten und erleben Sie die Leistungsfähigkeit der automatisierten Bildmaskierung mit Aspose.Imaging für .NET!
 ## FAQ-Bereich
-1. **Was ist der Hauptzweck der automatischen Bildmaskierung in .NET-Anwendungen?**
-   Die automatische Bildmaskierung hilft dabei, Vordergrund und Hintergrund zu trennen, ideal für Produktbilder im E-Commerce.
-2. **Wie optimiere ich die Leistung bei der Verwendung von Aspose.Imaging für .NET?**
-   Verwalten Sie Ressourcen effizient und ziehen Sie die Parallelverarbeitung in Betracht, um mehrere Aufgaben gleichzeitig zu erledigen.
+
+**Was ist der Hauptzweck der automatischen Bildmaskierung in .NET-Anwendungen?**  
+Die automatische Bildmaskierung hilft dabei, Vordergrund und Hintergrund zu trennen, ideal für Produktbilder im E-Commerce.
+
+**Wie optimiere ich die Leistung bei der Verwendung von Aspose.Imaging für .NET?**  
+Verwalten Sie Ressourcen effizient und ziehen Sie die Parallelverarbeitung in Betracht, um mehrere Aufgaben gleichzeitig zu erledigen.

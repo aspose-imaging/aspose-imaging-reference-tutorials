@@ -179,20 +179,20 @@ Bu eğitimde, CDR dosyalarını yüklemek ve bunları çok sayfalı PSD'ler olar
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Imaging nedir?**
-   - Java uygulamalarında gelişmiş işlemlere olanak tanıyan, çeşitli dosya formatlarını destekleyen güçlü bir görüntü işleme kütüphanesi.
+**Java için Aspose.Imaging nedir?**  
+Java uygulamalarında gelişmiş işlemlere olanak tanıyan, çeşitli dosya formatlarını destekleyen güçlü bir görüntü işleme kütüphanesi.
 
-2. **Aspose.Imaging ile lisanslama sorunlarını nasıl çözebilirim?**
-   - Geçici bir lisans başvurusunda bulunarak ücretsiz denemeye başlayabilirsiniz. [Aspose web sitesi](https://purchase.aspose.com/temporary-license/).
+**Aspose.Imaging ile lisanslama sorunlarını nasıl çözebilirim?**  
+Geçici bir lisans başvurusunda bulunarak ücretsiz denemeye başlayabilirsiniz. [Aspose web sitesi](https://purchase.aspose.com/temporary-license/).
 
-3. **Aspose.Imaging çok büyük resimleri işleyebilir mi?**
-   - Evet, ancak bellek kullanımını etkili bir şekilde yönetmek için iş akışınızı optimize etmeyi düşünün.
+**Aspose.Imaging çok büyük resimleri işleyebilir mi?**  
+Evet, ancak bellek kullanımını etkili bir şekilde yönetmek için iş akışınızı optimize etmeyi düşünün.
 
-4. **Aspose.Imaging dönüştürme için diğer dosya biçimlerini destekliyor mu?**
-   - Kesinlikle! CDR ve PSD'nin ötesinde geniş bir yelpazede görüntü formatlarını destekler.
+**Aspose.Imaging dönüştürme için diğer dosya biçimlerini destekliyor mu?**  
+Kesinlikle! CDR ve PSD'nin ötesinde geniş bir yelpazede görüntü formatlarını destekler.
 
-5. **Resimlerin yüklenmesi veya kaydedilmesiyle ilgili sorunları nasıl giderebilirim?**
-   - Kontrol et [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14) Ortak çözümler için kütüphane sürümünüzün güncel olduğundan emin olun.
+**Resimlerin yüklenmesi veya kaydedilmesiyle ilgili sorunları nasıl giderebilirim?**  
+Kontrol et [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14) Ortak çözümler için kütüphane sürümünüzün güncel olduğundan emin olun.
 
 ## Kaynaklar
 

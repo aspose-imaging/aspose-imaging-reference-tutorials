@@ -111,20 +111,20 @@ Para aprimorar ainda mais seu conhecimento, explore outros recursos oferecidos p
 
 ## Seção de perguntas frequentes
 
-1. **O que é correção gama?**
-   - A correção gama ajusta o brilho e o contraste das imagens para melhor clareza visual.
+**O que é correção gama?**  
+A correção gama ajusta o brilho e o contraste das imagens para melhor clareza visual.
 
-2. **Como instalo o Aspose.Imaging?**
-   - Use o .NET CLI, o Gerenciador de Pacotes ou a interface do usuário do NuGet, conforme descrito neste guia.
+**Como instalo o Aspose.Imaging?**  
+Use o .NET CLI, o Gerenciador de Pacotes ou a interface do usuário do NuGet, conforme descrito neste guia.
 
-3. **Posso ajustar outras propriedades da imagem além do gama?**
-   - Sim, o Aspose.Imaging oferece vários métodos para manipular atributos de imagem.
+**Posso ajustar outras propriedades da imagem além do gama?**  
+Sim, o Aspose.Imaging oferece vários métodos para manipular atributos de imagem.
 
-4. **Quais são as opções de licença para o Aspose.Imaging?**
-   - As opções incluem um teste gratuito, licenças temporárias e compra integral.
+**Quais são as opções de licença para o Aspose.Imaging?**  
+As opções incluem um teste gratuito, licenças temporárias e compra integral.
 
-5. **Como posso otimizar o desempenho ao processar várias imagens?**
-   - Considere usar tarefas paralelas e práticas eficientes de manuseio de arquivos.
+**Como posso otimizar o desempenho ao processar várias imagens?**  
+Considere usar tarefas paralelas e práticas eficientes de manuseio de arquivos.
 
 ## Recursos
 

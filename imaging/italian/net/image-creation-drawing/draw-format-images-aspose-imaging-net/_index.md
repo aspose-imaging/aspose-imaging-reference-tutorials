@@ -137,16 +137,20 @@ In questa guida, hai esplorato come disegnare rettangoli su un'immagine utilizza
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Imaging?**
-   - Una potente libreria per l'elaborazione delle immagini nelle applicazioni .NET.
-2. **Come faccio a installare Aspose.Imaging per .NET?**
-   - Utilizzare NuGet Package Manager, .NET CLI o Package Manager Console come mostrato sopra.
-3. **Posso utilizzare Aspose.Imaging gratuitamente?**
-   - Sì, è disponibile una versione di prova con funzionalità limitate.
-4. **Quali formati di immagine supporta Aspose.Imaging?**
-   - Supporta un'ampia gamma di formati, tra cui BMP, PNG, JPEG e altri.
-5. **Come posso ottimizzare le prestazioni durante l'elaborazione delle immagini?**
-   - Seguire le best practice per la gestione della memoria e prendere in considerazione l'utilizzo di tecniche di programmazione parallela.
+**Che cos'è Aspose.Imaging?**  
+Una potente libreria per l'elaborazione delle immagini nelle applicazioni .NET.
+
+**Come faccio a installare Aspose.Imaging per .NET?**  
+Utilizzare NuGet Package Manager, .NET CLI o Package Manager Console come mostrato sopra.
+
+**Posso utilizzare Aspose.Imaging gratuitamente?**  
+Sì, è disponibile una versione di prova con funzionalità limitate.
+
+**Quali formati di immagine supporta Aspose.Imaging?**  
+Supporta un'ampia gamma di formati, tra cui BMP, PNG, JPEG e altri.
+
+**Come posso ottimizzare le prestazioni durante l'elaborazione delle immagini?**  
+Seguire le best practice per la gestione della memoria e prendere in considerazione l'utilizzo di tecniche di programmazione parallela.
 
 ## Risorse
 - [Documentazione di Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

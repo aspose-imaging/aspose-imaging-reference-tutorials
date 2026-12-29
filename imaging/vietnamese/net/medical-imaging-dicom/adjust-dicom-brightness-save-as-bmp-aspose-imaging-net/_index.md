@@ -156,20 +156,20 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng chỉnh sửa 
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi có thể điều chỉnh các thuộc tính khác của hình ảnh ngoài độ sáng không?**
-- Có, Aspose.Imaging for .NET hỗ trợ nhiều thao tác chỉnh sửa hình ảnh bao gồm điều chỉnh độ tương phản và thay đổi kích thước.
+**Câu hỏi 1: Tôi có thể điều chỉnh các thuộc tính khác của hình ảnh ngoài độ sáng không?**  
+Có, Aspose.Imaging for .NET hỗ trợ nhiều thao tác chỉnh sửa hình ảnh bao gồm điều chỉnh độ tương phản và thay đổi kích thước.
 
-**Câu hỏi 2: Làm thế nào để xử lý các tệp DICOM lớn một cách hiệu quả?**
-- Sử dụng các biện pháp quản lý bộ nhớ hiệu quả như loại bỏ các đối tượng và luồng sau khi sử dụng và cân nhắc xử lý hình ảnh theo từng phần nếu có thể.
+**Câu hỏi 2: Làm thế nào để xử lý các tệp DICOM lớn một cách hiệu quả?**  
+Sử dụng các biện pháp quản lý bộ nhớ hiệu quả như loại bỏ các đối tượng và luồng sau khi sử dụng và cân nhắc xử lý hình ảnh theo từng phần nếu có thể.
 
-**Câu hỏi 3: Những hàm ý về cấp phép đối với các dự án thương mại sử dụng Aspose.Imaging là gì?**
-- Đối với mục đích thương mại, bạn sẽ cần mua giấy phép. Giấy phép dùng thử cho phép đánh giá nhưng có giới hạn.
+**Câu hỏi 3: Những hàm ý về cấp phép đối với các dự án thương mại sử dụng Aspose.Imaging là gì?**  
+Đối với mục đích thương mại, bạn sẽ cần mua giấy phép. Giấy phép dùng thử cho phép đánh giá nhưng có giới hạn.
 
-**Câu hỏi 4: Tôi có được hỗ trợ nếu gặp vấn đề không?**
-- Có, Aspose cung cấp diễn đàn cộng đồng và các tùy chọn hỗ trợ chuyên nghiệp. Truy cập [trang hỗ trợ](https://forum.aspose.com/c/imaging/14) để biết thêm thông tin.
+**Câu hỏi 4: Tôi có được hỗ trợ nếu gặp vấn đề không?**  
+Có, Aspose cung cấp diễn đàn cộng đồng và các tùy chọn hỗ trợ chuyên nghiệp. Truy cập [trang hỗ trợ](https://forum.aspose.com/c/imaging/14) để biết thêm thông tin.
 
-**Câu hỏi 5: Tôi có thể tích hợp chức năng này vào ứng dụng web không?**
-- Hoàn toàn đúng! Thư viện này tương thích với các nền tảng .NET được sử dụng trong các ứng dụng web, cho phép tích hợp liền mạch.
+**Câu hỏi 5: Tôi có thể tích hợp chức năng này vào ứng dụng web không?**  
+Hoàn toàn đúng! Thư viện này tương thích với các nền tảng .NET được sử dụng trong các ứng dụng web, cho phép tích hợp liền mạch.
 
 ## Tài nguyên
 

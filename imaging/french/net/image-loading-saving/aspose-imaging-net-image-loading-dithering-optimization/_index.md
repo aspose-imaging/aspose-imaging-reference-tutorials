@@ -137,16 +137,20 @@ Prêt à vous lancer ? Lancez-vous dans la mise en œuvre de ces solutions et c
 
 ## Section FAQ
 
-1. **Qu'est-ce que l'optimisation de la mémoire dans le chargement d'images ?**
-   - Il s’agit de définir des limites sur l’utilisation de la mémoire pendant le traitement de l’image pour améliorer l’efficacité.
-2. **Comment le tramage améliore-t-il la qualité de l’image ?**
-   - Le tramage permet de simuler des couleurs non présentes dans la palette de l'image, améliorant ainsi la fidélité visuelle.
-3. **Puis-je utiliser Aspose.Imaging pour des projets commerciaux ?**
-   - Oui, mais vous avez besoin d’une licence valide pour une utilisation à long terme.
-4. **Quels sont les problèmes courants lors du chargement d’images avec des contraintes de mémoire ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects et des tailles de mémoire tampon insuffisantes.
-5. **Comment résoudre les erreurs de tramage dans Aspose.Imaging ?**
-   - Assurez-vous que le format d’image prend en charge les transformations de couleurs prévues et vérifiez la compatibilité de l’algorithme.
+**Qu'est-ce que l'optimisation de la mémoire dans le chargement d'images ?**  
+Il s’agit de définir des limites sur l’utilisation de la mémoire pendant le traitement de l’image pour améliorer l’efficacité.
+
+**Comment le tramage améliore-t-il la qualité de l’image ?**  
+Le tramage permet de simuler des couleurs non présentes dans la palette de l'image, améliorant ainsi la fidélité visuelle.
+
+**Puis-je utiliser Aspose.Imaging pour des projets commerciaux ?**  
+Oui, mais vous avez besoin d’une licence valide pour une utilisation à long terme.
+
+**Quels sont les problèmes courants lors du chargement d’images avec des contraintes de mémoire ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects et des tailles de mémoire tampon insuffisantes.
+
+**Comment résoudre les erreurs de tramage dans Aspose.Imaging ?**  
+Assurez-vous que le format d’image prend en charge les transformations de couleurs prévues et vérifiez la compatibilité de l’algorithme.
 
 ## Ressources
 - **Documentation:** [Documentation d'Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

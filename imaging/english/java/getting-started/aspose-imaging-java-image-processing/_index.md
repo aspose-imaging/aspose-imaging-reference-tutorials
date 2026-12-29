@@ -174,20 +174,20 @@ Ready to take your image processing skills to the next level? Try implementing t
 
 ## FAQ Section
 
-1. **How do I handle large images without running out of memory?**
-   - Use `setBufferSizeHint()` to manage memory usage effectively.
+**How do I handle large images without running out of memory?**  
+Use `setBufferSizeHint()` to manage memory usage effectively.
 
-2. **Can Aspose.Imaging be used for batch processing?**
-   - Yes, you can loop through multiple files and apply the same processing steps.
+**Can Aspose.Imaging be used for batch processing?**  
+Yes, you can loop through multiple files and apply the same processing steps.
 
-3. **What are the benefits of using FloydSteinberg dithering?**
-   - It reduces color banding and creates smoother gradients in images.
+**What are the benefits of using FloydSteinberg dithering?**  
+It reduces color banding and creates smoother gradients in images.
 
-4. **Is Aspose.Imaging suitable for real-time applications?**
-   - While optimized for performance, consider resource constraints when used in real-time scenarios.
+**Is Aspose.Imaging suitable for real-time applications?**  
+While optimized for performance, consider resource constraints when used in real-time scenarios.
 
-5. **How do I obtain a temporary license for testing?**
-   - Visit the [Aspose website](https://purchase.aspose.com/temporary-license/) to request a temporary license.
+**How do I obtain a temporary license for testing?**  
+Visit the [Aspose website](https://purchase.aspose.com/temporary-license/) to request a temporary license.
 
 ## Resources
 

@@ -190,20 +190,20 @@ Aspose.Imaging for .NET'i kullanarak, görüntüleri verimli bir şekilde yükle
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for .NET nedir?**
-   - .NET uygulamalarında görüntü işleme için güçlü bir kütüphane olup, görüntüleri yükleme, önbelleğe alma, düzenleme ve kaydetme gibi geniş bir yelpazede işlevsellik sunar.
+**Aspose.Imaging for .NET nedir?**  
+.NET uygulamalarında görüntü işleme için güçlü bir kütüphane olup, görüntüleri yükleme, önbelleğe alma, düzenleme ve kaydetme gibi geniş bir yelpazede işlevsellik sunar.
 
-2. **Önbelleğe alma performansı nasıl artırır?**
-   - Önbelleğe alma, görüntü verilerini bellekte depolar ve böylece sonraki erişimlerde verilerin diskten yeniden yüklenmesine gerek kalmaz, böylece işlemler hızlanır.
+**Önbelleğe alma performansı nasıl artırır?**  
+Önbelleğe alma, görüntü verilerini bellekte depolar ve böylece sonraki erişimlerde verilerin diskten yeniden yüklenmesine gerek kalmaz, böylece işlemler hızlanır.
 
-3. **Gri tonlamalı görüntülerde gama ayarlarını düzenleyebilir miyim?**
-   - Evet, değişiklikler öncelikli olarak RGB kanallarını etkileyecektir; ancak yine de ihtiyaç duyduğunuzda parlaklık ve kontrastı ayarlayabilirsiniz.
+**Gri tonlamalı görüntülerde gama ayarlarını düzenleyebilir miyim?**  
+Evet, değişiklikler öncelikli olarak RGB kanallarını etkileyecektir; ancak yine de ihtiyaç duyduğunuzda parlaklık ve kontrastı ayarlayabilirsiniz.
 
-4. **Aspose.Imaging dosyaları kaydetmek için hangi formatları destekler?**
-   - JPEG, PNG, BMP, TIFF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
+**Aspose.Imaging dosyaları kaydetmek için hangi formatları destekler?**  
+JPEG, PNG, BMP, TIFF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
 
-5. **Aspose.Imaging için ücretsiz deneme sürümü mevcut mu?**
-   - Evet, bir ile başlayabilirsiniz [ücretsiz deneme](https://releases.aspose.com/imaging/net/) Satın almadan önce özelliklerini keşfetmek için.
+**Aspose.Imaging için ücretsiz deneme sürümü mevcut mu?**  
+Evet, bir ile başlayabilirsiniz [ücretsiz deneme](https://releases.aspose.com/imaging/net/) Satın almadan önce özelliklerini keşfetmek için.
 
 ## Kaynaklar
 

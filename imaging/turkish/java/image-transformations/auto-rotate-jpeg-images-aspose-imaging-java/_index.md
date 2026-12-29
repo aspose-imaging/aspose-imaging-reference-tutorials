@@ -157,20 +157,20 @@ Bir sonraki zorluğa hazır mısınız? Bu teknikleri uygulayın ve üretkenliğ
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Imaging'i nasıl yüklerim?**
-   - "Kurulum" bölümündeki Maven veya Gradle kurulum talimatlarını izleyin.
+**Java için Aspose.Imaging'i nasıl yüklerim?**  
+"Kurulum" bölümündeki Maven veya Gradle kurulum talimatlarını izleyin.
 
-2. **Aspose.Imaging'i diğer görüntü formatlarıyla birlikte kullanabilir miyim?**
-   - Evet, Aspose.Imaging JPEG'in ötesinde çok çeşitli formatları destekler.
+**Aspose.Imaging'i diğer görüntü formatlarıyla birlikte kullanabilir miyim?**  
+Evet, Aspose.Imaging JPEG'in ötesinde çok çeşitli formatları destekler.
 
-3. **Bir resim otomatik olarak düzgün dönmüyorsa ne yapmalıyım?**
-   - EXIF yönlendirme verilerinin mevcut ve doğru olduğundan emin olun; gerekirse dönüş açısını manuel olarak ayarlayın.
+**Bir resim otomatik olarak düzgün dönmüyorsa ne yapmalıyım?**  
+EXIF yönlendirme verilerinin mevcut ve doğru olduğundan emin olun; gerekirse dönüş açısını manuel olarak ayarlayın.
 
-4. **Aynı anda işlenebilecek görüntü sayısında bir sınır var mı?**
-   - Belirli bir sınır yoktur, ancak sistem kaynaklarınızın eş zamanlı işlem için yeterli olduğundan emin olun.
+**Aynı anda işlenebilecek görüntü sayısında bir sınır var mı?**  
+Belirli bir sınır yoktur, ancak sistem kaynaklarınızın eş zamanlı işlem için yeterli olduğundan emin olun.
 
-5. **Geçici ehliyet nasıl alınır?**
-   - Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Bir tane edinme talimatları için.
+**Geçici ehliyet nasıl alınır?**  
+Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Bir tane edinme talimatları için.
 
 ## Kaynaklar
 

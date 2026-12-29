@@ -136,16 +136,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menambahkan tanda air 
 - Integrasikan tanda air ke dalam alur kerja otomatis.
 
 ## Bagian FAQ (H2)
-1. **Bisakah saya menggunakan font khusus untuk tanda air?**
-   - Ya, pastikan font khusus terpasang di komputer Anda untuk menghindari kesalahan saat rendering.
-2. **Bagaimana cara mengubah opasitas tanda air saya?**
-   - Sesuaikan `Opacity` milik `SolidBrush` Objek yang digunakan untuk menggambar teks.
-3. **Bisakah saya menambahkan logo sebagai tanda air dan bukan teks?**
-   - Tentu saja, gunakan gambar untuk tanda air Anda dengan memuatnya dan menggunakan operasi grafis untuk meletakkannya pada gambar utama Anda.
-4. **Bisakah saya menerapkan tanda air ke beberapa gambar sekaligus?**
-   - Ya, lakukan pengulangan melalui direktori gambar dan terapkan logika yang sama dalam setiap iterasi.
-5. **Apa yang harus saya lakukan jika tanda air saya tampak terdistorsi?**
-   - Periksa pengaturan DPI atau gunakan font berbasis vektor untuk tampilan yang lebih jelas pada berbagai ukuran gambar.
+
+**Bisakah saya menggunakan font khusus untuk tanda air?**  
+Ya, pastikan font khusus terpasang di komputer Anda untuk menghindari kesalahan saat rendering.
+
+**Bagaimana cara mengubah opasitas tanda air saya?**  
+Sesuaikan `Opacity` milik `SolidBrush` Objek yang digunakan untuk menggambar teks.
+
+**Bisakah saya menambahkan logo sebagai tanda air dan bukan teks?**  
+Tentu saja, gunakan gambar untuk tanda air Anda dengan memuatnya dan menggunakan operasi grafis untuk meletakkannya pada gambar utama Anda.
+
+**Bisakah saya menerapkan tanda air ke beberapa gambar sekaligus?**  
+Ya, lakukan pengulangan melalui direktori gambar dan terapkan logika yang sama dalam setiap iterasi.
+
+**Apa yang harus saya lakukan jika tanda air saya tampak terdistorsi?**  
+Periksa pengaturan DPI atau gunakan font berbasis vektor untuk tampilan yang lebih jelas pada berbagai ukuran gambar.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/)

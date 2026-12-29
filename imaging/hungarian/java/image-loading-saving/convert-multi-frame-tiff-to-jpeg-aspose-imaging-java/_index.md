@@ -229,20 +229,20 @@ Készen állsz a megoldás bevezetésére? Próbáld ki, és nézd meg, hogyan j
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging Java-hoz?**  
-   Ez egy átfogó könyvtár, amelyet Java alkalmazásokban történő robusztus képszerkesztésre terveztek, és számos formátumot támogat, beleértve a TIFF-et és a JPEG-et is.
+**Mi az Aspose.Imaging Java-hoz?**  
+Ez egy átfogó könyvtár, amelyet Java alkalmazásokban történő robusztus képszerkesztésre terveztek, és számos formátumot támogat, beleértve a TIFF-et és a JPEG-et is.
 
-2. **Konvertálhatok más képformátumokat az Aspose.Imaging segítségével?**  
-   Igen, az Aspose.Imaging a TIFF és JPEG formátumokon túl számos formátumot támogat, például a PNG-t, BMP-t, GIF-et és egyebeket.
+**Konvertálhatok más képformátumokat az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging a TIFF és JPEG formátumokon túl számos formátumot támogat, például a PNG-t, BMP-t, GIF-et és egyebeket.
 
-3. **Milyen rendszerkövetelmények vannak az Aspose.Imaging használatához Java-ban?**  
-   A függvénykönyvtár hatékony működéséhez Java 8 vagy újabb verzió szükséges.
+**Milyen rendszerkövetelmények vannak az Aspose.Imaging használatához Java-ban?**  
+A függvénykönyvtár hatékony működéséhez Java 8 vagy újabb verzió szükséges.
 
-4. **Hogyan kezelhetek nagy TIFF fájlokat memóriaproblémák nélkül?**  
-   Egyszerre egy képkockát dolgozzon fel, és győződjön meg arról, hogy a JVM elegendő heap tárhellyel rendelkezik a nagyobb képek hatékony kezeléséhez.
+**Hogyan kezelhetek nagy TIFF fájlokat memóriaproblémák nélkül?**  
+Egyszerre egy képkockát dolgozzon fel, és győződjön meg arról, hogy a JVM elegendő heap tárhellyel rendelkezik a nagyobb képek hatékony kezeléséhez.
 
-5. **Van támogatás több TIFF fájl kötegelt feldolgozásához?**  
-   Természetesen! Végigmehetsz több TIFF fájlt tartalmazó könyvtárakon, és sorban alkalmazhatod ugyanazt a konverziós logikát minden fájlra.
+**Van támogatás több TIFF fájl kötegelt feldolgozásához?**  
+Természetesen! Végigmehetsz több TIFF fájlt tartalmazó könyvtárakon, és sorban alkalmazhatod ugyanazt a konverziós logikát minden fájlra.
 
 ## Erőforrás
 

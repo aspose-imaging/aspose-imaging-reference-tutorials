@@ -142,16 +142,20 @@ In this guide, you explored how to draw rectangles on an image using **Aspose.Im
 
 ## FAQ Section
 
-1. **What is Aspose.Imaging?**
-   - A powerful library for image processing in .NET applications.
-2. **How do I install Aspose.Imaging for .NET?**
-   - Use NuGet Package Manager, .NET CLI, or the Package Manager Console as shown above.
-3. **Can I use Aspose.Imaging for free?**
-   - Yes, a trial version is available with limited features.
-4. **What image formats does Aspose.Imaging support?**
-   - It supports a wide range of formats including BMP, PNG, JPEG, and more.
-5. **How can I optimize performance when processing images?**
-   - Follow best practices for memory management and consider using parallel programming techniques.
+**What is Aspose.Imaging?**  
+A powerful library for image processing in .NET applications.
+
+**How do I install Aspose.Imaging for .NET?**  
+Use NuGet Package Manager, .NET CLI, or the Package Manager Console as shown above.
+
+**Can I use Aspose.Imaging for free?**  
+Yes, a trial version is available with limited features.
+
+**What image formats does Aspose.Imaging support?**  
+It supports a wide range of formats including BMP, PNG, JPEG, and more.
+
+**How can I optimize performance when processing images?**  
+Follow best practices for memory management and consider using parallel programming techniques.
 
 ## Resources
 - [Aspose.Imaging .NET Documentation](https://reference.aspose.com/imaging/net/)

@@ -131,20 +131,20 @@ Készen állsz a képek konvertálására .NET alkalmazásaidban? Próbáld ki m
 
 ## GYIK szekció
 
-**1. Mi az Aspose.Imaging .NET-hez?**
-- Egy olyan függvénykönyvtár, amely lehetővé teszi a fejlesztők számára, hogy képfeldolgozási feladatokat, beleértve a formátumkonverziókat is, kezeljenek .NET-alkalmazásaikon belül.
+**1. Mi az Aspose.Imaging .NET-hez?**  
+Egy olyan függvénykönyvtár, amely lehetővé teszi a fejlesztők számára, hogy képfeldolgozási feladatokat, beleértve a formátumkonverziókat is, kezeljenek .NET-alkalmazásaikon belül.
 
-**2. Hogyan telepítsem az Aspose.Imaging-et?**
-- Telepítheted a NuGet csomagkezelőn vagy a .NET parancssori felületén keresztül. `dotnet add package Aspose.Imaging`.
+**2. Hogyan telepítsem az Aspose.Imaging-et?**  
+Telepítheted a NuGet csomagkezelőn vagy a .NET parancssori felületén keresztül. `dotnet add package Aspose.Imaging`.
 
-**3. Konvertálhatok BMP-től eltérő képeket PNG-vé?**
-- Igen, az Aspose.Imaging számos képformátumot támogat a konvertáláshoz.
+**3. Konvertálhatok BMP-től eltérő képeket PNG-vé?**  
+Igen, az Aspose.Imaging számos képformátumot támogat a konvertáláshoz.
 
-**4. Szükségem van licencre az Aspose.Imaging éles környezetben való használatához?**
-- Kereskedelmi alkalmazásokhoz vásárolt vagy ideiglenes licencre lesz szüksége.
+**4. Szükségem van licencre az Aspose.Imaging éles környezetben való használatához?**  
+Kereskedelmi alkalmazásokhoz vásárolt vagy ideiglenes licencre lesz szüksége.
 
-**5. Milyen gyakori problémák merülnek fel az Aspose.Imaging használatával kapcsolatban?**
-- Gyakori problémák lehetnek a helytelen fájlelérési utak és a licencelési hibák; a zökkenőmentes működés érdekében győződjön meg arról, hogy mindkettő megfelelően van beállítva.
+**5. Milyen gyakori problémák merülnek fel az Aspose.Imaging használatával kapcsolatban?**  
+Gyakori problémák lehetnek a helytelen fájlelérési utak és a licencelési hibák; a zökkenőmentes működés érdekében győződjön meg arról, hogy mindkettő megfelelően van beállítva.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Imaging .NET dokumentáció](https://reference.aspose.com/imaging/net/)

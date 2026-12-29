@@ -152,20 +152,20 @@ Kami menganjurkan Anda untuk mencoba menerapkan solusi ini dan menjelajahi fungs
 
 ## Bagian FAQ (H2)
 
-**1. Berapa versi Java minimum yang diperlukan untuk Aspose.Imaging?**
-- Anda memerlukan setidaknya Java 8 untuk menggunakan Aspose.Imaging untuk Java secara efektif.
+**1. Berapa versi Java minimum yang diperlukan untuk Aspose.Imaging?**  
+Anda memerlukan setidaknya Java 8 untuk menggunakan Aspose.Imaging untuk Java secara efektif.
 
-**2. Bagaimana saya dapat menangani pengecualian saat pemuatan gambar gagal?**
-- Gunakan blok try-catch di sekitar kode pemuatan gambar Anda untuk menangkap dan menanggapi pengecualian apa pun.
+**2. Bagaimana saya dapat menangani pengecualian saat pemuatan gambar gagal?**  
+Gunakan blok try-catch di sekitar kode pemuatan gambar Anda untuk menangkap dan menanggapi pengecualian apa pun.
 
-**3. Dapatkah saya memuat gambar dari URL menggunakan Aspose.Imaging?**
-- Ya, tetapi Anda perlu mengunduh gambar terlebih dahulu karena Aspose.Imaging beroperasi pada jalur berkas.
+**3. Dapatkah saya memuat gambar dari URL menggunakan Aspose.Imaging?**  
+Ya, tetapi Anda perlu mengunduh gambar terlebih dahulu karena Aspose.Imaging beroperasi pada jalur berkas.
 
-**4. Apakah ada dukungan untuk pemrosesan batch beberapa gambar sekaligus?**
-- Meskipun pemuatan individual mudah dilakukan, pertimbangkan skrip atau loop khusus untuk menangani banyak berkas secara efisien.
+**4. Apakah ada dukungan untuk pemrosesan batch beberapa gambar sekaligus?**  
+Meskipun pemuatan individual mudah dilakukan, pertimbangkan skrip atau loop khusus untuk menangani banyak berkas secara efisien.
 
-**5. Di mana saya dapat menemukan tutorial lanjutan tentang Aspose.Imaging?**
-- Mengunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/java/) untuk panduan dan contoh yang lengkap.
+**5. Di mana saya dapat menemukan tutorial lanjutan tentang Aspose.Imaging?**  
+Mengunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/java/) untuk panduan dan contoh yang lengkap.
 
 ## Sumber daya
 

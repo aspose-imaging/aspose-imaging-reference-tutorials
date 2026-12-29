@@ -201,20 +201,20 @@ new File(outDir + "/output.dcm").delete();
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Imaging for Java？**
-   - 一个强大的库，允许在 Java 应用程序中操作各种图像格式，包括 DICOM。
+**什么是 Aspose.Imaging for Java？**  
+一个强大的库，允许在 Java 应用程序中操作各种图像格式，包括 DICOM。
 
-2. **如何开始使用 Aspose.Imaging for Java？**
-   - 通过 Maven 或 Gradle 将其作为依赖项包含在内，从其下载 JAR [发布页面](https://releases.aspose.com/imaging/java/)，并相应地设置您的开发环境。
+**如何开始使用 Aspose.Imaging for Java？**  
+通过 Maven 或 Gradle 将其作为依赖项包含在内，从其下载 JAR [发布页面](https://releases.aspose.com/imaging/java/)，并相应地设置您的开发环境。
 
-3. **我可以向 DICOM 图像添加任何类型的元数据吗？**
-   - 是的，您可以使用 DicomPackage 类自定义和添加各种类型的 XMP 元数据。
+**我可以向 DICOM 图像添加任何类型的元数据吗？**  
+是的，您可以使用 DicomPackage 类自定义和添加各种类型的 XMP 元数据。
 
-4. **使用 Java 处理 DICOM 文件时有哪些常见问题？**
-   - 文件格式兼容性并确保正确处理图像对象以避免内存泄漏。
+**使用 Java 处理 DICOM 文件时有哪些常见问题？**  
+文件格式兼容性并确保正确处理图像对象以避免内存泄漏。
 
-5. **Aspose.Imaging for Java 可以免费使用吗？**
-   - 它提供试用版，但您需要购买许可证才能用于生产用途。 
+**Aspose.Imaging for Java 可以免费使用吗？**  
+它提供试用版，但您需要购买许可证才能用于生产用途。 
 
 ## 资源
 

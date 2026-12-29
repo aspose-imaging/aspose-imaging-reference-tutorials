@@ -128,16 +128,21 @@ Bây giờ bạn đã nắm vững những điều cơ bản về việc tạo t
 Sẵn sàng khám phá thêm? Hãy thử triển khai giải pháp trong một tình huống thực tế!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Imaging dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ cho phép các nhà phát triển thao tác với các định dạng hình ảnh, bao gồm cả tệp PSD.
-2. **Tôi có thể sử dụng Aspose.Imaging cho các dự án thương mại không?**
-   - Có, nhưng bạn sẽ cần phải có được giấy phép phù hợp từ [Đặt ra](https://purchase.aspose.com/buy).
-3. **Làm thế nào để giảm kích thước tệp PSD bằng Aspose.Imaging?**
-   - Sử dụng nén RLE và màu được lập chỉ mục để giảm thiểu kích thước tệp một cách hiệu quả.
-4. **Một số giải pháp thay thế cho Aspose.Imaging cho .NET là gì?**
-   - Hãy cân nhắc sử dụng các thư viện như ImageMagick hoặc Magick.NET, tùy thuộc vào nhu cầu cụ thể của bạn.
-5. **Làm thế nào tôi có thể xử lý hình ảnh lớn bằng Aspose.Imaging?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách sắp xếp các đối tượng hợp lý và sử dụng các phương pháp nén hiệu quả.
+
+**Aspose.Imaging dành cho .NET là gì?**  
+Một thư viện mạnh mẽ cho phép các nhà phát triển thao tác với các định dạng hình ảnh, bao gồm cả tệp PSD.
+
+**Tôi có thể sử dụng Aspose.Imaging cho các dự án thương mại không?**  
+Có, nhưng bạn sẽ cần phải có được giấy phép phù hợp từ [Đặt ra](https://purchase.aspose.com/buy).
+
+**Làm thế nào để giảm kích thước tệp PSD bằng Aspose.Imaging?**  
+Sử dụng nén RLE và màu được lập chỉ mục để giảm thiểu kích thước tệp một cách hiệu quả.
+
+**Một số giải pháp thay thế cho Aspose.Imaging cho .NET là gì?**  
+Hãy cân nhắc sử dụng các thư viện như ImageMagick hoặc Magick.NET, tùy thuộc vào nhu cầu cụ thể của bạn.
+
+**Làm thế nào tôi có thể xử lý hình ảnh lớn bằng Aspose.Imaging?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách sắp xếp các đối tượng hợp lý và sử dụng các phương pháp nén hiệu quả.
 
 ## Tài nguyên
 - **Tài liệu:** [Aspose.Imaging cho .NET](https://reference.aspose.com/imaging/net/)

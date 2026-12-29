@@ -164,20 +164,20 @@ Som nästa steg, överväg att utforska andra ritfunktioner som tillhandahålls 
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Imaging?**
-   - Ett kraftfullt Java-bibliotek för avancerade bildbehandlingsuppgifter.
-   
-2. **Hur installerar jag Aspose.Imaging för mitt projekt?**
-   - Använd Maven, Gradle eller ladda ner direkt från den officiella webbplatsen.
-   
-3. **Kan jag använda Aspose.Imaging för kommersiella projekt?**
-   - Ja, en licens krävs för långsiktig kommersiell användning.
+**Vad är Aspose.Imaging?**  
+Ett kraftfullt Java-bibliotek för avancerade bildbehandlingsuppgifter.
 
-4. **Vilka är några vanliga problem med bildbehandling i Java?**
-   - Minnesläckor och långsam prestanda kan uppstå utan korrekt resurshantering.
+**Hur installerar jag Aspose.Imaging för mitt projekt?**  
+Använd Maven, Gradle eller ladda ner direkt från den officiella webbplatsen.
 
-5. **Hur optimerar jag bilder för webbanvändning?**
-   - Använd Aspose.Imaging för att justera upplösningen och komprimera bilder effektivt.
+**Kan jag använda Aspose.Imaging för kommersiella projekt?**  
+Ja, en licens krävs för långsiktig kommersiell användning.
+
+**Vilka är några vanliga problem med bildbehandling i Java?**  
+Minnesläckor och långsam prestanda kan uppstå utan korrekt resurshantering.
+
+**Hur optimerar jag bilder för webbanvändning?**  
+Använd Aspose.Imaging för att justera upplösningen och komprimera bilder effektivt.
 
 ## Resurser
 

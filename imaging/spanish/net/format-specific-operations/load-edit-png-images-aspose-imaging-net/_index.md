@@ -128,16 +128,21 @@ Ya ha aprendido a cargar, acceder y manipular datos de píxeles en archivos PNG 
 **Próximos pasos:** ¡Pruebe integrar estas técnicas en un proyecto del mundo real para ver cómo pueden agilizar su proceso de desarrollo!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar Aspose.Imaging para otros formatos de imagen?**
-   - Sí, admite varios formatos, incluidos JPEG, BMP, GIF y TIFF.
-2. **¿Cómo manejo las excepciones durante el procesamiento de imágenes?**
-   - Envuelva su código en bloques try-catch para gestionar posibles errores con elegancia.
-3. **¿Existe un límite en el tamaño o la resolución de la imagen al utilizar Aspose.Imaging?**
-   - La biblioteca maneja eficientemente archivos grandes, pero el rendimiento puede variar según los recursos del sistema.
-4. **¿Puedo personalizar la manipulación de píxeles más allá de los cambios de color básicos?**
-   - ¡Por supuesto! Puedes implementar algoritmos complejos para modificar los datos de píxeles según sea necesario.
-5. **¿Cómo puedo garantizar la compatibilidad entre diferentes versiones de .NET?**
-   - Consulte la documentación de Aspose.Imaging para conocer los requisitos de versión específicos y las pautas de prueba.
+
+**¿Puedo utilizar Aspose.Imaging para otros formatos de imagen?**  
+Sí, admite varios formatos, incluidos JPEG, BMP, GIF y TIFF.
+
+**¿Cómo manejo las excepciones durante el procesamiento de imágenes?**  
+Envuelva su código en bloques try-catch para gestionar posibles errores con elegancia.
+
+**¿Existe un límite en el tamaño o la resolución de la imagen al utilizar Aspose.Imaging?**  
+La biblioteca maneja eficientemente archivos grandes, pero el rendimiento puede variar según los recursos del sistema.
+
+**¿Puedo personalizar la manipulación de píxeles más allá de los cambios de color básicos?**  
+¡Por supuesto! Puedes implementar algoritmos complejos para modificar los datos de píxeles según sea necesario.
+
+**¿Cómo puedo garantizar la compatibilidad entre diferentes versiones de .NET?**  
+Consulte la documentación de Aspose.Imaging para conocer los requisitos de versión específicos y las pautas de prueba.
 
 ## Recursos
 - [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/)

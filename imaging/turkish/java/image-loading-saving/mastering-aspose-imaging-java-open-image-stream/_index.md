@@ -131,20 +131,20 @@ Bu eğitimde, Aspose.Imaging Java ile akışları kullanarak görüntüleri nas�
 
 ## SSS Bölümü
 
-1. **Görüntüleri açmak için akışları kullanmanın temel faydası nedir?**
-   - Akışlar, ara depolamaya gerek kalmadan doğrudan işleme olanak tanır, böylece zamandan ve kaynaklardan tasarruf sağlar.
-   
-2. **Aspose.Imaging'i Spring Boot gibi diğer Java framework'leriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose.Imaging'i bir Spring Boot uygulamasına entegre etmek standart bağımlılık yönetimi uygulamalarını takip eder.
+**Görüntüleri açmak için akışları kullanmanın temel faydası nedir?**  
+Akışlar, ara depolamaya gerek kalmadan doğrudan işleme olanak tanır, böylece zamandan ve kaynaklardan tasarruf sağlar.
 
-3. **Hafızanın kısıtlı olduğu ortamlarda büyük resim dosyalarını nasıl işlerim?**
-   - Bellek kullanımını optimize etmek için arabellekli akışları kullanın ve görüntüleri parçalar halinde işleyin.
+**Aspose.Imaging'i Spring Boot gibi diğer Java framework'leriyle birlikte kullanabilir miyim?**  
+Evet, Aspose.Imaging'i bir Spring Boot uygulamasına entegre etmek standart bağımlılık yönetimi uygulamalarını takip eder.
 
-4. **Aspose.Imaging for Java ile desteklenen görüntü formatları nelerdir?**
-   - Aspose.Imaging, BMP, JPEG, PNG, GIF, TIFF ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
+**Hafızanın kısıtlı olduğu ortamlarda büyük resim dosyalarını nasıl işlerim?**  
+Bellek kullanımını optimize etmek için arabellekli akışları kullanın ve görüntüleri parçalar halinde işleyin.
 
-5. **Bir görüntüyü diske kaydetmeden önce değiştirmek mümkün müdür?**
-   - Kesinlikle! Görüntüleri akışlardan yükledikten sonra düzenlemek için Aspose.Imaging'in düzenleme yöntemlerini kullanın.
+**Aspose.Imaging for Java ile desteklenen görüntü formatları nelerdir?**  
+Aspose.Imaging, BMP, JPEG, PNG, GIF, TIFF ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
+
+**Bir görüntüyü diske kaydetmeden önce değiştirmek mümkün müdür?**  
+Kesinlikle! Görüntüleri akışlardan yükledikten sonra düzenlemek için Aspose.Imaging'in düzenleme yöntemlerini kullanın.
 
 ## Kaynaklar
 

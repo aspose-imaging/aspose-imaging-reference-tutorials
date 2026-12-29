@@ -181,20 +181,20 @@ Essayez d’implémenter cette solution dans un projet dès aujourd’hui et voy
 
 ## Section FAQ (H2)
 
-1. **Comment gérer les erreurs lors du chargement d'un fichier ?**
-   - Assurez-vous que le chemin EMF est correct et accessible.
+**Comment gérer les erreurs lors du chargement d'un fichier ?**  
+Assurez-vous que le chemin EMF est correct et accessible.
 
-2. **Puis-je convertir plusieurs fichiers à la fois ?**
-   - Oui, implémentez le traitement par lots pour plus d’efficacité.
+**Puis-je convertir plusieurs fichiers à la fois ?**  
+Oui, implémentez le traitement par lots pour plus d’efficacité.
 
-3. **Quels sont les mots-clés longue traîne pour Aspose.Imaging ?**
-   - « Exemples de conversion Java Aspose.Imaging » ou « Convertir EMF en SVG en Java ».
+**Quels sont les mots-clés longue traîne pour Aspose.Imaging ?**  
+« Exemples de conversion Java Aspose.Imaging » ou « Convertir EMF en SVG en Java ».
 
-4. **Aspose.Imaging est-il gratuit ?**
-   - La bibliothèque est disponible sous une licence d'essai ; les fonctionnalités complètes nécessitent un achat.
+**Aspose.Imaging est-il gratuit ?**  
+La bibliothèque est disponible sous une licence d'essai ; les fonctionnalités complètes nécessitent un achat.
 
-5. **Où puis-je obtenir de l’aide si nécessaire ?**
-   - Visite [Forum d'assistance d'Aspose](https://forum.aspose.com/c/imaging/14) pour obtenir de l'aide.
+**Où puis-je obtenir de l’aide si nécessaire ?**  
+Visite [Forum d'assistance d'Aspose](https://forum.aspose.com/c/imaging/14) pour obtenir de l'aide.
 
 ## Ressources
 

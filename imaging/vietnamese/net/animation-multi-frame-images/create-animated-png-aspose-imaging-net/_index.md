@@ -150,16 +150,21 @@ Bây giờ bạn đã học cách tạo APNG từ một hình ảnh duy nhất b
 **Các bước tiếp theo**:Thử nghiệm các hiệu ứng hoạt hình khác nhau hoặc khám phá thêm các tính năng của thư viện Aspose.Imaging.
 
 ## Phần Câu hỏi thường gặp
-1. **APNG là gì?**
-   - PNG động hỗ trợ tính trong suốt và hoạt ảnh mượt mà mà không cần tệp video.
-2. **Làm thế nào để điều chỉnh thời gian khung hình trong APNG?**
-   - Biến đổi `DefaultFrameTime` và quản lý thời lượng của từng khung hình để kiểm soát chính xác tốc độ hoạt hình.
-3. **Aspose.Imaging có thể xử lý hình ảnh lớn không?**
-   - Có, nhưng hãy đảm bảo hệ thống của bạn có đủ tài nguyên để ngăn ngừa các vấn đề về hiệu suất.
-4. **Có thể tạo hiệu ứng động cho nhiều hình ảnh không?**
-   - Mặc dù hướng dẫn này tập trung vào một hình ảnh duy nhất, bạn có thể mở rộng logic để bao gồm nhiều khung hình từ nhiều nguồn khác nhau.
-5. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Imaging?**
-   - Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để biết các tùy chọn cấp phép và hỗ trợ.
+
+**APNG là gì?**  
+PNG động hỗ trợ tính trong suốt và hoạt ảnh mượt mà mà không cần tệp video.
+
+**Làm thế nào để điều chỉnh thời gian khung hình trong APNG?**  
+Biến đổi `DefaultFrameTime` và quản lý thời lượng của từng khung hình để kiểm soát chính xác tốc độ hoạt hình.
+
+**Aspose.Imaging có thể xử lý hình ảnh lớn không?**  
+Có, nhưng hãy đảm bảo hệ thống của bạn có đủ tài nguyên để ngăn ngừa các vấn đề về hiệu suất.
+
+**Có thể tạo hiệu ứng động cho nhiều hình ảnh không?**  
+Mặc dù hướng dẫn này tập trung vào một hình ảnh duy nhất, bạn có thể mở rộng logic để bao gồm nhiều khung hình từ nhiều nguồn khác nhau.
+
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Imaging?**  
+Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để biết các tùy chọn cấp phép và hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá thêm tại [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/).

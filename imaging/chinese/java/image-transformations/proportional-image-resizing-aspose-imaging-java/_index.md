@@ -175,20 +175,20 @@ import com.aspose.imaging.examples.Utils;
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Imaging for Java？**
-   - 它是一个强大的图像处理库，支持各种格式和操作。
-   
-2. **如何获得临时执照？**
-   - 访问 [临时执照](https://purchase.aspose.com/temporary-license/) 请求一个。
+**什么是 Aspose.Imaging for Java？**  
+它是一个强大的图像处理库，支持各种格式和操作。
 
-3. **我可以使用 Aspose.Imaging 批量调整图像大小吗？**
-   - 是的，您可以使用批处理技术有效地处理多幅图像。
+**如何获得临时执照？**  
+访问 [临时执照](https://purchase.aspose.com/temporary-license/) 请求一个。
 
-4. **使用 Aspose.Imaging 的系统要求是什么？**
-   - JDK 8 或更高版本以及兼容的 Java IDE。
+**我可以使用 Aspose.Imaging 批量调整图像大小吗？**  
+是的，您可以使用批处理技术有效地处理多幅图像。
 
-5. **如果遇到问题，我可以在哪里找到支持？**
-   - 加入 [Aspose 论坛](https://forum.aspose.com/c/imaging/14) 获得社区和官方支持。
+**使用 Aspose.Imaging 的系统要求是什么？**  
+JDK 8 或更高版本以及兼容的 Java IDE。
+
+**如果遇到问题，我可以在哪里找到支持？**  
+加入 [Aspose 论坛](https://forum.aspose.com/c/imaging/14) 获得社区和官方支持。
 
 ## 资源
 

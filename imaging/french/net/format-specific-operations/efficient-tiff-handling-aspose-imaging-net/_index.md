@@ -167,20 +167,20 @@ Essayez d’implémenter ces solutions dans vos projets dès aujourd’hui !
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging pour .NET ?**
-   - Il s'agit d'une bibliothèque puissante pour le traitement d'images dans les applications .NET, prenant en charge plusieurs formats, dont TIFF.
+**Qu'est-ce qu'Aspose.Imaging pour .NET ?**  
+Il s'agit d'une bibliothèque puissante pour le traitement d'images dans les applications .NET, prenant en charge plusieurs formats, dont TIFF.
 
-2. **Comment définir l'indication de taille de tampon lors du chargement d'une image ?**
-   - Utiliser `LoadOptions { BufferSizeHint = <size> }` en appelant `Image.Load`.
+**Comment définir l'indication de taille de tampon lors du chargement d'une image ?**  
+Utiliser `LoadOptions { BufferSizeHint = <size> }` en appelant `Image.Load`.
 
-3. **Aspose.Imaging peut-il gérer d’autres formats d’image en plus du TIFF ?**
-   - Oui, il prend en charge une large gamme de formats d'image, notamment JPEG, PNG, BMP, etc.
+**Aspose.Imaging peut-il gérer d’autres formats d’image en plus du TIFF ?**  
+Oui, il prend en charge une large gamme de formats d'image, notamment JPEG, PNG, BMP, etc.
 
-4. **Y a-t-il des frais associés à l’utilisation d’Aspose.Imaging ?**
-   - Vous pouvez commencer avec un essai gratuit, mais pour bénéficier de toutes les fonctionnalités, vous devrez peut-être acheter une licence.
+**Y a-t-il des frais associés à l’utilisation d’Aspose.Imaging ?**  
+Vous pouvez commencer avec un essai gratuit, mais pour bénéficier de toutes les fonctionnalités, vous devrez peut-être acheter une licence.
 
-5. **Quels sont les avantages de l’enregistrement d’images TIFF avec les options par défaut ?**
-   - Il garantit que vos images conservent la compatibilité et la qualité sans nécessiter de configuration approfondie.
+**Quels sont les avantages de l’enregistrement d’images TIFF avec les options par défaut ?**  
+Il garantit que vos images conservent la compatibilité et la qualité sans nécessiter de configuration approfondie.
 
 ## Ressources
 - [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/)

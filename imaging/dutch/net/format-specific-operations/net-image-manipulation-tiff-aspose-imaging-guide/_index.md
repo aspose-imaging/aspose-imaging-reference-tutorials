@@ -157,16 +157,20 @@ Je beheerst nu de basisprincipes van het laden, converteren en uitlijnen van TIF
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Imaging voor .NET?**
-   - Het is een bibliotheek voor uitgebreide beeldverwerking, inclusief formaatconversie en -manipulatie.
-2. **Mag ik Aspose.Imaging voor commerciële doeleinden gebruiken?**
-   - Ja, u kunt een licentie kopen om het zonder beperkingen commercieel te gebruiken.
-3. **Hoe verwerk ik grote afbeeldingen met Aspose.Imaging?**
-   - Optimaliseer het geheugengebruik door objecten te verwijderen en overweeg batchverwerking.
-4. **Wordt er ondersteuning geboden voor andere afbeeldingsformaten dan TIFF?**
-   - Absoluut! Aspose.Imaging ondersteunt verschillende formaten, waaronder JPEG, PNG, BMP, enzovoort.
-5. **Wat als de voornemens na een gesprek niet perfect op elkaar aansluiten? `AlignResolutions()`?**
-   - Controleer de eigenschappen van uw invoerbestand en zorg ervoor dat het voldoet aan de basisvereisten. Voor complexe problemen kunt u het ondersteuningsforum raadplegen.
+**Wat is Aspose.Imaging voor .NET?**  
+Het is een bibliotheek voor uitgebreide beeldverwerking, inclusief formaatconversie en -manipulatie.
+
+**Mag ik Aspose.Imaging voor commerciële doeleinden gebruiken?**  
+Ja, u kunt een licentie kopen om het zonder beperkingen commercieel te gebruiken.
+
+**Hoe verwerk ik grote afbeeldingen met Aspose.Imaging?**  
+Optimaliseer het geheugengebruik door objecten te verwijderen en overweeg batchverwerking.
+
+**Wordt er ondersteuning geboden voor andere afbeeldingsformaten dan TIFF?**  
+Absoluut! Aspose.Imaging ondersteunt verschillende formaten, waaronder JPEG, PNG, BMP, enzovoort.
+
+**Wat als de voornemens na een gesprek niet perfect op elkaar aansluiten? `AlignResolutions()`?**  
+Controleer de eigenschappen van uw invoerbestand en zorg ervoor dat het voldoet aan de basisvereisten. Voor complexe problemen kunt u het ondersteuningsforum raadplegen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/imaging/net/)

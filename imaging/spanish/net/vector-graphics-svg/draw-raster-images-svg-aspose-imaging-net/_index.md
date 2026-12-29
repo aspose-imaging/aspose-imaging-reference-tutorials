@@ -160,20 +160,20 @@ Ya dominas el arte de dibujar imágenes rasterizadas en lienzos SVG con Aspose.I
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Imaging para .NET?**
-   Puede utilizar el Administrador de paquetes NuGet o los comandos CLI de .NET como se mostró anteriormente.
+**¿Cómo instalo Aspose.Imaging para .NET?**  
+Puede utilizar el Administrador de paquetes NuGet o los comandos CLI de .NET como se mostró anteriormente.
 
-2. **¿Qué formatos de archivos admite Aspose.Imaging?**
-   Admite más de 100 formatos de archivos, incluidos los más populares como PNG, JPEG, SVG y más.
+**¿Qué formatos de archivos admite Aspose.Imaging?**  
+Admite más de 100 formatos de archivos, incluidos los más populares como PNG, JPEG, SVG y más.
 
-3. **¿Puedo modificar archivos SVG existentes con imágenes rasterizadas usando este método?**
-   Sí, puedes cargar un SVG existente y dibujar imágenes rasterizadas en él como se muestra.
+**¿Puedo modificar archivos SVG existentes con imágenes rasterizadas usando este método?**  
+Sí, puedes cargar un SVG existente y dibujar imágenes rasterizadas en él como se muestra.
 
-4. **¿Existe un límite en el tamaño de las imágenes que puedo procesar?**
-   Si bien Aspose.Imaging maneja archivos grandes de manera eficiente, siempre tenga en cuenta los límites de memoria del sistema cuando trabaje con imágenes de muy alta resolución.
+**¿Existe un límite en el tamaño de las imágenes que puedo procesar?**  
+Si bien Aspose.Imaging maneja archivos grandes de manera eficiente, siempre tenga en cuenta los límites de memoria del sistema cuando trabaje con imágenes de muy alta resolución.
 
-5. **¿Cómo manejo los errores durante el procesamiento de imágenes?**
-   Utilice bloques try-catch alrededor de su código para administrar excepciones y garantizar la eliminación adecuada de recursos.
+**¿Cómo manejo los errores durante el procesamiento de imágenes?**  
+Utilice bloques try-catch alrededor de su código para administrar excepciones y garantizar la eliminación adecuada de recursos.
 
 ## Recursos
 

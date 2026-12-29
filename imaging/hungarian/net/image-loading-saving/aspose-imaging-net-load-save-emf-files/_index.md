@@ -126,20 +126,21 @@ Képességeid fejlesztéséhez fedezd fel a [Aspose.Imaging dokumentáció](http
 Készen állsz, hogy elkezdd alkalmazni ezt a megoldást a projektjeidben? Merülj el az Aspose.Imaging világában még ma!
 
 ## GYIK szekció
-**1. kérdés: Ingyenesen használhatom az Aspose.Imaging-et?**
-- Igen, használhat próbaverziót. Bővített funkciókért érdemes licencet vásárolni.
 
-**2. kérdés: Az Aspose.Imaging milyen formátumokat támogat az EMF-en kívül?**
-- Az Aspose.Imaging több mint 50 képformátumot támogat, beleértve a PNG-t, JPEG-et, TIFF-et és egyebeket.
+**1. kérdés: Ingyenesen használhatom az Aspose.Imaging-et?**  
+Igen, használhat próbaverziót. Bővített funkciókért érdemes licencet vásárolni.
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű EMF fájlokat .NET-ben?**
-- Használjon hatékony memóriakezelési gyakorlatokat és kötegelt feldolgozási technikákat a teljesítmény optimalizálása érdekében.
+**2. kérdés: Az Aspose.Imaging milyen formátumokat támogat az EMF-en kívül?**  
+Az Aspose.Imaging több mint 50 képformátumot támogat, beleértve a PNG-t, JPEG-et, TIFF-et és egyebeket.
 
-**4. kérdés: Van-e korlátozás az Aspose.Imaging segítségével feldolgozható képek számára?**
-- Az Aspose.Imaging nem szab meg konkrét korlátozásokat, de a feldolgozási kapacitás a rendszer erőforrásaitól függ.
+**3. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű EMF fájlokat .NET-ben?**  
+Használjon hatékony memóriakezelési gyakorlatokat és kötegelt feldolgozási technikákat a teljesítmény optimalizálása érdekében.
 
-**5. kérdés: Hogyan oldhatom meg az EMF fájlok betöltésével kapcsolatos problémákat?**
-- Ellenőrizd a fájl elérési útját és az engedélyeket. Győződj meg róla, hogy a fájl nem sérült, és kompatibilis az Aspose.Imaging formátumokkal.
+**4. kérdés: Van-e korlátozás az Aspose.Imaging segítségével feldolgozható képek számára?**  
+Az Aspose.Imaging nem szab meg konkrét korlátozásokat, de a feldolgozási kapacitás a rendszer erőforrásaitól függ.
+
+**5. kérdés: Hogyan oldhatom meg az EMF fájlok betöltésével kapcsolatos problémákat?**  
+Ellenőrizd a fájl elérési útját és az engedélyeket. Győződj meg róla, hogy a fájl nem sérült, és kompatibilis az Aspose.Imaging formátumokkal.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Imaging .NET-hez](https://reference.aspose.com/imaging/net/)

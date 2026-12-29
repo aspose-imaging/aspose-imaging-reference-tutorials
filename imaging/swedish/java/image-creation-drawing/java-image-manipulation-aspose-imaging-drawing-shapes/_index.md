@@ -208,20 +208,20 @@ Redo att ta nästa steg? Försök att implementera dessa färdigheter i dina egn
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Imaging för Java till?**
-   - Det är ett kraftfullt bibliotek för bildmanipulation, som stöder olika format och erbjuder omfattande ritverktyg.
-   
-2. **Kan jag anpassa färgdjupet med Aspose.Imaging?**
-   - Ja! Genom att ställa in bitar per pixel med hjälp av `setBitsPerPixel()`, kan du definiera färgkvaliteten på dina bilder.
+**Vad används Aspose.Imaging för Java till?**  
+Det är ett kraftfullt bibliotek för bildmanipulation, som stöder olika format och erbjuder omfattande ritverktyg.
 
-3. **Hur hanterar jag flera former i en enda bild?**
-   - Använda `GraphicsPath` och `Figure` att organisera och hantera flera former effektivt.
+**Kan jag anpassa färgdjupet med Aspose.Imaging?**  
+Ja! Genom att ställa in bitar per pixel med hjälp av `setBitsPerPixel()`, kan du definiera färgkvaliteten på dina bilder.
 
-4. **Är det möjligt att fylla banor med olika mönster?**
-   - Absolut! Den `HatchBrush` möjliggör olika bakgrundsfärger, förgrundsfärger och skuggningsstilar.
+**Hur hanterar jag flera former i en enda bild?**  
+Använda `GraphicsPath` och `Figure` att organisera och hantera flera former effektivt.
 
-5. **Vilka är de bästa metoderna för att spara bilder i Aspose.Imaging?**
-   - Säkerställ korrekt specifikation av filsökvägen och hantera resurser effektivt med hjälp av try-with-resources.
+**Är det möjligt att fylla banor med olika mönster?**  
+Absolut! Den `HatchBrush` möjliggör olika bakgrundsfärger, förgrundsfärger och skuggningsstilar.
+
+**Vilka är de bästa metoderna för att spara bilder i Aspose.Imaging?**  
+Säkerställ korrekt specifikation av filsökvägen och hantera resurser effektivt med hjälp av try-with-resources.
 
 ## Resurser
 

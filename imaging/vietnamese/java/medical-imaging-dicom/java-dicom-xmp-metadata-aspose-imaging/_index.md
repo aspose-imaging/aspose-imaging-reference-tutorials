@@ -201,20 +201,20 @@ Trong hướng dẫn này, bạn đã học cách tải, sửa đổi và lưu h
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging cho Java là gì?**
-   - Một thư viện mạnh mẽ cho phép xử lý nhiều định dạng hình ảnh khác nhau, bao gồm cả DICOM, trong các ứng dụng Java.
+**Aspose.Imaging cho Java là gì?**  
+Một thư viện mạnh mẽ cho phép xử lý nhiều định dạng hình ảnh khác nhau, bao gồm cả DICOM, trong các ứng dụng Java.
 
-2. **Làm thế nào để bắt đầu sử dụng Aspose.Imaging cho Java?**
-   - Bao gồm nó như một sự phụ thuộc thông qua Maven hoặc Gradle, tải xuống JAR từ [trang phát hành](https://releases.aspose.com/imaging/java/)và thiết lập môi trường phát triển của bạn cho phù hợp.
+**Làm thế nào để bắt đầu sử dụng Aspose.Imaging cho Java?**  
+Bao gồm nó như một sự phụ thuộc thông qua Maven hoặc Gradle, tải xuống JAR từ [trang phát hành](https://releases.aspose.com/imaging/java/)và thiết lập môi trường phát triển của bạn cho phù hợp.
 
-3. **Tôi có thể thêm bất kỳ loại siêu dữ liệu nào vào hình ảnh DICOM không?**
-   - Có, bạn có thể tùy chỉnh và thêm nhiều loại siêu dữ liệu XMP khác nhau bằng cách sử dụng lớp DicomPackage.
+**Tôi có thể thêm bất kỳ loại siêu dữ liệu nào vào hình ảnh DICOM không?**  
+Có, bạn có thể tùy chỉnh và thêm nhiều loại siêu dữ liệu XMP khác nhau bằng cách sử dụng lớp DicomPackage.
 
-4. **Một số vấn đề phổ biến khi làm việc với tệp DICOM trong Java là gì?**
-   - Khả năng tương thích định dạng tệp và đảm bảo xử lý đúng đối tượng hình ảnh để tránh rò rỉ bộ nhớ.
+**Một số vấn đề phổ biến khi làm việc với tệp DICOM trong Java là gì?**  
+Khả năng tương thích định dạng tệp và đảm bảo xử lý đúng đối tượng hình ảnh để tránh rò rỉ bộ nhớ.
 
-5. **Aspose.Imaging cho Java có miễn phí không?**
-   - Nó cung cấp phiên bản dùng thử, nhưng bạn cần phải mua giấy phép để sử dụng chính thức. 
+**Aspose.Imaging cho Java có miễn phí không?**  
+Nó cung cấp phiên bản dùng thử, nhưng bạn cần phải mua giấy phép để sử dụng chính thức. 
 
 ## Tài nguyên
 

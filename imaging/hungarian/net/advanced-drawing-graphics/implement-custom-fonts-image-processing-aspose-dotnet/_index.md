@@ -138,16 +138,20 @@ Most már felfedezted, hogyan használhatod az Aspose.Imaging for .NET-et egyén
 
 ## GYIK szekció
 
-1. **Hogyan kezdjem el az Aspose.Imaging használatát?**
-   - Telepítse a NuGet-en keresztül, és állítson be egy licencet az ebben az útmutatóban leírtak szerint.
-2. **Használhatom az Aspose.Imaging programot képek kötegelt feldolgozásához?**
-   - Igen, hatékonyan támogatja a kötegelt műveleteket.
-3. **Milyen képformátumok támogatottak?**
-   - Széles választék, beleértve a JPEG, PNG, GIF, TIFF és egyebeket.
-4. **Van az Aspose.Imaging ingyenes verziója?**
-   - Kezdésként egy 30 napos ingyenes próbaidőszakkal kipróbálhatod a funkciókat.
-5. **Hogyan kezelhetek nagy képfájlokat memóriaproblémák nélkül?**
-   - Használd `using` utasításokat a megfelelő ártalmatlanításhoz, és fontolja meg a darabokban történő feldolgozást.
+**Hogyan kezdjem el az Aspose.Imaging használatát?**  
+Telepítse a NuGet-en keresztül, és állítson be egy licencet az ebben az útmutatóban leírtak szerint.
+
+**Használhatom az Aspose.Imaging programot képek kötegelt feldolgozásához?**  
+Igen, hatékonyan támogatja a kötegelt műveleteket.
+
+**Milyen képformátumok támogatottak?**  
+Széles választék, beleértve a JPEG, PNG, GIF, TIFF és egyebeket.
+
+**Van az Aspose.Imaging ingyenes verziója?**  
+Kezdésként egy 30 napos ingyenes próbaidőszakkal kipróbálhatod a funkciókat.
+
+**Hogyan kezelhetek nagy képfájlokat memóriaproblémák nélkül?**  
+Használd `using` utasításokat a megfelelő ártalmatlanításhoz, és fontolja meg a darabokban történő feldolgozást.
 
 ## Erőforrás
 - [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/)

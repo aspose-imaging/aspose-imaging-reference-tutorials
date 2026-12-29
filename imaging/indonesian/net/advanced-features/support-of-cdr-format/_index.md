@@ -110,22 +110,25 @@ A4: Aspose.Imaging untuk .NET mendukung beragam format gambar, termasuk BMP, JPE
 
 A5: Tentu! Anda dapat mengunduh versi percobaan gratis Aspose.Imaging untuk .NET dari [tautan ini](https://releases.aspose.com/). Cobalah untuk melihat apakah sesuai dengan kebutuhan Anda.
 
-## Pertanyaan yang Sering Diajukan
+### Q6: Apakah perpustakaan ini mendukung pembacaan file CDR yang terenkripsi atau dilindungi kata sandi?
 
-**Q: Apakah perpustakaan ini mendukung pembacaan file CDR yang terenkripsi atau dilindungi kata sandi?**  
-A: Saat ini Aspose.Imaging tidak menangani file CorelDRAW yang terenkripsi; Anda harus mendekripsinya terlebih dahulu sebelum memuat.
+A6: Saat ini Aspose.Imaging tidak menangani file CorelDRAW yang terenkripsi; Anda harus mendekripsinya terlebih dahulu sebelum memuat.
 
-**Q: Bisakah saya mengonversi gambar CDR yang sudah dimuat langsung ke PNG?**  
-A: Ya—setelah CDR dimuat, Anda dapat memanggil `image.Save("output.png", new PngOptions());`.
+### Q7: Bisakah saya mengonversi gambar CDR yang sudah dimuat langsung ke PNG?
 
-**Q: Apakah ada cara untuk menampilkan semua lapisan di dalam file CDR?**  
-A: Aspose.Imaging mengekspos data vektor melalui kelas `VectorImage`, memungkinkan Anda mengiterasi lapisan dan bentuk.
+A7: Ya—setelah CDR dimuat, Anda dapat memanggil `image.Save("output.png", new PngOptions());`.
 
-**Q: Bagaimana penggunaan memori meningkat pada file CDR yang besar?**  
-A: Perpustakaan hanya memuat data raster yang diperlukan; namun, file yang sangat besar mungkin memerlukan peningkatan ukuran heap. Gunakan pernyataan `using` untuk memastikan pembuangan yang tepat.
+### Q8: Apakah ada cara untuk menampilkan semua lapisan di dalam file CDR?
 
-**Q: Apakah ada benchmark kinerja untuk memuat file CDR?**  
-A: Waktu pemuatan biasanya di bawah 200 ms untuk file hingga 10 MB pada perangkat keras modern. Kinerja dapat bervariasi tergantung pada kompleksitas file.
+A8: Aspose.Imaging mengekspos data vektor melalui kelas `VectorImage`, memungkinkan Anda mengiterasi lapisan dan bentuk.
+
+### Q9: Bagaimana penggunaan memori meningkat pada file CDR yang besar?
+
+A9: Perpustakaan hanya memuat data raster yang diperlukan; namun, file yang sangat besar mungkin memerlukan peningkatan ukuran heap. Gunakan pernyataan `using` untuk memastikan pembuangan yang tepat.
+
+### Q10: Apakah ada benchmark kinerja untuk memuat file CDR?
+
+A10: Waktu pemuatan biasanya di bawah 200 ms untuk file hingga 10 MB pada perangkat keras modern. Kinerja dapat bervariasi tergantung pada kompleksitas file.
 
 ---
 

@@ -186,20 +186,20 @@ Aspose.Imaging 功能多样，适用于多种实际场景：
 
 ## 常见问题解答部分
 
-1. **如何在我的 IDE 中安装 Aspose.Imaging for Java？**
-   - 使用 Maven/Gradle 依赖项，或直接下载 JAR 文件并将其添加到项目的库路径。
+**如何在我的 IDE 中安装 Aspose.Imaging for Java？**  
+使用 Maven/Gradle 依赖项，或直接下载 JAR 文件并将其添加到项目的库路径。
 
-2. **我可以使用 Aspose.Imaging 从 URL 加载图像吗？**
-   - 是的，您可以通过指定 URL 字符串而不是本地文件路径从 URL 加载图像。
+**我可以使用 Aspose.Imaging 从 URL 加载图像吗？**  
+是的，您可以通过指定 URL 字符串而不是本地文件路径从 URL 加载图像。
 
-3. **Aspose.Imaging 支持保存哪些图像格式？**
-   - 它支持各种格式，包括 PNG、JPEG、BMP、TIFF 等。
+**Aspose.Imaging 支持保存哪些图像格式？**  
+它支持各种格式，包括 PNG、JPEG、BMP、TIFF 等。
 
-4. **使用 Aspose.Imaging 免费试用版有什么限制吗？**
-   - 免费试用版包括处理后图像上的评估水印，但提供对功能的完全访问权限。
+**使用 Aspose.Imaging 免费试用版有什么限制吗？**  
+免费试用版包括处理后图像上的评估水印，但提供对功能的完全访问权限。
 
-5. **如何使用 Aspose.Imaging 优化图像处理性能？**
-   - 使用高效的内存管理实践，例如处理对象并考虑对大型数据集进行批处理。
+**如何使用 Aspose.Imaging 优化图像处理性能？**  
+使用高效的内存管理实践，例如处理对象并考虑对大型数据集进行批处理。
 
 ## 资源
 

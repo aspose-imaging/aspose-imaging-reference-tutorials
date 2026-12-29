@@ -132,20 +132,20 @@ try (WmfImage resultImage = graphics.endRecording()) {
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Imaging for Java？**
-   - 专为图像处理而设计的强大库，为包括 WMF 在内的各种格式提供广泛的支持。
+**什么是 Aspose.Imaging for Java？**  
+专为图像处理而设计的强大库，为包括 WMF 在内的各种格式提供广泛的支持。
 
-2. **如何有效地处理大图像？**
-   - 加载之前优化图像大小并仔细管理资源以防止内存泄漏。
+**如何有效地处理大图像？**  
+加载之前优化图像大小并仔细管理资源以防止内存泄漏。
 
-3. **我可以将 Aspose.Imaging 与其他库集成吗？**
-   - 是的，它可以与其他 Java 库无缝集成以增强功能。
+**我可以将 Aspose.Imaging 与其他库集成吗？**  
+是的，它可以与其他 Java 库无缝集成以增强功能。
 
-4. **在 WMF 上绘图时常见的问题有哪些？**
-   - 确保路径正确，并验证所有依赖项是否配置正确。
+**在 WMF 上绘图时常见的问题有哪些？**  
+确保路径正确，并验证所有依赖项是否配置正确。
 
-5. **我可以在哪里找到更多资源或支持？**
-   - 访问 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/java/) 以获取详细指南和社区论坛的支持。
+**我可以在哪里找到更多资源或支持？**  
+访问 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/java/) 以获取详细指南和社区论坛的支持。
 
 ## 资源
 

@@ -130,16 +130,20 @@ Vous savez maintenant comment charger des images AVIF avec Aspose.Imaging pour .
 
 ## Section FAQ
 
-1. **Quel est le principal avantage de l’utilisation d’AVIF par rapport aux autres formats d’image ?**
-   - AVIF offre une compression supérieure sans perte de qualité, ce qui le rend idéal pour une utilisation sur le Web.
-2. **Comment gérer efficacement les fichiers AVIF volumineux avec Aspose.Imaging ?**
-   - Utilisez le traitement asynchrone et optimisez la gestion de la mémoire pour gérer efficacement les fichiers plus volumineux.
-3. **Puis-je convertir des images AVIF vers d’autres formats à l’aide d’Aspose.Imaging ?**
-   - Oui, vous pouvez convertir des images AVIF en divers autres formats tels que JPEG, PNG ou BMP.
-4. **Que dois-je faire si une image ne parvient pas à se charger dans mon application ?**
-   - Vérifiez le chemin du fichier, assurez-vous que les autorisations sont correctes et vérifiez que votre environnement est correctement configuré pour gérer les fichiers AVIF.
-5. **Aspose.Imaging est-il adapté aux applications de niveau entreprise ?**
-   - Absolument ! Ses fonctionnalités robustes le rendent idéal aussi bien pour les petits projets que pour les solutions d'entreprise à grande échelle.
+**Quel est le principal avantage de l’utilisation d’AVIF par rapport aux autres formats d’image ?**  
+AVIF offre une compression supérieure sans perte de qualité, ce qui le rend idéal pour une utilisation sur le Web.
+
+**Comment gérer efficacement les fichiers AVIF volumineux avec Aspose.Imaging ?**  
+Utilisez le traitement asynchrone et optimisez la gestion de la mémoire pour gérer efficacement les fichiers plus volumineux.
+
+**Puis-je convertir des images AVIF vers d’autres formats à l’aide d’Aspose.Imaging ?**  
+Oui, vous pouvez convertir des images AVIF en divers autres formats tels que JPEG, PNG ou BMP.
+
+**Que dois-je faire si une image ne parvient pas à se charger dans mon application ?**  
+Vérifiez le chemin du fichier, assurez-vous que les autorisations sont correctes et vérifiez que votre environnement est correctement configuré pour gérer les fichiers AVIF.
+
+**Aspose.Imaging est-il adapté aux applications de niveau entreprise ?**  
+Absolument ! Ses fonctionnalités robustes le rendent idéal aussi bien pour les petits projets que pour les solutions d'entreprise à grande échelle.
 
 ## Ressources
 

@@ -239,19 +239,17 @@ A4: Użyj konkretnych klas opcji, takich jak `PngOptions`, `JpegOptions` itp., a
 **Q5: Co zrobić, gdy moja aplikacja przetwarzająca obrazy jest wolna?**  
 A5: Upewnij się, że buforujesz obrazy po ich załadowaniu, efektywnie zmieniasz rozmiar przy użyciu metod proporcjonalnych oraz skutecznie zarządzasz pamięcią, szybko zwalniając zasoby.
 
-## Frequently Asked Questions
+**Q6: Czy Aspose.Imaging nadaje się do przetwarzania wsadowego w dużej skali?**  
+A6: Zdecydowanie. Łącząc buforowanie ze streamingowymi API, możesz przetwarzać tysiące obrazów przy minimalnym zużyciu pamięci.
 
-**Q: Czy Aspose.Imaging nadaje się do przetwarzania wsadowego w dużej skali?**  
-A: Zdecydowanie. Łącząc buforowanie ze streamingowymi API, możesz przetwarzać tysiące obrazów przy minimalnym zużyciu pamięci.
+**Q7: Czy biblioteka obsługuje zmianę rozmiaru animowanych GIF‑ów?**  
+A7: Tak, Aspose.Imaging potrafi obsługiwać formaty animowane, zachowując dane klatek podczas operacji zmiany rozmiaru.
 
-**Q: Czy biblioteka obsługuje zmianę rozmiaru animowanych GIF‑ów?**  
-A: Tak, Aspose.Imaging potrafi obsługiwać formaty animowane, zachowując dane klatek podczas operacji zmiany rozmiaru.
+**Q8: Czy mogę zintegrować ten przepływ pracy z usługą Spring Boot?**  
+A8: Oczywiście. Wystarczy wstrzyknąć kod obsługi obrazów do bean‑a serwisowego i udostępnić endpointy REST do optymalizacji w locie.
 
-**Q: Czy mogę zintegrować ten przepływ pracy z usługą Spring Boot?**  
-A: Oczywiście. Wystarczy wstrzyknąć kod obsługi obrazów do bean‑a serwisowego i udostępnić endpointy REST do optymalizacji w locie.
-
-**Q: Czy istnieją ograniczenia licencyjne dla środowiska deweloperskiego vs. produkcyjnego?**  
-A: Darmowa wersja próbna jest nieograniczona dla rozwoju i testów. Wdrożenia produkcyjne wymagają zakupionej licencji lub tymczasowej licencji na krótkoterminową ocenę.
+**Q9: Czy istnieją ograniczenia licencyjne dla środowiska deweloperskiego vs. produkcyjnego?**  
+A9: Darmowa wersja próbna jest nieograniczona dla rozwoju i testów. Wdrożenia produkcyjne wymagają zakupionej licencji lub tymczasowej licencji na krótkoterminową ocenę.
 
 ## Conclusion
 

@@ -167,20 +167,20 @@ Versuchen Sie noch heute, diese Lösungen in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Imaging für .NET?**
-   - Es handelt sich um eine leistungsstarke Bibliothek zur Verarbeitung von Bildern in .NET-Anwendungen, die mehrere Formate, einschließlich TIFF, unterstützt.
+**Was ist Aspose.Imaging für .NET?**  
+Es handelt sich um eine leistungsstarke Bibliothek zur Verarbeitung von Bildern in .NET-Anwendungen, die mehrere Formate, einschließlich TIFF, unterstützt.
 
-2. **Wie stelle ich den Puffergrößenhinweis beim Laden eines Bildes ein?**
-   - Verwenden `LoadOptions { BufferSizeHint = <size> }` beim Anrufen `Image.Load`.
+**Wie stelle ich den Puffergrößenhinweis beim Laden eines Bildes ein?**  
+Verwenden `LoadOptions { BufferSizeHint = <size> }` beim Anrufen `Image.Load`.
 
-3. **Kann Aspose.Imaging neben TIFF auch andere Bildformate verarbeiten?**
-   - Ja, es unterstützt eine Vielzahl von Bildformaten, darunter JPEG, PNG, BMP und mehr.
+**Kann Aspose.Imaging neben TIFF auch andere Bildformate verarbeiten?**  
+Ja, es unterstützt eine Vielzahl von Bildformaten, darunter JPEG, PNG, BMP und mehr.
 
-4. **Fallen für die Nutzung von Aspose.Imaging Kosten an?**
-   - Sie können mit einer kostenlosen Testversion beginnen, für den vollen Funktionsumfang müssen Sie jedoch möglicherweise eine Lizenz erwerben.
+**Fallen für die Nutzung von Aspose.Imaging Kosten an?**  
+Sie können mit einer kostenlosen Testversion beginnen, für den vollen Funktionsumfang müssen Sie jedoch möglicherweise eine Lizenz erwerben.
 
-5. **Welche Vorteile bietet das Speichern von TIFF-Bildern mit Standardoptionen?**
-   - Es stellt sicher, dass Ihre Bilder Kompatibilität und Qualität behalten, ohne dass eine umfangreiche Konfiguration erforderlich ist.
+**Welche Vorteile bietet das Speichern von TIFF-Bildern mit Standardoptionen?**  
+Es stellt sicher, dass Ihre Bilder Kompatibilität und Qualität behalten, ohne dass eine umfangreiche Konfiguration erforderlich ist.
 
 ## Ressourcen
 - [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/net/)

@@ -157,16 +157,20 @@ Most már elsajátítottad a TIFF képek betöltésének, konvertálásának és
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging .NET-hez?**
-   - Ez egy átfogó képfeldolgozási könyvtár, beleértve a formátumkonverziót és -manipulációt is.
-2. **Használhatom az Aspose.Imaging-et kereskedelmi célokra?**
-   - Igen, vásároljon licencet a kereskedelmi célú felhasználáshoz korlátozások nélkül.
-3. **Hogyan kezelhetek nagy képeket az Aspose.Imaging segítségével?**
-   - Optimalizálja a memóriahasználatot objektumok eltávolításával és a kötegelt feldolgozás megfontolásával.
-4. **A TIFF-en kívül más képformátumokat is támogatnak?**
-   - Abszolút! Az Aspose.Imaging számos formátumot támogat, beleértve a JPEG, PNG, BMP stb.
-5. **Mi van, ha a felbontások nem illeszkednek tökéletesen a hívás után? `AlignResolutions()`?**
-   - Ellenőrizd a bemeneti fájl tulajdonságait, és győződj meg róla, hogy megfelel az alapvető követelményeknek; összetett problémák esetén fordulj a támogatási fórumhoz.
+**Mi az Aspose.Imaging .NET-hez?**  
+Ez egy átfogó képfeldolgozási könyvtár, beleértve a formátumkonverziót és -manipulációt is.
+
+**Használhatom az Aspose.Imaging-et kereskedelmi célokra?**  
+Igen, vásároljon licencet a kereskedelmi célú felhasználáshoz korlátozások nélkül.
+
+**Hogyan kezelhetek nagy képeket az Aspose.Imaging segítségével?**  
+Optimalizálja a memóriahasználatot objektumok eltávolításával és a kötegelt feldolgozás megfontolásával.
+
+**A TIFF-en kívül más képformátumokat is támogatnak?**  
+Abszolút! Az Aspose.Imaging számos formátumot támogat, beleértve a JPEG, PNG, BMP stb.
+
+**Mi van, ha a felbontások nem illeszkednek tökéletesen a hívás után? `AlignResolutions()`?**  
+Ellenőrizd a bemeneti fájl tulajdonságait, és győződj meg róla, hogy megfelel az alapvető követelményeknek; összetett problémák esetén fordulj a támogatási fórumhoz.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/imaging/net/)

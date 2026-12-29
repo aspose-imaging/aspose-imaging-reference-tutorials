@@ -152,20 +152,20 @@ Chúng tôi khuyến khích bạn thử triển khai giải pháp này và khám
 
 ## Phần Câu hỏi thường gặp (H2)
 
-**1. Phiên bản Java tối thiểu cần có cho Aspose.Imaging là bao nhiêu?**
-- Bạn cần ít nhất Java 8 để sử dụng Aspose.Imaging cho Java hiệu quả.
+**1. Phiên bản Java tối thiểu cần có cho Aspose.Imaging là bao nhiêu?**  
+Bạn cần ít nhất Java 8 để sử dụng Aspose.Imaging cho Java hiệu quả.
 
-**2. Tôi có thể xử lý trường hợp ngoại lệ khi tải hình ảnh không thành công như thế nào?**
-- Sử dụng các khối try-catch xung quanh mã tải hình ảnh của bạn để nắm bắt và phản hồi mọi trường hợp ngoại lệ.
+**2. Tôi có thể xử lý trường hợp ngoại lệ khi tải hình ảnh không thành công như thế nào?**  
+Sử dụng các khối try-catch xung quanh mã tải hình ảnh của bạn để nắm bắt và phản hồi mọi trường hợp ngoại lệ.
 
-**3. Tôi có thể tải hình ảnh từ URL bằng Aspose.Imaging không?**
-- Có, nhưng trước tiên bạn cần tải hình ảnh xuống vì Aspose.Imaging hoạt động trên đường dẫn tệp.
+**3. Tôi có thể tải hình ảnh từ URL bằng Aspose.Imaging không?**  
+Có, nhưng trước tiên bạn cần tải hình ảnh xuống vì Aspose.Imaging hoạt động trên đường dẫn tệp.
 
-**4. Có hỗ trợ xử lý hàng loạt nhiều hình ảnh cùng lúc không?**
-- Trong khi việc tải từng tệp khá đơn giản, hãy cân nhắc sử dụng các tập lệnh hoặc vòng lặp tùy chỉnh để xử lý nhiều tệp một cách hiệu quả.
+**4. Có hỗ trợ xử lý hàng loạt nhiều hình ảnh cùng lúc không?**  
+Trong khi việc tải từng tệp khá đơn giản, hãy cân nhắc sử dụng các tập lệnh hoặc vòng lặp tùy chỉnh để xử lý nhiều tệp một cách hiệu quả.
 
-**5. Tôi có thể tìm thấy hướng dẫn nâng cao hơn về Aspose.Imaging ở đâu?**
-- Thăm nom [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/) để có hướng dẫn và ví dụ toàn diện.
+**5. Tôi có thể tìm thấy hướng dẫn nâng cao hơn về Aspose.Imaging ở đâu?**  
+Thăm nom [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 

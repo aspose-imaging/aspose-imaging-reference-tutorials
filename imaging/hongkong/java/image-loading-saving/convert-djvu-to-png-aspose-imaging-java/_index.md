@@ -186,20 +186,20 @@ public class SaveDjvuPagesAsPng {
 
 ## 常見問題部分
 
-1. **使用 Aspose.Imaging Java 處理大型 DJVU 檔案的最佳方法是什麼？**
-   - 透過調整緩衝區大小提示並確保足夠的 JVM 堆空間來最佳化記憶體使用情況。
+**使用 Aspose.Imaging Java 處理大型 DJVU 檔案的最佳方法是什麼？**  
+透過調整緩衝區大小提示並確保足夠的 JVM 堆空間來最佳化記憶體使用情況。
 
-2. **我可以在雲端平台上使用 Aspose.Imaging Java 嗎？**
-   - 是的，您可以在任何支援 JVM 的雲端服務上部署利用 Aspose.Imaging 的 Java 應用程式。
+**我可以在雲端平台上使用 Aspose.Imaging Java 嗎？**  
+是的，您可以在任何支援 JVM 的雲端服務上部署利用 Aspose.Imaging 的 Java 應用程式。
 
-3. **如何解決 Aspose.Imaging 中的圖片載入錯誤？**
-   - 驗證檔案路徑和權限，並確保程式庫在專案依賴項中正確配置。
+**如何解決 Aspose.Imaging 中的圖片載入錯誤？**  
+驗證檔案路徑和權限，並確保程式庫在專案依賴項中正確配置。
 
-4. **是否可以使用 Aspose.Imaging Java 轉換其他格式？**
-   - 當然！ Aspose.Imaging 除了支援 DJVU 和 PNG 之外，還支援多種圖像格式。
+**是否可以使用 Aspose.Imaging Java 轉換其他格式？**  
+當然！ Aspose.Imaging 除了支援 DJVU 和 PNG 之外，還支援多種圖像格式。
 
-5. **如何獲得 Aspose.Imaging 的免費試用許可證？**
-   - 訪問 [Aspose 網站](https://purchase.aspose.com/temporary-license/) 申請臨時執照。
+**如何獲得 Aspose.Imaging 的免費試用許可證？**  
+訪問 [Aspose 網站](https://purchase.aspose.com/temporary-license/) 申請臨時執照。
 
 ## 資源
 

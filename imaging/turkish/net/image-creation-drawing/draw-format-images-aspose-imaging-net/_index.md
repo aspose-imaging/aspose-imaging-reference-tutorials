@@ -137,16 +137,20 @@ Bu kılavuzda, bir görüntü üzerinde dikdörtgenlerin nasıl çizileceğini k
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging nedir?**
-   - .NET uygulamalarında görüntü işleme için güçlü bir kütüphane.
-2. **Aspose.Imaging for .NET'i nasıl yüklerim?**
-   - Yukarıda gösterildiği gibi NuGet Paket Yöneticisi'ni, .NET CLI'yi veya Paket Yöneticisi Konsolu'nu kullanın.
-3. **Aspose.Imaging'i ücretsiz kullanabilir miyim?**
-   - Evet, sınırlı özelliklere sahip bir deneme sürümü mevcuttur.
-4. **Aspose.Imaging hangi görüntü formatlarını destekliyor?**
-   - BMP, PNG, JPEG ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
-5. **Görüntüleri işlerken performansı nasıl optimize edebilirim?**
-   - Bellek yönetimi için en iyi uygulamaları izleyin ve paralel programlama tekniklerini kullanmayı düşünün.
+**Aspose.Imaging nedir?**  
+.NET uygulamalarında görüntü işleme için güçlü bir kütüphane.
+
+**Aspose.Imaging for .NET'i nasıl yüklerim?**  
+Yukarıda gösterildiği gibi NuGet Paket Yöneticisi'ni, .NET CLI'yi veya Paket Yöneticisi Konsolu'nu kullanın.
+
+**Aspose.Imaging'i ücretsiz kullanabilir miyim?**  
+Evet, sınırlı özelliklere sahip bir deneme sürümü mevcuttur.
+
+**Aspose.Imaging hangi görüntü formatlarını destekliyor?**  
+BMP, PNG, JPEG ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
+
+**Görüntüleri işlerken performansı nasıl optimize edebilirim?**  
+Bellek yönetimi için en iyi uygulamaları izleyin ve paralel programlama tekniklerini kullanmayı düşünün.
 
 ## Kaynaklar
 - [Aspose.Imaging .NET Belgeleri](https://reference.aspose.com/imaging/net/)

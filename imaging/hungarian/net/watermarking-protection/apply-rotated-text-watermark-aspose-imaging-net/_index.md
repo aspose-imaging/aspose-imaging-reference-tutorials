@@ -137,16 +137,21 @@ Sikeresen megtanultad, hogyan alkalmazhatsz elforgatott szöveges vízjelet egy 
 **Következő lépések**Kísérletezz különböző betűtípusokkal, színekkel vagy elforgatási szögekkel, hogy lásd, hogyan befolyásolják a végeredményt. Fedezd fel az Aspose.Imaging által kínált további funkciókat, hogy még jobban gazdagítsd alkalmazásaidat.
 
 ## GYIK szekció
-1. **Mi az az elforgatott szöveges vízjel?**
-   - Egy vízjel, amely ferdén jelenik meg a képen, gyakran márkajelzésre vagy védelemre használják.
-2. **Alkalmazhatom ezt a módszert más típusú képekre is?**
-   - Igen, működik az Aspose.Imaging által támogatott különféle formátumokkal.
-3. **Hogyan tudom megváltoztatni a betűszínt a vízjelemben?**
-   - Módosítsa a `Color` a tulajdonod `SolidBrush`.
-4. **Mi van, ha a kép elérési útja helytelen?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek és elérhetők az alkalmazásból.
-5. **Használhatom ezt a módszert képek kötegelt feldolgozására?**
-   - Igen, több fájlon keresztül is végigmehetsz, és mindegyikre alkalmazhatod a vízjelet.
+
+**Mi az az elforgatott szöveges vízjel?**  
+Egy vízjel, amely ferdén jelenik meg a képen, gyakran márkajelzésre vagy védelemre használják.
+
+**Alkalmazhatom ezt a módszert más típusú képekre is?**  
+Igen, működik az Aspose.Imaging által támogatott különféle formátumokkal.
+
+**Hogyan tudom megváltoztatni a betűszínt a vízjelemben?**  
+Módosítsa a `Color` a tulajdonod `SolidBrush`.
+
+**Mi van, ha a kép elérési útja helytelen?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek és elérhetők az alkalmazásból.
+
+**Használhatom ezt a módszert képek kötegelt feldolgozására?**  
+Igen, több fájlon keresztül is végigmehetsz, és mindegyikre alkalmazhatod a vízjelet.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/imaging/net/)

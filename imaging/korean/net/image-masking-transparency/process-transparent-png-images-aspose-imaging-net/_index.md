@@ -143,16 +143,21 @@ using Aspose.Imaging.FileFormats.Png;
 다음 프로젝트에서 이러한 기능을 구현하여 Aspose.Imaging for .NET이 이미지 처리 작업을 어떻게 간소화하는지 확인해 보세요. 경험을 공유하거나 질문을 남겨주세요. [Aspose 포럼](https://forum.aspose.com/c/imaging/14) 만약 어떤 문제에 직면하게 된다면.
 
 ## FAQ 섹션
-1. **Aspose.Imaging for .NET이란 무엇인가요?**
-   - PNG(투명도 포함)를 비롯한 수많은 형식을 지원하여 다양한 이미지 처리 작업을 처리하도록 설계된 포괄적인 라이브러리입니다.
-2. **Aspose.Imaging을 상업용 프로젝트에 사용할 수 있나요?**
-   - 네, 하지만 프로덕션 용도로 적합한 라이선스가 있는지 확인하세요.
-3. **NuGet 패키지 관리자 UI를 통해 Aspose.Imaging을 설치하려면 어떻게 해야 하나요?**
-   - "Aspose.Imaging"을 검색하고 설치 버튼을 클릭하여 프로젝트에 추가하세요.
-4. **Aspose.Imaging을 사용하기 위한 시스템 요구 사항은 무엇입니까?**
-   - Aspose 설명서의 호환성 참고 사항에 따라 .NET Framework 또는 Core 버전 3.0 이상이 필요합니다.
-5. **PNG 이미지에 투명도 설정을 적용하려면 어떻게 해야 하나요?**
-   - 사용 `PngImage` 투명한 색상을 설정하고 조정된 설정으로 저장합니다.
+
+**Aspose.Imaging for .NET이란 무엇인가요?**  
+PNG(투명도 포함)를 비롯한 수많은 형식을 지원하여 다양한 이미지 처리 작업을 처리하도록 설계된 포괄적인 라이브러리입니다.
+
+**Aspose.Imaging을 상업용 프로젝트에 사용할 수 있나요?**  
+네, 하지만 프로덕션 용도로 적합한 라이선스가 있는지 확인하세요.
+
+**NuGet 패키지 관리자 UI를 통해 Aspose.Imaging을 설치하려면 어떻게 해야 하나요?**  
+"Aspose.Imaging"을 검색하고 설치 버튼을 클릭하여 프로젝트에 추가하세요.
+
+**Aspose.Imaging을 사용하기 위한 시스템 요구 사항은 무엇입니까?**  
+Aspose 설명서의 호환성 참고 사항에 따라 .NET Framework 또는 Core 버전 3.0 이상이 필요합니다.
+
+**PNG 이미지에 투명도 설정을 적용하려면 어떻게 해야 하나요?**  
+사용 `PngImage` 투명한 색상을 설정하고 조정된 설정으로 저장합니다.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/imaging/net/)

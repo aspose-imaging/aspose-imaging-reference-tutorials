@@ -168,16 +168,21 @@ In dieser Anleitung erfahren Sie, wie Sie CMX-Bilder mit Aspose.Imaging effektiv
 Sind Sie bereit, diese Fähigkeiten in die Praxis umzusetzen? Tauchen Sie noch heute tiefer in die Möglichkeiten von Aspose.Imaging ein!
 
 ## FAQ-Bereich
-1. **Was ist das TIFF-Format und warum sollte man es für Bildkonvertierungen verwenden?**
-   - TIFF (Tagged Image File Format) wird aufgrund der Unterstützung mehrerer Bilder in einer einzigen Datei und der verlustfreien Komprimierung bevorzugt.
-2. **Wie verarbeite ich große CMX-Dateien mit Aspose.Imaging?**
-   - Verwenden Sie effiziente Speicherverwaltungstechniken wie `using` Erklärung, um sicherzustellen, dass die Ressourcen umgehend freigegeben werden.
-3. **Kann ich mit Aspose.Imaging andere Formate konvertieren?**
-   - Ja, Aspose.Imaging unterstützt eine Vielzahl von Bildformaten zur Konvertierung und Verarbeitung.
-4. **Was soll ich tun, wenn meine TIFF-Dateien nach der Konvertierung beschädigt erscheinen?**
-   - Stellen Sie sicher, dass die Rasterungsoptionen den Anforderungen Ihres Bildes entsprechen, und überprüfen Sie die Dateipfade auf Fehler.
-5. **Gibt es Support, wenn ich Probleme mit Aspose.Imaging habe?**
-   - Ja, besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/imaging/14) für Community-Support oder wenden Sie sich direkt an das Support-Team.
+
+**Was ist das TIFF-Format und warum sollte man es für Bildkonvertierungen verwenden?**  
+TIFF (Tagged Image File Format) wird aufgrund der Unterstützung mehrerer Bilder in einer einzigen Datei und der verlustfreien Komprimierung bevorzugt.
+
+**Wie verarbeite ich große CMX-Dateien mit Aspose.Imaging?**  
+Verwenden Sie effiziente Speicherverwaltungstechniken wie `using` Erklärung, um sicherzustellen, dass die Ressourcen umgehend freigegeben werden.
+
+**Kann ich mit Aspose.Imaging andere Formate konvertieren?**  
+Ja, Aspose.Imaging unterstützt eine Vielzahl von Bildformaten zur Konvertierung und Verarbeitung.
+
+**Was soll ich tun, wenn meine TIFF-Dateien nach der Konvertierung beschädigt erscheinen?**  
+Stellen Sie sicher, dass die Rasterungsoptionen den Anforderungen Ihres Bildes entsprechen, und überprüfen Sie die Dateipfade auf Fehler.
+
+**Gibt es Support, wenn ich Probleme mit Aspose.Imaging habe?**  
+Ja, besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/imaging/14) für Community-Support oder wenden Sie sich direkt an das Support-Team.
 
 ## Ressourcen
 - [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/net/)

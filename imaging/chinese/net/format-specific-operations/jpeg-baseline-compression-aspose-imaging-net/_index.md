@@ -125,16 +125,20 @@ image.Save(outputFile, new JpegOptions { CompressionType = JpegCompressionMode.B
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Imaging for .NET？**
-   - 使用 NuGet 或 CLI，如前所示。
-2. **所有 JPEG 图像都可以使用基线压缩吗？**
-   - 是的，但一定要进行测试以确保质量符合您的标准。
-3. **使用缓冲区大小提示有什么好处？**
-   - 它们有助于优化图像处理期间的内存使用情况。
-4. **如何高效地处理大量图像？**
-   - 考虑异步处理和批量管理技术。
-5. **是否可以在 CI/CD 管道中自动执行 JPEG 压缩？**
-   - 是的，将 Aspose.Imaging 集成到您的构建脚本中以实现自动化任务。
+**如何安装 Aspose.Imaging for .NET？**  
+使用 NuGet 或 CLI，如前所示。
+
+**所有 JPEG 图像都可以使用基线压缩吗？**  
+是的，但一定要进行测试以确保质量符合您的标准。
+
+**使用缓冲区大小提示有什么好处？**  
+它们有助于优化图像处理期间的内存使用情况。
+
+**如何高效地处理大量图像？**  
+考虑异步处理和批量管理技术。
+
+**是否可以在 CI/CD 管道中自动执行 JPEG 压缩？**  
+是的，将 Aspose.Imaging 集成到您的构建脚本中以实现自动化任务。
 
 ## 资源
 - [Aspose.Imaging .NET文档](https://reference.aspose.com/imaging/net/)

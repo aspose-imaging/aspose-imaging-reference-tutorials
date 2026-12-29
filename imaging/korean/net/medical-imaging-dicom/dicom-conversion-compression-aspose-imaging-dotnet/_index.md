@@ -201,5 +201,6 @@ Aspose.Imaging .NET을 사용할 때 성능을 최적화하려면 다음 사항�
 다음 단계로는 Aspose.Imaging의 고급 기능을 탐색하거나 이러한 변환을 대규모 의료 솔루션에 통합하는 것이 포함될 수 있습니다.
 
 ## FAQ 섹션
-1. **Aspose.Imaging을 무료로 사용할 수 있나요?**
-   - 네, 다음으로 시작할 수 있습니다. [무료 체험](https://purchase.aspose.com/temporary-license/)구매하기 전에 기능을 평가해 볼 수 있습니다.
+
+**Aspose.Imaging을 무료로 사용할 수 있나요?**  
+네, 다음으로 시작할 수 있습니다. [무료 체험](https://purchase.aspose.com/temporary-license/)구매하기 전에 기능을 평가해 볼 수 있습니다.

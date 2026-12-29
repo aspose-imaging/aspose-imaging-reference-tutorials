@@ -128,20 +128,20 @@ try-with-resources ステートメントは、リソースが効率的に管理�
 
 ## FAQセクション
 
-1. **データ復旧モードとは何ですか?**
-   - これは、Aspose.Imaging が破損した画像データを回復する方法を指定するオプションです。
+**データ復旧モードとは何ですか?**  
+これは、Aspose.Imaging が破損した画像データを回復する方法を指定するオプションです。
 
-2. **他の背景色を使用できますか?**
-   - はい、どの色でも `Color` クラスは、 `DataBackgroundColor`。
+**他の背景色を使用できますか?**  
+はい、どの色でも `Color` クラスは、 `DataBackgroundColor`。
 
-3. **Aspose.Imaging は修復不能なほど破損したファイルをどのように処理しますか?**
-   - 最善を尽くしますが、破損がひどい場合はすべての詳細を回復できない可能性があります。
+**Aspose.Imaging は修復不能なほど破損したファイルをどのように処理しますか?**  
+最善を尽くしますが、破損がひどい場合はすべての詳細を回復できない可能性があります。
 
-4. **他の画像形式はサポートされていますか?**
-   - はい、Aspose.Imaging は JPEG、PNG などの複数の形式をサポートしています。
+**他の画像形式はサポートされていますか?**  
+はい、Aspose.Imaging は JPEG、PNG などの複数の形式をサポートしています。
 
-5. **Aspose.Imaging に関する追加リソースはどこで見つかりますか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/imaging/java/) またはダウンロードセクションをご覧ください [Aspose リリースページ](https://releases。aspose.com/imaging/java/).
+**Aspose.Imaging に関する追加リソースはどこで見つかりますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/imaging/java/) またはダウンロードセクションをご覧ください [Aspose リリースページ](https://releases。aspose.com/imaging/java/).
 
 ## リソース
 

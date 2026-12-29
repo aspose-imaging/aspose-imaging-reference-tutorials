@@ -134,16 +134,21 @@ Hướng dẫn này đã hướng dẫn bạn những điều cơ bản về vi�
 Sẵn sàng bắt đầu tạo hình ảnh BMP tuyệt đẹp? Thực hiện các bước này ngay hôm nay và khai thác toàn bộ tiềm năng của Aspose.Imaging trong các ứng dụng .NET của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Imaging dành cho .NET là gì?**
-   - Một thư viện cung cấp khả năng xử lý hình ảnh mở rộng, bao gồm chuyển đổi định dạng, chỉnh sửa và tạo hình ảnh.
-2. **Tôi có thể tạo các loại hình ảnh khác bằng Aspose.Imaging không?**
-   - Có, nó hỗ trợ nhiều định dạng khác nhau như PNG, JPEG, TIFF, v.v., ngoài BMP.
-3. **Tôi phải xử lý việc cấp phép sử dụng cho mục đích thương mại như thế nào?**
-   - Xin giấy phép thông qua kênh mua chính thức để đảm bảo tuân thủ và dịch vụ không bị gián đoạn.
-4. **Nếu hình ảnh đầu ra của tôi không như mong đợi thì sao?**
-   - Kiểm tra lại các thiết lập cấu hình như `BitsPerPixel` hoặc thông số màu sắc trong lệnh vẽ của bạn.
-5. **Aspose.Imaging có phù hợp để xử lý hình ảnh khối lượng lớn không?**
-   - Có, nhưng hãy tối ưu hóa việc sử dụng tài nguyên và cân nhắc xử lý song song để xử lý các lô lớn một cách hiệu quả.
+
+**Aspose.Imaging dành cho .NET là gì?**  
+Một thư viện cung cấp khả năng xử lý hình ảnh mở rộng, bao gồm chuyển đổi định dạng, chỉnh sửa và tạo hình ảnh.
+
+**Tôi có thể tạo các loại hình ảnh khác bằng Aspose.Imaging không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau như PNG, JPEG, TIFF, v.v., ngoài BMP.
+
+**Tôi phải xử lý việc cấp phép sử dụng cho mục đích thương mại như thế nào?**  
+Xin giấy phép thông qua kênh mua chính thức để đảm bảo tuân thủ và dịch vụ không bị gián đoạn.
+
+**Nếu hình ảnh đầu ra của tôi không như mong đợi thì sao?**  
+Kiểm tra lại các thiết lập cấu hình như `BitsPerPixel` hoặc thông số màu sắc trong lệnh vẽ của bạn.
+
+**Aspose.Imaging có phù hợp để xử lý hình ảnh khối lượng lớn không?**  
+Có, nhưng hãy tối ưu hóa việc sử dụng tài nguyên và cân nhắc xử lý song song để xử lý các lô lớn một cách hiệu quả.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

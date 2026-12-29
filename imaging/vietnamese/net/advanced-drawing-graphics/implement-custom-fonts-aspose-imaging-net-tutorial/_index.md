@@ -126,16 +126,21 @@ Bây giờ bạn đã hiểu rõ cách tải hình ảnh bằng phông chữ tù
 Bạn đã sẵn sàng triển khai các giải pháp này vào dự án của mình chưa? Hãy thử xem!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Imaging cho .NET?**
-   - Bạn có thể cài đặt nó bằng .NET CLI, Package Manager Console hoặc NuGet UI.
-2. **Lợi ích của việc sử dụng phông chữ tùy chỉnh với hình ảnh là gì?**
-   - Phông chữ tùy chỉnh mang đến cơ hội xây dựng thương hiệu và kiểu chữ độc đáo trong xử lý hình ảnh.
-3. **Tôi có thể sử dụng tính năng này để xử lý hàng loạt không?**
-   - Có, đảm bảo quản lý bộ nhớ tối ưu để xử lý hiệu quả các hoạt động hàng loạt.
-4. **Tôi quản lý giấy phép cho Aspose.Imaging như thế nào?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép tạm thời để sử dụng lâu dài.
-5. **Có những tùy chọn kết xuất nào trong Aspose.Imaging?**
-   - Các tùy chọn bao gồm gợi ý hiển thị văn bản và chế độ làm mịn, ảnh hưởng đến chất lượng đầu ra.
+
+**Làm thế nào để cài đặt Aspose.Imaging cho .NET?**  
+Bạn có thể cài đặt nó bằng .NET CLI, Package Manager Console hoặc NuGet UI.
+
+**Lợi ích của việc sử dụng phông chữ tùy chỉnh với hình ảnh là gì?**  
+Phông chữ tùy chỉnh mang đến cơ hội xây dựng thương hiệu và kiểu chữ độc đáo trong xử lý hình ảnh.
+
+**Tôi có thể sử dụng tính năng này để xử lý hàng loạt không?**  
+Có, đảm bảo quản lý bộ nhớ tối ưu để xử lý hiệu quả các hoạt động hàng loạt.
+
+**Tôi quản lý giấy phép cho Aspose.Imaging như thế nào?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép tạm thời để sử dụng lâu dài.
+
+**Có những tùy chọn kết xuất nào trong Aspose.Imaging?**  
+Các tùy chọn bao gồm gợi ý hiển thị văn bản và chế độ làm mịn, ảnh hưởng đến chất lượng đầu ra.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/imaging/net/)

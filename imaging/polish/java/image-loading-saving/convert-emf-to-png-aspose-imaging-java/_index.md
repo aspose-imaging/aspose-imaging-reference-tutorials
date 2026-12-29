@@ -159,20 +159,20 @@ Poznaj więcej funkcji Aspose.Imaging lub spróbuj przekonwertować inne formaty
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Imaging?**
-   - Kompleksowa biblioteka do przetwarzania obrazu obsługująca wiele formatów plików.
+**Czym jest Aspose.Imaging?**  
+Kompleksowa biblioteka do przetwarzania obrazu obsługująca wiele formatów plików.
 
-2. **Jak zarządzać wykorzystaniem pamięci w przypadku dużych obrazów w Javie?**
-   - Użyj buforowanych strumieni i dostosuj ustawienia JVM, aby efektywnie obsługiwać większe obciążenia.
+**Jak zarządzać wykorzystaniem pamięci w przypadku dużych obrazów w Javie?**  
+Użyj buforowanych strumieni i dostosuj ustawienia JVM, aby efektywnie obsługiwać większe obciążenia.
 
-3. **Czy mogę konwertować inne formaty plików za pomocą Aspose.Imaging?**
-   - Tak, obsługuje szeroką gamę formatów obrazów poza EMF i PNG.
+**Czy mogę konwertować inne formaty plików za pomocą Aspose.Imaging?**  
+Tak, obsługuje szeroką gamę formatów obrazów poza EMF i PNG.
 
-4. **Czy Aspose.Imaging obsługuje przetwarzanie wsadowe?**
-   - Oczywiście! Dostarcza metod wydajnego obsługiwania wielu plików.
+**Czy Aspose.Imaging obsługuje przetwarzanie wsadowe?**  
+Oczywiście! Dostarcza metod wydajnego obsługiwania wielu plików.
 
-5. **Gdzie znajdę bardziej zaawansowane funkcje w Aspose.Imaging?**
-   - Odwiedź oficjalną stronę [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/java/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
+**Gdzie znajdę bardziej zaawansowane funkcje w Aspose.Imaging?**  
+Odwiedź oficjalną stronę [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/java/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
 
 ## Zasoby
 

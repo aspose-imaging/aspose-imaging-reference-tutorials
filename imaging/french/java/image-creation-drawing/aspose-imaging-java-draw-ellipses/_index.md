@@ -179,20 +179,20 @@ En suivant ce guide, vous avez appris à dessiner des ellipses avec des contours
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging pour Java ?**
-   - Une bibliothèque puissante pour le traitement d'images dans les applications Java.
-   
-2. **Comment démarrer avec Aspose.Imaging ?**
-   - Installez la bibliothèque à l'aide de Maven, Gradle ou directement depuis leur site Web.
+**Qu'est-ce qu'Aspose.Imaging pour Java ?**  
+Une bibliothèque puissante pour le traitement d'images dans les applications Java.
 
-3. **Puis-je dessiner d’autres formes avec des techniques similaires ?**
-   - Oui, Aspose.Imaging prend en charge diverses formes et lignes.
+**Comment démarrer avec Aspose.Imaging ?**  
+Installez la bibliothèque à l'aide de Maven, Gradle ou directement depuis leur site Web.
 
-4. **Quels sont les problèmes courants lors du dessin d’ellipses ?**
-   - Assurez-vous que les configurations de stylo et les dimensions de l'image sont correctes.
+**Puis-je dessiner d’autres formes avec des techniques similaires ?**  
+Oui, Aspose.Imaging prend en charge diverses formes et lignes.
 
-5. **Où puis-je trouver plus de ressources sur Aspose.Imaging ?**
-   - Visite [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/java/) pour des guides complets.
+**Quels sont les problèmes courants lors du dessin d’ellipses ?**  
+Assurez-vous que les configurations de stylo et les dimensions de l'image sont correctes.
+
+**Où puis-je trouver plus de ressources sur Aspose.Imaging ?**  
+Visite [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/java/) pour des guides complets.
 
 ## Ressources
 

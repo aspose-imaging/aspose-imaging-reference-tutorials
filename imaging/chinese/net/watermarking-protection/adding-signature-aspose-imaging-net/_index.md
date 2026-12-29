@@ -139,16 +139,20 @@ canvas.Save("YOUR_OUTPUT_DIRECTORY\\AddSignatureToImage_out.png", new PngOptions
 
 ## 常见问题解答部分
 
-1. **Aspose.Imaging 支持哪些文件格式？** 
-   它支持多种图像格式，包括 TIFF、GIF、PNG、JPEG、BMP 等。
-2. **如何优化大图像的性能？**
-   使用高效的内存管理方法，并考虑在可能的情况下以较小的部分处理图像。
-3. **是否可以覆盖文本而不是图像？**
-   是的，您可以使用 `Graphics.DrawString` 添加文本覆盖的方法。
-4. **Aspose.Imaging 可以用于商业用途吗？**
-   当然！从他们的网站获取商业许可即可长期使用。
-5. **如果我的图片加载失败我该怎么办？**
-   验证文件路径并确保您的应用程序有权访问这些目录。
+**Aspose.Imaging 支持哪些文件格式？**  
+它支持多种图像格式，包括 TIFF、GIF、PNG、JPEG、BMP 等。
+
+**如何优化大图像的性能？**  
+使用高效的内存管理方法，并考虑在可能的情况下以较小的部分处理图像。
+
+**是否可以覆盖文本而不是图像？**  
+是的，您可以使用 `Graphics.DrawString` 添加文本覆盖的方法。
+
+**Aspose.Imaging 可以用于商业用途吗？**  
+当然！从他们的网站获取商业许可即可长期使用。
+
+**如果我的图片加载失败我该怎么办？**  
+验证文件路径并确保您的应用程序有权访问这些目录。
 
 ## 资源
 - [文档](https://reference.aspose.com/imaging/net/)

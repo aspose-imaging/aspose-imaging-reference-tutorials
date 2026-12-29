@@ -127,20 +127,20 @@ Pronto para aprimorar suas habilidades em processamento de imagens DICOM? Implem
 
 ## Seção de perguntas frequentes
 
-1. **O que é dithering de limiar no processamento de imagens?**
-   - É uma técnica usada para simular vários tons de cinza variando a distribuição de pixels.
+**O que é dithering de limiar no processamento de imagens?**  
+É uma técnica usada para simular vários tons de cinza variando a distribuição de pixels.
 
-2. **Como instalo o Aspose.Imaging para .NET?**
-   - Use o Gerenciador de Pacotes NuGet ou o .NET CLI conforme descrito acima.
+**Como instalo o Aspose.Imaging para .NET?**  
+Use o Gerenciador de Pacotes NuGet ou o .NET CLI conforme descrito acima.
 
-3. **Posso aplicar isso a outros formatos de imagem?**
-   - Sim, o Aspose.Imaging suporta uma variedade de formatos de imagem além do DICOM.
+**Posso aplicar isso a outros formatos de imagem?**  
+Sim, o Aspose.Imaging suporta uma variedade de formatos de imagem além do DICOM.
 
-4. **Quais são alguns problemas comuns ao processar imagens grandes?**
-   - O gerenciamento de memória é crucial; certifique-se de descartar os fluxos corretamente.
+**Quais são alguns problemas comuns ao processar imagens grandes?**  
+O gerenciamento de memória é crucial; certifique-se de descartar os fluxos corretamente.
 
-5. **Onde posso obter suporte se tiver problemas?**
-   - Visite os fóruns do Aspose ou confira a documentação para obter dicas de solução de problemas.
+**Onde posso obter suporte se tiver problemas?**  
+Visite os fóruns do Aspose ou confira a documentação para obter dicas de solução de problemas.
 
 ## Recursos
 

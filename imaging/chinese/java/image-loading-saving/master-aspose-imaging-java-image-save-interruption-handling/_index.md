@@ -213,20 +213,20 @@ try {
 
 ## 常见问题解答部分
 
-1. **什么是 OperationInterruptedException？**
-   - 当长时间运行的操作期间发生中断时，会抛出此异常，让您能够优雅地处理此类事件。
+**什么是 OperationInterruptedException？**  
+当长时间运行的操作期间发生中断时，会抛出此异常，让您能够优雅地处理此类事件。
 
-2. **如何确保我的图像处理任务是线程安全的？**
-   - 使用 `InterruptMonitor` 并正确管理线程本地实例以确保操作中的线程安全。
+**如何确保我的图像处理任务是线程安全的？**  
+使用 `InterruptMonitor` 并正确管理线程本地实例以确保操作中的线程安全。
 
-3. **Aspose.Imaging 除了 PNG 之外还能处理其他图像格式吗？**
-   - 是的，它支持各种格式，如 JPEG、BMP、GIF、TIFF 等，每种格式都有其特定的选项类别。
+**Aspose.Imaging 除了 PNG 之外还能处理其他图像格式吗？**  
+是的，它支持各种格式，如 JPEG、BMP、GIF、TIFF 等，每种格式都有其特定的选项类别。
 
-4. **如果我的应用程序需要同时处理大量图像该怎么办？**
-   - 考虑实施线程池和高效的资源管理实践来处理高并发性。
+**如果我的应用程序需要同时处理大量图像该怎么办？**  
+考虑实施线程池和高效的资源管理实践来处理高并发性。
 
-5. **如何解决使用 Aspose.Imaging 时常见的问题？**
-   - 查看官方 [文档](https://reference.aspose.com/imaging/java/) 详细指南，或访问 [Aspose 论坛](https://forum.aspose.com/c/imaging/14) 寻求社区支持。
+**如何解决使用 Aspose.Imaging 时常见的问题？**  
+查看官方 [文档](https://reference.aspose.com/imaging/java/) 详细指南，或访问 [Aspose 论坛](https://forum.aspose.com/c/imaging/14) 寻求社区支持。
 
 ## 资源
 

@@ -173,16 +173,21 @@ Langkah selanjutnya termasuk mengintegrasikan solusi ini ke dalam proyek yang le
 
 ## Bagian FAQ
 ### Pertanyaan Umum
-1. **Bagaimana cara menangani file DICOM berukuran besar?**
-   - Gunakan teknik manajemen memori yang efisien untuk memproses file besar tanpa kehabisan sumber daya.
-2. **Bisakah saya memodifikasi jenis metadata lain selain Exif?**
-   - Ya, jelajahi properti yang tersedia melalui API Aspose.Imaging untuk berbagai jenis metadata.
-3. **Bagaimana jika gambar saya tidak memiliki data Exif?**
-   - Kode modifikasi akan melewatkan perubahan jika tidak ada data Exif, sehingga memastikan proses berjalan lancar.
-4. **Apakah mungkin untuk mengotomatisasi tugas manajemen metadata?**
-   - Tentu saja! Otomatiskan proses ini menggunakan skrip atau integrasikan ke dalam alur kerja yang lebih besar.
-5. **Bagaimana saya dapat memecahkan masalah dengan Aspose.Imaging?**
-   - Lihat dokumentasi dan forum resmi untuk kiat pemecahan masalah dan dukungan komunitas.
+
+**Bagaimana cara menangani file DICOM berukuran besar?**  
+Gunakan teknik manajemen memori yang efisien untuk memproses file besar tanpa kehabisan sumber daya.
+
+**Bisakah saya memodifikasi jenis metadata lain selain Exif?**  
+Ya, jelajahi properti yang tersedia melalui API Aspose.Imaging untuk berbagai jenis metadata.
+
+**Bagaimana jika gambar saya tidak memiliki data Exif?**  
+Kode modifikasi akan melewatkan perubahan jika tidak ada data Exif, sehingga memastikan proses berjalan lancar.
+
+**Apakah mungkin untuk mengotomatisasi tugas manajemen metadata?**  
+Tentu saja! Otomatiskan proses ini menggunakan skrip atau integrasikan ke dalam alur kerja yang lebih besar.
+
+**Bagaimana saya dapat memecahkan masalah dengan Aspose.Imaging?**  
+Lihat dokumentasi dan forum resmi untuk kiat pemecahan masalah dan dukungan komunitas.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

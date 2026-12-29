@@ -173,16 +173,21 @@ Sonraki adımlar arasında bu çözümlerin daha büyük projelere entegre edilm
 
 ## SSS Bölümü
 ### Sık Sorulan Sorular
-1. **Büyük DICOM dosyalarını nasıl işlerim?**
-   - Büyük dosyaları kaynak tükenmeden işlemek için verimli bellek yönetimi tekniklerini kullanın.
-2. **Exif haricindeki diğer meta veri türlerini değiştirebilir miyim?**
-   - Evet, Aspose.Imaging'in API'si aracılığıyla farklı meta veri türleri için kullanılabilen özellikleri keşfedin.
-3. **Ya fotoğrafımın Exif verisi yoksa?**
-   - Exif verisi mevcut değilse değişiklik kodu değişiklikleri atlayacak ve böylece sorunsuz bir işlem sağlanacaktır.
-4. **Meta veri yönetimi görevlerini otomatikleştirmek mümkün müdür?**
-   - Kesinlikle! Bu süreçleri komut dosyaları kullanarak otomatikleştirin veya daha büyük iş akışlarına entegre edin.
-5. **Aspose.Imaging ile ilgili sorunları nasıl giderebilirim?**
-   - Sorun giderme ipuçları ve topluluk desteği için resmi belgelere ve forumlara başvurun.
+
+**Büyük DICOM dosyalarını nasıl işlerim?**  
+Büyük dosyaları kaynak tükenmeden işlemek için verimli bellek yönetimi tekniklerini kullanın.
+
+**Exif haricindeki diğer meta veri türlerini değiştirebilir miyim?**  
+Evet, Aspose.Imaging'in API'si aracılığıyla farklı meta veri türleri için kullanılabilen özellikleri keşfedin.
+
+**Ya fotoğrafımın Exif verisi yoksa?**  
+Exif verisi mevcut değilse değişiklik kodu değişiklikleri atlayacak ve böylece sorunsuz bir işlem sağlanacaktır.
+
+**Meta veri yönetimi görevlerini otomatikleştirmek mümkün müdür?**  
+Kesinlikle! Bu süreçleri komut dosyaları kullanarak otomatikleştirin veya daha büyük iş akışlarına entegre edin.
+
+**Aspose.Imaging ile ilgili sorunları nasıl giderebilirim?**  
+Sorun giderme ipuçları ve topluluk desteği için resmi belgelere ve forumlara başvurun.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Imaging .NET Belgeleri](https://reference.aspose.com/imaging/net/)

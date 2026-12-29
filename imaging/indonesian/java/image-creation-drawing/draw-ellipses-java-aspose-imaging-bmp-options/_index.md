@@ -164,20 +164,20 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fungsi menggambar l
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging?**
-   - Pustaka Java yang canggih untuk tugas-tugas pemrosesan gambar tingkat lanjut.
-   
-2. **Bagaimana cara menginstal Aspose.Imaging untuk proyek saya?**
-   - Gunakan Maven, Gradle, atau unduh langsung dari situs resminya.
-   
-3. **Dapatkah saya menggunakan Aspose.Imaging untuk proyek komersial?**
-   - Ya, lisensi diperlukan untuk penggunaan komersial jangka panjang.
+**Apa itu Aspose.Imaging?**  
+Pustaka Java yang canggih untuk tugas-tugas pemrosesan gambar tingkat lanjut.
 
-4. **Apa saja masalah umum dengan pemrosesan gambar di Java?**
-   - Kebocoran memori dan kinerja yang lambat dapat terjadi tanpa manajemen sumber daya yang tepat.
+**Bagaimana cara menginstal Aspose.Imaging untuk proyek saya?**  
+Gunakan Maven, Gradle, atau unduh langsung dari situs resminya.
 
-5. **Bagaimana cara mengoptimalkan gambar untuk penggunaan web?**
-   - Gunakan Aspose.Imaging untuk menyesuaikan resolusi dan mengompres gambar secara efektif.
+**Dapatkah saya menggunakan Aspose.Imaging untuk proyek komersial?**  
+Ya, lisensi diperlukan untuk penggunaan komersial jangka panjang.
+
+**Apa saja masalah umum dengan pemrosesan gambar di Java?**  
+Kebocoran memori dan kinerja yang lambat dapat terjadi tanpa manajemen sumber daya yang tepat.
+
+**Bagaimana cara mengoptimalkan gambar untuk penggunaan web?**  
+Gunakan Aspose.Imaging untuk menyesuaikan resolusi dan mengompres gambar secara efektif.
 
 ## Sumber daya
 

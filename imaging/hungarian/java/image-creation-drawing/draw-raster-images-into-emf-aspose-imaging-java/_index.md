@@ -187,20 +187,20 @@ Készen állsz alkalmazni a tanultakat? Próbáld ki ezeket a technikákat a kö
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem hatékonyan a nagyméretű képeket?**
-   - A képek méretének csökkentése a betöltés előtt `RasterImage` objektum.
+**Hogyan kezeljem hatékonyan a nagyméretű képeket?**  
+A képek méretének csökkentése a betöltés előtt `RasterImage` objektum.
 
-2. **Rajzolhatok több képet egyetlen EMF fájlba?**
-   - Igen, használj többet `drawImage` grafikai kontextuson belüli meghívásokat használ a képek rétegezéséhez.
+**Rajzolhatok több képet egyetlen EMF fájlba?**  
+Igen, használj többet `drawImage` grafikai kontextuson belüli meghívásokat használ a képek rétegezéséhez.
 
-3. **Mi van, ha a raszteres képem nem töltődik be megfelelően?**
-   - Győződjön meg arról, hogy az elérési út helyes, és az Aspose.Imaging támogatja a fájlformátumot.
+**Mi van, ha a raszteres képem nem töltődik be megfelelően?**  
+Győződjön meg arról, hogy az elérési út helyes, és az Aspose.Imaging támogatja a fájlformátumot.
 
-4. **Hogyan frissíthetek egy meglévő EMF-et új képekkel?**
-   - Töltsd be a meglévő EMF-et, rajzolj új képeket a következővel: `EmfRecorderGraphics2D`, majd mentsd el újra.
+**Hogyan frissíthetek egy meglévő EMF-et új képekkel?**  
+Töltsd be a meglévő EMF-et, rajzolj új képeket a következővel: `EmfRecorderGraphics2D`, majd mentsd el újra.
 
-5. **Milyen gyakori felhasználási esetei vannak ennek a funkciónak?**
-   - Raszteres elemek integrálása vektordiagramokba, nyomtatásra kész sablonok létrehozása és grafikus átfedések automatizálása dokumentumfeldolgozó rendszerekben.
+**Milyen gyakori felhasználási esetei vannak ennek a funkciónak?**  
+Raszteres elemek integrálása vektordiagramokba, nyomtatásra kész sablonok létrehozása és grafikus átfedések automatizálása dokumentumfeldolgozó rendszerekben.
 
 ## Erőforrás
 

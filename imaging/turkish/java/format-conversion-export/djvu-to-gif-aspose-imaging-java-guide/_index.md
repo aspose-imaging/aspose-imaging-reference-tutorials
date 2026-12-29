@@ -228,20 +228,20 @@ Artık Aspose.Imaging for Java ile DjVu dosyalarını GIF'e dönüştürmek içi
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for Java ne için kullanılır?**  
-   Çoklu dosya formatları arasında gelişmiş görüntü işleme ve dönüşüm görevleri için tasarlanmış bir kütüphanedir.
+**Aspose.Imaging for Java ne için kullanılır?**  
+Çoklu dosya formatları arasında gelişmiş görüntü işleme ve dönüşüm görevleri için tasarlanmış bir kütüphanedir.
 
-2. **Aspose.Imaging için ücretsiz deneme lisansı nasıl alınır?**  
-   Geçici bir lisans başvurusu yapmak için [Aspose website](https://purchase.aspose.com/temporary-license/) adresini ziyaret edin.
+**Aspose.Imaging için ücretsiz deneme lisansı nasıl alınır?**  
+Geçici bir lisans başvurusu yapmak için [Aspose website](https://purchase.aspose.com/temporary-license/) adresini ziyaret edin.
 
-3. **Aspose.Imaging ile görüntü dönüştürürken yaygın sorunlar nelerdir?**  
-   Yaygın zorluklar arasında bellek kullanımını yönetmek ve bağımlılıkların doğru kurulmasını sağlamak yer alır.
+**Aspose.Imaging ile görüntü dönüştürürken yaygın sorunlar nelerdir?**  
+Yaygın zorluklar arasında bellek kullanımını yönetmek ve bağımlılıkların doğru kurulmasını sağlamak yer alır.
 
-4. **Aspose.Imaging ile diğer görüntü formatlarını da dönüştürebilir miyim?**  
-   Evet, DjVu ve GIF'in ötesinde geniş bir görüntü dosyası formatı yelpazesini destekler.
+**Aspose.Imaging ile diğer görüntü formatlarını da dönüştürebilir miyim?**  
+Evet, DjVu ve GIF'in ötesinde geniş bir görüntü dosyası formatı yelpazesini destekler.
 
-5. **Aspose.Imaging özellikleriyle ilgili daha ayrıntılı belgeleri nereden bulabilirim?**  
-   Ayrıntılı bilgiler [Aspose.Imaging for Java Documentation](https://reference.aspose.com/imaging/java/) adresinde mevcuttur.
+**Aspose.Imaging özellikleriyle ilgili daha ayrıntılı belgeleri nereden bulabilirim?**  
+Ayrıntılı bilgiler [Aspose.Imaging for Java Documentation](https://reference.aspose.com/imaging/java/) adresinde mevcuttur.
 
 **Ek Sorular**
 

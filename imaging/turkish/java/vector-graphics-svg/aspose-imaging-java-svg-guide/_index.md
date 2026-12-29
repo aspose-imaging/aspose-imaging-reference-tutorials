@@ -172,20 +172,20 @@ Java projelerinizi bir üst seviyeye taşımaya hazır mısınız? Bu çözümle
 
 ## SSS Bölümü
 
-1. **"Resim bulunamadı" hatalarını nasıl çözebilirim?**
-   - Dosya yollarının doğru bir şekilde belirtildiğinden ve erişilebilir olduğundan emin olun.
-  
-2. **Aspose.Imaging SVG haricindeki diğer resim formatlarını da işleyebilir mi?**
-   - Evet, JPEG, PNG, BMP ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
+**"Resim bulunamadı" hatalarını nasıl çözebilirim?**  
+Dosya yollarının doğru bir şekilde belirtildiğinden ve erişilebilir olduğundan emin olun.
 
-3. **Projemde kütüphane düzgün yüklenmiyorsa ne yapmalıyım?**
-   - Derleme aracınızın yapılandırmasının (Maven/Gradle) doğru olduğunu ve bağımlılıkların çözüldüğünü doğrulayın.
+**Aspose.Imaging SVG haricindeki diğer resim formatlarını da işleyebilir mi?**  
+Evet, JPEG, PNG, BMP ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
 
-4. **Büyük resimleri işlerken performansı nasıl optimize edebilirim?**
-   - Görüntü sıkıştırmayı, parça işlemeyi veya Java'nın çoklu iş parçacığı yeteneklerini kullanmayı düşünün.
+**Projemde kütüphane düzgün yüklenmiyorsa ne yapmalıyım?**  
+Derleme aracınızın yapılandırmasının (Maven/Gradle) doğru olduğunu ve bağımlılıkların çözüldüğünü doğrulayın.
 
-5. **Java için Aspose.Imaging'i kullanmanın bir maliyeti var mı?**
-   - Ücretsiz deneme mevcuttur. Uzun süreli kullanım için lisans satın almak gerekebilir.
+**Büyük resimleri işlerken performansı nasıl optimize edebilirim?**  
+Görüntü sıkıştırmayı, parça işlemeyi veya Java'nın çoklu iş parçacığı yeteneklerini kullanmayı düşünün.
+
+**Java için Aspose.Imaging'i kullanmanın bir maliyeti var mı?**  
+Ücretsiz deneme mevcuttur. Uzun süreli kullanım için lisans satın almak gerekebilir.
 
 ## Kaynaklar
 

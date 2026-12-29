@@ -143,20 +143,20 @@ Klaar om uw beeldverwerking naar een hoger niveau te tillen? Probeer deze oploss
 
 ## FAQ-sectie
 
-1. **Wat is een buffergroottehint in Aspose.Imaging voor Java?**  
-   Hiermee wordt de geheugenlimiet ingesteld bij het laden van een afbeelding, waardoor efficiënt gebruik van bronnen wordt gegarandeerd.
-   
-2. **Hoe pas ik verschillende filters toe met Aspose.Imaging?**  
-   Ontdek de `com.aspose.imaging.imagefilters` pakket voor verschillende filteropties naast mediaanfiltering.
+**Wat is een buffergroottehint in Aspose.Imaging voor Java?**  
+Hiermee wordt de geheugenlimiet ingesteld bij het laden van een afbeelding, waardoor efficiënt gebruik van bronnen wordt gegarandeerd.
 
-3. **Kan ik Aspose.Imaging gebruiken met andere Java-frameworks zoals Spring Boot?**  
-   Ja, u kunt het naadloos integreren in uw bestaande Java-applicaties.
+**Hoe pas ik verschillende filters toe met Aspose.Imaging?**  
+Ontdek de `com.aspose.imaging.imagefilters` pakket voor verschillende filteropties naast mediaanfiltering.
 
-4. **Wat zijn de voordelen van het gebruik van een mediaanfilter bij beeldverwerking?**  
-   Ruis wordt effectief verminderd en beelden worden vloeiender gemaakt, zonder dat de randen significant vervagen.
+**Kan ik Aspose.Imaging gebruiken met andere Java-frameworks zoals Spring Boot?**  
+Ja, u kunt het naadloos integreren in uw bestaande Java-applicaties.
 
-5. **Waar kan ik meer documentatie voor Aspose.Imaging vinden?**  
-   Bezoek [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/java/) voor uitgebreide handleidingen en API-referenties.
+**Wat zijn de voordelen van het gebruik van een mediaanfilter bij beeldverwerking?**  
+Ruis wordt effectief verminderd en beelden worden vloeiender gemaakt, zonder dat de randen significant vervagen.
+
+**Waar kan ik meer documentatie voor Aspose.Imaging vinden?**  
+Bezoek [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/java/) voor uitgebreide handleidingen en API-referenties.
 
 ## Bronnen
 

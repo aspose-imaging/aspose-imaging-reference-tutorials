@@ -160,23 +160,6 @@ image.save(outFileName, new PngOptions() {
 | *Lizenz nicht angewendet* | Überprüfen Sie den Pfad zur Lizenzdatei und dass die `License`‑Klasse vor irgendwelchen Imaging‑Aufrufen initialisiert wird. |
 | *OutOfMemoryError* | Verarbeiten Sie Dateien sequenziell und erwägen Sie, die JVM‑Heap‑Größe (`-Xmx`) zu erhöhen. |
 
-## FAQ‑Bereich
-
-1. **Wie erhalte ich eine temporäre Lizenz für Aspose.Imaging?**  
-   - Besuchen Sie die [temporary license page](https://purchase.aspose.com/temporary-license/), um eine zu beantragen.
-
-2. **Kann ich Bilder stapelweise mit Aspose.Imaging konvertieren?**  
-   - Ja, Sie können ein Verzeichnis mit ODG‑Dateien durchlaufen und dieselbe Konvertierungslogik auf jede Datei anwenden.
-
-3. **Was tun, wenn die PNG‑Ausgabequalität nicht den Erwartungen entspricht?**  
-   - Überprüfen Sie die Rasterisierungseinstellungen (Seitengröße, DPI) und stellen Sie sicher, dass sie den Quellabmessungen entsprechen.
-
-4. **Ist Aspose.Imaging für Java kostenlos nutzbar?**  
-   - Eine Testversion ist verfügbar, aber für den vollen Funktionsumfang und den Produktionseinsatz ist eine Lizenz erforderlich.
-
-5. **Wo finde ich weitere Dokumentation zu Aspose.Imaging?**  
-   - Umfassende Anleitungen und API‑Referenzen stehen unter [Aspose Documentation](https://reference.aspose.com/imaging/java/) zur Verfügung.
-
 ## Zusätzliche häufig gestellte Fragen
 
 **Q: Kann ich diesen Code in einem Maven‑Projekt ohne Gradle verwenden?**  
@@ -193,6 +176,21 @@ A: Verpacken Sie die Lade‑, Rasterisierungs‑ und Speicherlogik in eine Schle
 
 **Q: Welche Version wurde für dieses Tutorial getestet?**  
 A: Der Code wurde mit Aspose.Imaging für Java 25.5 getestet.
+
+**Q: Wie erhalte ich eine temporäre Lizenz für Aspose.Imaging?**  
+A: Besuchen Sie die [temporary license page](https://purchase.aspose.com/temporary-license/), um eine zu beantragen.
+
+**Q: Kann ich Bilder stapelweise mit Aspose.Imaging konvertieren?**  
+A: Ja, Sie können ein Verzeichnis mit ODG‑Dateien durchlaufen und dieselbe Konvertierungslogik auf jede Datei anwenden.
+
+**Q: Was tun, wenn die PNG‑Ausgabequalität nicht den Erwartungen entspricht?**  
+A: Überprüfen Sie die Rasterisierungseinstellungen (Seitengröße, DPI) und stellen Sie sicher, dass sie den Quellabmessungen entsprechen.
+
+**Q: Ist Aspose.Imaging für Java kostenlos nutzbar?**  
+A: Eine Testversion ist verfügbar, aber für den vollen Funktionsumfang und den Produktionseinsatz ist eine Lizenz erforderlich.
+
+**Q: Wo finde ich weitere Dokumentation zu Aspose.Imaging?**  
+A: Umfassende Anleitungen und API‑Referenzen stehen unter [Aspose Documentation](https://reference.aspose.com/imaging/java/) zur Verfügung.
 
 ## Ressourcen
 

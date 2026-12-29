@@ -202,9 +202,11 @@ Bereit, es auszuprobieren? Laden Sie zunächst Aspose.Imaging herunter und folge
 
 ## FAQ-Bereich
 
-1. **Was ist eine ODG-Datei?**
-   - Eine OpenDocument Graphic (ODG)-Datei ist ein für Vektorgrafiken verwendetes Format, ähnlich wie SVG.
-2. **Wie gehe ich bei der Konvertierung mit Aspose.Imaging effizient mit großen Dateien um?**
-   - Erwägen Sie die Verarbeitung von Dateien in Stapeln und optimieren Sie die Speichernutzung durch die sofortige Entsorgung von Objekten.
-3. **Kann ich mehrere ODG-Dateien gleichzeitig konvertieren?**
-   - Ja, Sie können eine Sammlung von ODG-Dateien durchlaufen, um Konvertierungen im Stapelprozess durchzuführen.
+**Was ist eine ODG-Datei?**  
+Eine OpenDocument Graphic (ODG)-Datei ist ein für Vektorgrafiken verwendetes Format, ähnlich wie SVG.
+
+**Wie gehe ich bei der Konvertierung mit Aspose.Imaging effizient mit großen Dateien um?**  
+Erwägen Sie die Verarbeitung von Dateien in Stapeln und optimieren Sie die Speichernutzung durch die sofortige Entsorgung von Objekten.
+
+**Kann ich mehrere ODG-Dateien gleichzeitig konvertieren?**  
+Ja, Sie können eine Sammlung von ODG-Dateien durchlaufen, um Konvertierungen im Stapelprozess durchzuführen.

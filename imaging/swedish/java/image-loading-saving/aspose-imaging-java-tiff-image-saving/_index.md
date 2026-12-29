@@ -148,20 +148,20 @@ Utforska andra funktioner i Aspose.Imaging eller integrera det i dina befintliga
 
 ## Vanliga frågor (H2)
 
-1. **Hur får jag en tillfällig licens för Aspose.Imaging?**
-   - Besök [Asposes sida om tillfälliga licenser](https://purchase.aspose.com/temporary-license/) att begära en.
+**Hur får jag en tillfällig licens för Aspose.Imaging?**  
+Besök [Asposes sida om tillfälliga licenser](https://purchase.aspose.com/temporary-license/) att begära en.
 
-2. **Kan jag använda det här biblioteket med andra bildformat förutom TIFF?**
-   - Ja, Aspose.Imaging stöder ett brett utbud av bildformat, inklusive JPEG, PNG och BMP.
+**Kan jag använda det här biblioteket med andra bildformat förutom TIFF?**  
+Ja, Aspose.Imaging stöder ett brett utbud av bildformat, inklusive JPEG, PNG och BMP.
 
-3. **Vad ska jag göra om mitt program får slut på minne när det bearbetar bilder?**
-   - Öka din JVM:s heapstorlek eller optimera din kod för att hantera stora filer mer effektivt.
+**Vad ska jag göra om mitt program får slut på minne när det bearbetar bilder?**  
+Öka din JVM:s heapstorlek eller optimera din kod för att hantera stora filer mer effektivt.
 
-4. **Finns det stöd för samtidig bildbehandling?**
-   - Aspose.Imaging är trådsäkert, vilket gör att du kan bearbeta flera bilder samtidigt.
+**Finns det stöd för samtidig bildbehandling?**  
+Aspose.Imaging är trådsäkert, vilket gör att du kan bearbeta flera bilder samtidigt.
 
-5. **Hur kan jag bidra till Aspose.Imaging-projektet?**
-   - Utforska [Aspose.Imaging GitHub-arkivet](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) för bidragsmöjligheter.
+**Hur kan jag bidra till Aspose.Imaging-projektet?**  
+Utforska [Aspose.Imaging GitHub-arkivet](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) för bidragsmöjligheter.
 
 ## Resurser
 

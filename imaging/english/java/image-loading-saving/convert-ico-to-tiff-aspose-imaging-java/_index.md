@@ -161,20 +161,20 @@ Ready to try it out? Implement what you’ve learned today and see the results!
 
 ## FAQ Section
 
-1. **What is Aspose.Imaging for Java used for?**
-   - Aspose.Imaging for Java is a versatile library for processing images in various formats, ideal for developers needing robust image manipulation features.
+**What is Aspose.Imaging for Java used for?**  
+Aspose.Imaging for Java is a versatile library for processing images in various formats, ideal for developers needing robust image manipulation features.
 
-2. **Can I convert other image formats using Aspose.Imaging?**
-   - Yes, Aspose.Imaging supports a wide range of image formats beyond ICO and TIFF.
+**Can I convert other image formats using Aspose.Imaging?**  
+Yes, Aspose.Imaging supports a wide range of image formats beyond ICO and TIFF.
 
-3. **Is there support for batch processing images?**
-   - Aspose.Imaging provides tools to handle multiple files efficiently through batch processing capabilities.
+**Is there support for batch processing images?**  
+Aspose.Imaging provides tools to handle multiple files efficiently through batch processing capabilities.
 
-4. **How do I handle large images with Aspose.Imaging?**
-   - Utilize efficient memory management techniques, such as streaming data or using optimized image sizes.
+**How do I handle large images with Aspose.Imaging?**  
+Utilize efficient memory management techniques, such as streaming data or using optimized image sizes.
 
-5. **What are some limitations of the free trial version?**
-   - The free trial may impose usage limits on certain features; obtaining a temporary license can provide full access during testing.
+**What are some limitations of the free trial version?**  
+The free trial may impose usage limits on certain features; obtaining a temporary license can provide full access during testing.
 
 ## Resources
 

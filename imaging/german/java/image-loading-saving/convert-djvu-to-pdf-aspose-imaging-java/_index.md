@@ -179,20 +179,20 @@ Bereit, dieses Wissen in die Praxis umzusetzen? Tauchen Sie tiefer ein in die [A
 
 ## FAQ-Bereich
 
-1. **Was ist der Vorteil der Verwendung von Aspose.Imaging für Java gegenüber anderen Bibliotheken?**  
-   - Aspose.Imaging bietet umfassende Unterstützung für mehrere Bildformate, einschließlich DjVu, mit erweiterten Optionen zur Anpassung.
+**Was ist der Vorteil der Verwendung von Aspose.Imaging für Java gegenüber anderen Bibliotheken?**  
+Aspose.Imaging bietet umfassende Unterstützung für mehrere Bildformate, einschließlich DjVu, mit erweiterten Optionen zur Anpassung.
 
-2. **Kann ich Bilder im Stapelmodus konvertieren?**  
-   - Ja, Sie können Schleifen oder Multithreading verwenden, um mehrere Dateien gleichzeitig zu verarbeiten.
+**Kann ich Bilder im Stapelmodus konvertieren?**  
+Ja, Sie können Schleifen oder Multithreading verwenden, um mehrere Dateien gleichzeitig zu verarbeiten.
 
-3. **Gibt es eine Größenbeschränkung für DjVu-Dateien, die Aspose.Imaging verarbeiten kann?**  
-   - Obwohl es keine explizite Dateigrößenbeschränkung gibt, kann die Leistung je nach den Ressourcen Ihres Systems variieren.
+**Gibt es eine Größenbeschränkung für DjVu-Dateien, die Aspose.Imaging verarbeiten kann?**  
+Obwohl es keine explizite Dateigrößenbeschränkung gibt, kann die Leistung je nach den Ressourcen Ihres Systems variieren.
 
-4. **Wie behebe ich das Problem, wenn meine Konvertierung fehlschlägt?**  
-   - Überprüfen Sie, ob Ausnahmen vorliegen, und stellen Sie sicher, dass alle erforderlichen Konfigurationen korrekt eingerichtet sind. Weitere Informationen finden Sie in der Dokumentation oder in den Supportforen.
+**Wie behebe ich das Problem, wenn meine Konvertierung fehlschlägt?**  
+Überprüfen Sie, ob Ausnahmen vorliegen, und stellen Sie sicher, dass alle erforderlichen Konfigurationen korrekt eingerichtet sind. Weitere Informationen finden Sie in der Dokumentation oder in den Supportforen.
 
-5. **Kann Aspose.Imaging in einer kommerziellen Anwendung verwendet werden?**  
-   - Ja, für die kommerzielle Nutzung ist jedoch eine Lizenz erforderlich. Zu Evaluierungszwecken steht eine kostenlose Testversion zur Verfügung.
+**Kann Aspose.Imaging in einer kommerziellen Anwendung verwendet werden?**  
+Ja, für die kommerzielle Nutzung ist jedoch eine Lizenz erforderlich. Zu Evaluierungszwecken steht eine kostenlose Testversion zur Verfügung.
 
 ## Ressourcen
 

@@ -201,5 +201,6 @@ Anda kini telah mempelajari cara mengonversi gambar ke format DICOM menggunakan 
 Langkah selanjutnya dapat mencakup penjelajahan fitur-fitur lanjutan Aspose.Imaging atau mengintegrasikan konversi ini ke dalam solusi perawatan kesehatan yang lebih besar.
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.Imaging secara gratis?**
-   - Ya, Anda bisa memulai dengan [uji coba gratis](https://purchase.aspose.com/temporary-license/), yang memungkinkan Anda mengevaluasi fitur sebelum membeli.
+
+**Dapatkah saya menggunakan Aspose.Imaging secara gratis?**  
+Ya, Anda bisa memulai dengan [uji coba gratis](https://purchase.aspose.com/temporary-license/), yang memungkinkan Anda mengevaluasi fitur sebelum membeli.

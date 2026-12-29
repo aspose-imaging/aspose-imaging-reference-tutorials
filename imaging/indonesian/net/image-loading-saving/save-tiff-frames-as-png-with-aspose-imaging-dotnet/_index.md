@@ -155,20 +155,20 @@ Ambil langkah selanjutnya dan mulailah menerapkan solusi ini dalam proyek Anda h
 
 ## Bagian FAQ
 
-1. **Bisakah saya menyimpan bingkai ke format lain?**
-   - Ya, Aspose.Imaging mendukung berbagai format seperti JPEG, BMP, GIF, dll., menggunakan formatnya masing-masing `ImageOptions`.
+**Bisakah saya menyimpan bingkai ke format lain?**  
+Ya, Aspose.Imaging mendukung berbagai format seperti JPEG, BMP, GIF, dll., menggunakan formatnya masing-masing `ImageOptions`.
 
-2. **Bagaimana jika berkas TIFF saya terlalu besar?**
-   - Pertimbangkan untuk memproses gambar dalam potongan yang lebih kecil atau mengoptimalkan pengaturan memori lingkungan Anda.
+**Bagaimana jika berkas TIFF saya terlalu besar?**  
+Pertimbangkan untuk memproses gambar dalam potongan yang lebih kecil atau mengoptimalkan pengaturan memori lingkungan Anda.
 
-3. **Apakah ada perbedaan kinerja antara versi .NET yang berbeda saat menggunakan Aspose.Imaging?**
-   - Kinerjanya dapat bervariasi; pengujian pada pengaturan spesifik Anda disarankan untuk menentukan konfigurasi terbaik.
+**Apakah ada perbedaan kinerja antara versi .NET yang berbeda saat menggunakan Aspose.Imaging?**  
+Kinerjanya dapat bervariasi; pengujian pada pengaturan spesifik Anda disarankan untuk menentukan konfigurasi terbaik.
 
-4. **Bagaimana cara menangani file TIFF dengan profil warna tertanam?**
-   - Aspose.Imaging mempertahankan profil warna selama pemrosesan, sehingga profil tersebut akan tetap utuh dalam PNG yang disimpan.
+**Bagaimana cara menangani file TIFF dengan profil warna tertanam?**  
+Aspose.Imaging mempertahankan profil warna selama pemrosesan, sehingga profil tersebut akan tetap utuh dalam PNG yang disimpan.
 
-5. **Dapatkah saya menggunakan pustaka ini untuk aplikasi web?**
-   - Ya, Aspose.Imaging dapat digunakan dalam proyek ASP.NET, memastikan penanganan data gambar di sisi server yang tepat.
+**Dapatkah saya menggunakan pustaka ini untuk aplikasi web?**  
+Ya, Aspose.Imaging dapat digunakan dalam proyek ASP.NET, memastikan penanganan data gambar di sisi server yang tepat.
 
 ## Sumber daya
 

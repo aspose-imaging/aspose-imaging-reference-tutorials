@@ -218,20 +218,20 @@ Sie haben gelernt, wie Sie die Leistungsfähigkeit von Aspose.Imaging für Java 
 
 ## FAQ-Bereich
 
-1. **Was ist eine TIFF-Datei?**
-   - TIFF (Tagged Image File Format) ist ein flexibles, anpassbares Format zum Speichern von Bildern, die mehrere Seiten und Informationsebenen enthalten können.
+**Was ist eine TIFF-Datei?**  
+TIFF (Tagged Image File Format) ist ein flexibles, anpassbares Format zum Speichern von Bildern, die mehrere Seiten und Informationsebenen enthalten können.
 
-2. **Wie kann ich große TIFF-Dateien effizient verarbeiten?**
-   - Verwenden Sie die Speicherverwaltungsfunktionen von Aspose.Imaging und optimieren Sie Ihren Code, um große Dateien zu verarbeiten, ohne dass Ihnen die Ressourcen ausgehen.
+**Wie kann ich große TIFF-Dateien effizient verarbeiten?**  
+Verwenden Sie die Speicherverwaltungsfunktionen von Aspose.Imaging und optimieren Sie Ihren Code, um große Dateien zu verarbeiten, ohne dass Ihnen die Ressourcen ausgehen.
 
-3. **Kann ich TIFF-Dateien in Echtzeitanwendungen verarbeiten?**
-   - Ja, mit der richtigen Optimierung und Ressourcenverwaltung können Sie die TIFF-Verarbeitung in Echtzeitanwendungen integrieren.
+**Kann ich TIFF-Dateien in Echtzeitanwendungen verarbeiten?**  
+Ja, mit der richtigen Optimierung und Ressourcenverwaltung können Sie die TIFF-Verarbeitung in Echtzeitanwendungen integrieren.
 
-4. **Welche Einschränkungen gibt es bei der Verwendung von Aspose.Imaging für Java?**
-   - Stellen Sie sicher, dass Ihr System trotz seiner Leistung die erforderlichen Anforderungen erfüllt, um Leistungsengpässe, insbesondere bei großen Dateien, zu vermeiden.
+**Welche Einschränkungen gibt es bei der Verwendung von Aspose.Imaging für Java?**  
+Stellen Sie sicher, dass Ihr System trotz seiner Leistung die erforderlichen Anforderungen erfüllt, um Leistungsengpässe, insbesondere bei großen Dateien, zu vermeiden.
 
-5. **Wo finde ich weitere Ressourcen zu Aspose.Imaging?**
-   - Besuchen [Aspose-Dokumentation](https://reference.aspose.com/imaging/java/) und erkunden Sie Community-Foren für Support und zusätzliche Informationen.
+**Wo finde ich weitere Ressourcen zu Aspose.Imaging?**  
+Besuchen [Aspose-Dokumentation](https://reference.aspose.com/imaging/java/) und erkunden Sie Community-Foren für Support und zusätzliche Informationen.
 
 ## Ressourcen
 

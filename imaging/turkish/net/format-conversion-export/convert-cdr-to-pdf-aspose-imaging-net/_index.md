@@ -155,16 +155,21 @@ Bu eğitimde, Aspose.Imaging for .NET kullanarak CDR dosyalarının PDF'lere nas
 **Sonraki Adımlar**: Uygulamalarınızı daha da geliştirmek için Aspose.Imaging'in görüntü düzenleme veya biçim dönüştürmeleri gibi diğer özelliklerini keşfetmeyi düşünün. Kapsamlı belgeler için şu adresi ziyaret edin: [Aspose Belgeleri](https://reference.aspose.com/imaging/net/).
 
 ## SSS Bölümü
-1. **Dosya yolu sorunlarını nasıl giderebilirim?**
-   - İzinleri kontrol ederek yolların doğru ve erişilebilir olduğundan emin olun.
-2. **Aspose.Imaging büyük CDR dosyalarını verimli bir şekilde işleyebilir mi?**
-   - Evet, uygun bellek yönetim teknikleriyle büyük dosyaları etkili bir şekilde işleyebilir.
-3. **Aynı anda dönüştürebileceğim sayfa sayısında bir sınır var mı?**
-   - Kütüphane çok sayfalı dönüştürmeyi destekler, ancak performans sistem kaynaklarına bağlı olarak değişebilir.
-4. **Dönüştürülen PDF'im orijinal CDR'den farklı görünüyorsa ne olur?**
-   - Rasterleştirme ayarlarını kontrol edin ve renk profilleri ve boyutlar açısından gereksinimlerinizle uyumlu olduğundan emin olun.
-5. **Aspose.Imaging'i ticari bir uygulamada kullanabilir miyim?**
-   - Kesinlikle! Kısıtlama olmaksızın tam olarak kullanabilmek için lisans alın.
+
+**Dosya yolu sorunlarını nasıl giderebilirim?**  
+İzinleri kontrol ederek yolların doğru ve erişilebilir olduğundan emin olun.
+
+**Aspose.Imaging büyük CDR dosyalarını verimli bir şekilde işleyebilir mi?**  
+Evet, uygun bellek yönetim teknikleriyle büyük dosyaları etkili bir şekilde işleyebilir.
+
+**Aynı anda dönüştürebileceğim sayfa sayısında bir sınır var mı?**  
+Kütüphane çok sayfalı dönüştürmeyi destekler, ancak performans sistem kaynaklarına bağlı olarak değişebilir.
+
+**Dönüştürülen PDF'im orijinal CDR'den farklı görünüyorsa ne olur?**  
+Rasterleştirme ayarlarını kontrol edin ve renk profilleri ve boyutlar açısından gereksinimlerinizle uyumlu olduğundan emin olun.
+
+**Aspose.Imaging'i ticari bir uygulamada kullanabilir miyim?**  
+Kesinlikle! Kısıtlama olmaksızın tam olarak kullanabilmek için lisans alın.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose Imaging .NET Belgeleri](https://reference.aspose.com/imaging/net/)

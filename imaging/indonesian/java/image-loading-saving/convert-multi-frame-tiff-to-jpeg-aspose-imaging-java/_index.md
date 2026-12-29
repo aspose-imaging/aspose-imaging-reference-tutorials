@@ -229,20 +229,20 @@ Siap menerapkan solusi ini? Cobalah dan lihat bagaimana solusi ini meningkatkan 
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging untuk Java?**  
-   Ini adalah pustaka komprehensif yang dirancang untuk manipulasi gambar yang kuat dalam aplikasi Java, mendukung berbagai format termasuk TIFF dan JPEG.
+**Apa itu Aspose.Imaging untuk Java?**  
+Ini adalah pustaka komprehensif yang dirancang untuk manipulasi gambar yang kuat dalam aplikasi Java, mendukung berbagai format termasuk TIFF dan JPEG.
 
-2. **Bisakah saya mengonversi format gambar lain menggunakan Aspose.Imaging?**  
-   Ya, Aspose.Imaging mendukung berbagai format selain TIFF dan JPEG, seperti PNG, BMP, GIF, dan banyak lagi.
+**Bisakah saya mengonversi format gambar lain menggunakan Aspose.Imaging?**  
+Ya, Aspose.Imaging mendukung berbagai format selain TIFF dan JPEG, seperti PNG, BMP, GIF, dan banyak lagi.
 
-3. **Apa persyaratan sistem untuk menggunakan Aspose.Imaging di Java?**  
-   Pustaka tersebut membutuhkan Java 8 atau yang lebih baru agar dapat berjalan secara efektif.
+**Apa persyaratan sistem untuk menggunakan Aspose.Imaging di Java?**  
+Pustaka tersebut membutuhkan Java 8 atau yang lebih baru agar dapat berjalan secara efektif.
 
-4. **Bagaimana cara menangani file TIFF berukuran besar tanpa mengalami masalah memori?**  
-   Proses satu frame dalam satu waktu dan pastikan JVM Anda memiliki ruang tumpukan yang cukup yang dikonfigurasi untuk mengelola gambar yang lebih besar secara efisien.
+**Bagaimana cara menangani file TIFF berukuran besar tanpa mengalami masalah memori?**  
+Proses satu frame dalam satu waktu dan pastikan JVM Anda memiliki ruang tumpukan yang cukup yang dikonfigurasi untuk mengelola gambar yang lebih besar secara efisien.
 
-5. **Apakah ada dukungan untuk pemrosesan batch beberapa file TIFF?**  
-   Tentu saja! Anda dapat melakukan pengulangan melalui direktori yang berisi beberapa file TIFF dan menerapkan logika konversi yang sama ke setiap file secara berurutan.
+**Apakah ada dukungan untuk pemrosesan batch beberapa file TIFF?**  
+Tentu saja! Anda dapat melakukan pengulangan melalui direktori yang berisi beberapa file TIFF dan menerapkan logika konversi yang sama ke setiap file secara berurutan.
 
 ## Sumber daya
 

@@ -165,20 +165,20 @@ String outputPath = Path.combine(Utils.getOutDir(), "SpecifyBitDepth_out.png");
 
 ## FAQ Section
 
-1. **What is the best way to handle large PNG files in Java?**  
-   必要に応じてストリーミングオプションを使用し、画像を小さなセグメントに分割して処理します。
+**What is the best way to handle large PNG files in Java?**  
+必要に応じてストリーミングオプションを使用し、画像を小さなセグメントに分割して処理します。
 
-2. **Can I modify other properties besides bit depth with Aspose.Imaging?**  
-   はい、解像度、カラープロファイル、メタデータなども調整可能です。
+**Can I modify other properties besides bit depth with Aspose.Imaging?**  
+はい、解像度、カラープロファイル、メタデータなども調整可能です。
 
-3. **How do I troubleshoot common issues with image processing in Java?**  
-   ファイルパスを確認し、ライブラリバージョンが実行環境と一致しているか検証し、公式ドキュメントのエラーコードを参照してください。
+**How do I troubleshoot common issues with image processing in Java?**  
+ファイルパスを確認し、ライブラリバージョンが実行環境と一致しているか検証し、公式ドキュメントのエラーコードを参照してください。
 
-4. **Is there a cost to using Aspose.Imaging for Java?**  
-   無料トライアルが利用可能です。購入オプションは [Aspose website](https://purchase.aspose.com/buy) に詳しく記載されています。
+**Is there a cost to using Aspose.Imaging for Java?**  
+無料トライアルが利用可能です。購入オプションは [Aspose website](https://purchase.aspose.com/buy) に詳しく記載されています。
 
-5. **What should I do if my image modifications aren’t visible?**  
-   画像が期待通りの場所に保存されているか、そして新しく保存されたファイルを開いているかを確認してください。
+**What should I do if my image modifications aren’t visible?**  
+画像が期待通りの場所に保存されているか、そして新しく保存されたファイルを開いているかを確認してください。
 
 ## Resources
 

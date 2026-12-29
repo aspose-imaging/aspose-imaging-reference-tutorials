@@ -174,20 +174,20 @@ Aspose.Imaging을 사용할 때 성능을 최적화하려면 다음 팁을 고�
 
 ## FAQ 섹션
 
-1. **SVG란 무엇이고, 왜 이미지를 SVG로 변환해야 하나요?**
-   - SVG는 Scalable Vector Graphics의 약자입니다. 선명도를 유지하면서 크기를 조절해야 하는 고품질 이미지에 적합합니다.
+**SVG란 무엇이고, 왜 이미지를 SVG로 변환해야 하나요?**  
+SVG는 Scalable Vector Graphics의 약자입니다. 선명도를 유지하면서 크기를 조절해야 하는 고품질 이미지에 적합합니다.
 
-2. **Aspose.Imaging은 모든 이미지 포맷을 처리할 수 있나요?**
-   - 네, Aspose.Imaging은 다양한 래스터 및 벡터 형식을 지원합니다. [선적 서류 비치](https://reference.aspose.com/imaging/java/) 자세한 내용은.
+**Aspose.Imaging은 모든 이미지 포맷을 처리할 수 있나요?**  
+네, Aspose.Imaging은 다양한 래스터 및 벡터 형식을 지원합니다. [선적 서류 비치](https://reference.aspose.com/imaging/java/) 자세한 내용은.
 
-3. **Aspose.Imaging의 무료 평가판 라이선스를 받으려면 어떻게 해야 하나요?**
-   - 방문하다 [Aspose의 릴리스 페이지](https://releases.aspose.com/imaging/java/) 체험판을 다운로드하세요.
+**Aspose.Imaging의 무료 평가판 라이선스를 받으려면 어떻게 해야 하나요?**  
+방문하다 [Aspose의 릴리스 페이지](https://releases.aspose.com/imaging/java/) 체험판을 다운로드하세요.
 
-4. **SVG 출력이 예상과 다르다면 어떻게 해야 하나요?**
-   - 래스터화 설정을 확인하고 이미지 크기와 일치하는지 확인하세요.
+**SVG 출력이 예상과 다르다면 어떻게 해야 하나요?**  
+래스터화 설정을 확인하고 이미지 크기와 일치하는지 확인하세요.
 
-5. **Aspose.Imaging은 이미지 일괄 처리에 적합합니까?**
-   - 물론입니다! Aspose.Imaging은 여러 이미지를 효율적으로 처리하도록 최적화되어 있습니다.
+**Aspose.Imaging은 이미지 일괄 처리에 적합합니까?**  
+물론입니다! Aspose.Imaging은 여러 이미지를 효율적으로 처리하도록 최적화되어 있습니다.
 
 ## 자원
 

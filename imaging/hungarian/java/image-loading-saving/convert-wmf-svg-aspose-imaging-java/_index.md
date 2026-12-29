@@ -163,20 +163,20 @@ Gratulálunk az útmutató befejezéséhez! Most már rendelkezik a WMF-fájlok 
 
 ## GYIK szekció
 
-1. **Átalakíthatom a WMF-et SVG-vé az Aspose.Imaging telepítése nélkül?**
-   - Nem, az Aspose.Imaging szükséges a konvertálási folyamathoz, mivel speciálisan kezeli a képformátumokat.
-   
-2. **Mi van, ha a kimeneti SVG fájlom minőségi problémákat mutat?**
-   - Ellenőrizze és állítsa be a raszterezési beállításokat, hogy az adott képekhez optimális beállításokat biztosítson.
+**Átalakíthatom a WMF-et SVG-vé az Aspose.Imaging telepítése nélkül?**  
+Nem, az Aspose.Imaging szükséges a konvertálási folyamathoz, mivel speciálisan kezeli a képformátumokat.
 
-3. **Hogyan kezelhetek hatékonyan nagy mennyiségű WMF-fájlt?**
-   - Fontolja meg többszálú vagy aszinkron feldolgozási technikák megvalósítását a nagyobb munkaterhelések kezelése érdekében.
+**Mi van, ha a kimeneti SVG fájlom minőségi problémákat mutat?**  
+Ellenőrizze és állítsa be a raszterezési beállításokat, hogy az adott képekhez optimális beállításokat biztosítson.
 
-4. **Ingyenesen használható az Aspose.Imaging Java?**
-   - Korlátozásokkal rendelkező próbaverziót kínál; a teljes funkciók használatához licenc szükséges, amely megvásárolható.
+**Hogyan kezelhetek hatékonyan nagy mennyiségű WMF-fájlt?**  
+Fontolja meg többszálú vagy aszinkron feldolgozási technikák megvalósítását a nagyobb munkaterhelések kezelése érdekében.
 
-5. **Milyen más képformátumokat támogat az Aspose.Imaging?**
-   - A WMF és SVG mellett számos formátumot támogat, többek között PNG, JPEG, TIFF, BMP és egyebeket.
+**Ingyenesen használható az Aspose.Imaging Java?**  
+Korlátozásokkal rendelkező próbaverziót kínál; a teljes funkciók használatához licenc szükséges, amely megvásárolható.
+
+**Milyen más képformátumokat támogat az Aspose.Imaging?**  
+A WMF és SVG mellett számos formátumot támogat, többek között PNG, JPEG, TIFF, BMP és egyebeket.
 
 ## Erőforrás
 

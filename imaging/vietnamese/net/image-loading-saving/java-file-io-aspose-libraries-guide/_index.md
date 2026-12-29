@@ -134,16 +134,21 @@ Trong hướng dẫn này, bạn đã học cách triển khai chức năng đ�
 Khám phá sâu hơn bằng cách tích hợp các kỹ thuật này vào dự án của bạn hoặc thử nghiệm các sản phẩm Aspose khác như Aspose.Cells để thực hiện các tác vụ thao tác dữ liệu phức tạp hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các ngoại lệ trong hoạt động I/O tệp?**
-   - Sử dụng các khối try-catch để quản lý một cách khéo léo `IOExceptions`.
-2. **Tôi có thể sử dụng thư viện Aspose cho các ứng dụng quy mô lớn không?**
-   - Có, thư viện Aspose được thiết kế cho các ứng dụng cấp doanh nghiệp và mang lại hiệu suất mạnh mẽ.
-3. **Tôi nên sử dụng mã hóa nào để đọc tệp?**
-   - UTF-8 là lựa chọn được hỗ trợ và khuyến khích rộng rãi.
-4. **Làm sao để đảm bảo đường dẫn tệp của tôi chính xác trên các hệ điều hành khác nhau?**
-   - Sử dụng `Paths.get()` để xử lý sự khác biệt về đường dẫn tệp giữa các hệ điều hành.
-5. **Tôi có thể tìm thêm tài nguyên về thư viện Aspose ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/imaging/net/) để có hướng dẫn và ví dụ toàn diện.
+
+**Làm thế nào để xử lý các ngoại lệ trong hoạt động I/O tệp?**  
+Sử dụng các khối try-catch để quản lý một cách khéo léo `IOExceptions`.
+
+**Tôi có thể sử dụng thư viện Aspose cho các ứng dụng quy mô lớn không?**  
+Có, thư viện Aspose được thiết kế cho các ứng dụng cấp doanh nghiệp và mang lại hiệu suất mạnh mẽ.
+
+**Tôi nên sử dụng mã hóa nào để đọc tệp?**  
+UTF-8 là lựa chọn được hỗ trợ và khuyến khích rộng rãi.
+
+**Làm sao để đảm bảo đường dẫn tệp của tôi chính xác trên các hệ điều hành khác nhau?**  
+Sử dụng `Paths.get()` để xử lý sự khác biệt về đường dẫn tệp giữa các hệ điều hành.
+
+**Tôi có thể tìm thêm tài nguyên về thư viện Aspose ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/imaging/net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/imaging/net/)

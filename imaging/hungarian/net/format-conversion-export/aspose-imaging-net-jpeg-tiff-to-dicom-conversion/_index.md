@@ -141,16 +141,20 @@ A következő lépések közé tartozik az Aspose.Imaging fejlettebb funkcióina
 
 ## GYIK szekció
 
-1. **Mi a DICOM, és miért fontos a képkonverzióhoz?**
-   - A DICOM a Digital Imaging and Communications in Medicine (Digitális képalkotás és kommunikáció az orvostudományban) rövidítése. Ez egy szabványos formátum, amelyet világszerte használnak az orvosi képalkotásban.
-2. **Az Aspose.Imaging a JPEG és a TIFF mellett más formátumokat is tud kezelni?**
-   - Igen, az Aspose.Imaging számos formátumot támogat, beleértve a PNG-t, a BMP-t és a GIF-et.
-3. **Hogyan oldhatom meg a képkonverzióval kapcsolatos problémákat az Aspose.Imaging használatával?**
-   - Ellenőrizd a gyakori hibákat, például a helytelen fájlelérési utakat vagy a nem támogatott formátumokat. További útmutatásért tekintsd meg az Aspose dokumentációját.
-4. **Van-e méretkorlátozás a konvertálható képekre vonatkozóan?**
-   - Bár az Aspose.Imaging jól kezeli a nagy fájlokat, győződjön meg arról, hogy a rendszere elegendő erőforrással rendelkezik a feldolgozáshoz.
-5. **Milyen alternatívái vannak az Aspose.Imaging for .NET-nek?**
-   - Egyéb könyvtárak közé tartozik az ImageMagick és a Magick.NET, de az Aspose.Imaging átfogó támogatást nyújt kifejezetten az orvosi képalkotó formátumokhoz, mint például a DICOM.
+**Mi a DICOM, és miért fontos a képkonverzióhoz?**  
+A DICOM a Digital Imaging and Communications in Medicine (Digitális képalkotás és kommunikáció az orvostudományban) rövidítése. Ez egy szabványos formátum, amelyet világszerte használnak az orvosi képalkotásban.
+
+**Az Aspose.Imaging a JPEG és a TIFF mellett más formátumokat is tud kezelni?**  
+Igen, az Aspose.Imaging számos formátumot támogat, beleértve a PNG-t, a BMP-t és a GIF-et.
+
+**Hogyan oldhatom meg a képkonverzióval kapcsolatos problémákat az Aspose.Imaging használatával?**  
+Ellenőrizd a gyakori hibákat, például a helytelen fájlelérési utakat vagy a nem támogatott formátumokat. További útmutatásért tekintsd meg az Aspose dokumentációját.
+
+**Van-e méretkorlátozás a konvertálható képekre vonatkozóan?**  
+Bár az Aspose.Imaging jól kezeli a nagy fájlokat, győződjön meg arról, hogy a rendszere elegendő erőforrással rendelkezik a feldolgozáshoz.
+
+**Milyen alternatívái vannak az Aspose.Imaging for .NET-nek?**  
+Egyéb könyvtárak közé tartozik az ImageMagick és a Magick.NET, de az Aspose.Imaging átfogó támogatást nyújt kifejezetten az orvosi képalkotó formátumokhoz, mint például a DICOM.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/imaging/net/)

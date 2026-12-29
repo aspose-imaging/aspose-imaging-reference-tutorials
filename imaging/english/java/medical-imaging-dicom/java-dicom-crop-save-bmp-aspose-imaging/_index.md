@@ -200,20 +200,20 @@ In this tutorial, we explored how to load, crop, and save DICOM images using Asp
 
 ## FAQ Section
 
-1. **What is the primary use of DICOM images in Java?**
-   - DICOM images are used extensively in medical imaging applications for storing and processing diagnostic information.
+**What is the primary use of DICOM images in Java?**  
+DICOM images are used extensively in medical imaging applications for storing and processing diagnostic information.
 
-2. **How do I troubleshoot errors when loading DICOM files?**
-   - Ensure your file path is correct, and check if the file format is supported by Aspose.Imaging.
+**How do I troubleshoot errors when loading DICOM files?**  
+Ensure your file path is correct, and check if the file format is supported by Aspose.Imaging.
 
-3. **Can I use Aspose.Imaging for batch processing of images?**
-   - Yes, you can process multiple images in a loop, applying the same operations to each.
+**Can I use Aspose.Imaging for batch processing of images?**  
+Yes, you can process multiple images in a loop, applying the same operations to each.
 
-4. **What are the licensing options for Aspose.Imaging?**
-   - You can start with a free trial or purchase a license for full access to features.
+**What are the licensing options for Aspose.Imaging?**  
+You can start with a free trial or purchase a license for full access to features.
 
-5. **Where can I find more resources on Aspose.Imaging?**
-   - Visit [Aspose Documentation](https://reference.aspose.com/imaging/java/) and their support forums for additional information and assistance.
+**Where can I find more resources on Aspose.Imaging?**  
+Visit [Aspose Documentation](https://reference.aspose.com/imaging/java/) and their support forums for additional information and assistance.
 
 ## Resources
 

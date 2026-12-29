@@ -200,20 +200,20 @@ Je hebt geleerd hoe je WebP-afbeeldingen laadt en converteert met Aspose.Imaging
 
 ## FAQ-sectie
 
-1. **Wat is het voordeel van het gebruik van het WebP-formaat?**
-   - WebP biedt superieure compressie, waardoor bestandsgroottes worden verkleind zonder dat dit ten koste gaat van de kwaliteit.
+**Wat is het voordeel van het gebruik van het WebP-formaat?**  
+WebP biedt superieure compressie, waardoor bestandsgroottes worden verkleind zonder dat dit ten koste gaat van de kwaliteit.
 
-2. **Hoe krijg ik een gratis licentie voor Aspose.Imaging?**
-   - Vraag een tijdelijke licentie aan bij [De website van Aspose](https://purchase.aspose.com/temporary-license/).
+**Hoe krijg ik een gratis licentie voor Aspose.Imaging?**  
+Vraag een tijdelijke licentie aan bij [De website van Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **Kan Aspose.Imaging andere afbeeldingformaten verwerken dan WebP en GIF?**
-   - Ja, het ondersteunt meerdere formaten, waaronder JPEG, PNG, BMP, TIFF en meer.
+**Kan Aspose.Imaging andere afbeeldingformaten verwerken dan WebP en GIF?**  
+Ja, het ondersteunt meerdere formaten, waaronder JPEG, PNG, BMP, TIFF en meer.
 
-4. **Wat moet ik doen als mijn applicatie crasht tijdens de beeldverwerking?**
-   - Zorg voor een goed geheugenbeheer met behulp van `using` statements en controleer op uitzonderingen in uw code.
+**Wat moet ik doen als mijn applicatie crasht tijdens de beeldverwerking?**  
+Zorg voor een goed geheugenbeheer met behulp van `using` statements en controleer op uitzonderingen in uw code.
 
-5. **Hoe kan ik de snelheid van beeldconversie met Aspose.Imaging verbeteren?**
-   - Verbeter de prestaties met batchverwerking en asynchrone bewerkingen.
+**Hoe kan ik de snelheid van beeldconversie met Aspose.Imaging verbeteren?**  
+Verbeter de prestaties met batchverwerking en asynchrone bewerkingen.
 
 ## Bronnen
 

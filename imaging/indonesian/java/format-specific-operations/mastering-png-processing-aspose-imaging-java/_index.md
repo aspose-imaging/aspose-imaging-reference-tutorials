@@ -175,20 +175,20 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Cobalah menerapkan solusi
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Imaging for Java digunakan?**
-   - Menyediakan serangkaian alat pemrosesan gambar yang lengkap, termasuk konversi format, penyuntingan, dan pemberian tanda air.
+**Untuk apa Aspose.Imaging for Java digunakan?**  
+Menyediakan serangkaian alat pemrosesan gambar yang lengkap, termasuk konversi format, penyuntingan, dan pemberian tanda air.
 
-2. **Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.Imaging?**
-   - Kunjungi [Situs Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta lisensi sementara untuk tujuan evaluasi.
+**Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.Imaging?**  
+Kunjungi [Situs Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta lisensi sementara untuk tujuan evaluasi.
 
-3. **Bisakah Aspose.Imaging menangani format selain PNG?**
-   - Ya, ia mendukung berbagai format gambar termasuk JPEG, TIFF, GIF, dan BMP.
+**Bisakah Aspose.Imaging menangani format selain PNG?**  
+Ya, ia mendukung berbagai format gambar termasuk JPEG, TIFF, GIF, dan BMP.
 
-4. **Apa saja masalah umum saat memuat gambar dengan Aspose.Imaging?**
-   - Pastikan jalur berkas benar dan Anda memiliki izin baca yang diperlukan untuk direktori tersebut.
+**Apa saja masalah umum saat memuat gambar dengan Aspose.Imaging?**  
+Pastikan jalur berkas benar dan Anda memiliki izin baca yang diperlukan untuk direktori tersebut.
 
-5. **Bagaimana saya dapat mengoptimalkan kinerja saat memproses gambar besar?**
-   - Pertimbangkan untuk menggunakan praktik manajemen memori yang efisien dan memanfaatkan multi-threading jika memungkinkan.
+**Bagaimana saya dapat mengoptimalkan kinerja saat memproses gambar besar?**  
+Pertimbangkan untuk menggunakan praktik manajemen memori yang efisien dan memanfaatkan multi-threading jika memungkinkan.
 
 ## Sumber daya
 

@@ -160,20 +160,20 @@ Dieses Tutorial hat Sie durch das Laden, Ändern, Speichern und Überprüfen von
 
 ## FAQ-Bereich
 
-1. **Was ist DICOM?**
-   - DICOM steht für Digital Imaging and Communications in Medicine, ein Standard für die Handhabung, Speicherung, den Druck und die Übertragung von Informationen in der medizinischen Bildgebung.
+**Was ist DICOM?**  
+DICOM steht für Digital Imaging and Communications in Medicine, ein Standard für die Handhabung, Speicherung, den Druck und die Übertragung von Informationen in der medizinischen Bildgebung.
 
-2. **Kann ich mit Aspose.Imaging mehrere DICOM-Dateien gleichzeitig ändern?**
-   - Ja, mit der Stapelverarbeitungsfunktion können Sie mehrere Dateien effizient verarbeiten.
+**Kann ich mit Aspose.Imaging mehrere DICOM-Dateien gleichzeitig ändern?**  
+Ja, mit der Stapelverarbeitungsfunktion können Sie mehrere Dateien effizient verarbeiten.
 
-3. **Wie erhalte ich eine Lizenz für Aspose.Imaging?**
-   - Besuchen Sie die [Aspose-Lizenzierungsseite](https://purchase.aspose.com/buy) um eine temporäre Lizenz zu kaufen oder anzufordern.
+**Wie erhalte ich eine Lizenz für Aspose.Imaging?**  
+Besuchen Sie die [Aspose-Lizenzierungsseite](https://purchase.aspose.com/buy) um eine temporäre Lizenz zu kaufen oder anzufordern.
 
-4. **Welche Probleme treten häufig bei der Arbeit mit DICOM-Metadaten auf?**
-   - Zu den häufigsten Problemen zählen falsche Dateipfade, nicht übereinstimmende Datenformate und unzureichende Berechtigungen.
+**Welche Probleme treten häufig bei der Arbeit mit DICOM-Metadaten auf?**  
+Zu den häufigsten Problemen zählen falsche Dateipfade, nicht übereinstimmende Datenformate und unzureichende Berechtigungen.
 
-5. **Wo finde ich weitere Ressourcen zu Aspose.Imaging?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/imaging/net/) für ausführliche Anleitungen und API-Referenzen.
+**Wo finde ich weitere Ressourcen zu Aspose.Imaging?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/imaging/net/) für ausführliche Anleitungen und API-Referenzen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Imaging für .NET Dokumentation](https://reference.aspose.com/imaging/net/)

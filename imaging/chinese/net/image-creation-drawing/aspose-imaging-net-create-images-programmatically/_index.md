@@ -156,16 +156,20 @@ Aspose.Imaging for .NET 功能多样。以下是该库的一些实际应用：
 
 ## 常见问题解答部分
 
-1. **Aspose.Imaging for .NET 用于什么？**
-   - 它用于在 .NET 应用程序内以编程方式创建、编辑和转换图像。
-2. **如何在我的.NET项目中安装Aspose.Imaging？**
-   - 使用 .NET CLI 或包管理器 `dotnet add package Aspose.Imaging` 或者 `Install-Package Aspose。Imaging`.
-3. **我可以使用 Aspose.Imaging 在图像中创建自定义形状吗？**
-   - 是的，您可以使用 Graphics 对象绘制各种形状，如椭圆和多边形。
-4. **在图像处理中使用渐变画笔有什么好处？**
-   - 渐变画笔通过平滑地混合颜色为图形增添了视觉趣味和深度。
-5. **如何管理 Aspose.Imaging 的许可证？**
-   - 根据您的需要，获取免费试用版、临时许可证或购买完整许可证。
+**Aspose.Imaging for .NET 用于什么？**  
+它用于在 .NET 应用程序内以编程方式创建、编辑和转换图像。
+
+**如何在我的.NET项目中安装Aspose.Imaging？**  
+使用 .NET CLI 或包管理器 `dotnet add package Aspose.Imaging` 或者 `Install-Package Aspose。Imaging`.
+
+**我可以使用 Aspose.Imaging 在图像中创建自定义形状吗？**  
+是的，您可以使用 Graphics 对象绘制各种形状，如椭圆和多边形。
+
+**在图像处理中使用渐变画笔有什么好处？**  
+渐变画笔通过平滑地混合颜色为图形增添了视觉趣味和深度。
+
+**如何管理 Aspose.Imaging 的许可证？**  
+根据您的需要，获取免费试用版、临时许可证或购买完整许可证。
 
 ## 资源
 

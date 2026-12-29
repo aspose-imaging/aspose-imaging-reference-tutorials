@@ -165,16 +165,20 @@ Artık Aspose.Imaging kullanarak Java'da **PNG bit derinliğini değiştirmek** 
 
 ## SSS Bölümü
 
-1. **Java'da büyük PNG dosyalarını yönetmenin en iyi yolu nedir?**  
-   Gerekirse akış seçeneklerini kullanın ve görüntüleri daha küçük segmentlerde işleyin.
-2. **Aspose.Imaging ile bit derinliği dışında başka özellikleri değiştirebilir miyim?**  
-   Evet, çözünürlük, renk profilleri, meta veriler ve daha fazlasını ayarlayabilirsiniz.
-3. **Java'da görüntü işleme ile ilgili yaygın sorunları nasıl gideririm?**  
-   Dosya yollarını doğrulayın, kütüphane sürümünün çalışma zamanınızla eşleştiğinden emin olun ve hata kodları için resmi belgeleri inceleyin.
-4. **Aspose.Imaging for Java kullanmanın bir maliyeti var mı?**  
-   Ücretsiz bir deneme mevcuttur; satın alma seçenekleri [Aspose web sitesinde](https://purchase.aspose.com/buy) ayrıntılı olarak açıklanmıştır.
-5. **Görüntü değişikliklerim görünmüyorsa ne yapmalıyım?**  
-   Görüntünün beklenen konuma kaydedildiğini ve yeni kaydedilen dosyayı açtığınızı doğrulayın.
+**Java'da büyük PNG dosyalarını yönetmenin en iyi yolu nedir?**  
+Gerekirse akış seçeneklerini kullanın ve görüntüleri daha küçük segmentlerde işleyin.
+
+**Aspose.Imaging ile bit derinliği dışında başka özellikleri değiştirebilir miyim?**  
+Evet, çözünürlük, renk profilleri, meta veriler ve daha fazlasını ayarlayabilirsiniz.
+
+**Java'da görüntü işleme ile ilgili yaygın sorunları nasıl gideririm?**  
+Dosya yollarını doğrulayın, kütüphane sürümünün çalışma zamanınızla eşleştiğinden emin olun ve hata kodları için resmi belgeleri inceleyin.
+
+**Aspose.Imaging for Java kullanmanın bir maliyeti var mı?**  
+Ücretsiz bir deneme mevcuttur; satın alma seçenekleri [Aspose web sitesinde](https://purchase.aspose.com/buy) ayrıntılı olarak açıklanmıştır.
+
+**Görüntü değişikliklerim görünmüyorsa ne yapmalıyım?**  
+Görüntünün beklenen konuma kaydedildiğini ve yeni kaydedilen dosyayı açtığınızı doğrulayın.
 
 ## Kaynaklar
 

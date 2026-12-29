@@ -132,20 +132,20 @@ You've learned how to blur an image using Aspose.Imaging for .NET, complete with
 
 ## FAQ Section
 
-1. **How do I troubleshoot image loading errors?**
-   - Ensure the file path is correct and accessible, and verify that the file isn't corrupted.
+**How do I troubleshoot image loading errors?**  
+Ensure the file path is correct and accessible, and verify that the file isn't corrupted.
 
-2. **Can I adjust the blur intensity dynamically?**
-   - Yes, modify the `GaussianBlurFilterOptions` radius values to achieve different effects.
+**Can I adjust the blur intensity dynamically?**  
+Yes, modify the `GaussianBlurFilterOptions` radius values to achieve different effects.
 
-3. **Is Aspose.Imaging suitable for large-scale image processing?**
-   - Absolutely! It's designed for performance and efficiency in professional environments.
+**Is Aspose.Imaging suitable for large-scale image processing?**  
+Absolutely! It's designed for performance and efficiency in professional environments.
 
-4. **What if my application crashes after applying filters?**
-   - Check memory usage and ensure all resources are properly disposed of after operations.
+**What if my application crashes after applying filters?**  
+Check memory usage and ensure all resources are properly disposed of after operations.
 
-5. **How can I learn more about other Aspose.Imaging features?**
-   - Explore the [official documentation](https://reference.aspose.com/imaging/net/) for comprehensive guides on additional capabilities.
+**How can I learn more about other Aspose.Imaging features?**  
+Explore the [official documentation](https://reference.aspose.com/imaging/net/) for comprehensive guides on additional capabilities.
 
 ## Resources
 - **Documentation**: [Aspose.Imaging .NET Reference](https://reference.aspose.com/imaging/net/)

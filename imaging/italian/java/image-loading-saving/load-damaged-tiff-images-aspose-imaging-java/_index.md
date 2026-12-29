@@ -128,20 +128,20 @@ Prova a implementare questa soluzione nei tuoi progetti oggi stesso!
 
 ## Sezione FAQ
 
-1. **Che cos'è la modalità di recupero dati?**
-   - È un'opzione che consente di specificare come Aspose.Imaging tenta di recuperare i dati delle immagini danneggiate.
+**Che cos'è la modalità di recupero dati?**  
+È un'opzione che consente di specificare come Aspose.Imaging tenta di recuperare i dati delle immagini danneggiate.
 
-2. **Posso usare altri colori di sfondo?**
-   - Sì, qualsiasi colore dal `Color` la classe può essere utilizzata come `DataBackgroundColor`.
+**Posso usare altri colori di sfondo?**  
+Sì, qualsiasi colore dal `Color` la classe può essere utilizzata come `DataBackgroundColor`.
 
-3. **In che modo Aspose.Imaging gestisce i file irrimediabilmente danneggiati?**
-   - Fa del suo meglio, ma potrebbe non recuperare tutti i dettagli se il danneggiamento è grave.
+**In che modo Aspose.Imaging gestisce i file irrimediabilmente danneggiati?**  
+Fa del suo meglio, ma potrebbe non recuperare tutti i dettagli se il danneggiamento è grave.
 
-4. **Sono supportati altri formati di immagine?**
-   - Sì, Aspose.Imaging supporta numerosi formati, tra cui JPEG, PNG e altri.
+**Sono supportati altri formati di immagine?**  
+Sì, Aspose.Imaging supporta numerosi formati, tra cui JPEG, PNG e altri.
 
-5. **Dove posso trovare risorse aggiuntive su Aspose.Imaging?**
-   - Visita [Documentazione di Aspose](https://reference.aspose.com/imaging/java/) oppure esplora la sezione download su [Pagina di rilascio di Aspose](https://releases.aspose.com/imaging/java/).
+**Dove posso trovare risorse aggiuntive su Aspose.Imaging?**  
+Visita [Documentazione di Aspose](https://reference.aspose.com/imaging/java/) oppure esplora la sezione download su [Pagina di rilascio di Aspose](https://releases.aspose.com/imaging/java/).
 
 ## Risorse
 

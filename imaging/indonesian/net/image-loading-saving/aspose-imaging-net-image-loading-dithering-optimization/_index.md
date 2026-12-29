@@ -137,16 +137,20 @@ Siap untuk memulai? Terjunlah dalam penerapan solusi ini dan lihat dampaknya pad
 
 ## Bagian FAQ
 
-1. **Apa yang dimaksud dengan optimasi memori dalam pemuatan gambar?**
-   - Ini melibatkan pengaturan batasan penggunaan memori selama pemrosesan gambar untuk meningkatkan efisiensi.
-2. **Bagaimana dithering meningkatkan kualitas gambar?**
-   - Dithering membantu mensimulasikan warna yang tidak ada dalam palet gambar, meningkatkan ketepatan visual.
-3. **Dapatkah saya menggunakan Aspose.Imaging untuk proyek komersial?**
-   - Ya, tetapi Anda memerlukan lisensi yang valid untuk penggunaan jangka panjang.
-4. **Apa saja masalah umum saat memuat gambar dengan keterbatasan memori?**
-   - Masalah umum meliputi jalur berkas yang salah dan ukuran buffer yang tidak mencukupi.
-5. **Bagaimana cara memecahkan masalah kesalahan dithering di Aspose.Imaging?**
-   - Pastikan format gambar mendukung transformasi warna yang diinginkan dan verifikasi kompatibilitas algoritma.
+**Apa yang dimaksud dengan optimasi memori dalam pemuatan gambar?**  
+Ini melibatkan pengaturan batasan penggunaan memori selama pemrosesan gambar untuk meningkatkan efisiensi.
+
+**Bagaimana dithering meningkatkan kualitas gambar?**  
+Dithering membantu mensimulasikan warna yang tidak ada dalam palet gambar, meningkatkan ketepatan visual.
+
+**Dapatkah saya menggunakan Aspose.Imaging untuk proyek komersial?**  
+Ya, tetapi Anda memerlukan lisensi yang valid untuk penggunaan jangka panjang.
+
+**Apa saja masalah umum saat memuat gambar dengan keterbatasan memori?**  
+Masalah umum meliputi jalur berkas yang salah dan ukuran buffer yang tidak mencukupi.
+
+**Bagaimana cara memecahkan masalah kesalahan dithering di Aspose.Imaging?**  
+Pastikan format gambar mendukung transformasi warna yang diinginkan dan verifikasi kompatibilitas algoritma.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

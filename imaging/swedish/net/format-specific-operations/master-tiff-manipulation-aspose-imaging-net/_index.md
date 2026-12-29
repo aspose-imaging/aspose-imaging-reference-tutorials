@@ -142,20 +142,20 @@ Utforska fler funktioner i Aspose.Imaging eller integrera dessa funktioner i din
 
 ## FAQ-sektion
 
-1. **Vad är skillnaden mellan att kopiera och byta namn på en TIFF-fil?**  
-   Kopiering skapar en exakt kopia, medan namnbyte ger ett nytt namn för bättre organisation utan att ändra innehållet.
+**Vad är skillnaden mellan att kopiera och byta namn på en TIFF-fil?**  
+Kopiering skapar en exakt kopia, medan namnbyte ger ett nytt namn för bättre organisation utan att ändra innehållet.
 
-2. **Kan jag modifiera andra bildformat med Aspose.Imaging .NET?**  
-   Ja, den stöder olika format inklusive JPEG, PNG, GIF, BMP och mer.
+**Kan jag modifiera andra bildformat med Aspose.Imaging .NET?**  
+Ja, den stöder olika format inklusive JPEG, PNG, GIF, BMP och mer.
 
-3. **Hur hanterar jag stora TIFF-filer effektivt?**  
-   Använd Aspose.Imagings minneshanteringsfunktioner för att bearbeta stora bilder utan att förbruka alltför stora resurser.
+**Hur hanterar jag stora TIFF-filer effektivt?**  
+Använd Aspose.Imagings minneshanteringsfunktioner för att bearbeta stora bilder utan att förbruka alltför stora resurser.
 
-4. **Finns det ett sätt att batchbearbeta flera TIFF-bilder?**  
-   Ja, implementera loopar eller parallell bearbetning för att hantera bildbatchar.
+**Finns det ett sätt att batchbearbeta flera TIFF-bilder?**  
+Ja, implementera loopar eller parallell bearbetning för att hantera bildbatchar.
 
-5. **Vad händer om jag stöter på fel under bildredigeringen?**  
-   Kontrollera filbehörigheter och se till att alla sökvägar är korrekta. Se Asposes dokumentation för felsökningstips.
+**Vad händer om jag stöter på fel under bildredigeringen?**  
+Kontrollera filbehörigheter och se till att alla sökvägar är korrekta. Se Asposes dokumentation för felsökningstips.
 
 ## Resurser
 - [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/net/)

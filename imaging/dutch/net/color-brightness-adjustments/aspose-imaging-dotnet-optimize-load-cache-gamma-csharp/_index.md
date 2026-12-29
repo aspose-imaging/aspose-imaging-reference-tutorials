@@ -190,20 +190,20 @@ Door Aspose.Imaging voor .NET te gebruiken, hebt u geleerd hoe u afbeeldingen ef
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Imaging voor .NET?**
-   - Een krachtige bibliotheek voor beeldverwerking in .NET-toepassingen, met een breed scala aan functionaliteiten, waaronder het laden, cachen, bewerken en opslaan van afbeeldingen.
+**Wat is Aspose.Imaging voor .NET?**  
+Een krachtige bibliotheek voor beeldverwerking in .NET-toepassingen, met een breed scala aan functionaliteiten, waaronder het laden, cachen, bewerken en opslaan van afbeeldingen.
 
-2. **Hoe verbetert caching de prestaties?**
-   - Met caching worden afbeeldingsgegevens in het geheugen opgeslagen. Hierdoor hoeft u de gegevens bij een volgend gebruik minder vaak opnieuw te laden vanaf de schijf, wat de bewerkingen versnelt.
+**Hoe verbetert caching de prestaties?**  
+Met caching worden afbeeldingsgegevens in het geheugen opgeslagen. Hierdoor hoeft u de gegevens bij een volgend gebruik minder vaak opnieuw te laden vanaf de schijf, wat de bewerkingen versnelt.
 
-3. **Kan ik de gamma-instellingen voor grijstintenafbeeldingen aanpassen?**
-   - Ja, hoewel de wijzigingen vooral betrekking hebben op de RGB-kanalen. U kunt de helderheid en het contrast nog steeds naar wens aanpassen.
+**Kan ik de gamma-instellingen voor grijstintenafbeeldingen aanpassen?**  
+Ja, hoewel de wijzigingen vooral betrekking hebben op de RGB-kanalen. U kunt de helderheid en het contrast nog steeds naar wens aanpassen.
 
-4. **Welke formaten ondersteunt Aspose.Imaging voor het opslaan van bestanden?**
-   - Het ondersteunt verschillende formaten, waaronder JPEG, PNG, BMP, TIFF en meer.
+**Welke formaten ondersteunt Aspose.Imaging voor het opslaan van bestanden?**  
+Het ondersteunt verschillende formaten, waaronder JPEG, PNG, BMP, TIFF en meer.
 
-5. **Is er een gratis proefversie beschikbaar voor Aspose.Imaging?**
-   - Ja, je kunt beginnen met een [gratis proefperiode](https://releases.aspose.com/imaging/net/) om de functies ervan te verkennen voordat u tot aankoop overgaat.
+**Is er een gratis proefversie beschikbaar voor Aspose.Imaging?**  
+Ja, je kunt beginnen met een [gratis proefperiode](https://releases.aspose.com/imaging/net/) om de functies ervan te verkennen voordat u tot aankoop overgaat.
 
 ## Bronnen
 

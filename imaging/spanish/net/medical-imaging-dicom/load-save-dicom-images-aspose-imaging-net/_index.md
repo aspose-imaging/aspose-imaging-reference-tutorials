@@ -105,16 +105,22 @@ File.Delete(Path.Combine(dataDir, "output.png"));
 Siguiendo este tutorial, aprendió a cargar y guardar imágenes DICOM con Aspose.Imaging para .NET. Estas funciones son especialmente útiles en aplicaciones sanitarias, ya que permiten una gestión de imágenes más flexible.
 Para una mayor exploración, considere profundizar en las características adicionales que ofrece la biblioteca Aspose.Imaging, como técnicas de manipulación o compresión de imágenes.
 ## Sección de preguntas frecuentes
+
 **P1: ¿Cómo puedo manejar archivos DICOM grandes de manera eficiente?**  
 A1: Utilice métodos que hagan un uso eficiente de la memoria y procesamiento de flujo para administrar los recursos de manera eficaz.
+
 **P2: ¿Puedo convertir otros formatos de imágenes médicas utilizando Aspose.Imaging?**  
 A2: Sí, la biblioteca admite múltiples formatos de imagen más allá de DICOM.
+
 **P3: ¿Cuáles son algunos errores comunes al cargar imágenes?**  
 A3: Los problemas más comunes incluyen rutas de archivo incorrectas y dependencias faltantes. Asegúrese de que la configuración sea correcta.
+
 **P4: ¿Cómo puedo optimizar aún más el rendimiento para aplicaciones a gran escala?**  
 A4: Considere utilizar el procesamiento asincrónico y optimizar la configuración del recolector de elementos no utilizados .NET.
+
 **P5: ¿Existe soporte para entornos basados en la nube con Aspose.Imaging?**  
 A5: Sí, Aspose.Imaging admite entornos de nube, lo que permite la integración en varias plataformas SaaS.
+
 ## Recursos
 - [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - [Descargar Aspose.Imaging](https://releases.aspose.com/imaging/net/)

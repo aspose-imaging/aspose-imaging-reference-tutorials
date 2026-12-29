@@ -209,20 +209,20 @@ Valuta l'opportunità di esplorare ulteriori funzionalità di Aspose.Imaging per
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Imaging per Java?**
-   - Una potente libreria di immagini che offre funzionalità avanzate di manipolazione delle immagini, tra cui il supporto per un'ampia gamma di formati.
+**Che cos'è Aspose.Imaging per Java?**  
+Una potente libreria di immagini che offre funzionalità avanzate di manipolazione delle immagini, tra cui il supporto per un'ampia gamma di formati.
 
-2. **Posso convertire altri formati vettoriali oltre a SVG utilizzando Aspose.Imaging?**
-   - Sì, supporta vari formati di immagini vettoriali e raster come EPS, EMF, BMP, TIFF e altri.
+**Posso convertire altri formati vettoriali oltre a SVG utilizzando Aspose.Imaging?**  
+Sì, supporta vari formati di immagini vettoriali e raster come EPS, EMF, BMP, TIFF e altri.
 
-3. **Come posso gestire i problemi di licenza con Aspose.Imaging?**
-   - È possibile ottenere una licenza temporanea per la valutazione o acquistare un abbonamento direttamente dal loro sito web.
+**Come posso gestire i problemi di licenza con Aspose.Imaging?**  
+È possibile ottenere una licenza temporanea per la valutazione o acquistare un abbonamento direttamente dal loro sito web.
 
-4. **Quali sono gli errori più comuni nella conversione delle immagini?**
-   - Assicurarsi che i percorsi dei file di input siano corretti e gestire in modo efficiente le risorse di memoria per evitare perdite.
+**Quali sono gli errori più comuni nella conversione delle immagini?**  
+Assicurarsi che i percorsi dei file di input siano corretti e gestire in modo efficiente le risorse di memoria per evitare perdite.
 
-5. **È possibile personalizzare la qualità dell'immagine durante la conversione?**
-   - Sì, regolando le opzioni di rasterizzazione come risoluzione e profondità del colore per ottenere risultati ottimali.
+**È possibile personalizzare la qualità dell'immagine durante la conversione?**  
+Sì, regolando le opzioni di rasterizzazione come risoluzione e profondità del colore per ottenere risultati ottimali.
 
 ## Risorse
 

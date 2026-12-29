@@ -180,20 +180,20 @@ Farklı EXIF alanlarını deneyin ve Aspose.Imaging tarafından sunulan daha gel
 
 ## SSS Bölümü
 
-1. **JPEG olmayan resimler için Aspose.Imaging'i kullanabilir miyim?**
-   - Evet, PNG, BMP, TIFF vb. gibi çeşitli resim formatlarını destekler.
-   
-2. **Dosya işlemleri sırasında istisnaları nasıl ele alırım?**
-   - Yönetmek için try-catch bloklarını kullanın `IOException` ve diğer potansiyel hatalar.
+**JPEG olmayan resimler için Aspose.Imaging'i kullanabilir miyim?**  
+Evet, PNG, BMP, TIFF vb. gibi çeşitli resim formatlarını destekler.
 
-3. **Fotoğraflarda EXIF verileri ne işe yarar?**
-   - Görüntü dosyalarını düzenlemek ve işlemek için yararlı olan kamera ayarları, GPS bilgisi, zaman damgaları vb. gibi meta verileri depolar.
+**Dosya işlemleri sırasında istisnaları nasıl ele alırım?**  
+Yönetmek için try-catch bloklarını kullanın `IOException` ve diğer potansiyel hatalar.
 
-4. **Aspose.Imaging büyük ölçekli uygulamalar için uygun mudur?**
-   - Kesinlikle, yüksek performans gereksinimlerini etkili bir şekilde karşılayacak şekilde tasarlanmıştır.
+**Fotoğraflarda EXIF verileri ne işe yarar?**  
+Görüntü dosyalarını düzenlemek ve işlemek için yararlı olan kamera ayarları, GPS bilgisi, zaman damgaları vb. gibi meta verileri depolar.
 
-5. **Topluluğa nasıl katkıda bulunabilirim veya sorunlarımla ilgili nasıl yardım alabilirim?**
-   - Katıl [Aspose forumu](https://forum.aspose.com/c/imaging/14) Soru sormak ve fikir paylaşmak için.
+**Aspose.Imaging büyük ölçekli uygulamalar için uygun mudur?**  
+Kesinlikle, yüksek performans gereksinimlerini etkili bir şekilde karşılayacak şekilde tasarlanmıştır.
+
+**Topluluğa nasıl katkıda bulunabilirim veya sorunlarımla ilgili nasıl yardım alabilirim?**  
+Katıl [Aspose forumu](https://forum.aspose.com/c/imaging/14) Soru sormak ve fikir paylaşmak için.
 
 ## Kaynaklar
 

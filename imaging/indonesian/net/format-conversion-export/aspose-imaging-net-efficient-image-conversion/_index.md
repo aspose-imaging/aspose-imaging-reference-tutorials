@@ -116,16 +116,21 @@ Anda sekarang telah menguasai pengeksporan gambar ke berbagai format menggunakan
 Jelajahi fitur Aspose.Imaging yang lebih canggih, seperti pemrosesan batch atau integrasi dengan solusi penyimpanan cloud.
 
 ## Bagian FAQ
-1. **Bisakah saya mengonversi gambar tanpa kehilangan kualitas?**
-   - Ya, dengan mengonfigurasi kedalaman bit dan pengaturan kompresi yang tepat.
-2. **Bagaimana cara menangani berkas gambar besar secara efisien?**
-   - Gunakan caching dan optimalkan ukuran buffer.
-3. **Apakah Aspose.Imaging gratis untuk digunakan?**
-   - Versi uji coba tersedia; lisensi diperlukan untuk fitur yang diperluas.
-4. **Format apa saja yang dapat saya ekspor gambarnya?**
-   - JPEG, PNG, TIFF, dan lainnya dengan kedalaman bit yang bervariasi.
-5. **Bagaimana cara mengatur tingkat kompresi yang berbeda dalam ekspor TIFF?**
-   - Sesuaikan `Compression` properti dalam TiffOptions berdasarkan kebutuhan Anda.
+
+**Bisakah saya mengonversi gambar tanpa kehilangan kualitas?**  
+Ya, dengan mengonfigurasi kedalaman bit dan pengaturan kompresi yang tepat.
+
+**Bagaimana cara menangani berkas gambar besar secara efisien?**  
+Gunakan caching dan optimalkan ukuran buffer.
+
+**Apakah Aspose.Imaging gratis untuk digunakan?**  
+Versi uji coba tersedia; lisensi diperlukan untuk fitur yang diperluas.
+
+**Format apa saja yang dapat saya ekspor gambarnya?**  
+JPEG, PNG, TIFF, dan lainnya dengan kedalaman bit yang bervariasi.
+
+**Bagaimana cara mengatur tingkat kompresi yang berbeda dalam ekspor TIFF?**  
+Sesuaikan `Compression` properti dalam TiffOptions berdasarkan kebutuhan Anda.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

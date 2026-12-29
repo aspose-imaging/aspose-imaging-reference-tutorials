@@ -157,16 +157,20 @@ Aspose.Imaging for .NET 不仅限于加载和对齐图像；它具有广泛的�
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Imaging for .NET？**
-   - 它是一个综合图像处理库，包括格式转换和操作。
-2. **我可以将 Aspose.Imaging 用于商业用途吗？**
-   - 是的，购买许可证即可不受限制地进行商业使用。
-3. **如何使用 Aspose.Imaging 处理大图像？**
-   - 通过处理对象来优化内存使用并考虑批处理。
-4. **除了 TIFF 之外还支持其他图像格式吗？**
-   - 当然！Aspose.Imaging 支持多种格式，包括 JPEG、PNG、BMP 等。
-5. **如果调用后分辨率不完全一致怎么办 `AlignResolutions()`？**
-   - 检查输入文件的属性并确保其满足基本要求；对于复杂问题，请咨询支持论坛。
+**什么是 Aspose.Imaging for .NET？**  
+它是一个综合图像处理库，包括格式转换和操作。
+
+**我可以将 Aspose.Imaging 用于商业用途吗？**  
+是的，购买许可证即可不受限制地进行商业使用。
+
+**如何使用 Aspose.Imaging 处理大图像？**  
+通过处理对象来优化内存使用并考虑批处理。
+
+**除了 TIFF 之外还支持其他图像格式吗？**  
+当然！Aspose.Imaging 支持多种格式，包括 JPEG、PNG、BMP 等。
+
+**如果调用后分辨率不完全一致怎么办 `AlignResolutions()`？**  
+检查输入文件的属性并确保其满足基本要求；对于复杂问题，请咨询支持论坛。
 
 ## 资源
 - [文档](https://reference.aspose.com/imaging/net/)

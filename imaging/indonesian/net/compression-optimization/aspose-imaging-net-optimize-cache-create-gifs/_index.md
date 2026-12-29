@@ -167,20 +167,20 @@ Jelajahi lebih banyak fitur yang ditawarkan oleh Aspose.Imaging di [dokumentasi 
 
 ## Bagian FAQ
 
-1. **Apa keuntungan menggunakan optimasi cache?**
-   - Optimalisasi cache mengurangi penggunaan disk dan memori, meningkatkan kinerja selama tugas pemrosesan gambar.
-   
-2. **Bisakah saya membuat GIF dengan lebih dari 256 warna?**
-   - Meskipun Anda dapat menentukan palet khusus dengan hingga 256 warna di Aspose.Imaging untuk .NET, sangat penting untuk menyeimbangkan kualitas dan ukuran file.
+**Apa keuntungan menggunakan optimasi cache?**  
+Optimalisasi cache mengurangi penggunaan disk dan memori, meningkatkan kinerja selama tugas pemrosesan gambar.
 
-3. **Bagaimana cara menangani pemrosesan gambar berskala besar secara efisien?**
-   - Gunakan pengaturan cache untuk mengelola alokasi sumber daya secara efektif dan pertimbangkan teknik pemrosesan batch.
+**Bisakah saya membuat GIF dengan lebih dari 256 warna?**  
+Meskipun Anda dapat menentukan palet khusus dengan hingga 256 warna di Aspose.Imaging untuk .NET, sangat penting untuk menyeimbangkan kualitas dan ukuran file.
 
-4. **Apakah ada dukungan yang tersedia jika saya mengalami masalah dengan Aspose.Imaging?**
-   - Ya, Anda dapat menemukan bantuan di [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14).
+**Bagaimana cara menangani pemrosesan gambar berskala besar secara efisien?**  
+Gunakan pengaturan cache untuk mengelola alokasi sumber daya secara efektif dan pertimbangkan teknik pemrosesan batch.
 
-5. **Apa sajakah praktik terbaik untuk menggunakan palet khusus dalam GIF?**
-   - Pilih warna yang selaras dengan tujuan desain Anda dan uji berbagai kombinasi untuk mencapai hasil optimal.
+**Apakah ada dukungan yang tersedia jika saya mengalami masalah dengan Aspose.Imaging?**  
+Ya, Anda dapat menemukan bantuan di [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14).
+
+**Apa sajakah praktik terbaik untuk menggunakan palet khusus dalam GIF?**  
+Pilih warna yang selaras dengan tujuan desain Anda dan uji berbagai kombinasi untuk mencapai hasil optimal.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

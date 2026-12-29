@@ -164,23 +164,6 @@ Je weet nu **hoe je Aspose.Imaging voor Java gebruikt** om JPEG’s te laden en 
 
 Happy coding!
 
-## FAQ‑sectie
-
-1. **Wat is een ICC‑profiel?**  
-   - Een ICC‑profiel is een set gegevens die een kleur‑invoer‑ of uitvoerapparaat karakteriseert, waardoor consistente kleurreproductie over verschillende apparaten wordt gegarandeerd.
-
-2. **Kan ik Aspose.Imaging gebruiken voor batch‑verwerking van afbeeldingen?**  
-   - Ja, Aspose.Imaging ondersteunt batch‑operaties, zodat je meerdere afbeeldingen tegelijk kunt verwerken.
-
-3. **Hoe ga ik om met uitzonderingen bij het laden van afbeeldingen?**  
-   - Gebruik *try‑catch*‑blokken om specifieke uitzonderingen zoals `FileNotFoundException` af te handelen en zorg dat je code netjes faalt.
-
-4. **Is er een prestatieverschil tussen RGB‑ en CMYK‑profielen?**  
-   - Het verschil is minimaal; beide zijn geoptimaliseerd voor hun respectieve gebruikssituaties (weergave vs. afdruk).
-
-5. **Kan ik meerdere ICC‑profielen in één afbeelding combineren?**  
-   - Meestal bevat een afbeelding ofwel een RGB **of** een CMYK‑profiel tegelijk om kleuraccuratesse te behouden.
-
 ## Veelgestelde vragen
 
 **Q: Heb ik een betaalde licentie nodig voor productiegebruik?**  
@@ -194,6 +177,21 @@ A: Gebruik `ImageOptions` om alleen de benodigde lagen te laden, en maak altijd 
 
 **Q: Kan ik zowel RGB‑ als CMYK‑profielen in hetzelfde bestand embedden?**  
 A: Nee—een afbeelding mag slechts één profiel bevatten dat overeenkomt met het beoogde output‑medium.
+
+**Q: Wat is een ICC‑profiel?**  
+A: Een ICC‑profiel is een set gegevens die een kleur‑invoer‑ of uitvoerapparaat karakteriseert, waardoor consistente kleurreproductie over verschillende apparaten wordt gegarandeerd.
+
+**Q: Kan ik Aspose.Imaging gebruiken voor batch‑verwerking van afbeeldingen?**  
+A: Ja, Aspose.Imaging ondersteunt batch‑operaties, zodat je meerdere afbeeldingen tegelijk kunt verwerken.
+
+**Q: Hoe ga ik om met uitzonderingen bij het laden van afbeeldingen?**  
+A: Gebruik *try‑catch*‑blokken om specifieke uitzonderingen zoals `FileNotFoundException` af te handelen en zorg dat je code netjes faalt.
+
+**Q: Is er een prestatieverschil tussen RGB‑ en CMYK‑profielen?**  
+A: Het verschil is minimaal; beide zijn geoptimaliseerd voor hun respectieve gebruikssituaties (weergave vs. afdruk).
+
+**Q: Kan ik meerdere ICC‑profielen in één afbeelding combineren?**  
+A: Meestal bevat een afbeelding ofwel een RGB **of** een CMYK‑profiel tegelijk om kleuraccuratesse te behouden.
 
 ## Resources
 

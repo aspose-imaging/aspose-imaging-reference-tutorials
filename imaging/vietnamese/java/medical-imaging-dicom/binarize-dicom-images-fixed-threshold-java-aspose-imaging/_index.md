@@ -146,20 +146,20 @@ Sẵn sàng thử chưa? Hãy triển khai giải pháp này vào dự án của
 
 ## Phần Câu hỏi thường gặp
 
-1. **Nhị phân hóa DICOM là gì?**
-   - Nhị phân hóa chuyển đổi hình ảnh thang độ xám thành định dạng nhị phân (đen trắng), thường được sử dụng trong hình ảnh y tế để tăng cường độ rõ nét.
+**Nhị phân hóa DICOM là gì?**  
+Nhị phân hóa chuyển đổi hình ảnh thang độ xám thành định dạng nhị phân (đen trắng), thường được sử dụng trong hình ảnh y tế để tăng cường độ rõ nét.
 
-2. **Tại sao nên sử dụng Aspose.Imaging cho Java?**
-   - Nó cung cấp khả năng xử lý hình ảnh mạnh mẽ phù hợp với các tác vụ phức tạp như thao tác DICOM với thiết lập tối thiểu.
+**Tại sao nên sử dụng Aspose.Imaging cho Java?**  
+Nó cung cấp khả năng xử lý hình ảnh mạnh mẽ phù hợp với các tác vụ phức tạp như thao tác DICOM với thiết lập tối thiểu.
 
-3. **Tôi có thể thay đổi định dạng đầu ra thành JPEG hoặc PNG không?**
-   - Có, bạn có thể điều chỉnh `image.save` tham số phương thức để chỉ định các định dạng khác được Aspose.Imaging hỗ trợ.
+**Tôi có thể thay đổi định dạng đầu ra thành JPEG hoặc PNG không?**  
+Có, bạn có thể điều chỉnh `image.save` tham số phương thức để chỉ định các định dạng khác được Aspose.Imaging hỗ trợ.
 
-4. **Làm thế nào để xử lý hiệu quả các tệp DICOM rất lớn?**
-   - Tối ưu hóa môi trường và mã của bạn để quản lý bộ nhớ, sử dụng hiệu quả chức năng thu gom rác của Java.
+**Làm thế nào để xử lý hiệu quả các tệp DICOM rất lớn?**  
+Tối ưu hóa môi trường và mã của bạn để quản lý bộ nhớ, sử dụng hiệu quả chức năng thu gom rác của Java.
 
-5. **Tôi có được hỗ trợ nếu gặp vấn đề không?**
-   - Bạn có thể tìm kiếm sự hỗ trợ trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14).
+**Tôi có được hỗ trợ nếu gặp vấn đề không?**  
+Bạn có thể tìm kiếm sự hỗ trợ trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14).
 
 ## Tài nguyên
 

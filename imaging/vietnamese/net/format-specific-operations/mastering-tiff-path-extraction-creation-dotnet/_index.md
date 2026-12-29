@@ -189,20 +189,20 @@ Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Đường cắt là gì và tại sao nó lại quan trọng?**
-   - Đường cắt xác định hình dạng của đối tượng trong hình ảnh để chỉnh sửa hoặc cắt chính xác. Điều này rất quan trọng để tích hợp liền mạch với phần mềm thiết kế đồ họa.
+**Đường cắt là gì và tại sao nó lại quan trọng?**  
+Đường cắt xác định hình dạng của đối tượng trong hình ảnh để chỉnh sửa hoặc cắt chính xác. Điều này rất quan trọng để tích hợp liền mạch với phần mềm thiết kế đồ họa.
 
-2. **Làm thế nào để cài đặt Aspose.Imaging cho .NET?**
-   - Bạn có thể sử dụng .NET CLI, Package Manager Console hoặc NuGet UI để thêm Aspose.Imaging làm phần phụ thuộc.
+**Làm thế nào để cài đặt Aspose.Imaging cho .NET?**  
+Bạn có thể sử dụng .NET CLI, Package Manager Console hoặc NuGet UI để thêm Aspose.Imaging làm phần phụ thuộc.
 
-3. **Tôi có thể trích xuất đường dẫn từ bất kỳ hình ảnh TIFF nào không?**
-   - Có thể trích xuất đường dẫn nếu chúng tồn tại trong tài nguyên đường dẫn của tệp TIFF. Không phải tất cả hình ảnh đều chứa các tài nguyên này theo mặc định.
+**Tôi có thể trích xuất đường dẫn từ bất kỳ hình ảnh TIFF nào không?**  
+Có thể trích xuất đường dẫn nếu chúng tồn tại trong tài nguyên đường dẫn của tệp TIFF. Không phải tất cả hình ảnh đều chứa các tài nguyên này theo mặc định.
 
-4. **Một số vấn đề thường gặp khi tạo đường cắt là gì?**
-   - Giá trị tọa độ không chính xác hoặc bản ghi đường dẫn được cấu hình sai có thể dẫn đến lỗi. Đảm bảo tọa độ của bạn tạo thành một đường dẫn hợp lệ.
+**Một số vấn đề thường gặp khi tạo đường cắt là gì?**  
+Giá trị tọa độ không chính xác hoặc bản ghi đường dẫn được cấu hình sai có thể dẫn đến lỗi. Đảm bảo tọa độ của bạn tạo thành một đường dẫn hợp lệ.
 
-5. **Làm thế nào để tối ưu hóa hiệu suất với Aspose.Imaging?**
-   - Quản lý bộ nhớ hiệu quả, sử dụng xử lý không đồng bộ khi có thể và cân nhắc các hoạt động hàng loạt cho các tập dữ liệu lớn.
+**Làm thế nào để tối ưu hóa hiệu suất với Aspose.Imaging?**  
+Quản lý bộ nhớ hiệu quả, sử dụng xử lý không đồng bộ khi có thể và cân nhắc các hoạt động hàng loạt cho các tập dữ liệu lớn.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

@@ -179,20 +179,20 @@ Dzięki temu przewodnikowi nauczyłeś się rysować elipsy zarówno z kropkowan
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Imaging dla Java?**
-   - Potężna biblioteka do przetwarzania obrazu w aplikacjach Java.
-   
-2. **Jak rozpocząć korzystanie z Aspose.Imaging?**
-   - Zainstaluj bibliotekę za pomocą Maven, Gradle lub bezpośrednio ze strony internetowej.
+**Czym jest Aspose.Imaging dla Java?**  
+Potężna biblioteka do przetwarzania obrazu w aplikacjach Java.
 
-3. **Czy mogę rysować inne kształty podobną techniką?**
-   - Tak, Aspose.Imaging obsługuje różne kształty i linie.
+**Jak rozpocząć korzystanie z Aspose.Imaging?**  
+Zainstaluj bibliotekę za pomocą Maven, Gradle lub bezpośrednio ze strony internetowej.
 
-4. **Jakie są najczęstsze problemy przy rysowaniu elips?**
-   - Upewnij się, że konfiguracja piór i wymiary obrazu są prawidłowe.
+**Czy mogę rysować inne kształty podobną techniką?**  
+Tak, Aspose.Imaging obsługuje różne kształty i linie.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Imaging?**
-   - Odwiedzać [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/java/) aby uzyskać kompleksowe przewodniki.
+**Jakie są najczęstsze problemy przy rysowaniu elips?**  
+Upewnij się, że konfiguracja piór i wymiary obrazu są prawidłowe.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Imaging?**  
+Odwiedzać [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/java/) aby uzyskać kompleksowe przewodniki.
 
 ## Zasoby
 

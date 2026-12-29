@@ -155,20 +155,20 @@ In questo tutorial abbiamo spiegato come disegnare archi sulle immagini utilizza
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Imaging?**
-   - Aspose.Imaging è una libreria completa per l'elaborazione delle immagini in Java e altri linguaggi.
-   
-2. **Posso utilizzare Aspose.Imaging senza acquistare una licenza?**
-   - Sì, puoi iniziare con una prova gratuita per esplorarne le funzionalità.
+**Che cos'è Aspose.Imaging?**  
+Aspose.Imaging è una libreria completa per l'elaborazione delle immagini in Java e altri linguaggi.
 
-3. **Come posso salvare l'immagine di output?**
-   - Utilizzare il `save` sull'oggetto Immagine, specificando il percorso e il formato del file.
+**Posso utilizzare Aspose.Imaging senza acquistare una licenza?**  
+Sì, puoi iniziare con una prova gratuita per esplorarne le funzionalità.
 
-4. **Quali sono i principali casi d'uso per disegnare archi nelle immagini?**
-   - Le applicazioni includono miglioramenti della progettazione grafica, visualizzazione dei dati e creazione di componenti dell'interfaccia utente.
+**Come posso salvare l'immagine di output?**  
+Utilizzare il `save` sull'oggetto Immagine, specificando il percorso e il formato del file.
 
-5. **Aspose.Imaging è adatto per attività di elaborazione di immagini su larga scala?**
-   - Sì, è progettato per gestire in modo efficiente un'ampia manipolazione delle immagini.
+**Quali sono i principali casi d'uso per disegnare archi nelle immagini?**  
+Le applicazioni includono miglioramenti della progettazione grafica, visualizzazione dei dati e creazione di componenti dell'interfaccia utente.
+
+**Aspose.Imaging è adatto per attività di elaborazione di immagini su larga scala?**  
+Sì, è progettato per gestire in modo efficiente un'ampia manipolazione delle immagini.
 
 ## Risorse
 

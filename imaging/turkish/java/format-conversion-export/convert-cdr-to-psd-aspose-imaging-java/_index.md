@@ -189,15 +189,13 @@ Aspose.Imaging'in kapsamlı [belgelerine](https://reference.aspose.com/imaging/j
 **Q:** Sorunlarla karşılaşırsam nereden yardım alabilirim?  
 **A:** Topluluktan ve Aspose uzmanlarından yardım almak için [Aspose destek forumunu](https://forum.aspose.com/c/imaging/14) ziyaret edin.
 
-## Sıkça Sorulan Sorular
-
-**Q:** Dönüşüm metni düzenlenebilir olarak tutar mı?  
+**Q: Dönüşüm metni düzenlenebilir olarak tutar mı?**  
 **A:** Orijinal CDR ayrı nesneler olarak metin içeriyorsa, Aspose.Imaging bunları PSD'de düzenlenebilir metin katmanları olarak koruyabilir.
 
-**Q:** Çıktı PSD için farklı bir renk profili belirleyebilir miyim?  
+**Q: Çıktı PSD için farklı bir renk profili belirleyebilir miyim?**  
 **A:** Evet, dosyayı kaydetmeden önce `PsdOptions` içinde bir renk profili ayarlayabilirsiniz.
 
-**Q:** CDR'yi PDF gibi diğer Adobe formatlarına dönüştürmek mümkün mü?  
+**Q: CDR'yi PDF gibi diğer Adobe formatlarına dönüştürmek mümkün mü?**  
 **A:** Kesinlikle – Aspose.Imaging ayrıca PDF, PNG, JPEG ve daha birçok formata dönüşümü destekler.
 
 ## Kaynaklar

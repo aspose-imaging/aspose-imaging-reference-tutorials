@@ -144,20 +144,20 @@ Bây giờ bạn có các công cụ để chuyển đổi hình ảnh JPEG và 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Công dụng chính của DICOM là gì?**
-   - DICOM được sử dụng trong hình ảnh y tế để lưu trữ, trao đổi và truyền tải thông tin một cách hiệu quả.
-   
-2. **Tôi có thể chuyển đổi hình ảnh mà không cần mua giấy phép không?**
-   - Có, bạn có thể sử dụng bản dùng thử miễn phí của Aspose.Imaging cho mục đích thử nghiệm.
+**Công dụng chính của DICOM là gì?**  
+DICOM được sử dụng trong hình ảnh y tế để lưu trữ, trao đổi và truyền tải thông tin một cách hiệu quả.
 
-3. **Tôi phải xử lý lỗi trong quá trình chuyển đổi như thế nào?**
-   - Triển khai các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ một cách hiệu quả.
+**Tôi có thể chuyển đổi hình ảnh mà không cần mua giấy phép không?**  
+Có, bạn có thể sử dụng bản dùng thử miễn phí của Aspose.Imaging cho mục đích thử nghiệm.
 
-4. **Aspose.Imaging có thể chuyển đổi những định dạng nào sang DICOM ngoài JPEG và TIFF?**
-   - Nó hỗ trợ nhiều định dạng hình ảnh bao gồm BMP, PNG, GIF, v.v.
+**Tôi phải xử lý lỗi trong quá trình chuyển đổi như thế nào?**  
+Triển khai các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ một cách hiệu quả.
 
-5. **Có hỗ trợ tích hợp lưu trữ đám mây với Aspose.Imaging không?**
-   - Có, bạn có thể tích hợp với nhiều dịch vụ đám mây khác nhau bằng các tính năng của thư viện.
+**Aspose.Imaging có thể chuyển đổi những định dạng nào sang DICOM ngoài JPEG và TIFF?**  
+Nó hỗ trợ nhiều định dạng hình ảnh bao gồm BMP, PNG, GIF, v.v.
+
+**Có hỗ trợ tích hợp lưu trữ đám mây với Aspose.Imaging không?**  
+Có, bạn có thể tích hợp với nhiều dịch vụ đám mây khác nhau bằng các tính năng của thư viện.
 
 ## Tài nguyên
 

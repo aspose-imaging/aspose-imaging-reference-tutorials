@@ -112,16 +112,22 @@ using (RasterImage image = (RasterImage)Image.Load(dataDir + fileName, loadOptio
 在本教程中，我们介绍了如何使用 Aspose.Imaging for .NET 从 16 位 TIFF 图像读取像素值。您学习了如何设置库、读取和处理像素数据以及如何将其应用于实际场景。 
 下一步，请考虑探索 Aspose.Imaging 的其他功能或与该库支持的其他图像格式集成。
 ## 常见问题解答部分
-1. **如何处理不同的 TIFF 位深度？**
-   - 配置 `LoadOptions` 以满足每种图像类型的特定需求。
-2. **我可以处理多页 TIFF 吗？**
-   - 是的，使用 Aspose.Imaging 的页面处理方法遍历页面。
-3. **如果我的应用程序需要实时处理怎么办？**
-   - 通过使用异步操作和高效的内存管理策略进行优化。
-4. **商业使用是否需要许可费用？**
-   - 可以免费试用；购买商业应用程序许可证以解锁全部功能。
-5. **如何解决图像加载错误？**
-   - 确保文件路径正确、格式兼容、并且具有足够的权限。
+
+**如何处理不同的 TIFF 位深度？**  
+配置 `LoadOptions` 以满足每种图像类型的特定需求。
+
+**我可以处理多页 TIFF 吗？**  
+是的，使用 Aspose.Imaging 的页面处理方法遍历页面。
+
+**如果我的应用程序需要实时处理怎么办？**  
+通过使用异步操作和高效的内存管理策略进行优化。
+
+**商业使用是否需要许可费用？**  
+可以免费试用；购买商业应用程序许可证以解锁全部功能。
+
+**如何解决图像加载错误？**  
+确保文件路径正确、格式兼容、并且具有足够的权限。
+
 ## 资源
 - [Aspose.Imaging 文档](https://reference.aspose.com/imaging/net/)
 - [下载 Aspose.Imaging for .NET](https://releases.aspose.com/imaging/net/)

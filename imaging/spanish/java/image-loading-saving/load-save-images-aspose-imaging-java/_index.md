@@ -168,20 +168,20 @@ Los próximos pasos podrían incluir explorar características más avanzadas de
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo diferentes formatos de imagen con Aspose.Imaging?**
-   - Aspose.Imaging admite una amplia gama de formatos, lo que le permite cargar y guardar imágenes en formatos como JPEG, PNG, BMP, etc.
+**¿Cómo manejo diferentes formatos de imagen con Aspose.Imaging?**  
+Aspose.Imaging admite una amplia gama de formatos, lo que le permite cargar y guardar imágenes en formatos como JPEG, PNG, BMP, etc.
 
-2. **¿Puedo utilizar Aspose.Imaging para Java en una aplicación web?**
-   - ¡Por supuesto! Se integra a la perfección con las aplicaciones Java del lado del servidor.
+**¿Puedo utilizar Aspose.Imaging para Java en una aplicación web?**  
+¡Por supuesto! Se integra a la perfección con las aplicaciones Java del lado del servidor.
 
-3. **¿Qué debo hacer si falla la carga de mi imagen?**
-   - Verifique la ruta del archivo y asegúrese de que su aplicación tenga los permisos necesarios para acceder a él.
+**¿Qué debo hacer si falla la carga de mi imagen?**  
+Verifique la ruta del archivo y asegúrese de que su aplicación tenga los permisos necesarios para acceder a él.
 
-4. **¿Existe soporte para el procesamiento de imágenes por lotes?**
-   - Sí, puedes recorrer varios archivos y aplicar operaciones de forma masiva.
+**¿Existe soporte para el procesamiento de imágenes por lotes?**  
+Sí, puedes recorrer varios archivos y aplicar operaciones de forma masiva.
 
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.Imaging?**
-   - Visita el [Repositorio de GitHub de Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) Para ejemplos de código y tutoriales.
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.Imaging?**  
+Visita el [Repositorio de GitHub de Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) Para ejemplos de código y tutoriales.
 
 ## Recursos
 

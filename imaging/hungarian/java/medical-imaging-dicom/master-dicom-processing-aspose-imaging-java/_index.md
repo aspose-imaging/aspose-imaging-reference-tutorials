@@ -148,20 +148,20 @@ Vágj bele, és próbáld ki ezt a megoldást még ma!
 
 ## GYIK szekció
 
-1. **Mi a DICOM?**
-   - A DICOM a Digital Imaging and Communications in Medicine (Digitális képalkotás és kommunikáció az orvostudományban) rövidítése, amely az orvosi képalkotásban használt információk kezelésére, tárolására, nyomtatására és továbbítására szolgáló szabvány.
+**Mi a DICOM?**  
+A DICOM a Digital Imaging and Communications in Medicine (Digitális képalkotás és kommunikáció az orvostudományban) rövidítése, amely az orvosi képalkotásban használt információk kezelésére, tárolására, nyomtatására és továbbítására szolgáló szabvány.
 
-2. **Hogyan kezdjem el használni az Aspose.Imaging-et Java-ban?**
-   - Kezd azzal, hogy letölti a könyvtárat a hivatalos oldalról [Aspose.Imaging kiadások oldala](https://releases.aspose.com/imaging/java/) és kövesse a fent megadott beállítási utasításokat.
+**Hogyan kezdjem el használni az Aspose.Imaging-et Java-ban?**  
+Kezd azzal, hogy letölti a könyvtárat a hivatalos oldalról [Aspose.Imaging kiadások oldala](https://releases.aspose.com/imaging/java/) és kövesse a fent megadott beállítási utasításokat.
 
-3. **Feldolgozhatok más képformátumokat az Aspose.Imaging segítségével?**
-   - Igen, az Aspose.Imaging a DICOM-on kívül számos képformátumot támogat, beleértve a JPEG, PNG, GIF, TIFF és egyebeket.
+**Feldolgozhatok más képformátumokat az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging a DICOM-on kívül számos képformátumot támogat, beleértve a JPEG, PNG, GIF, TIFF és egyebeket.
 
-4. **Milyen gyakori problémák merülhetnek fel a DICOM képek betöltésekor?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy rendelkezik a DICOM fájlokhoz szükséges olvasási jogosultságokkal.
+**Milyen gyakori problémák merülhetnek fel a DICOM képek betöltésekor?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy rendelkezik a DICOM fájlokhoz szükséges olvasási jogosultságokkal.
 
-5. **Hogyan optimalizálhatom a teljesítményt az Aspose.Imagingben?**
-   - Használjon hatékony memóriakezelési gyakorlatokat, és fontolja meg a feladatok egyidejű feldolgozását a teljesítmény javítása érdekében.
+**Hogyan optimalizálhatom a teljesítményt az Aspose.Imagingben?**  
+Használjon hatékony memóriakezelési gyakorlatokat, és fontolja meg a feladatok egyidejű feldolgozását a teljesítmény javítása érdekében.
 
 ## Erőforrás
 

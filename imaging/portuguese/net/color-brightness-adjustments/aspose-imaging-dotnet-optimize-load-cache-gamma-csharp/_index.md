@@ -190,20 +190,20 @@ Ao utilizar o Aspose.Imaging para .NET, você aprendeu a carregar e armazenar im
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Imaging para .NET?**
-   - Uma biblioteca poderosa para processamento de imagens em aplicativos .NET, oferecendo uma ampla gama de funcionalidades, incluindo carregamento, armazenamento em cache, edição e salvamento de imagens.
+**O que é Aspose.Imaging para .NET?**  
+Uma biblioteca poderosa para processamento de imagens em aplicativos .NET, oferecendo uma ampla gama de funcionalidades, incluindo carregamento, armazenamento em cache, edição e salvamento de imagens.
 
-2. **Como o cache melhora o desempenho?**
-   - O cache armazena dados de imagem na memória, reduzindo a necessidade de recarregá-los do disco em acessos subsequentes, acelerando assim as operações.
+**Como o cache melhora o desempenho?**  
+O cache armazena dados de imagem na memória, reduzindo a necessidade de recarregá-los do disco em acessos subsequentes, acelerando assim as operações.
 
-3. **Posso ajustar as configurações de gama para imagens em escala de cinza?**
-   - Sim, embora as alterações afetem principalmente os canais RGB; você ainda pode ajustar o brilho e o contraste conforme necessário.
+**Posso ajustar as configurações de gama para imagens em escala de cinza?**  
+Sim, embora as alterações afetem principalmente os canais RGB; você ainda pode ajustar o brilho e o contraste conforme necessário.
 
-4. **Quais formatos o Aspose.Imaging suporta para salvar arquivos?**
-   - Ele suporta uma variedade de formatos, incluindo JPEG, PNG, BMP, TIFF e muito mais.
+**Quais formatos o Aspose.Imaging suporta para salvar arquivos?**  
+Ele suporta uma variedade de formatos, incluindo JPEG, PNG, BMP, TIFF e muito mais.
 
-5. **Existe algum teste gratuito disponível para o Aspose.Imaging?**
-   - Sim, você pode começar com um [teste gratuito](https://releases.aspose.com/imaging/net/) para explorar seus recursos antes de comprar.
+**Existe algum teste gratuito disponível para o Aspose.Imaging?**  
+Sim, você pode começar com um [teste gratuito](https://releases.aspose.com/imaging/net/) para explorar seus recursos antes de comprar.
 
 ## Recursos
 

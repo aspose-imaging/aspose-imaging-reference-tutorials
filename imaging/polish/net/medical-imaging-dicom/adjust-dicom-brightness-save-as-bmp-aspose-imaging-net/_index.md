@@ -156,20 +156,20 @@ W kolejnych krokach rozważ eksplorację dodatkowych funkcji manipulacji obrazam
 
 ## Sekcja FAQ
 
-**P1: Czy mogę dostosować inne właściwości obrazu oprócz jasności?**
-- Tak, Aspose.Imaging dla .NET obsługuje szereg manipulacji obrazami, w tym regulację kontrastu i zmianę rozmiaru.
+**P1: Czy mogę dostosować inne właściwości obrazu oprócz jasności?**  
+Tak, Aspose.Imaging dla .NET obsługuje szereg manipulacji obrazami, w tym regulację kontrastu i zmianę rozmiaru.
 
-**P2: Jak wydajnie obsługiwać duże pliki DICOM?**
-- Stosuj efektywne praktyki zarządzania pamięcią, takie jak usuwanie obiektów i strumieni po wykorzystaniu, a także rozważ przetwarzanie obrazów w blokach, jeśli jest to możliwe.
+**P2: Jak wydajnie obsługiwać duże pliki DICOM?**  
+Stosuj efektywne praktyki zarządzania pamięcią, takie jak usuwanie obiektów i strumieni po wykorzystaniu, a także rozważ przetwarzanie obrazów w blokach, jeśli jest to możliwe.
 
-**P3: Jakie są implikacje licencyjne dla projektów komercyjnych wykorzystujących Aspose.Imaging?**
-- Do użytku komercyjnego musisz kupić licencję. Licencje próbne umożliwiają ocenę, ale mają ograniczenia.
+**P3: Jakie są implikacje licencyjne dla projektów komercyjnych wykorzystujących Aspose.Imaging?**  
+Do użytku komercyjnego musisz kupić licencję. Licencje próbne umożliwiają ocenę, ale mają ograniczenia.
 
-**P4: Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**
-- Tak, Aspose oferuje fora społecznościowe i profesjonalne opcje wsparcia. Odwiedź ich [strona wsparcia](https://forum.aspose.com/c/imaging/14) Aby uzyskać więcej informacji.
+**P4: Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**  
+Tak, Aspose oferuje fora społecznościowe i profesjonalne opcje wsparcia. Odwiedź ich [strona wsparcia](https://forum.aspose.com/c/imaging/14) Aby uzyskać więcej informacji.
 
-**P5: Czy mogę zintegrować tę funkcjonalność z aplikacją internetową?**
-- Oczywiście! Biblioteka jest zgodna z frameworkami .NET używanymi w aplikacjach internetowych, co umożliwia bezproblemową integrację.
+**P5: Czy mogę zintegrować tę funkcjonalność z aplikacją internetową?**  
+Oczywiście! Biblioteka jest zgodna z frameworkami .NET używanymi w aplikacjach internetowych, co umożliwia bezproblemową integrację.
 
 ## Zasoby
 

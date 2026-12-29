@@ -179,20 +179,20 @@ Ready to give it a try? Implement these solutions and explore more about Aspose.
 
 ## FAQ Section
 
-1. **What is DICOM?**  
-   DICOM stands for Digital Imaging and Communications in Medicine, a standard format for storing medical images.
-   
-2. **How do I install Aspose.Imaging for Java?**  
-   You can add it as a dependency using Maven or Gradle, or download the JAR directly.
+**What is DICOM?**  
+DICOM stands for Digital Imaging and Communications in Medicine, a standard format for storing medical images.
 
-3. **Can I resize other image formats with Aspose.Imaging?**  
-   Yes, Aspose.Imaging supports a wide range of image formats beyond DICOM.
+**How do I install Aspose.Imaging for Java?**  
+You can add it as a dependency using Maven or Gradle, or download the JAR directly.
 
-4. **What are some common issues when resizing images?**  
-   Common issues include incorrect file paths and memory management errors.
+**Can I resize other image formats with Aspose.Imaging?**  
+Yes, Aspose.Imaging supports a wide range of image formats beyond DICOM.
 
-5. **Where can I find more resources on Aspose.Imaging?**  
-   Visit the [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/java/) for comprehensive guides and examples.
+**What are some common issues when resizing images?**  
+Common issues include incorrect file paths and memory management errors.
+
+**Where can I find more resources on Aspose.Imaging?**  
+Visit the [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/java/) for comprehensive guides and examples.
 
 ## Resources
 

@@ -153,20 +153,21 @@ Ten przewodnik pokazał Ci, jak rysować krzywe Beziera za pomocą Aspose.Imagin
 Gotowy do zastosowania tych umiejętności? Zacznij tworzyć niestandardowe elementy graficzne już dziś!
 
 ## Sekcja FAQ
-**P1: Jak zainstalować Aspose.Imaging dla platformy .NET?**
-- Zainstaluj za pomocą Menedżera pakietów NuGet lub CLI `dotnet add package Aspose.Imaging`.
 
-**P2: Czym jest krzywa Béziera i dlaczego warto ją stosować?**
-- Krzywa Beziera umożliwia płynne przejścia między punktami. Jest szeroko stosowana w projektowaniu graficznym dla precyzji.
+**P1: Jak zainstalować Aspose.Imaging dla platformy .NET?**  
+Zainstaluj za pomocą Menedżera pakietów NuGet lub CLI `dotnet add package Aspose.Imaging`.
 
-**P3: Czy mogę zmienić kolor krzywej Béziera?**
-- Tak, poprzez modyfikację `Pen` obiekt o różnych kolorach.
+**P2: Czym jest krzywa Béziera i dlaczego warto ją stosować?**  
+Krzywa Beziera umożliwia płynne przejścia między punktami. Jest szeroko stosowana w projektowaniu graficznym dla precyzji.
 
-**P4: Jakie są najczęstsze błędy popełniane przy rysowaniu krzywych?**
-- Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i nieprawidłowo skonfigurowane opcje obrazu.
+**P3: Czy mogę zmienić kolor krzywej Béziera?**  
+Tak, poprzez modyfikację `Pen` obiekt o różnych kolorach.
 
-**P5: Gdzie mogę dowiedzieć się więcej o funkcjach Aspose.Imaging?**
-- Odkryj [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/) aby uzyskać szczegółowe informacje.
+**P4: Jakie są najczęstsze błędy popełniane przy rysowaniu krzywych?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i nieprawidłowo skonfigurowane opcje obrazu.
+
+**P5: Gdzie mogę dowiedzieć się więcej o funkcjach Aspose.Imaging?**  
+Odkryj [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/) aby uzyskać szczegółowe informacje.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Imaging .NET Dokumentacja](https://reference.aspose.com/imaging/net/)

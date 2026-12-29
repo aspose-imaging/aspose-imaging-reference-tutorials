@@ -145,16 +145,21 @@ Aspose.Imaging은 다음과 같은 다양한 실제 시나리오에서 활용할
 **행동 촉구**: 다음 프로젝트에 이러한 기능을 구현하여 어떤 차이가 있는지 확인해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Imaging .NET이란 무엇인가요?**
-   - .NET 애플리케이션 내에서 다양한 이미지 처리 작업을 처리하기 위한 강력한 라이브러리입니다.
-2. **Aspose.Imaging을 어떻게 설치하나요?**
-   - 앞서 설명한 대로 제공된 CLI, 패키지 관리자 명령 또는 NuGet UI를 사용하세요.
-3. **Aspose.Imaging을 상업용 프로젝트에 사용할 수 있나요?**
-   - 네, 하지만 상업적 사용에 적합한 라이선스가 있는지 확인하세요.
-4. **Aspose.Imaging은 어떤 파일 형식을 지원하나요?**
-   - JPEG, PNG, GIF 등 100개 이상의 이미지 형식을 지원합니다.
-5. **Aspose.Imaging에서 자주 발생하는 문제는 어떻게 해결할 수 있나요?**
-   - 참조하다 [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14) 해결책을 알아보거나 자세한 설명서를 확인하세요.
+
+**Aspose.Imaging .NET이란 무엇인가요?**  
+.NET 애플리케이션 내에서 다양한 이미지 처리 작업을 처리하기 위한 강력한 라이브러리입니다.
+
+**Aspose.Imaging을 어떻게 설치하나요?**  
+앞서 설명한 대로 제공된 CLI, 패키지 관리자 명령 또는 NuGet UI를 사용하세요.
+
+**Aspose.Imaging을 상업용 프로젝트에 사용할 수 있나요?**  
+네, 하지만 상업적 사용에 적합한 라이선스가 있는지 확인하세요.
+
+**Aspose.Imaging은 어떤 파일 형식을 지원하나요?**  
+JPEG, PNG, GIF 등 100개 이상의 이미지 형식을 지원합니다.
+
+**Aspose.Imaging에서 자주 발생하는 문제는 어떻게 해결할 수 있나요?**  
+참조하다 [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14) 해결책을 알아보거나 자세한 설명서를 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: 종합 가이드 [Aspose 문서](https://reference.aspose.com/imaging/net/)

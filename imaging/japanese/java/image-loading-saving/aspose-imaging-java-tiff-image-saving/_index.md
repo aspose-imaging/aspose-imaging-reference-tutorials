@@ -148,20 +148,20 @@ Aspose.Imaging の他の機能を調べたり、既存のプロジェクトに�
 
 ## FAQセクション（H2）
 
-1. **Aspose.Imaging の一時ライセンスを取得するにはどうすればよいですか?**
-   - 訪問 [Aspose の一時ライセンスページ](https://purchase.aspose.com/temporary-license/) リクエストします。
+**Aspose.Imaging の一時ライセンスを取得するにはどうすればよいですか?**  
+訪問 [Aspose の一時ライセンスページ](https://purchase.aspose.com/temporary-license/) リクエストします。
 
-2. **このライブラリは TIFF 以外の画像形式でも使用できますか?**
-   - はい、Aspose.Imaging は JPEG、PNG、BMP など幅広い画像形式をサポートしています。
+**このライブラリは TIFF 以外の画像形式でも使用できますか?**  
+はい、Aspose.Imaging は JPEG、PNG、BMP など幅広い画像形式をサポートしています。
 
-3. **画像処理中にアプリケーションのメモリが不足した場合はどうすればよいですか?**
-   - JVM のヒープ サイズを増やすか、コードを最適化して大きなファイルをより効率的に処理します。
+**画像処理中にアプリケーションのメモリが不足した場合はどうすればよいですか?**  
+JVM のヒープ サイズを増やすか、コードを最適化して大きなファイルをより効率的に処理します。
 
-4. **同時画像処理はサポートされていますか?**
-   - Aspose.Imaging はスレッドセーフなので、複数の画像を同時に処理できます。
+**同時画像処理はサポートされていますか?**  
+Aspose.Imaging はスレッドセーフなので、複数の画像を同時に処理できます。
 
-5. **Aspose.Imaging プロジェクトに貢献するにはどうすればいいですか?**
-   - 探索する [Aspose.Imaging GitHub リポジトリ](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) 貢献の機会を提供します。
+**Aspose.Imaging プロジェクトに貢献するにはどうすればいいですか?**  
+探索する [Aspose.Imaging GitHub リポジトリ](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) 貢献の機会を提供します。
 
 ## リソース
 

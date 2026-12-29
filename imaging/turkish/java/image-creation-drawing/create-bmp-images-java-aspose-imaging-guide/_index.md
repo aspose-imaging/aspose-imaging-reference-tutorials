@@ -212,20 +212,20 @@ Sonraki adımlar arasında Aspose.Imaging'in daha fazla özelliğini keşfetmek 
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging nedir?**
-   - BMP, PNG ve JPEG dahil olmak üzere çeşitli formatlarda görüntü düzenleme için sağlam bir kütüphane.
+**Aspose.Imaging nedir?**  
+BMP, PNG ve JPEG dahil olmak üzere çeşitli formatlarda görüntü düzenleme için sağlam bir kütüphane.
 
-2. **Aspose.Imaging ile Java'da geçici dosyaları nasıl yönetebilirim?**
-   - Kullanmak `File.createTempFile` yaratmak ve `deleteOnExit()` silmeyi zamanlamak için.
+**Aspose.Imaging ile Java'da geçici dosyaları nasıl yönetebilirim?**  
+Kullanmak `File.createTempFile` yaratmak ve `deleteOnExit()` silmeyi zamanlamak için.
 
-3. **Aspose.Imaging büyük resimleri verimli bir şekilde işleyebilir mi?**
-   - Evet, optimize edilmiş bellek yönetimi ve akış işleme sayesinde.
+**Aspose.Imaging büyük resimleri verimli bir şekilde işleyebilir mi?**  
+Evet, optimize edilmiş bellek yönetimi ve akış işleme sayesinde.
 
-4. **Aspose.Imaging'i diğer kütüphanelere göre kullanmanın avantajları nelerdir?**
-   - Kapsamlı format desteği, yüksek kaliteli çıktı ve Java uygulamalarıyla kolay entegrasyon.
+**Aspose.Imaging'i diğer kütüphanelere göre kullanmanın avantajları nelerdir?**  
+Kapsamlı format desteği, yüksek kaliteli çıktı ve Java uygulamalarıyla kolay entegrasyon.
 
-5. **Aspose.Imaging for Java hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/java/) Ayrıntılı kılavuzlar ve örnekler için.
+**Aspose.Imaging for Java hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/java/) Ayrıntılı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 

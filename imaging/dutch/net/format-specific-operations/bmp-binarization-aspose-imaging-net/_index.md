@@ -149,16 +149,20 @@ Je zou nu een goed begrip moeten hebben van hoe je BMP-afbeeldingen kunt binaris
 
 ## FAQ-sectie
 
-1. **Wat is het Bradley-drempelalgoritme?**
-   - Het is een lokale binarisatietechniek die drempels aanpast op basis van pixelbuurten voor betere resultaten.
-2. **Kan ik Aspose.Imaging gebruiken met andere .NET-versies?**
-   - Ja, meerdere versies van .NET Framework en .NET Core worden ondersteund.
-3. **Hoe verwerk ik grote afbeeldingsbestanden efficiënt?**
-   - Overweeg om afbeeldingen in kleinere stukken te verwerken of uw hardwarebronnen te optimaliseren.
-4. **Wat zijn de licentieopties voor Aspose.Imaging?**
-   - U kunt kiezen uit een gratis proefversie, een tijdelijke licentie of een volledige licentie aanschaffen.
-5. **Waar kan ik documentatie voor geavanceerde functies vinden?**
-   - Bezoek [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/) voor uitgebreide handleidingen en API-referenties.
+**Wat is het Bradley-drempelalgoritme?**  
+Het is een lokale binarisatietechniek die drempels aanpast op basis van pixelbuurten voor betere resultaten.
+
+**Kan ik Aspose.Imaging gebruiken met andere .NET-versies?**  
+Ja, meerdere versies van .NET Framework en .NET Core worden ondersteund.
+
+**Hoe verwerk ik grote afbeeldingsbestanden efficiënt?**  
+Overweeg om afbeeldingen in kleinere stukken te verwerken of uw hardwarebronnen te optimaliseren.
+
+**Wat zijn de licentieopties voor Aspose.Imaging?**  
+U kunt kiezen uit een gratis proefversie, een tijdelijke licentie of een volledige licentie aanschaffen.
+
+**Waar kan ik documentatie voor geavanceerde functies vinden?**  
+Bezoek [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/) voor uitgebreide handleidingen en API-referenties.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Imaging .NET-documentatie](https://reference.aspose.com/imaging/net/)

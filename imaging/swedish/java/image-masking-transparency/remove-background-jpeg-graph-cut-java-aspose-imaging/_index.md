@@ -185,20 +185,20 @@ För att ytterligare förbättra dina färdigheter kan du överväga att utforsk
 
 ## FAQ-sektion
 
-1. **Vad är skillnaden mellan manuell och automatisk maskering?**
-   - Automatisk maskering automatiserar bakgrundsborttagning med hjälp av algoritmer som Graph Cut, vilket sparar tid och säkerställer enhetlighet mellan bilder.
+**Vad är skillnaden mellan manuell och automatisk maskering?**  
+Automatisk maskering automatiserar bakgrundsborttagning med hjälp av algoritmer som Graph Cut, vilket sparar tid och säkerställer enhetlighet mellan bilder.
 
-2. **Kan Aspose.Imaging hantera bildformat som inte är RGB?**
-   - Ja, den stöder en mängd olika format, inklusive PNG, JPEG, BMP, TIFF och mer.
+**Kan Aspose.Imaging hantera bildformat som inte är RGB?**  
+Ja, den stöder en mängd olika format, inklusive PNG, JPEG, BMP, TIFF och mer.
 
-3. **Hur felsöker jag vanliga problem med bildinläsning?**
-   - Se till att dina sökvägar är korrekta, kontrollera filbehörigheterna och verifiera att bilderna stöds av Aspose.Imaging.
+**Hur felsöker jag vanliga problem med bildinläsning?**  
+Se till att dina sökvägar är korrekta, kontrollera filbehörigheterna och verifiera att bilderna stöds av Aspose.Imaging.
 
-4. **Vilka licensalternativ erbjuder Aspose.Imaging för kommersiellt bruk?**
-   - Du kan köpa en licens eller börja med en gratis provperiod för att utvärdera dess funktioner innan du bestämmer dig.
+**Vilka licensalternativ erbjuder Aspose.Imaging för kommersiellt bruk?**  
+Du kan köpa en licens eller börja med en gratis provperiod för att utvärdera dess funktioner innan du bestämmer dig.
 
-5. **Hur integrerar jag Aspose.Imaging med andra Java-ramverk?**
-   - Den integreras sömlöst med bland annat Spring Boot, Apache Maven och Gradle-projekt.
+**Hur integrerar jag Aspose.Imaging med andra Java-ramverk?**  
+Den integreras sömlöst med bland annat Spring Boot, Apache Maven och Gradle-projekt.
 
 ## Resurser
 

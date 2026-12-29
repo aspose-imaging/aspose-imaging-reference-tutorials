@@ -139,16 +139,20 @@ A további felfedezéshez érdemes lehet kipróbálni az Aspose.Imaging által b
 
 ## GYIK szekció
 
-1. **Milyen fájlformátumokat támogat az Aspose.Imaging?** 
-   Számos képformátumot támogat, beleértve a TIFF, GIF, PNG, JPEG, BMP stb. fájlokat.
-2. **Hogyan optimalizálhatom a teljesítményt nagyméretű képekkel?**
-   Használjon hatékony memóriakezelési gyakorlatokat, és ha lehetséges, fontolja meg a képek kisebb részekre bontását.
-3. **Lehetséges szöveget ráhelyezni kép helyett?**
-   Igen, használhatod a `Graphics.DrawString` szöveges átfedések hozzáadásának módja.
-4. **Kereskedelmi célra felhasználható az Aspose.Imaging?**
-   Feltétlenül! Szerezzen be egy kereskedelmi licencet a weboldalukról hosszú távú használatra.
-5. **Mit tegyek, ha a képeim nem töltődnek be?**
-   Ellenőrizze a fájlelérési utakat, és győződjön meg arról, hogy az alkalmazás rendelkezik engedéllyel ezeknek a könyvtáraknak a eléréséhez.
+**Milyen fájlformátumokat támogat az Aspose.Imaging?**  
+Számos képformátumot támogat, beleértve a TIFF, GIF, PNG, JPEG, BMP stb. fájlokat.
+
+**Hogyan optimalizálhatom a teljesítményt nagyméretű képekkel?**  
+Használjon hatékony memóriakezelési gyakorlatokat, és ha lehetséges, fontolja meg a képek kisebb részekre bontását.
+
+**Lehetséges szöveget ráhelyezni kép helyett?**  
+Igen, használhatod a `Graphics.DrawString` szöveges átfedések hozzáadásának módja.
+
+**Kereskedelmi célra felhasználható az Aspose.Imaging?**  
+Feltétlenül! Szerezzen be egy kereskedelmi licencet a weboldalukról hosszú távú használatra.
+
+**Mit tegyek, ha a képeim nem töltődnek be?**  
+Ellenőrizze a fájlelérési utakat, és győződjön meg arról, hogy az alkalmazás rendelkezik engedéllyel ezeknek a könyvtáraknak a eléréséhez.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/imaging/net/)

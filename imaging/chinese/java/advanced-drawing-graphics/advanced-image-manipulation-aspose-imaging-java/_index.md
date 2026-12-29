@@ -265,8 +265,6 @@ A: 使用库的颜色转换实用方法——请参考官方文档中的 `conver
 **Q: 保存带透明度的 PNG 时有哪些坑？**  
 A: 确保使用 `PngOptions`，并且目标文件扩展名为 `.png`。保存为 JPEG 会丢失 alpha 通道。
 
-## 常见问答
-
 **Q: 可以在 Spring Boot 微服务中使用此代码吗？**  
 A: 可以，Aspose.Imaging 纯 Java 实现，可在 Spring Boot 中无缝运行，只需包含 Maven/Gradle 依赖并提供有效许可证。
 

@@ -185,20 +185,20 @@ Anda kini telah mempelajari cara memanfaatkan Aspose.Imaging untuk Java guna mem
 
 ## Bagian FAQ
 
-1. **Apa kegunaan utama Aspose.Imaging untuk Java?**
-   - Digunakan untuk manipulasi gambar secara menyeluruh, termasuk memuat, mengedit, memfilter, dan menyimpan gambar dalam berbagai format.
+**Apa kegunaan utama Aspose.Imaging untuk Java?**  
+Digunakan untuk manipulasi gambar secara menyeluruh, termasuk memuat, mengedit, memfilter, dan menyimpan gambar dalam berbagai format.
 
-2. **Bisakah saya menerapkan beberapa filter ke gambar menggunakan Aspose.Imaging?**
-   - Ya, Anda dapat merangkai beberapa operasi filter pada satu `RasterImage`.
+**Bisakah saya menerapkan beberapa filter ke gambar menggunakan Aspose.Imaging?**  
+Ya, Anda dapat merangkai beberapa operasi filter pada satu `RasterImage`.
 
-3. **Bagaimana cara menangani format gambar yang tidak didukung dengan Aspose.Imaging?**
-   - Periksa dokumentasi perpustakaan untuk format yang didukung dan gunakan penanganan kesalahan yang tepat dalam kode Anda.
+**Bagaimana cara menangani format gambar yang tidak didukung dengan Aspose.Imaging?**  
+Periksa dokumentasi perpustakaan untuk format yang didukung dan gunakan penanganan kesalahan yang tepat dalam kode Anda.
 
-4. **Apakah ada biaya untuk menggunakan Aspose.Imaging untuk Java?**
-   - Meskipun ada versi komersial, Anda dapat memulai dengan uji coba gratis atau lisensi sementara.
+**Apakah ada biaya untuk menggunakan Aspose.Imaging untuk Java?**  
+Meskipun ada versi komersial, Anda dapat memulai dengan uji coba gratis atau lisensi sementara.
 
-5. **Apa yang harus saya lakukan jika pengecoran gambar gagal?**
-   - Pastikan format input mendukung casting ke `RasterImage` dan memeriksa adanya kesalahan saat memuat berkas gambar.
+**Apa yang harus saya lakukan jika pengecoran gambar gagal?**  
+Pastikan format input mendukung casting ke `RasterImage` dan memeriksa adanya kesalahan saat memuat berkas gambar.
 
 ## Sumber daya
 

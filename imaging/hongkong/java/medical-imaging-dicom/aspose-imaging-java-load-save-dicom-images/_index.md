@@ -155,20 +155,20 @@ Aspose.Imaging for Java 提供多種解決方案。以下是一些實際使用�
 
 ### 關於 Aspose.Imaging for Java 的常見問題
 
-1. **使用 Aspose.Imaging 的系統需求是什麼？**
-   - 需要 JDK 8 或更高版本。
-   
-2. **我可以在沒有許可證的情況下使用 Aspose.Imaging 嗎？**
-   - 是的，但功能受到限制。
+**使用 Aspose.Imaging 的系統需求是什麼？**  
+需要 JDK 8 或更高版本。
 
-3. **如何有效處理大型 DICOM 檔案？**
-   - 透過適當管理資源來優化記憶體使用情況。
+**我可以在沒有許可證的情況下使用 Aspose.Imaging 嗎？**  
+是的，但功能受到限制。
 
-4. **使用 Aspose.Imaging 我可以將 DICOM 映像轉換為哪些格式？**
-   - 支援PNG、JPEG、BMP等各種格式。
+**如何有效處理大型 DICOM 檔案？**  
+透過適當管理資源來優化記憶體使用情況。
 
-5. **在哪裡可以找到有關 Aspose.Imaging for Java 的更多文件？**
-   - 訪問 [官方文檔](https://reference。aspose.com/imaging/java/).
+**使用 Aspose.Imaging 我可以將 DICOM 映像轉換為哪些格式？**  
+支援PNG、JPEG、BMP等各種格式。
+
+**在哪裡可以找到有關 Aspose.Imaging for Java 的更多文件？**  
+訪問 [官方文檔](https://reference。aspose.com/imaging/java/).
 
 ## 資源
 

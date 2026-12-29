@@ -132,16 +132,20 @@ Neste guia, você aprendeu a modificar dados JPEG EXIF usando o Aspose.Imaging p
 
 ## Seção de perguntas frequentes
 
-1. **O que são dados EXIF?**
-   - Exchangeable Image File Format (EXIF) é um padrão para armazenar metadados em arquivos de imagem.
-2. **Posso modificar qualquer imagem JPEG usando este método?**
-   - Sim, desde que a imagem contenha dados EXIF e você tenha permissões apropriadas para editá-la.
-3. **A modificação de dados EXIF afeta a qualidade da imagem?**
-   - Não, modificar metadados não altera o conteúdo visual de uma imagem.
-4. **Posso usar o Aspose.Imaging para outros formatos de arquivo?**
-   - Sim, o Aspose.Imaging suporta uma variedade de formatos de imagem e documento além do JPEG.
-5. **O que devo fazer se minhas modificações não forem salvas corretamente?**
-   - Certifique-se de que seu diretório de saída seja gravável e verifique se `Save()` o caminho do método corresponde ao local desejado.
+**O que são dados EXIF?**  
+Exchangeable Image File Format (EXIF) é um padrão para armazenar metadados em arquivos de imagem.
+
+**Posso modificar qualquer imagem JPEG usando este método?**  
+Sim, desde que a imagem contenha dados EXIF e você tenha permissões apropriadas para editá-la.
+
+**A modificação de dados EXIF afeta a qualidade da imagem?**  
+Não, modificar metadados não altera o conteúdo visual de uma imagem.
+
+**Posso usar o Aspose.Imaging para outros formatos de arquivo?**  
+Sim, o Aspose.Imaging suporta uma variedade de formatos de imagem e documento além do JPEG.
+
+**O que devo fazer se minhas modificações não forem salvas corretamente?**  
+Certifique-se de que seu diretório de saída seja gravável e verifique se `Save()` o caminho do método corresponde ao local desejado.
 
 ## Recursos
 

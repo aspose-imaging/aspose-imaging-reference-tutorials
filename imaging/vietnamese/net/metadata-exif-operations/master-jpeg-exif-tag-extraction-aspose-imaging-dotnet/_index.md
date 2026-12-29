@@ -161,16 +161,20 @@ Bây giờ bạn đã thành thạo cách tải hình ảnh JPEG và trích xu�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể xử lý hình ảnh mà không có dữ liệu EXIF như thế nào?**
-   - Đảm bảo bạn kiểm tra xem `exif` là null trước khi truy cập vào các thuộc tính của nó để tránh các trường hợp ngoại lệ.
-2. **Tôi có thể trích xuất các loại siêu dữ liệu khác bằng Aspose.Imaging không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng siêu dữ liệu ngoài EXIF.
-3. **Có thể sửa đổi dữ liệu EXIF trong ảnh JPEG không?**
-   - Hoàn toàn được! Bạn có thể chỉnh sửa và lưu lại những thay đổi vào tệp hình ảnh.
-4. **Những lỗi thường gặp khi làm việc với Aspose.Imaging cho .NET là gì?**
-   - Các vấn đề thường gặp bao gồm thiếu giấy phép, đường dẫn không chính xác hoặc sử dụng phiên bản thư viện lỗi thời.
-5. **Làm thế nào để đảm bảo khả năng tương thích giữa các định dạng hình ảnh khác nhau?**
-   - Sử dụng các lớp cụ thể như `JpegImage` cho các hoạt động dành riêng cho JPEG và khám phá các lớp tương tự cho các định dạng khác được Aspose.Imaging hỗ trợ.
+**Tôi có thể xử lý hình ảnh mà không có dữ liệu EXIF như thế nào?**  
+Đảm bảo bạn kiểm tra xem `exif` là null trước khi truy cập vào các thuộc tính của nó để tránh các trường hợp ngoại lệ.
+
+**Tôi có thể trích xuất các loại siêu dữ liệu khác bằng Aspose.Imaging không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng siêu dữ liệu ngoài EXIF.
+
+**Có thể sửa đổi dữ liệu EXIF trong ảnh JPEG không?**  
+Hoàn toàn được! Bạn có thể chỉnh sửa và lưu lại những thay đổi vào tệp hình ảnh.
+
+**Những lỗi thường gặp khi làm việc với Aspose.Imaging cho .NET là gì?**  
+Các vấn đề thường gặp bao gồm thiếu giấy phép, đường dẫn không chính xác hoặc sử dụng phiên bản thư viện lỗi thời.
+
+**Làm thế nào để đảm bảo khả năng tương thích giữa các định dạng hình ảnh khác nhau?**  
+Sử dụng các lớp cụ thể như `JpegImage` cho các hoạt động dành riêng cho JPEG và khám phá các lớp tương tự cho các định dạng khác được Aspose.Imaging hỗ trợ.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)

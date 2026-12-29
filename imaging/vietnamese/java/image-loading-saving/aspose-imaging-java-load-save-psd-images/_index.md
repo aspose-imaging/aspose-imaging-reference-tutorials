@@ -166,20 +166,20 @@ Bạn đã sẵn sàng triển khai giải pháp mạnh mẽ này chưa? Hãy kh
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging cho Java là gì?**
-   - Một thư viện xử lý hình ảnh toàn diện hỗ trợ nhiều định dạng, bao gồm cả PSD.
+**Aspose.Imaging cho Java là gì?**  
+Một thư viện xử lý hình ảnh toàn diện hỗ trợ nhiều định dạng, bao gồm cả PSD.
 
-2. **Làm thế nào để thiết lập Aspose.Imaging với Maven hoặc Gradle?**
-   - Thêm sự phụ thuộc đã chỉ định vào `pom.xml` hoặc `build.gradle`.
+**Làm thế nào để thiết lập Aspose.Imaging với Maven hoặc Gradle?**  
+Thêm sự phụ thuộc đã chỉ định vào `pom.xml` hoặc `build.gradle`.
 
-3. **Tôi có thể lưu hình ảnh ở định dạng khác ngoài BMP bằng phương pháp này không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh để tải và lưu.
+**Tôi có thể lưu hình ảnh ở định dạng khác ngoài BMP bằng phương pháp này không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh để tải và lưu.
 
-4. **Tôi phải làm sao nếu gặp lỗi IOException khi lưu?**
-   - Đảm bảo thư mục đầu ra của bạn có thể ghi được và kiểm tra quyền của tệp.
+**Tôi phải làm sao nếu gặp lỗi IOException khi lưu?**  
+Đảm bảo thư mục đầu ra của bạn có thể ghi được và kiểm tra quyền của tệp.
 
-5. **Tôi có thể xin giấy phép sử dụng dài hạn ở đâu?**
-   - Mua từ [Trang web của Aspose](https://purchase.aspose.com/buy) hoặc yêu cầu cấp giấy phép dùng thử tạm thời.
+**Tôi có thể xin giấy phép sử dụng dài hạn ở đâu?**  
+Mua từ [Trang web của Aspose](https://purchase.aspose.com/buy) hoặc yêu cầu cấp giấy phép dùng thử tạm thời.
 
 ## Tài nguyên
 

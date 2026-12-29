@@ -177,20 +177,20 @@ Artık Aspose.Imaging for Java kullanarak görüntülerde farklı hizalamalarla 
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Imaging nedir?**
-   - Java uygulamalarında gelişmiş görüntü işleme ve düzenleme görevleri için bir kütüphane.
+**Java için Aspose.Imaging nedir?**  
+Java uygulamalarında gelişmiş görüntü işleme ve düzenleme görevleri için bir kütüphane.
 
-2. **Yazı tipi boyutunu dinamik olarak nasıl değiştirebilirim?**
-   - Farklı değerler kullanın `fontSizes` metin boyutlarını gerektiği gibi ayarlamak için dizi.
+**Yazı tipi boyutunu dinamik olarak nasıl değiştirebilirim?**  
+Farklı değerler kullanın `fontSizes` metin boyutlarını gerektiği gibi ayarlamak için dizi.
 
-3. **Bu kodla özel yazı tipleri kullanabilir miyim?**
-   - Evet, özel yazı tiplerinizin sisteminizde yüklü olduğundan emin olun veya bunları proje kaynaklarınıza ekleyin.
+**Bu kodla özel yazı tipleri kullanabilir miyim?**  
+Evet, özel yazı tiplerinizin sisteminizde yüklü olduğundan emin olun veya bunları proje kaynaklarınıza ekleyin.
 
-4. **Görüntü çıktım bulanık olursa ne olur?**
-   - Görüntü çözünürlük ayarlarınızı kontrol edin ve yüksek kaliteli işleme seçeneklerinin etkinleştirildiğinden emin olun.
+**Görüntü çıktım bulanık olursa ne olur?**  
+Görüntü çözünürlük ayarlarınızı kontrol edin ve yüksek kaliteli işleme seçeneklerinin etkinleştirildiğinden emin olun.
 
-5. **Metni dikey olarak da hizalamak mümkün mü?**
-   - Bu eğitim yatay hizalamaya odaklanırken, şunu keşfedin: `StringFormatFlags` ek biçimlendirme yetenekleri için.
+**Metni dikey olarak da hizalamak mümkün mü?**  
+Bu eğitim yatay hizalamaya odaklanırken, şunu keşfedin: `StringFormatFlags` ek biçimlendirme yetenekleri için.
 
 ## Kaynaklar
 

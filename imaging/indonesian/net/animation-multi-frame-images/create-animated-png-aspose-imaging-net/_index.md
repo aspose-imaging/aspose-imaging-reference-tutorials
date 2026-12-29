@@ -150,16 +150,21 @@ Anda kini telah mempelajari cara membuat APNG dari satu gambar menggunakan Aspos
 **Langkah Berikutnya**: Bereksperimenlah dengan berbagai efek animasi atau jelajahi fitur lebih lanjut dari pustaka Aspose.Imaging.
 
 ## Bagian FAQ
-1. **Apa itu APNG?**
-   - PNG animasi yang mendukung transparansi dan animasi halus tanpa memerlukan berkas video.
-2. **Bagaimana cara menyesuaikan pengaturan waktu frame di APNG?**
-   - Memodifikasi `DefaultFrameTime` dan mengelola durasi setiap frame untuk kontrol yang tepat atas kecepatan animasi.
-3. **Bisakah Aspose.Imaging menangani gambar besar?**
-   - Ya, tetapi pastikan sistem Anda memiliki sumber daya yang cukup untuk mencegah masalah kinerja.
-4. **Apakah mungkin untuk menganimasikan beberapa gambar?**
-   - Meskipun tutorial ini berfokus pada satu gambar, Anda dapat memperluas logika untuk menyertakan beberapa bingkai dari sumber yang berbeda.
-5. **Bagaimana cara mendapatkan lisensi untuk Aspose.Imaging?**
-   - Mengunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/buy) untuk pilihan lisensi dan dukungan.
+
+**Apa itu APNG?**  
+PNG animasi yang mendukung transparansi dan animasi halus tanpa memerlukan berkas video.
+
+**Bagaimana cara menyesuaikan pengaturan waktu frame di APNG?**  
+Memodifikasi `DefaultFrameTime` dan mengelola durasi setiap frame untuk kontrol yang tepat atas kecepatan animasi.
+
+**Bisakah Aspose.Imaging menangani gambar besar?**  
+Ya, tetapi pastikan sistem Anda memiliki sumber daya yang cukup untuk mencegah masalah kinerja.
+
+**Apakah mungkin untuk menganimasikan beberapa gambar?**  
+Meskipun tutorial ini berfokus pada satu gambar, Anda dapat memperluas logika untuk menyertakan beberapa bingkai dari sumber yang berbeda.
+
+**Bagaimana cara mendapatkan lisensi untuk Aspose.Imaging?**  
+Mengunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/buy) untuk pilihan lisensi dan dukungan.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi lebih lanjut di [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/).

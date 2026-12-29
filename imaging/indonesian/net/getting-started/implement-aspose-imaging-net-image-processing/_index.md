@@ -105,16 +105,22 @@ Fitur-fitur ini dapat diintegrasikan secara mulus ke dalam berbagai sistem, sepe
 Dalam tutorial ini, Anda mempelajari cara memanfaatkan Aspose.Imaging for .NET untuk memuat dan menyimpan gambar secara efisien sambil menerapkan binarisasi ambang batas Otsu. Teknik ini meningkatkan kinerja dan kejelasan gambar dalam aplikasi Anda.
 Untuk penjelajahan lebih jauh, pelajari dokumentasi Aspose.Imaging yang luas atau bereksperimenlah dengan fitur pemrosesan gambar lain yang tersedia dalam pustaka.
 ## Bagian FAQ
-**1. Apa itu Aspose.Imaging untuk .NET?**
+
+**1. Apa itu Aspose.Imaging untuk .NET?**  
 Aspose.Imaging untuk .NET adalah pustaka tangguh yang dirancang untuk menangani berbagai tugas pemrosesan gambar secara efisien dalam aplikasi .NET.
-**2. Bagaimana cara menyimpan gambar menggunakan Aspose.Imaging?**
+
+**2. Bagaimana cara menyimpan gambar menggunakan Aspose.Imaging?**  
 Periksa apakah gambar di-cache dengan `IsCached` dan gunakan `CacheData()` untuk menyimpannya sementara.
-**3. Apa fungsi thresholding Otsu?**
+
+**3. Apa fungsi thresholding Otsu?**  
 Ambang batas Otsu mengubah gambar skala abu-abu menjadi format biner, meningkatkan kontras untuk analisis yang lebih baik.
-**4. Dapatkah saya menerapkan binerisasi pada gambar non-skala abu-abu?**
+
+**4. Dapatkah saya menerapkan binerisasi pada gambar non-skala abu-abu?**  
 Ya, tetapi harus diubah ke skala abu-abu terlebih dahulu menggunakan fungsi konversi Aspose.Imaging.
-**5. Apa manfaat menggunakan gambar cache dalam aplikasi .NET?**
+
+**5. Apa manfaat menggunakan gambar cache dalam aplikasi .NET?**  
 Caching mengurangi waktu muat dan penggunaan sumber daya, sehingga meningkatkan kinerja aplikasi secara signifikan.
+
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Imaging untuk .NET](https://reference.aspose.com/imaging/net/)
 - **Unduh**: [Merilis Aspose.Imaging untuk .NET](https://releases.aspose.com/imaging/net/)

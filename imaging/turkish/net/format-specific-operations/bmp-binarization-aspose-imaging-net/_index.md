@@ -149,16 +149,20 @@ Artık, Aspose.Imaging for .NET kullanarak BMP görüntülerini nasıl ikili hal
 
 ## SSS Bölümü
 
-1. **Bradley Eşik algoritması nedir?**
-   - Daha iyi sonuçlar için piksel mahallelerine dayalı eşikleri uyarlayan yerel bir ikilileştirme tekniğidir.
-2. **Aspose.Imaging'i diğer .NET sürümleriyle kullanabilir miyim?**
-   - Evet, birden fazla .NET Framework ve .NET Core sürümünü destekler.
-3. **Büyük resim dosyalarını nasıl verimli bir şekilde kullanabilirim?**
-   - Görüntüleri daha küçük parçalara bölerek işlemeyi veya donanım kaynaklarınızı optimize etmeyi düşünün.
-4. **Aspose.Imaging için lisanslama seçenekleri nelerdir?**
-   - Seçenekler arasında ücretsiz deneme, geçici lisans veya tam lisans satın alma yer alıyor.
-5. **Gelişmiş özelliklere ilişkin dokümanları nerede bulabilirim?**
-   - Ziyaret etmek [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/) kapsamlı kılavuzlar ve API referansları için.
+**Bradley Eşik algoritması nedir?**  
+Daha iyi sonuçlar için piksel mahallelerine dayalı eşikleri uyarlayan yerel bir ikilileştirme tekniğidir.
+
+**Aspose.Imaging'i diğer .NET sürümleriyle kullanabilir miyim?**  
+Evet, birden fazla .NET Framework ve .NET Core sürümünü destekler.
+
+**Büyük resim dosyalarını nasıl verimli bir şekilde kullanabilirim?**  
+Görüntüleri daha küçük parçalara bölerek işlemeyi veya donanım kaynaklarınızı optimize etmeyi düşünün.
+
+**Aspose.Imaging için lisanslama seçenekleri nelerdir?**  
+Seçenekler arasında ücretsiz deneme, geçici lisans veya tam lisans satın alma yer alıyor.
+
+**Gelişmiş özelliklere ilişkin dokümanları nerede bulabilirim?**  
+Ziyaret etmek [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Görüntüleme .NET Belgeleri](https://reference.aspose.com/imaging/net/)

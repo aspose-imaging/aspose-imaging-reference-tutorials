@@ -176,20 +176,20 @@ Prêt à mettre en œuvre cette solution ? Essayez-la et découvrez comment ell
 
 ## Section FAQ
 
-1. **Comment gérer les fichiers DICOM volumineux ?**
-   - Utilisez des techniques efficaces de gestion de la mémoire et envisagez de décomposer le traitement en tâches plus petites.
+**Comment gérer les fichiers DICOM volumineux ?**  
+Utilisez des techniques efficaces de gestion de la mémoire et envisagez de décomposer le traitement en tâches plus petites.
 
-2. **Puis-je ajuster d’autres propriétés d’image à l’aide d’Aspose.Imaging ?**
-   - Oui, vous pouvez manipuler la luminosité, le contraste et appliquer des filtres.
+**Puis-je ajuster d’autres propriétés d’image à l’aide d’Aspose.Imaging ?**  
+Oui, vous pouvez manipuler la luminosité, le contraste et appliquer des filtres.
 
-3. **Quelles sont les meilleures pratiques pour intégrer Aspose.Imaging dans les systèmes d’entreprise ?**
-   - Assurez une gestion robuste des erreurs, optimisez les performances et mettez régulièrement à jour les dernières versions de la bibliothèque.
+**Quelles sont les meilleures pratiques pour intégrer Aspose.Imaging dans les systèmes d’entreprise ?**  
+Assurez une gestion robuste des erreurs, optimisez les performances et mettez régulièrement à jour les dernières versions de la bibliothèque.
 
-4. **Y a-t-il des coûts de licence liés à Aspose.Imaging ?**
-   - Bien qu'un essai gratuit soit disponible, envisagez d'acheter une licence pour une utilisation intensive.
+**Y a-t-il des coûts de licence liés à Aspose.Imaging ?**  
+Bien qu'un essai gratuit soit disponible, envisagez d'acheter une licence pour une utilisation intensive.
 
-5. **Comment puis-je résoudre les problèmes courants liés au chargement d’images ?**
-   - Vérifiez les chemins d’accès aux fichiers, assurez-vous que les formats de fichiers sont corrects et recherchez d’éventuelles exceptions pendant le processus de chargement.
+**Comment puis-je résoudre les problèmes courants liés au chargement d’images ?**  
+Vérifiez les chemins d’accès aux fichiers, assurez-vous que les formats de fichiers sont corrects et recherchez d’éventuelles exceptions pendant le processus de chargement.
 
 ## Ressources
 

@@ -160,20 +160,20 @@ Pronti a provarlo? Implementate la soluzione nel vostro progetto oggi stesso!
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Imaging per .NET?**
-   È possibile utilizzare NuGet Package Manager o i comandi .NET CLI come mostrato in precedenza.
+**Come faccio a installare Aspose.Imaging per .NET?**  
+È possibile utilizzare NuGet Package Manager o i comandi .NET CLI come mostrato in precedenza.
 
-2. **Quali formati di file supporta Aspose.Imaging?**
-   Supporta oltre 100 formati di file, tra cui i più diffusi PNG, JPEG, SVG e altri ancora.
+**Quali formati di file supporta Aspose.Imaging?**  
+Supporta oltre 100 formati di file, tra cui i più diffusi PNG, JPEG, SVG e altri ancora.
 
-3. **Posso modificare i file SVG esistenti con immagini raster utilizzando questo metodo?**
-   Sì, puoi caricare un SVG esistente e disegnarci sopra delle immagini raster come mostrato.
+**Posso modificare i file SVG esistenti con immagini raster utilizzando questo metodo?**  
+Sì, puoi caricare un SVG esistente e disegnarci sopra delle immagini raster come mostrato.
 
-4. **Esiste un limite alla dimensione delle immagini che posso elaborare?**
-   Anche se Aspose.Imaging gestisce in modo efficiente i file di grandi dimensioni, quando si lavora con immagini ad altissima risoluzione è sempre opportuno tenere in considerazione i limiti di memoria del sistema.
+**Esiste un limite alla dimensione delle immagini che posso elaborare?**  
+Anche se Aspose.Imaging gestisce in modo efficiente i file di grandi dimensioni, quando si lavora con immagini ad altissima risoluzione è sempre opportuno tenere in considerazione i limiti di memoria del sistema.
 
-5. **Come gestisco gli errori durante l'elaborazione delle immagini?**
-   Utilizza blocchi try-catch nel tuo codice per gestire le eccezioni e garantire il corretto smaltimento delle risorse.
+**Come gestisco gli errori durante l'elaborazione delle immagini?**  
+Utilizza blocchi try-catch nel tuo codice per gestire le eccezioni e garantire il corretto smaltimento delle risorse.
 
 ## Risorse
 

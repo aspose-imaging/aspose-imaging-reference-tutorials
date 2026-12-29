@@ -132,20 +132,20 @@ Siap menerapkan solusi ini dalam proyek Anda sendiri? Mulailah bereksperimen den
 
 ## Bagian FAQ
 
-**Q1: Bagaimana cara mengatur Aspose.Imaging di Mac?**
-- A: Anda dapat menggunakan .NET Core, yang bersifat lintas-platform, yang memungkinkan Anda menjalankan Aspose.Imaging di macOS juga.
+**Q1: Bagaimana cara mengatur Aspose.Imaging di Mac?**  
+Anda dapat menggunakan .NET Core, yang bersifat lintas-platform, yang memungkinkan Anda menjalankan Aspose.Imaging di macOS juga.
 
-**Q2: Dapatkah Aspose.Imaging menangani gambar besar secara efisien?**
-- A: Ya, dengan caching dan manajemen memori yang tepat, ia menangani gambar besar secara efektif.
+**Q2: Dapatkah Aspose.Imaging menangani gambar besar secara efisien?**  
+Ya, dengan caching dan manajemen memori yang tepat, ia menangani gambar besar secara efektif.
 
-**Q3: Apakah ada batasan jumlah transformasi gambar yang dapat saya lakukan?**
-- A: Tidak ada batasan yang ditetapkan; namun, kinerja dapat bervariasi berdasarkan sumber daya sistem Anda.
+**Q3: Apakah ada batasan jumlah transformasi gambar yang dapat saya lakukan?**  
+Tidak ada batasan yang ditetapkan; namun, kinerja dapat bervariasi berdasarkan sumber daya sistem Anda.
 
-**Q4: Bagaimana cara mendapatkan dukungan jika saya mengalami masalah dengan Aspose.Imaging?**
-- A: Anda dapat menghubungi mereka melalui forum dukungan resmi mereka untuk mendapatkan bantuan.
+**Q4: Bagaimana cara mendapatkan dukungan jika saya mengalami masalah dengan Aspose.Imaging?**  
+Anda dapat menghubungi mereka melalui forum dukungan resmi mereka untuk mendapatkan bantuan.
 
-**Q5: Apa saja kendala umum saat menggunakan Aspose.Imaging untuk .NET?**
-- A: Tidak menyimpan gambar yang sering diakses atau gagal mengelola memori dengan benar dapat mengakibatkan masalah kinerja.
+**Q5: Apa saja kendala umum saat menggunakan Aspose.Imaging untuk .NET?**  
+Tidak menyimpan gambar yang sering diakses atau gagal mengelola memori dengan benar dapat mengakibatkan masalah kinerja.
 
 ## Sumber daya
 Untuk informasi dan sumber daya yang lebih rinci, periksa yang berikut ini:

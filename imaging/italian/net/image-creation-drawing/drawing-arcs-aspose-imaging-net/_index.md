@@ -154,20 +154,20 @@ Man mano che acquisisci familiarità con Aspose.Imaging, valuta la possibilità 
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Imaging per .NET?**
-   - Si tratta di una libreria completa per l'elaborazione delle immagini che supporta varie operazioni, tra cui il disegno di archi.
+**Che cos'è Aspose.Imaging per .NET?**  
+Si tratta di una libreria completa per l'elaborazione delle immagini che supporta varie operazioni, tra cui il disegno di archi.
 
-2. **Posso usare Aspose.Imaging su Linux o macOS?**
-   - Sì, è multipiattaforma e può essere utilizzato con qualsiasi ambiente che supporti .NET Core.
+**Posso usare Aspose.Imaging su Linux o macOS?**  
+Sì, è multipiattaforma e può essere utilizzato con qualsiasi ambiente che supporti .NET Core.
 
-3. **Come posso gestire le licenze per Aspose.Imaging?**
-   - Inizia con una prova gratuita e richiedi una licenza temporanea se necessario. Per progetti commerciali, acquista una licenza.
+**Come posso gestire le licenze per Aspose.Imaging?**  
+Inizia con una prova gratuita e richiedi una licenza temporanea se necessario. Per progetti commerciali, acquista una licenza.
 
-4. **Quali formati di immagine sono supportati da Aspose.Imaging?**
-   - Supporta BMP, PNG, JPEG, GIF, TIFF e altri.
+**Quali formati di immagine sono supportati da Aspose.Imaging?**  
+Supporta BMP, PNG, JPEG, GIF, TIFF e altri.
 
-5. **Come posso ottimizzare le prestazioni quando utilizzo Aspose.Imaging?**
-   - Smaltire tempestivamente gli oggetti e seguire le best practice di gestione della memoria .NET.
+**Come posso ottimizzare le prestazioni quando utilizzo Aspose.Imaging?**  
+Smaltire tempestivamente gli oggetti e seguire le best practice di gestione della memoria .NET.
 
 ## Risorse
 

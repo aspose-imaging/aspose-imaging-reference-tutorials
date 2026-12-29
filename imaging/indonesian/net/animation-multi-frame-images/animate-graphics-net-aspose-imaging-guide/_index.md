@@ -175,11 +175,21 @@ Untuk mengoptimalkan kinerja:
 Anda telah mempelajari cara membuat grafik animasi menggunakan Aspose.Imaging untuk .NET. Dengan menyiapkan adegan, menentukan animasi, dan merender objek grafik, Anda dapat menghadirkan visual dinamis dalam aplikasi Anda. Jelajahi lebih jauh dengan mengintegrasikan teknik-teknik ini ke dalam proyek yang lebih besar atau bereksperimen dengan gaya animasi yang berbeda.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Imaging?** Pustaka untuk pemrosesan gambar dalam aplikasi .NET.
-2. **Bagaimana cara menginstal Aspose.Imaging?** Gunakan manajer paket NuGet untuk menambahkan pustaka ke proyek Anda.
-3. **Bisakah saya menganimasikan adegan yang rumit?** Ya, dengan menggabungkan beberapa animasi dan objek.
-4. **Apa saja jenis animasi yang umum?** Animasi linear, paralel, dan sekuensial.
-5. **Bagaimana cara mengoptimalkan kinerja animasi?** Gunakan praktik pengkodean yang efisien dan kelola penggunaan sumber daya dengan hati-hati.
+
+**Apa itu Aspose.Imaging?**  
+Pustaka untuk pemrosesan gambar dalam aplikasi .NET.
+
+**Bagaimana cara menginstal Aspose.Imaging?**  
+Gunakan manajer paket NuGet untuk menambahkan pustaka ke proyek Anda.
+
+**Bisakah saya menganimasikan adegan yang rumit?**  
+Ya, dengan menggabungkan beberapa animasi dan objek.
+
+**Apa saja jenis animasi yang umum?**  
+Animasi linear, paralel, dan sekuensial.
+
+**Bagaimana cara mengoptimalkan kinerja animasi?**  
+Gunakan praktik pengkodean yang efisien dan kelola penggunaan sumber daya dengan hati-hati.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/)

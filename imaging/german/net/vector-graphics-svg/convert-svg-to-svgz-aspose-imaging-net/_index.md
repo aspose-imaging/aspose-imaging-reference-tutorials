@@ -126,17 +126,20 @@ Sie haben gelernt, wie Sie eine SVG-Datei mit Aspose.Imaging für .NET in ein ko
 
 ## FAQ-Bereich
 
-1. **Was ist SVGZ?**
-   - SVGZ ist eine komprimierte Version von SVG-Dateien, die die Qualität von Vektorgrafiken beibehält und gleichzeitig die Dateigröße reduziert.
-   
-2. **Kann ich Aspose.Imaging kostenlos nutzen?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, um die grundlegenden Funktionen zu testen.
-3. **Wie gehe ich mit großen Bildstapeln um?**
-   - Optimieren Sie jedes Bild und stellen Sie sicher, dass effiziente Speicherverwaltungsverfahren vorhanden sind.
-4. **Wird SVGZ von allen Browsern unterstützt?**
-   - Die meisten modernen Browser unterstützen SVGZ. Überprüfen Sie jedoch die Kompatibilität mit den Geräten Ihrer Zielgruppe.
-5. **Kann ich mit Aspose.Imaging andere Bildformate komprimieren?**
-   - Ja, Aspose.Imaging unterstützt verschiedene Bildformate für Komprimierungs- und Bearbeitungsaufgaben.
+**Was ist SVGZ?**  
+SVGZ ist eine komprimierte Version von SVG-Dateien, die die Qualität von Vektorgrafiken beibehält und gleichzeitig die Dateigröße reduziert.
+
+**Kann ich Aspose.Imaging kostenlos nutzen?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, um die grundlegenden Funktionen zu testen.
+
+**Wie gehe ich mit großen Bildstapeln um?**  
+Optimieren Sie jedes Bild und stellen Sie sicher, dass effiziente Speicherverwaltungsverfahren vorhanden sind.
+
+**Wird SVGZ von allen Browsern unterstützt?**  
+Die meisten modernen Browser unterstützen SVGZ. Überprüfen Sie jedoch die Kompatibilität mit den Geräten Ihrer Zielgruppe.
+
+**Kann ich mit Aspose.Imaging andere Bildformate komprimieren?**  
+Ja, Aspose.Imaging unterstützt verschiedene Bildformate für Komprimierungs- und Bearbeitungsaufgaben.
 
 ## Ressourcen
 - [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/net/)

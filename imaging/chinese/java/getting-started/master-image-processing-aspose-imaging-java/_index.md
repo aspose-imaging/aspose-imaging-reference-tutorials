@@ -189,19 +189,19 @@ try (TiffImage tiffImage = new TiffImage(outputSettings, newWidth, newHeight)) {
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Imaging？**  
-   一个强大的库，用于处理 Java 应用程序中的各种图像处理任务。
+**什么是 Aspose.Imaging？**  
+一个强大的库，用于处理 Java 应用程序中的各种图像处理任务。
 
-2. **如何使用 Maven 安装 Aspose.Imaging for Java？**  
-   将上面提供的依赖片段添加到您的 `pom。xml`.
+**如何使用 Maven 安装 Aspose.Imaging for Java？**  
+将上面提供的依赖片段添加到您的 `pom。xml`.
 
-3. **我可以调整 JPG 以外的图像的大小吗？**  
-   是的，Aspose.Imaging 支持多种格式，包括 PNG 和 BMP。
+**我可以调整 JPG 以外的图像的大小吗？**  
+是的，Aspose.Imaging 支持多种格式，包括 PNG 和 BMP。
 
-4. **什么是最近邻重采样？**  
-   通过在调整大小期间选择最接近的像素值来保留硬边缘的方法。
+**什么是最近邻重采样？**  
+通过在调整大小期间选择最接近的像素值来保留硬边缘的方法。
 
-5. **TIFF 帧如何改善图像管理？**  
-   通过将多幅图像合并为一个文件，可以更轻松地处理和分发大量相关图像。
+**TIFF 帧如何改善图像管理？**  
+通过将多幅图像合并为一个文件，可以更轻松地处理和分发大量相关图像。
 
 有关更多资源，请参阅 Aspose.Imaging 的 [文档](https://reference.aspose.com/imaging/java/) 并探索他们的 [下载页面](https://releases.aspose.com/imaging/java/) 获取最新更新。如有任何支持疑问，请访问 [Aspose 论坛](https://forum。aspose.com/c/imaging/10).

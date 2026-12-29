@@ -127,16 +127,20 @@ Aspose.Imaging을 사용할 때 다음 사항을 고려하세요.
 
 ## FAQ 섹션
 
-1. **Aspose.Imaging for .NET은 무엇에 사용되나요?**
-   - 다양한 형식으로 로딩, 편집, 저장할 수 있는 강력한 이미지 처리 라이브러리입니다.
-2. **라이선스를 구매하지 않고도 Aspose.Imaging을 사용할 수 있나요?**
-   - 네, 무료 체험판을 통해 기능을 테스트해 보실 수 있습니다.
-3. **Aspose.Imaging은 모든 이미지 포맷을 지원합니까?**
-   - JPEG, PNG, GIF, BMP 등 가장 일반적인 형식을 지원합니다.
-4. **대용량 이미지를 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 더 작은 배치로 처리하고 적절한 자원 관리를 보장합니다.
-5. **Aspose.Imaging for .NET에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 확인해 보세요 [Aspose 문서](https://reference.aspose.com/imaging/net/) 그리고 커뮤니티 포럼.
+**Aspose.Imaging for .NET은 무엇에 사용되나요?**  
+다양한 형식으로 로딩, 편집, 저장할 수 있는 강력한 이미지 처리 라이브러리입니다.
+
+**라이선스를 구매하지 않고도 Aspose.Imaging을 사용할 수 있나요?**  
+네, 무료 체험판을 통해 기능을 테스트해 보실 수 있습니다.
+
+**Aspose.Imaging은 모든 이미지 포맷을 지원합니까?**  
+JPEG, PNG, GIF, BMP 등 가장 일반적인 형식을 지원합니다.
+
+**대용량 이미지를 효율적으로 처리하려면 어떻게 해야 하나요?**  
+더 작은 배치로 처리하고 적절한 자원 관리를 보장합니다.
+
+**Aspose.Imaging for .NET에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+확인해 보세요 [Aspose 문서](https://reference.aspose.com/imaging/net/) 그리고 커뮤니티 포럼.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/imaging/net/)

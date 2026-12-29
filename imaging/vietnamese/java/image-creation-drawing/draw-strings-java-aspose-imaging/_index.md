@@ -177,20 +177,20 @@ Bây giờ bạn đã có kiến thức để vẽ các chuỗi với các căn 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging cho Java là gì?**
-   - Một thư viện dành cho các tác vụ xử lý và chỉnh sửa hình ảnh nâng cao trong các ứng dụng Java.
+**Aspose.Imaging cho Java là gì?**  
+Một thư viện dành cho các tác vụ xử lý và chỉnh sửa hình ảnh nâng cao trong các ứng dụng Java.
 
-2. **Làm thế nào để thay đổi kích thước phông chữ một cách linh hoạt?**
-   - Sử dụng các giá trị khác nhau trong `fontSizes` mảng để điều chỉnh kích thước văn bản khi cần thiết.
+**Làm thế nào để thay đổi kích thước phông chữ một cách linh hoạt?**  
+Sử dụng các giá trị khác nhau trong `fontSizes` mảng để điều chỉnh kích thước văn bản khi cần thiết.
 
-3. **Tôi có thể sử dụng phông chữ tùy chỉnh với mã này không?**
-   - Có, hãy đảm bảo phông chữ tùy chỉnh của bạn được cài đặt trên hệ thống hoặc đưa chúng vào tài nguyên dự án của bạn.
+**Tôi có thể sử dụng phông chữ tùy chỉnh với mã này không?**  
+Có, hãy đảm bảo phông chữ tùy chỉnh của bạn được cài đặt trên hệ thống hoặc đưa chúng vào tài nguyên dự án của bạn.
 
-4. **Nếu hình ảnh đầu ra của tôi bị mờ thì sao?**
-   - Kiểm tra cài đặt độ phân giải hình ảnh và đảm bảo tùy chọn hiển thị chất lượng cao được bật.
+**Nếu hình ảnh đầu ra của tôi bị mờ thì sao?**  
+Kiểm tra cài đặt độ phân giải hình ảnh và đảm bảo tùy chọn hiển thị chất lượng cao được bật.
 
-5. **Có thể căn chỉnh văn bản theo chiều dọc được không?**
-   - Trong khi hướng dẫn này tập trung vào căn chỉnh theo chiều ngang, hãy khám phá `StringFormatFlags` để có thêm khả năng định dạng.
+**Có thể căn chỉnh văn bản theo chiều dọc được không?**  
+Trong khi hướng dẫn này tập trung vào căn chỉnh theo chiều ngang, hãy khám phá `StringFormatFlags` để có thêm khả năng định dạng.
 
 ## Tài nguyên
 

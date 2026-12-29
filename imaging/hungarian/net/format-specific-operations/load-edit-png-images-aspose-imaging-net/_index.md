@@ -128,16 +128,21 @@ Most már megtanultad, hogyan tölthetsz be, érhetsz el és manipulálhatsz pix
 **Következő lépések:** Próbáld meg integrálni ezeket a technikákat egy valós projektbe, hogy lásd, hogyan tudják egyszerűsíteni a fejlesztési folyamatodat!
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Imaging-et más képformátumokhoz?**
-   - Igen, számos formátumot támogat, beleértve a JPEG, BMP, GIF és TIFF fájlokat.
-2. **Hogyan kezeljem a kivételeket a képfeldolgozás során?**
-   - Csomagold be a kódodat try-catch blokkokba a lehetséges hibák szabályos kezelése érdekében.
-3. **Van képméret- vagy felbontáskorlátozás az Aspose.Imaging használatakor?**
-   - A könyvtár hatékonyan kezeli a nagy fájlokat, de a teljesítmény a rendszer erőforrásaitól függően változhat.
-4. **Testreszabhatom a pixelmanipulációt az alapvető színmódosításokon túl is?**
-   - Teljesen! Komplex algoritmusokat is megvalósíthatsz a pixeladatok szükség szerinti módosítására.
-5. **Hogyan biztosíthatom a kompatibilitást a különböző .NET verziók között?**
-   - Az Aspose.Imaging dokumentációjában megtalálod a konkrét verziókövetelményeket és tesztelési irányelveket.
+
+**Használhatom az Aspose.Imaging-et más képformátumokhoz?**  
+Igen, számos formátumot támogat, beleértve a JPEG, BMP, GIF és TIFF fájlokat.
+
+**Hogyan kezeljem a kivételeket a képfeldolgozás során?**  
+Csomagold be a kódodat try-catch blokkokba a lehetséges hibák szabályos kezelése érdekében.
+
+**Van képméret- vagy felbontáskorlátozás az Aspose.Imaging használatakor?**  
+A könyvtár hatékonyan kezeli a nagy fájlokat, de a teljesítmény a rendszer erőforrásaitól függően változhat.
+
+**Testreszabhatom a pixelmanipulációt az alapvető színmódosításokon túl is?**  
+Teljesen! Komplex algoritmusokat is megvalósíthatsz a pixeladatok szükség szerinti módosítására.
+
+**Hogyan biztosíthatom a kompatibilitást a különböző .NET verziók között?**  
+Az Aspose.Imaging dokumentációjában megtalálod a konkrét verziókövetelményeket és tesztelési irányelveket.
 
 ## Erőforrás
 - [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/)

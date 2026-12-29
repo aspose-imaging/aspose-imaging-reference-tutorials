@@ -133,20 +133,21 @@ En suivant ce tutoriel, vous avez appris à gérer efficacement les profils colo
 Prêt à l'essayer ? Téléchargez et testez la solution dans vos projets dès aujourd'hui !
 
 ## Section FAQ (H2)
-1. **Que sont les profils ICC et pourquoi sont-ils importants ?**
-   - Les profils ICC aident à garantir la cohérence des couleurs sur différents appareils en définissant la manière dont les couleurs doivent être interprétées.
 
-2. **Comment puis-je gérer les erreurs lors du chargement d'images avec Aspose.Imaging ?**
-   - Utilisez des blocs try-catch pour gérer les exceptions et fournir des messages d’erreur ou des solutions de secours significatifs.
+**Que sont les profils ICC et pourquoi sont-ils importants ?**  
+Les profils ICC aident à garantir la cohérence des couleurs sur différents appareils en définissant la manière dont les couleurs doivent être interprétées.
 
-3. **Est-il possible de traiter par lots plusieurs fichiers JPEG à l'aide de cette méthode ?**
-   - Oui, vous pouvez parcourir un répertoire d’images et appliquer les mêmes étapes de traitement à chaque fichier.
+**Comment puis-je gérer les erreurs lors du chargement d'images avec Aspose.Imaging ?**  
+Utilisez des blocs try-catch pour gérer les exceptions et fournir des messages d’erreur ou des solutions de secours significatifs.
 
-4. **Puis-je convertir des profils autres que RVB et CMJN ?**
-   - Aspose.Imaging prend en charge différents espaces colorimétriques ; consultez leur documentation pour plus de détails.
+**Est-il possible de traiter par lots plusieurs fichiers JPEG à l'aide de cette méthode ?**  
+Oui, vous pouvez parcourir un répertoire d’images et appliquer les mêmes étapes de traitement à chaque fichier.
 
-5. **Quelles sont les meilleures pratiques lorsque vous travaillez avec des fichiers image dans .NET ?**
-   - Gérez toujours les ressources efficacement, utilisez des outils de profilage pour optimiser les performances et effectuez des tests dans différents environnements.
+**Puis-je convertir des profils autres que RVB et CMJN ?**  
+Aspose.Imaging prend en charge différents espaces colorimétriques ; consultez leur documentation pour plus de détails.
+
+**Quelles sont les meilleures pratiques lorsque vous travaillez avec des fichiers image dans .NET ?**  
+Gérez toujours les ressources efficacement, utilisez des outils de profilage pour optimiser les performances et effectuez des tests dans différents environnements.
 
 ## Ressources
 - [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/)

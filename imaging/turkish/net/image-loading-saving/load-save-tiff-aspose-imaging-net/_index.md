@@ -135,16 +135,21 @@ Artık kaldıraçtan nasıl yararlanacağınızı öğrendiniz **.NET için Aspo
 Aspose.Imaging tarafından desteklenen farklı görüntü formatlarını deneyin veya görüntü dönüştürme ve meta veri düzenleme gibi gelişmiş özelliklerini daha derinlemesine inceleyin.
 
 ## SSS Bölümü
-1. **Aspose.Imaging for .NET nedir?**
-   - Geliştiricilerin .NET uygulamalarındaki görüntüleri etkili bir şekilde yönetmelerini sağlayan bir kütüphane.
-2. **Bu kütüphane ile büyük TIFF dosyalarını nasıl yönetebilirim?**
-   - Büyük resimleri verimli bir şekilde işlemek için kütüphanenin sağladığı akış yöntemlerini kullanın.
-3. **Aspose.Imaging kullanarak görüntü meta verilerini değiştirebilir miyim?**
-   - Evet, meta verileri okumak ve düzenlemek için kapsamlı seçenekler sunar.
-4. **TIFF dışında başka resim formatları için destek var mı?**
-   - Kesinlikle! Aspose.Imaging, JPEG, PNG, BMP ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
-5. **Aspose.Imaging'i kullanmak için lisanslama gereksinimleri nelerdir?**
-   - Değerlendirme amaçlı geçici lisans mevcuttur, tam kullanım için lisans satın alınması gerekmektedir.
+
+**Aspose.Imaging for .NET nedir?**  
+Geliştiricilerin .NET uygulamalarındaki görüntüleri etkili bir şekilde yönetmelerini sağlayan bir kütüphane.
+
+**Bu kütüphane ile büyük TIFF dosyalarını nasıl yönetebilirim?**  
+Büyük resimleri verimli bir şekilde işlemek için kütüphanenin sağladığı akış yöntemlerini kullanın.
+
+**Aspose.Imaging kullanarak görüntü meta verilerini değiştirebilir miyim?**  
+Evet, meta verileri okumak ve düzenlemek için kapsamlı seçenekler sunar.
+
+**TIFF dışında başka resim formatları için destek var mı?**  
+Kesinlikle! Aspose.Imaging, JPEG, PNG, BMP ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
+
+**Aspose.Imaging'i kullanmak için lisanslama gereksinimleri nelerdir?**  
+Değerlendirme amaçlı geçici lisans mevcuttur, tam kullanım için lisans satın alınması gerekmektedir.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Imaging .NET Belgeleri](https://reference.aspose.com/imaging/net/)

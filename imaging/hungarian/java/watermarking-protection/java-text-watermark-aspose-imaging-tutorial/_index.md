@@ -218,20 +218,20 @@ Ebben az útmutatóban áttekintettük, hogyan tölthetsz be hatékonyan egy ké
 
 ## GYIK szekció
 
-1. **Mi az a szöveges vízjel?**
-   - A szöveges vízjel egy képen elhelyezett szöveges réteg, amelyet márkajelzésre vagy jogosulatlan felhasználás elleni védelemre használnak.
-   
-2. **Hogyan tudom megváltoztatni a vízjelem betűméretét?**
-   - Állítsa be a `Font` az objektum konstruktor paramétere a méret növeléséhez vagy csökkentéséhez.
+**Mi az a szöveges vízjel?**  
+A szöveges vízjel egy képen elhelyezett szöveges réteg, amelyet márkajelzésre vagy jogosulatlan felhasználás elleni védelemre használnak.
 
-3. **Több vízjelet is hozzáadhatok egy képhez?**
-   - Igen, a rajzolási műveletek ismétlésével, minden vízjelhez különböző pozíciókkal és stílusokkal.
+**Hogyan tudom megváltoztatni a vízjelem betűméretét?**  
+Állítsa be a `Font` az objektum konstruktor paramétere a méret növeléséhez vagy csökkentéséhez.
 
-4. **Mi a legjobb átlátszósági szint egy vízjelhez?**
-   - Az átlátszóság szintje az Ön preferenciáitól függ; azonban az 50-100 általában elegendő a láthatósághoz anélkül, hogy eltakarná a fő tartalmat.
+**Több vízjelet is hozzáadhatok egy képhez?**  
+Igen, a rajzolási műveletek ismétlésével, minden vízjelhez különböző pozíciókkal és stílusokkal.
 
-5. **Hol találok további információt az Aspose.Imaging funkcióiról?**
-   - Látogatás [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/) részletes útmutatókért és API-referenciákért.
+**Mi a legjobb átlátszósági szint egy vízjelhez?**  
+Az átlátszóság szintje az Ön preferenciáitól függ; azonban az 50-100 általában elegendő a láthatósághoz anélkül, hogy eltakarná a fő tartalmat.
+
+**Hol találok további információt az Aspose.Imaging funkcióiról?**  
+Látogatás [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 

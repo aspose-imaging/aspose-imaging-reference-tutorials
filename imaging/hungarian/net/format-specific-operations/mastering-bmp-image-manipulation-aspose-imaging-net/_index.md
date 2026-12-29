@@ -187,20 +187,20 @@ Következő lépésként fedezze fel a további fejlett funkciókat a [hivatalos
 
 ## GYIK szekció
 
-1. **Hogyan tudom megváltoztatni a BMP képeim színmélységét?**
-   - Állítsa be a `BitsPerPixel` a tulajdonod `BmpOptions`.
+**Hogyan tudom megváltoztatni a BMP képeim színmélységét?**  
+Állítsa be a `BitsPerPixel` a tulajdonod `BmpOptions`.
 
-2. **Rajzolhatok összetett alakzatokat az Aspose.Imaging segítségével?**
-   - Igen, használom `GraphicsPath` több alakzat összetett alakzatokká való kombinálása.
+**Rajzolhatok összetett alakzatokat az Aspose.Imaging segítségével?**  
+Igen, használom `GraphicsPath` több alakzat összetett alakzatokká való kombinálása.
 
-3. **Milyen gyakori problémák merülhetnek fel a HatchBrush használata során?**
-   - A váratlan eredmények elkerülése érdekében ügyeljen az ecsetstílusok és színek megfelelő beállítására.
+**Milyen gyakori problémák merülhetnek fel a HatchBrush használata során?**  
+A váratlan eredmények elkerülése érdekében ügyeljen az ecsetstílusok és színek megfelelő beállítására.
 
-4. **Hogyan kezelhetem hatékonyan a memóriámat nagyméretű képekkel?**
-   - A képfájlokat a feldolgozás után haladéktalanul selejtezze ki az erőforrások felszabadítása érdekében.
+**Hogyan kezelhetem hatékonyan a memóriámat nagyméretű képekkel?**  
+A képfájlokat a feldolgozás után haladéktalanul selejtezze ki az erőforrások felszabadítása érdekében.
 
-5. **Alkalmas az Aspose.Imaging valós idejű alkalmazásokhoz?**
-   - Bár nagy teljesítményű, a teljesítménye a rendszer képességeitől és a képfájl összetettségétől függ.
+**Alkalmas az Aspose.Imaging valós idejű alkalmazásokhoz?**  
+Bár nagy teljesítményű, a teljesítménye a rendszer képességeitől és a képfájl összetettségétől függ.
 
 ## Erőforrás
 

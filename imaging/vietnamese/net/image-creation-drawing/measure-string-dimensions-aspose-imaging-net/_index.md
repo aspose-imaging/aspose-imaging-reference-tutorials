@@ -110,16 +110,22 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách đo kích th�
 - Thử nghiệm với nhiều phông chữ và kích cỡ khác nhau.
 - Tích hợp phép đo văn bản vào một dự án lớn hơn liên quan đến thao tác hình ảnh hoặc tạo nội dung động.
 ## Phần Câu hỏi thường gặp
-1. **Cách tốt nhất để xử lý lỗi tải phông chữ là gì?**
-   - Đảm bảo tất cả phông chữ tùy chỉnh được cài đặt đúng trên hệ thống.
-2. **Làm thế nào tôi có thể đo chính xác các chuỗi nhiều dòng?**
-   - Sử dụng `StringFormat` các thiết lập như khoảng cách dòng và căn chỉnh để đo lường chính xác.
-3. **Aspose.Imaging có phù hợp với hình ảnh có độ phân giải cao không?**
-   - Có, nó hỗ trợ hiệu quả nhiều định dạng và độ phân giải hình ảnh khác nhau.
-4. **Tôi có thể sử dụng phương pháp này trong ứng dụng web không?**
-   - Chắc chắn rồi! Đảm bảo môi trường máy chủ được cấu hình đúng để xử lý các thư viện .NET.
-5. **Một số sai lầm thường gặp khi đo kích thước văn bản là gì?**
-   - Quên xóa các đối tượng đồ họa có thể dẫn đến rò rỉ bộ nhớ; hãy luôn dọn dẹp tài nguyên.
+
+**Cách tốt nhất để xử lý lỗi tải phông chữ là gì?**  
+Đảm bảo tất cả phông chữ tùy chỉnh được cài đặt đúng trên hệ thống.
+
+**Làm thế nào tôi có thể đo chính xác các chuỗi nhiều dòng?**  
+Sử dụng `StringFormat` các thiết lập như khoảng cách dòng và căn chỉnh để đo lường chính xác.
+
+**Aspose.Imaging có phù hợp với hình ảnh có độ phân giải cao không?**  
+Có, nó hỗ trợ hiệu quả nhiều định dạng và độ phân giải hình ảnh khác nhau.
+
+**Tôi có thể sử dụng phương pháp này trong ứng dụng web không?**  
+Chắc chắn rồi! Đảm bảo môi trường máy chủ được cấu hình đúng để xử lý các thư viện .NET.
+
+**Một số sai lầm thường gặp khi đo kích thước văn bản là gì?**  
+Quên xóa các đối tượng đồ họa có thể dẫn đến rò rỉ bộ nhớ; hãy luôn dọn dẹp tài nguyên.
+
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/imaging/net/)
 - [Tải xuống Aspose.Imaging cho .NET](https://releases.aspose.com/imaging/net/)

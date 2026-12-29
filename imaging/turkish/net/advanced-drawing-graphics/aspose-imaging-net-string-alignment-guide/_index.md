@@ -176,7 +176,9 @@ Bu eğitimde, farklı hizalamalarla dizeler çizmek için Aspose.Imaging for .NE
 Denemeye hazır mısınız? Bu çözümü bir sonraki projenizde uygulayın ve yarattığı farkı görün!
 
 ## SSS Bölümü
-1. **Aspose.Imaging for .NET nedir?**
-   - Çeşitli hizalamalarla çizim metni de dahil olmak üzere, görüntüleri işlemek için güçlü bir kütüphane.
-2. **Aspose.Imaging for .NET'i nasıl kurarım?**
-   - Kurulum bölümünde anlatıldığı gibi NuGet Paket Yöneticisi veya CLI aracılığıyla kurulumu gerçekleştirin.
+
+**Aspose.Imaging for .NET nedir?**  
+Çeşitli hizalamalarla çizim metni de dahil olmak üzere, görüntüleri işlemek için güçlü bir kütüphane.
+
+**Aspose.Imaging for .NET'i nasıl kurarım?**  
+Kurulum bölümünde anlatıldığı gibi NuGet Paket Yöneticisi veya CLI aracılığıyla kurulumu gerçekleştirin.

@@ -181,20 +181,20 @@ Bu çözümü bugün bir projede uygulamayı deneyin ve iş akışınızı nası
 
 ## SSS Bölümü (H2)
 
-1. **Dosya yükleme sırasında oluşan hataları nasıl çözebilirim?**
-   - EMF yolunun doğru ve erişilebilir olduğundan emin olun.
+**Dosya yükleme sırasında oluşan hataları nasıl çözebilirim?**  
+EMF yolunun doğru ve erişilebilir olduğundan emin olun.
 
-2. **Birden fazla dosyayı aynı anda dönüştürebilir miyim?**
-   - Evet, verimlilik için toplu işlemeyi uygulayın.
+**Birden fazla dosyayı aynı anda dönüştürebilir miyim?**  
+Evet, verimlilik için toplu işlemeyi uygulayın.
 
-3. **Aspose.Imaging için uzun kuyruklu anahtar kelimeler nelerdir?**
-   - "Aspose.Imaging Java dönüştürme örnekleri" veya "Java'da EMF'yi SVG'ye dönüştür."
+**Aspose.Imaging için uzun kuyruklu anahtar kelimeler nelerdir?**  
+"Aspose.Imaging Java dönüştürme örnekleri" veya "Java'da EMF'yi SVG'ye dönüştür."
 
-4. **Aspose.Imaging ücretsiz mi?**
-   - Kütüphane deneme lisansı altında kullanıma açıktır; tüm özelliklerin kullanılabilmesi için satın alma gerekmektedir.
+**Aspose.Imaging ücretsiz mi?**  
+Kütüphane deneme lisansı altında kullanıma açıktır; tüm özelliklerin kullanılabilmesi için satın alma gerekmektedir.
 
-5. **Gerektiğinde nereden destek alabilirim?**
-   - Ziyaret etmek [Aspose'un destek forumu](https://forum.aspose.com/c/imaging/14) yardım için.
+**Gerektiğinde nereden destek alabilirim?**  
+Ziyaret etmek [Aspose'un destek forumu](https://forum.aspose.com/c/imaging/14) yardım için.
 
 ## Kaynaklar
 

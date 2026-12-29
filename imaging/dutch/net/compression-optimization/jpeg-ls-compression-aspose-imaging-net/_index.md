@@ -167,20 +167,20 @@ Je hebt nu geleerd hoe je afbeeldingen kunt comprimeren met JPEG-LS en ze vervol
 
 ## FAQ-sectie
 
-1. **Wat is JPEG-LS-compressie?**
-   - JPEG-LS is een verliesloze en bijna verliesloze compressiestandaard die wordt gebruikt voor de opslag van afbeeldingen van hoge kwaliteit.
+**Wat is JPEG-LS-compressie?**  
+JPEG-LS is een verliesloze en bijna verliesloze compressiestandaard die wordt gebruikt voor de opslag van afbeeldingen van hoge kwaliteit.
 
-2. **Welke invloed heeft het verminderen van het aantal bits per kanaal op de beeldkwaliteit?**
-   - Door het aantal bits per kanaal te verkleinen, wordt de bestandsgrootte kleiner, maar kan er, afhankelijk van de mate van reductie, sprake zijn van enige verslechtering van de beelddetails.
+**Welke invloed heeft het verminderen van het aantal bits per kanaal op de beeldkwaliteit?**  
+Door het aantal bits per kanaal te verkleinen, wordt de bestandsgrootte kleiner, maar kan er, afhankelijk van de mate van reductie, sprake zijn van enige verslechtering van de beelddetails.
 
-3. **Kan ik Aspose.Imaging .NET gebruiken met elke versie van .NET Framework?**
-   - Ja, zolang u .NET Core of .NET Framework 4.6 of hoger gebruikt.
+**Kan ik Aspose.Imaging .NET gebruiken met elke versie van .NET Framework?**  
+Ja, zolang u .NET Core of .NET Framework 4.6 of hoger gebruikt.
 
-4. **Wat moet ik doen als mijn afbeeldingen niet goed worden gecomprimeerd?**
-   - Controleer de afbeeldingspaden, zorg dat de bibliotheekverwijzingen correct zijn en controleer uw configuratie-instellingen voor JPEG-LS-compressie.
+**Wat moet ik doen als mijn afbeeldingen niet goed worden gecomprimeerd?**  
+Controleer de afbeeldingspaden, zorg dat de bibliotheekverwijzingen correct zijn en controleer uw configuratie-instellingen voor JPEG-LS-compressie.
 
-5. **Waar kan ik meer informatie over Aspose.Imaging vinden?**
-   - Bezoek de [officiële documentatie](https://reference.aspose.com/imaging/net/) of forums voor verdere begeleiding.
+**Waar kan ik meer informatie over Aspose.Imaging vinden?**  
+Bezoek de [officiële documentatie](https://reference.aspose.com/imaging/net/) of forums voor verdere begeleiding.
 
 ## Bronnen
 

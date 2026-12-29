@@ -182,20 +182,20 @@ De volgende stappen zijn het verkennen van aanvullende functionaliteiten van de 
 
 ## FAQ-sectie
 
-1. **Hoe verkrijg ik een tijdelijk rijbewijs?**
-   - Bezoek [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
-   
-2. **Waarmee helpt gemeten licentiebeheer?**
-   - Het helpt bij het volgen en controleren van API-gebruik, waardoor kosteneffectieve werkzaamheden worden gegarandeerd.
+**Hoe verkrijg ik een tijdelijk rijbewijs?**  
+Bezoek [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
 
-3. **Kan ik Aspose.Imaging integreren met andere Java-frameworks?**
-   - Ja, het integreert naadloos met populaire frameworks zoals Spring Boot of Jakarta EE.
+**Waarmee helpt gemeten licentiebeheer?**  
+Het helpt bij het volgen en controleren van API-gebruik, waardoor kosteneffectieve werkzaamheden worden gegarandeerd.
 
-4. **Hoe kan ik het API-verbruik effectief bewaken?**
-   - Gebruik de `Metered.getConsumptionQuantity()` Methode voor en na het verwerken van afbeeldingen om het gebruik bij te houden.
+**Kan ik Aspose.Imaging integreren met andere Java-frameworks?**  
+Ja, het integreert naadloos met populaire frameworks zoals Spring Boot of Jakarta EE.
 
-5. **Is er ondersteuning beschikbaar als ik problemen ondervind?**
-   - Bezoek [Aspose Forum](https://forum.aspose.com/c/imaging/14) voor hulp van experts uit de gemeenschap.
+**Hoe kan ik het API-verbruik effectief bewaken?**  
+Gebruik de `Metered.getConsumptionQuantity()` Methode voor en na het verwerken van afbeeldingen om het gebruik bij te houden.
+
+**Is er ondersteuning beschikbaar als ik problemen ondervind?**  
+Bezoek [Aspose Forum](https://forum.aspose.com/c/imaging/14) voor hulp van experts uit de gemeenschap.
 
 ## Bronnen
 

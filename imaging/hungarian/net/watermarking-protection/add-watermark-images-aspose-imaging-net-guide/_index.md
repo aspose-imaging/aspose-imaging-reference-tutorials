@@ -136,16 +136,21 @@ Az útmutató követésével megtanultad, hogyan adhatsz hozzá vízjeleket kép
 - Integrálja a vízjelezést egy automatizált munkafolyamatba.
 
 ## GYIK szekció (H2)
-1. **Használhatok egyéni betűtípust vízjelekhez?**
-   - Igen, győződjön meg arról, hogy az egyéni betűtípus telepítve van a gépén, hogy elkerülje a hibákat a renderelés során.
-2. **Hogyan tudom megváltoztatni a vízjel átlátszóságát?**
-   - Állítsa be a `Opacity` a tulajdona `SolidBrush` szöveg rajzolásában használt objektum.
-3. **Lehetséges logót hozzáadni vízjelként szöveg helyett?**
-   - Természetesen használj egy képet vízjelként úgy, hogy betöltöd, és grafikus műveletekkel elhelyezed a fő képen.
-4. **Elhelyezhetek vízjelet egyszerre több képen?**
-   - Igen, végig kell menni egy képkönyvtáron, és minden iterációban ugyanazt a logikát kell alkalmazni.
-5. **Mit tegyek, ha a vízjelem torzulva jelenik meg?**
-   - Ellenőrizd a DPI-beállításokat, vagy használj vektoros betűtípusokat a különböző képméretek tisztább megjelenítéséhez.
+
+**Használhatok egyéni betűtípust vízjelekhez?**  
+Igen, győződjön meg arról, hogy az egyéni betűtípus telepítve van a gépén, hogy elkerülje a hibákat a renderelés során.
+
+**Hogyan tudom megváltoztatni a vízjel átlátszóságát?**  
+Állítsa be a `Opacity` a tulajdona `SolidBrush` szöveg rajzolásában használt objektum.
+
+**Lehetséges logót hozzáadni vízjelként szöveg helyett?**  
+Természetesen használj egy képet vízjelként úgy, hogy betöltöd, és grafikus műveletekkel elhelyezed a fő képen.
+
+**Elhelyezhetek vízjelet egyszerre több képen?**  
+Igen, végig kell menni egy képkönyvtáron, és minden iterációban ugyanazt a logikát kell alkalmazni.
+
+**Mit tegyek, ha a vízjelem torzulva jelenik meg?**  
+Ellenőrizd a DPI-beállításokat, vagy használj vektoros betűtípusokat a különböző képméretek tisztább megjelenítéséhez.
 
 ## Erőforrás
 - [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/)

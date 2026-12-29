@@ -125,20 +125,20 @@ Utforska ytterligare funktioner i Aspose.Imaging, såsom bildtransformation elle
 
 ## FAQ-sektion
 
-**F1: Vilket är det bästa sättet att hantera stora DICOM-filer?**
-- Använd effektiva minneshanteringstekniker och överväg att bearbeta bilder i bitar om det behövs.
+**F1: Vilket är det bästa sättet att hantera stora DICOM-filer?**  
+Använd effektiva minneshanteringstekniker och överväg att bearbeta bilder i bitar om det behövs.
 
-**F2: Kan jag konvertera flera DICOM-sidor samtidigt?**
-- Ja, Aspose.Imaging stöder DICOM-filer med flera bildrutor. Du kan iterera över bildrutor och spara dem individuellt eller som en del av en större bilduppsättning.
+**F2: Kan jag konvertera flera DICOM-sidor samtidigt?**  
+Ja, Aspose.Imaging stöder DICOM-filer med flera bildrutor. Du kan iterera över bildrutor och spara dem individuellt eller som en del av en större bilduppsättning.
 
-**F3: Vad ska jag göra om konverteringen misslyckas?**
-- Kontrollera om det finns fel vid filinläsning och sparning. Se till att dina DICOM-filer är tillgängliga och inte skadade.
+**F3: Vad ska jag göra om konverteringen misslyckas?**  
+Kontrollera om det finns fel vid filinläsning och sparning. Se till att dina DICOM-filer är tillgängliga och inte skadade.
 
-**F4: Hur kan jag ytterligare optimera PNG-utdatakvaliteten?**
-- Justera `PngOptions` inställningar som färgdjup, komprimeringsnivå och upplösning för att passa dina behov.
+**F4: Hur kan jag ytterligare optimera PNG-utdatakvaliteten?**  
+Justera `PngOptions` inställningar som färgdjup, komprimeringsnivå och upplösning för att passa dina behov.
 
-**F5: Är det möjligt att integrera denna konvertering i en webbapplikation?**
-- Absolut. Aspose.Imaging för .NET fungerar bra i ASP.NET-miljöer och möjliggör bildbehandling på serversidan.
+**F5: Är det möjligt att integrera denna konvertering i en webbapplikation?**  
+Absolut. Aspose.Imaging för .NET fungerar bra i ASP.NET-miljöer och möjliggör bildbehandling på serversidan.
 
 ## Resurser
 

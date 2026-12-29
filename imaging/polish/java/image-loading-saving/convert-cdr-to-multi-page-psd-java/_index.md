@@ -179,20 +179,20 @@ W tym samouczku sprawdziliśmy, jak używać Aspose.Imaging dla Java do ładowan
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Imaging dla Java?**
-   - Potężna biblioteka przetwarzania obrazów obsługująca różne formaty plików i umożliwiająca zaawansowane operacje w aplikacjach Java.
+**Czym jest Aspose.Imaging dla Java?**  
+Potężna biblioteka przetwarzania obrazów obsługująca różne formaty plików i umożliwiająca zaawansowane operacje w aplikacjach Java.
 
-2. **Jak rozwiązać problemy z licencją Aspose.Imaging?**
-   - Możesz rozpocząć bezpłatny okres próbny, stosując tymczasową licencję z [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/).
+**Jak rozwiązać problemy z licencją Aspose.Imaging?**  
+Możesz rozpocząć bezpłatny okres próbny, stosując tymczasową licencję z [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **Czy Aspose.Imaging może przetwarzać bardzo duże obrazy?**
-   - Tak, ale warto rozważyć optymalizację przepływu pracy w celu efektywnego zarządzania wykorzystaniem pamięci.
+**Czy Aspose.Imaging może przetwarzać bardzo duże obrazy?**  
+Tak, ale warto rozważyć optymalizację przepływu pracy w celu efektywnego zarządzania wykorzystaniem pamięci.
 
-4. **Czy Aspose.Imaging obsługuje inne formaty plików na potrzeby konwersji?**
-   - Oczywiście! Obsługuje szeroki zakres formatów obrazów poza CDR i PSD.
+**Czy Aspose.Imaging obsługuje inne formaty plików na potrzeby konwersji?**  
+Oczywiście! Obsługuje szeroki zakres formatów obrazów poza CDR i PSD.
 
-5. **Jak mogę rozwiązać problemy z ładowaniem lub zapisywaniem obrazów?**
-   - Sprawdź [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14) aby znaleźć typowe rozwiązania i upewnić się, że wersja Twojej biblioteki jest aktualna.
+**Jak mogę rozwiązać problemy z ładowaniem lub zapisywaniem obrazów?**  
+Sprawdź [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14) aby znaleźć typowe rozwiązania i upewnić się, że wersja Twojej biblioteki jest aktualna.
 
 ## Zasoby
 

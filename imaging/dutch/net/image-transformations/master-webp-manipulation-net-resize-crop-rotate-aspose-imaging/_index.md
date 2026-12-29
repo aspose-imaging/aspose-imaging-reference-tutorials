@@ -194,16 +194,20 @@ Implementeer deze oplossingen vandaag nog in uw projecten!
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Imaging voor .NET?**
-   - Gebruik de .NET CLI, Package Manager Console of NuGet Package Manager UI zoals hierboven beschreven.
-2. **Kan ik de grootte van afbeeldingen aanpassen zonder kwaliteitsverlies?**
-   - Ja, door gebruik te maken van hoogwaardige resampling-methoden is het verlies aan beeldkwaliteit minimaal.
-3. **Welke bestandsformaten ondersteunt Aspose.Imaging?**
-   - Het ondersteunt een breed scala aan formaten, waaronder WebP, JPEG, PNG en meer.
-4. **Hoe kan ik een gratis proeflicentie voor Aspose.Imaging verkrijgen?**
-   - Bezoek de [Aspose-website](https://purchase.aspose.com/temporary-license/) om een tijdelijke vergunning aan te vragen.
-5. **Is het mogelijk om beeldverwerking in batchmodus te automatiseren?**
-   - Ja, u kunt meerdere afbeeldingen programmatisch verwerken door over bestanden te itereren en transformaties toe te passen.
+**Hoe installeer ik Aspose.Imaging voor .NET?**  
+Gebruik de .NET CLI, Package Manager Console of NuGet Package Manager UI zoals hierboven beschreven.
+
+**Kan ik de grootte van afbeeldingen aanpassen zonder kwaliteitsverlies?**  
+Ja, door gebruik te maken van hoogwaardige resampling-methoden is het verlies aan beeldkwaliteit minimaal.
+
+**Welke bestandsformaten ondersteunt Aspose.Imaging?**  
+Het ondersteunt een breed scala aan formaten, waaronder WebP, JPEG, PNG en meer.
+
+**Hoe kan ik een gratis proeflicentie voor Aspose.Imaging verkrijgen?**  
+Bezoek de [Aspose-website](https://purchase.aspose.com/temporary-license/) om een tijdelijke vergunning aan te vragen.
+
+**Is het mogelijk om beeldverwerking in batchmodus te automatiseren?**  
+Ja, u kunt meerdere afbeeldingen programmatisch verwerken door over bestanden te itereren en transformaties toe te passen.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/)

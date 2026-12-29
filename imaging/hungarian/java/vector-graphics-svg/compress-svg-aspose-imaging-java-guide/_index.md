@@ -184,20 +184,20 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan lehet betölteni, konfigur�
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Imaging-et Java-hoz?**
-   - Telepítés Maven vagy Gradle függőségekkel, vagy letöltés közvetlenül a kiadási oldalukról.
+**Hogyan telepíthetem az Aspose.Imaging-et Java-hoz?**  
+Telepítés Maven vagy Gradle függőségekkel, vagy letöltés közvetlenül a kiadási oldalukról.
 
-2. **Tömöríthetek más képformátumokat az Aspose.Imaging segítségével?**
-   - Igen, az Aspose.Imaging az SVG-n kívül számos más képformátumot is támogat.
+**Tömöríthetek más képformátumokat az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging az SVG-n kívül számos más képformátumot is támogat.
 
-3. **Milyen előnyei vannak az SVG fájlok tömörítésének?**
-   - Az SVG-k tömörítése a minőség romlása nélkül csökkenti a fájlméretet, javítja a betöltési időt és tárhelyet takarít meg.
+**Milyen előnyei vannak az SVG fájlok tömörítésének?**  
+Az SVG-k tömörítése a minőség romlása nélkül csökkenti a fájlméretet, javítja a betöltési időt és tárhelyet takarít meg.
 
-4. **Van-e korlátozás arra vonatkozóan, hogy mennyire tömöríthetek egy SVG fájlt?**
-   - A tömörítési hatékonyság változó; azonban az Aspose.Imaging kiváló minőségű kimenetet biztosít minimális veszteséggel.
+**Van-e korlátozás arra vonatkozóan, hogy mennyire tömöríthetek egy SVG fájlt?**  
+A tömörítési hatékonyság változó; azonban az Aspose.Imaging kiváló minőségű kimenetet biztosít minimális veszteséggel.
 
-5. **Hogyan szerezhetek licencet az Aspose.Imaginghez?**
-   - Ingyenes próbaverziót igényelhet, vagy licencet vásárolhat a hivatalos weboldalukon keresztül.
+**Hogyan szerezhetek licencet az Aspose.Imaginghez?**  
+Ingyenes próbaverziót igényelhet, vagy licencet vásárolhat a hivatalos weboldalukon keresztül.
 
 ## Erőforrás
 

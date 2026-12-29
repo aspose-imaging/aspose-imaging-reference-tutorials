@@ -179,20 +179,20 @@ Genom att följa den här guiden har du lärt dig hur du ritar ellipser med båd
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Imaging för Java?**
-   - Ett kraftfullt bibliotek för bildbehandling i Java-applikationer.
-   
-2. **Hur kommer jag igång med Aspose.Imaging?**
-   - Installera biblioteket med hjälp av Maven, Gradle eller direkt från deras webbplats.
+**Vad är Aspose.Imaging för Java?**  
+Ett kraftfullt bibliotek för bildbehandling i Java-applikationer.
 
-3. **Kan jag rita andra former med liknande tekniker?**
-   - Ja, Aspose.Imaging stöder olika former och linjer.
+**Hur kommer jag igång med Aspose.Imaging?**  
+Installera biblioteket med hjälp av Maven, Gradle eller direkt från deras webbplats.
 
-4. **Vilka är några vanliga problem när man ritar ellipser?**
-   - Säkerställ korrekta pennkonfigurationer och bilddimensioner.
+**Kan jag rita andra former med liknande tekniker?**  
+Ja, Aspose.Imaging stöder olika former och linjer.
 
-5. **Var kan jag hitta fler resurser om Aspose.Imaging?**
-   - Besök [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/java/) för omfattande guider.
+**Vilka är några vanliga problem när man ritar ellipser?**  
+Säkerställ korrekta pennkonfigurationer och bilddimensioner.
+
+**Var kan jag hitta fler resurser om Aspose.Imaging?**  
+Besök [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/java/) för omfattande guider.
 
 ## Resurser
 

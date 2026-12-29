@@ -150,20 +150,20 @@ Próbáld ki ezeket a technikákat a következő projektedben, hogy lásd, hogya
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging Java-ban való használatának fő előnye?**
-   - Széleskörű képfeldolgozási lehetőségeket kínál könnyedén.
+**Mi az Aspose.Imaging Java-ban való használatának fő előnye?**  
+Széleskörű képfeldolgozási lehetőségeket kínál könnyedén.
 
-2. **Betölthetek képeket közvetlenül URL-ekből?**
-   - Igen, de ügyeljen arra, hogy a hálózattal kapcsolatos kivételeket megfelelően kezelje.
+**Betölthetek képeket közvetlenül URL-ekből?**  
+Igen, de ügyeljen arra, hogy a hálózattal kapcsolatos kivételeket megfelelően kezelje.
 
-3. **Hogyan kezeljem a különböző képformátumokat?**
-   - Az Aspose.Imaging számos formátumot támogat; a részletekért lásd a dokumentációt.
+**Hogyan kezeljem a különböző képformátumokat?**  
+Az Aspose.Imaging számos formátumot támogat; a részletekért lásd a dokumentációt.
 
-4. **Mit tegyek, ha az alkalmazásom elfogy a memóriából nagyméretű képek feldolgozása közben?**
-   - Fontold meg a kódod optimalizálását és hatékony memóriakezelési technikák alkalmazását.
+**Mit tegyek, ha az alkalmazásom elfogy a memóriából nagyméretű képek feldolgozása közben?**  
+Fontold meg a kódod optimalizálását és hatékony memóriakezelési technikák alkalmazását.
 
-5. **Van mód szűrőket vagy transzformációkat alkalmazni a képekre a betöltés után?**
-   - Abszolút, az Aspose.Imaging metódusokat kínál különféle képmanipulációkhoz.
+**Van mód szűrőket vagy transzformációkat alkalmazni a képekre a betöltés után?**  
+Abszolút, az Aspose.Imaging metódusokat kínál különféle képmanipulációkhoz.
 
 ## Erőforrás
 

@@ -105,22 +105,20 @@ A4: Aspose.Imaging para .NET admite una amplia gama de formatos de imagen, inclu
 ### Q5: ¿Puedo probar Aspose.Imaging para .NET antes de comprarlo?
 A5: ¡Claro! Puede obtener una prueba gratuita de Aspose.Imaging para .NET desde [este enlace](https://releases.aspose.com/). Pruébelo para ver si satisface sus necesidades.
 
-## Preguntas frecuentes
+### Q6: ¿La biblioteca admite la lectura de archivos CDR cifrados o protegidos con contraseña?
+A6: Actualmente Aspose.Imaging no maneja archivos CorelDRAW cifrados; debe descifrarlos antes de cargarlos.
 
-**Q: ¿La biblioteca admite la lectura de archivos CDR cifrados o protegidos con contraseña?**  
-A: Actualmente Aspose.Imaging no maneja archivos CorelDRAW cifrados; debe descifrarlos antes de cargarlos.
+### Q7: ¿Puedo convertir una imagen CDR cargada directamente a PNG?
+A7: Sí—una vez cargado el CDR, puede llamar a `image.Save("output.png", new PngOptions());`.
 
-**Q: ¿Puedo convertir una imagen CDR cargada directamente a PNG?**  
-A: Sí—una vez cargado el CDR, puede llamar a `image.Save("output.png", new PngOptions());`.
+### Q8: ¿Existe una forma de listar todas las capas dentro de un archivo CDR?
+A8: Aspose.Imaging expone datos vectoriales a través de la clase `VectorImage`, lo que permite enumerar capas y formas.
 
-**Q: ¿Existe una forma de listar todas las capas dentro de un archivo CDR?**  
-A: Aspose.Imaging expone datos vectoriales a través de la clase `VectorImage`, lo que permite enumerar capas y formas.
+### Q9: ¿Cómo escala el uso de memoria con archivos CDR grandes?
+A9: La biblioteca carga solo los datos rasterizados necesarios; sin embargo, archivos muy grandes pueden requerir un mayor tamaño de heap. Use sentencias `using` para garantizar una eliminación adecuada.
 
-**Q: ¿Cómo escala el uso de memoria con archivos CDR grandes?**  
-A: La biblioteca carga solo los datos rasterizados necesarios; sin embargo, archivos muy grandes pueden requerir un mayor tamaño de heap. Use sentencias `using` para garantizar una eliminación adecuada.
-
-**Q: ¿Hay benchmarks de rendimiento para la carga de archivos CDR?**  
-A: Los tiempos de carga suelen estar por debajo de 200 ms para archivos de hasta 10 MB en hardware moderno. El rendimiento puede variar según la complejidad del archivo.
+### Q10: ¿Hay benchmarks de rendimiento para la carga de archivos CDR?
+A10: Los tiempos de carga suelen estar por debajo de 200 ms para archivos de hasta 10 MB en hardware moderno. El rendimiento puede variar según la complejidad del archivo.
 
 **Última actualización:** 2026-02-12  
 **Probado con:** Aspose.Imaging 24.12 for .NET  

@@ -133,20 +133,20 @@ Siguiendo esta guía, ha aprendido a convertir imágenes WebP a PDF con Aspose.I
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Imaging?**
-   - Una potente biblioteca .NET diseñada para procesar y convertir imágenes en varios formatos, incluidos WebP y PDF.
+**¿Qué es Aspose.Imaging?**  
+Una potente biblioteca .NET diseñada para procesar y convertir imágenes en varios formatos, incluidos WebP y PDF.
 
-2. **¿Cómo puedo empezar a utilizar Aspose.Imaging?**
-   - Instálelo a través de NuGet o el administrador de paquetes de su elección y siga este tutorial para una tarea de conversión básica.
+**¿Cómo puedo empezar a utilizar Aspose.Imaging?**  
+Instálelo a través de NuGet o el administrador de paquetes de su elección y siga este tutorial para una tarea de conversión básica.
 
-3. **¿Puedo utilizar Aspose.Imaging en entornos de producción?**
-   - Sí, después de adquirir una licencia válida para garantizar la funcionalidad completa sin limitaciones.
+**¿Puedo utilizar Aspose.Imaging en entornos de producción?**  
+Sí, después de adquirir una licencia válida para garantizar la funcionalidad completa sin limitaciones.
 
-4. **¿Cuáles son los problemas comunes al convertir imágenes con Aspose.Imaging?**
-   - Asegúrese de que el archivo de entrada esté correctamente formateado y que las rutas estén configuradas con precisión para evitar errores durante la conversión.
+**¿Cuáles son los problemas comunes al convertir imágenes con Aspose.Imaging?**  
+Asegúrese de que el archivo de entrada esté correctamente formateado y que las rutas estén configuradas con precisión para evitar errores durante la conversión.
 
-5. **¿Cómo puedo optimizar el rendimiento utilizando Aspose.Imaging?**
-   - Deshágase de los objetos de forma adecuada, actualice su biblioteca periódicamente y administre el uso de memoria de manera eficaz en aplicaciones .NET.
+**¿Cómo puedo optimizar el rendimiento utilizando Aspose.Imaging?**  
+Deshágase de los objetos de forma adecuada, actualice su biblioteca periódicamente y administre el uso de memoria de manera eficaz en aplicaciones .NET.
 
 ## Recursos
 

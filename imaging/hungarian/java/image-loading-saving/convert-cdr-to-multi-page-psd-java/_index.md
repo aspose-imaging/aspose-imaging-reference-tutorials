@@ -179,20 +179,20 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan használható az Aspose.Ima
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging Java-hoz?**
-   - Egy nagy teljesítményű képfeldolgozó könyvtár, amely különféle fájlformátumokat támogat, lehetővé téve a Java alkalmazásokban végzett speciális műveleteket.
+**Mi az Aspose.Imaging Java-hoz?**  
+Egy nagy teljesítményű képfeldolgozó könyvtár, amely különféle fájlformátumokat támogat, lehetővé téve a Java alkalmazásokban végzett speciális műveleteket.
 
-2. **Hogyan kezelhetem a licencelési problémákat az Aspose.Imaging használatával?**
-   - Ingyenes próbaverzióval kezdhetsz egy ideiglenes licenc igénylésével a következőből: [Aspose weboldal](https://purchase.aspose.com/temporary-license/).
+**Hogyan kezelhetem a licencelési problémákat az Aspose.Imaging használatával?**  
+Ingyenes próbaverzióval kezdhetsz egy ideiglenes licenc igénylésével a következőből: [Aspose weboldal](https://purchase.aspose.com/temporary-license/).
 
-3. **Az Aspose.Imaging képes nagyon nagy képeket feldolgozni?**
-   - Igen, de érdemes lehet optimalizálni a munkafolyamatot a memóriahasználat hatékony kezelése érdekében.
+**Az Aspose.Imaging képes nagyon nagy képeket feldolgozni?**  
+Igen, de érdemes lehet optimalizálni a munkafolyamatot a memóriahasználat hatékony kezelése érdekében.
 
-4. **Az Aspose.Imaging támogat más fájlformátumok konvertálását?**
-   - Abszolút! A CDR-en és a PSD-n túl számos képformátumot támogat.
+**Az Aspose.Imaging támogat más fájlformátumok konvertálását?**  
+Abszolút! A CDR-en és a PSD-n túl számos képformátumot támogat.
 
-5. **Hogyan oldhatom meg a képek betöltésével vagy mentésével kapcsolatos problémákat?**
-   - Ellenőrizze a [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14) gyakori megoldásokért, és győződjön meg arról, hogy a könyvtár verziója naprakész.
+**Hogyan oldhatom meg a képek betöltésével vagy mentésével kapcsolatos problémákat?**  
+Ellenőrizze a [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14) gyakori megoldásokért, és győződjön meg arról, hogy a könyvtár verziója naprakész.
 
 ## Erőforrás
 

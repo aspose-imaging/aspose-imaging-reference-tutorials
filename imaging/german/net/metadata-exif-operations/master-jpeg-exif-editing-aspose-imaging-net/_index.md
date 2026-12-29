@@ -132,16 +132,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie JPEG-EXIF-Daten mit Aspose.Imagin
 
 ## FAQ-Bereich
 
-1. **Was sind EXIF-Daten?**
-   - Exchangeable Image File Format (EXIF) ist ein Standard zum Speichern von Metadaten in Bilddateien.
-2. **Kann ich mit dieser Methode jedes JPEG-Bild ändern?**
-   - Ja, solange das Bild EXIF-Daten enthält und Sie über die entsprechenden Berechtigungen zum Bearbeiten verfügen.
-3. **Beeinträchtigt das Ändern von EXIF-Daten die Bildqualität?**
-   - Nein, durch die Änderung der Metadaten wird der visuelle Inhalt eines Bildes nicht verändert.
-4. **Kann ich Aspose.Imaging für andere Dateiformate verwenden?**
-   - Ja, Aspose.Imaging unterstützt neben JPEG eine Vielzahl von Bild- und Dokumentformaten.
-5. **Was soll ich tun, wenn meine Änderungen nicht richtig gespeichert werden?**
-   - Stellen Sie sicher, dass Ihr Ausgabeverzeichnis beschreibbar ist und überprüfen Sie, ob die `Save()` Der Methodenpfad entspricht Ihrem gewünschten Speicherort.
+**Was sind EXIF-Daten?**  
+Exchangeable Image File Format (EXIF) ist ein Standard zum Speichern von Metadaten in Bilddateien.
+
+**Kann ich mit dieser Methode jedes JPEG-Bild ändern?**  
+Ja, solange das Bild EXIF-Daten enthält und Sie über die entsprechenden Berechtigungen zum Bearbeiten verfügen.
+
+**Beeinträchtigt das Ändern von EXIF-Daten die Bildqualität?**  
+Nein, durch die Änderung der Metadaten wird der visuelle Inhalt eines Bildes nicht verändert.
+
+**Kann ich Aspose.Imaging für andere Dateiformate verwenden?**  
+Ja, Aspose.Imaging unterstützt neben JPEG eine Vielzahl von Bild- und Dokumentformaten.
+
+**Was soll ich tun, wenn meine Änderungen nicht richtig gespeichert werden?**  
+Stellen Sie sicher, dass Ihr Ausgabeverzeichnis beschreibbar ist und überprüfen Sie, ob die `Save()` Der Methodenpfad entspricht Ihrem gewünschten Speicherort.
 
 ## Ressourcen
 

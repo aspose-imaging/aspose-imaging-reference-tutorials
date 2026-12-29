@@ -154,20 +154,20 @@ Siap untuk mencobanya? Terapkan apa yang telah Anda pelajari hari ini dan lihat 
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Imaging for Java digunakan?**
-   - Aspose.Imaging untuk Java adalah pustaka serbaguna untuk memproses gambar dalam berbagai format, ideal untuk pengembang yang membutuhkan fitur manipulasi gambar yang kuat.
+**Untuk apa Aspose.Imaging for Java digunakan?**  
+Aspose.Imaging untuk Java adalah pustaka serbaguna untuk memproses gambar dalam berbagai format, ideal untuk pengembang yang membutuhkan fitur manipulasi gambar yang kuat.
 
-2. **Bisakah saya mengonversi format gambar lain menggunakan Aspose.Imaging?**
-   - Ya, Aspose.Imaging mendukung berbagai format gambar selain ICO dan TIFF.
+**Bisakah saya mengonversi format gambar lain menggunakan Aspose.Imaging?**  
+Ya, Aspose.Imaging mendukung berbagai format gambar selain ICO dan TIFF.
 
-3. **Apakah ada dukungan untuk pemrosesan gambar secara batch?**
-   - Aspose.Imaging menyediakan alat untuk menangani banyak berkas secara efisien melalui kemampuan pemrosesan batch.
+**Apakah ada dukungan untuk pemrosesan gambar secara batch?**  
+Aspose.Imaging menyediakan alat untuk menangani banyak berkas secara efisien melalui kemampuan pemrosesan batch.
 
-4. **Bagaimana cara menangani gambar besar dengan Aspose.Imaging?**
-   - Memanfaatkan teknik manajemen memori yang efisien, seperti streaming data atau menggunakan ukuran gambar yang dioptimalkan.
+**Bagaimana cara menangani gambar besar dengan Aspose.Imaging?**  
+Memanfaatkan teknik manajemen memori yang efisien, seperti streaming data atau menggunakan ukuran gambar yang dioptimalkan.
 
-5. **Apa saja batasan versi uji coba gratis?**
-   - Uji coba gratis mungkin memberlakukan batasan penggunaan pada fitur tertentu; memperoleh lisensi sementara dapat memberikan akses penuh selama pengujian.
+**Apa saja batasan versi uji coba gratis?**  
+Uji coba gratis mungkin memberlakukan batasan penggunaan pada fitur tertentu; memperoleh lisensi sementara dapat memberikan akses penuh selama pengujian.
 
 ## Sumber daya
 

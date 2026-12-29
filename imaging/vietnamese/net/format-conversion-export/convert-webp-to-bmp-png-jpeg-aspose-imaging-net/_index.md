@@ -147,20 +147,20 @@ Sẵn sàng thử chưa? Triển khai các giải pháp này và xem chúng có 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging .NET được sử dụng để làm gì?**
-   - Đây là thư viện mạnh mẽ để quản lý và thao tác hình ảnh trong các ứng dụng .NET, hỗ trợ nhiều định dạng, bao gồm cả chuyển đổi.
+**Aspose.Imaging .NET được sử dụng để làm gì?**  
+Đây là thư viện mạnh mẽ để quản lý và thao tác hình ảnh trong các ứng dụng .NET, hỗ trợ nhiều định dạng, bao gồm cả chuyển đổi.
 
-2. **Tôi có thể chuyển đổi hàng loạt tệp WebP bằng phương pháp này không?**
-   - Có, bạn có thể tự động hóa quy trình trong các vòng lặp để xử lý nhiều tệp một cách hiệu quả.
+**Tôi có thể chuyển đổi hàng loạt tệp WebP bằng phương pháp này không?**  
+Có, bạn có thể tự động hóa quy trình trong các vòng lặp để xử lý nhiều tệp một cách hiệu quả.
 
-3. **Aspose.Imaging có tương thích với tất cả các phiên bản .NET không?**
-   - Nó hỗ trợ cả .NET Framework và .NET Core/5+, khiến nó trở nên linh hoạt cho nhiều môi trường dự án khác nhau.
+**Aspose.Imaging có tương thích với tất cả các phiên bản .NET không?**  
+Nó hỗ trợ cả .NET Framework và .NET Core/5+, khiến nó trở nên linh hoạt cho nhiều môi trường dự án khác nhau.
 
-4. **Một số lợi ích của việc chuyển đổi WebP sang JPEG hoặc PNG là gì?**
-   - Các định dạng này có khả năng tương thích rộng hơn trên nhiều nền tảng và ứng dụng, giúp tăng cường khả năng truy cập.
+**Một số lợi ích của việc chuyển đổi WebP sang JPEG hoặc PNG là gì?**  
+Các định dạng này có khả năng tương thích rộng hơn trên nhiều nền tảng và ứng dụng, giúp tăng cường khả năng truy cập.
 
-5. **Tôi có thể xử lý lỗi trong quá trình chuyển đổi hình ảnh như thế nào?**
-   - Triển khai các khối try-catch xung quanh mã chuyển đổi của bạn để quản lý các ngoại lệ và khắc phục sự cố hiệu quả.
+**Tôi có thể xử lý lỗi trong quá trình chuyển đổi hình ảnh như thế nào?**  
+Triển khai các khối try-catch xung quanh mã chuyển đổi của bạn để quản lý các ngoại lệ và khắc phục sự cố hiệu quả.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

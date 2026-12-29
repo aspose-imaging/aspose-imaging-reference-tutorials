@@ -158,16 +158,20 @@ rasterImage.Save(outputDir + "CroppingByRectangle_out.jpg");
 
 ## 常见问题解答部分
 
-1. **如何使用 Aspose.Imaging 处理不同的图像格式？**
-   - 使用 `Image.Load` 只需指定文件路径即可获取 PNG 或 BMP 等各种格式。
-2. **我可以在 Web 应用程序中使用 Aspose.Imaging 吗？**
-   - 是的，它无缝集成到 ASP.NET 应用程序中，用于服务器端图像处理。
-3. **处理大图像时有哪些性能技巧？**
-   - 缓存图像并在必要时分块处理它们，以有效地管理内存。
-4. **使用 Aspose.Imaging 是否需要付费？**
-   - 可以免费试用，但长期使用可能需要购买许可证。
-5. **在哪里可以找到有关 Aspose.Imaging 的更多资源？**
-   - 探索 [Aspose 文档](https://reference.aspose.com/imaging/net/) 以及论坛以获得更多见解和社区支持。
+**如何使用 Aspose.Imaging 处理不同的图像格式？**  
+使用 `Image.Load` 只需指定文件路径即可获取 PNG 或 BMP 等各种格式。
+
+**我可以在 Web 应用程序中使用 Aspose.Imaging 吗？**  
+是的，它无缝集成到 ASP.NET 应用程序中，用于服务器端图像处理。
+
+**处理大图像时有哪些性能技巧？**  
+缓存图像并在必要时分块处理它们，以有效地管理内存。
+
+**使用 Aspose.Imaging 是否需要付费？**  
+可以免费试用，但长期使用可能需要购买许可证。
+
+**在哪里可以找到有关 Aspose.Imaging 的更多资源？**  
+探索 [Aspose 文档](https://reference.aspose.com/imaging/net/) 以及论坛以获得更多见解和社区支持。
 
 ## 资源
 - **文档：** https://reference.aspose.com/imaging/net/

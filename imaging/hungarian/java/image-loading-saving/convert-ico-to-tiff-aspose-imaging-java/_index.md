@@ -154,20 +154,20 @@ Készen állsz kipróbálni? Alkalmazd a ma tanultakat, és nézd meg az eredmé
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Imaging for Java-t?**
-   - Az Aspose.Imaging for Java egy sokoldalú könyvtár különféle formátumú képek feldolgozásához, ideális azoknak a fejlesztőknek, akiknek robusztus képmanipulációs funkciókra van szükségük.
+**Mire használják az Aspose.Imaging for Java-t?**  
+Az Aspose.Imaging for Java egy sokoldalú könyvtár különféle formátumú képek feldolgozásához, ideális azoknak a fejlesztőknek, akiknek robusztus képmanipulációs funkciókra van szükségük.
 
-2. **Konvertálhatok más képformátumokat az Aspose.Imaging segítségével?**
-   - Igen, az Aspose.Imaging az ICO-n és a TIFF-en túl számos képformátumot támogat.
+**Konvertálhatok más képformátumokat az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging az ICO-n és a TIFF-en túl számos képformátumot támogat.
 
-3. **Van támogatás a képek kötegelt feldolgozásához?**
-   - Az Aspose.Imaging eszközöket biztosít több fájl hatékony kezelésére a kötegelt feldolgozási képességek révén.
+**Van támogatás a képek kötegelt feldolgozásához?**  
+Az Aspose.Imaging eszközöket biztosít több fájl hatékony kezelésére a kötegelt feldolgozási képességek révén.
 
-4. **Hogyan kezelhetek nagy képeket az Aspose.Imaging segítségével?**
-   - Használjon hatékony memóriakezelési technikákat, például adatfolyamot vagy optimalizált képméreteket.
+**Hogyan kezelhetek nagy képeket az Aspose.Imaging segítségével?**  
+Használjon hatékony memóriakezelési technikákat, például adatfolyamot vagy optimalizált képméreteket.
 
-5. **Milyen korlátozásai vannak az ingyenes próbaverziónak?**
-   - Az ingyenes próbaverzió bizonyos funkciókra korlátozásokat szabhat; egy ideiglenes licenc beszerzése teljes hozzáférést biztosíthat a tesztelés idejére.
+**Milyen korlátozásai vannak az ingyenes próbaverziónak?**  
+Az ingyenes próbaverzió bizonyos funkciókra korlátozásokat szabhat; egy ideiglenes licenc beszerzése teljes hozzáférést biztosíthat a tesztelés idejére.
 
 ## Erőforrás
 

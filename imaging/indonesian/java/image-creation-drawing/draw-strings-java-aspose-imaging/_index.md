@@ -177,20 +177,20 @@ Kini Anda memiliki pengetahuan untuk menggambar string dengan perataan berbeda p
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging untuk Java?**
-   - Pustaka untuk tugas pemrosesan dan manipulasi gambar tingkat lanjut dalam aplikasi Java.
+**Apa itu Aspose.Imaging untuk Java?**  
+Pustaka untuk tugas pemrosesan dan manipulasi gambar tingkat lanjut dalam aplikasi Java.
 
-2. **Bagaimana cara mengubah ukuran font secara dinamis?**
-   - Gunakan nilai yang berbeda di `fontSizes` array untuk menyesuaikan dimensi teks sesuai kebutuhan.
+**Bagaimana cara mengubah ukuran font secara dinamis?**  
+Gunakan nilai yang berbeda di `fontSizes` array untuk menyesuaikan dimensi teks sesuai kebutuhan.
 
-3. **Bisakah saya menggunakan font khusus dengan kode ini?**
-   - Ya, pastikan font khusus Anda terinstal pada sistem atau sertakan dalam sumber daya proyek Anda.
+**Bisakah saya menggunakan font khusus dengan kode ini?**  
+Ya, pastikan font khusus Anda terinstal pada sistem atau sertakan dalam sumber daya proyek Anda.
 
-4. **Bagaimana jika hasil gambar saya buram?**
-   - Periksa pengaturan resolusi gambar Anda dan pastikan opsi rendering berkualitas tinggi diaktifkan.
+**Bagaimana jika hasil gambar saya buram?**  
+Periksa pengaturan resolusi gambar Anda dan pastikan opsi rendering berkualitas tinggi diaktifkan.
 
-5. **Apakah mungkin untuk menyelaraskan teks secara vertikal juga?**
-   - Meskipun tutorial ini berfokus pada penyelarasan horizontal, jelajahi `StringFormatFlags` untuk kemampuan pemformatan tambahan.
+**Apakah mungkin untuk menyelaraskan teks secara vertikal juga?**  
+Meskipun tutorial ini berfokus pada penyelarasan horizontal, jelajahi `StringFormatFlags` untuk kemampuan pemformatan tambahan.
 
 ## Sumber daya
 

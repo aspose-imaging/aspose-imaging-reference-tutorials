@@ -128,16 +128,21 @@ Ya dominas los fundamentos de la creación de archivos PSD indexados con Aspose.
 ¿Listo para explorar más? ¡Intenta implementar la solución en un escenario real!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Imaging para .NET?**
-   - Una potente biblioteca que permite a los desarrolladores manipular formatos de imagen, incluidos archivos PSD.
-2. **¿Puedo utilizar Aspose.Imaging para proyectos comerciales?**
-   - Sí, pero necesitarás adquirir la licencia apropiada de [Supongamos](https://purchase.aspose.com/buy).
-3. **¿Cómo puedo reducir el tamaño de un archivo PSD usando Aspose.Imaging?**
-   - Utilice compresión RLE y colores indexados para minimizar el tamaño de los archivos de manera efectiva.
-4. **¿Cuáles son algunas alternativas a Aspose.Imaging para .NET?**
-   - Considere bibliotecas como ImageMagick o Magick.NET, según sus necesidades específicas.
-5. **¿Cómo puedo manejar imágenes grandes con Aspose.Imaging?**
-   - Optimice el uso de la memoria eliminando los objetos de forma adecuada y utilizando métodos de compresión eficientes.
+
+**¿Qué es Aspose.Imaging para .NET?**  
+Una potente biblioteca que permite a los desarrolladores manipular formatos de imagen, incluidos archivos PSD.
+
+**¿Puedo utilizar Aspose.Imaging para proyectos comerciales?**  
+Sí, pero necesitarás adquirir la licencia apropiada de [Supongamos](https://purchase.aspose.com/buy).
+
+**¿Cómo puedo reducir el tamaño de un archivo PSD usando Aspose.Imaging?**  
+Utilice compresión RLE y colores indexados para minimizar el tamaño de los archivos de manera efectiva.
+
+**¿Cuáles son algunas alternativas a Aspose.Imaging para .NET?**  
+Considere bibliotecas como ImageMagick o Magick.NET, según sus necesidades específicas.
+
+**¿Cómo puedo manejar imágenes grandes con Aspose.Imaging?**  
+Optimice el uso de la memoria eliminando los objetos de forma adecuada y utilizando métodos de compresión eficientes.
 
 ## Recursos
 - **Documentación:** [Aspose.Imaging para .NET](https://reference.aspose.com/imaging/net/)

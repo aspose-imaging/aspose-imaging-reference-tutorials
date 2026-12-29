@@ -152,25 +152,20 @@ Bu teknikleri kendi imaj projelerinizde deneyerek bugün harekete geçin!
 
 ## SSS Bölümü
 
-1. **Histogram normalizasyonu nedir?**
+**Histogram normalizasyonu nedir?**  
+Histogram normalizasyonu, piksel yoğunluk değerlerini tüm aralıkta yeniden dağıtarak görüntüdeki kontrastı ve parlaklığı iyileştirir.
 
-   Histogram normalizasyonu, piksel yoğunluk değerlerini tüm aralıkta yeniden dağıtarak görüntüdeki kontrastı ve parlaklığı iyileştirir.
+**Aspose.Imaging Java toplu görüntü işleme için kullanılabilir mi?**  
+Evet, döngü yapıları veya paralel işleme yöntemleri kullanılarak birden fazla görüntüyü verimli bir şekilde işleyebilir.
 
-2. **Aspose.Imaging Java toplu görüntü işleme için kullanılabilir mi?**
+**Aspose.Imaging Java kullanırken görüntü boyutunda bir sınır var mı?**  
+Kütüphane büyük resimleri destekler; ancak performans, mevcut sistem kaynaklarına bağlı olarak değişebilir.
 
-   Evet, döngü yapıları veya paralel işleme yöntemleri kullanılarak birden fazla görüntüyü verimli bir şekilde işleyebilir.
+**Tam özellikli değerlendirme için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
 
-3. **Aspose.Imaging Java kullanırken görüntü boyutunda bir sınır var mı?**
-
-   Kütüphane büyük resimleri destekler; ancak performans, mevcut sistem kaynaklarına bağlı olarak değişebilir.
-
-4. **Tam özellikli değerlendirme için geçici lisansı nasıl alabilirim?**
-
-   Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
-
-5. **Java'da görüntü işlemede karşılaşılan yaygın sorunlar nelerdir?**
-
-   Yaygın sorunlar arasında, uygunsuz kaynak kullanımı ve dosya erişim hatalarına yol açan yanlış yol yapılandırmaları nedeniyle oluşan bellek sızıntıları yer alır.
+**Java'da görüntü işlemede karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında, uygunsuz kaynak kullanımı ve dosya erişim hatalarına yol açan yanlış yol yapılandırmaları nedeniyle oluşan bellek sızıntıları yer alır.
 
 ## Kaynaklar
 

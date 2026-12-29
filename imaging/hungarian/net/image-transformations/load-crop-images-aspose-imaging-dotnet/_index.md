@@ -158,16 +158,20 @@ Készségeid további bővítéséhez érdemes lehet megfontolni az Aspose.Imagi
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem a különböző képformátumokat az Aspose.Imaging segítségével?**
-   - Használat `Image.Load` különféle formátumokhoz, például PNG-hez vagy BMP-hez, egyszerűen a fájl elérési útjának megadásával.
-2. **Használhatom az Aspose.Imaging-et egy webes alkalmazásban?**
-   - Igen, zökkenőmentesen integrálható az ASP.NET alkalmazásokba a szerveroldali képfeldolgozáshoz.
-3. **Milyen teljesítménynövelő tippeket adhatunk nagyméretű képekkel való munkavégzéshez?**
-   - Gyorsítótárazd a képeket, és szükség esetén darabokban dolgozd fel őket a memória hatékony kezelése érdekében.
-4. **Vannak-e költségek az Aspose.Imaging használatának?**
-   - Ingyenes próbaverzió érhető el, de hosszú távú használathoz licencvásárlásra lehet szükség.
-5. **Hol találok további forrásokat az Aspose.Imaging-ről?**
-   - Fedezze fel a [Aspose dokumentáció](https://reference.aspose.com/imaging/net/) és fórumok további információkért és közösségi támogatásért.
+**Hogyan kezelhetem a különböző képformátumokat az Aspose.Imaging segítségével?**  
+Használat `Image.Load` különféle formátumokhoz, például PNG-hez vagy BMP-hez, egyszerűen a fájl elérési útjának megadásával.
+
+**Használhatom az Aspose.Imaging-et egy webes alkalmazásban?**  
+Igen, zökkenőmentesen integrálható az ASP.NET alkalmazásokba a szerveroldali képfeldolgozáshoz.
+
+**Milyen teljesítménynövelő tippeket adhatunk nagyméretű képekkel való munkavégzéshez?**  
+Gyorsítótárazd a képeket, és szükség esetén darabokban dolgozd fel őket a memória hatékony kezelése érdekében.
+
+**Vannak-e költségek az Aspose.Imaging használatának?**  
+Ingyenes próbaverzió érhető el, de hosszú távú használathoz licencvásárlásra lehet szükség.
+
+**Hol találok további forrásokat az Aspose.Imaging-ről?**  
+Fedezze fel a [Aspose dokumentáció](https://reference.aspose.com/imaging/net/) és fórumok további információkért és közösségi támogatásért.
 
 ## Erőforrás
 - **Dokumentáció:** https://reference.aspose.com/imaging/net/

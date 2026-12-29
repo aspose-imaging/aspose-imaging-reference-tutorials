@@ -118,16 +118,21 @@ Anda telah mempelajari cara mengonversi gambar TIFF RGB ke CMYK menggunakan Aspo
 **Langkah Berikutnya**: Cobalah mengonversi format gambar lain atau bereksperimen dengan ruang warna yang berbeda dalam perpustakaan.
 
 ## Bagian FAQ
-1. **Bagaimana jika berkas TIFF saya tidak dapat dikonversi?**
-   - Pastikan tidak terkunci oleh aplikasi lain dan Anda memiliki izin baca/tulis.
-2. **Bisakah saya mengonversi beberapa gambar sekaligus?**
-   - Ya, gunakan loop untuk pemrosesan batch yang efisien.
-3. **Apakah Aspose.Imaging gratis untuk penggunaan komersial?**
-   - Uji coba tersedia; pembelian lisensi diperlukan untuk penggunaan komersial jangka panjang.
-4. **Bagaimana cara menangani profil warna dalam konversi?**
-   - Pustaka menangani konversi dasar; profil lanjutan mungkin memerlukan konfigurasi tambahan.
-5. **Apa batasan versi Aspose.Imaging gratis?**
-   - Fungsionalitasnya mungkin terbatas, dan tanda air dapat muncul pada gambar.
+
+**Bagaimana jika berkas TIFF saya tidak dapat dikonversi?**  
+Pastikan tidak terkunci oleh aplikasi lain dan Anda memiliki izin baca/tulis.
+
+**Bisakah saya mengonversi beberapa gambar sekaligus?**  
+Ya, gunakan loop untuk pemrosesan batch yang efisien.
+
+**Apakah Aspose.Imaging gratis untuk penggunaan komersial?**  
+Uji coba tersedia; pembelian lisensi diperlukan untuk penggunaan komersial jangka panjang.
+
+**Bagaimana cara menangani profil warna dalam konversi?**  
+Pustaka menangani konversi dasar; profil lanjutan mungkin memerlukan konfigurasi tambahan.
+
+**Apa batasan versi Aspose.Imaging gratis?**  
+Fungsionalitasnya mungkin terbatas, dan tanda air dapat muncul pada gambar.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/)

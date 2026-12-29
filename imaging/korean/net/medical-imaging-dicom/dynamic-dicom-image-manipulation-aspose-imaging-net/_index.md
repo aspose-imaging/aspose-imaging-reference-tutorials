@@ -191,20 +191,20 @@ Aspose.Imaging을 사용하는 동안 최적의 성능을 보장하려면:
 
 ## FAQ 섹션
 
-1. **Aspose.Imaging의 무료 평가판 라이선스를 받으려면 어떻게 해야 하나요?**
-   - 방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 무료 평가판 라이센스를 요청하세요.
+**Aspose.Imaging의 무료 평가판 라이선스를 받으려면 어떻게 해야 하나요?**  
+방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 무료 평가판 라이센스를 요청하세요.
 
-2. **Aspose.Imaging을 사용하여 DICOM 이미지에 사용자 정의 모양을 그릴 수 있나요?**
-   - 네, 사용자 정의 그래픽 객체를 만들고 고유한 그리기 논리를 정의할 수 있습니다.
+**Aspose.Imaging을 사용하여 DICOM 이미지에 사용자 정의 모양을 그릴 수 있나요?**  
+네, 사용자 정의 그래픽 객체를 만들고 고유한 그리기 논리를 정의할 수 있습니다.
 
-3. **Aspose.Imaging을 사용하기 위한 시스템 요구 사항은 무엇입니까?**
-   - Aspose.Imaging을 효과적으로 사용하려면 호환되는 .NET 환경(버전 3.1 이상)이 필요합니다.
+**Aspose.Imaging을 사용하기 위한 시스템 요구 사항은 무엇입니까?**  
+Aspose.Imaging을 효과적으로 사용하려면 호환되는 .NET 환경(버전 3.1 이상)이 필요합니다.
 
-4. **Aspose.Imaging을 사용하여 대용량 DICOM 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 스트리밍 및 비동기 처리 방법을 활용하여 메모리 사용을 보다 효과적으로 관리합니다.
+**Aspose.Imaging을 사용하여 대용량 DICOM 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+스트리밍 및 비동기 처리 방법을 활용하여 메모리 사용을 보다 효과적으로 관리합니다.
 
-5. **Aspose.Imaging을 다른 이미징 라이브러리와 통합할 수 있나요?**
-   - 네, Aspose.Imaging은 다른 .NET 호환 이미징 도구와 결합하여 기능을 향상시킬 수 있습니다.
+**Aspose.Imaging을 다른 이미징 라이브러리와 통합할 수 있나요?**  
+네, Aspose.Imaging은 다른 .NET 호환 이미징 도구와 결합하여 기능을 향상시킬 수 있습니다.
 
 ## 자원
 

@@ -184,20 +184,20 @@ try (Image image = Image.create(bmpCreateOptions, 100, 100)) {
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Imaging for Java？**
-   - 一个强大的库，可以以编程方式操作图像，支持各种格式。
-   
-2. **如何在我的项目中设置 Aspose.Imaging？**
-   - 使用 Maven、Gradle 或如上所述直接下载。
+**什么是 Aspose.Imaging for Java？**  
+一个强大的库，可以以编程方式操作图像，支持各种格式。
 
-3. **我可以用这个库绘制线条以外的形状吗？**
-   - 是的，Aspose.Imaging 支持绘制矩形、圆形和更复杂的路径。
+**如何在我的项目中设置 Aspose.Imaging？**  
+使用 Maven、Gradle 或如上所述直接下载。
 
-4. **使用 Aspose.Imaging 时图像大小有限制吗？**
-   - 该限制主要受系统内存容量的限制。
+**我可以用这个库绘制线条以外的形状吗？**  
+是的，Aspose.Imaging 支持绘制矩形、圆形和更复杂的路径。
 
-5. **使用 Aspose.Imaging 优化性能的最佳实践有哪些？**
-   - 尽量减少对图像的操作，使用高效的数据结构，并使用 try-with-resources 妥善管理资源。
+**使用 Aspose.Imaging 时图像大小有限制吗？**  
+该限制主要受系统内存容量的限制。
+
+**使用 Aspose.Imaging 优化性能的最佳实践有哪些？**  
+尽量减少对图像的操作，使用高效的数据结构，并使用 try-with-resources 妥善管理资源。
 
 ## 资源
 

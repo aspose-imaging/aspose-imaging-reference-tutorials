@@ -168,20 +168,20 @@ Kolejne kroki mogą obejmować eksplorację bardziej zaawansowanych funkcji paki
 
 ## Sekcja FAQ (H2)
 
-1. **Jak mogę mieć pewność, że czcionki załadują się prawidłowo?**
-   - Sprawdź, czy katalog czcionek jest dostępny i ścieżki są poprawne.
-   
-2. **Co się stanie, jeśli nie zostanie znaleziona niestandardowa czcionka?**
-   - Biblioteka może powrócić do domyślnych czcionek systemowych, co może prowadzić do potencjalnych niespójności.
+**Jak mogę mieć pewność, że czcionki załadują się prawidłowo?**  
+Sprawdź, czy katalog czcionek jest dostępny i ścieżki są poprawne.
 
-3. **Czy ta funkcja pozwala wydajnie obsługiwać duże pliki obrazów?**
-   - Tak, przy odpowiednim zarządzaniu zasobami Aspose.Imaging dobrze radzi sobie z dużymi plikami.
+**Co się stanie, jeśli nie zostanie znaleziona niestandardowa czcionka?**  
+Biblioteka może powrócić do domyślnych czcionek systemowych, co może prowadzić do potencjalnych niespójności.
 
-4. **Czy można używać innych formatów plików niż EMF?**
-   - Oczywiście! Aspose.Imaging obsługuje wiele formatów wektorowych i rastrowych.
+**Czy ta funkcja pozwala wydajnie obsługiwać duże pliki obrazów?**  
+Tak, przy odpowiednim zarządzaniu zasobami Aspose.Imaging dobrze radzi sobie z dużymi plikami.
 
-5. **Jak rozwiązywać problemy z ładowaniem?**
-   - Sprawdź ścieżki czcionek i upewnij się, że czcionki są w czytelnym formacie (np. TTF, OTF).
+**Czy można używać innych formatów plików niż EMF?**  
+Oczywiście! Aspose.Imaging obsługuje wiele formatów wektorowych i rastrowych.
+
+**Jak rozwiązywać problemy z ładowaniem?**  
+Sprawdź ścieżki czcionek i upewnij się, że czcionki są w czytelnym formacie (np. TTF, OTF).
 
 ## Zasoby
 

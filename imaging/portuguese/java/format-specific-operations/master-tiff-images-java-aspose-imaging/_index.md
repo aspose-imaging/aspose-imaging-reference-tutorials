@@ -139,20 +139,20 @@ Pronto para implementar esta solução? Mergulhe fundo, experimentando diferente
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a vantagem de usar a compactação AdobeDeflate para imagens TIFF?**  
-   - Ele oferece um equilíbrio entre eficiência de compressão e qualidade de imagem, tornando-o ideal para diversas aplicações.
+**Qual é a vantagem de usar a compactação AdobeDeflate para imagens TIFF?**  
+Ele oferece um equilíbrio entre eficiência de compressão e qualidade de imagem, tornando-o ideal para diversas aplicações.
 
-2. **Como lidar com arquivos TIFF grandes para evitar problemas de memória?**  
-   - Processe a imagem em pedaços ou use técnicas de streaming fornecidas pelo Aspose.Imaging.
+**Como lidar com arquivos TIFF grandes para evitar problemas de memória?**  
+Processe a imagem em pedaços ou use técnicas de streaming fornecidas pelo Aspose.Imaging.
 
-3. **Posso configurar outras configurações fotométricas além da Paleta?**  
-   - Sim, explore `TiffPhotometrics` para opções como MinIsBlack e RGB que atendem a diferentes necessidades.
+**Posso configurar outras configurações fotométricas além da Paleta?**  
+Sim, explore `TiffPhotometrics` para opções como MinIsBlack e RGB que atendem a diferentes necessidades.
 
-4. **E se meu arquivo TIFF não carregar corretamente?**  
-   - Certifique-se de que o caminho esteja correto e verifique se o formato da imagem é suportado pelo Aspose.Imaging.
+**E se meu arquivo TIFF não carregar corretamente?**  
+Certifique-se de que o caminho esteja correto e verifique se o formato da imagem é suportado pelo Aspose.Imaging.
 
-5. **Como integro esses métodos em um aplicativo web?**  
-   - Use servlets ou estruturas como o Spring Boot para lidar com o processamento de imagens em seus aplicativos web baseados em Java.
+**Como integro esses métodos em um aplicativo web?**  
+Use servlets ou estruturas como o Spring Boot para lidar com o processamento de imagens em seus aplicativos web baseados em Java.
 
 ## Recursos
 

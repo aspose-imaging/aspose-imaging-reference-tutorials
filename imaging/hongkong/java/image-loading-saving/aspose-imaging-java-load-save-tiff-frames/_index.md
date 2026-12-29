@@ -184,20 +184,20 @@ public class SaveConcatenatedTIFFImages {
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Imaging for Java？**
-   - 依照安裝指南使用 Maven、Gradle 或直接下載。
+**如何安裝 Aspose.Imaging for Java？**  
+依照安裝指南使用 Maven、Gradle 或直接下載。
 
-2. **載入 TIFF 影像時有哪些常見問題？**
-   - 確保檔案路徑正確，並且正確處理異常以管理與流相關的錯誤。
+**載入 TIFF 影像時有哪些常見問題？**  
+確保檔案路徑正確，並且正確處理異常以管理與流相關的錯誤。
 
-3. **我可以一次操作多個幀嗎？**
-   - 是的，Aspose.Imaging 支援幀的批次處理，以實現高效處理。
+**我可以一次操作多個幀嗎？**  
+是的，Aspose.Imaging 支援幀的批次處理，以實現高效處理。
 
-4. **如何優化大圖像的效能？**
-   - 使用庫提供的流選項和記憶體高效方法。
+**如何優化大圖像的效能？**  
+使用庫提供的流選項和記憶體高效方法。
 
-5. **在哪裡可以找到有關 TIFF 幀操作的更多文件？**
-   - 訪問 [Aspose.Imaging Java 文檔](https://reference.aspose.com/imaging/java/) 以取得詳細指南和 API 參考。
+**在哪裡可以找到有關 TIFF 幀操作的更多文件？**  
+訪問 [Aspose.Imaging Java 文檔](https://reference.aspose.com/imaging/java/) 以取得詳細指南和 API 參考。
 
 ## 資源
 

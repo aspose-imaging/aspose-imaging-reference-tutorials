@@ -214,20 +214,20 @@ Has aprendido a usar la biblioteca Aspose.Imaging para dibujar líneas, formas y
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo empezar a utilizar Aspose.Imaging para Java?**
-   - Comience por configurar su entorno con las bibliotecas necesarias y obtener una licencia para una funcionalidad completa.
+**¿Cómo puedo empezar a utilizar Aspose.Imaging para Java?**  
+Comience por configurar su entorno con las bibliotecas necesarias y obtener una licencia para una funcionalidad completa.
 
-2. **¿Puedo dibujar formas complejas usando Aspose.Imaging?**
-   - Sí, puedes utilizarlo `EmfRecorderGraphics2D` para crear diseños intrincados con varios estilos y patrones.
+**¿Puedo dibujar formas complejas usando Aspose.Imaging?**  
+Sí, puedes utilizarlo `EmfRecorderGraphics2D` para crear diseños intrincados con varios estilos y patrones.
 
-3. **¿Cuáles son algunos problemas comunes al dibujar gráficos?**
-   - Los problemas comunes incluyen configuraciones incorrectas del lápiz o dimensiones del lienzo mal configuradas. Asegúrese de que todos los parámetros coincidan con las especificaciones de su diseño.
+**¿Cuáles son algunos problemas comunes al dibujar gráficos?**  
+Los problemas comunes incluyen configuraciones incorrectas del lápiz o dimensiones del lienzo mal configuradas. Asegúrese de que todos los parámetros coincidan con las especificaciones de su diseño.
 
-4. **¿Cómo guardo mis gráficos como PDF?**
-   - Utilice el `EmfImage.save()` Método con opciones adecuadas para exportar su obra de arte en diferentes formatos.
+**¿Cómo guardo mis gráficos como PDF?**  
+Utilice el `EmfImage.save()` Método con opciones adecuadas para exportar su obra de arte en diferentes formatos.
 
-5. **¿Es Aspose.Imaging adecuado para aplicaciones de alto rendimiento?**
-   - Sí, está optimizado para el rendimiento; sin embargo, asegúrese de seguir las mejores prácticas para la administración de memoria y recursos.
+**¿Es Aspose.Imaging adecuado para aplicaciones de alto rendimiento?**  
+Sí, está optimizado para el rendimiento; sin embargo, asegúrese de seguir las mejores prácticas para la administración de memoria y recursos.
 
 ## Recursos
 

@@ -171,20 +171,20 @@ Siap untuk lebih banyak lagi? Terapkan teknik-teknik ini dalam proyek Anda berik
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani file JPEG besar secara efisien?**
-   - Gunakan pemrosesan batch dan pastikan alokasi memori yang memadai untuk mengelola penggunaan sumber daya secara efektif.
+**Bagaimana cara menangani file JPEG besar secara efisien?**  
+Gunakan pemrosesan batch dan pastikan alokasi memori yang memadai untuk mengelola penggunaan sumber daya secara efektif.
 
-2. **Bisakah Aspose.Imaging digunakan untuk gambar PNG juga?**
-   - Ya, Aspose.Imaging mendukung berbagai format termasuk PNG, yang memungkinkan manipulasi gambar yang serbaguna.
+**Bisakah Aspose.Imaging digunakan untuk gambar PNG juga?**  
+Ya, Aspose.Imaging mendukung berbagai format termasuk PNG, yang memungkinkan manipulasi gambar yang serbaguna.
 
-3. **Apa saja kendala umum saat memanipulasi data EXIF?**
-   - Pastikan data EXIF asli dicadangkan sebelum ditimpa untuk mencegah hilangnya informasi penting.
+**Apa saja kendala umum saat memanipulasi data EXIF?**  
+Pastikan data EXIF asli dicadangkan sebelum ditimpa untuk mencegah hilangnya informasi penting.
 
-4. **Bisakah menambahkan beberapa gambar mini sekaligus?**
-   - Walaupun Aspose.Imaging mendukung pengaturan gambar mini tunggal, Anda dapat mengelola beberapa gambar dengan mengulanginya dan menyimpannya secara berurutan.
+**Bisakah menambahkan beberapa gambar mini sekaligus?**  
+Walaupun Aspose.Imaging mendukung pengaturan gambar mini tunggal, Anda dapat mengelola beberapa gambar dengan mengulanginya dan menyimpannya secara berurutan.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Imaging Java?**
-   - Jelajahi [Contoh Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) untuk panduan lengkap dan cuplikan kode.
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Imaging Java?**  
+Jelajahi [Contoh Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) untuk panduan lengkap dan cuplikan kode.
 
 ## Sumber daya
 

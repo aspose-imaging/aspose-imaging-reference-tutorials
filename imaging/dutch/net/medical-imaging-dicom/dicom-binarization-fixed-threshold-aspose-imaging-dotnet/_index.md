@@ -150,20 +150,20 @@ In deze tutorial hebben we behandeld hoe je DICOM-binarisatie implementeert met 
 
 ## FAQ-sectie
 
-1. **Wat is een vaste drempelwaarde?**
-   - Een vooraf gedefinieerd niveau waarmee grijswaardenafbeeldingen worden omgezet naar binair formaat, waardoor bepaalde kenmerken worden verbeterd of de analyse wordt vereenvoudigd.
+**Wat is een vaste drempelwaarde?**  
+Een vooraf gedefinieerd niveau waarmee grijswaardenafbeeldingen worden omgezet naar binair formaat, waardoor bepaalde kenmerken worden verbeterd of de analyse wordt vereenvoudigd.
 
-2. **Kan ik Aspose.Imaging voor .NET gebruiken in commerciële toepassingen?**
-   - Ja, maar u moet een licentie aanschaffen als uw project buiten de reikwijdte van de gratis proefperiode valt.
+**Kan ik Aspose.Imaging voor .NET gebruiken in commerciële toepassingen?**  
+Ja, maar u moet een licentie aanschaffen als uw project buiten de reikwijdte van de gratis proefperiode valt.
 
-3. **Wat zijn veelvoorkomende problemen bij DICOM-beeldverwerking?**
-   - Onjuiste bestandspaden en drempelinstellingen kunnen leiden tot onverwachte resultaten. Zorg ervoor dat deze correct zijn geconfigureerd.
+**Wat zijn veelvoorkomende problemen bij DICOM-beeldverwerking?**  
+Onjuiste bestandspaden en drempelinstellingen kunnen leiden tot onverwachte resultaten. Zorg ervoor dat deze correct zijn geconfigureerd.
 
-4. **Hoe los ik licentieproblemen op tijdens de ontwikkeling?**
-   - Controleer nogmaals of u uw licentie correct hebt toegepast, of overweeg om een tijdelijke licentie aan te schaffen voor uitgebreide tests.
+**Hoe los ik licentieproblemen op tijdens de ontwikkeling?**  
+Controleer nogmaals of u uw licentie correct hebt toegepast, of overweeg om een tijdelijke licentie aan te schaffen voor uitgebreide tests.
 
-5. **Zijn er alternatieven voor Aspose.Imaging voor .NET?**
-   - Hoewel veel bibliotheken beeldverwerking aankunnen, staat Aspose.Imaging bekend om zijn uitgebreide functieset en gebruiksgemak in de .NET-omgeving.
+**Zijn er alternatieven voor Aspose.Imaging voor .NET?**  
+Hoewel veel bibliotheken beeldverwerking aankunnen, staat Aspose.Imaging bekend om zijn uitgebreide functieset en gebruiksgemak in de .NET-omgeving.
 
 ## Bronnen
 - [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/)

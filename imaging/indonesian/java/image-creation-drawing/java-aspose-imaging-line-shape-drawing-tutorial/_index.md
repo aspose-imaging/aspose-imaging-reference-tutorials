@@ -214,20 +214,20 @@ Anda telah mempelajari cara memanfaatkan pustaka Aspose.Imaging untuk menggambar
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memulai dengan Aspose.Imaging untuk Java?**
-   - Mulailah dengan menyiapkan lingkungan Anda dengan pustaka yang diperlukan dan mendapatkan lisensi untuk fungsionalitas penuh.
+**Bagaimana cara memulai dengan Aspose.Imaging untuk Java?**  
+Mulailah dengan menyiapkan lingkungan Anda dengan pustaka yang diperlukan dan mendapatkan lisensi untuk fungsionalitas penuh.
 
-2. **Bisakah saya menggambar bentuk rumit menggunakan Aspose.Imaging?**
-   - Ya, Anda bisa menggunakannya `EmfRecorderGraphics2D` untuk membuat desain rumit dengan berbagai gaya dan pola.
+**Bisakah saya menggambar bentuk rumit menggunakan Aspose.Imaging?**  
+Ya, Anda bisa menggunakannya `EmfRecorderGraphics2D` untuk membuat desain rumit dengan berbagai gaya dan pola.
 
-3. **Apa saja masalah umum saat menggambar grafis?**
-   - Masalah umum meliputi pengaturan pena yang salah atau dimensi kanvas yang salah dikonfigurasi. Pastikan semua parameter sesuai dengan spesifikasi desain Anda.
+**Apa saja masalah umum saat menggambar grafis?**  
+Masalah umum meliputi pengaturan pena yang salah atau dimensi kanvas yang salah dikonfigurasi. Pastikan semua parameter sesuai dengan spesifikasi desain Anda.
 
-4. **Bagaimana cara menyimpan grafik saya sebagai PDF?**
-   - Gunakan `EmfImage.save()` metode dengan opsi yang tepat untuk mengekspor karya seni Anda dalam berbagai format.
+**Bagaimana cara menyimpan grafik saya sebagai PDF?**  
+Gunakan `EmfImage.save()` metode dengan opsi yang tepat untuk mengekspor karya seni Anda dalam berbagai format.
 
-5. **Apakah Aspose.Imaging cocok untuk aplikasi berkinerja tinggi?**
-   - Ya, ini dioptimalkan untuk kinerja; namun, pastikan Anda mengikuti praktik terbaik untuk manajemen memori dan sumber daya.
+**Apakah Aspose.Imaging cocok untuk aplikasi berkinerja tinggi?**  
+Ya, ini dioptimalkan untuk kinerja; namun, pastikan Anda mengikuti praktik terbaik untuk manajemen memori dan sumber daya.
 
 ## Sumber daya
 

@@ -218,7 +218,8 @@ Aspose.Imaging 可以整合到各種需要影像處理的系統中。以下是�
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Imaging for .NET？**
-   - 它是一個強大的庫，可以簡化圖像處理，包括轉換和編輯任務。
-2. **我可以使用 Aspose.Imaging 將 TIFF 影像轉換為 JPEG 以外的格式嗎？**
-   - 是的，Aspose.Imaging 支援多種影像格式的轉換。
+**什麼是 Aspose.Imaging for .NET？**  
+它是一個強大的庫，可以簡化圖像處理，包括轉換和編輯任務。
+
+**我可以使用 Aspose.Imaging 將 TIFF 影像轉換為 JPEG 以外的格式嗎？**  
+是的，Aspose.Imaging 支援多種影像格式的轉換。

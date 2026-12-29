@@ -147,16 +147,21 @@ Ezen technikák elsajátításával jelentősen egyszerűsítheti képfeldolgoz�
 **Következő lépések**: Implementálja ezt a megoldást egy mintaprojektben, vagy fedezzen fel további funkciókat, például a speciális képtranszformációkat.
 
 ## GYIK szekció
-1. **Hogyan kezeljem a nem támogatott képformátumokat?**
-   - Használd a `else` blokkolja a nem támogatott típusok kivételeinek dobását.
-2. **Alkalmazhatok egyéni raszterizálási beállításokat?**
-   - Igen, konfigurálja a tulajdonságokat az egyes konkrét `RasterizationOptions`.
-3. **Mi a különbség a SmoothingMode.AntiAlias és a SmoothingMode.None között?**
-   - Az AntiAlias (Élélesítés) simítja az éleket, javítva a vizuális minőséget, míg a None (Nincs) megőrzi az eredeti élességet.
-4. **Hogyan frissíthetem az Aspose.Imaging fájlt a projektemben?**
-   - A legújabb verzióra való frissítéshez használja a csomagkezelő parancsait.
-5. **Van mód több könyvtár kötegelt feldolgozására?**
-   - Igen, iterálj végig a könyvtárakon, és alkalmazd ugyanazt a logikát rekurzívan.
+
+**Hogyan kezeljem a nem támogatott képformátumokat?**  
+Használd a `else` blokkolja a nem támogatott típusok kivételeinek dobását.
+
+**Alkalmazhatok egyéni raszterizálási beállításokat?**  
+Igen, konfigurálja a tulajdonságokat az egyes konkrét `RasterizationOptions`.
+
+**Mi a különbség a SmoothingMode.AntiAlias és a SmoothingMode.None között?**  
+Az AntiAlias (Élélesítés) simítja az éleket, javítva a vizuális minőséget, míg a None (Nincs) megőrzi az eredeti élességet.
+
+**Hogyan frissíthetem az Aspose.Imaging fájlt a projektemben?**  
+A legújabb verzióra való frissítéshez használja a csomagkezelő parancsait.
+
+**Van mód több könyvtár kötegelt feldolgozására?**  
+Igen, iterálj végig a könyvtárakon, és alkalmazd ugyanazt a logikát rekurzívan.
 
 ## Erőforrás
 - [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/)

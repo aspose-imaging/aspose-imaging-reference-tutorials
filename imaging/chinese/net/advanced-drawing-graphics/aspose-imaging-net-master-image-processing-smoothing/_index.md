@@ -147,16 +147,21 @@ foreach (string fileName in files)
 **后续步骤**：在示例项目中实现此解决方案或探索高级图像转换等其他功能。
 
 ## 常见问题解答部分
-1. **如何处理不受支持的图像格式？**
-   - 使用 `else` 块来抛出不受支持类型的异常。
-2. **我可以应用自定义光栅化设置吗？**
-   - 是的，在每个特定的配置属性中 `RasterizationOptions`。
-3. **SmoothingMode.AntiAlias 和 SmoothingMode.None 有什么区别？**
-   - AntiAlias 可平滑边缘，增强视觉质量，而 None 可保留原始清晰度。
-4. **如何在我的项目中更新 Aspose.Imaging？**
-   - 使用包管理器命令升级到最新版本。
-5. **有没有办法批量处理多个目录？**
-   - 是的，遍历目录并递归应用相同的逻辑。
+
+**如何处理不受支持的图像格式？**  
+使用 `else` 块来抛出不受支持类型的异常。
+
+**我可以应用自定义光栅化设置吗？**  
+是的，在每个特定的配置属性中 `RasterizationOptions`。
+
+**SmoothingMode.AntiAlias 和 SmoothingMode.None 有什么区别？**  
+AntiAlias 可平滑边缘，增强视觉质量，而 None 可保留原始清晰度。
+
+**如何在我的项目中更新 Aspose.Imaging？**  
+使用包管理器命令升级到最新版本。
+
+**有没有办法批量处理多个目录？**  
+是的，遍历目录并递归应用相同的逻辑。
 
 ## 资源
 - [Aspose.Imaging 文档](https://reference.aspose.com/imaging/net/)

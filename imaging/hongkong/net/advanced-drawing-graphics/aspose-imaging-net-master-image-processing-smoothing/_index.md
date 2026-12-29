@@ -147,16 +147,21 @@ foreach (string fileName in files)
 **後續步驟**：在範例專案中實現此解決方案或探索高級影像轉換等其他功能。
 
 ## 常見問題部分
-1. **如何處理不支援的圖像格式？**
-   - 使用 `else` 塊來拋出不受支援類型的異常。
-2. **我可以應用自訂光柵化設定嗎？**
-   - 是的，在每個特定的配置屬性中 `RasterizationOptions`。
-3. **SmoothingMode.AntiAlias 和 SmoothingMode.None 有什麼區別？**
-   - AntiAlias 可平滑邊緣，增強視覺質量，而 None 可保留原始清晰度。
-4. **如何在我的專案中更新 Aspose.Imaging？**
-   - 使用套件管理器命令升級到最新版本。
-5. **有沒有辦法批次處理多個目錄？**
-   - 是的，遍歷目錄並遞歸應用相同的邏輯。
+
+**如何處理不支援的圖像格式？**  
+使用 `else` 塊來拋出不受支援類型的異常。
+
+**我可以應用自訂光柵化設定嗎？**  
+是的，在每個特定的配置屬性中 `RasterizationOptions`。
+
+**SmoothingMode.AntiAlias 和 SmoothingMode.None 有什麼區別？**  
+AntiAlias 可平滑邊緣，增強視覺質量，而 None 可保留原始清晰度。
+
+**如何在我的專案中更新 Aspose.Imaging？**  
+使用套件管理器命令升級到最新版本。
+
+**有沒有辦法批次處理多個目錄？**  
+是的，遍歷目錄並遞歸應用相同的邏輯。
 
 ## 資源
 - [Aspose.Imaging 文檔](https://reference.aspose.com/imaging/net/)

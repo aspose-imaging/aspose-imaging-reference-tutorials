@@ -167,20 +167,20 @@ Entdecken Sie weitere Funktionen von Aspose.Imaging, wie z. B. die Formatkonvert
 
 ## FAQ-Bereich
 
-1. **Welche Vorteile bietet die Konvertierung von WMF in PNG?**
-   - PNG bietet verlustfreie Komprimierung und wird plattformübergreifend unterstützt, was es ideal für die Verwendung im Internet macht.
-   
-2. **Kann ich die Rasterungseinstellungen weiter anpassen?**
-   - Ja, Aspose.Imaging bietet verschiedene Optionen zur Feinabstimmung der Rasterisierungsparameter.
+**Welche Vorteile bietet die Konvertierung von WMF in PNG?**  
+PNG bietet verlustfreie Komprimierung und wird plattformübergreifend unterstützt, was es ideal für die Verwendung im Internet macht.
 
-3. **Gibt es bei der Konvertierung eine Begrenzung der Bildgröße oder -auflösung?**
-   - Während Aspose.Imaging große Bilder effizient verarbeitet, stellen Sie sicher, dass Ihr System über ausreichende Ressourcen für hochauflösende Konvertierungen verfügt.
-   
-4. **Wie gehe ich mit Ausnahmen während der Konvertierung um?**
-   - Implementieren Sie entsprechende Try-Catch-Blöcke, um potenzielle IOExceptions und andere Ausnahmen zu verwalten.
+**Kann ich die Rasterungseinstellungen weiter anpassen?**  
+Ja, Aspose.Imaging bietet verschiedene Optionen zur Feinabstimmung der Rasterisierungsparameter.
 
-5. **Kann dieser Prozess im Batchmodus automatisiert werden?**
-   - Absolut! Sie können Skripte oder Anwendungen erstellen, die Verzeichnisse durchlaufen, um den Konvertierungsprozess zu automatisieren.
+**Gibt es bei der Konvertierung eine Begrenzung der Bildgröße oder -auflösung?**  
+Während Aspose.Imaging große Bilder effizient verarbeitet, stellen Sie sicher, dass Ihr System über ausreichende Ressourcen für hochauflösende Konvertierungen verfügt.
+
+**Wie gehe ich mit Ausnahmen während der Konvertierung um?**  
+Implementieren Sie entsprechende Try-Catch-Blöcke, um potenzielle IOExceptions und andere Ausnahmen zu verwalten.
+
+**Kann dieser Prozess im Batchmodus automatisiert werden?**  
+Absolut! Sie können Skripte oder Anwendungen erstellen, die Verzeichnisse durchlaufen, um den Konvertierungsprozess zu automatisieren.
 
 ## Ressourcen
 

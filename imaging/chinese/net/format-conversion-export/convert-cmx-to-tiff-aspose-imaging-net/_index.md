@@ -168,16 +168,21 @@ image.Save(outputFilePath, tiffOptions);
 准备好将这些技能付诸实践了吗？立即深入了解 Aspose.Imaging 的功能！
 
 ## 常见问题解答部分
-1. **什么是 TIFF 格式，为什么使用它进行图像转换？**
-   - TIFF（标记图像文件格式）因支持单个文件中的多个图像和无损压缩而受到青睐。
-2. **如何使用 Aspose.Imaging 处理大型 CMX 文件？**
-   - 使用高效的内存管理技术，例如 `using` 声明以确保资源及时释放。
-3. **我可以使用 Aspose.Imaging 转换其他格式吗？**
-   - 是的，Aspose.Imaging 支持多种图像格式的转换和处理。
-4. **如果我的 TIFF 文件在转换后出现损坏，我该怎么办？**
-   - 验证光栅化选项是否符合图像的要求并检查文件路径是否有错误。
-5. **如果我遇到 Aspose.Imaging 问题，可以获得支持吗？**
-   - 是的，请访问 [Aspose 论坛](https://forum.aspose.com/c/imaging/14) 寻求社区支持或直接联系他们的支持团队。
+
+**什么是 TIFF 格式，为什么使用它进行图像转换？**  
+TIFF（标记图像文件格式）因支持单个文件中的多个图像和无损压缩而受到青睐。
+
+**如何使用 Aspose.Imaging 处理大型 CMX 文件？**  
+使用高效的内存管理技术，例如 `using` 声明以确保资源及时释放。
+
+**我可以使用 Aspose.Imaging 转换其他格式吗？**  
+是的，Aspose.Imaging 支持多种图像格式的转换和处理。
+
+**如果我的 TIFF 文件在转换后出现损坏，我该怎么办？**  
+验证光栅化选项是否符合图像的要求并检查文件路径是否有错误。
+
+**如果我遇到 Aspose.Imaging 问题，可以获得支持吗？**  
+是的，请访问 [Aspose 论坛](https://forum.aspose.com/c/imaging/14) 寻求社区支持或直接联系他们的支持团队。
 
 ## 资源
 - [Aspose.Imaging 文档](https://reference.aspose.com/imaging/net/)

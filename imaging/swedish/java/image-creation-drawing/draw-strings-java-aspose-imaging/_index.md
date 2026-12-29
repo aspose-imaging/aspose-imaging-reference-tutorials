@@ -177,20 +177,20 @@ Nu har du kunskapen att rita strängar med olika justeringar på bilder med Aspo
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Imaging för Java?**
-   - Ett bibliotek för avancerad bildbehandling och manipulationsuppgifter i Java-applikationer.
+**Vad är Aspose.Imaging för Java?**  
+Ett bibliotek för avancerad bildbehandling och manipulationsuppgifter i Java-applikationer.
 
-2. **Hur ändrar jag teckenstorleken dynamiskt?**
-   - Använd olika värden i `fontSizes` array för att justera textdimensioner efter behov.
+**Hur ändrar jag teckenstorleken dynamiskt?**  
+Använd olika värden i `fontSizes` array för att justera textdimensioner efter behov.
 
-3. **Kan jag använda anpassade teckensnitt med den här koden?**
-   - Ja, se till att dina anpassade teckensnitt är installerade på systemet eller inkludera dem i dina projektresurser.
+**Kan jag använda anpassade teckensnitt med den här koden?**  
+Ja, se till att dina anpassade teckensnitt är installerade på systemet eller inkludera dem i dina projektresurser.
 
-4. **Vad händer om min bildutskrift är suddig?**
-   - Kontrollera dina inställningar för bildupplösning och se till att alternativ för högkvalitativ rendering är aktiverade.
+**Vad händer om min bildutskrift är suddig?**  
+Kontrollera dina inställningar för bildupplösning och se till att alternativ för högkvalitativ rendering är aktiverade.
 
-5. **Är det möjligt att justera texten vertikalt också?**
-   - Även om den här handledningen fokuserar på horisontell justering, utforska `StringFormatFlags` för ytterligare formateringsmöjligheter.
+**Är det möjligt att justera texten vertikalt också?**  
+Även om den här handledningen fokuserar på horisontell justering, utforska `StringFormatFlags` för ytterligare formateringsmöjligheter.
 
 ## Resurser
 

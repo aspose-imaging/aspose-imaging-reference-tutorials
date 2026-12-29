@@ -115,16 +115,22 @@ När du använder Aspose.Imaging i .NET, tänk på dessa prestandatips:
 ## Slutsats
 Genom den här handledningen har du lärt dig hur du sparar JPEG-bilder i förlustfritt CMYK-format och konverterar dem till PNG med hjälp av Aspose.Imaging för .NET. Dessa färdigheter är ovärderliga för att bibehålla bildkvaliteten på olika plattformar och applikationer. Överväg att utforska andra avancerade funktioner i Aspose.Imaging eller integrera det med ytterligare system för att förbättra dina projekt.
 ## FAQ-sektion
-**1. Vad är fördelen med att konvertera JPEG till CMYK?**
+
+**1. Vad är fördelen med att konvertera JPEG till CMYK?**  
 Att konvertera JPEG-bilder till CMYK-format är viktigt för tryckmedia, eftersom det säkerställer färgnoggrannhet och högkvalitativa utskrifter.
-**2. Hur påverkar förlustfri komprimering bildkvaliteten?**
+
+**2. Hur påverkar förlustfri komprimering bildkvaliteten?**  
 Förlustfri komprimering bevarar all originaldata och förhindrar försämring av bildkvaliteten vid filstorleksminskning.
-**3. Kan Aspose.Imaging hantera andra bildformat förutom JPEG och PNG?**
+
+**3. Kan Aspose.Imaging hantera andra bildformat förutom JPEG och PNG?**  
 Ja, Aspose.Imaging stöder ett brett utbud av format, inklusive TIFF, BMP, GIF och mer.
-**4. Kostar det något att använda Aspose.Imaging för .NET?**
+
+**4. Kostar det något att använda Aspose.Imaging för .NET?**  
 Även om en gratis provperiod är tillgänglig kan längre användning kräva att man köper en licens eller anskaffar en tillfällig.
-**5. Var kan jag hitta fler resurser om Aspose.Imaging?**
+
+**5. Var kan jag hitta fler resurser om Aspose.Imaging?**  
 Kolla in den officiella dokumentationen och nedladdningslänkarna i avsnittet Resurser för omfattande vägledning.
+
 ## Resurser
 - **Dokumentation**: [Aspose.Imaging .NET-dokumentation](https://reference.aspose.com/imaging/net/)
 - **Ladda ner**: [Aspose.Imaging Nedladdningar](https://releases.aspose.com/imaging/net/)

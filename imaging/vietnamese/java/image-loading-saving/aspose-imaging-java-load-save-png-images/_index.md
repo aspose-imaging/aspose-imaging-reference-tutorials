@@ -151,20 +151,20 @@ Bạn đã sẵn sàng triển khai các giải pháp này chưa? Hãy thử áp
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Imaging cho Java bằng Maven?**
-   - Thêm sự phụ thuộc vào `pom.xml` như đã trình bày trước đó.
-   
-2. **Tôi có thể lưu hình ảnh với nhiều định dạng khác nhau bằng Aspose.Imaging không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh; hãy khám phá tài liệu để biết thêm chi tiết.
+**Làm thế nào để cài đặt Aspose.Imaging cho Java bằng Maven?**  
+Thêm sự phụ thuộc vào `pom.xml` như đã trình bày trước đó.
 
-3. **Nếu đường dẫn tệp không đúng khi tải hình ảnh thì sao?**
-   - Đảm bảo đường dẫn thư mục được chỉ định chính xác và có thể truy cập được.
+**Tôi có thể lưu hình ảnh với nhiều định dạng khác nhau bằng Aspose.Imaging không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh; hãy khám phá tài liệu để biết thêm chi tiết.
 
-4. **Tôi phải xử lý các ngoại lệ trong quá trình xử lý tệp như thế nào?**
-   - Sử dụng khối try-catch để quản lý các lỗi tiềm ẩn một cách hiệu quả.
+**Nếu đường dẫn tệp không đúng khi tải hình ảnh thì sao?**  
+Đảm bảo đường dẫn thư mục được chỉ định chính xác và có thể truy cập được.
 
-5. **Có giới hạn về kích thước hình ảnh mà Aspose.Imaging có thể xử lý không?**
-   - Thư viện xử lý hình ảnh lớn một cách hiệu quả; đảm bảo đủ tài nguyên hệ thống để có hiệu suất tối ưu.
+**Tôi phải xử lý các ngoại lệ trong quá trình xử lý tệp như thế nào?**  
+Sử dụng khối try-catch để quản lý các lỗi tiềm ẩn một cách hiệu quả.
+
+**Có giới hạn về kích thước hình ảnh mà Aspose.Imaging có thể xử lý không?**  
+Thư viện xử lý hình ảnh lớn một cách hiệu quả; đảm bảo đủ tài nguyên hệ thống để có hiệu suất tối ưu.
 
 ## Tài nguyên
 

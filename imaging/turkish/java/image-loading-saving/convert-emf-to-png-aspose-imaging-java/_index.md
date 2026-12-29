@@ -159,20 +159,20 @@ Aspose.Imaging'in diğer özelliklerini keşfedin veya diğer görüntü formatl
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging nedir?**
-   - Birden fazla dosya formatını destekleyen kapsamlı bir görüntü işleme kütüphanesi.
+**Aspose.Imaging nedir?**  
+Birden fazla dosya formatını destekleyen kapsamlı bir görüntü işleme kütüphanesi.
 
-2. **Java'da büyük resimlerle bellek kullanımını nasıl yönetebilirim?**
-   - Daha büyük iş yüklerini etkili bir şekilde yönetmek için arabellekli akışları kullanın ve JVM ayarlarını ayarlayın.
+**Java'da büyük resimlerle bellek kullanımını nasıl yönetebilirim?**  
+Daha büyük iş yüklerini etkili bir şekilde yönetmek için arabellekli akışları kullanın ve JVM ayarlarını ayarlayın.
 
-3. **Aspose.Imaging'i kullanarak diğer dosya formatlarını dönüştürebilir miyim?**
-   - Evet, EMF ve PNG'nin ötesinde geniş bir yelpazedeki görüntü formatlarını destekler.
+**Aspose.Imaging'i kullanarak diğer dosya formatlarını dönüştürebilir miyim?**  
+Evet, EMF ve PNG'nin ötesinde geniş bir yelpazedeki görüntü formatlarını destekler.
 
-4. **Aspose.Imaging ile toplu işleme desteği var mı?**
-   - Kesinlikle! Birden fazla dosyayı verimli bir şekilde işlemek için yöntemler sağlar.
+**Aspose.Imaging ile toplu işleme desteği var mı?**  
+Kesinlikle! Birden fazla dosyayı verimli bir şekilde işlemek için yöntemler sağlar.
 
-5. **Aspose.Imaging'de daha gelişmiş özellikleri nerede bulabilirim?**
-   - Resmi ziyaret edin [Aspose.Görüntüleme belgeleri](https://reference.aspose.com/imaging/java/) Ayrıntılı kılavuzlar ve API referansları için.
+**Aspose.Imaging'de daha gelişmiş özellikleri nerede bulabilirim?**  
+Resmi ziyaret edin [Aspose.Görüntüleme belgeleri](https://reference.aspose.com/imaging/java/) Ayrıntılı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 

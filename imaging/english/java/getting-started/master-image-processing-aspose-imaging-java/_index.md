@@ -196,19 +196,19 @@ You've now mastered how to resize JPG images and create multi-frame TIFF files u
 
 ## FAQ Section
 
-1. **What is Aspose.Imaging?**  
-   A powerful library for handling various image processing tasks in Java applications.
+**What is Aspose.Imaging?**  
+A powerful library for handling various image processing tasks in Java applications.
 
-2. **How do I install Aspose.Imaging for Java using Maven?**  
-   Add the dependency snippet provided above to your `pom.xml`.
+**How do I install Aspose.Imaging for Java using Maven?**  
+Add the dependency snippet provided above to your `pom.xml`.
 
-3. **Can I resize images other than JPGs?**  
-   Yes, Aspose.Imaging supports multiple formats including PNG and BMP.
+**Can I resize images other than JPGs?**  
+Yes, Aspose.Imaging supports multiple formats including PNG and BMP.
 
-4. **What is nearest neighbor resampling?**  
-   A method that preserves hard edges by selecting the nearest pixel value during resizing.
+**What is nearest neighbor resampling?**  
+A method that preserves hard edges by selecting the nearest pixel value during resizing.
 
-5. **How do TIFF frames improve image management?**  
-   By consolidating multiple images into a single file, making it easier to handle and distribute large collections of related images.
+**How do TIFF frames improve image management?**  
+By consolidating multiple images into a single file, making it easier to handle and distribute large collections of related images.
 
 For more resources, refer to Aspose.Imaging's [documentation](https://reference.aspose.com/imaging/java/) and explore their [download page](https://releases.aspose.com/imaging/java/) for the latest updates. For any support queries, visit the [Aspose forum](https://forum.aspose.com/c/imaging/14).

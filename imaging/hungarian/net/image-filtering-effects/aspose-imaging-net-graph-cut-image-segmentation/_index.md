@@ -157,16 +157,20 @@ Következő lépések? Kísérletezz különböző konfigurációkkal, vagy inte
 
 ## GYIK szekció
 
-1. **Mi a Graph Cut szegmentálás az Aspose.Imagingben?**
-   - Ez egy olyan technika, amelyet a képek gráfelméleten alapuló szegmentálására használnak, hatékonyan izolálva a kép egyes részeit.
-2. **Hogyan kezelhetek nagy fájlokat az Aspose.Imaging segítségével?**
-   - Fontolja meg a feladatok lebontását és a beállítások optimalizálását, például `FeatheringRadius` jobb teljesítmény érdekében.
-3. **Használható az Aspose.Imaging kereskedelmi projektekben?**
-   - Igen, de győződjön meg róla, hogy a próbaidőszak lejárta után rendelkezik a megfelelő licenccel.
-4. **Lehetséges a szegmentálási paraméterek dinamikus módosítása?**
-   - Feltétlenül! Módosítsa az olyan beállításokat, mint például `CalculateDefaultStrokes` és `FeatheringRadius` az Ön igényei alapján.
-5. **Hol találok további példákat az Aspose.Imaging használatára?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/imaging/net/) részletes útmutatókért és kódmintákért.
+**Mi a Graph Cut szegmentálás az Aspose.Imagingben?**  
+Ez egy olyan technika, amelyet a képek gráfelméleten alapuló szegmentálására használnak, hatékonyan izolálva a kép egyes részeit.
+
+**Hogyan kezelhetek nagy fájlokat az Aspose.Imaging segítségével?**  
+Fontolja meg a feladatok lebontását és a beállítások optimalizálását, például `FeatheringRadius` jobb teljesítmény érdekében.
+
+**Használható az Aspose.Imaging kereskedelmi projektekben?**  
+Igen, de győződjön meg róla, hogy a próbaidőszak lejárta után rendelkezik a megfelelő licenccel.
+
+**Lehetséges a szegmentálási paraméterek dinamikus módosítása?**  
+Feltétlenül! Módosítsa az olyan beállításokat, mint például `CalculateDefaultStrokes` és `FeatheringRadius` az Ön igényei alapján.
+
+**Hol találok további példákat az Aspose.Imaging használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/imaging/net/) részletes útmutatókért és kódmintákért.
 
 ## Erőforrás
 

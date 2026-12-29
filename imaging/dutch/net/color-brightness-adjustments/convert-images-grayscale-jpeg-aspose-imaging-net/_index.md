@@ -137,20 +137,21 @@ hebt geleerd hoe u afbeeldingen kunt converteren naar grijswaarden-JPEG's met be
 Klaar om dieper te duiken? Probeer deze technieken vandaag nog!
 
 ## FAQ-sectie
-1. **Kan ik afbeeldingen met Aspose.Imaging converteren naar andere formaten dan JPEG?**
-   Ja, Aspose.Imaging ondersteunt verschillende afbeeldingformaten, waaronder PNG, BMP, TIFF, enz.
 
-2. **Hoe ga ik om met uitzonderingen tijdens de conversie van afbeeldingen?**
-   Gebruik try-catch-blokken in uw beeldverwerkingscode voor een elegant foutbeheer.
+**Kan ik afbeeldingen met Aspose.Imaging converteren naar andere formaten dan JPEG?**  
+Ja, Aspose.Imaging ondersteunt verschillende afbeeldingformaten, waaronder PNG, BMP, TIFF, enz.
 
-3. **Wat zijn de systeemvereisten voor het uitvoeren van Aspose.Imaging?**
-   Zorg ervoor dat u .NET Framework of .NET Core hebt geïnstalleerd met voldoende geheugenbronnen.
+**Hoe ga ik om met uitzonderingen tijdens de conversie van afbeeldingen?**  
+Gebruik try-catch-blokken in uw beeldverwerkingscode voor een elegant foutbeheer.
 
-4. **Kan Aspose.Imaging in een commerciële omgeving worden gebruikt?**
-   Ja, het kan in elke productieomgeving gebruikt worden na aanschaf van een licentie.
+**Wat zijn de systeemvereisten voor het uitvoeren van Aspose.Imaging?**  
+Zorg ervoor dat u .NET Framework of .NET Core hebt geïnstalleerd met voldoende geheugenbronnen.
 
-5. **Is er ondersteuning beschikbaar voor het oplossen van problemen met Aspose.Imaging?**
-   Ja, u kunt hulp zoeken bij de [Aspose-forums](https://forum.aspose.com/c/imaging/14).
+**Kan Aspose.Imaging in een commerciële omgeving worden gebruikt?**  
+Ja, het kan in elke productieomgeving gebruikt worden na aanschaf van een licentie.
+
+**Is er ondersteuning beschikbaar voor het oplossen van problemen met Aspose.Imaging?**  
+Ja, u kunt hulp zoeken bij de [Aspose-forums](https://forum.aspose.com/c/imaging/14).
 
 ## Bronnen
 - **Documentatie:** https://reference.aspose.com/imaging/net/

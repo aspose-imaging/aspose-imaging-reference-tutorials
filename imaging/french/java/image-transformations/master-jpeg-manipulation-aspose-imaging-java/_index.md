@@ -171,20 +171,20 @@ Prêt pour plus ? Mettez en œuvre ces techniques dans votre prochain projet !
 
 ## Section FAQ
 
-1. **Comment gérer efficacement les fichiers JPEG volumineux ?**
-   - Utilisez le traitement par lots et assurez-vous d’une allocation de mémoire adéquate pour gérer efficacement l’utilisation des ressources.
+**Comment gérer efficacement les fichiers JPEG volumineux ?**  
+Utilisez le traitement par lots et assurez-vous d’une allocation de mémoire adéquate pour gérer efficacement l’utilisation des ressources.
 
-2. **Aspose.Imaging peut-il également être utilisé pour les images PNG ?**
-   - Oui, Aspose.Imaging prend en charge divers formats, dont PNG, permettant une manipulation d'images polyvalente.
+**Aspose.Imaging peut-il également être utilisé pour les images PNG ?**  
+Oui, Aspose.Imaging prend en charge divers formats, dont PNG, permettant une manipulation d'images polyvalente.
 
-3. **Quels sont les pièges courants lors de la manipulation de données EXIF ?**
-   - Assurez-vous que les données EXIF d'origine sont sauvegardées avant de les écraser pour éviter la perte d'informations importantes.
+**Quels sont les pièges courants lors de la manipulation de données EXIF ?**  
+Assurez-vous que les données EXIF d'origine sont sauvegardées avant de les écraser pour éviter la perte d'informations importantes.
 
-4. **Est-il possible d'ajouter plusieurs vignettes en une seule fois ?**
-   - Bien qu'Aspose.Imaging prenne en charge la définition d'une seule miniature, vous pouvez gérer plusieurs images en les parcourant et en les enregistrant séquentiellement.
+**Est-il possible d'ajouter plusieurs vignettes en une seule fois ?**  
+Bien qu'Aspose.Imaging prenne en charge la définition d'une seule miniature, vous pouvez gérer plusieurs images en les parcourant et en les enregistrant séquentiellement.
 
-5. **Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Imaging Java ?**
-   - Explorez le [Exemples d'Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) pour des guides complets et des extraits de code.
+**Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Imaging Java ?**  
+Explorez le [Exemples d'Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) pour des guides complets et des extraits de code.
 
 ## Ressources
 

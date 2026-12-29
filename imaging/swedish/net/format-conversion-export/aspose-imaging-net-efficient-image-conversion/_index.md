@@ -116,16 +116,21 @@ Du har nu bemästrat export av bilder till flera olika format med hjälp av **As
 Utforska mer avancerade funktioner i Aspose.Imaging, såsom batchbehandling eller integrering med molnlagringslösningar.
 
 ## FAQ-sektion
-1. **Kan jag konvertera bilder utan att förlora kvalitet?**
-   - Ja, genom att konfigurera lämpliga bitdjup och komprimeringsinställningar.
-2. **Hur hanterar jag stora bildfiler effektivt?**
-   - Använd cachning och optimera buffertstorlekar.
-3. **Är Aspose.Imaging gratis att använda?**
-   - En testversion finns tillgänglig; en licens krävs för utökade funktioner.
-4. **Vilka format kan jag exportera bilder till?**
-   - JPEG, PNG, TIFF och mer med varierande bitdjup.
-5. **Hur ställer jag in olika komprimeringsnivåer i TIFF-exporter?**
-   - Justera `Compression` egendom inom TiffOptions baserat på dina behov.
+
+**Kan jag konvertera bilder utan att förlora kvalitet?**  
+Ja, genom att konfigurera lämpliga bitdjup och komprimeringsinställningar.
+
+**Hur hanterar jag stora bildfiler effektivt?**  
+Använd cachning och optimera buffertstorlekar.
+
+**Är Aspose.Imaging gratis att använda?**  
+En testversion finns tillgänglig; en licens krävs för utökade funktioner.
+
+**Vilka format kan jag exportera bilder till?**  
+JPEG, PNG, TIFF och mer med varierande bitdjup.
+
+**Hur ställer jag in olika komprimeringsnivåer i TIFF-exporter?**  
+Justera `Compression` egendom inom TiffOptions baserat på dina behov.
 
 ## Resurser
 - [Aspose.Imaging .NET-dokumentation](https://reference.aspose.com/imaging/net/)

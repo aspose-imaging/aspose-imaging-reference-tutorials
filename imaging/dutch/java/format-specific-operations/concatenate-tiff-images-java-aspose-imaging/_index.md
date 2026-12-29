@@ -198,20 +198,20 @@ Je beschikt nu over een volledige, productie‑klare methode om **meerdere TIFF�
 
 ## FAQ‑sectie
 
-1. **Wat zijn de vereisten voor het gebruik van Aspose.Imaging Java?**  
-   Je hebt JDK 8+ en basiskennis van Java nodig; een Maven‑compatibele IDE wordt aanbevolen.
+**Wat zijn de vereisten voor het gebruik van Aspose.Imaging Java?**  
+Je hebt JDK 8+ en basiskennis van Java nodig; een Maven‑compatibele IDE wordt aanbevolen.
 
-2. **Kan ik Aspose.Imaging gebruiken zonder licentie?**  
-   Ja, er is een gratis proefversie beschikbaar, maar deze legt evaluatielimieten op zoals watermerken en beperkte paginatellingen.
+**Kan ik Aspose.Imaging gebruiken zonder licentie?**  
+Ja, er is een gratis proefversie beschikbaar, maar deze legt evaluatielimieten op zoals watermerken en beperkte paginatellingen.
 
-3. **Hoe verwerk ik grote TIFF‑bestanden efficiënt?**  
-   Gebruik de streaming‑API van de bibliotheek, vergroot de JVM‑heap indien nodig, en verwerk bestanden in batches.
+**Hoe verwerk ik grote TIFF‑bestanden efficiënt?**  
+Gebruik de streaming‑API van de bibliotheek, vergroot de JVM‑heap indien nodig, en verwerk bestanden in batches.
 
-4. **Is het mogelijk de compressietype in TIFF‑afbeeldingen aan te passen?**  
-   Absoluut—stel `TiffOptions.setCompression` in op `LZW`, `CCITT4`, `Deflate` of `None` naar wens.
+**Is het mogelijk de compressietype in TIFF‑afbeeldingen aan te passen?**  
+Absoluut—stel `TiffOptions.setCompression` in op `LZW`, `CCITT4`, `Deflate` of `None` naar wens.
 
-5. **Welke veelvoorkomende problemen ontstaan bij het samenvoegen van TIFF‑frames?**  
-   Onjuiste bestandspaden, niet‑overeenkomende afbeeldingsdimensies of niet‑ondersteunde kleurruimtes kunnen fouten veroorzaken; valideer altijd de bronbestanden vóór het samenvoegen.
+**Welke veelvoorkomende problemen ontstaan bij het samenvoegen van TIFF‑frames?**  
+Onjuiste bestandspaden, niet‑overeenkomende afbeeldingsdimensies of niet‑ondersteunde kleurruimtes kunnen fouten veroorzaken; valideer altijd de bronbestanden vóór het samenvoegen.
 
 **Aanvullende Q&A**
 

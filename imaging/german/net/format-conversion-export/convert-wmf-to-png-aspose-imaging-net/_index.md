@@ -110,16 +110,21 @@ Sie haben erfolgreich gelernt, wie Sie eine WMF-Datei mit Aspose.Imaging .NET in
 **Handlungsaufforderung:** Versuchen Sie, diese Lösung in Ihrem nächsten Projekt umzusetzen! Teilen Sie Ihre Ergebnisse und Fragen auf der [Aspose-Forum](https://forum.aspose.com/c/imaging/14).
 
 ## FAQ-Bereich
-1. **Was ist eine WMF-Datei?**
-   - Eine Windows Metafile (WMF) ist ein Grafikformat zum Speichern von Vektordaten, das häufig in älteren Anwendungen verwendet wird.
-2. **Kann ich mit Aspose.Imaging andere Bildformate konvertieren?**
-   - Ja, Aspose.Imaging unterstützt zahlreiche Formate, darunter JPEG, TIFF und BMP.
-3. **Gibt es eine Größenbeschränkung für die Bilder, die ich verarbeiten kann?**
-   - Obwohl es keine strikte Begrenzung gibt, kann bei großen Bildern eine sorgfältige Speicherverwaltung erforderlich sein.
-4. **Was ist, wenn mein konvertiertes PNG anders aussieht als das ursprüngliche WMF?**
-   - Überprüfen Sie die Rasterungseinstellungen und stellen Sie sicher, dass Hintergrundfarbe und Abmessungen richtig konfiguriert sind.
-5. **Wie handhabe ich die Lizenzierung für die kommerzielle Nutzung?**
-   - Erwerben Sie eine Lizenz über [Asposes Kaufseite](https://purchase.aspose.com/buy) für vollständigen Zugriff und Support.
+
+**Was ist eine WMF-Datei?**  
+Eine Windows Metafile (WMF) ist ein Grafikformat zum Speichern von Vektordaten, das häufig in älteren Anwendungen verwendet wird.
+
+**Kann ich mit Aspose.Imaging andere Bildformate konvertieren?**  
+Ja, Aspose.Imaging unterstützt zahlreiche Formate, darunter JPEG, TIFF und BMP.
+
+**Gibt es eine Größenbeschränkung für die Bilder, die ich verarbeiten kann?**  
+Obwohl es keine strikte Begrenzung gibt, kann bei großen Bildern eine sorgfältige Speicherverwaltung erforderlich sein.
+
+**Was ist, wenn mein konvertiertes PNG anders aussieht als das ursprüngliche WMF?**  
+Überprüfen Sie die Rasterungseinstellungen und stellen Sie sicher, dass Hintergrundfarbe und Abmessungen richtig konfiguriert sind.
+
+**Wie handhabe ich die Lizenzierung für die kommerzielle Nutzung?**  
+Erwerben Sie eine Lizenz über [Asposes Kaufseite](https://purchase.aspose.com/buy) für vollständigen Zugriff und Support.
 
 ## Ressourcen
 - **Dokumentation:** Entdecken Sie den umfassenden Leitfaden unter [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/net/).

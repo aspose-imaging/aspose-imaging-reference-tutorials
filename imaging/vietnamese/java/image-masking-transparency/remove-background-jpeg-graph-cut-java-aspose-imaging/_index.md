@@ -185,20 +185,20 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tận dụng khả 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Sự khác biệt giữa che mặt thủ công và tự động là gì?**
-   - Tính năng tự động che mặt sẽ tự động xóa nền bằng các thuật toán như Graph Cut, giúp tiết kiệm thời gian và đảm bảo tính nhất quán giữa các hình ảnh.
+**Sự khác biệt giữa che mặt thủ công và tự động là gì?**  
+Tính năng tự động che mặt sẽ tự động xóa nền bằng các thuật toán như Graph Cut, giúp tiết kiệm thời gian và đảm bảo tính nhất quán giữa các hình ảnh.
 
-2. **Aspose.Imaging có thể xử lý các định dạng hình ảnh không phải RGB không?**
-   - Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm PNG, JPEG, BMP, TIFF, v.v.
+**Aspose.Imaging có thể xử lý các định dạng hình ảnh không phải RGB không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm PNG, JPEG, BMP, TIFF, v.v.
 
-3. **Làm thế nào để khắc phục sự cố thường gặp khi tải hình ảnh?**
-   - Đảm bảo đường dẫn tệp của bạn chính xác, kiểm tra quyền tệp và xác minh rằng hình ảnh được Aspose.Imaging hỗ trợ.
+**Làm thế nào để khắc phục sự cố thường gặp khi tải hình ảnh?**  
+Đảm bảo đường dẫn tệp của bạn chính xác, kiểm tra quyền tệp và xác minh rằng hình ảnh được Aspose.Imaging hỗ trợ.
 
-4. **Aspose.Imaging cung cấp những tùy chọn cấp phép nào cho mục đích thương mại?**
-   - Bạn có thể mua giấy phép hoặc dùng thử miễn phí để đánh giá khả năng của phần mềm trước khi cam kết.
+**Aspose.Imaging cung cấp những tùy chọn cấp phép nào cho mục đích thương mại?**  
+Bạn có thể mua giấy phép hoặc dùng thử miễn phí để đánh giá khả năng của phần mềm trước khi cam kết.
 
-5. **Làm thế nào để tích hợp Aspose.Imaging với các framework Java khác?**
-   - Nó tích hợp liền mạch với các dự án Spring Boot, Apache Maven và Gradle, cùng nhiều dự án khác.
+**Làm thế nào để tích hợp Aspose.Imaging với các framework Java khác?**  
+Nó tích hợp liền mạch với các dự án Spring Boot, Apache Maven và Gradle, cùng nhiều dự án khác.
 
 ## Tài nguyên
 

@@ -175,20 +175,20 @@ Denemeye hazır mısınız? Şuraya gidin: [Aspose.Görüntüleme Belgeleri](htt
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Imaging nedir?**
-   - Çeşitli formatları ve işlemleri destekleyen güçlü bir görüntü işleme kütüphanesidir.
-   
-2. **Geçici ehliyet nasıl alınır?**
-   - Ziyaret etmek [Geçici Lisans](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
+**Java için Aspose.Imaging nedir?**  
+Çeşitli formatları ve işlemleri destekleyen güçlü bir görüntü işleme kütüphanesidir.
 
-3. **Aspose.Imaging kullanarak resimleri toplu olarak yeniden boyutlandırabilir miyim?**
-   - Evet, toplu işleme teknikleriyle birden fazla görüntüyü verimli bir şekilde işleyebilirsiniz.
+**Geçici ehliyet nasıl alınır?**  
+Ziyaret etmek [Geçici Lisans](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
 
-4. **Aspose.Imaging'i kullanmak için sistem gereksinimleri nelerdir?**
-   - JDK 8 veya üzeri ve uyumlu bir Java IDE.
+**Aspose.Imaging kullanarak resimleri toplu olarak yeniden boyutlandırabilir miyim?**  
+Evet, toplu işleme teknikleriyle birden fazla görüntüyü verimli bir şekilde işleyebilirsiniz.
 
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Katıl [Aspose Forum](https://forum.aspose.com/c/imaging/14) Topluluk ve resmi destek için.
+**Aspose.Imaging'i kullanmak için sistem gereksinimleri nelerdir?**  
+JDK 8 veya üzeri ve uyumlu bir Java IDE.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Katıl [Aspose Forum](https://forum.aspose.com/c/imaging/14) Topluluk ve resmi destek için.
 
 ## Kaynaklar
 

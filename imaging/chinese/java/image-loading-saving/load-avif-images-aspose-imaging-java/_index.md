@@ -169,20 +169,20 @@ public class LoadAvifFeature {
 
 ## 常见问题解答部分
 
-**问题 1：使用 Aspose.Imaging 加载 AVIF 图像时如何处理异常？**
-- 使用 try-catch 块 `Image.load()` 方法来捕获和管理文件读取过程中发生的任何错误。
+**使用 Aspose.Imaging 加载 AVIF 图像时如何处理异常？**  
+使用 try-catch 块 `Image.load()` 方法来捕获和管理文件读取过程中发生的任何错误。
 
-**问题2：除了 AVIF 之外，Aspose.Imaging 还能处理其他图像格式吗？**
-- 是的，Aspose.Imaging 支持多种格式，包括 JPEG、PNG、TIFF 等。有关每种格式的具体详细信息，请参阅文档。
+**除了 AVIF 之外，Aspose.Imaging 还能处理其他图像格式吗？**  
+是的，Aspose.Imaging 支持多种格式，包括 JPEG、PNG、TIFF 等。有关每种格式的具体详细信息，请参阅文档。
 
-**问题3：Aspose.Imaging 是否支持批量处理图像？**
-- 当然！您可以循环处理多张图片，并将相同的逻辑分别应用于每个文件。
+**Aspose.Imaging 是否支持批量处理图像？**  
+当然！您可以循环处理多张图片，并将相同的逻辑分别应用于每个文件。
 
-**问题4：使用 Aspose.Imaging 时如何确保我的应用程序得到优化？**
-- 通过在 try-with-resources 语句中利用缓冲流和有效管理资源来监控内存使用情况并优化代码。
+**使用 Aspose.Imaging 时如何确保我的应用程序得到优化？**  
+通过在 try-with-resources 语句中利用缓冲流和有效管理资源来监控内存使用情况并优化代码。
 
-**Q5：在哪里可以找到更多使用 Aspose.Imaging for Java 的示例？**
-- 这 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/java/) 提供了大量示例和用例来帮助您开始各种图像处理任务。
+**在哪里可以找到更多使用 Aspose.Imaging for Java 的示例？**  
+这 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/java/) 提供了大量示例和用例来帮助您开始各种图像处理任务。
 
 ## 资源
 

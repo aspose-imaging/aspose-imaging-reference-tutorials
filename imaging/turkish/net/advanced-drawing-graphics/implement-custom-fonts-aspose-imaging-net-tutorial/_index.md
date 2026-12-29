@@ -126,16 +126,21 @@ Artık Aspose.Imaging for .NET ile özel yazı tiplerini kullanarak görselleri 
 Bu çözümleri projelerinizde uygulamaya hazır mısınız? Deneyin!
 
 ## SSS Bölümü
-1. **Aspose.Imaging for .NET'i nasıl yüklerim?**
-   - .NET CLI, Paket Yöneticisi Konsolu veya NuGet UI'yi kullanarak kurulum yapabilirsiniz.
-2. **Görsellerde özel yazı tiplerini kullanmanın faydaları nelerdir?**
-   - Özel yazı tipleri, görüntü işlemede benzersiz tipografi ve markalaşma fırsatları sunar.
-3. **Bu özelliği büyük toplu işlemlerde kullanabilir miyim?**
-   - Evet, toplu işlemleri verimli bir şekilde yönetmek için optimum bellek yönetimini sağlayın.
-4. **Aspose.Imaging için lisansları nasıl yönetebilirim?**
-   - Ücretsiz deneme ile başlayabilir veya daha uzun süreli kullanım için geçici lisans alabilirsiniz.
-5. **Aspose.Imaging'de hangi render seçenekleri mevcuttur?**
-   - Seçenekler arasında çıktı kalitesini etkileyen metin oluşturma ipuçları ve yumuşatma modları yer alır.
+
+**Aspose.Imaging for .NET'i nasıl yüklerim?**  
+.NET CLI, Paket Yöneticisi Konsolu veya NuGet UI'yi kullanarak kurulum yapabilirsiniz.
+
+**Görsellerde özel yazı tiplerini kullanmanın faydaları nelerdir?**  
+Özel yazı tipleri, görüntü işlemede benzersiz tipografi ve markalaşma fırsatları sunar.
+
+**Bu özelliği büyük toplu işlemlerde kullanabilir miyim?**  
+Evet, toplu işlemleri verimli bir şekilde yönetmek için optimum bellek yönetimini sağlayın.
+
+**Aspose.Imaging için lisansları nasıl yönetebilirim?**  
+Ücretsiz deneme ile başlayabilir veya daha uzun süreli kullanım için geçici lisans alabilirsiniz.
+
+**Aspose.Imaging'de hangi render seçenekleri mevcuttur?**  
+Seçenekler arasında çıktı kalitesini etkileyen metin oluşturma ipuçları ve yumuşatma modları yer alır.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/imaging/net/)

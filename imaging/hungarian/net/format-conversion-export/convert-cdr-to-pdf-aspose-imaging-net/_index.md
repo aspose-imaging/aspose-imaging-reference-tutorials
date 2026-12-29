@@ -155,16 +155,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan konvertálhatunk CDR-fájlo
 **Következő lépések**: Érdemes lehet az Aspose.Imaging további funkcióit is megvizsgálni, például a képmanipulációt vagy a formátumkonverziókat, hogy még jobban kihasználhassa alkalmazásait. Átfogó dokumentációért látogasson el a következő oldalra: [Aspose dokumentáció](https://reference.aspose.com/imaging/net/).
 
 ## GYIK szekció
-1. **Hogyan oldhatom meg a fájlelérési úttal kapcsolatos problémákat?**
-   - Az engedélyek ellenőrzésével győződjön meg arról, hogy az elérési utak helyesek és elérhetők.
-2. **Az Aspose.Imaging hatékonyan tudja kezelni a nagy CDR fájlokat?**
-   - Igen, megfelelő memóriakezelési technikákkal hatékonyan képes feldolgozni a nagy fájlokat.
-3. **Van-e korlátja annak, hogy egyszerre hány oldalt konvertálhatok?**
-   - A könyvtár támogatja a többoldalas konverziót, de a teljesítmény a rendszer erőforrásaitól függően változhat.
-4. **Mi van, ha a konvertált PDF másképp néz ki, mint az eredeti CDR?**
-   - Ellenőrizze a raszterizálási beállításokat, és győződjön meg arról, hogy azok megfelelnek a színprofilokra és méretekre vonatkozó követelményeinek.
-5. **Használhatom az Aspose.Imaging-et kereskedelmi alkalmazásban?**
-   - Feltétlenül! Szerezz be egy licencet a teljes, korlátozás nélküli használathoz.
+
+**Hogyan oldhatom meg a fájlelérési úttal kapcsolatos problémákat?**  
+Az engedélyek ellenőrzésével győződjön meg arról, hogy az elérési utak helyesek és elérhetők.
+
+**Az Aspose.Imaging hatékonyan tudja kezelni a nagy CDR fájlokat?**  
+Igen, megfelelő memóriakezelési technikákkal hatékonyan képes feldolgozni a nagy fájlokat.
+
+**Van-e korlátja annak, hogy egyszerre hány oldalt konvertálhatok?**  
+A könyvtár támogatja a többoldalas konverziót, de a teljesítmény a rendszer erőforrásaitól függően változhat.
+
+**Mi van, ha a konvertált PDF másképp néz ki, mint az eredeti CDR?**  
+Ellenőrizze a raszterizálási beállításokat, és győződjön meg arról, hogy azok megfelelnek a színprofilokra és méretekre vonatkozó követelményeinek.
+
+**Használhatom az Aspose.Imaging-et kereskedelmi alkalmazásban?**  
+Feltétlenül! Szerezz be egy licencet a teljes, korlátozás nélküli használathoz.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Imaging .NET dokumentáció](https://reference.aspose.com/imaging/net/)

@@ -144,20 +144,20 @@ image.save(outputFileNameMultipageDcm, new DicomOptions());
 
 ## 常见问题解答部分
 
-1. **DICOM 的主要用途是什么？**
-   - DICOM 用于医学成像，以有效地存储、交换和传输信息。
-   
-2. **我可以在不购买许可证的情况下转换图像吗？**
-   - 是的，您可以利用 Aspose.Imaging 的免费试用版进行测试。
+**DICOM 的主要用途是什么？**  
+DICOM 用于医学成像，以有效地存储、交换和传输信息。
 
-3. **如何处理转换过程中的错误？**
-   - 在代码周围实现 try-catch 块以有效地管理异常。
+**我可以在不购买许可证的情况下转换图像吗？**  
+是的，您可以利用 Aspose.Imaging 的免费试用版进行测试。
 
-4. **除了 JPEG 和 TIFF 之外，Aspose.Imaging 还可以将哪些格式转换为 DICOM？**
-   - 它支持多种图像格式，包括 BMP、PNG、GIF 等。
+**如何处理转换过程中的错误？**  
+在代码周围实现 try-catch 块以有效地管理异常。
 
-5. **是否支持与 Aspose.Imaging 的云存储集成？**
-   - 是的，您可以使用该库的功能与各种云服务集成。
+**除了 JPEG 和 TIFF 之外，Aspose.Imaging 还可以将哪些格式转换为 DICOM？**  
+它支持多种图像格式，包括 BMP、PNG、GIF 等。
+
+**是否支持与 Aspose.Imaging 的云存储集成？**  
+是的，您可以使用该库的功能与各种云服务集成。
 
 ## 资源
 

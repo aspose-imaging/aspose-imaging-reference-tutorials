@@ -167,20 +167,20 @@ Vous savez maintenant comment compresser des images avec JPEG-LS et les reconver
 
 ## Section FAQ
 
-1. **Qu'est-ce que la compression JPEG-LS ?**
-   - JPEG-LS est une norme de compression sans perte et quasi sans perte utilisée pour le stockage d'images de haute qualité.
+**Qu'est-ce que la compression JPEG-LS ?**  
+JPEG-LS est une norme de compression sans perte et quasi sans perte utilisée pour le stockage d'images de haute qualité.
 
-2. **Comment la réduction des bits par canal affecte-t-elle la qualité de l'image ?**
-   - La réduction du nombre de bits par canal diminue la taille du fichier mais peut entraîner une certaine dégradation des détails de l'image, selon le degré de réduction.
+**Comment la réduction des bits par canal affecte-t-elle la qualité de l'image ?**  
+La réduction du nombre de bits par canal diminue la taille du fichier mais peut entraîner une certaine dégradation des détails de l'image, selon le degré de réduction.
 
-3. **Puis-je utiliser Aspose.Imaging .NET avec n'importe quelle version de .NET Framework ?**
-   - Oui, à condition que vous utilisiez .NET Core ou .NET Framework 4.6 et supérieur.
+**Puis-je utiliser Aspose.Imaging .NET avec n'importe quelle version de .NET Framework ?**  
+Oui, à condition que vous utilisiez .NET Core ou .NET Framework 4.6 et supérieur.
 
-4. **Que faire si mes images ne sont pas compressées correctement ?**
-   - Vérifiez les chemins d’accès aux images, assurez-vous que les références de bibliothèque sont correctes et vérifiez vos paramètres de configuration pour la compression JPEG-LS.
+**Que faire si mes images ne sont pas compressées correctement ?**  
+Vérifiez les chemins d’accès aux images, assurez-vous que les références de bibliothèque sont correctes et vérifiez vos paramètres de configuration pour la compression JPEG-LS.
 
-5. **Où puis-je trouver plus de ressources sur Aspose.Imaging ?**
-   - Visitez le [documentation officielle](https://reference.aspose.com/imaging/net/) ou des forums pour plus de conseils.
+**Où puis-je trouver plus de ressources sur Aspose.Imaging ?**  
+Visitez le [documentation officielle](https://reference.aspose.com/imaging/net/) ou des forums pour plus de conseils.
 
 ## Ressources
 

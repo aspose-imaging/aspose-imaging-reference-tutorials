@@ -151,20 +151,21 @@ using (FileStream fileStream = new FileStream(dataDir + "/TestDemo.tif", FileMod
 - 探索 Aspose.Imaging 的丰富文档和社区论坛以获取更多支持。
 
 ## 常见问题解答部分
-1. **在 .NET 中处理大型 TIFF 文件的最佳方法是什么？**
-   - 将 FileStreams 与 Aspose.Imaging 等库一起使用可确保在处理大型 TIFF 文件时实现高效的内存管理。
 
-2. **我可以连接不相同的 TIFF 帧吗？**
-   - 是的，但要确保帧兼容连接；否则，您可能需要额外的处理来标准化它们。
+**在 .NET 中处理大型 TIFF 文件的最佳方法是什么？**  
+将 FileStreams 与 Aspose.Imaging 等库一起使用可确保在处理大型 TIFF 文件时实现高效的内存管理。
 
-3. **Aspose.Imaging .NET 可以免费使用吗？**
-   - 它提供功能有限的免费试用版。如需完整功能，请考虑购买或获取临时许可证。
+**我可以连接不相同的 TIFF 帧吗？**  
+是的，但要确保帧兼容连接；否则，您可能需要额外的处理来标准化它们。
 
-4. **如何将 TIFF 操作集成到现有的 .NET 应用程序中？**
-   - 安装 Aspose.Imaging 包并遵循其 API 指南在应用程序逻辑中实现图像加载和处理。
+**Aspose.Imaging .NET 可以免费使用吗？**  
+它提供功能有限的免费试用版。如需完整功能，请考虑购买或获取临时许可证。
 
-5. **使用 Aspose.Imaging 处理 TIFF 文件时常见错误有哪些？**
-   - 常见问题包括文件路径错误、文件格式不兼容或库方法使用不正确。请确保所有路径正确，并严格遵循官方文档。
+**如何将 TIFF 操作集成到现有的 .NET 应用程序中？**  
+安装 Aspose.Imaging 包并遵循其 API 指南在应用程序逻辑中实现图像加载和处理。
+
+**使用 Aspose.Imaging 处理 TIFF 文件时常见错误有哪些？**  
+常见问题包括文件路径错误、文件格式不兼容或库方法使用不正确。请确保所有路径正确，并严格遵循官方文档。
 
 ## 资源
 - [文档](https://reference.aspose.com/imaging/net/)

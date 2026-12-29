@@ -169,16 +169,21 @@ By following this tutorial, you've learned how to load, crop, and convert WMF im
 Next steps could include experimenting with different image formats supported by Aspose.Imaging or optimizing workflows for specific use cases like automated report generation.
 
 ## FAQ Section
-1. **What is a WMF file?**
-   - A Windows Metafile (WMF) is a vector graphics format used primarily in Microsoft Windows applications.
-2. **Can I crop non-rectangular shapes with Aspose.Imaging?**
-   - Aspose.Imaging supports rectangular cropping for simplicity, but you can mask or transform images post-cropping.
-3. **How do I handle large images without running out of memory?**
-   - Break down operations into smaller tasks and dispose of objects promptly to manage resources effectively.
-4. **Is Aspose.Imaging compatible with all .NET versions?**
-   - Yes, it is supported on most modern .NET platforms, including .NET Core and .NET 5/6.
-5. **What are rasterization options in image conversion?**
-   - These settings control how vector images are rendered into raster formats like PNG or JPEG.
+
+**What is a WMF file?**  
+A Windows Metafile (WMF) is a vector graphics format used primarily in Microsoft Windows applications.
+
+**Can I crop non-rectangular shapes with Aspose.Imaging?**  
+Aspose.Imaging supports rectangular cropping for simplicity, but you can mask or transform images post-cropping.
+
+**How do I handle large images without running out of memory?**  
+Break down operations into smaller tasks and dispose of objects promptly to manage resources effectively.
+
+**Is Aspose.Imaging compatible with all .NET versions?**  
+Yes, it is supported on most modern .NET platforms, including .NET Core and .NET 5/6.
+
+**What are rasterization options in image conversion?**  
+These settings control how vector images are rendered into raster formats like PNG or JPEG.
 
 ## Resources
 - **Documentation**: [Aspose.Imaging for .NET Documentation](https://reference.aspose.com/imaging/net/)

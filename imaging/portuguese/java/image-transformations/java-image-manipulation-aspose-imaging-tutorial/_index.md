@@ -186,20 +186,20 @@ Pronto para colocar o que aprendeu em prática? Experimente integrar esses recur
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Imaging para Java no meu IDE?**
-   - Use as dependências do Maven/Gradle ou baixe o arquivo JAR diretamente e adicione-o ao caminho da biblioteca do seu projeto.
+**Como instalo o Aspose.Imaging para Java no meu IDE?**  
+Use as dependências do Maven/Gradle ou baixe o arquivo JAR diretamente e adicione-o ao caminho da biblioteca do seu projeto.
 
-2. **Posso carregar imagens de URLs usando Aspose.Imaging?**
-   - Sim, você pode carregar imagens de uma URL especificando a string da URL em vez de um caminho de arquivo local.
+**Posso carregar imagens de URLs usando Aspose.Imaging?**  
+Sim, você pode carregar imagens de uma URL especificando a string da URL em vez de um caminho de arquivo local.
 
-3. **Quais formatos o Aspose.Imaging suporta para salvar imagens?**
-   - Ele suporta vários formatos, incluindo PNG, JPEG, BMP, TIFF e muito mais.
+**Quais formatos o Aspose.Imaging suporta para salvar imagens?**  
+Ele suporta vários formatos, incluindo PNG, JPEG, BMP, TIFF e muito mais.
 
-4. **Há alguma limitação no uso da versão de teste gratuita do Aspose.Imaging?**
-   - O teste gratuito inclui marcas d'água de avaliação nas imagens processadas, mas oferece acesso total aos recursos.
+**Há alguma limitação no uso da versão de teste gratuita do Aspose.Imaging?**  
+O teste gratuito inclui marcas d'água de avaliação nas imagens processadas, mas oferece acesso total aos recursos.
 
-5. **Como posso otimizar o desempenho do processamento de imagens com o Aspose.Imaging?**
-   - Use práticas eficientes de gerenciamento de memória, como descartar objetos, e considere o processamento em lote para grandes conjuntos de dados.
+**Como posso otimizar o desempenho do processamento de imagens com o Aspose.Imaging?**  
+Use práticas eficientes de gerenciamento de memória, como descartar objetos, e considere o processamento em lote para grandes conjuntos de dados.
 
 ## Recursos
 

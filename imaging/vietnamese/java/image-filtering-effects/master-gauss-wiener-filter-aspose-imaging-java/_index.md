@@ -185,20 +185,20 @@ Bây giờ bạn đã biết cách tận dụng Aspose.Imaging for Java để t�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Công dụng chính của Aspose.Imaging cho Java là gì?**
-   - Nó được sử dụng để xử lý hình ảnh toàn diện, bao gồm tải, chỉnh sửa, lọc và lưu hình ảnh ở nhiều định dạng khác nhau.
+**Công dụng chính của Aspose.Imaging cho Java là gì?**  
+Nó được sử dụng để xử lý hình ảnh toàn diện, bao gồm tải, chỉnh sửa, lọc và lưu hình ảnh ở nhiều định dạng khác nhau.
 
-2. **Tôi có thể áp dụng nhiều bộ lọc cho một hình ảnh bằng Aspose.Imaging không?**
-   - Có, bạn có thể nối nhiều hoạt động lọc trên một `RasterImage`.
+**Tôi có thể áp dụng nhiều bộ lọc cho một hình ảnh bằng Aspose.Imaging không?**  
+Có, bạn có thể nối nhiều hoạt động lọc trên một `RasterImage`.
 
-3. **Làm thế nào để xử lý các định dạng hình ảnh không được hỗ trợ bằng Aspose.Imaging?**
-   - Kiểm tra tài liệu của thư viện để biết các định dạng được hỗ trợ và sử dụng cách xử lý lỗi phù hợp trong mã của bạn.
+**Làm thế nào để xử lý các định dạng hình ảnh không được hỗ trợ bằng Aspose.Imaging?**  
+Kiểm tra tài liệu của thư viện để biết các định dạng được hỗ trợ và sử dụng cách xử lý lỗi phù hợp trong mã của bạn.
 
-4. **Sử dụng Aspose.Imaging cho Java có mất phí không?**
-   - Mặc dù có phiên bản thương mại, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời.
+**Sử dụng Aspose.Imaging cho Java có mất phí không?**  
+Mặc dù có phiên bản thương mại, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời.
 
-5. **Tôi phải làm gì nếu quá trình truyền hình ảnh không thành công?**
-   - Đảm bảo định dạng đầu vào hỗ trợ việc chuyển đổi sang `RasterImage` và kiểm tra xem có lỗi nào khi tải tệp hình ảnh không.
+**Tôi phải làm gì nếu quá trình truyền hình ảnh không thành công?**  
+Đảm bảo định dạng đầu vào hỗ trợ việc chuyển đổi sang `RasterImage` và kiểm tra xem có lỗi nào khi tải tệp hình ảnh không.
 
 ## Tài nguyên
 

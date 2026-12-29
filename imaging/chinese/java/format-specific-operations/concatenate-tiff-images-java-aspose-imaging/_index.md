@@ -196,20 +196,20 @@ try (TiffImage outputImage = (TiffImage) Image.create(tiffOptions, 0, 0)) {
 
 ## 常见问题
 
-1. **使用 Aspose.Imaging Java 的前置条件是什么？**  
-   您需要 JDK 8+ 和基本的 Java 知识；建议使用兼容 Maven 的 IDE。
+**使用 Aspose.Imaging Java 的前置条件是什么？**  
+您需要 JDK 8+ 和基本的 Java 知识；建议使用兼容 Maven 的 IDE。
 
-2. **可以在没有许可证的情况下使用 Aspose.Imaging 吗？**  
-   可以，提供免费试用版，但会有水印和页面数量等评估限制。
+**可以在没有许可证的情况下使用 Aspose.Imaging 吗？**  
+可以，提供免费试用版，但会有水印和页面数量等评估限制。
 
-3. **如何高效处理大型 TIFF 文件？**  
-   使用库的流式 API，必要时增大 JVM 堆，并分批处理文件。
+**如何高效处理大型 TIFF 文件？**  
+使用库的流式 API，必要时增大 JVM 堆，并分批处理文件。
 
-4. **是否可以自定义 TIFF 图像的压缩类型？**  
-   完全可以——根据需要将 `TiffOptions.setCompression` 设置为 `LZW`、`CCITT4`、`Deflate` 或 `None`。
+**是否可以自定义 TIFF 图像的压缩类型？**  
+完全可以——根据需要将 `TiffOptions.setCompression` 设置为 `LZW`、`CCITT4`、`Deflate` 或 `None`。
 
-5. **合并 TIFF 帧时常见的问题有哪些？**  
-   文件路径错误、图像尺寸不匹配或不支持的色彩空间都可能导致失败；合并前请务必验证源文件。
+**合并 TIFF 帧时常见的问题有哪些？**  
+文件路径错误、图像尺寸不匹配或不支持的色彩空间都可能导致失败；合并前请务必验证源文件。
 
 **附加问答**
 

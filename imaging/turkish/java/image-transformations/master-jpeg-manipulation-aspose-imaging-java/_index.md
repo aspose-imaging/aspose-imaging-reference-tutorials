@@ -171,20 +171,20 @@ Daha fazlasına hazır mısınız? Bu teknikleri bir sonraki projenizde uygulay�
 
 ## SSS Bölümü
 
-1. **Büyük JPEG dosyalarını nasıl verimli bir şekilde kullanabilirim?**
-   - Kaynak kullanımını etkili bir şekilde yönetmek için toplu işlemeyi kullanın ve yeterli bellek ayırmayı sağlayın.
+**Büyük JPEG dosyalarını nasıl verimli bir şekilde kullanabilirim?**  
+Kaynak kullanımını etkili bir şekilde yönetmek için toplu işlemeyi kullanın ve yeterli bellek ayırmayı sağlayın.
 
-2. **Aspose.Imaging PNG resimleri için de kullanılabilir mi?**
-   - Evet, Aspose.Imaging PNG de dahil olmak üzere çeşitli formatları destekleyerek çok yönlü görüntü işleme olanağı sağlar.
+**Aspose.Imaging PNG resimleri için de kullanılabilir mi?**  
+Evet, Aspose.Imaging PNG de dahil olmak üzere çeşitli formatları destekleyerek çok yönlü görüntü işleme olanağı sağlar.
 
-3. **EXIF verilerini düzenlerken sık karşılaşılan hatalar nelerdir?**
-   - Önemli bilgilerin kaybolmasını önlemek için, üzerine yazmadan önce orijinal EXIF verilerinin yedeklendiğinden emin olun.
+**EXIF verilerini düzenlerken sık karşılaşılan hatalar nelerdir?**  
+Önemli bilgilerin kaybolmasını önlemek için, üzerine yazmadan önce orijinal EXIF verilerinin yedeklendiğinden emin olun.
 
-4. **Tek seferde birden fazla küçük resim eklemek mümkün mü?**
-   - Aspose.Imaging tek bir küçük resim ayarlamayı desteklerken, birden fazla resmi, bunlar arasında gezinerek ve sırayla kaydederek yönetebilirsiniz.
+**Tek seferde birden fazla küçük resim eklemek mümkün mü?**  
+Aspose.Imaging tek bir küçük resim ayarlamayı desteklerken, birden fazla resmi, bunlar arasında gezinerek ve sırayla kaydederek yönetebilirsiniz.
 
-5. **Aspose.Imaging Java kullanımına ilişkin daha fazla örneği nerede bulabilirim?**
-   - Keşfedin [Aspose.Görüntüleme Örnekleri](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) Kapsamlı kılavuzlar ve kod parçacıkları için.
+**Aspose.Imaging Java kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
+Keşfedin [Aspose.Görüntüleme Örnekleri](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) Kapsamlı kılavuzlar ve kod parçacıkları için.
 
 ## Kaynaklar
 

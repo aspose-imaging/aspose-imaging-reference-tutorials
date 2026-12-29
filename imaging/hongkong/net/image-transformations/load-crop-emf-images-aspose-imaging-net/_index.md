@@ -159,20 +159,20 @@ using (FileStream outputStream = new FileStream(outputDir + "/CroppingEMFImage_o
 
 ## 常見問題部分
 
-1. **我可以免費使用 Aspose.Imaging 嗎？**
-   - 是的，可以免費試用，允許暫時存取全部功能。
+**我可以免費使用 Aspose.Imaging 嗎？**  
+是的，可以免費試用，允許暫時存取全部功能。
 
-2. **Aspose.Imaging 支援哪些文件格式？**
-   - 它支援多種格式，包括 EMF、BMP、JPEG、PNG 等。
+**Aspose.Imaging 支援哪些文件格式？**  
+它支援多種格式，包括 EMF、BMP、JPEG、PNG 等。
 
-3. **我該如何處理許可問題？**
-   - 申請臨時許可證進行評估或購買訂閱以供長期使用。
+**我該如何處理許可問題？**  
+申請臨時許可證進行評估或購買訂閱以供長期使用。
 
-4. **Aspose.Imaging 與 .NET Core 相容嗎？**
-   - 是的，它與 .NET Framework 和 .NET Core 環境完全相容。
+**Aspose.Imaging 與 .NET Core 相容嗎？**  
+是的，它與 .NET Framework 和 .NET Core 環境完全相容。
 
-5. **使用 Aspose.Imaging 對效能有何影響？**
-   - 雖然效率很高，但請考慮透過僅處理所需的圖像部分來優化資源使用。
+**使用 Aspose.Imaging 對效能有何影響？**  
+雖然效率很高，但請考慮透過僅處理所需的圖像部分來優化資源使用。
 
 ## 資源
 

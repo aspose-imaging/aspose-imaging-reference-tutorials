@@ -139,16 +139,20 @@ Untuk terus menjelajah, pertimbangkan untuk bereksperimen dengan fitur-fitur lai
 
 ## Bagian FAQ
 
-1. **Format file apa yang didukung Aspose.Imaging?** 
-   Mendukung berbagai format gambar termasuk TIFF, GIF, PNG, JPEG, BMP, dll.
-2. **Bagaimana saya dapat mengoptimalkan kinerja dengan gambar besar?**
-   Gunakan praktik manajemen memori yang efisien dan pertimbangkan untuk memproses gambar dalam bagian yang lebih kecil jika memungkinkan.
-3. **Bisakah saya melapisi teks sebagai ganti gambar?**
-   Ya, Anda bisa menggunakan `Graphics.DrawString` metode untuk menambahkan hamparan teks.
-4. **Bisakah Aspose.Imaging digunakan secara komersial?**
-   Tentu saja! Dapatkan lisensi komersial dari situs web mereka untuk penggunaan jangka panjang.
-5. **Apa yang harus saya lakukan jika gambar saya gagal dimuat?**
-   Verifikasi jalur berkas dan pastikan aplikasi Anda memiliki izin untuk mengakses direktori tersebut.
+**Format file apa yang didukung Aspose.Imaging?**  
+Mendukung berbagai format gambar termasuk TIFF, GIF, PNG, JPEG, BMP, dll.
+
+**Bagaimana saya dapat mengoptimalkan kinerja dengan gambar besar?**  
+Gunakan praktik manajemen memori yang efisien dan pertimbangkan untuk memproses gambar dalam bagian yang lebih kecil jika memungkinkan.
+
+**Bisakah saya melapisi teks sebagai ganti gambar?**  
+Ya, Anda bisa menggunakan `Graphics.DrawString` metode untuk menambahkan hamparan teks.
+
+**Bisakah Aspose.Imaging digunakan secara komersial?**  
+Tentu saja! Dapatkan lisensi komersial dari situs web mereka untuk penggunaan jangka panjang.
+
+**Apa yang harus saya lakukan jika gambar saya gagal dimuat?**  
+Verifikasi jalur berkas dan pastikan aplikasi Anda memiliki izin untuk mengakses direktori tersebut.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/imaging/net/)

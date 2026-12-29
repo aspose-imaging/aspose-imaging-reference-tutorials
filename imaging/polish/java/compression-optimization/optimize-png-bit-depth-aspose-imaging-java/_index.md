@@ -165,20 +165,20 @@ Masz teraz kompletny, gotowy do produkcji proces **zmiany głębi bitowej PNG** 
 
 ## Sekcja FAQ
 
-1. **Jaki jest najlepszy sposób obsługi dużych plików PNG w Javie?**  
-   Korzystaj z opcji strumieniowych i przetwarzaj obrazy w mniejszych segmentach, jeśli to konieczne.  
+**Jaki jest najlepszy sposób obsługi dużych plików PNG w Javie?**  
+Korzystaj z opcji strumieniowych i przetwarzaj obrazy w mniejszych segmentach, jeśli to konieczne.  
 
-2. **Czy mogę modyfikować inne właściwości poza głębią bitową przy użyciu Aspose.Imaging?**  
-   Tak, możesz zmieniać rozdzielczość, profile kolorów, metadane i wiele innych.  
+**Czy mogę modyfikować inne właściwości poza głębią bitową przy użyciu Aspose.Imaging?**  
+Tak, możesz zmieniać rozdzielczość, profile kolorów, metadane i wiele innych.  
 
-3. **Jak rozwiązywać typowe problemy z przetwarzaniem obrazów w Javie?**  
-   Sprawdź ścieżki plików, upewnij się, że wersja biblioteki jest zgodna z środowiskiem uruchomieniowym i skonsultuj oficjalną dokumentację pod kątem kodów błędów.  
+**Jak rozwiązywać typowe problemy z przetwarzaniem obrazów w Javie?**  
+Sprawdź ścieżki plików, upewnij się, że wersja biblioteki jest zgodna z środowiskiem uruchomieniowym i skonsultuj oficjalną dokumentację pod kątem kodów błędów.  
 
-4. **Czy korzystanie z Aspose.Imaging dla Javy wiąże się z kosztami?**  
-   Dostępna jest bezpłatna wersja próbna; opcje zakupu opisane są na [stronie Aspose](https://purchase.aspose.com/buy).  
+**Czy korzystanie z Aspose.Imaging dla Javy wiąże się z kosztami?**  
+Dostępna jest bezpłatna wersja próbna; opcje zakupu opisane są na [stronie Aspose](https://purchase.aspose.com/buy).  
 
-5. **Co zrobić, gdy zmiany w obrazie nie są widoczne?**  
-   Zweryfikuj, czy obraz został zapisany w oczekiwanej lokalizacji i czy otwierasz właśnie nowo zapisany plik.
+**Co zrobić, gdy zmiany w obrazie nie są widoczne?**  
+Zweryfikuj, czy obraz został zapisany w oczekiwanej lokalizacji i czy otwierasz właśnie nowo zapisany plik.
 
 ## Zasoby
 

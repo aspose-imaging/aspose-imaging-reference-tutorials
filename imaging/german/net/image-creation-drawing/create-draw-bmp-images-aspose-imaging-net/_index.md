@@ -134,16 +134,21 @@ Dieses Tutorial hat Sie durch die Grundlagen der Erstellung und des Zeichnens vo
 Sind Sie bereit, atemberaubende BMP-Bilder zu erstellen? Implementieren Sie diese Schritte noch heute und schöpfen Sie das volle Potenzial von Aspose.Imaging in Ihren .NET-Anwendungen aus!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Imaging für .NET?**
-   - Eine Bibliothek, die umfangreiche Bildverarbeitungsfunktionen bietet, einschließlich Formatkonvertierung, -bearbeitung und -erstellung.
-2. **Kann ich mit Aspose.Imaging andere Bildtypen erstellen?**
-   - Ja, es unterstützt neben BMP verschiedene Formate wie PNG, JPEG, TIFF usw.
-3. **Wie handhabe ich die Lizenzierung für die kommerzielle Nutzung?**
-   - Erwerben Sie eine Lizenz über den offiziellen Kaufkanal, um die Einhaltung der Vorschriften und einen unterbrechungsfreien Service sicherzustellen.
-4. **Was ist, wenn meine Bildausgabe nicht meinen Erwartungen entspricht?**
-   - Überprüfen Sie Konfigurationseinstellungen wie `BitsPerPixel` oder Farbangaben in Ihren Zeichenbefehlen.
-5. **Ist Aspose.Imaging für die Bildverarbeitung mit großem Volumen geeignet?**
-   - Ja, aber optimieren Sie die Ressourcennutzung und ziehen Sie eine parallele Verarbeitung in Betracht, um große Stapel effizient zu verarbeiten.
+
+**Was ist Aspose.Imaging für .NET?**  
+Eine Bibliothek, die umfangreiche Bildverarbeitungsfunktionen bietet, einschließlich Formatkonvertierung, -bearbeitung und -erstellung.
+
+**Kann ich mit Aspose.Imaging andere Bildtypen erstellen?**  
+Ja, es unterstützt neben BMP verschiedene Formate wie PNG, JPEG, TIFF usw.
+
+**Wie handhabe ich die Lizenzierung für die kommerzielle Nutzung?**  
+Erwerben Sie eine Lizenz über den offiziellen Kaufkanal, um die Einhaltung der Vorschriften und einen unterbrechungsfreien Service sicherzustellen.
+
+**Was ist, wenn meine Bildausgabe nicht meinen Erwartungen entspricht?**  
+Überprüfen Sie Konfigurationseinstellungen wie `BitsPerPixel` oder Farbangaben in Ihren Zeichenbefehlen.
+
+**Ist Aspose.Imaging für die Bildverarbeitung mit großem Volumen geeignet?**  
+Ja, aber optimieren Sie die Ressourcennutzung und ziehen Sie eine parallele Verarbeitung in Betracht, um große Stapel effizient zu verarbeiten.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Imaging .NET Dokumentation](https://reference.aspose.com/imaging/net/)

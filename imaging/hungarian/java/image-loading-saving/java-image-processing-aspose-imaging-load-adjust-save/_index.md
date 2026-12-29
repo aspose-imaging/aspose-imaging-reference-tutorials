@@ -188,20 +188,20 @@ Most már elsajátítottad a Java képfeldolgozás alapjait az Aspose.Imaging se
 
 ## GYIK szekció
 
-1. **Hogyan szerezhetem meg az Aspose.Imaging ingyenes próbaverzióját?**
-   - Látogassa meg a [ingyenes próbaoldal](https://releases.aspose.com/imaging/java/) hogy elkezdhessük.
-   
-2. **Feldolgozhatok TIFF-től eltérő formátumú képeket?**
-   - Igen, az Aspose.Imaging különféle képformátumokat támogat.
+**Hogyan szerezhetem meg az Aspose.Imaging ingyenes próbaverzióját?**  
+Látogassa meg a [ingyenes próbaoldal](https://releases.aspose.com/imaging/java/) hogy elkezdhessük.
 
-3. **Milyen gyakori problémák merülhetnek fel a képek feltöltésekor?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek, és az engedélyek megfelelően vannak beállítva.
+**Feldolgozhatok TIFF-től eltérő formátumú képeket?**  
+Igen, az Aspose.Imaging különféle képformátumokat támogat.
 
-4. **Hogyan állíthatom be a fényerőt az Aspose.Imaging segítségével?**
-   - Használd a `adjustBrightness()` módszer egy `RasterImage`.
+**Milyen gyakori problémák merülhetnek fel a képek feltöltésekor?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, és az engedélyek megfelelően vannak beállítva.
 
-5. **Hol találok részletesebb dokumentációt?**
-   - Lásd a következőt: [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/).
+**Hogyan állíthatom be a fényerőt az Aspose.Imaging segítségével?**  
+Használd a `adjustBrightness()` módszer egy `RasterImage`.
+
+**Hol találok részletesebb dokumentációt?**  
+Lásd a következőt: [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/).
 
 ## Erőforrás
 

@@ -169,16 +169,20 @@ Sẵn sàng áp dụng các kỹ năng mới học được của bạn vào th�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging for .NET được sử dụng để làm gì?**
-   - Đây là thư viện đa năng để chỉnh sửa hình ảnh, bao gồm chuyển đổi định dạng, chỉnh sửa và xử lý trong các ứng dụng .NET.
-2. **Làm thế nào để chuyển đổi các định dạng khác bằng Aspose.Imaging?**
-   - Tương tự như WMF với WebP, hãy cấu hình các tùy chọn rasterization cụ thể cho định dạng đầu ra mong muốn và sử dụng phù hợp `ImageOptionsBase` lớp học.
-3. **Aspose.Imaging có thể xử lý chuyển đổi hình ảnh hàng loạt không?**
-   - Có, bạn có thể lặp qua một thư mục hình ảnh và áp dụng logic chuyển đổi cho từng tệp theo chương trình.
-4. **Những vấn đề thường gặp khi tải hình ảnh trong .NET là gì?**
-   - Các vấn đề thường phát sinh do đường dẫn không chính xác hoặc định dạng không được hỗ trợ; hãy đảm bảo thiết lập của bạn phù hợp với yêu cầu của thư viện.
-5. **Aspose.Imaging có phù hợp cho các dự án thương mại không?**
-   - Hoàn toàn có thể, nó hỗ trợ nhiều tính năng khác nhau và có nhiều tùy chọn cấp phép khác nhau để phù hợp với nhiều quy mô dự án khác nhau.
+**Aspose.Imaging for .NET được sử dụng để làm gì?**  
+Đây là thư viện đa năng để chỉnh sửa hình ảnh, bao gồm chuyển đổi định dạng, chỉnh sửa và xử lý trong các ứng dụng .NET.
+
+**Làm thế nào để chuyển đổi các định dạng khác bằng Aspose.Imaging?**  
+Tương tự như WMF với WebP, hãy cấu hình các tùy chọn rasterization cụ thể cho định dạng đầu ra mong muốn và sử dụng phù hợp `ImageOptionsBase` lớp học.
+
+**Aspose.Imaging có thể xử lý chuyển đổi hình ảnh hàng loạt không?**  
+Có, bạn có thể lặp qua một thư mục hình ảnh và áp dụng logic chuyển đổi cho từng tệp theo chương trình.
+
+**Những vấn đề thường gặp khi tải hình ảnh trong .NET là gì?**  
+Các vấn đề thường phát sinh do đường dẫn không chính xác hoặc định dạng không được hỗ trợ; hãy đảm bảo thiết lập của bạn phù hợp với yêu cầu của thư viện.
+
+**Aspose.Imaging có phù hợp cho các dự án thương mại không?**  
+Hoàn toàn có thể, nó hỗ trợ nhiều tính năng khác nhau và có nhiều tùy chọn cấp phép khác nhau để phù hợp với nhiều quy mô dự án khác nhau.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/imaging/net/)

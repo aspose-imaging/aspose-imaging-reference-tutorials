@@ -127,16 +127,21 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mengintegrasikan fungsi ini k
 Siap untuk menguji keterampilan baru Anda? Terapkan solusi ini pada proyek Anda berikutnya dan rasakan perbedaannya secara langsung!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.Imaging for .NET digunakan?**
-   - Ini adalah pustaka yang dirancang untuk tugas-tugas pemrosesan gambar, termasuk konversi batch gambar TIFF.
-2. **Bisakah saya memutar halaman TIFF dengan sudut selain 90 derajat?**
-   - Ya, Anda dapat mengubah sudut rotasi dalam kode sesuai kebutuhan.
-3. **Apakah mungkin untuk memproses format non-TIFF dengan Aspose.Imaging?**
-   - Tentu saja! Aspose.Imaging mendukung berbagai format gambar selain TIFF.
-4. **Bagaimana cara menangani file TIFF berukuran besar secara efisien?**
-   - Terapkan pemrosesan batch dan pastikan teknik manajemen memori yang tepat telah diterapkan.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Imaging untuk .NET?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/imaging/net/) dan tautan lain yang disediakan untuk panduan dan dukungan komprehensif.
+
+**Untuk apa Aspose.Imaging for .NET digunakan?**  
+Ini adalah pustaka yang dirancang untuk tugas-tugas pemrosesan gambar, termasuk konversi batch gambar TIFF.
+
+**Bisakah saya memutar halaman TIFF dengan sudut selain 90 derajat?**  
+Ya, Anda dapat mengubah sudut rotasi dalam kode sesuai kebutuhan.
+
+**Apakah mungkin untuk memproses format non-TIFF dengan Aspose.Imaging?**  
+Tentu saja! Aspose.Imaging mendukung berbagai format gambar selain TIFF.
+
+**Bagaimana cara menangani file TIFF berukuran besar secara efisien?**  
+Terapkan pemrosesan batch dan pastikan teknik manajemen memori yang tepat telah diterapkan.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Imaging untuk .NET?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/imaging/net/) dan tautan lain yang disediakan untuk panduan dan dukungan komprehensif.
 
 ## Sumber daya
 - Dokumentasi: [Referensi Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

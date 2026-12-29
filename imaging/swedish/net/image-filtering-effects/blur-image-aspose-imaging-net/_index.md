@@ -127,20 +127,20 @@ Du har lärt dig hur man suddigar en bild med Aspose.Imaging för .NET, komplett
 
 ## FAQ-sektion
 
-1. **Hur felsöker jag fel vid bildinläsning?**
-   - Se till att filsökvägen är korrekt och tillgänglig, och verifiera att filen inte är skadad.
+**Hur felsöker jag fel vid bildinläsning?**  
+Se till att filsökvägen är korrekt och tillgänglig, och verifiera att filen inte är skadad.
 
-2. **Kan jag justera oskärpeintensiteten dynamiskt?**
-   - Ja, ändra `GaussianBlurFilterOptions` radievärden för att uppnå olika effekter.
+**Kan jag justera oskärpeintensiteten dynamiskt?**  
+Ja, ändra `GaussianBlurFilterOptions` radievärden för att uppnå olika effekter.
 
-3. **Är Aspose.Imaging lämplig för storskalig bildbehandling?**
-   - Absolut! Den är utformad för prestanda och effektivitet i professionella miljöer.
+**Är Aspose.Imaging lämplig för storskalig bildbehandling?**  
+Absolut! Den är utformad för prestanda och effektivitet i professionella miljöer.
 
-4. **Vad händer om mitt program kraschar efter att jag har tillämpat filter?**
-   - Kontrollera minnesanvändningen och se till att alla resurser kasseras korrekt efter operationer.
+**Vad händer om mitt program kraschar efter att jag har tillämpat filter?**  
+Kontrollera minnesanvändningen och se till att alla resurser kasseras korrekt efter operationer.
 
-5. **Hur kan jag lära mig mer om andra Aspose.Imaging-funktioner?**
-   - Utforska [officiell dokumentation](https://reference.aspose.com/imaging/net/) för omfattande guider om ytterligare funktioner.
+**Hur kan jag lära mig mer om andra Aspose.Imaging-funktioner?**  
+Utforska [officiell dokumentation](https://reference.aspose.com/imaging/net/) för omfattande guider om ytterligare funktioner.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Imaging .NET-referens](https://reference.aspose.com/imaging/net/)

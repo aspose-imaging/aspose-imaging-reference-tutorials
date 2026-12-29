@@ -182,20 +182,20 @@ Các bước tiếp theo bao gồm khám phá các chức năng bổ sung của 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi có thể xin được giấy phép tạm thời?**
-   - Thăm nom [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
-   
-2. **Giấy phép theo định mức giúp quản lý những gì?**
-   - Nó giúp theo dõi và kiểm soát việc sử dụng API, đảm bảo hoạt động tiết kiệm chi phí.
+**Làm thế nào để tôi có thể xin được giấy phép tạm thời?**  
+Thăm nom [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
 
-3. **Tôi có thể tích hợp Aspose.Imaging với các framework Java khác không?**
-   - Có, nó tích hợp liền mạch với các framework phổ biến như Spring Boot hoặc Jakarta EE.
+**Giấy phép theo định mức giúp quản lý những gì?**  
+Nó giúp theo dõi và kiểm soát việc sử dụng API, đảm bảo hoạt động tiết kiệm chi phí.
 
-4. **Làm thế nào để theo dõi mức sử dụng API hiệu quả?**
-   - Sử dụng `Metered.getConsumptionQuantity()` phương pháp trước và sau khi xử lý hình ảnh để theo dõi mức sử dụng.
+**Tôi có thể tích hợp Aspose.Imaging với các framework Java khác không?**  
+Có, nó tích hợp liền mạch với các framework phổ biến như Spring Boot hoặc Jakarta EE.
 
-5. **Tôi có được hỗ trợ nếu gặp vấn đề không?**
-   - Thăm nom [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14) để được hỗ trợ từ các chuyên gia cộng đồng.
+**Làm thế nào để theo dõi mức sử dụng API hiệu quả?**  
+Sử dụng `Metered.getConsumptionQuantity()` phương pháp trước và sau khi xử lý hình ảnh để theo dõi mức sử dụng.
+
+**Tôi có được hỗ trợ nếu gặp vấn đề không?**  
+Thăm nom [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14) để được hỗ trợ từ các chuyên gia cộng đồng.
 
 ## Tài nguyên
 

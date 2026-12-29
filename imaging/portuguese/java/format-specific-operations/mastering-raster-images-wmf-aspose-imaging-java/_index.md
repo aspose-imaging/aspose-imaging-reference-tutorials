@@ -132,20 +132,20 @@ Seguindo este tutorial, você aprendeu a carregar e desenhar imagens raster em u
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Imaging para Java?**
-   - Uma biblioteca robusta projetada para processamento de imagens, oferecendo amplo suporte para vários formatos, incluindo WMF.
+**O que é Aspose.Imaging para Java?**  
+Uma biblioteca robusta projetada para processamento de imagens, oferecendo amplo suporte para vários formatos, incluindo WMF.
 
-2. **Como lidar com imagens grandes de forma eficiente?**
-   - Otimize o tamanho das imagens antes de carregá-las e gerencie os recursos com cuidado para evitar vazamentos de memória.
+**Como lidar com imagens grandes de forma eficiente?**  
+Otimize o tamanho das imagens antes de carregá-las e gerencie os recursos com cuidado para evitar vazamentos de memória.
 
-3. **Posso integrar o Aspose.Imaging com outras bibliotecas?**
-   - Sim, ele pode ser perfeitamente integrado com outras bibliotecas Java para melhorar a funcionalidade.
+**Posso integrar o Aspose.Imaging com outras bibliotecas?**  
+Sim, ele pode ser perfeitamente integrado com outras bibliotecas Java para melhorar a funcionalidade.
 
-4. **Quais são os problemas comuns ao desenhar no WMF?**
-   - Certifique-se de que os caminhos estejam corretos e verifique se todas as dependências estão configuradas corretamente.
+**Quais são os problemas comuns ao desenhar no WMF?**  
+Certifique-se de que os caminhos estejam corretos e verifique se todas as dependências estão configuradas corretamente.
 
-5. **Onde posso encontrar mais recursos ou suporte?**
-   - Visite o [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/java/) para guias detalhados e fóruns da comunidade para suporte.
+**Onde posso encontrar mais recursos ou suporte?**  
+Visite o [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/java/) para guias detalhados e fóruns da comunidade para suporte.
 
 ## Recursos
 

@@ -150,16 +150,21 @@ Ora hai imparato a creare un APNG da una singola immagine utilizzando Aspose.Ima
 **Prossimi passi**: Sperimenta diversi effetti di animazione o esplora ulteriori funzionalità della libreria Aspose.Imaging.
 
 ## Sezione FAQ
-1. **Che cosa è un APNG?**
-   - Un PNG animato che supporta la trasparenza e le animazioni fluide senza richiedere file video.
-2. **Come faccio a regolare il frame timing negli APNG?**
-   - Modificare `DefaultFrameTime` e gestire la durata di ogni fotogramma per un controllo preciso della velocità dell'animazione.
-3. **Aspose.Imaging può gestire immagini di grandi dimensioni?**
-   - Sì, ma assicurati che il tuo sistema abbia risorse sufficienti per evitare problemi di prestazioni.
-4. **È possibile animare più immagini?**
-   - Sebbene questo tutorial si concentri su una singola immagine, è possibile estendere la logica per includere più fotogrammi provenienti da fonti diverse.
-5. **Come posso ottenere una licenza per Aspose.Imaging?**
-   - Visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy) per opzioni di licenza e supporto.
+
+**Che cosa è un APNG?**  
+Un PNG animato che supporta la trasparenza e le animazioni fluide senza richiedere file video.
+
+**Come faccio a regolare il frame timing negli APNG?**  
+Modificare `DefaultFrameTime` e gestire la durata di ogni fotogramma per un controllo preciso della velocità dell'animazione.
+
+**Aspose.Imaging può gestire immagini di grandi dimensioni?**  
+Sì, ma assicurati che il tuo sistema abbia risorse sufficienti per evitare problemi di prestazioni.
+
+**È possibile animare più immagini?**  
+Sebbene questo tutorial si concentri su una singola immagine, è possibile estendere la logica per includere più fotogrammi provenienti da fonti diverse.
+
+**Come posso ottenere una licenza per Aspose.Imaging?**  
+Visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy) per opzioni di licenza e supporto.
 
 ## Risorse
 - **Documentazione**: Scopri di più su [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/net/).

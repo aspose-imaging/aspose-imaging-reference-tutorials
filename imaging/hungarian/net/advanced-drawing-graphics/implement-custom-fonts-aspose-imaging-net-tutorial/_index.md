@@ -126,16 +126,21 @@ Most már alaposan ismered a képeket egyéni betűtípusok használatával az A
 Készen állsz arra, hogy ezeket a megoldásokat megvalósítsd a projektjeidben? Próbáld ki!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Imaging for .NET-et?**
-   - Telepítheted a .NET CLI, a Package Manager Console vagy a NuGet felhasználói felületével.
-2. **Milyen előnyei vannak az egyéni betűtípusok használatának képekkel?**
-   - Az egyéni betűtípusok egyedi tipográfiai és márkaépítési lehetőségeket kínálnak a képfeldolgozásban.
-3. **Használhatom ezt a funkciót nagy kötegelt feldolgozáshoz?**
-   - Igen, biztosítsa az optimális memóriakezelést a tömeges műveletek hatékony kezeléséhez.
-4. **Hogyan kezelhetem az Aspose.Imaging licenceit?**
-   - Ingyenes próbaverzióval kezdheted, vagy ideiglenes licencet vásárolhatsz a hosszabb használathoz.
-5. **Milyen renderelési beállítások érhetők el az Aspose.Imagingben?**
-   - A beállítások között szerepelnek a szövegrenderelési tippek és a simítási módok, amelyek befolyásolják a kimeneti minőséget.
+
+**Hogyan telepíthetem az Aspose.Imaging for .NET-et?**  
+Telepítheted a .NET CLI, a Package Manager Console vagy a NuGet felhasználói felületével.
+
+**Milyen előnyei vannak az egyéni betűtípusok használatának képekkel?**  
+Az egyéni betűtípusok egyedi tipográfiai és márkaépítési lehetőségeket kínálnak a képfeldolgozásban.
+
+**Használhatom ezt a funkciót nagy kötegelt feldolgozáshoz?**  
+Igen, biztosítsa az optimális memóriakezelést a tömeges műveletek hatékony kezeléséhez.
+
+**Hogyan kezelhetem az Aspose.Imaging licenceit?**  
+Ingyenes próbaverzióval kezdheted, vagy ideiglenes licencet vásárolhatsz a hosszabb használathoz.
+
+**Milyen renderelési beállítások érhetők el az Aspose.Imagingben?**  
+A beállítások között szerepelnek a szövegrenderelési tippek és a simítási módok, amelyek befolyásolják a kimeneti minőséget.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/imaging/net/)

@@ -135,16 +135,21 @@ Bây giờ bạn đã nắm vững những điều cơ bản về tải và chuy
 Hãy thử triển khai giải pháp này vào dự án của bạn ngay hôm nay và xem nó đơn giản hóa việc xử lý hình ảnh SVG như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các tệp SVG lớn bằng Aspose.Imaging?**
-   - Sử dụng các biện pháp quản lý trí nhớ hiệu quả, chẳng hạn như vứt bỏ đồ vật ngay sau khi sử dụng.
-2. **Aspose.Imaging có thể chuyển đổi các định dạng vector khác không?**
-   - Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm EMF và WMF.
-3. **Những hạn chế về giấy phép đối với Aspose.Imaging là gì?**
-   - Bản dùng thử miễn phí có một số hạn chế; bản dùng thử tạm thời hoặc đã mua sẽ loại bỏ những hạn chế này.
-4. **Làm thế nào để tối ưu hóa chất lượng đầu ra PNG?**
-   - Điều chỉnh `PngOptions` các thiết lập như độ phân giải và độ sâu màu khi cần thiết.
-5. **Có hỗ trợ xử lý hàng loạt hình ảnh không?**
-   - Có, bạn có thể tự động chuyển đổi bằng cách sử dụng vòng lặp và tác vụ song song trong .NET.
+
+**Làm thế nào để xử lý các tệp SVG lớn bằng Aspose.Imaging?**  
+Sử dụng các biện pháp quản lý trí nhớ hiệu quả, chẳng hạn như vứt bỏ đồ vật ngay sau khi sử dụng.
+
+**Aspose.Imaging có thể chuyển đổi các định dạng vector khác không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm EMF và WMF.
+
+**Những hạn chế về giấy phép đối với Aspose.Imaging là gì?**  
+Bản dùng thử miễn phí có một số hạn chế; bản dùng thử tạm thời hoặc đã mua sẽ loại bỏ những hạn chế này.
+
+**Làm thế nào để tối ưu hóa chất lượng đầu ra PNG?**  
+Điều chỉnh `PngOptions` các thiết lập như độ phân giải và độ sâu màu khi cần thiết.
+
+**Có hỗ trợ xử lý hàng loạt hình ảnh không?**  
+Có, bạn có thể tự động chuyển đổi bằng cách sử dụng vòng lặp và tác vụ song song trong .NET.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)

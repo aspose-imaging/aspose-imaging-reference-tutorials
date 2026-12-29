@@ -135,16 +135,21 @@ Je beheerst nu de basisprincipes van het laden en converteren van SVG-afbeelding
 Probeer deze oplossing vandaag nog uit in uw projecten en ontdek hoe het de verwerking van SVG-afbeeldingen vereenvoudigt!
 
 ## FAQ-sectie
-1. **Hoe verwerk ik grote SVG-bestanden met Aspose.Imaging?**
-   - Maak gebruik van efficiënte geheugenbeheermethoden, zoals het direct weggooien van voorwerpen na gebruik.
-2. **Kan Aspose.Imaging andere vectorformaten converteren?**
-   - Ja, het ondersteunt verschillende formaten, waaronder EMF en WMF.
-3. **Wat zijn de licentiebeperkingen voor Aspose.Imaging?**
-   - De gratis proefperiode kent beperkingen. Deze beperkingen worden opgeheven met een gekochte of tijdelijke licentie.
-4. **Hoe kan ik de kwaliteit van PNG-uitvoer optimaliseren?**
-   - Aanpassen `PngOptions` instellingen zoals resolutie en kleurdiepte indien nodig.
-5. **Is er ondersteuning voor batchverwerking van afbeeldingen?**
-   - Ja, u kunt conversies automatiseren met behulp van lussen en taakparallellisme in .NET.
+
+**Hoe verwerk ik grote SVG-bestanden met Aspose.Imaging?**  
+Maak gebruik van efficiënte geheugenbeheermethoden, zoals het direct weggooien van voorwerpen na gebruik.
+
+**Kan Aspose.Imaging andere vectorformaten converteren?**  
+Ja, het ondersteunt verschillende formaten, waaronder EMF en WMF.
+
+**Wat zijn de licentiebeperkingen voor Aspose.Imaging?**  
+De gratis proefperiode kent beperkingen. Deze beperkingen worden opgeheven met een gekochte of tijdelijke licentie.
+
+**Hoe kan ik de kwaliteit van PNG-uitvoer optimaliseren?**  
+Aanpassen `PngOptions` instellingen zoals resolutie en kleurdiepte indien nodig.
+
+**Is er ondersteuning voor batchverwerking van afbeeldingen?**  
+Ja, u kunt conversies automatiseren met behulp van lussen en taakparallellisme in .NET.
 
 ## Bronnen
 - [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/)

@@ -155,20 +155,20 @@ Explore other features of Aspose.Imaging or integrate it into your existing proj
 
 ## FAQ Section (H2)
 
-1. **How do I obtain a temporary license for Aspose.Imaging?**
-   - Visit [Aspose's Temporary License Page](https://purchase.aspose.com/temporary-license/) to request one.
+**How do I obtain a temporary license for Aspose.Imaging?**  
+Visit [Aspose's Temporary License Page](https://purchase.aspose.com/temporary-license/) to request one.
 
-2. **Can I use this library with other image formats besides TIFF?**
-   - Yes, Aspose.Imaging supports a wide range of image formats including JPEG, PNG, and BMP.
+**Can I use this library with other image formats besides TIFF?**  
+Yes, Aspose.Imaging supports a wide range of image formats including JPEG, PNG, and BMP.
 
-3. **What should I do if my application runs out of memory while processing images?**
-   - Increase your JVM's heap size or optimize your code to handle large files more efficiently.
+**What should I do if my application runs out of memory while processing images?**  
+Increase your JVM's heap size or optimize your code to handle large files more efficiently.
 
-4. **Is there support for concurrent image processing?**
-   - Aspose.Imaging is thread-safe, allowing you to process multiple images concurrently.
+**Is there support for concurrent image processing?**  
+Aspose.Imaging is thread-safe, allowing you to process multiple images concurrently.
 
-5. **How can I contribute to the Aspose.Imaging project?**
-   - Explore the [Aspose.Imaging GitHub Repository](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) for contributing opportunities.
+**How can I contribute to the Aspose.Imaging project?**  
+Explore the [Aspose.Imaging GitHub Repository](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) for contributing opportunities.
 
 ## Resources
 

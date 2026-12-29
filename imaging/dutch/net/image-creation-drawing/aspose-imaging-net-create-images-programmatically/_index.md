@@ -156,16 +156,20 @@ Klaar om deze technieken uit te proberen? Implementeer ze in je volgende project
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Imaging voor .NET gebruikt?**
-   - Het wordt gebruikt voor het programmatisch maken, bewerken en converteren van afbeeldingen in .NET-toepassingen.
-2. **Hoe installeer ik Aspose.Imaging in mijn .NET-project?**
-   - Gebruik de .NET CLI of Package Manager met `dotnet add package Aspose.Imaging` of `Install-Package Aspose.Imaging`.
-3. **Kan ik met Aspose.Imaging aangepaste vormen in afbeeldingen maken?**
-   - Ja, u kunt verschillende vormen, zoals ellipsen en polygonen, tekenen met het Graphics-object.
-4. **Wat zijn de voordelen van het gebruik van een verlooppenseel bij beeldverwerking?**
-   - Verlooppenselen zorgen voor visuele interesse en diepte in afbeeldingen door kleuren vloeiend te laten overvloeien.
-5. **Hoe beheer ik licenties voor Aspose.Imaging?**
-   - Ontvang een gratis proefversie, een tijdelijke licentie of koop een volledige licentie, afhankelijk van uw behoeften.
+**Waarvoor wordt Aspose.Imaging voor .NET gebruikt?**  
+Het wordt gebruikt voor het programmatisch maken, bewerken en converteren van afbeeldingen in .NET-toepassingen.
+
+**Hoe installeer ik Aspose.Imaging in mijn .NET-project?**  
+Gebruik de .NET CLI of Package Manager met `dotnet add package Aspose.Imaging` of `Install-Package Aspose.Imaging`.
+
+**Kan ik met Aspose.Imaging aangepaste vormen in afbeeldingen maken?**  
+Ja, u kunt verschillende vormen, zoals ellipsen en polygonen, tekenen met het Graphics-object.
+
+**Wat zijn de voordelen van het gebruik van een verlooppenseel bij beeldverwerking?**  
+Verlooppenselen zorgen voor visuele interesse en diepte in afbeeldingen door kleuren vloeiend te laten overvloeien.
+
+**Hoe beheer ik licenties voor Aspose.Imaging?**  
+Ontvang een gratis proefversie, een tijdelijke licentie of koop een volledige licentie, afhankelijk van uw behoeften.
 
 ## Bronnen
 

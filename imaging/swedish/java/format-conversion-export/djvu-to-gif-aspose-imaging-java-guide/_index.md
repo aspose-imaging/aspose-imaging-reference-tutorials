@@ -229,20 +229,20 @@ Du har nu en komplett, produktionsklar metod för att konvertera DjVu‑filer ti
 
 ## FAQ‑avsnitt
 
-1. **Vad används Aspose.Imaging för Java till?**  
-   Det är ett bibliotek designat för avancerad bildbehandling och konverteringsuppgifter över flera filformat.
+**Vad används Aspose.Imaging för Java till?**  
+Det är ett bibliotek designat för avancerad bildbehandling och konverteringsuppgifter över flera filformat.
 
-2. **Hur kan jag få en gratis provlicens för Aspose.Imaging?**  
-   Besök [Aspose website](https://purchase.aspose.com/temporary-license/) för att ansöka om en tillfällig licens.
+**Hur kan jag få en gratis provlicens för Aspose.Imaging?**  
+Besök [Aspose website](https://purchase.aspose.com/temporary-license/) för att ansöka om en tillfällig licens.
 
-3. **Vilka är vanliga problem vid bildkonvertering med Aspose.Imaging?**  
-   Vanliga utmaningar inkluderar hantering av minnesanvändning och att säkerställa korrekt installation av beroenden.
+**Vilka är vanliga problem vid bildkonvertering med Aspose.Imaging?**  
+Vanliga utmaningar inkluderar hantering av minnesanvändning och att säkerställa korrekt installation av beroenden.
 
-4. **Kan jag konvertera andra bildformat med Aspose.Imaging?**  
-   Ja, det stöder ett brett spektrum av bildfilformat utöver DjVu och GIF.
+**Kan jag konvertera andra bildformat med Aspose.Imaging?**  
+Ja, det stöder ett brett spektrum av bildfilformat utöver DjVu och GIF.
 
-5. **Var kan jag hitta mer detaljerad dokumentation om Aspose.Imaging‑funktioner?**  
-   Detaljerad information finns i [Aspose.Imaging for Java Documentation](https://reference.aspose.com/imaging/java/).
+**Var kan jag hitta mer detaljerad dokumentation om Aspose.Imaging‑funktioner?**  
+Detaljerad information finns i [Aspose.Imaging for Java Documentation](https://reference.aspose.com/imaging/java/).
 
 **Ytterligare frågor**
 

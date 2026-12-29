@@ -105,16 +105,22 @@ Các tính năng này có thể tích hợp liền mạch vào nhiều hệ th�
 Trong hướng dẫn này, bạn đã học cách tận dụng Aspose.Imaging cho .NET để tải và lưu trữ hình ảnh hiệu quả trong khi áp dụng nhị phân ngưỡng Otsu. Các kỹ thuật này cải thiện cả hiệu suất và độ rõ nét của hình ảnh trong ứng dụng của bạn.
 Để khám phá thêm, hãy tìm hiểu tài liệu mở rộng của Aspose.Imaging hoặc thử nghiệm các tính năng xử lý hình ảnh khác có sẵn trong thư viện.
 ## Phần Câu hỏi thường gặp
-**1. Aspose.Imaging dành cho .NET là gì?**
+
+**1. Aspose.Imaging dành cho .NET là gì?**  
 Aspose.Imaging for .NET là một thư viện mạnh mẽ được thiết kế để xử lý hiệu quả nhiều tác vụ xử lý hình ảnh khác nhau trong các ứng dụng .NET.
-**2. Làm thế nào để lưu trữ hình ảnh bằng Aspose.Imaging?**
+
+**2. Làm thế nào để lưu trữ hình ảnh bằng Aspose.Imaging?**  
 Kiểm tra xem hình ảnh có được lưu vào bộ nhớ đệm không `IsCached` và sử dụng `CacheData()` để lưu trữ tạm thời.
-**3. Ngưỡng Otsu có tác dụng gì?**
+
+**3. Ngưỡng Otsu có tác dụng gì?**  
 Ngưỡng Otsu chuyển đổi hình ảnh thang độ xám thành định dạng nhị phân, tăng cường độ tương phản để phân tích tốt hơn.
-**4. Tôi có thể áp dụng nhị phân hóa cho hình ảnh không phải thang độ xám không?**
+
+**4. Tôi có thể áp dụng nhị phân hóa cho hình ảnh không phải thang độ xám không?**  
 Có, nhưng trước tiên chúng phải được chuyển đổi sang thang độ xám bằng chức năng chuyển đổi của Aspose.Imaging.
-**5. Lợi ích của việc sử dụng hình ảnh lưu trữ trong ứng dụng .NET là gì?**
+
+**5. Lợi ích của việc sử dụng hình ảnh lưu trữ trong ứng dụng .NET là gì?**  
 Bộ nhớ đệm giúp giảm thời gian tải và sử dụng tài nguyên, cải thiện đáng kể hiệu suất ứng dụng.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Imaging cho .NET](https://reference.aspose.com/imaging/net/)
 - **Tải về**: [Phát hành Aspose.Imaging cho .NET](https://releases.aspose.com/imaging/net/)

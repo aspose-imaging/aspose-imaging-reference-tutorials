@@ -181,20 +181,20 @@ Hãy thử nghiệm với nhiều định dạng hình ảnh khác nhau và khá
 
 ## Phần Câu hỏi thường gặp
 
-**Q1: Tôi có thể sử dụng Aspose.Imaging cho các định dạng hình ảnh khác không?**
-- Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh khác nhau ngoài DICOM và PNG.
+**Tôi có thể sử dụng Aspose.Imaging cho các định dạng hình ảnh khác không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh khác nhau ngoài DICOM và PNG.
 
-**Câu hỏi 2: Tôi phải xử lý lỗi khi tải hình ảnh như thế nào?**
-- Sử dụng khối try-catch để quản lý các ngoại lệ trong quá trình tải hình ảnh một cách hiệu quả.
+**Câu hỏi 2: Tôi phải xử lý lỗi khi tải hình ảnh như thế nào?**  
+Sử dụng khối try-catch để quản lý các ngoại lệ trong quá trình tải hình ảnh một cách hiệu quả.
 
-**Câu hỏi 3: Có hỗ trợ xử lý hàng loạt tệp DICOM không?**
-- Xử lý hàng loạt có thể được thực hiện bằng cách lặp qua một thư mục các tệp DICOM bằng các kỹ thuật xử lý tệp Java chuẩn.
+**Câu hỏi 3: Có hỗ trợ xử lý hàng loạt tệp DICOM không?**  
+Xử lý hàng loạt có thể được thực hiện bằng cách lặp qua một thư mục các tệp DICOM bằng các kỹ thuật xử lý tệp Java chuẩn.
 
-**Câu hỏi 4: Chi phí cấp phép cho Aspose.Imaging là bao nhiêu?**
-- Chi tiết cấp phép và thông tin giá cả có thể được tìm thấy trên [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
+**Câu hỏi 4: Chi phí cấp phép cho Aspose.Imaging là bao nhiêu?**  
+Chi tiết cấp phép và thông tin giá cả có thể được tìm thấy trên [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
 
-**Câu hỏi 5: Có yêu cầu hệ thống nào để chạy Aspose.Imaging không?**
-- Đảm bảo bạn đã cài đặt JDK tương thích. Không có ràng buộc cụ thể nào về hệ điều hành, giúp nó linh hoạt trên nhiều nền tảng khác nhau.
+**Câu hỏi 5: Có yêu cầu hệ thống nào để chạy Aspose.Imaging không?**  
+Đảm bảo bạn đã cài đặt JDK tương thích. Không có ràng buộc cụ thể nào về hệ điều hành, giúp nó linh hoạt trên nhiều nền tảng khác nhau.
 
 ## Tài nguyên
 

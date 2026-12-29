@@ -183,20 +183,20 @@ class SinglePageRasterizationOptionsCreator {
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Imaging for Java？**  
-   它是一個用於在 Java 應用程式中處理和操作圖像的強大庫，支援各種格式和操作。
+**什麼是 Aspose.Imaging for Java？**  
+它是一個用於在 Java 應用程式中處理和操作圖像的強大庫，支援各種格式和操作。
 
-2. **如何在我的專案中設定 Aspose.Imaging？**  
-   使用前面所示的 Maven 或 Gradle 相依性將其無縫整合到您的建置流程中。
+**如何在我的專案中設定 Aspose.Imaging？**  
+使用前面所示的 Maven 或 Gradle 相依性將其無縫整合到您的建置流程中。
 
-3. **我可以在沒有許可證的情況下使用 Aspose.Imaging 嗎？**  
-   是的，您可以從免費試用開始，但要獲得完整功能，請考慮取得臨時或永久許可證。
+**我可以在沒有許可證的情況下使用 Aspose.Imaging 嗎？**  
+是的，您可以從免費試用開始，但要獲得完整功能，請考慮取得臨時或永久許可證。
 
-4. **什麼是向量多頁圖像？**  
-   這些是包含多頁向量圖形的圖像文件，通常用於需要可擴展性的文檔和插圖。
+**什麼是向量多頁圖像？**  
+這些是包含多頁向量圖形的圖像文件，通常用於需要可擴展性的文檔和插圖。
 
-5. **建立光柵化選項時如何處理異常？**  
-   使用 try-catch 區塊來管理 `InstantiationException` 和 `IllegalAccessException`，確保您的應用程式保持穩健。
+**建立光柵化選項時如何處理異常？**  
+使用 try-catch 區塊來管理 `InstantiationException` 和 `IllegalAccessException`，確保您的應用程式保持穩健。
 
 ## 資源
 

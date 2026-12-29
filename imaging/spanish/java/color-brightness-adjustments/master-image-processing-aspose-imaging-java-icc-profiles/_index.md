@@ -166,23 +166,6 @@ Ahora sabe **cómo usar Aspose.Imaging para Java** para cargar JPEG y **aplicar 
 
 ¡Feliz codificación!
 
-## Sección de preguntas frecuentes
-
-1. **¿Qué es un perfil ICC?**  
-   - Un perfil ICC es un conjunto de datos que caracteriza un dispositivo de entrada o salida de color, garantizando una reproducción de color consistente en diferentes dispositivos.
-
-2. **¿Puedo usar Aspose.Imaging para procesamiento por lotes de imágenes?**  
-   - Sí, Aspose.Imaging admite operaciones por lotes, lo que le permite procesar múltiples imágenes simultáneamente.
-
-3. **¿Cómo manejo excepciones al cargar imágenes?**  
-   - Utilice bloques try‑catch para gestionar excepciones específicas como `FileNotFoundException` y asegúrese de que su código falle de manera controlada.
-
-4. **¿Existe una diferencia de rendimiento entre los perfiles RGB y CMYK?**  
-   - La diferencia es mínima; ambos están optimizados para sus casos de uso respectivos (visualización vs. impresión).
-
-5. **¿Puedo combinar varios perfiles ICC en una sola imagen?**  
-   - Normalmente, una imagen contiene **o** un perfil RGB **o** un perfil CMYK a la vez para mantener la precisión del color.
-
 ## Preguntas frecuentes
 
 **P: ¿Necesito una licencia de pago para uso en producción?**  
@@ -196,6 +179,21 @@ R: Utilice `ImageOptions` para cargar solo las capas necesarias y siempre libere
 
 **P: ¿Puedo incrustar perfiles RGB y CMYK en el mismo archivo?**  
 R: No—una imagen debe contener un único perfil que coincida con el medio de salida previsto.
+
+**P: ¿Qué es un perfil ICC?**  
+R: Un perfil ICC es un conjunto de datos que caracteriza un dispositivo de entrada o salida de color, garantizando una reproducción de color consistente en diferentes dispositivos.
+
+**P: ¿Puedo usar Aspose.Imaging para procesamiento por lotes de imágenes?**  
+R: Sí, Aspose.Imaging admite operaciones por lotes, lo que le permite procesar múltiples imágenes simultáneamente.
+
+**P: ¿Cómo manejo excepciones al cargar imágenes?**  
+R: Utilice bloques try‑catch para gestionar excepciones específicas como `FileNotFoundException` y asegúrese de que su código falle de manera controlada.
+
+**P: ¿Existe una diferencia de rendimiento entre los perfiles RGB y CMYK?**  
+R: La diferencia es mínima; ambos están optimizados para sus casos de uso respectivos (visualización vs. impresión).
+
+**P: ¿Puedo combinar varios perfiles ICC en una sola imagen?**  
+R: Normalmente, una imagen contiene **o** un perfil RGB **o** un perfil CMYK a la vez para mantener la precisión del color.
 
 ## Recursos
 

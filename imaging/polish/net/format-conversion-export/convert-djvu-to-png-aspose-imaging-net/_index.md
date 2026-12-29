@@ -131,16 +131,21 @@ Opanowałeś już umiejętność ładowania obrazów DJVU i konwertowania ich st
 **Wezwanie do działania**:Wdróż to rozwiązanie w swoim projekcie i podziel się swoimi doświadczeniami lub pytaniami na forach społecznościowych!
 
 ## Sekcja FAQ
-1. **Czym jest plik DJVU?**
-   - Format przechowywania zeskanowanych dokumentów, umożliwiający efektywną kompresję i przechowywanie danych wielostronicowych.
-2. **Czy mogę od razu przekonwertować cały dokument DJVU do formatu PNG?**
-   - Tak, przechodząc przez wszystkie strony, jak pokazano powyżej.
-3. **Jak mogę dostosować jakość plików wyjściowych PNG?**
-   - Modyfikować `PngOptions` właściwości takie jak `CompressionLevel` I `ColorType`.
-4. **A co, jeśli moja aplikacja musi obsługiwać inne formaty, takie jak PDF lub TIFF?**
-   - Aspose.Imaging obsługuje szeroką gamę formatów, w tym PDF i TIFF.
-5. **Gdzie mogę znaleźć bardziej szczegółową dokumentację Aspose.Imaging dla .NET?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/imaging/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+
+**Czym jest plik DJVU?**  
+Format przechowywania zeskanowanych dokumentów, umożliwiający efektywną kompresję i przechowywanie danych wielostronicowych.
+
+**Czy mogę od razu przekonwertować cały dokument DJVU do formatu PNG?**  
+Tak, przechodząc przez wszystkie strony, jak pokazano powyżej.
+
+**Jak mogę dostosować jakość plików wyjściowych PNG?**  
+Modyfikować `PngOptions` właściwości takie jak `CompressionLevel` I `ColorType`.
+
+**A co, jeśli moja aplikacja musi obsługiwać inne formaty, takie jak PDF lub TIFF?**  
+Aspose.Imaging obsługuje szeroką gamę formatów, w tym PDF i TIFF.
+
+**Gdzie mogę znaleźć bardziej szczegółową dokumentację Aspose.Imaging dla .NET?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/imaging/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - **Dokumentacja**:Odkryj w [Dokumenty obrazowania Aspose](https://reference.aspose.com/imaging/net/).

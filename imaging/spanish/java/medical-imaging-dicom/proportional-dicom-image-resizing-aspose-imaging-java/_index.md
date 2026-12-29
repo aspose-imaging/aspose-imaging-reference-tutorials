@@ -177,20 +177,20 @@ En esta guía, hemos explorado cómo cargar y redimensionar imágenes DICOM prop
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la mejor manera de garantizar un cambio de tamaño de imagen de alta calidad?**
-   - Utilice métodos como `AdaptiveResample` para una mejor retención de la calidad.
-   
-2. **¿Cómo puedo manejar archivos DICOM grandes de manera eficiente?**
-   - Administre la memoria con cuidado, utilice técnicas de carga y guardado eficientes y considere el procesamiento por lotes.
+**¿Cuál es la mejor manera de garantizar un cambio de tamaño de imagen de alta calidad?**  
+Utilice métodos como `AdaptiveResample` para una mejor retención de la calidad.
 
-3. **¿Puede Aspose.Imaging cambiar el tamaño de imágenes que no sean DICOM?**
-   - Sí, admite varios formatos, incluidos JPEG, PNG, TIFF, etc.
+**¿Cómo puedo manejar archivos DICOM grandes de manera eficiente?**  
+Administre la memoria con cuidado, utilice técnicas de carga y guardado eficientes y considere el procesamiento por lotes.
 
-4. **¿Cuáles son las opciones de licencia para Aspose.Imaging?**
-   - Las opciones incluyen una prueba gratuita, licencias temporales para evaluación y licencias de compra completas.
+**¿Puede Aspose.Imaging cambiar el tamaño de imágenes que no sean DICOM?**  
+Sí, admite varios formatos, incluidos JPEG, PNG, TIFF, etc.
 
-5. **¿Dónde puedo encontrar documentación detallada sobre las funciones de Aspose.Imaging?**
-   - Visita [Documentación de Java de Aspose.Imaging](https://reference.aspose.com/imaging/java/).
+**¿Cuáles son las opciones de licencia para Aspose.Imaging?**  
+Las opciones incluyen una prueba gratuita, licencias temporales para evaluación y licencias de compra completas.
+
+**¿Dónde puedo encontrar documentación detallada sobre las funciones de Aspose.Imaging?**  
+Visita [Documentación de Java de Aspose.Imaging](https://reference.aspose.com/imaging/java/).
 
 ## Recursos
 

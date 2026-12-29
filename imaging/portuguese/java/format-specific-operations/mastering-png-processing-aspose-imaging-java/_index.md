@@ -175,20 +175,20 @@ Pronto para aprimorar suas habilidades? Experimente implementar essas soluções
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Imaging para Java?**
-   - Ele fornece um conjunto abrangente de ferramentas de processamento de imagem, incluindo conversão de formato, edição e marca d'água.
+**Para que é usado o Aspose.Imaging para Java?**  
+Ele fornece um conjunto abrangente de ferramentas de processamento de imagem, incluindo conversão de formato, edição e marca d'água.
 
-2. **Como obtenho uma licença de teste gratuita para o Aspose.Imaging?**
-   - Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária para fins de avaliação.
+**Como obtenho uma licença de teste gratuita para o Aspose.Imaging?**  
+Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária para fins de avaliação.
 
-3. **O Aspose.Imaging pode lidar com outros formatos além de PNG?**
-   - Sim, ele suporta uma ampla variedade de formatos de imagem, incluindo JPEG, TIFF, GIF e BMP.
+**O Aspose.Imaging pode lidar com outros formatos além de PNG?**  
+Sim, ele suporta uma ampla variedade de formatos de imagem, incluindo JPEG, TIFF, GIF e BMP.
 
-4. **Quais são alguns problemas comuns ao carregar imagens com o Aspose.Imaging?**
-   - Verifique se o caminho do arquivo está correto e se você tem as permissões de leitura necessárias para o diretório.
+**Quais são alguns problemas comuns ao carregar imagens com o Aspose.Imaging?**  
+Verifique se o caminho do arquivo está correto e se você tem as permissões de leitura necessárias para o diretório.
 
-5. **Como posso otimizar o desempenho ao processar imagens grandes?**
-   - Considere usar práticas eficientes de gerenciamento de memória e aproveitar multithreading sempre que possível.
+**Como posso otimizar o desempenho ao processar imagens grandes?**  
+Considere usar práticas eficientes de gerenciamento de memória e aproveitar multithreading sempre que possível.
 
 ## Recursos
 

@@ -156,16 +156,20 @@ Készen állsz kipróbálni ezeket a technikákat? Alkalmazd őket a következő
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Imaging for .NET-et?**
-   - .NET alkalmazásokon belüli programozott képek létrehozására, szerkesztésére és konvertálására használják.
-2. **Hogyan telepíthetem az Aspose.Imaging-et a .NET projektembe?**
-   - Használja a .NET CLI-t vagy a csomagkezelőt a következőkkel: `dotnet add package Aspose.Imaging` vagy `Install-Package Aspose.Imaging`.
-3. **Létrehozhatok egyéni alakzatokat képeken az Aspose.Imaging segítségével?**
-   - Igen, a Graphics objektummal különféle alakzatokat, például ellipsziseket és sokszögeket rajzolhatsz.
-4. **Milyen előnyei vannak a színátmenetes ecset használatának a képfeldolgozásban?**
-   - A színátmenetes ecsetek vizuális érdekességet és mélységet adnak a grafikáknak a színek simább keverésével.
-5. **Hogyan kezelhetem az Aspose.Imaging licenceit?**
-   - Igényeitől függően ingyenes próbaverziót, ideiglenes licencet vagy teljes licencet szerezhet be.
+**Mire használják az Aspose.Imaging for .NET-et?**  
+.NET alkalmazásokon belüli programozott képek létrehozására, szerkesztésére és konvertálására használják.
+
+**Hogyan telepíthetem az Aspose.Imaging-et a .NET projektembe?**  
+Használja a .NET CLI-t vagy a csomagkezelőt a következőkkel: `dotnet add package Aspose.Imaging` vagy `Install-Package Aspose.Imaging`.
+
+**Létrehozhatok egyéni alakzatokat képeken az Aspose.Imaging segítségével?**  
+Igen, a Graphics objektummal különféle alakzatokat, például ellipsziseket és sokszögeket rajzolhatsz.
+
+**Milyen előnyei vannak a színátmenetes ecset használatának a képfeldolgozásban?**  
+A színátmenetes ecsetek vizuális érdekességet és mélységet adnak a grafikáknak a színek simább keverésével.
+
+**Hogyan kezelhetem az Aspose.Imaging licenceit?**  
+Igényeitől függően ingyenes próbaverziót, ideiglenes licencet vagy teljes licencet szerezhet be.
 
 ## Erőforrás
 

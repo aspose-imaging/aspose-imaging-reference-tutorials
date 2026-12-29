@@ -186,20 +186,20 @@ Prochaines étapes :
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging pour Java ?**
-   - Une bibliothèque complète qui prend en charge divers formats d'image, permettant aux développeurs de traiter les images par programmation dans les applications Java.
+**Qu'est-ce qu'Aspose.Imaging pour Java ?**  
+Une bibliothèque complète qui prend en charge divers formats d'image, permettant aux développeurs de traiter les images par programmation dans les applications Java.
 
-2. **Puis-je convertir d’autres types de fichiers à l’aide d’Aspose.Imaging ?**
-   - Oui, Aspose.Imaging prend en charge une large gamme de formats, notamment JPEG, TIFF, BMP, etc.
+**Puis-je convertir d’autres types de fichiers à l’aide d’Aspose.Imaging ?**  
+Oui, Aspose.Imaging prend en charge une large gamme de formats, notamment JPEG, TIFF, BMP, etc.
 
-3. **Aspose.Imaging est-il adapté aux projets à grande échelle ?**
-   - Absolument ! Il est conçu pour gérer efficacement des tâches de traitement d'images complexes.
+**Aspose.Imaging est-il adapté aux projets à grande échelle ?**  
+Absolument ! Il est conçu pour gérer efficacement des tâches de traitement d'images complexes.
 
-4. **Comment gérer les exceptions dans le traitement d'images avec Aspose.Imaging ?**
-   - Utilisez des blocs try-catch autour de vos opérations d’image pour gérer les exceptions avec élégance.
+**Comment gérer les exceptions dans le traitement d'images avec Aspose.Imaging ?**  
+Utilisez des blocs try-catch autour de vos opérations d’image pour gérer les exceptions avec élégance.
 
-5. **Où puis-je trouver plus de ressources sur Aspose.Imaging pour Java ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/imaging/java/) et leur forum de soutien pour des guides complets et une assistance communautaire.
+**Où puis-je trouver plus de ressources sur Aspose.Imaging pour Java ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/imaging/java/) et leur forum de soutien pour des guides complets et une assistance communautaire.
 
 ## Ressources
 

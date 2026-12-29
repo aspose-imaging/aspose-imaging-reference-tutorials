@@ -137,20 +137,20 @@ Ready to implement these solutions in your own project? Start experimenting with
 
 ## FAQ Section
 
-**Q1: How do I set up Aspose.Imaging on a Mac?**
-- A: You can use .NET Core, which is cross-platform, allowing you to run Aspose.Imaging on macOS as well.
+**Q1: How do I set up Aspose.Imaging on a Mac?**  
+You can use .NET Core, which is cross-platform, allowing you to run Aspose.Imaging on macOS as well.
 
-**Q2: Can Aspose.Imaging handle large images efficiently?**
-- A: Yes, with proper caching and memory management, it handles large images effectively.
+**Q2: Can Aspose.Imaging handle large images efficiently?**  
+Yes, with proper caching and memory management, it handles large images effectively.
 
-**Q3: Is there a limit to the number of image transformations I can perform?**
-- A: There's no set limit; however, performance may vary based on your system resources.
+**Q3: Is there a limit to the number of image transformations I can perform?**  
+There's no set limit; however, performance may vary based on your system resources.
 
-**Q4: How do I get support if I run into issues with Aspose.Imaging?**
-- A: You can reach out through their official support forum for assistance.
+**Q4: How do I get support if I run into issues with Aspose.Imaging?**  
+You can reach out through their official support forum for assistance.
 
-**Q5: What are some common pitfalls when using Aspose.Imaging for .NET?**
-- A: Not caching frequently accessed images or failing to manage memory properly can lead to performance issues.
+**Q5: What are some common pitfalls when using Aspose.Imaging for .NET?**  
+Not caching frequently accessed images or failing to manage memory properly can lead to performance issues.
 
 ## Resources
 For more detailed information and resources, check the following:

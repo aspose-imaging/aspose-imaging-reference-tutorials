@@ -131,20 +131,20 @@ In questo tutorial, abbiamo esplorato come aprire ed elaborare immagini utilizza
 
 ## Sezione FAQ
 
-1. **Qual è il vantaggio principale dell'utilizzo di flussi per aprire le immagini?**
-   - I flussi consentono l'elaborazione diretta senza archiviazione intermedia, risparmiando tempo e risorse.
-   
-2. **Posso usare Aspose.Imaging con altri framework Java come Spring Boot?**
-   - Sì, l'integrazione di Aspose.Imaging in un'applicazione Spring Boot segue le pratiche standard di gestione delle dipendenze.
+**Qual è il vantaggio principale dell'utilizzo di flussi per aprire le immagini?**  
+I flussi consentono l'elaborazione diretta senza archiviazione intermedia, risparmiando tempo e risorse.
 
-3. **Come gestire file di immagini di grandi dimensioni in ambienti con limitazioni di memoria?**
-   - Utilizzare flussi bufferizzati ed elaborare le immagini in blocchi per ottimizzare l'utilizzo della memoria.
+**Posso usare Aspose.Imaging con altri framework Java come Spring Boot?**  
+Sì, l'integrazione di Aspose.Imaging in un'applicazione Spring Boot segue le pratiche standard di gestione delle dipendenze.
 
-4. **Quali sono i formati immagine supportati da Aspose.Imaging per Java?**
-   - Aspose.Imaging supporta un'ampia gamma di formati, tra cui BMP, JPEG, PNG, GIF, TIFF e altri.
+**Come gestire file di immagini di grandi dimensioni in ambienti con limitazioni di memoria?**  
+Utilizzare flussi bufferizzati ed elaborare le immagini in blocchi per ottimizzare l'utilizzo della memoria.
 
-5. **È possibile modificare un'immagine prima di salvarla sul disco?**
-   - Assolutamente! Usa i metodi di manipolazione di Aspose.Imaging per modificare le immagini dopo averle caricate dai flussi.
+**Quali sono i formati immagine supportati da Aspose.Imaging per Java?**  
+Aspose.Imaging supporta un'ampia gamma di formati, tra cui BMP, JPEG, PNG, GIF, TIFF e altri.
+
+**È possibile modificare un'immagine prima di salvarla sul disco?**  
+Assolutamente! Usa i metodi di manipolazione di Aspose.Imaging per modificare le immagini dopo averle caricate dai flussi.
 
 ## Risorse
 

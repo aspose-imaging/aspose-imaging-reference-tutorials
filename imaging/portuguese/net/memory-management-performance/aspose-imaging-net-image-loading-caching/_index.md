@@ -112,20 +112,21 @@ Agora você domina os conceitos básicos de carregamento e cache de imagens com 
 Pronto para dar o próximo passo? Experimente implementar esta solução no seu projeto hoje mesmo!
 
 ## Seção de perguntas frequentes
-**T1: Como instalo o Aspose.Imaging para .NET?**
-- Use o Gerenciador de Pacotes NuGet ou o .NET CLI, conforme mostrado acima.
 
-**P2: O que é cache de imagem e por que ele é importante?**
-- O armazenamento em cache de imagens reduz o tempo de carregamento ao armazenar dados na memória para acesso rápido, melhorando o desempenho do aplicativo.
+**Como instalo o Aspose.Imaging para .NET?**  
+Use o Gerenciador de Pacotes NuGet ou o .NET CLI, conforme mostrado acima.
 
-**T3: Posso usar o Aspose.Imaging com aplicativos ASP.NET?**
-- Sim, ele se integra perfeitamente para manipular imagens em plataformas web.
+**O que é cache de imagem e por que ele é importante?**  
+O armazenamento em cache de imagens reduz o tempo de carregamento ao armazenar dados na memória para acesso rápido, melhorando o desempenho do aplicativo.
 
-**P4: O que devo fazer se minha imagem não estiver carregando corretamente?**
-- Verifique novamente os caminhos dos arquivos e certifique-se de que o formato da imagem é suportado pelo Aspose.Imaging.
+**Posso usar o Aspose.Imaging com aplicativos ASP.NET?**  
+Sim, ele se integra perfeitamente para manipular imagens em plataformas web.
 
-**P5: Como posso otimizar o uso de memória no .NET com Aspose.Imaging?**
-- Descarte as imagens adequadamente usando `Dispose` ou dentro de um `using` bloco para gerenciar recursos de forma eficiente.
+**O que devo fazer se minha imagem não estiver carregando corretamente?**  
+Verifique novamente os caminhos dos arquivos e certifique-se de que o formato da imagem é suportado pelo Aspose.Imaging.
+
+**Como posso otimizar o uso de memória no .NET com Aspose.Imaging?**  
+Descarte as imagens adequadamente usando `Dispose` ou dentro de um `using` bloco para gerenciar recursos de forma eficiente.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/net/)

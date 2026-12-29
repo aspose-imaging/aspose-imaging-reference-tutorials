@@ -214,20 +214,20 @@ Bạn đã học cách tận dụng thư viện Aspose.Imaging để vẽ các �
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để bắt đầu sử dụng Aspose.Imaging cho Java?**
-   - Bắt đầu bằng cách thiết lập môi trường với các thư viện cần thiết và xin giấy phép để sử dụng đầy đủ chức năng.
+**Làm thế nào để bắt đầu sử dụng Aspose.Imaging cho Java?**  
+Bắt đầu bằng cách thiết lập môi trường với các thư viện cần thiết và xin giấy phép để sử dụng đầy đủ chức năng.
 
-2. **Tôi có thể vẽ các hình dạng phức tạp bằng Aspose.Imaging không?**
-   - Có, bạn có thể sử dụng `EmfRecorderGraphics2D` để tạo ra những thiết kế phức tạp với nhiều kiểu dáng và hoa văn khác nhau.
+**Tôi có thể vẽ các hình dạng phức tạp bằng Aspose.Imaging không?**  
+Có, bạn có thể sử dụng `EmfRecorderGraphics2D` để tạo ra những thiết kế phức tạp với nhiều kiểu dáng và hoa văn khác nhau.
 
-3. **Một số vấn đề thường gặp khi vẽ đồ họa là gì?**
-   - Các vấn đề thường gặp bao gồm cài đặt bút không đúng hoặc kích thước canvas không được định cấu hình đúng. Đảm bảo tất cả các thông số đều khớp với thông số thiết kế của bạn.
+**Một số vấn đề thường gặp khi vẽ đồ họa là gì?**  
+Các vấn đề thường gặp bao gồm cài đặt bút không đúng hoặc kích thước canvas không được định cấu hình đúng. Đảm bảo tất cả các thông số đều khớp với thông số thiết kế của bạn.
 
-4. **Làm thế nào để lưu đồ họa của tôi dưới dạng PDF?**
-   - Sử dụng `EmfImage.save()` phương pháp với các tùy chọn phù hợp để xuất tác phẩm nghệ thuật của bạn ở nhiều định dạng khác nhau.
+**Làm thế nào để lưu đồ họa của tôi dưới dạng PDF?**  
+Sử dụng `EmfImage.save()` phương pháp với các tùy chọn phù hợp để xuất tác phẩm nghệ thuật của bạn ở nhiều định dạng khác nhau.
 
-5. **Aspose.Imaging có phù hợp cho các ứng dụng hiệu suất cao không?**
-   - Có, nó được tối ưu hóa về hiệu suất; tuy nhiên, hãy đảm bảo bạn tuân thủ các biện pháp tốt nhất để quản lý bộ nhớ và tài nguyên.
+**Aspose.Imaging có phù hợp cho các ứng dụng hiệu suất cao không?**  
+Có, nó được tối ưu hóa về hiệu suất; tuy nhiên, hãy đảm bảo bạn tuân thủ các biện pháp tốt nhất để quản lý bộ nhớ và tài nguyên.
 
 ## Tài nguyên
 

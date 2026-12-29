@@ -256,20 +256,20 @@ Genom att använda Aspose.Imaging Java kan du effektivt hantera SVG-filer med en
 
 ## FAQ-sektion
 
-**F1: Kan jag använda Aspose.Imaging Java för andra bildformat?**
-- Ja, Aspose.Imaging stöder ett brett utbud av format, inklusive PNG, JPEG, TIFF och mer.
+**F1: Kan jag använda Aspose.Imaging Java för andra bildformat?**  
+Ja, Aspose.Imaging stöder ett brett utbud av format, inklusive PNG, JPEG, TIFF och mer.
 
-**F2: Hur hanterar jag fel vid SVG-export?**
-- Implementera try-catch-block runt kritiska operationer för att hantera undantag effektivt.
+**F2: Hur hanterar jag fel vid SVG-export?**  
+Implementera try-catch-block runt kritiska operationer för att hantera undantag effektivt.
 
-**F3: Är det möjligt att konvertera SVG-filer till andra vektorformat med Aspose.Imaging Java?**
-- Även om direktkonvertering kanske inte stöds, kan du spara bilder i olika rasteriserade format.
+**F3: Är det möjligt att konvertera SVG-filer till andra vektorformat med Aspose.Imaging Java?**  
+Även om direktkonvertering kanske inte stöds, kan du spara bilder i olika rasteriserade format.
 
-**F4: Vilka är fördelarna med att bädda in resurser i en SVG?**
-- Inbäddning säkerställer att alla resurser finns i en enda fil, vilket förenklar distribution och visning över olika plattformar.
+**F4: Vilka är fördelarna med att bädda in resurser i en SVG?**  
+Inbäddning säkerställer att alla resurser finns i en enda fil, vilket förenklar distribution och visning över olika plattformar.
 
-**F5: Hur påverkar export av resurser prestandan?**
-- Export kan minska den initiala laddningstiden genom att tillåta asynkron laddning av bilder, vilket förbättrar applikationens respons.
+**F5: Hur påverkar export av resurser prestandan?**  
+Export kan minska den initiala laddningstiden genom att tillåta asynkron laddning av bilder, vilket förbättrar applikationens respons.
 
 ## Resurser
 

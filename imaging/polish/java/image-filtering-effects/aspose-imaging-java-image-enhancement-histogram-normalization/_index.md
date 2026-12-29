@@ -152,25 +152,20 @@ Zacznij działać już dziś, wypróbowując te techniki we własnych projektach
 
 ## Sekcja FAQ
 
-1. **Czym jest normalizacja histogramu?**
+**Czym jest normalizacja histogramu?**  
+Normalizacja histogramu redystrybuuje wartości intensywności pikseli w całym zakresie, poprawiając kontrast i jasność obrazu.
 
-   Normalizacja histogramu redystrybuuje wartości intensywności pikseli w całym zakresie, poprawiając kontrast i jasność obrazu.
+**Czy Aspose.Imaging Java może być używany do przetwarzania wsadowego obrazów?**  
+Tak, może efektywnie obsługiwać wiele obrazów, wykorzystując struktury pętlowe lub metody przetwarzania równoległego.
 
-2. **Czy Aspose.Imaging Java może być używany do przetwarzania wsadowego obrazów?**
+**Czy istnieje ograniczenie rozmiaru obrazu podczas korzystania z Aspose.Imaging Java?**  
+Biblioteka obsługuje duże obrazy, jednak wydajność może się różnić w zależności od dostępnych zasobów systemowych.
 
-   Tak, może efektywnie obsługiwać wiele obrazów, wykorzystując struktury pętlowe lub metody przetwarzania równoległego.
+**W jaki sposób mogę uzyskać tymczasową licencję umożliwiającą zapoznanie się z pełnym zakresem funkcji?**  
+Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
 
-3. **Czy istnieje ograniczenie rozmiaru obrazu podczas korzystania z Aspose.Imaging Java?**
-
-   Biblioteka obsługuje duże obrazy, jednak wydajność może się różnić w zależności od dostępnych zasobów systemowych.
-
-4. **W jaki sposób mogę uzyskać tymczasową licencję umożliwiającą zapoznanie się z pełnym zakresem funkcji?**
-
-   Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
-
-5. **Jakie są najczęstsze problemy związane z przetwarzaniem obrazów w Javie?**
-
-   Do typowych problemów zaliczają się wycieki pamięci spowodowane niewłaściwym zarządzaniem zasobami i niepoprawną konfiguracją ścieżek, co prowadzi do błędów dostępu do plików.
+**Jakie są najczęstsze problemy związane z przetwarzaniem obrazów w Javie?**  
+Do typowych problemów zaliczają się wycieki pamięci spowodowane niewłaściwym zarządzaniem zasobami i niepoprawną konfiguracją ścieżek, co prowadzi do błędów dostępu do plików.
 
 ## Zasoby
 

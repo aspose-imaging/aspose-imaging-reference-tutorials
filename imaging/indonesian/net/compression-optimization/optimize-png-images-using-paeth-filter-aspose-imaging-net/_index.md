@@ -113,16 +113,22 @@ Anda telah mempelajari cara menerapkan filter Paeth ke gambar PNG menggunakan As
 - Pertimbangkan untuk mengintegrasikan solusi ini ke dalam aplikasi atau alur kerja yang lebih besar.
 Siap untuk mempraktikkan keterampilan ini? Terapkan solusinya sekarang dan rasakan gambar PNG yang dioptimalkan dalam proyek Anda!
 ## Bagian FAQ
-1. **Apa itu filter Paeth, dan mengapa menggunakannya dengan PNG?**
-   - Filter Paeth adalah teknik kompresi yang mengoptimalkan berkas PNG dengan mengurangi redundansi tanpa kehilangan kualitas.
-2. **Bisakah saya menerapkan filter lain menggunakan Aspose.Imaging?**
-   - Ya, Aspose.Imaging mendukung berbagai jenis filter untuk kebutuhan pengoptimalan yang berbeda.
-3. **Apakah uji coba gratis Aspose.Imaging memadai untuk proyek berskala besar?**
-   - Uji coba gratis menawarkan fungsionalitas terbatas; pertimbangkan untuk membeli lisensi untuk penggunaan ekstensif.
-4. **Bagaimana cara menangani kesalahan selama pemrosesan gambar?**
-   - Terapkan penanganan kesalahan yang kuat menggunakan blok try-catch dan validasi jalur file sebelum operasi.
-5. **Apakah ada alternatif untuk Aspose.Imaging untuk pengoptimalan PNG di .NET?**
-   - Meskipun ada pustaka lain, Aspose.Imaging menyediakan fitur komprehensif yang dirancang untuk manipulasi gambar tingkat lanjut.
+
+**Apa itu filter Paeth, dan mengapa menggunakannya dengan PNG?**  
+Filter Paeth adalah teknik kompresi yang mengoptimalkan berkas PNG dengan mengurangi redundansi tanpa kehilangan kualitas.
+
+**Bisakah saya menerapkan filter lain menggunakan Aspose.Imaging?**  
+Ya, Aspose.Imaging mendukung berbagai jenis filter untuk kebutuhan pengoptimalan yang berbeda.
+
+**Apakah uji coba gratis Aspose.Imaging memadai untuk proyek berskala besar?**  
+Uji coba gratis menawarkan fungsionalitas terbatas; pertimbangkan untuk membeli lisensi untuk penggunaan ekstensif.
+
+**Bagaimana cara menangani kesalahan selama pemrosesan gambar?**  
+Terapkan penanganan kesalahan yang kuat menggunakan blok try-catch dan validasi jalur file sebelum operasi.
+
+**Apakah ada alternatif untuk Aspose.Imaging untuk pengoptimalan PNG di .NET?**  
+Meskipun ada pustaka lain, Aspose.Imaging menyediakan fitur komprehensif yang dirancang untuk manipulasi gambar tingkat lanjut.
+
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - **Unduh**: [Rilisan Terbaru Aspose.Imaging](https://releases.aspose.com/imaging/net/)

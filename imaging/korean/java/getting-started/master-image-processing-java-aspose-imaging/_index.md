@@ -143,20 +143,20 @@ image.save("YOUR_OUTPUT_DIRECTORY/SampleTiff1.out.tiff");
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Imaging에서 버퍼 크기 힌트란 무엇인가요?**  
-   이미지를 로드할 때 메모리 제한을 설정하여 리소스 사용을 효율적으로 보장합니다.
-   
-2. **Aspose.Imaging을 사용하여 다양한 필터를 적용하려면 어떻게 해야 하나요?**  
-   탐색하다 `com.aspose.imaging.imagefilters` 중앙값 필터링을 넘어 다양한 필터 옵션을 위한 패키지입니다.
+**Java용 Aspose.Imaging에서 버퍼 크기 힌트란 무엇인가요?**  
+이미지를 로드할 때 메모리 제한을 설정하여 리소스 사용을 효율적으로 보장합니다.
 
-3. **Aspose.Imaging을 Spring Boot와 같은 다른 Java 프레임워크와 함께 사용할 수 있나요?**  
-   네, 기존 Java 애플리케이션에 완벽하게 통합할 수 있습니다.
+**Aspose.Imaging을 사용하여 다양한 필터를 적용하려면 어떻게 해야 하나요?**  
+탐색하다 `com.aspose.imaging.imagefilters` 중앙값 필터링을 넘어 다양한 필터 옵션을 위한 패키지입니다.
 
-4. **이미지 처리에서 중앙값 필터를 사용하면 어떤 이점이 있습니까?**  
-   이 기술은 가장자리를 크게 흐리게 하지 않으면서도 노이즈를 효과적으로 줄이고 이미지를 부드럽게 만듭니다.
+**Aspose.Imaging을 Spring Boot와 같은 다른 Java 프레임워크와 함께 사용할 수 있나요?**  
+네, 기존 Java 애플리케이션에 완벽하게 통합할 수 있습니다.
 
-5. **Aspose.Imaging에 대한 추가 문서는 어디에서 찾을 수 있나요?**  
-   방문하다 [Aspose.Imaging 문서](https://reference.aspose.com/imaging/java/) 포괄적인 가이드와 API 참조를 확인하세요.
+**이미지 처리에서 중앙값 필터를 사용하면 어떤 이점이 있습니까?**  
+이 기술은 가장자리를 크게 흐리게 하지 않으면서도 노이즈를 효과적으로 줄이고 이미지를 부드럽게 만듭니다.
+
+**Aspose.Imaging에 대한 추가 문서는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose.Imaging 문서](https://reference.aspose.com/imaging/java/) 포괄적인 가이드와 API 참조를 확인하세요.
 
 ## 자원
 

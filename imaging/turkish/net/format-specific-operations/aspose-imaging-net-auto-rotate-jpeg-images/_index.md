@@ -169,20 +169,20 @@ Bir adım daha ileri gitmeye hazır mısınız? Bu teknikleri bugün projelerini
 
 ## SSS Bölümü
 
-1. **EXIF verisi nedir?**
-   - Değiştirilebilir Görüntü Dosyası Biçimi (EXIF) meta verileri, otomatik dönen görüntüler için önemli olan kamera ayarları, yönlendirme bilgileri ve daha fazlasını içerir.
+**EXIF verisi nedir?**  
+Değiştirilebilir Görüntü Dosyası Biçimi (EXIF) meta verileri, otomatik dönen görüntüler için önemli olan kamera ayarları, yönlendirme bilgileri ve daha fazlasını içerir.
 
-2. **Aspose.Imaging'i .NET Core ile kullanabilir miyim?**
-   - Evet, Aspose.Imaging .NET Core uygulamalarını sorunsuz bir şekilde destekler.
+**Aspose.Imaging'i .NET Core ile kullanabilir miyim?**  
+Evet, Aspose.Imaging .NET Core uygulamalarını sorunsuz bir şekilde destekler.
 
-3. **Eksik EXIF verilerini nasıl halledebilirim?**
-   - Varsayılan yönlendirme mantığını uygulayın veya kullanıcılardan görüntüyü manuel olarak düzeltmelerini isteyin.
+**Eksik EXIF verilerini nasıl halledebilirim?**  
+Varsayılan yönlendirme mantığını uygulayın veya kullanıcılardan görüntüyü manuel olarak düzeltmelerini isteyin.
 
-4. **Büyük resimlerde otomatik döndürmeyi kullanmanın performans üzerinde bir etkisi var mı?**
-   - En iyi performans için toplu işlemeyi ve asenkron yöntemleri kullanmayı düşünün.
+**Büyük resimlerde otomatik döndürmeyi kullanmanın performans üzerinde bir etkisi var mı?**  
+En iyi performans için toplu işlemeyi ve asenkron yöntemleri kullanmayı düşünün.
 
-5. **Aspose.Imaging ticari uygulamalarda kullanılabilir mi?**
-   - Evet, ancak kullanım ihtiyaçlarınıza göre uygun bir lisansa sahip olduğunuzdan emin olun.
+**Aspose.Imaging ticari uygulamalarda kullanılabilir mi?**  
+Evet, ancak kullanım ihtiyaçlarınıza göre uygun bir lisansa sahip olduğunuzdan emin olun.
 
 ## Kaynaklar
 

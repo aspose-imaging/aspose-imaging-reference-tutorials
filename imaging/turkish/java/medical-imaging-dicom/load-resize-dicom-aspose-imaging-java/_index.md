@@ -172,20 +172,20 @@ Denemeye hazır mısınız? Bu çözümleri uygulayın ve Aspose.Imaging'in yete
 
 ## SSS Bölümü
 
-1. **DICOM nedir?**  
-   DICOM, Tıpta Dijital Görüntüleme ve İletişim anlamına gelir ve tıbbi görüntüleri depolamak için kullanılan standart bir formattır.
-   
-2. **Java için Aspose.Imaging'i nasıl yüklerim?**  
-   Maven veya Gradle kullanarak bağımlılık olarak ekleyebilir veya JAR'ı doğrudan indirebilirsiniz.
+**DICOM nedir?**  
+DICOM, Tıpta Dijital Görüntüleme ve İletişim anlamına gelir ve tıbbi görüntüleri depolamak için kullanılan standart bir formattır.
 
-3. **Aspose.Imaging ile diğer resim formatlarının boyutunu değiştirebilir miyim?**  
-   Evet, Aspose.Imaging DICOM'un ötesinde çok çeşitli görüntü formatlarını destekler.
+**Java için Aspose.Imaging'i nasıl yüklerim?**  
+Maven veya Gradle kullanarak bağımlılık olarak ekleyebilir veya JAR'ı doğrudan indirebilirsiniz.
 
-4. **Resimleri yeniden boyutlandırırken karşılaşılan yaygın sorunlar nelerdir?**  
-   Yaygın sorunlar arasında yanlış dosya yolları ve bellek yönetimi hataları yer alır.
+**Aspose.Imaging ile diğer resim formatlarının boyutunu değiştirebilir miyim?**  
+Evet, Aspose.Imaging DICOM'un ötesinde çok çeşitli görüntü formatlarını destekler.
 
-5. **Aspose.Imaging hakkında daha fazla kaynağı nerede bulabilirim?**  
-   Ziyaret edin [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/java/) Kapsamlı kılavuzlar ve örnekler için.
+**Resimleri yeniden boyutlandırırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları ve bellek yönetimi hataları yer alır.
+
+**Aspose.Imaging hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/java/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 

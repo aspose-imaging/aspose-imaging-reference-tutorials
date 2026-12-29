@@ -201,20 +201,20 @@ new File(outDir + "/output.dcm").delete();
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Imaging이란 무엇인가요?**
-   - Java 애플리케이션에서 DICOM을 포함한 다양한 이미지 형식을 조작할 수 있는 강력한 라이브러리입니다.
+**Java용 Aspose.Imaging이란 무엇인가요?**  
+Java 애플리케이션에서 DICOM을 포함한 다양한 이미지 형식을 조작할 수 있는 강력한 라이브러리입니다.
 
-2. **Java용 Aspose.Imaging을 시작하려면 어떻게 해야 하나요?**
-   - Maven 또는 Gradle을 통해 종속성으로 포함하고 해당 위치에서 JAR을 다운로드합니다. [출시 페이지](https://releases.aspose.com/imaging/java/), 그리고 그에 따라 개발 환경을 설정하세요.
+**Java용 Aspose.Imaging을 시작하려면 어떻게 해야 하나요?**  
+Maven 또는 Gradle을 통해 종속성으로 포함하고 해당 위치에서 JAR을 다운로드합니다. [출시 페이지](https://releases.aspose.com/imaging/java/), 그리고 그에 따라 개발 환경을 설정하세요.
 
-3. **DICOM 이미지에 모든 유형의 메타데이터를 추가할 수 있나요?**
-   - 네, DicomPackage 클래스를 사용하여 다양한 유형의 XMP 메타데이터를 사용자 정의하고 추가할 수 있습니다.
+**DICOM 이미지에 모든 유형의 메타데이터를 추가할 수 있나요?**  
+네, DicomPackage 클래스를 사용하여 다양한 유형의 XMP 메타데이터를 사용자 정의하고 추가할 수 있습니다.
 
-4. **Java에서 DICOM 파일을 작업할 때 흔히 발생하는 문제는 무엇입니까?**
-   - 파일 형식 호환성을 보장하고 메모리 누수를 방지하기 위해 이미지 객체를 올바르게 폐기합니다.
+**Java에서 DICOM 파일을 작업할 때 흔히 발생하는 문제는 무엇입니까?**  
+파일 형식 호환성을 보장하고 메모리 누수를 방지하기 위해 이미지 객체를 올바르게 폐기합니다.
 
-5. **Aspose.Imaging for Java는 무료로 사용할 수 있나요?**
-   - 체험판이 제공되지만, 실제 운영에 사용하려면 라이선스를 구매해야 합니다. 
+**Aspose.Imaging for Java는 무료로 사용할 수 있나요?**  
+체험판이 제공되지만, 실제 운영에 사용하려면 라이선스를 구매해야 합니다. 
 
 ## 자원
 

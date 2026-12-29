@@ -168,16 +168,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u CMX-afbeeldingen effectief
 Klaar om deze vaardigheden in de praktijk te brengen? Duik vandaag nog dieper in de mogelijkheden van Aspose.Imaging!
 
 ## FAQ-sectie
-1. **Wat is het TIFF-formaat en waarom wordt het gebruikt voor het converteren van afbeeldingen?**
-   - TIFF (Tagged Image File Format) heeft de voorkeur omdat het meerdere afbeeldingen in één bestand ondersteunt en verliesloze compressie biedt.
-2. **Hoe verwerk ik grote CMX-bestanden met Aspose.Imaging?**
-   - Gebruik efficiënte geheugenbeheertechnieken zoals de `using` verklaring om ervoor te zorgen dat middelen snel worden vrijgegeven.
-3. **Kan ik andere formaten converteren met Aspose.Imaging?**
-   - Ja, Aspose.Imaging ondersteunt een breed scala aan afbeeldingformaten voor conversie en verwerking.
-4. **Wat moet ik doen als mijn TIFF-bestanden na de conversie beschadigd lijken te zijn?**
-   - Controleer of de rasteropties overeenkomen met de vereisten van uw afbeelding en controleer de bestandspaden op fouten.
-5. **Is er ondersteuning beschikbaar als ik problemen ondervind met Aspose.Imaging?**
-   - Ja, bezoek de [Aspose-forum](https://forum.aspose.com/c/imaging/14) voor community-ondersteuning of neem direct contact op met hun ondersteuningsteam.
+
+**Wat is het TIFF-formaat en waarom wordt het gebruikt voor het converteren van afbeeldingen?**  
+TIFF (Tagged Image File Format) heeft de voorkeur omdat het meerdere afbeeldingen in één bestand ondersteunt en verliesloze compressie biedt.
+
+**Hoe verwerk ik grote CMX-bestanden met Aspose.Imaging?**  
+Gebruik efficiënte geheugenbeheertechnieken zoals de `using` verklaring om ervoor te zorgen dat middelen snel worden vrijgegeven.
+
+**Kan ik andere formaten converteren met Aspose.Imaging?**  
+Ja, Aspose.Imaging ondersteunt een breed scala aan afbeeldingformaten voor conversie en verwerking.
+
+**Wat moet ik doen als mijn TIFF-bestanden na de conversie beschadigd lijken te zijn?**  
+Controleer of de rasteropties overeenkomen met de vereisten van uw afbeelding en controleer de bestandspaden op fouten.
+
+**Is er ondersteuning beschikbaar als ik problemen ondervind met Aspose.Imaging?**  
+Ja, bezoek de [Aspose-forum](https://forum.aspose.com/c/imaging/14) voor community-ondersteuning of neem direct contact op met hun ondersteuningsteam.
 
 ## Bronnen
 - [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/)

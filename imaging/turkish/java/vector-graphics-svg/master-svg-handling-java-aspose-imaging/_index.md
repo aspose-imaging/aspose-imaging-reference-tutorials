@@ -256,20 +256,20 @@ Aspose.Imaging Java'yı kullanarak SVG'leri kolayca ve etkili bir şekilde yöne
 
 ## SSS Bölümü
 
-**S1: Aspose.Imaging Java'yı diğer görüntü formatları için kullanabilir miyim?**
-- Evet, Aspose.Imaging PNG, JPEG, TIFF ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
+**S1: Aspose.Imaging Java'yı diğer görüntü formatları için kullanabilir miyim?**  
+Evet, Aspose.Imaging PNG, JPEG, TIFF ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
 
-**S2: SVG dışa aktarımı sırasında oluşan hataları nasıl çözerim?**
-- İstisnaları etkili bir şekilde yönetmek için kritik işlemler etrafında try-catch bloklarını uygulayın.
+**S2: SVG dışa aktarımı sırasında oluşan hataları nasıl çözerim?**  
+İstisnaları etkili bir şekilde yönetmek için kritik işlemler etrafında try-catch bloklarını uygulayın.
 
-**S3: Aspose.Imaging Java kullanarak SVG'leri diğer vektör formatlarına dönüştürmek mümkün mü?**
-- Doğrudan dönüştürme desteklenmiyor olsa da, görüntüleri farklı rasterleştirilmiş biçimlerde kaydedebilirsiniz.
+**S3: Aspose.Imaging Java kullanarak SVG'leri diğer vektör formatlarına dönüştürmek mümkün mü?**  
+Doğrudan dönüştürme desteklenmiyor olsa da, görüntüleri farklı rasterleştirilmiş biçimlerde kaydedebilirsiniz.
 
-**S4: Kaynakları bir SVG'ye yerleştirmenin faydaları nelerdir?**
-- Gömme, tüm varlıkların tek bir dosyada yer almasını sağlayarak çeşitli platformlar arasında dağıtım ve görüntülemeyi basitleştirir.
+**S4: Kaynakları bir SVG'ye yerleştirmenin faydaları nelerdir?**  
+Gömme, tüm varlıkların tek bir dosyada yer almasını sağlayarak çeşitli platformlar arasında dağıtım ve görüntülemeyi basitleştirir.
 
-**S5: Kaynakların dışa aktarılması performansı nasıl etkiler?**
-- Dışa aktarma, görüntülerin eş zamanlı olarak yüklenmesine izin vererek ilk yükleme sürelerini azaltabilir ve uygulama yanıt süresini iyileştirebilir.
+**S5: Kaynakların dışa aktarılması performansı nasıl etkiler?**  
+Dışa aktarma, görüntülerin eş zamanlı olarak yüklenmesine izin vererek ilk yükleme sürelerini azaltabilir ve uygulama yanıt süresini iyileştirebilir.
 
 ## Kaynaklar
 

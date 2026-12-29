@@ -107,16 +107,22 @@ Ya aprendiste a redimensionar imágenes proporcionalmente con Aspose.Imaging par
 - Explore la integración de estas técnicas en proyectos más grandes.
 ¿Listo para probarlo? ¡Implementa esta solución en tu próximo proyecto!
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el mejor formato de imagen para cambiar de tamaño proporcionalmente?**
-   - JPEG y PNG son formatos comúnmente utilizados debido a su equilibrio entre calidad y tamaño de archivo.
-2. **¿Cómo puedo optimizar el rendimiento al cambiar el tamaño de varias imágenes?**
-   - Considere utilizar técnicas de procesamiento por lotes y estrategias de almacenamiento en caché.
-3. **¿Aspose.Imaging es compatible con todas las versiones .NET?**
-   - Sí, admite una amplia gama de marcos .NET, lo que garantiza la compatibilidad con la mayoría de los proyectos.
-4. **¿Puede Aspose.Imaging manejar archivos de imágenes grandes de manera eficiente?**
-   - Sí, su gestión de memoria eficiente ayuda a procesar imágenes grandes sin problemas.
-5. **¿Cuáles son algunos errores comunes en el cambio de tamaño proporcional y cómo puedo solucionarlos?**
-   - Los problemas comunes incluyen rutas de archivos incorrectas o formatos no compatibles; asegúrese de que su configuración sea correcta para un funcionamiento sin problemas.
+
+**¿Cuál es el mejor formato de imagen para cambiar de tamaño proporcionalmente?**  
+JPEG y PNG son formatos comúnmente utilizados debido a su equilibrio entre calidad y tamaño de archivo.
+
+**¿Cómo puedo optimizar el rendimiento al cambiar el tamaño de varias imágenes?**  
+Considere utilizar técnicas de procesamiento por lotes y estrategias de almacenamiento en caché.
+
+**¿Aspose.Imaging es compatible con todas las versiones .NET?**  
+Sí, admite una amplia gama de marcos .NET, lo que garantiza la compatibilidad con la mayoría de los proyectos.
+
+**¿Puede Aspose.Imaging manejar archivos de imágenes grandes de manera eficiente?**  
+Sí, su gestión de memoria eficiente ayuda a procesar imágenes grandes sin problemas.
+
+**¿Cuáles son algunos errores comunes en el cambio de tamaño proporcional y cómo puedo solucionarlos?**  
+Los problemas comunes incluyen rutas de archivos incorrectas o formatos no compatibles; asegúrese de que su configuración sea correcta para un funcionamiento sin problemas.
+
 ## Recursos
 - [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - [Descargar Aspose.Imaging](https://releases.aspose.com/imaging/net/)

@@ -181,20 +181,20 @@ Uygulamanızın yeteneklerini geliştirmek için farklı görüntü formatların
 
 ## SSS Bölümü
 
-**S1: Aspose.Imaging'i diğer görüntü formatları için kullanabilir miyim?**
-- Evet, Aspose.Imaging DICOM ve PNG'nin ötesinde çok çeşitli görüntü formatlarını destekler.
+**S1: Aspose.Imaging'i diğer görüntü formatları için kullanabilir miyim?**  
+Evet, Aspose.Imaging DICOM ve PNG'nin ötesinde çok çeşitli görüntü formatlarını destekler.
 
-**S2: Görselleri yüklerken oluşan hataları nasıl çözebilirim?**
-- Görüntü yükleme işlemi sırasında istisnaları etkili bir şekilde yönetmek için try-catch bloklarını kullanın.
+**S2: Görselleri yüklerken oluşan hataları nasıl çözebilirim?**  
+Görüntü yükleme işlemi sırasında istisnaları etkili bir şekilde yönetmek için try-catch bloklarını kullanın.
 
-**S3: DICOM dosyalarının toplu işlenmesi için destek var mı?**
-- DICOM dosyalarının bulunduğu bir dizinde standart Java dosya işleme teknikleri kullanılarak yineleme yapılarak toplu işlem uygulanabilir.
+**S3: DICOM dosyalarının toplu işlenmesi için destek var mı?**  
+DICOM dosyalarının bulunduğu bir dizinde standart Java dosya işleme teknikleri kullanılarak yineleme yapılarak toplu işlem uygulanabilir.
 
-**S4: Aspose.Imaging için lisans maliyetleri nelerdir?**
-- Lisanslama ayrıntıları ve fiyatlandırma bilgileri şu adreste bulunabilir: [Aspose satın alma sayfası](https://purchase.aspose.com/buy).
+**S4: Aspose.Imaging için lisans maliyetleri nelerdir?**  
+Lisanslama ayrıntıları ve fiyatlandırma bilgileri şu adreste bulunabilir: [Aspose satın alma sayfası](https://purchase.aspose.com/buy).
 
-**S5: Aspose.Imaging'i çalıştırmak için herhangi bir sistem gereksinimi var mı?**
-- Uyumlu bir JDK'nın kurulu olduğundan emin olun. Belirli bir işletim sistemi kısıtlaması uygulanmadığından farklı platformlarda çok yönlüdür.
+**S5: Aspose.Imaging'i çalıştırmak için herhangi bir sistem gereksinimi var mı?**  
+Uyumlu bir JDK'nın kurulu olduğundan emin olun. Belirli bir işletim sistemi kısıtlaması uygulanmadığından farklı platformlarda çok yönlüdür.
 
 ## Kaynaklar
 

@@ -148,16 +148,21 @@ Seguindo este guia, você aprendeu a salvar uma imagem raster como TIFF usando a
 Pronto para implementar essas técnicas? Experimente aplicá-las aos seus projetos e veja os benefícios em primeira mão!
 
 ## Seção de perguntas frequentes
-1. **O que é a compactação AdobeDeflate?**
-   - Um método para reduzir o tamanho de arquivos TIFF preservando a qualidade, usando uma combinação de compactação Lempel-Ziv-Welch (LZW) e codificação de comprimento de execução.
-2. **Posso usar o Aspose.Imaging com outros formatos de imagem?**
-   - Sim, o Aspose.Imaging suporta uma ampla variedade de formatos de imagem, incluindo JPEG, PNG, BMP, GIF e muito mais.
-3. **Como posso começar com uma avaliação gratuita do Aspose.Imaging?**
-   - Baixe a versão gratuita em [Página de lançamento do Aspose](https://releases.aspose.com/imaging/net/).
-4. **Quais são algumas práticas recomendadas para usar o Aspose.Imaging em aplicativos .NET?**
-   - Sempre descarte objetos de imagem para gerenciar a memória de forma eficiente e aproveitar os recursos de processamento assíncrono do .NET.
-5. **Onde posso encontrar mais recursos no Aspose.Imaging?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/imaging/net/) para guias e exemplos detalhados.
+
+**O que é a compactação AdobeDeflate?**  
+Um método para reduzir o tamanho de arquivos TIFF preservando a qualidade, usando uma combinação de compactação Lempel-Ziv-Welch (LZW) e codificação de comprimento de execução.
+
+**Posso usar o Aspose.Imaging com outros formatos de imagem?**  
+Sim, o Aspose.Imaging suporta uma ampla variedade de formatos de imagem, incluindo JPEG, PNG, BMP, GIF e muito mais.
+
+**Como posso começar com uma avaliação gratuita do Aspose.Imaging?**  
+Baixe a versão gratuita em [Página de lançamento do Aspose](https://releases.aspose.com/imaging/net/).
+
+**Quais são algumas práticas recomendadas para usar o Aspose.Imaging em aplicativos .NET?**  
+Sempre descarte objetos de imagem para gerenciar a memória de forma eficiente e aproveitar os recursos de processamento assíncrono do .NET.
+
+**Onde posso encontrar mais recursos no Aspose.Imaging?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/imaging/net/) para guias e exemplos detalhados.
 
 ## Recursos
 - **Documentação:** [Saber mais](https://reference.aspose.com/imaging/net/)

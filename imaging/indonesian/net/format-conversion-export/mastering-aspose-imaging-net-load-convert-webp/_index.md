@@ -200,20 +200,20 @@ Anda telah mempelajari cara memuat dan mengonversi gambar WebP menggunakan Aspos
 
 ## Bagian FAQ
 
-1. **Apa keuntungan menggunakan format WebP?**
-   - WebP menawarkan kompresi superior, mengurangi ukuran file tanpa kehilangan kualitas.
+**Apa keuntungan menggunakan format WebP?**  
+WebP menawarkan kompresi superior, mengurangi ukuran file tanpa kehilangan kualitas.
 
-2. **Bagaimana cara mendapatkan lisensi gratis untuk Aspose.Imaging?**
-   - Minta lisensi sementara dari [Situs web Aspose](https://purchase.aspose.com/temporary-license/).
+**Bagaimana cara mendapatkan lisensi gratis untuk Aspose.Imaging?**  
+Minta lisensi sementara dari [Situs web Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **Bisakah Aspose.Imaging menangani format gambar lain selain WebP dan GIF?**
-   - Ya, ia mendukung berbagai format termasuk JPEG, PNG, BMP, TIFF, dan banyak lagi.
+**Bisakah Aspose.Imaging menangani format gambar lain selain WebP dan GIF?**  
+Ya, ia mendukung berbagai format termasuk JPEG, PNG, BMP, TIFF, dan banyak lagi.
 
-4. **Apa yang harus saya lakukan jika aplikasi saya mogok saat memproses gambar?**
-   - Pastikan manajemen memori yang tepat menggunakan `using` pernyataan dan memeriksa pengecualian dalam kode Anda.
+**Apa yang harus saya lakukan jika aplikasi saya mogok saat memproses gambar?**  
+Pastikan manajemen memori yang tepat menggunakan `using` pernyataan dan memeriksa pengecualian dalam kode Anda.
 
-5. **Bagaimana cara meningkatkan kecepatan konversi gambar dengan Aspose.Imaging?**
-   - Memanfaatkan pemrosesan batch dan operasi asinkron untuk meningkatkan kinerja.
+**Bagaimana cara meningkatkan kecepatan konversi gambar dengan Aspose.Imaging?**  
+Memanfaatkan pemrosesan batch dan operasi asinkron untuk meningkatkan kinerja.
 
 ## Sumber daya
 

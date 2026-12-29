@@ -207,20 +207,20 @@ Ao longo deste tutorial, exploramos como configurar opções de bitmap e desenha
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o propósito de definir bits por pixel nas opções de bitmap?**
-   - Ele define a profundidade e a qualidade da cor, permitindo imagens mais ricas com transparência alfa quando definido como 32.
+**Qual é o propósito de definir bits por pixel nas opções de bitmap?**  
+Ele define a profundidade e a qualidade da cor, permitindo imagens mais ricas com transparência alfa quando definido como 32.
 
-2. **Como posso otimizar o desempenho ao desenhar várias linhas?**
-   - Usar `beginUpdate()` antes de começar e `endUpdate()` depois de concluir suas operações de desenho.
+**Como posso otimizar o desempenho ao desenhar várias linhas?**  
+Usar `beginUpdate()` antes de começar e `endUpdate()` depois de concluir suas operações de desenho.
 
-3. **Qual é a importância de usar pincéis diferentes em desenhos lineares?**
-   - Os pincéis permitem que você personalize o estilo, como preenchimentos sólidos ou padronizados para linhas.
+**Qual é a importância de usar pincéis diferentes em desenhos lineares?**  
+Os pincéis permitem que você personalize o estilo, como preenchimentos sólidos ou padronizados para linhas.
 
-4. **Posso integrar o Aspose.Imaging com outras bibliotecas Java?**
-   - Sim, ele pode ser perfeitamente integrado a projetos que usam bibliotecas e frameworks Java populares.
+**Posso integrar o Aspose.Imaging com outras bibliotecas Java?**  
+Sim, ele pode ser perfeitamente integrado a projetos que usam bibliotecas e frameworks Java populares.
 
-5. **Como soluciono erros ao salvar uma imagem?**
-   - Certifique-se de que o diretório de saída esteja especificado corretamente e seja gravável. Verifique se há exceções durante a operação de salvamento.
+**Como soluciono erros ao salvar uma imagem?**  
+Certifique-se de que o diretório de saída esteja especificado corretamente e seja gravável. Verifique se há exceções durante a operação de salvamento.
 
 ## Recursos
 

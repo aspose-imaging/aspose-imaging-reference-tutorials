@@ -148,20 +148,20 @@ Ontdek andere functies van Aspose.Imaging of integreer het in uw bestaande proje
 
 ## FAQ-sectie (H2)
 
-1. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Imaging?**
-   - Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Imaging?**  
+Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
 
-2. **Kan ik deze bibliotheek gebruiken met andere afbeeldingsformaten dan TIFF?**
-   - Ja, Aspose.Imaging ondersteunt een breed scala aan afbeeldingsformaten, waaronder JPEG, PNG en BMP.
+**Kan ik deze bibliotheek gebruiken met andere afbeeldingsformaten dan TIFF?**  
+Ja, Aspose.Imaging ondersteunt een breed scala aan afbeeldingsformaten, waaronder JPEG, PNG en BMP.
 
-3. **Wat moet ik doen als mijn toepassing geen geheugen meer heeft tijdens het verwerken van afbeeldingen?**
-   - Vergroot de heapgrootte van uw JVM of optimaliseer uw code om grote bestanden efficiënter te verwerken.
+**Wat moet ik doen als mijn toepassing geen geheugen meer heeft tijdens het verwerken van afbeeldingen?**  
+Vergroot de heapgrootte van uw JVM of optimaliseer uw code om grote bestanden efficiënter te verwerken.
 
-4. **Is er ondersteuning voor gelijktijdige beeldverwerking?**
-   - Aspose.Imaging is thread-safe, waardoor u meerdere afbeeldingen tegelijkertijd kunt verwerken.
+**Is er ondersteuning voor gelijktijdige beeldverwerking?**  
+Aspose.Imaging is thread-safe, waardoor u meerdere afbeeldingen tegelijkertijd kunt verwerken.
 
-5. **Hoe kan ik bijdragen aan het Aspose.Imaging project?**
-   - Ontdek de [Aspose.Imaging GitHub-repository](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) voor het bijdragen van mogelijkheden.
+**Hoe kan ik bijdragen aan het Aspose.Imaging project?**  
+Ontdek de [Aspose.Imaging GitHub-repository](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) voor het bijdragen van mogelijkheden.
 
 ## Bronnen
 

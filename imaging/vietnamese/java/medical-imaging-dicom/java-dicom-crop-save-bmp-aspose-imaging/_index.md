@@ -193,20 +193,20 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tải, cắt và l�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Công dụng chính của hình ảnh DICOM trong Java là gì?**
-   - Hình ảnh DICOM được sử dụng rộng rãi trong các ứng dụng chụp ảnh y tế để lưu trữ và xử lý thông tin chẩn đoán.
+**Công dụng chính của hình ảnh DICOM trong Java là gì?**  
+Hình ảnh DICOM được sử dụng rộng rãi trong các ứng dụng chụp ảnh y tế để lưu trữ và xử lý thông tin chẩn đoán.
 
-2. **Làm thế nào để khắc phục lỗi khi tải tệp DICOM?**
-   - Đảm bảo đường dẫn tệp của bạn là chính xác và kiểm tra xem định dạng tệp có được Aspose.Imaging hỗ trợ hay không.
+**Làm thế nào để khắc phục lỗi khi tải tệp DICOM?**  
+Đảm bảo đường dẫn tệp của bạn là chính xác và kiểm tra xem định dạng tệp có được Aspose.Imaging hỗ trợ hay không.
 
-3. **Tôi có thể sử dụng Aspose.Imaging để xử lý hàng loạt hình ảnh không?**
-   - Có, bạn có thể xử lý nhiều hình ảnh trong một vòng lặp, áp dụng các thao tác giống nhau cho từng hình ảnh.
+**Tôi có thể sử dụng Aspose.Imaging để xử lý hàng loạt hình ảnh không?**  
+Có, bạn có thể xử lý nhiều hình ảnh trong một vòng lặp, áp dụng các thao tác giống nhau cho từng hình ảnh.
 
-4. **Có những tùy chọn cấp phép nào cho Aspose.Imaging?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép để có quyền truy cập đầy đủ vào các tính năng.
+**Có những tùy chọn cấp phép nào cho Aspose.Imaging?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép để có quyền truy cập đầy đủ vào các tính năng.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Imaging ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/imaging/java/) và diễn đàn hỗ trợ của họ để biết thêm thông tin và trợ giúp.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Imaging ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/imaging/java/) và diễn đàn hỗ trợ của họ để biết thêm thông tin và trợ giúp.
 
 ## Tài nguyên
 

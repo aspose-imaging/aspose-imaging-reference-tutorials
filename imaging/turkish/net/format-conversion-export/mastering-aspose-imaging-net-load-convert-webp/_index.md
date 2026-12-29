@@ -200,20 +200,20 @@ Aspose.Imaging for .NET kullanarak WebP görüntülerini nasıl yükleyeceğiniz
 
 ## SSS Bölümü
 
-1. **WebP formatını kullanmanın avantajı nedir?**
-   - WebP, kalite kaybı yaşamadan dosya boyutlarını küçülterek üstün bir sıkıştırma sunar.
+**WebP formatını kullanmanın avantajı nedir?**  
+WebP, kalite kaybı yaşamadan dosya boyutlarını küçülterek üstün bir sıkıştırma sunar.
 
-2. **Aspose.Imaging için ücretsiz lisansı nasıl edinebilirim?**
-   - Geçici bir lisans talep edin [Aspose'un web sitesi](https://purchase.aspose.com/temporary-license/).
+**Aspose.Imaging için ücretsiz lisansı nasıl edinebilirim?**  
+Geçici bir lisans talep edin [Aspose'un web sitesi](https://purchase.aspose.com/temporary-license/).
 
-3. **Aspose.Imaging WebP ve GIF dışındaki diğer resim formatlarını da işleyebiliyor mu?**
-   - Evet, JPEG, PNG, BMP, TIFF ve daha fazlası dahil olmak üzere birden fazla formatı destekler.
+**Aspose.Imaging WebP ve GIF dışındaki diğer resim formatlarını da işleyebiliyor mu?**  
+Evet, JPEG, PNG, BMP, TIFF ve daha fazlası dahil olmak üzere birden fazla formatı destekler.
 
-4. **Görüntü işleme sırasında uygulamam çökerse ne yapmalıyım?**
-   - Kullanarak uygun bellek yönetimini sağlayın `using` ifadelerini kullanın ve kodunuzda istisnaları kontrol edin.
+**Görüntü işleme sırasında uygulamam çökerse ne yapmalıyım?**  
+Kullanarak uygun bellek yönetimini sağlayın `using` ifadelerini kullanın ve kodunuzda istisnaları kontrol edin.
 
-5. **Aspose.Imaging ile görüntü dönüştürme hızını nasıl artırabilirim?**
-   - Performansı artırmak için toplu işleme ve asenkron işlemleri kullanın.
+**Aspose.Imaging ile görüntü dönüştürme hızını nasıl artırabilirim?**  
+Performansı artırmak için toplu işleme ve asenkron işlemleri kullanın.
 
 ## Kaynaklar
 

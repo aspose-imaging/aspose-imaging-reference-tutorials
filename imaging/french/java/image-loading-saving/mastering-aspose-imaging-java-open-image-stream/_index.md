@@ -131,20 +131,20 @@ Dans ce tutoriel, nous avons exploré comment ouvrir et traiter des images à l'
 
 ## Section FAQ
 
-1. **Quel est le principal avantage de l’utilisation de flux pour ouvrir des images ?**
-   - Les flux permettent un traitement direct sans stockage intermédiaire, ce qui permet d'économiser du temps et des ressources.
-   
-2. **Puis-je utiliser Aspose.Imaging avec d’autres frameworks Java comme Spring Boot ?**
-   - Oui, l’intégration d’Aspose.Imaging dans une application Spring Boot suit les pratiques standard de gestion des dépendances.
+**Quel est le principal avantage de l’utilisation de flux pour ouvrir des images ?**  
+Les flux permettent un traitement direct sans stockage intermédiaire, ce qui permet d'économiser du temps et des ressources.
 
-3. **Comment gérer les fichiers image volumineux dans des environnements à mémoire limitée ?**
-   - Utilisez des flux mis en mémoire tampon et traitez les images par morceaux pour optimiser l'utilisation de la mémoire.
+**Puis-je utiliser Aspose.Imaging avec d’autres frameworks Java comme Spring Boot ?**  
+Oui, l’intégration d’Aspose.Imaging dans une application Spring Boot suit les pratiques standard de gestion des dépendances.
 
-4. **Quels sont les formats d’image pris en charge avec Aspose.Imaging pour Java ?**
-   - Aspose.Imaging prend en charge une large gamme de formats, notamment BMP, JPEG, PNG, GIF, TIFF, etc.
+**Comment gérer les fichiers image volumineux dans des environnements à mémoire limitée ?**  
+Utilisez des flux mis en mémoire tampon et traitez les images par morceaux pour optimiser l'utilisation de la mémoire.
 
-5. **Est-il possible de modifier une image avant de la sauvegarder sur le disque ?**
-   - Absolument ! Utilisez les méthodes de manipulation d'Aspose.Imaging pour modifier les images après les avoir chargées depuis des flux.
+**Quels sont les formats d’image pris en charge avec Aspose.Imaging pour Java ?**  
+Aspose.Imaging prend en charge une large gamme de formats, notamment BMP, JPEG, PNG, GIF, TIFF, etc.
+
+**Est-il possible de modifier une image avant de la sauvegarder sur le disque ?**  
+Absolument ! Utilisez les méthodes de manipulation d'Aspose.Imaging pour modifier les images après les avoir chargées depuis des flux.
 
 ## Ressources
 

@@ -167,20 +167,20 @@ Anda kini telah mempelajari cara mengompres gambar dengan JPEG-LS dan mengonvers
 
 ## Bagian FAQ
 
-1. **Apa itu kompresi JPEG-LS?**
-   - JPEG-LS adalah standar kompresi lossless dan hampir lossless yang digunakan untuk penyimpanan gambar berkualitas tinggi.
+**Apa itu kompresi JPEG-LS?**  
+JPEG-LS adalah standar kompresi lossless dan hampir lossless yang digunakan untuk penyimpanan gambar berkualitas tinggi.
 
-2. **Bagaimana pengurangan bit per saluran memengaruhi kualitas gambar?**
-   - Mengurangi bit per saluran akan mengurangi ukuran berkas tetapi dapat menyebabkan beberapa penurunan detail gambar, tergantung pada tingkat pengurangan.
+**Bagaimana pengurangan bit per saluran memengaruhi kualitas gambar?**  
+Mengurangi bit per saluran akan mengurangi ukuran berkas tetapi dapat menyebabkan beberapa penurunan detail gambar, tergantung pada tingkat pengurangan.
 
-3. **Dapatkah saya menggunakan Aspose.Imaging .NET dengan versi .NET Framework mana pun?**
-   - Ya, selama Anda menggunakan .NET Core atau .NET Framework 4.6 dan di atasnya.
+**Dapatkah saya menggunakan Aspose.Imaging .NET dengan versi .NET Framework mana pun?**  
+Ya, selama Anda menggunakan .NET Core atau .NET Framework 4.6 dan di atasnya.
 
-4. **Bagaimana jika gambar saya tidak terkompresi dengan benar?**
-   - Periksa jalur gambar, pastikan referensi pustaka yang benar, dan verifikasi pengaturan konfigurasi Anda untuk kompresi JPEG-LS.
+**Bagaimana jika gambar saya tidak terkompresi dengan benar?**  
+Periksa jalur gambar, pastikan referensi pustaka yang benar, dan verifikasi pengaturan konfigurasi Anda untuk kompresi JPEG-LS.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Imaging?**
-   - Kunjungi [dokumentasi resmi](https://reference.aspose.com/imaging/net/) atau forum untuk panduan lebih lanjut.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Imaging?**  
+Kunjungi [dokumentasi resmi](https://reference.aspose.com/imaging/net/) atau forum untuk panduan lebih lanjut.
 
 ## Sumber daya
 

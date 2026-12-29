@@ -171,22 +171,6 @@ Ora hai imparato come **convertire TIFF in JPEG** in Java, estrarre ogni frame d
 ### Prossimi passi
 Esplora più funzionalità—come ridimensionamento, ritaglio o applicazione di filtri—visitando la [official documentation](https://reference.aspose.com/imaging/java/). Sperimenta con altri formati di output (PNG, BMP) per ampliare il tuo toolkit.
 
-## Sezione FAQ
-- **Cos'è un TIFF multi‑frame?**  
-  Un TIFF multi‑frame contiene più immagini all'interno di un unico file, spesso usato per memorizzare sequenze come scansioni o animazioni.  
-
-- **Posso convertire altri formati immagine usando Aspose.Imaging?**  
-  Sì, Aspose.Imaging supporta PNG, BMP, GIF e molti altri formati.  
-
-- **Quali sono i requisiti di sistema per eseguire Aspose.Imaging?**  
-  Assicurati di avere Java installato e che il tuo IDE sia configurato per usare Maven o Gradle secondo necessità.  
-
-- **Come gestire file TIFF di grandi dimensioni?**  
-  Utilizza try‑with‑resources per la gestione della memoria e processa le immagini a blocchi se necessario.  
-
-- **È disponibile supporto per ulteriori manipolazioni di immagini con Aspose.Imaging?**  
-  Assolutamente—puoi ridimensionare, ritagliare, filtrare e molto altro.
-
 ## Domande frequenti
 
 **D: La dipendenza Maven include le librerie native?**  
@@ -203,6 +187,21 @@ R: Ogni `TiffFrame` espone un metodo `getMetadata()` che restituisce i tag EXIF 
 
 **D: Cosa succede se il TIFF usa compressione (LZW, CCITT)?**  
 R: Aspose.Imaging decomprime automaticamente gli schemi di compressione TIFF supportati durante il caricamento.
+
+- **Cos'è un TIFF multi‑frame?**  
+  Un TIFF multi‑frame contiene più immagini all'interno di un unico file, spesso usato per memorizzare sequenze come scansioni o animazioni.  
+
+- **Posso convertire altri formati immagine usando Aspose.Imaging?**  
+  Sì, Aspose.Imaging supporta PNG, BMP, GIF e molti altri formati.  
+
+- **Quali sono i requisiti di sistema per eseguire Aspose.Imaging?**  
+  Assicurati di avere Java installato e che il tuo IDE sia configurato per usare Maven o Gradle secondo necessità.  
+
+- **Come gestire file TIFF di grandi dimensioni?**  
+  Utilizza try‑with‑resources per la gestione della memoria e processa le immagini a blocchi se necessario.  
+
+- **È disponibile supporto per ulteriori manipolazioni di immagini con Aspose.Imaging?**  
+  Assolutamente—puoi ridimensionare, ritagliare, filtrare e molto altro.
 
 ## Risorse
 - [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/java/)  

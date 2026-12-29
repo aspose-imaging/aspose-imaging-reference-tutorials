@@ -150,20 +150,20 @@ Készen állsz a megvalósításra? Próbáld ki a mellékelt kódrészleteket, 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging .NET-hez?**
-   - Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy különböző formátumú képeket manipuláljanak a .NET alkalmazásokon belül.
+**Mi az Aspose.Imaging .NET-hez?**  
+Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy különböző formátumú képeket manipuláljanak a .NET alkalmazásokon belül.
 
-2. **Használhatom az Aspose.Imaging-et licenc nélkül?**
-   - Igen, elkezdheti az ingyenes próbaverzióval, és szükség esetén ideiglenes licencet igényelhet.
+**Használhatom az Aspose.Imaging-et licenc nélkül?**  
+Igen, elkezdheti az ingyenes próbaverzióval, és szükség esetén ideiglenes licencet igényelhet.
 
-3. **Hogyan optimalizálhatom a teljesítményt nagy képfájlok feldolgozásakor?**
-   - Használjon hatékony erőforrás-gazdálkodást, és fontolja meg a párhuzamos feldolgozást a kötegelt műveletekhez.
+**Hogyan optimalizálhatom a teljesítményt nagy képfájlok feldolgozásakor?**  
+Használjon hatékony erőforrás-gazdálkodást, és fontolja meg a párhuzamos feldolgozást a kötegelt műveletekhez.
 
-4. **Lehetséges a CDR-en kívül más formátumokat is PNG-vé konvertálni az Aspose.Imaging segítségével?**
-   - Természetesen az Aspose.Imaging számos formátumot támogat, például JPEG, BMP, TIFF stb.
+**Lehetséges a CDR-en kívül más formátumokat is PNG-vé konvertálni az Aspose.Imaging segítségével?**  
+Természetesen az Aspose.Imaging számos formátumot támogat, például JPEG, BMP, TIFF stb.
 
-5. **Milyen gyakori problémákkal találkozhatok?**
-   - Győződjön meg arról, hogy a megfelelő fájlelérési utakkal rendelkezik, és kezeli a fájlhozzáférési engedélyekkel kapcsolatos kivételeket.
+**Milyen gyakori problémákkal találkozhatok?**  
+Győződjön meg arról, hogy a megfelelő fájlelérési utakkal rendelkezik, és kezeli a fájlhozzáférési engedélyekkel kapcsolatos kivételeket.
 
 ## Erőforrás
 

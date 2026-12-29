@@ -217,11 +217,14 @@ Ontdek de extra functies van Aspose.Imaging of integreer het met andere biblioth
 
 ## FAQ-sectie
 
-1. **Wat is RLE4-compressie?**  
-   - RLE4 (Run-Length Encoding) comprimeert afbeeldingen door de bestandsgrootte te verkleinen zonder dat dit ten koste gaat van de kwaliteit. Ideaal voor paletten met 16 kleuren.
-2. **Kan ik Aspose.Imaging gratis gebruiken?**  
-   - Ja, u kunt beginnen met een gratis proefversie of tijdelijke licentie om alle functies te verkennen.
-3. **Hoe ga ik om met andere afbeeldingsformaten dan BMP?**  
-   - Aspose.Imaging ondersteunt talloze formaten; zie [Aspose's documentatie](https://reference.aspose.com/imaging/net/) voor specifieke methoden.
-4. **Is RLE4-compressie geschikt voor afbeeldingen met een hoge resolutie?**  
-   - Het is het meest geschikt voor afbeeldingen met een beperkt kleurenpalet, zoals pictogrammen of diagrammen.
+**Wat is RLE4-compressie?**  
+RLE4 (Run-Length Encoding) comprimeert afbeeldingen door de bestandsgrootte te verkleinen zonder dat dit ten koste gaat van de kwaliteit. Ideaal voor paletten met 16 kleuren.
+
+**Kan ik Aspose.Imaging gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proefversie of tijdelijke licentie om alle functies te verkennen.
+
+**Hoe ga ik om met andere afbeeldingsformaten dan BMP?**  
+Aspose.Imaging ondersteunt talloze formaten; zie [Aspose's documentatie](https://reference.aspose.com/imaging/net/) voor specifieke methoden.
+
+**Is RLE4-compressie geschikt voor afbeeldingen met een hoge resolutie?**  
+Het is het meest geschikt voor afbeeldingen met een beperkt kleurenpalet, zoals pictogrammen of diagrammen.

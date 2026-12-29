@@ -239,16 +239,20 @@ Sepanjang tutorial ini, Anda telah mempelajari cara **convert png to tga** dan f
 
 ## Bagian FAQ
 
-1. **Apa format gambar terbaik untuk kualitas lossless?**  
-   - TGA adalah pilihan yang bagus untuk mempertahankan kualitas gambar tanpa artefak kompresi.
-2. **Bagaimana cara menangani gambar besar di Java?**  
-   - Gunakan teknik manajemen memori yang efisien dan pertimbangkan memproses gambar dalam segmen yang lebih kecil.
-3. **Apakah Aspose.Imaging dapat mengonversi format lain selain JPEG dan PNG ke TGA?**  
-   - Ya, ia mendukung berbagai format; lihat dokumentasi untuk detail lebih lanjut.
-4. **Apa saja masalah umum dengan konversi gambar?**  
-   - Pastikan jalur file benar dan tangani pengecualian selama proses memuat/menyimpan.
-5. **Bagaimana cara memperoleh lisensi untuk Aspose.Imaging Java?**  
-   - Kunjungi [Halaman Pembelian Aspose](https://purchase.aspose.com/buy) untuk menjelajahi opsi lisensi.
+**Apa format gambar terbaik untuk kualitas lossless?**  
+TGA adalah pilihan yang bagus untuk mempertahankan kualitas gambar tanpa artefak kompresi.
+
+**Bagaimana cara menangani gambar besar di Java?**  
+Gunakan teknik manajemen memori yang efisien dan pertimbangkan memproses gambar dalam segmen yang lebih kecil.
+
+**Apakah Aspose.Imaging dapat mengonversi format lain selain JPEG dan PNG ke TGA?**  
+Ya, ia mendukung berbagai format; lihat dokumentasi untuk detail lebih lanjut.
+
+**Apa saja masalah umum dengan konversi gambar?**  
+Pastikan jalur file benar dan tangani pengecualian selama proses memuat/menyimpan.
+
+**Bagaimana cara memperoleh lisensi untuk Aspose.Imaging Java?**  
+Kunjungi [Halaman Pembelian Aspose](https://purchase.aspose.com/buy) untuk menjelajahi opsi lisensi.
 
 ## Pertanyaan Umum Tambahan
 

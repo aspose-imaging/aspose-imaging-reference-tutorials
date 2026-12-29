@@ -116,16 +116,21 @@ Je beheerst nu het exporteren van afbeeldingen in meerdere formaten met behulp v
 Ontdek de meer geavanceerde functies van Aspose.Imaging, zoals batchverwerking of integratie met cloudopslagoplossingen.
 
 ## FAQ-sectie
-1. **Kan ik afbeeldingen converteren zonder kwaliteitsverlies?**
-   - Ja, door de juiste bitdieptes en compressie-instellingen te configureren.
-2. **Hoe verwerk ik grote afbeeldingsbestanden efficiënt?**
-   - Gebruik caching en optimaliseer buffergroottes.
-3. **Is Aspose.Imaging gratis te gebruiken?**
-   - Er is een proefversie beschikbaar. Voor uitgebreide functies is een licentie vereist.
-4. **Naar welke formaten kan ik afbeeldingen exporteren?**
-   - JPEG, PNG, TIFF en meer met verschillende bitdieptes.
-5. **Hoe stel ik verschillende compressieniveaus in bij TIFF-exporten?**
-   - Pas de `Compression` eigenschap binnen TiffOptions op basis van uw behoeften.
+
+**Kan ik afbeeldingen converteren zonder kwaliteitsverlies?**  
+Ja, door de juiste bitdieptes en compressie-instellingen te configureren.
+
+**Hoe verwerk ik grote afbeeldingsbestanden efficiënt?**  
+Gebruik caching en optimaliseer buffergroottes.
+
+**Is Aspose.Imaging gratis te gebruiken?**  
+Er is een proefversie beschikbaar. Voor uitgebreide functies is een licentie vereist.
+
+**Naar welke formaten kan ik afbeeldingen exporteren?**  
+JPEG, PNG, TIFF en meer met verschillende bitdieptes.
+
+**Hoe stel ik verschillende compressieniveaus in bij TIFF-exporten?**  
+Pas de `Compression` eigenschap binnen TiffOptions op basis van uw behoeften.
 
 ## Bronnen
 - [Aspose.Imaging .NET-documentatie](https://reference.aspose.com/imaging/net/)

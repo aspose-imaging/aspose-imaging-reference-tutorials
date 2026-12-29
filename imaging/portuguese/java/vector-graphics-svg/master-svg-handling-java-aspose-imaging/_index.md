@@ -256,20 +256,20 @@ Utilizando o Aspose.Imaging Java, você pode gerenciar SVGs com eficiência e fa
 
 ## Seção de perguntas frequentes
 
-**P1: Posso usar o Aspose.Imaging Java para outros formatos de imagem?**
-- Sim, o Aspose.Imaging suporta uma ampla variedade de formatos, incluindo PNG, JPEG, TIFF e muito mais.
+**Posso usar o Aspose.Imaging Java para outros formatos de imagem?**  
+Sim, o Aspose.Imaging suporta uma ampla variedade de formatos, incluindo PNG, JPEG, TIFF e muito mais.
 
-**P2: Como lidar com erros durante a exportação de SVG?**
-- Implemente blocos try-catch em torno de operações críticas para gerenciar exceções de forma eficaz.
+**Como lidar com erros durante a exportação de SVG?**  
+Implemente blocos try-catch em torno de operações críticas para gerenciar exceções de forma eficaz.
 
-**Q3: É possível converter SVGs para outros formatos vetoriais usando o Aspose.Imaging Java?**
-- Embora a conversão direta possa não ser suportada, você pode salvar imagens em diferentes formatos rasterizados.
+**É possível converter SVGs para outros formatos vetoriais usando o Aspose.Imaging Java?**  
+Embora a conversão direta possa não ser suportada, você pode salvar imagens em diferentes formatos rasterizados.
 
-**T4: Quais são os benefícios de incorporar recursos em um SVG?**
-- incorporação garante que todos os ativos estejam contidos em um único arquivo, simplificando a distribuição e a exibição em várias plataformas.
+**Quais são os benefícios de incorporar recursos em um SVG?**  
+incorporação garante que todos os ativos estejam contidos em um único arquivo, simplificando a distribuição e a exibição em várias plataformas.
 
-**Q5: Como a exportação de recursos afeta o desempenho?**
-- A exportação pode reduzir os tempos de carregamento iniciais permitindo o carregamento assíncrono de imagens, melhorando a capacidade de resposta do aplicativo.
+**Como a exportação de recursos afeta o desempenho?**  
+A exportação pode reduzir os tempos de carregamento iniciais permitindo o carregamento assíncrono de imagens, melhorando a capacidade de resposta do aplicativo.
 
 ## Recursos
 

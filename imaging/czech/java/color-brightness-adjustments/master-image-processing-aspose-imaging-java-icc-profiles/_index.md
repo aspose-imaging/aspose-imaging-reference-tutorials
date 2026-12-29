@@ -167,20 +167,20 @@ Nyní víte **jak používat Aspose.Imaging pro Java** k načtení JPEG a **apli
 
 ## Sekce FAQ
 
-1. **Co je ICC profil?**  
-   - ICC profil je sada dat, která charakterizuje vstupní nebo výstupní zařízení barvy a zajišťuje konzistentní reprodukci barev napříč různými zařízeními.
+**Co je ICC profil?**  
+ICC profil je sada dat, která charakterizuje vstupní nebo výstupní zařízení barvy a zajišťuje konzistentní reprodukci barev napříč různými zařízeními.
 
-2. **Mohu použít Aspose.Imaging pro dávkové zpracování obrázků?**  
-   - Ano, Aspose.Imaging podporuje dávkové operace, což vám umožní zpracovávat více obrázků současně.
+**Mohu použít Aspose.Imaging pro dávkové zpracování obrázků?**  
+Ano, Aspose.Imaging podporuje dávkové operace, což vám umožní zpracovávat více obrázků současně.
 
-3. **Jak zacházet s výjimkami při načítání obrázků?**  
-   - Použijte bloky try‑catch pro správu konkrétních výjimek, jako je `FileNotFoundException`, a zajistěte, aby váš kód selhal elegantně.
+**Jak zacházet s výjimkami při načítání obrázků?**  
+Použijte bloky try‑catch pro správu konkrétních výjimek, jako je `FileNotFoundException`, a zajistěte, aby váš kód selhal elegantně.
 
-4. **Existuje výkonový rozdíl mezi RGB a CMYK profily?**  
-   - Rozdíl je minimální; oba jsou optimalizovány pro své konkrétní případy použití (zobrazení vs. tisk).
+**Existuje výkonový rozdíl mezi RGB a CMYK profily?**  
+Rozdíl je minimální; oba jsou optimalizovány pro své konkrétní případy použití (zobrazení vs. tisk).
 
-5. **Mohu kombinovat více ICC profilů v jednom obrázku?**  
-   - Obvykle obrázek obsahuje buď RGB **nebo** CMYK profil najednou, aby byla zachována přesnost barev.
+**Mohu kombinovat více ICC profilů v jednom obrázku?**  
+Obvykle obrázek obsahuje buď RGB **nebo** CMYK profil najednou, aby byla zachována přesnost barev.
 
 ## Často kladené otázky
 

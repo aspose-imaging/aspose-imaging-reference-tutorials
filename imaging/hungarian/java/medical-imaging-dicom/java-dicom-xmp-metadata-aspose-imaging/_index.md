@@ -201,20 +201,20 @@ Ebben az oktatóanyagban megtanultad, hogyan tölthetsz be, módosíthatsz és m
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging Java-hoz?**
-   - Egy hatékony könyvtár, amely lehetővé teszi különféle képformátumok, köztük a DICOM kezelését Java alkalmazásokban.
+**Mi az Aspose.Imaging Java-hoz?**  
+Egy hatékony könyvtár, amely lehetővé teszi különféle képformátumok, köztük a DICOM kezelését Java alkalmazásokban.
 
-2. **Hogyan kezdjem el használni az Aspose.Imaging-et Java-ban?**
-   - Függőségként kell beilleszteni Maven vagy Gradle segítségével, és letölteni a JAR fájlt az ő oldalukról. [kiadási oldal](https://releases.aspose.com/imaging/java/), és ennek megfelelően állítsa be a fejlesztői környezetet.
+**Hogyan kezdjem el használni az Aspose.Imaging-et Java-ban?**  
+Függőségként kell beilleszteni Maven vagy Gradle segítségével, és letölteni a JAR fájlt az ő oldalukról. [kiadási oldal](https://releases.aspose.com/imaging/java/), és ennek megfelelően állítsa be a fejlesztői környezetet.
 
-3. **Hozzáadhatok bármilyen metaadatot a DICOM képekhez?**
-   - Igen, a DicomPackage osztály használatával testreszabhatja és hozzáadhat különféle típusú XMP metaadatokat.
+**Hozzáadhatok bármilyen metaadatot a DICOM képekhez?**  
+Igen, a DicomPackage osztály használatával testreszabhatja és hozzáadhat különféle típusú XMP metaadatokat.
 
-4. **Milyen gyakori problémák merülnek fel a DICOM fájlokkal való munka során Java nyelven?**
-   - Fájlformátum-kompatibilitás és a képobjektumok megfelelő megsemmisítésének biztosítása a memóriavesztés elkerülése érdekében.
+**Milyen gyakori problémák merülnek fel a DICOM fájlokkal való munka során Java nyelven?**  
+Fájlformátum-kompatibilitás és a képobjektumok megfelelő megsemmisítésének biztosítása a memóriavesztés elkerülése érdekében.
 
-5. **Ingyenesen használható az Aspose.Imaging Java-hoz?**
-   - Próbaverziót kínál, de éles használathoz licencet kell vásárolni. 
+**Ingyenesen használható az Aspose.Imaging Java-hoz?**  
+Próbaverziót kínál, de éles használathoz licencet kell vásárolni. 
 
 ## Erőforrás
 

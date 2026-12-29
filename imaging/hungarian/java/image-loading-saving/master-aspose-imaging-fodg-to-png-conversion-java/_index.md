@@ -186,20 +186,20 @@ Következő lépések:
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging Java-hoz?**
-   - Egy átfogó könyvtár, amely különféle képformátumokat támogat, lehetővé téve a fejlesztők számára a képek programozott feldolgozását Java alkalmazásokban.
+**Mi az Aspose.Imaging Java-hoz?**  
+Egy átfogó könyvtár, amely különféle képformátumokat támogat, lehetővé téve a fejlesztők számára a képek programozott feldolgozását Java alkalmazásokban.
 
-2. **Konvertálhatok más fájltípusokat az Aspose.Imaging segítségével?**
-   - Igen, az Aspose.Imaging számos formátumot támogat, beleértve a JPEG, TIFF, BMP és egyebeket.
+**Konvertálhatok más fájltípusokat az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging számos formátumot támogat, beleértve a JPEG, TIFF, BMP és egyebeket.
 
-3. **Alkalmas az Aspose.Imaging nagyszabású projektekhez?**
-   - Abszolút! Úgy tervezték, hogy hatékonyan kezelje a kiterjedt képfeldolgozási feladatokat.
+**Alkalmas az Aspose.Imaging nagyszabású projektekhez?**  
+Abszolút! Úgy tervezték, hogy hatékonyan kezelje a kiterjedt képfeldolgozási feladatokat.
 
-4. **Hogyan kezelhetem a kivételeket a képfeldolgozás során az Aspose.Imaging segítségével?**
-   - Használj try-catch blokkokat a képfájl-műveletek körül a kivételek szabályos kezeléséhez.
+**Hogyan kezelhetem a kivételeket a képfeldolgozás során az Aspose.Imaging segítségével?**  
+Használj try-catch blokkokat a képfájl-műveletek körül a kivételek szabályos kezeléséhez.
 
-5. **Hol találok további forrásokat az Aspose.Imaging for Java-hoz?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/imaging/java/) és a támogató fórumuk átfogó útmutatókat és közösségi segítséget nyújt.
+**Hol találok további forrásokat az Aspose.Imaging for Java-hoz?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/imaging/java/) és a támogató fórumuk átfogó útmutatókat és közösségi segítséget nyújt.
 
 ## Erőforrás
 

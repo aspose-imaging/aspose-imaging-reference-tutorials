@@ -175,20 +175,20 @@ Uygulamaya başlamaya hazır mısınız? Şuraya gidin: [Aspose.Görüntüleme b
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for Java'nın en son sürümü nedir?**  
-   - Yazım sırasında en son sürüm 25.5'tir, ancak güncellemeler için resmi siteyi kontrol edin.
+**Aspose.Imaging for Java'nın en son sürümü nedir?**  
+Yazım sırasında en son sürüm 25.5'tir, ancak güncellemeler için resmi siteyi kontrol edin.
 
-2. **Java'da büyük resim dosyalarını nasıl verimli bir şekilde kullanabilirim?**  
-   - Görüntüleri parçalar halinde işlemek ve kaynakları dikkatli bir şekilde yönetmek gibi hafızayı verimli kullanan teknikleri kullanın.
+**Java'da büyük resim dosyalarını nasıl verimli bir şekilde kullanabilirim?**  
+Görüntüleri parçalar halinde işlemek ve kaynakları dikkatli bir şekilde yönetmek gibi hafızayı verimli kullanan teknikleri kullanın.
 
-3. **Aspose.Imaging diğer Java framework'leriyle birlikte kullanılabilir mi?**  
-   - Evet, Spring Boot, Java EE ve diğerleriyle iyi bir şekilde entegre olur.
+**Aspose.Imaging diğer Java framework'leriyle birlikte kullanılabilir mi?**  
+Evet, Spring Boot, Java EE ve diğerleriyle iyi bir şekilde entegre olur.
 
-4. **Aspose.Imaging için lisans seçenekleri nelerdir?**  
-   - Değerlendirme için geçici lisans alabilir veya üretim amaçlı tam lisans satın alabilirsiniz.
+**Aspose.Imaging için lisans seçenekleri nelerdir?**  
+Değerlendirme için geçici lisans alabilir veya üretim amaçlı tam lisans satın alabilirsiniz.
 
-5. **Sorun yaşarsam nereden destek alabilirim?**  
-   - Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/imaging/14) Topluluk ve resmi destek için.
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/imaging/14) Topluluk ve resmi destek için.
 
 ## Kaynaklar
 

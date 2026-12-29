@@ -187,20 +187,20 @@ Sẵn sàng triển khai? Hãy bắt đầu với Aspose.Imaging cho Java và n�
 
 ## Phần Câu Hỏi Thường Gặp
 
-1. **Aspose.Imaging cho Java là gì?**  
-   - Một thư viện Java mạnh mẽ cho xử lý ảnh, hỗ trợ các định dạng như WebP, GIF, JPEG và nhiều hơn nữa.  
+**Aspose.Imaging cho Java là gì?**  
+Một thư viện Java mạnh mẽ cho xử lý ảnh, hỗ trợ các định dạng như WebP, GIF, JPEG và nhiều hơn nữa.  
 
-2. **Cách cài đặt Aspose.Imaging trên Mac?**  
-   - Dùng Homebrew hoặc tải trực tiếp JAR từ [Aspose releases](https://releases.aspose.com/imaging/java/).  
+**Cách cài đặt Aspose.Imaging trên Mac?**  
+Dùng Homebrew hoặc tải trực tiếp JAR từ [Aspose releases](https://releases.aspose.com/imaging/java/).  
 
-3. **Có thể chuyển đổi các định dạng ảnh khác bằng Aspose.Imaging không?**  
-   - Có, nó hỗ trợ PNG, BMP, TIFF và nhiều định dạng khác.  
+**Có thể chuyển đổi các định dạng ảnh khác bằng Aspose.Imaging không?**  
+Có, nó hỗ trợ PNG, BMP, TIFF và nhiều định dạng khác.  
 
-4. **Yêu cầu hệ thống để chạy Aspose.Imaging là gì?**  
-   - Phiên bản JDK tương thích (8 trở lên) và một IDE Java hiện đại.  
+**Yêu cầu hệ thống để chạy Aspose.Imaging là gì?**  
+Phiên bản JDK tương thích (8 trở lên) và một IDE Java hiện đại.  
 
-5. **Làm sao để nhận bản dùng thử miễn phí của Aspose.Imaging?**  
-   - Truy cập [trang dùng thử miễn phí của Aspose](https://releases.aspose.com/imaging/java/) để tải gói dùng thử.  
+**Làm sao để nhận bản dùng thử miễn phí của Aspose.Imaging?**  
+Truy cập [trang dùng thử miễn phí của Aspose](https://releases.aspose.com/imaging/java/) để tải gói dùng thử.  
 
 **Các Câu Hỏi Bổ Sung**
 

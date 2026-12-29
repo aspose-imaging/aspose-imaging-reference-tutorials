@@ -175,20 +175,20 @@ Becerilerinizi daha da ileri götürmeye hazır mısınız? Bu çözümleri bug�
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for Java ne için kullanılır?**
-   - Format dönüştürme, düzenleme ve filigran ekleme gibi kapsamlı bir görüntü işleme araçları paketi sunar.
+**Aspose.Imaging for Java ne için kullanılır?**  
+Format dönüştürme, düzenleme ve filigran ekleme gibi kapsamlı bir görüntü işleme araçları paketi sunar.
 
-2. **Aspose.Imaging için ücretsiz deneme lisansını nasıl alabilirim?**
-   - Ziyaret edin [Aspose sitesi](https://purchase.aspose.com/temporary-license/) Değerlendirme amaçlı geçici lisans talebinde bulunmak.
+**Aspose.Imaging için ücretsiz deneme lisansını nasıl alabilirim?**  
+Ziyaret edin [Aspose sitesi](https://purchase.aspose.com/temporary-license/) Değerlendirme amaçlı geçici lisans talebinde bulunmak.
 
-3. **Aspose.Imaging PNG dışındaki formatları da işleyebilir mi?**
-   - Evet, JPEG, TIFF, GIF ve BMP dahil olmak üzere çok çeşitli resim formatlarını destekler.
+**Aspose.Imaging PNG dışındaki formatları da işleyebilir mi?**  
+Evet, JPEG, TIFF, GIF ve BMP dahil olmak üzere çok çeşitli resim formatlarını destekler.
 
-4. **Aspose.Imaging ile resim yüklerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Dosya yolunun doğru olduğundan ve dizin için gerekli okuma izinlerine sahip olduğunuzdan emin olun.
+**Aspose.Imaging ile resim yüklerken karşılaşılan yaygın sorunlar nelerdir?**  
+Dosya yolunun doğru olduğundan ve dizin için gerekli okuma izinlerine sahip olduğunuzdan emin olun.
 
-5. **Büyük resimleri işlerken performansı nasıl optimize edebilirim?**
-   - Mümkün olduğunda verimli bellek yönetimi uygulamalarını kullanmayı ve çoklu iş parçacığından yararlanmayı düşünün.
+**Büyük resimleri işlerken performansı nasıl optimize edebilirim?**  
+Mümkün olduğunda verimli bellek yönetimi uygulamalarını kullanmayı ve çoklu iş parçacığından yararlanmayı düşünün.
 
 ## Kaynaklar
 

@@ -217,20 +217,20 @@ Questo tutorial ha illustrato come configurare e utilizzare Aspose.Imaging per J
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Imaging per Java?**
-   - Aspose.Imaging per Java è una libreria che fornisce funzionalità di imaging avanzate, consentendo agli sviluppatori di creare, modificare ed elaborare immagini a livello di programmazione.
+**Che cos'è Aspose.Imaging per Java?**  
+Aspose.Imaging per Java è una libreria che fornisce funzionalità di imaging avanzate, consentendo agli sviluppatori di creare, modificare ed elaborare immagini a livello di programmazione.
 
-2. **Come gestisco gli errori con i font Aspose.Imaging?**
-   - Assicurati che il percorso della directory dei font sia corretto e accessibile. Controlla che i font siano compatibili con le impostazioni di codifica del tuo sistema.
+**Come gestisco gli errori con i font Aspose.Imaging?**  
+Assicurati che il percorso della directory dei font sia corretto e accessibile. Controlla che i font siano compatibili con le impostazioni di codifica del tuo sistema.
 
-3. **Aspose.Imaging può essere utilizzato in applicazioni commerciali?**
-   - Sì, puoi utilizzarlo con una licenza acquistata o una licenza di prova per scopi di sviluppo e test.
+**Aspose.Imaging può essere utilizzato in applicazioni commerciali?**  
+Sì, puoi utilizzarlo con una licenza acquistata o una licenza di prova per scopi di sviluppo e test.
 
-4. **Cosa sono le unità EMU in Aspose.Imaging?**
-   - Le EMU (English Metric Units) sono unità di misura utilizzate nella programmazione grafica di Windows, dove 1 EMU equivale a 0,25 micrometri.
+**Cosa sono le unità EMU in Aspose.Imaging?**  
+Le EMU (English Metric Units) sono unità di misura utilizzate nella programmazione grafica di Windows, dove 1 EMU equivale a 0,25 micrometri.
 
-5. **Come posso integrare questa soluzione con altre librerie Java?**
-   - Utilizzare strumenti di gestione delle dipendenze come Maven o Gradle per gestire e risolvere le dipendenze tra Aspose.Imaging e altre librerie.
+**Come posso integrare questa soluzione con altre librerie Java?**  
+Utilizzare strumenti di gestione delle dipendenze come Maven o Gradle per gestire e risolvere le dipendenze tra Aspose.Imaging e altre librerie.
 
 ## Risorse
 

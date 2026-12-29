@@ -168,20 +168,20 @@ A következő lépések magukban foglalhatják az Aspose.Imaging fejlettebb funk
 
 ## GYIK szekció (H2)
 
-1. **Hogyan biztosíthatom, hogy a betűtípusok megfelelően töltődnek be?**
-   - Győződjön meg arról, hogy a betűtípus-könyvtár elérhető, és az elérési utak helyesek.
-   
-2. **Mi történik, ha nem található egyéni betűtípus?**
-   - A könyvtár visszatérhet az alapértelmezett rendszerbetűtípusokhoz, ami inkonzisztenciákat okozhat.
+**Hogyan biztosíthatom, hogy a betűtípusok megfelelően töltődnek be?**  
+Győződjön meg arról, hogy a betűtípus-könyvtár elérhető, és az elérési utak helyesek.
 
-3. **Ez a funkció hatékonyan tudja kezelni a nagy képfájlokat?**
-   - Igen, megfelelő erőforrás-kezeléssel az Aspose.Imaging jól kezeli a nagy fájlokat.
+**Mi történik, ha nem található egyéni betűtípus?**  
+A könyvtár visszatérhet az alapértelmezett rendszerbetűtípusokhoz, ami inkonzisztenciákat okozhat.
 
-4. **Lehetséges az EMF-en kívül más fájlformátumokat is használni?**
-   - Abszolút! Az Aspose.Imaging számos vektoros és raszteres formátumot támogat.
+**Ez a funkció hatékonyan tudja kezelni a nagy képfájlokat?**  
+Igen, megfelelő erőforrás-kezeléssel az Aspose.Imaging jól kezeli a nagy fájlokat.
 
-5. **Hogyan oldhatom meg a betöltési problémákat?**
-   - Ellenőrizd a betűtípus-elérési utakat, és győződj meg arról, hogy a betűtípusok olvasható formátumúak (pl. TTF, OTF).
+**Lehetséges az EMF-en kívül más fájlformátumokat is használni?**  
+Abszolút! Az Aspose.Imaging számos vektoros és raszteres formátumot támogat.
+
+**Hogyan oldhatom meg a betöltési problémákat?**  
+Ellenőrizd a betűtípus-elérési utakat, és győződj meg arról, hogy a betűtípusok olvasható formátumúak (pl. TTF, OTF).
 
 ## Erőforrás
 

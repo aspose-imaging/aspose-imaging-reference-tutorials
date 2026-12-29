@@ -148,20 +148,20 @@ Készen állsz kipróbálni? Merülj el mélyebben a témában [Aspose.Imaging d
 
 ## GYIK szekció
 
-1. **Mi az SVG használatának előnye a WMF-fel szemben?**
-   - Az SVG jobb skálázhatóságot és kisebb fájlméreteket kínál, ideális webes alkalmazásokhoz.
+**Mi az SVG használatának előnye a WMF-fel szemben?**  
+Az SVG jobb skálázhatóságot és kisebb fájlméreteket kínál, ideális webes alkalmazásokhoz.
 
-2. **Az Aspose.Imaging képes kötegelt konverziókat kezelni?**
-   - Igen, automatizálhat több képkonverziót egyetlen alkalmazásfolyamaton belül.
+**Az Aspose.Imaging képes kötegelt konverziókat kezelni?**  
+Igen, automatizálhat több képkonverziót egyetlen alkalmazásfolyamaton belül.
 
-3. **Hogyan oldhatom meg a hibát, ha az SVG kimenetem pixelesnek tűnik?**
-   - Módosítsa a raszterezési beállításokat a megfelelő méretek és minőségi beállítások biztosítása érdekében.
+**Hogyan oldhatom meg a hibát, ha az SVG kimenetem pixelesnek tűnik?**  
+Módosítsa a raszterezési beállításokat a megfelelő méretek és minőségi beállítások biztosítása érdekében.
 
-4. **Lehetséges WMF fájlokat közvetlenül konvertálni anélkül, hogy először be kellene tölteni őket?**
-   - A konverziós paraméterek konfigurálásához a betöltés szükséges az SVG formátumban történő mentés előtt.
+**Lehetséges WMF fájlokat közvetlenül konvertálni anélkül, hogy először be kellene tölteni őket?**  
+A konverziós paraméterek konfigurálásához a betöltés szükséges az SVG formátumban történő mentés előtt.
 
-5. **Milyen long tail kulcsszavak kapcsolódnak ehhez a folyamathoz?**
-   - „Aspose.Imaging .NET WMF-ből SVG-be konvertálás” és „raszterizációs beállítások konfigurálása az Aspose.Imagingben”.
+**Milyen long tail kulcsszavak kapcsolódnak ehhez a folyamathoz?**  
+„Aspose.Imaging .NET WMF-ből SVG-be konvertálás” és „raszterizációs beállítások konfigurálása az Aspose.Imagingben”.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/)

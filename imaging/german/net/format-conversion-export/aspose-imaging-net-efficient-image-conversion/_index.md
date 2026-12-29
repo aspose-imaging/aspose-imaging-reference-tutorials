@@ -116,16 +116,21 @@ Sie beherrschen nun den Export von Bildern in mehreren Formaten mit **Aspose.Ima
 Entdecken Sie erweiterte Funktionen von Aspose.Imaging, wie z. B. Stapelverarbeitung oder Integration mit Cloud-Speicherlösungen.
 
 ## FAQ-Bereich
-1. **Kann ich Bilder ohne Qualitätsverlust konvertieren?**
-   - Ja, durch Konfigurieren entsprechender Bittiefen und Komprimierungseinstellungen.
-2. **Wie gehe ich effizient mit großen Bilddateien um?**
-   - Nutzen Sie das Caching und optimieren Sie die Puffergrößen.
-3. **Ist die Nutzung von Aspose.Imaging kostenlos?**
-   - Eine Testversion ist verfügbar; für erweiterte Funktionen ist eine Lizenz erforderlich.
-4. **In welche Formate kann ich Bilder exportieren?**
-   - JPEG, PNG, TIFF und mehr mit unterschiedlichen Bittiefen.
-5. **Wie stelle ich unterschiedliche Komprimierungsstufen beim TIFF-Export ein?**
-   - Passen Sie die `Compression` Eigenschaft innerhalb von TiffOptions basierend auf Ihren Anforderungen.
+
+**Kann ich Bilder ohne Qualitätsverlust konvertieren?**  
+Ja, durch Konfigurieren entsprechender Bittiefen und Komprimierungseinstellungen.
+
+**Wie gehe ich effizient mit großen Bilddateien um?**  
+Nutzen Sie das Caching und optimieren Sie die Puffergrößen.
+
+**Ist die Nutzung von Aspose.Imaging kostenlos?**  
+Eine Testversion ist verfügbar; für erweiterte Funktionen ist eine Lizenz erforderlich.
+
+**In welche Formate kann ich Bilder exportieren?**  
+JPEG, PNG, TIFF und mehr mit unterschiedlichen Bittiefen.
+
+**Wie stelle ich unterschiedliche Komprimierungsstufen beim TIFF-Export ein?**  
+Passen Sie die `Compression` Eigenschaft innerhalb von TiffOptions basierend auf Ihren Anforderungen.
 
 ## Ressourcen
 - [Aspose.Imaging .NET Dokumentation](https://reference.aspose.com/imaging/net/)

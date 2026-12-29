@@ -150,20 +150,20 @@ Ready to take your image processing to the next level? Try implementing this sol
 
 ## FAQ Section
 
-1. **What is a buffer size hint in Aspose.Imaging for Java?**  
-   It sets the memory limit when loading an image, ensuring efficient resource usage.
-   
-2. **How do I apply different filters using Aspose.Imaging?**  
-   Explore the `com.aspose.imaging.imagefilters` package for various filter options beyond median filtering.
+**What is a buffer size hint in Aspose.Imaging for Java?**  
+It sets the memory limit when loading an image, ensuring efficient resource usage.
 
-3. **Can I use Aspose.Imaging with other Java frameworks like Spring Boot?**  
-   Yes, integrate it seamlessly into your existing Java applications.
+**How do I apply different filters using Aspose.Imaging?**  
+Explore the `com.aspose.imaging.imagefilters` package for various filter options beyond median filtering.
 
-4. **What are the benefits of using a median filter in image processing?**  
-   It effectively reduces noise and smoothens images without significantly blurring edges.
+**Can I use Aspose.Imaging with other Java frameworks like Spring Boot?**  
+Yes, integrate it seamlessly into your existing Java applications.
 
-5. **Where can I find more documentation for Aspose.Imaging?**  
-   Visit [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/java/) for comprehensive guides and API references.
+**What are the benefits of using a median filter in image processing?**  
+It effectively reduces noise and smoothens images without significantly blurring edges.
+
+**Where can I find more documentation for Aspose.Imaging?**  
+Visit [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/java/) for comprehensive guides and API references.
 
 ## Resources
 

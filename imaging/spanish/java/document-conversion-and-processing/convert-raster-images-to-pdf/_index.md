@@ -118,21 +118,19 @@ A4: Puede personalizar la salida PDF configurando diversas opciones como la cali
 ### Q5. ¿Está disponible el soporte técnico para usuarios de Aspose.Imaging para Java?
 A5: Sí, Aspose brinda soporte técnico para sus productos, incluido Aspose.Imaging para Java. Puede contactar a su equipo de soporte en su [foro](https://forum.aspose.com/) para obtener ayuda.
 
-## Preguntas frecuentes
-
-**Q: ¿Cómo convierto un GIF a PDF sin perder la animación?**  
+### ¿Cómo convierto un GIF a PDF sin perder la animación?
 A: Aspose.Imaging convierte solo el primer fotograma de un GIF animado. Para preservar cada fotograma, extráigalos como imágenes separadas y luego combine los PDFs resultantes.
 
-**Q: ¿Puedo establecer un tamaño de página personalizado al convertir?**  
+### ¿Puedo establecer un tamaño de página personalizado al convertir?
 A: Sí. Use `PdfOptions.setPageSize()` para especificar dimensiones como A4, Letter o un tamaño personalizado.
 
-**Q: ¿Hay alguna forma de procesar por lotes una carpeta de imágenes?**  
+### ¿Hay alguna forma de procesar por lotes una carpeta de imágenes?
 A: Absolutamente. Recorra los archivos en un directorio, aplique la misma lógica de conversión y, opcionalmente, combine los PDFs después.
 
-**Q: ¿Qué pasa si necesito incrustar metadatos en el PDF?**  
+### ¿Qué pasa si necesito incrustar metadatos en el PDF?
 A: Después de guardar, puede usar Aspose.PDF para abrir el PDF generado y añadir metadatos como título, autor y palabras clave.
 
-**Q: ¿La biblioteca admite archivos TIFF de alta resolución?**  
+### ¿La biblioteca admite archivos TIFF de alta resolución?
 A: Sí, Aspose.Imaging maneja TIFF de varias páginas y puede convertir cada página a una página PDF separada.
 
 ---

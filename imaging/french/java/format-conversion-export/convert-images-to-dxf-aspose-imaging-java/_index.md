@@ -164,23 +164,6 @@ Utils.deleteFile(outDir + "output.dxf");
 | **Le texte apparaît en blocs** | Définissez `options.setTextAsLines(true)` et `options.setConvertTextBeziers(true)` pour améliorer le rendu du texte. |
 | **Erreurs de type Out‑of‑Memory** | Augmentez la taille du heap JVM ou traitez les images par morceaux plus petits. |
 
-## Section FAQ
-
-1. **Puis‑je utiliser Aspose.Imaging avec d’autres formats de fichiers ?**  
-   - Oui ! Aspose.Imaging prend en charge des dizaines de formats raster et vectoriels au‑delà du DXF.
-
-2. **Que faire si mon image ne se convertit pas correctement ?**  
-   - Revérifiez les options DXF et confirmez que le type d’image source est supporté.
-
-3. **Comment gérer de gros lots d’images ?**  
-   - Encapsulez le code d’exemple dans une boucle et réutilisez une même instance de `DxfOptions` pour améliorer les performances.
-
-4. **Existe‑t‑il une limite de taille pour les images à convertir ?**  
-   - La limite dépend de la mémoire JVM disponible ; allouez plus de heap pour les fichiers volumineux.
-
-5. **Puis‑je personnaliser davantage la sortie DXF ?**  
-   - Absolument. Explorez les propriétés supplémentaires de `DxfOptions` comme `setExportLayers` et `setExportText`.
-
 ## Questions fréquemment posées
 
 **Q : Cette méthode fonctionne‑t‑elle pour les fichiers PNG ou JPEG ?**  
@@ -194,6 +177,21 @@ R : Créez une liste de chemins de fichiers et itérez sur les étapes de char
 
 **Q : Ai‑je besoin d’une licence distincte pour chaque environnement de déploiement ?**  
 R : Une licence couvre tous les environnements où l’application s’exécute, tant que vous respectez les termes de licence.
+
+**Q: Puis‑je utiliser Aspose.Imaging avec d’autres formats de fichiers ?**  
+R: Oui ! Aspose.Imaging prend en charge des dizaines de formats raster et vectoriels au‑delà du DXF.
+
+**Q: Que faire si mon image ne se convertit pas correctement ?**  
+R: Revérifiez les options DXF et confirmez que le type d’image source est supporté.
+
+**Q: Comment gérer de gros lots d’images ?**  
+R: Encapsulez le code d’exemple dans une boucle et réutilisez une même instance de `DxfOptions` pour améliorer les performances.
+
+**Q: Existe‑t‑il une limite de taille pour les images à convertir ?**  
+R: La limite dépend de la mémoire JVM disponible ; allouez plus de heap pour les fichiers volumineux.
+
+**Q: Puis‑je personnaliser davantage la sortie DXF ?**  
+R: Absolument. Explorez les propriétés supplémentaires de `DxfOptions` comme `setExportLayers` et `setExportText`.
 
 ## Ressources
 

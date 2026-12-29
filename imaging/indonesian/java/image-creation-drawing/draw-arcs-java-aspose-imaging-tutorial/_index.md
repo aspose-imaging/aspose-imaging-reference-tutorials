@@ -155,20 +155,20 @@ Dalam tutorial ini, kami telah membahas cara menggambar busur pada gambar menggu
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging?**
-   - Aspose.Imaging adalah pustaka komprehensif untuk pemrosesan gambar dalam Java dan bahasa lainnya.
-   
-2. **Bisakah saya menggunakan Aspose.Imaging tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk menjelajahi fitur-fiturnya.
+**Apa itu Aspose.Imaging?**  
+Aspose.Imaging adalah pustaka komprehensif untuk pemrosesan gambar dalam Java dan bahasa lainnya.
 
-3. **Bagaimana cara menyimpan gambar keluaran?**
-   - Gunakan `save` metode pada objek Gambar Anda, yang menentukan jalur dan format file.
+**Bisakah saya menggunakan Aspose.Imaging tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk menjelajahi fitur-fiturnya.
 
-4. **Apa saja kegunaan utama menggambar busur pada gambar?**
-   - Aplikasi meliputi peningkatan desain grafis, visualisasi data, dan pembuatan komponen UI.
+**Bagaimana cara menyimpan gambar keluaran?**  
+Gunakan `save` metode pada objek Gambar Anda, yang menentukan jalur dan format file.
 
-5. **Apakah Aspose.Imaging cocok untuk tugas pemrosesan gambar berskala besar?**
-   - Ya, ia dirancang untuk menangani manipulasi gambar ekstensif secara efisien.
+**Apa saja kegunaan utama menggambar busur pada gambar?**  
+Aplikasi meliputi peningkatan desain grafis, visualisasi data, dan pembuatan komponen UI.
+
+**Apakah Aspose.Imaging cocok untuk tugas pemrosesan gambar berskala besar?**  
+Ya, ia dirancang untuk menangani manipulasi gambar ekstensif secara efisien.
 
 ## Sumber daya
 

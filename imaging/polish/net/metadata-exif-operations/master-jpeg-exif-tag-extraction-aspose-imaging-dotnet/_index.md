@@ -161,16 +161,20 @@ Opanowałeś już, jak ładować obrazy JPEG i wyodrębniać ich tagi EXIF za po
 
 ## Sekcja FAQ
 
-1. **Jak poradzić sobie ze zdjęciami bez danych EXIF?**
-   - Upewnij się, że sprawdziłeś, czy `exif` jest nullem przed dostępem do jego właściwości w celu uniknięcia wyjątków.
-2. **Czy mogę wyodrębnić inne typy metadanych za pomocą Aspose.Imaging?**
-   - Tak, Aspose.Imaging obsługuje różne formaty metadanych wykraczające poza EXIF.
-3. **Czy można modyfikować dane EXIF w obrazach JPEG?**
-   - Oczywiście! Możesz edytować i zapisywać zmiany z powrotem do pliku obrazu.
-4. **Jakie są najczęstsze błędy podczas pracy z Aspose.Imaging dla .NET?**
-   - Do typowych problemów zaliczają się brakujące licencje, nieprawidłowe ścieżki lub korzystanie ze starych wersji bibliotek.
-5. **Jak zapewnić kompatybilność różnych formatów obrazów?**
-   - Wykorzystaj określone klasy, takie jak `JpegImage` dla operacji specyficznych dla JPEG i zapoznaj się z podobnymi klasami dla innych formatów obsługiwanych przez Aspose.Imaging.
+**Jak poradzić sobie ze zdjęciami bez danych EXIF?**  
+Upewnij się, że sprawdziłeś, czy `exif` jest nullem przed dostępem do jego właściwości w celu uniknięcia wyjątków.
+
+**Czy mogę wyodrębnić inne typy metadanych za pomocą Aspose.Imaging?**  
+Tak, Aspose.Imaging obsługuje różne formaty metadanych wykraczające poza EXIF.
+
+**Czy można modyfikować dane EXIF w obrazach JPEG?**  
+Oczywiście! Możesz edytować i zapisywać zmiany z powrotem do pliku obrazu.
+
+**Jakie są najczęstsze błędy podczas pracy z Aspose.Imaging dla .NET?**  
+Do typowych problemów zaliczają się brakujące licencje, nieprawidłowe ścieżki lub korzystanie ze starych wersji bibliotek.
+
+**Jak zapewnić kompatybilność różnych formatów obrazów?**  
+Wykorzystaj określone klasy, takie jak `JpegImage` dla operacji specyficznych dla JPEG i zapoznaj się z podobnymi klasami dla innych formatów obsługiwanych przez Aspose.Imaging.
 
 ## Zasoby
 - [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/)

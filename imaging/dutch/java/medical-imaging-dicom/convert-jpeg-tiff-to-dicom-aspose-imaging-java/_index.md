@@ -144,20 +144,20 @@ U beschikt nu over de tools om JPEG- en TIFF-afbeeldingen te converteren naar DI
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt DICOM voornamelijk gebruikt?**
-   - DICOM wordt in medische beeldvorming gebruikt om informatie efficiënt op te slaan, uit te wisselen en te verzenden.
-   
-2. **Kan ik afbeeldingen converteren zonder een licentie te kopen?**
-   - Ja, u kunt de gratis proefversie van Aspose.Imaging gebruiken voor testdoeleinden.
+**Waarvoor wordt DICOM voornamelijk gebruikt?**  
+DICOM wordt in medische beeldvorming gebruikt om informatie efficiënt op te slaan, uit te wisselen en te verzenden.
 
-3. **Hoe ga ik om met fouten tijdens de conversie?**
-   - Implementeer try-catch-blokken in uw code om uitzonderingen effectief te beheren.
+**Kan ik afbeeldingen converteren zonder een licentie te kopen?**  
+Ja, u kunt de gratis proefversie van Aspose.Imaging gebruiken voor testdoeleinden.
 
-4. **Welke formaten kan Aspose.Imaging naast JPEG en TIFF naar DICOM converteren?**
-   - Het ondersteunt een breed scala aan afbeeldingformaten, waaronder BMP, PNG, GIF, enz.
+**Hoe ga ik om met fouten tijdens de conversie?**  
+Implementeer try-catch-blokken in uw code om uitzonderingen effectief te beheren.
 
-5. **Is er ondersteuning voor cloudopslagintegratie met Aspose.Imaging?**
-   - Ja, u kunt integreren met verschillende cloudservices met behulp van de mogelijkheden van de bibliotheek.
+**Welke formaten kan Aspose.Imaging naast JPEG en TIFF naar DICOM converteren?**  
+Het ondersteunt een breed scala aan afbeeldingformaten, waaronder BMP, PNG, GIF, enz.
+
+**Is er ondersteuning voor cloudopslagintegratie met Aspose.Imaging?**  
+Ja, u kunt integreren met verschillende cloudservices met behulp van de mogelijkheden van de bibliotheek.
 
 ## Bronnen
 

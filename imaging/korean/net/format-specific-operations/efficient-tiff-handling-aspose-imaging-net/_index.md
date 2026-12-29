@@ -167,20 +167,20 @@ image.Save(outputPath, new TiffOptions(TiffExpectedFormat.Default));
 
 ## FAQ 섹션
 
-1. **Aspose.Imaging for .NET이란 무엇인가요?**
-   - TIFF를 포함한 다양한 형식을 지원하여 .NET 애플리케이션에서 이미지를 처리하는 강력한 라이브러리입니다.
+**Aspose.Imaging for .NET이란 무엇인가요?**  
+TIFF를 포함한 다양한 형식을 지원하여 .NET 애플리케이션에서 이미지를 처리하는 강력한 라이브러리입니다.
 
-2. **이미지를 로드할 때 버퍼 크기 힌트를 어떻게 설정합니까?**
-   - 사용 `LoadOptions { BufferSizeHint = <size> }` 전화하는 동안 `Image.Load`.
+**이미지를 로드할 때 버퍼 크기 힌트를 어떻게 설정합니까?**  
+사용 `LoadOptions { BufferSizeHint = <size> }` 전화하는 동안 `Image.Load`.
 
-3. **Aspose.Imaging은 TIFF 외에 다른 이미지 포맷도 처리할 수 있나요?**
-   - 네, JPEG, PNG, BMP 등 다양한 이미지 형식을 지원합니다.
+**Aspose.Imaging은 TIFF 외에 다른 이미지 포맷도 처리할 수 있나요?**  
+네, JPEG, PNG, BMP 등 다양한 이미지 형식을 지원합니다.
 
-4. **Aspose.Imaging을 사용하는 데 비용이 발생합니까?**
-   - 무료 체험판으로 시작할 수 있지만, 모든 기능을 사용하려면 라이선스를 구매해야 할 수도 있습니다.
+**Aspose.Imaging을 사용하는 데 비용이 발생합니까?**  
+무료 체험판으로 시작할 수 있지만, 모든 기능을 사용하려면 라이선스를 구매해야 할 수도 있습니다.
 
-5. **기본 옵션으로 TIFF 이미지를 저장하면 어떤 이점이 있나요?**
-   - 광범위한 구성 없이도 이미지의 호환성과 품질이 유지됩니다.
+**기본 옵션으로 TIFF 이미지를 저장하면 어떤 이점이 있나요?**  
+광범위한 구성 없이도 이미지의 호환성과 품질이 유지됩니다.
 
 ## 자원
 - [Aspose.Imaging 문서](https://reference.aspose.com/imaging/net/)

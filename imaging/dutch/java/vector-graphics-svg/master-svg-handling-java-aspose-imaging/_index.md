@@ -256,20 +256,20 @@ Door gebruik te maken van Aspose.Imaging Java kunt u SVG's eenvoudig en effectie
 
 ## FAQ-sectie
 
-**V1: Kan ik Aspose.Imaging Java gebruiken voor andere afbeeldingformaten?**
-- Ja, Aspose.Imaging ondersteunt een breed scala aan formaten, waaronder PNG, JPEG, TIFF en meer.
+**V1: Kan ik Aspose.Imaging Java gebruiken voor andere afbeeldingformaten?**  
+Ja, Aspose.Imaging ondersteunt een breed scala aan formaten, waaronder PNG, JPEG, TIFF en meer.
 
-**V2: Hoe ga ik om met fouten tijdens SVG-export?**
-- Implementeer try-catch-blokken rondom kritieke bewerkingen om uitzonderingen effectief te beheren.
+**V2: Hoe ga ik om met fouten tijdens SVG-export?**  
+Implementeer try-catch-blokken rondom kritieke bewerkingen om uitzonderingen effectief te beheren.
 
-**V3: Is het mogelijk om SVG's te converteren naar andere vectorformaten met Aspose.Imaging Java?**
-- Hoewel directe conversie mogelijk niet wordt ondersteund, kunt u afbeeldingen in verschillende gerasterde formaten opslaan.
+**V3: Is het mogelijk om SVG's te converteren naar andere vectorformaten met Aspose.Imaging Java?**  
+Hoewel directe conversie mogelijk niet wordt ondersteund, kunt u afbeeldingen in verschillende gerasterde formaten opslaan.
 
-**V4: Wat zijn de voordelen van het insluiten van bronnen in een SVG?**
-- Dankzij insluiten worden alle assets in één bestand ondergebracht. Dit vereenvoudigt de distributie en weergave op verschillende platforms.
+**V4: Wat zijn de voordelen van het insluiten van bronnen in een SVG?**  
+Dankzij insluiten worden alle assets in één bestand ondergebracht. Dit vereenvoudigt de distributie en weergave op verschillende platforms.
 
-**V5: Welke invloed heeft het exporteren van resources op de prestaties?**
-- Exporteren kan de initiële laadtijden verkorten door asynchroon laden van afbeeldingen toe te staan, wat de responsiviteit van de applicatie verbetert.
+**V5: Welke invloed heeft het exporteren van resources op de prestaties?**  
+Exporteren kan de initiële laadtijden verkorten door asynchroon laden van afbeeldingen toe te staan, wat de responsiviteit van de applicatie verbetert.
 
 ## Bronnen
 

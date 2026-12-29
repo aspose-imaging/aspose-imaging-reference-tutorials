@@ -107,16 +107,22 @@ Sie haben nun gelernt, wie Sie die Größe von Bildern mit Aspose.Imaging für .
 - Erkunden Sie die Integration dieser Techniken in größere Projekte.
 Bereit zum Ausprobieren? Implementieren Sie diese Lösung in Ihrem nächsten Projekt!
 ## FAQ-Bereich
-1. **Welches ist das beste Bildformat für die proportionale Größenänderung?**
-   - JPEG und PNG sind aufgrund ihres ausgewogenen Verhältnisses zwischen Qualität und Dateigröße häufig verwendete Formate.
-2. **Wie kann ich die Leistung beim Ändern der Größe mehrerer Bilder optimieren?**
-   - Erwägen Sie den Einsatz von Stapelverarbeitungstechniken und Caching-Strategien.
-3. **Unterstützt Aspose.Imaging alle .NET-Versionen?**
-   - Ja, es unterstützt eine breite Palette von .NET-Frameworks und gewährleistet so die Kompatibilität mit den meisten Projekten.
-4. **Kann Aspose.Imaging große Bilddateien effizient verarbeiten?**
-   - Ja, die effiziente Speicherverwaltung hilft bei der reibungslosen Verarbeitung großer Bilder.
-5. **Welche häufigen Fehler treten bei der proportionalen Größenänderung auf und wie kann ich sie beheben?**
-   - Häufige Probleme sind falsche Dateipfade oder nicht unterstützte Formate. Stellen Sie für einen reibungslosen Betrieb sicher, dass Ihr Setup korrekt ist.
+
+**Welches ist das beste Bildformat für die proportionale Größenänderung?**  
+JPEG und PNG sind aufgrund ihres ausgewogenen Verhältnisses zwischen Qualität und Dateigröße häufig verwendete Formate.
+
+**Wie kann ich die Leistung beim Ändern der Größe mehrerer Bilder optimieren?**  
+Erwägen Sie den Einsatz von Stapelverarbeitungstechniken und Caching-Strategien.
+
+**Unterstützt Aspose.Imaging alle .NET-Versionen?**  
+Ja, es unterstützt eine breite Palette von .NET-Frameworks und gewährleistet so die Kompatibilität mit den meisten Projekten.
+
+**Kann Aspose.Imaging große Bilddateien effizient verarbeiten?**  
+Ja, die effiziente Speicherverwaltung hilft bei der reibungslosen Verarbeitung großer Bilder.
+
+**Welche häufigen Fehler treten bei der proportionalen Größenänderung auf und wie kann ich sie beheben?**  
+Häufige Probleme sind falsche Dateipfade oder nicht unterstützte Formate. Stellen Sie für einen reibungslosen Betrieb sicher, dass Ihr Setup korrekt ist.
+
 ## Ressourcen
 - [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/net/)
 - [Laden Sie Aspose.Imaging herunter](https://releases.aspose.com/imaging/net/)

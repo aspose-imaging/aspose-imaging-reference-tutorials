@@ -198,20 +198,20 @@ Anda kini memiliki metode lengkap yang siap produksi untuk **menggabungkan beber
 
 ## Bagian FAQ
 
-1. **Apa prasyarat untuk menggunakan Aspose.Imaging Java?**  
-   Anda memerlukan JDK 8+ dan pengetahuan dasar Java; IDE yang kompatibel dengan Maven disarankan.
+**Apa prasyarat untuk menggunakan Aspose.Imaging Java?**  
+Anda memerlukan JDK 8+ dan pengetahuan dasar Java; IDE yang kompatibel dengan Maven disarankan.
 
-2. **Apakah saya dapat menggunakan Aspose.Imaging tanpa lisensi?**  
-   Ya, percobaan gratis tersedia, tetapi memiliki batas evaluasi seperti watermark dan jumlah halaman terbatas.
+**Apakah saya dapat menggunakan Aspose.Imaging tanpa lisensi?**  
+Ya, percobaan gratis tersedia, tetapi memiliki batas evaluasi seperti watermark dan jumlah halaman terbatas.
 
-3. **Bagaimana cara menangani file TIFF besar secara efisien?**  
-   Gunakan API streaming perpustakaan, tingkatkan heap JVM jika diperlukan, dan proses file dalam batch.
+**Bagaimana cara menangani file TIFF besar secara efisien?**  
+Gunakan API streaming perpustakaan, tingkatkan heap JVM jika diperlukan, dan proses file dalam batch.
 
-4. **Apakah memungkinkan menyesuaikan jenis kompresi pada gambar TIFF?**  
-   Tentu—atur `TiffOptions.setCompression` ke `LZW`, `CCITT4`, `Deflate`, atau `None` sesuai kebutuhan.
+**Apakah memungkinkan menyesuaikan jenis kompresi pada gambar TIFF?**  
+Tentu—atur `TiffOptions.setCompression` ke `LZW`, `CCITT4`, `Deflate`, atau `None` sesuai kebutuhan.
 
-5. **Masalah umum apa yang muncul saat menggabungkan frame TIFF?**  
-   Jalur file yang salah, dimensi gambar yang tidak cocok, atau ruang warna yang tidak didukung dapat menyebabkan kegagalan; selalu validasi file sumber sebelum menggabungkan.
+**Masalah umum apa yang muncul saat menggabungkan frame TIFF?**  
+Jalur file yang salah, dimensi gambar yang tidak cocok, atau ruang warna yang tidak didukung dapat menyebabkan kegagalan; selalu validasi file sumber sebelum menggabungkan.
 
 **Pertanyaan Tambahan**
 

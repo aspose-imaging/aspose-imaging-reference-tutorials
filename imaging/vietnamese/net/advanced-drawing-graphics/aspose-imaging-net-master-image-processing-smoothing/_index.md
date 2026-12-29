@@ -147,16 +147,21 @@ Bằng cách thành thạo các kỹ thuật này, bạn có thể hợp lý hó
 **Các bước tiếp theo**:Triển khai giải pháp này trong một dự án mẫu hoặc khám phá các tính năng bổ sung như chuyển đổi hình ảnh nâng cao.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý những định dạng hình ảnh không được hỗ trợ như thế nào?**
-   - Sử dụng `else` khối để đưa ra ngoại lệ cho các kiểu không được hỗ trợ.
-2. **Tôi có thể áp dụng các thiết lập rasterization tùy chỉnh không?**
-   - Có, cấu hình các thuộc tính trong mỗi mục cụ thể `RasterizationOptions`.
-3. **Sự khác biệt giữa SmoothingMode.AntiAlias và SmoothingMode.None là gì?**
-   - AntiAlias làm mịn các cạnh, tăng cường chất lượng hình ảnh, trong khi None vẫn giữ nguyên độ sắc nét ban đầu.
-4. **Làm thế nào để cập nhật Aspose.Imaging trong dự án của tôi?**
-   - Sử dụng lệnh quản lý gói để nâng cấp lên phiên bản mới nhất.
-5. **Có cách nào để xử lý hàng loạt nhiều thư mục không?**
-   - Có, lặp qua các thư mục và áp dụng cùng một logic một cách đệ quy.
+
+**Tôi phải xử lý những định dạng hình ảnh không được hỗ trợ như thế nào?**  
+Sử dụng `else` khối để đưa ra ngoại lệ cho các kiểu không được hỗ trợ.
+
+**Tôi có thể áp dụng các thiết lập rasterization tùy chỉnh không?**  
+Có, cấu hình các thuộc tính trong mỗi mục cụ thể `RasterizationOptions`.
+
+**Sự khác biệt giữa SmoothingMode.AntiAlias và SmoothingMode.None là gì?**  
+AntiAlias làm mịn các cạnh, tăng cường chất lượng hình ảnh, trong khi None vẫn giữ nguyên độ sắc nét ban đầu.
+
+**Làm thế nào để cập nhật Aspose.Imaging trong dự án của tôi?**  
+Sử dụng lệnh quản lý gói để nâng cấp lên phiên bản mới nhất.
+
+**Có cách nào để xử lý hàng loạt nhiều thư mục không?**  
+Có, lặp qua các thư mục và áp dụng cùng một logic một cách đệ quy.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)

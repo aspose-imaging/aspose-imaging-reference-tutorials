@@ -225,20 +225,20 @@ Throughout this guide, we've covered how to effectively load an image, draw on i
 
 ## FAQ Section
 
-1. **What is a text watermark?**
-   - A text watermark is an overlay of text on an image used for branding or protection against unauthorized use.
-   
-2. **How do I change the font size of my watermark?**
-   - Adjust the `Font` object's constructor parameter to increase or decrease the size.
+**What is a text watermark?**  
+A text watermark is an overlay of text on an image used for branding or protection against unauthorized use.
 
-3. **Can I add multiple watermarks to one image?**
-   - Yes, by repeating drawing operations with different positions and styles for each watermark.
+**How do I change the font size of my watermark?**  
+Adjust the `Font` object's constructor parameter to increase or decrease the size.
 
-4. **What is the best opacity level for a watermark?**
-   - Opacity levels depend on your preference; however, 50-100 is typically sufficient for visibility without overshadowing the main content.
+**Can I add multiple watermarks to one image?**  
+Yes, by repeating drawing operations with different positions and styles for each watermark.
 
-5. **Where can I find more information about Aspose.Imaging features?**
-   - Visit [Aspose.Imaging documentation](https://reference.aspose.com/imaging/java/) for detailed guides and API references.
+**What is the best opacity level for a watermark?**  
+Opacity levels depend on your preference; however, 50-100 is typically sufficient for visibility without overshadowing the main content.
+
+**Where can I find more information about Aspose.Imaging features?**  
+Visit [Aspose.Imaging documentation](https://reference.aspose.com/imaging/java/) for detailed guides and API references.
 
 ## Resources
 

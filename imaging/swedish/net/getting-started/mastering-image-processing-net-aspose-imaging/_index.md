@@ -161,11 +161,15 @@ Du har nu bemästrat grunderna i att använda Aspose.Imaging för .NET för att 
 - Utforska ytterligare funktioner i Aspose.Imaging för mer avancerade användningsområden.
 Redo att ta dina färdigheter vidare? Dyk ner i den omfattande [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/net/) för fler insikter och exempel.
 ## FAQ-sektion
-1. **Vad är Aspose.Imaging, och varför ska jag använda det?**
-   - Aspose.Imaging tillhandahåller ett robust bibliotek för bildbehandling i .NET-applikationer, med funktioner som formatkonvertering, manipulation och optimering.
-2. **Hur hanterar jag olika filformat med Aspose.Imaging?**
-   - Använd specifika klasser (t.ex. `OdImage`) för att kontrollera och bearbeta olika filtyper på lämpligt sätt.
-3. **Kan jag använda Aspose.Imaging för batchbehandling av bilder?**
-   - Ja, du kan automatisera inläsning, bearbetning och sparning av flera bilder i en loop eller med hjälp av parallella uppgifter.
-4. **Vilka är de bästa metoderna för minneshantering med Aspose.Imaging?**
-   - Kassera bildobjekt omedelbart efter användning för att frigöra resurser.
+
+**Vad är Aspose.Imaging, och varför ska jag använda det?**  
+Aspose.Imaging tillhandahåller ett robust bibliotek för bildbehandling i .NET-applikationer, med funktioner som formatkonvertering, manipulation och optimering.
+
+**Hur hanterar jag olika filformat med Aspose.Imaging?**  
+Använd specifika klasser (t.ex. `OdImage`) för att kontrollera och bearbeta olika filtyper på lämpligt sätt.
+
+**Kan jag använda Aspose.Imaging för batchbehandling av bilder?**  
+Ja, du kan automatisera inläsning, bearbetning och sparning av flera bilder i en loop eller med hjälp av parallella uppgifter.
+
+**Vilka är de bästa metoderna för minneshantering med Aspose.Imaging?**  
+Kassera bildobjekt omedelbart efter användning för att frigöra resurser.

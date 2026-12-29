@@ -149,16 +149,20 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara melaku
 
 ## Bagian FAQ
 
-1. **Apa itu algoritma Bradley Threshold?**
-   - Ini adalah teknik binarisasi lokal yang mengadaptasi ambang batas berdasarkan lingkungan piksel untuk hasil yang lebih baik.
-2. **Dapatkah saya menggunakan Aspose.Imaging dengan versi .NET lainnya?**
-   - Ya, ini mendukung beberapa versi .NET Framework dan .NET Core.
-3. **Bagaimana cara menangani berkas gambar besar secara efisien?**
-   - Pertimbangkan untuk memproses gambar dalam potongan yang lebih kecil atau mengoptimalkan sumber daya perangkat keras Anda.
-4. **Apa saja pilihan lisensi untuk Aspose.Imaging?**
-   - Pilihannya meliputi uji coba gratis, lisensi sementara, atau pembelian lisensi penuh.
-5. **Di mana saya dapat menemukan dokumentasi untuk fitur lanjutan?**
-   - Mengunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/) untuk panduan lengkap dan referensi API.
+**Apa itu algoritma Bradley Threshold?**  
+Ini adalah teknik binarisasi lokal yang mengadaptasi ambang batas berdasarkan lingkungan piksel untuk hasil yang lebih baik.
+
+**Dapatkah saya menggunakan Aspose.Imaging dengan versi .NET lainnya?**  
+Ya, ini mendukung beberapa versi .NET Framework dan .NET Core.
+
+**Bagaimana cara menangani berkas gambar besar secara efisien?**  
+Pertimbangkan untuk memproses gambar dalam potongan yang lebih kecil atau mengoptimalkan sumber daya perangkat keras Anda.
+
+**Apa saja pilihan lisensi untuk Aspose.Imaging?**  
+Pilihannya meliputi uji coba gratis, lisensi sementara, atau pembelian lisensi penuh.
+
+**Di mana saya dapat menemukan dokumentasi untuk fitur lanjutan?**  
+Mengunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/) untuk panduan lengkap dan referensi API.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumen Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

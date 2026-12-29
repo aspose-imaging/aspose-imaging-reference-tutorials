@@ -168,20 +168,20 @@ Die nächsten Schritte könnten das Erkunden erweiterter Funktionen von Aspose.I
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit Aspose.Imaging mit verschiedenen Bildformaten um?**
-   - Aspose.Imaging unterstützt eine Vielzahl von Formaten, sodass Sie Bilder in Formaten wie JPEG, PNG, BMP usw. laden und speichern können.
+**Wie gehe ich mit Aspose.Imaging mit verschiedenen Bildformaten um?**  
+Aspose.Imaging unterstützt eine Vielzahl von Formaten, sodass Sie Bilder in Formaten wie JPEG, PNG, BMP usw. laden und speichern können.
 
-2. **Kann ich Aspose.Imaging für Java in einer Webanwendung verwenden?**
-   - Absolut! Es lässt sich nahtlos in serverseitige Java-Anwendungen integrieren.
+**Kann ich Aspose.Imaging für Java in einer Webanwendung verwenden?**  
+Absolut! Es lässt sich nahtlos in serverseitige Java-Anwendungen integrieren.
 
-3. **Was soll ich tun, wenn das Laden meines Bildes fehlschlägt?**
-   - Überprüfen Sie den Dateipfad und stellen Sie sicher, dass Ihre Anwendung über die erforderlichen Berechtigungen für den Zugriff darauf verfügt.
+**Was soll ich tun, wenn das Laden meines Bildes fehlschlägt?**  
+Überprüfen Sie den Dateipfad und stellen Sie sicher, dass Ihre Anwendung über die erforderlichen Berechtigungen für den Zugriff darauf verfügt.
 
-4. **Gibt es Unterstützung für die Stapelverarbeitung von Bildern?**
-   - Ja, Sie können mehrere Dateien durchlaufen und Vorgänge in großen Mengen anwenden.
+**Gibt es Unterstützung für die Stapelverarbeitung von Bildern?**  
+Ja, Sie können mehrere Dateien durchlaufen und Vorgänge in großen Mengen anwenden.
 
-5. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.Imaging?**
-   - Besuchen Sie die [Aspose.Imaging GitHub-Repository](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) für Codebeispiele und Tutorials.
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.Imaging?**  
+Besuchen Sie die [Aspose.Imaging GitHub-Repository](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) für Codebeispiele und Tutorials.
 
 ## Ressourcen
 

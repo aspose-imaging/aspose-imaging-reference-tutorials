@@ -191,20 +191,20 @@ Gotowy rozwinąć swoje umiejętności? Spróbuj wdrożyć te techniki w swoich 
 
 ## Sekcja FAQ
 
-1. **Jak uzyskać bezpłatną licencję próbną na Aspose.Imaging?**
-   - Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) aby poprosić o bezpłatną licencję ewaluacyjną.
+**Jak uzyskać bezpłatną licencję próbną na Aspose.Imaging?**  
+Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) aby poprosić o bezpłatną licencję ewaluacyjną.
 
-2. **Czy mogę rysować niestandardowe kształty na obrazach DICOM za pomocą Aspose.Imaging?**
-   - Tak, możesz tworzyć niestandardowe obiekty graficzne i definiować własną logikę rysowania.
+**Czy mogę rysować niestandardowe kształty na obrazach DICOM za pomocą Aspose.Imaging?**  
+Tak, możesz tworzyć niestandardowe obiekty graficzne i definiować własną logikę rysowania.
 
-3. **Jakie są wymagania systemowe dla korzystania z Aspose.Imaging?**
-   - Aby efektywnie korzystać z Aspose.Imaging, wymagane jest zgodne środowisko .NET (w wersji 3.1 lub nowszej).
+**Jakie są wymagania systemowe dla korzystania z Aspose.Imaging?**  
+Aby efektywnie korzystać z Aspose.Imaging, wymagane jest zgodne środowisko .NET (w wersji 3.1 lub nowszej).
 
-4. **Jak wydajnie obsługiwać duże pliki DICOM za pomocą Aspose.Imaging?**
-   - Wykorzystaj metody przetwarzania strumieniowego i asynchronicznego, aby lepiej zarządzać wykorzystaniem pamięci.
+**Jak wydajnie obsługiwać duże pliki DICOM za pomocą Aspose.Imaging?**  
+Wykorzystaj metody przetwarzania strumieniowego i asynchronicznego, aby lepiej zarządzać wykorzystaniem pamięci.
 
-5. **Czy można zintegrować Aspose.Imaging z innymi bibliotekami obrazów?**
-   - Tak, Aspose.Imaging można łączyć z innymi narzędziami do obrazowania zgodnymi ze standardem .NET w celu uzyskania większej funkcjonalności.
+**Czy można zintegrować Aspose.Imaging z innymi bibliotekami obrazów?**  
+Tak, Aspose.Imaging można łączyć z innymi narzędziami do obrazowania zgodnymi ze standardem .NET w celu uzyskania większej funkcjonalności.
 
 ## Zasoby
 

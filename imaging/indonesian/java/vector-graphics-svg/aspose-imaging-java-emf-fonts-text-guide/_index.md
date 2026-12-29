@@ -217,20 +217,20 @@ Tutorial ini membahas cara menyiapkan dan menggunakan Aspose.Imaging untuk Java 
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging untuk Java?**
-   - Aspose.Imaging untuk Java adalah pustaka yang menyediakan fungsionalitas pencitraan tingkat lanjut, yang memungkinkan pengembang untuk membuat, memodifikasi, dan memproses gambar secara terprogram.
+**Apa itu Aspose.Imaging untuk Java?**  
+Aspose.Imaging untuk Java adalah pustaka yang menyediakan fungsionalitas pencitraan tingkat lanjut, yang memungkinkan pengembang untuk membuat, memodifikasi, dan memproses gambar secara terprogram.
 
-2. **Bagaimana cara menangani kesalahan dengan font Aspose.Imaging?**
-   - Pastikan jalur direktori font sudah benar dan dapat diakses. Periksa apakah font kompatibel dengan pengaturan enkode sistem Anda.
+**Bagaimana cara menangani kesalahan dengan font Aspose.Imaging?**  
+Pastikan jalur direktori font sudah benar dan dapat diakses. Periksa apakah font kompatibel dengan pengaturan enkode sistem Anda.
 
-3. **Bisakah Aspose.Imaging digunakan dalam aplikasi komersial?**
-   - Ya, Anda dapat menggunakannya berdasarkan lisensi yang dibeli atau lisensi uji coba untuk tujuan pengembangan dan pengujian.
+**Bisakah Aspose.Imaging digunakan dalam aplikasi komersial?**  
+Ya, Anda dapat menggunakannya berdasarkan lisensi yang dibeli atau lisensi uji coba untuk tujuan pengembangan dan pengujian.
 
-4. **Apa itu unit EMU di Aspose.Imaging?**
-   - EMU (English Metric Units) adalah satuan pengukuran yang digunakan dalam pemrograman grafis Windows, di mana 1 EMU sama dengan 0,25 mikrometer.
+**Apa itu unit EMU di Aspose.Imaging?**  
+EMU (English Metric Units) adalah satuan pengukuran yang digunakan dalam pemrograman grafis Windows, di mana 1 EMU sama dengan 0,25 mikrometer.
 
-5. **Bagaimana cara mengintegrasikan solusi ini dengan pustaka Java lainnya?**
-   - Gunakan alat manajemen ketergantungan seperti Maven atau Gradle untuk mengelola dan menyelesaikan ketergantungan antara Aspose.Imaging dan pustaka lainnya.
+**Bagaimana cara mengintegrasikan solusi ini dengan pustaka Java lainnya?**  
+Gunakan alat manajemen ketergantungan seperti Maven atau Gradle untuk mengelola dan menyelesaikan ketergantungan antara Aspose.Imaging dan pustaka lainnya.
 
 ## Sumber daya
 

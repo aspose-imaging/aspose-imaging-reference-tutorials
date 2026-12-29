@@ -135,16 +135,21 @@ Teraz już wiesz, jak wykorzystać **Aspose.Imaging dla .NET** aby załadować i
 Eksperymentuj z różnymi formatami obrazów obsługiwanymi przez Aspose.Imaging lub zapoznaj się z jego zaawansowanymi funkcjami, takimi jak transformacja obrazu i manipulacja metadanymi.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Imaging dla .NET?**
-   - Biblioteka umożliwiająca programistom efektywną obsługę obrazów w aplikacjach .NET.
-2. **Jak mogę zarządzać dużymi plikami TIFF za pomocą tej biblioteki?**
-   - Wykorzystaj metody przesyłania strumieniowego udostępniane przez bibliotekę, aby wydajnie przetwarzać duże obrazy.
-3. **Czy mogę modyfikować metadane obrazu za pomocą Aspose.Imaging?**
-   - Tak, zapewnia kompleksowe opcje odczytu i edycji metadanych.
-4. **Czy są obsługiwane inne formaty obrazów oprócz TIFF?**
-   - Oczywiście! Aspose.Imaging obsługuje szeroki zakres formatów, w tym JPEG, PNG, BMP i inne.
-5. **Jakie są wymagania licencyjne dotyczące korzystania z Aspose.Imaging?**
-   - Licencja tymczasowa jest dostępna w celach ewaluacyjnych, natomiast pełne korzystanie z niej wymaga zakupu licencji.
+
+**Czym jest Aspose.Imaging dla .NET?**  
+Biblioteka umożliwiająca programistom efektywną obsługę obrazów w aplikacjach .NET.
+
+**Jak mogę zarządzać dużymi plikami TIFF za pomocą tej biblioteki?**  
+Wykorzystaj metody przesyłania strumieniowego udostępniane przez bibliotekę, aby wydajnie przetwarzać duże obrazy.
+
+**Czy mogę modyfikować metadane obrazu za pomocą Aspose.Imaging?**  
+Tak, zapewnia kompleksowe opcje odczytu i edycji metadanych.
+
+**Czy są obsługiwane inne formaty obrazów oprócz TIFF?**  
+Oczywiście! Aspose.Imaging obsługuje szeroki zakres formatów, w tym JPEG, PNG, BMP i inne.
+
+**Jakie są wymagania licencyjne dotyczące korzystania z Aspose.Imaging?**  
+Licencja tymczasowa jest dostępna w celach ewaluacyjnych, natomiast pełne korzystanie z niej wymaga zakupu licencji.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

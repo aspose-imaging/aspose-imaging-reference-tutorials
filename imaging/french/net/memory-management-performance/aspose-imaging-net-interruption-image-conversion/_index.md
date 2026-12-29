@@ -189,16 +189,20 @@ Explorez d'autres fonctionnalités d'Aspose.Imaging pour améliorer encore les c
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging .NET ?**
-   - Une bibliothèque puissante pour gérer diverses tâches de traitement d'images dans les applications .NET.
-2. **Comment gérer les erreurs lors de la conversion d’image ?**
-   - Implémentez des blocs try-catch autour des sections critiques pour intercepter et gérer efficacement les exceptions.
-3. **Puis-je convertir plusieurs images simultanément ?**
-   - Oui, en gérant des threads séparés ou en utilisant des méthodes asynchrones, vous pouvez traiter plusieurs images simultanément.
-4. **Quelle est la configuration système requise pour exécuter Aspose.Imaging ?**
-   - Assurez-vous que .NET Framework 4.6.1+ est installé sur votre machine pour assurer la compatibilité avec Aspose.Imaging.
-5. **Comment mettre à niveau vers une version plus récente d'Aspose.Imaging ?**
-   - Utilisez le gestionnaire de packages NuGet dans Visual Studio pour effectuer la mise à jour vers la dernière version.
+**Qu'est-ce qu'Aspose.Imaging .NET ?**  
+Une bibliothèque puissante pour gérer diverses tâches de traitement d'images dans les applications .NET.
+
+**Comment gérer les erreurs lors de la conversion d’image ?**  
+Implémentez des blocs try-catch autour des sections critiques pour intercepter et gérer efficacement les exceptions.
+
+**Puis-je convertir plusieurs images simultanément ?**  
+Oui, en gérant des threads séparés ou en utilisant des méthodes asynchrones, vous pouvez traiter plusieurs images simultanément.
+
+**Quelle est la configuration système requise pour exécuter Aspose.Imaging ?**  
+Assurez-vous que .NET Framework 4.6.1+ est installé sur votre machine pour assurer la compatibilité avec Aspose.Imaging.
+
+**Comment mettre à niveau vers une version plus récente d'Aspose.Imaging ?**  
+Utilisez le gestionnaire de packages NuGet dans Visual Studio pour effectuer la mise à jour vers la dernière version.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/imaging/net/)

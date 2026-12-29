@@ -128,16 +128,21 @@ En este tutorial, aprendió a configurar y usar Aspose.Imaging para convertir im
 Explore características adicionales de Aspose.Imaging o integre otras técnicas de procesamiento de imágenes para ampliar las capacidades de su aplicación.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es la mejor manera de manejar archivos DICOM grandes con Aspose.Imaging?**
-   - Utilice técnicas de procesamiento por lotes y streaming que hagan uso eficiente de la memoria.
-2. **¿Puedo convertir imágenes a otros formatos que no sean BMP?**
-   - Sí, Aspose.Imaging admite varios formatos de salida como JPEG y PNG.
-3. **¿Cómo puedo solucionar problemas durante la conversión de imágenes?**
-   - Verifique las rutas de los archivos, asegúrese de que se utilice la versión correcta de la biblioteca y consulte [Foro de soporte de Aspose](https://forum.aspose.com/c/imaging/14).
-4. **¿Es Aspose.Imaging adecuado para aplicaciones en tiempo real?**
-   - Si bien es sólido, considere optimizaciones de rendimiento para las necesidades de procesamiento en tiempo real.
-5. **¿Cuáles son algunos casos de uso comunes para la conversión de escala de grises DICOM?**
-   - La investigación médica, la gestión de datos de pacientes y las plataformas de telemedicina se benefician del procesamiento optimizado de imágenes.
+
+**¿Cuál es la mejor manera de manejar archivos DICOM grandes con Aspose.Imaging?**  
+Utilice técnicas de procesamiento por lotes y streaming que hagan uso eficiente de la memoria.
+
+**¿Puedo convertir imágenes a otros formatos que no sean BMP?**  
+Sí, Aspose.Imaging admite varios formatos de salida como JPEG y PNG.
+
+**¿Cómo puedo solucionar problemas durante la conversión de imágenes?**  
+Verifique las rutas de los archivos, asegúrese de que se utilice la versión correcta de la biblioteca y consulte [Foro de soporte de Aspose](https://forum.aspose.com/c/imaging/14).
+
+**¿Es Aspose.Imaging adecuado para aplicaciones en tiempo real?**  
+Si bien es sólido, considere optimizaciones de rendimiento para las necesidades de procesamiento en tiempo real.
+
+**¿Cuáles son algunos casos de uso comunes para la conversión de escala de grises DICOM?**  
+La investigación médica, la gestión de datos de pacientes y las plataformas de telemedicina se benefician del procesamiento optimizado de imágenes.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/imaging/net/)

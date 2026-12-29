@@ -155,20 +155,20 @@ Aspose.Imaging'in neler sunabileceğini keşfetmeye devam etmek için görüntü
 
 ## SSS Bölümü
 
-1. **DICOM dosyası nedir?**
-   - Dijital Görüntüleme ve Tıpta İletişim (DICOM) dosyası, hasta verileriyle birlikte tıbbi görüntüleme bilgilerini de depolar.
+**DICOM dosyası nedir?**  
+Dijital Görüntüleme ve Tıpta İletişim (DICOM) dosyası, hasta verileriyle birlikte tıbbi görüntüleme bilgilerini de depolar.
 
-2. **Binarizasyon için Otsu'nun metodunu neden kullanmalıyız?**
-   - Otsu'nun eşikleme özelliği, ön planı arka plandan ayırmak için ideal olan optimum küresel eşik değerini otomatik olarak hesaplar.
+**Binarizasyon için Otsu'nun metodunu neden kullanmalıyız?**  
+Otsu'nun eşikleme özelliği, ön planı arka plandan ayırmak için ideal olan optimum küresel eşik değerini otomatik olarak hesaplar.
 
-3. **Birden fazla görseli aynı anda işleyebilir miyim?**
-   - Evet, dizinler arasında dolaşabilir ve bu yöntemleri toplu işlem görüntülerine uygulayabilirsiniz.
+**Birden fazla görseli aynı anda işleyebilir miyim?**  
+Evet, dizinler arasında dolaşabilir ve bu yöntemleri toplu işlem görüntülerine uygulayabilirsiniz.
 
-4. **Görüntü işlemedeki hataları nasıl düzeltebilirim?**
-   - İstisnaları zarif bir şekilde yönetmek için kodunuzun etrafına try-catch blokları uygulayın.
+**Görüntü işlemedeki hataları nasıl düzeltebilirim?**  
+İstisnaları zarif bir şekilde yönetmek için kodunuzun etrafına try-catch blokları uygulayın.
 
-5. **Aspose.Imaging for Java yüksek hacimli tıbbi görüntüleme uygulamaları için uygun mudur?**
-   - Kesinlikle! Performans için optimize edilmiştir ve bu sayede büyük miktardaki görseli verimli bir şekilde işlemek için idealdir.
+**Aspose.Imaging for Java yüksek hacimli tıbbi görüntüleme uygulamaları için uygun mudur?**  
+Kesinlikle! Performans için optimize edilmiştir ve bu sayede büyük miktardaki görseli verimli bir şekilde işlemek için idealdir.
 
 ## Kaynaklar
 

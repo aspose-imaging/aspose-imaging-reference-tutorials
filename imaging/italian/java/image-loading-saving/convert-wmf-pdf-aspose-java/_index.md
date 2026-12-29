@@ -176,20 +176,20 @@ In questo tutorial, hai imparato a convertire i file WMF in PDF utilizzando Aspo
 
 ## Sezione FAQ
 
-1. **Cosa succede se l'output del PDF appare distorto?**
-   - Assicurati che le dimensioni di rasterizzazione corrispondano alle proporzioni del tuo file WMF.
-   
-2. **Posso convertire altri formati vettoriali utilizzando Aspose.Imaging?**
-   - Sì, Aspose.Imaging supporta un'ampia gamma di formati di immagini e vettoriali.
+**Cosa succede se l'output del PDF appare distorto?**  
+Assicurati che le dimensioni di rasterizzazione corrispondano alle proporzioni del tuo file WMF.
 
-3. **Come posso cambiare il colore di sfondo nell'output PDF?**
-   - Utilizzo `wmfRasterizationOptions.setBackgroundColor(Color.YOUR_CHOICE)` per personalizzare.
+**Posso convertire altri formati vettoriali utilizzando Aspose.Imaging?**  
+Sì, Aspose.Imaging supporta un'ampia gamma di formati di immagini e vettoriali.
 
-4. **È possibile convertire in batch più file WMF?**
-   - Sì, è possibile scorrere una directory di file WMF e applicare lo stesso processo di conversione.
+**Come posso cambiare il colore di sfondo nell'output PDF?**  
+Utilizzo `wmfRasterizationOptions.setBackgroundColor(Color.YOUR_CHOICE)` per personalizzare.
 
-5. **Come gestisco gli errori durante il caricamento o il salvataggio delle immagini?**
-   - Implementa blocchi try-catch attorno alle operazioni sui file per gestire le eccezioni in modo efficiente.
+**È possibile convertire in batch più file WMF?**  
+Sì, è possibile scorrere una directory di file WMF e applicare lo stesso processo di conversione.
+
+**Come gestisco gli errori durante il caricamento o il salvataggio delle immagini?**  
+Implementa blocchi try-catch attorno alle operazioni sui file per gestire le eccezioni in modo efficiente.
 
 ## Risorse
 

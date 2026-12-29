@@ -220,20 +220,20 @@ By following this tutorial, you've learned how to implement Aspose.Imaging Java 
 
 ## FAQ Section
 
-1. **What is OperationInterruptedException?**
-   - This exception is thrown when an interrupt occurs during a long-running operation, allowing you to handle such events gracefully.
+**What is OperationInterruptedException?**  
+This exception is thrown when an interrupt occurs during a long-running operation, allowing you to handle such events gracefully.
 
-2. **How do I ensure my image processing tasks are thread-safe?**
-   - Use `InterruptMonitor` and properly manage thread-local instances to ensure thread safety in your operations.
+**How do I ensure my image processing tasks are thread-safe?**  
+Use `InterruptMonitor` and properly manage thread-local instances to ensure thread safety in your operations.
 
-3. **Can Aspose.Imaging handle other image formats besides PNG?**
-   - Yes, it supports various formats like JPEG, BMP, GIF, TIFF, and more, each with its specific options classes.
+**Can Aspose.Imaging handle other image formats besides PNG?**  
+Yes, it supports various formats like JPEG, BMP, GIF, TIFF, and more, each with its specific options classes.
 
-4. **What should I do if my application needs to process a large number of images concurrently?**
-   - Consider implementing thread pools and efficient resource management practices to handle high concurrency.
+**What should I do if my application needs to process a large number of images concurrently?**  
+Consider implementing thread pools and efficient resource management practices to handle high concurrency.
 
-5. **How can I troubleshoot common issues when using Aspose.Imaging?**
-   - Check the official [documentation](https://reference.aspose.com/imaging/java/) for detailed guides, or visit the [Aspose forums](https://forum.aspose.com/c/imaging/14) for community support.
+**How can I troubleshoot common issues when using Aspose.Imaging?**  
+Check the official [documentation](https://reference.aspose.com/imaging/java/) for detailed guides, or visit the [Aspose forums](https://forum.aspose.com/c/imaging/14) for community support.
 
 ## Resources
 

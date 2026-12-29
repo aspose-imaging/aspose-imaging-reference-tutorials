@@ -167,20 +167,20 @@ Ya aprendió a implementar Aspose.Imaging para .NET para cargar y guardar imáge
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Imaging para .NET?**
-   - Es una potente biblioteca para procesar imágenes en aplicaciones .NET, compatible con múltiples formatos, incluido TIFF.
+**¿Qué es Aspose.Imaging para .NET?**  
+Es una potente biblioteca para procesar imágenes en aplicaciones .NET, compatible con múltiples formatos, incluido TIFF.
 
-2. **¿Cómo configuro la sugerencia del tamaño del búfer al cargar una imagen?**
-   - Usar `LoadOptions { BufferSizeHint = <size> }` mientras llama `Image.Load`.
+**¿Cómo configuro la sugerencia del tamaño del búfer al cargar una imagen?**  
+Usar `LoadOptions { BufferSizeHint = <size> }` mientras llama `Image.Load`.
 
-3. **¿Puede Aspose.Imaging manejar otros formatos de imagen además de TIFF?**
-   - Sí, admite una amplia gama de formatos de imagen, incluidos JPEG, PNG, BMP y más.
+**¿Puede Aspose.Imaging manejar otros formatos de imagen además de TIFF?**  
+Sí, admite una amplia gama de formatos de imagen, incluidos JPEG, PNG, BMP y más.
 
-4. **¿Existe algún costo asociado con el uso de Aspose.Imaging?**
-   - Puede comenzar con una prueba gratuita, pero para obtener todas las funciones, es posible que necesite comprar una licencia.
+**¿Existe algún costo asociado con el uso de Aspose.Imaging?**  
+Puede comenzar con una prueba gratuita, pero para obtener todas las funciones, es posible que necesite comprar una licencia.
 
-5. **¿Cuáles son los beneficios de guardar imágenes TIFF con opciones predeterminadas?**
-   - Asegura que sus imágenes mantengan la compatibilidad y la calidad sin necesidad de una configuración extensa.
+**¿Cuáles son los beneficios de guardar imágenes TIFF con opciones predeterminadas?**  
+Asegura que sus imágenes mantengan la compatibilidad y la calidad sin necesidad de una configuración extensa.
 
 ## Recursos
 - [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/)

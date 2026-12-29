@@ -148,16 +148,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak zapisać obraz r
 Gotowy na wdrożenie tych technik? Spróbuj zastosować je w swoich projektach i zobacz korzyści z pierwszej ręki!
 
 ## Sekcja FAQ
-1. **Czym jest kompresja AdobeDeflate?**
-   - Metoda zmniejszania rozmiaru plików TIFF przy zachowaniu jakości, wykorzystująca kombinację kompresji Lempel-Ziv-Welch (LZW) i kodowania sekwencyjnego.
-2. **Czy mogę używać Aspose.Imaging z innymi formatami obrazów?**
-   - Tak, Aspose.Imaging obsługuje szeroką gamę formatów obrazów, w tym JPEG, PNG, BMP, GIF i inne.
-3. **Jak rozpocząć bezpłatny okres próbny Aspose.Imaging?**
-   - Pobierz darmową wersję z [Strona wydania Aspose](https://releases.aspose.com/imaging/net/).
-4. **Jakie są najlepsze praktyki korzystania z Aspose.Imaging w aplikacjach .NET?**
-   - Zawsze usuwaj obiekty obrazów, aby efektywnie zarządzać pamięcią i korzystać z możliwości asynchronicznego przetwarzania .NET.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Imaging?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/imaging/net/) aby uzyskać szczegółowe wskazówki i przykłady.
+
+**Czym jest kompresja AdobeDeflate?**  
+Metoda zmniejszania rozmiaru plików TIFF przy zachowaniu jakości, wykorzystująca kombinację kompresji Lempel-Ziv-Welch (LZW) i kodowania sekwencyjnego.
+
+**Czy mogę używać Aspose.Imaging z innymi formatami obrazów?**  
+Tak, Aspose.Imaging obsługuje szeroką gamę formatów obrazów, w tym JPEG, PNG, BMP, GIF i inne.
+
+**Jak rozpocząć bezpłatny okres próbny Aspose.Imaging?**  
+Pobierz darmową wersję z [Strona wydania Aspose](https://releases.aspose.com/imaging/net/).
+
+**Jakie są najlepsze praktyki korzystania z Aspose.Imaging w aplikacjach .NET?**  
+Zawsze usuwaj obiekty obrazów, aby efektywnie zarządzać pamięcią i korzystać z możliwości asynchronicznego przetwarzania .NET.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Imaging?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/imaging/net/) aby uzyskać szczegółowe wskazówki i przykłady.
 
 ## Zasoby
 - **Dokumentacja:** [Dowiedz się więcej](https://reference.aspose.com/imaging/net/)

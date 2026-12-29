@@ -189,19 +189,19 @@ Ora hai imparato a ridimensionare le immagini JPG e a creare file TIFF multi-fra
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Imaging?**  
-   Una potente libreria per gestire varie attività di elaborazione delle immagini nelle applicazioni Java.
+**Che cos'è Aspose.Imaging?**  
+Una potente libreria per gestire varie attività di elaborazione delle immagini nelle applicazioni Java.
 
-2. **Come faccio a installare Aspose.Imaging per Java utilizzando Maven?**  
-   Aggiungi il frammento di dipendenza fornito sopra al tuo `pom.xml`.
+**Come faccio a installare Aspose.Imaging per Java utilizzando Maven?**  
+Aggiungi il frammento di dipendenza fornito sopra al tuo `pom.xml`.
 
-3. **Posso ridimensionare le immagini in formati diversi da JPG?**  
-   Sì, Aspose.Imaging supporta diversi formati, tra cui PNG e BMP.
+**Posso ridimensionare le immagini in formati diversi da JPG?**  
+Sì, Aspose.Imaging supporta diversi formati, tra cui PNG e BMP.
 
-4. **Che cos'è il ricampionamento del vicino più prossimo?**  
-   Un metodo che preserva i bordi netti selezionando il valore del pixel più vicino durante il ridimensionamento.
+**Che cos'è il ricampionamento del vicino più prossimo?**  
+Un metodo che preserva i bordi netti selezionando il valore del pixel più vicino durante il ridimensionamento.
 
-5. **In che modo i frame TIFF migliorano la gestione delle immagini?**  
-   Consolidando più immagini in un unico file, è più facile gestire e distribuire grandi raccolte di immagini correlate.
+**In che modo i frame TIFF migliorano la gestione delle immagini?**  
+Consolidando più immagini in un unico file, è più facile gestire e distribuire grandi raccolte di immagini correlate.
 
 Per ulteriori risorse, fare riferimento a Aspose.Imaging [documentazione](https://reference.aspose.com/imaging/java/) ed esplorare i loro [pagina di download](https://releases.aspose.com/imaging/java/) per gli ultimi aggiornamenti. Per qualsiasi domanda di supporto, visita [Forum di Aspose](https://forum.aspose.com/c/imaging/14).

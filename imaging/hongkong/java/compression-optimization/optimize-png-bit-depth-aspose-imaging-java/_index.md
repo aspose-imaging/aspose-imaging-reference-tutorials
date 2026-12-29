@@ -164,20 +164,20 @@ String outputPath = Path.combine(Utils.getOutDir(), "SpecifyBitDepth_out.png");
 
 ## 常見問答
 
-1. **在 Java 中處理大型 PNG 檔案的最佳方式是什麼？**  
-   使用串流選項，必要時將影像分段處理。
+**在 Java 中處理大型 PNG 檔案的最佳方式是什麼？**  
+使用串流選項，必要時將影像分段處理。
 
-2. **除了位深度，我可以使用 Aspose.Imaging 調整其他屬性嗎？**  
-   可以，您能調整解析度、色彩配置檔、metadata 等等。
+**除了位深度，我可以使用 Aspose.Imaging 調整其他屬性嗎？**  
+可以，您能調整解析度、色彩配置檔、metadata 等等。
 
-3. **如何排除 Java 影像處理的常見問題？**  
-   核對檔案路徑、確保程式庫版本與執行環境相符，並參考官方文件的錯誤代碼說明。
+**如何排除 Java 影像處理的常見問題？**  
+核對檔案路徑、確保程式庫版本與執行環境相符，並參考官方文件的錯誤代碼說明。
 
-4. **使用 Aspose.Imaging for Java 需要付費嗎？**  
-   提供免費試用；購買方案詳見 [Aspose website](https://purchase.aspose.com/buy)。
+**使用 Aspose.Imaging for Java 需要付費嗎？**  
+提供免費試用；購買方案詳見 [Aspose website](https://purchase.aspose.com/buy)。
 
-5. **如果我的影像修改後沒有變化該怎麼辦？**  
-   確認影像已儲存至預期位置，並開啟最新儲存的檔案檢視。
+**如果我的影像修改後沒有變化該怎麼辦？**  
+確認影像已儲存至預期位置，並開啟最新儲存的檔案檢視。
 
 ## 資源
 

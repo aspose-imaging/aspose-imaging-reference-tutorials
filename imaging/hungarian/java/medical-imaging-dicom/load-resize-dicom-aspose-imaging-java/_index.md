@@ -172,20 +172,20 @@ Készen állsz kipróbálni? Vezesd be ezeket a megoldásokat, és fedezd fel jo
 
 ## GYIK szekció
 
-1. **Mi a DICOM?**  
-   A DICOM a Digital Imaging and Communications in Medicine (Digitális képalkotás és kommunikáció az orvostudományban) rövidítése, amely az orvosi képek tárolásának szabványos formátuma.
-   
-2. **Hogyan telepíthetem az Aspose.Imaging-et Java-hoz?**  
-   Hozzáadhatod függőségként Maven vagy Gradle használatával, vagy letöltheted közvetlenül a JAR fájlt.
+**Mi a DICOM?**  
+A DICOM a Digital Imaging and Communications in Medicine (Digitális képalkotás és kommunikáció az orvostudományban) rövidítése, amely az orvosi képek tárolásának szabványos formátuma.
 
-3. **Átméretezhetek más képformátumokat az Aspose.Imaging segítségével?**  
-   Igen, az Aspose.Imaging a DICOM-on kívül számos képformátumot támogat.
+**Hogyan telepíthetem az Aspose.Imaging-et Java-hoz?**  
+Hozzáadhatod függőségként Maven vagy Gradle használatával, vagy letöltheted közvetlenül a JAR fájlt.
 
-4. **Milyen gyakori problémák merülhetnek fel a képek átméretezésekor?**  
-   Gyakori problémák közé tartoznak a helytelen fájlelérési utak és a memóriakezelési hibák.
+**Átméretezhetek más képformátumokat az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging a DICOM-on kívül számos képformátumot támogat.
 
-5. **Hol találok további forrásokat az Aspose.Imaging-ről?**  
-   Látogassa meg a [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/) átfogó útmutatókért és példákért.
+**Milyen gyakori problémák merülhetnek fel a képek átméretezésekor?**  
+Gyakori problémák közé tartoznak a helytelen fájlelérési utak és a memóriakezelési hibák.
+
+**Hol találok további forrásokat az Aspose.Imaging-ről?**  
+Látogassa meg a [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 

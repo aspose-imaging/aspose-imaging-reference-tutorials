@@ -169,20 +169,20 @@ Siap untuk melangkah lebih jauh? Cobalah menerapkan teknik ini dalam proyek Anda
 
 ## Bagian FAQ
 
-1. **Apa itu data EXIF?**
-   - Metadata Format Berkas Gambar yang Dapat Ditukar (EXIF) meliputi pengaturan kamera, informasi orientasi, dan banyak lagi, yang penting untuk memutar gambar secara otomatis.
+**Apa itu data EXIF?**  
+Metadata Format Berkas Gambar yang Dapat Ditukar (EXIF) meliputi pengaturan kamera, informasi orientasi, dan banyak lagi, yang penting untuk memutar gambar secara otomatis.
 
-2. **Bisakah saya menggunakan Aspose.Imaging dengan .NET Core?**
-   - Ya, Aspose.Imaging mendukung aplikasi .NET Core dengan lancar.
+**Bisakah saya menggunakan Aspose.Imaging dengan .NET Core?**  
+Ya, Aspose.Imaging mendukung aplikasi .NET Core dengan lancar.
 
-3. **Bagaimana cara menangani data EXIF yang hilang?**
-   - Terapkan logika orientasi default atau minta pengguna untuk mengoreksi gambar secara manual.
+**Bagaimana cara menangani data EXIF yang hilang?**  
+Terapkan logika orientasi default atau minta pengguna untuk mengoreksi gambar secara manual.
 
-4. **Apakah ada dampak pada kinerja saat menggunakan putar otomatis pada gambar besar?**
-   - Pertimbangkan pemrosesan secara batch dan manfaatkan metode asinkron untuk kinerja optimal.
+**Apakah ada dampak pada kinerja saat menggunakan putar otomatis pada gambar besar?**  
+Pertimbangkan pemrosesan secara batch dan manfaatkan metode asinkron untuk kinerja optimal.
 
-5. **Bisakah Aspose.Imaging digunakan dalam aplikasi komersial?**
-   - Ya, tetapi pastikan Anda memiliki lisensi yang sesuai dengan kebutuhan penggunaan Anda.
+**Bisakah Aspose.Imaging digunakan dalam aplikasi komersial?**  
+Ya, tetapi pastikan Anda memiliki lisensi yang sesuai dengan kebutuhan penggunaan Anda.
 
 ## Sumber daya
 

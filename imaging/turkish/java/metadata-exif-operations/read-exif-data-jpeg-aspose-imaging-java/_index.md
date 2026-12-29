@@ -117,20 +117,20 @@ Bu eğitimde, JPEG görüntülerinden EXIF verilerini çıkarmak ve görüntüle
 
 ## SSS Bölümü (H2)
 
-1. **EXIF verisi nedir?**
-   - EXIF verileri, fotoğraf makinesi ayarları ve zaman damgaları da dahil olmak üzere bir fotoğrafın meta verilerini içerir.
+**EXIF verisi nedir?**  
+EXIF verileri, fotoğraf makinesi ayarları ve zaman damgaları da dahil olmak üzere bir fotoğrafın meta verilerini içerir.
 
-2. **Aspose.Imaging for Java'yı kullanmaya nasıl başlarım?**
-   - Kütüphaneyi Maven veya Gradle aracılığıyla yükleyebilir veya doğrudan Aspose'un web sitesinden indirebilirsiniz.
+**Aspose.Imaging for Java'yı kullanmaya nasıl başlarım?**  
+Kütüphaneyi Maven veya Gradle aracılığıyla yükleyebilir veya doğrudan Aspose'un web sitesinden indirebilirsiniz.
 
-3. **JPEG dışındaki formatlardan EXIF verilerini çıkarabilir miyim?**
-   - Evet, ancak belirli özellikler dosya formatı yeteneklerine bağlı olarak değişiklik gösterebilir.
+**JPEG dışındaki formatlardan EXIF verilerini çıkarabilir miyim?**  
+Evet, ancak belirli özellikler dosya formatı yeteneklerine bağlı olarak değişiklik gösterebilir.
 
-4. **Java için Aspose.Imaging'i kullanmanın bir maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcut olup, ihtiyacınıza göre lisans satın alabilirsiniz.
+**Java için Aspose.Imaging'i kullanmanın bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcut olup, ihtiyacınıza göre lisans satın alabilirsiniz.
 
-5. **Daha fazla bilgi veya desteği nereden bulabilirim?**
-   - Ziyaret edin [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/java/) veya destek için topluluk forumlarına katılın.
+**Daha fazla bilgi veya desteği nereden bulabilirim?**  
+Ziyaret edin [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/java/) veya destek için topluluk forumlarına katılın.
 
 ## Kaynaklar
 

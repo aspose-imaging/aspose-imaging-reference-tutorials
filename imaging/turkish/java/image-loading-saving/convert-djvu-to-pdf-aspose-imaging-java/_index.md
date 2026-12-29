@@ -179,20 +179,20 @@ Bu bilgiyi uygulamaya koymaya hazır mısınız? Daha derinlemesine dalın [Aspo
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for Java'yı diğer kütüphanelere göre kullanmanın avantajı nedir?**  
-   - Aspose.Imaging, DjVu da dahil olmak üzere birden fazla görüntü formatına kapsamlı destek ve gelişmiş özelleştirme seçenekleri sunar.
+**Aspose.Imaging for Java'yı diğer kütüphanelere göre kullanmanın avantajı nedir?**  
+Aspose.Imaging, DjVu da dahil olmak üzere birden fazla görüntü formatına kapsamlı destek ve gelişmiş özelleştirme seçenekleri sunar.
 
-2. **Resimleri toplu modda dönüştürebilir miyim?**  
-   - Evet, birden fazla dosyayı aynı anda işlemek için döngüleri veya çoklu iş parçacığını kullanabilirsiniz.
+**Resimleri toplu modda dönüştürebilir miyim?**  
+Evet, birden fazla dosyayı aynı anda işlemek için döngüleri veya çoklu iş parçacığını kullanabilirsiniz.
 
-3. **Aspose.Imaging'in işleyebileceği DjVu dosyalarının boyutu konusunda bir sınır var mı?**  
-   - Açık bir dosya boyutu sınırı olmasa da performans, sisteminizin kaynaklarına bağlı olarak değişebilir.
+**Aspose.Imaging'in işleyebileceği DjVu dosyalarının boyutu konusunda bir sınır var mı?**  
+Açık bir dosya boyutu sınırı olmasa da performans, sisteminizin kaynaklarına bağlı olarak değişebilir.
 
-4. **Dönüştürmem başarısız olursa sorunu nasıl giderebilirim?**  
-   - İstisnaları kontrol edin ve gerekli tüm yapılandırmaların doğru şekilde ayarlandığından emin olun. Yardım için belgelere veya destek forumlarına başvurun.
+**Dönüştürmem başarısız olursa sorunu nasıl giderebilirim?**  
+İstisnaları kontrol edin ve gerekli tüm yapılandırmaların doğru şekilde ayarlandığından emin olun. Yardım için belgelere veya destek forumlarına başvurun.
 
-5. **Aspose.Imaging ticari bir uygulamada kullanılabilir mi?**  
-   - Evet, ancak ticari kullanım için bir lisans satın almanız gerekir. Değerlendirme amaçları için ücretsiz deneme mevcuttur.
+**Aspose.Imaging ticari bir uygulamada kullanılabilir mi?**  
+Evet, ancak ticari kullanım için bir lisans satın almanız gerekir. Değerlendirme amaçları için ücretsiz deneme mevcuttur.
 
 ## Kaynaklar
 

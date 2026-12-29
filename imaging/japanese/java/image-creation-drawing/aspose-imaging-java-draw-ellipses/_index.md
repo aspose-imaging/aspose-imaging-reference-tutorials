@@ -179,20 +179,20 @@ Aspose.Imaging を使用する場合は、次の点を考慮してください�
 
 ## FAQセクション
 
-1. **Aspose.Imaging for Java とは何ですか?**
-   - Java アプリケーションでイメージを処理するための強力なライブラリ。
-   
-2. **Aspose.Imaging を使い始めるにはどうすればよいですか?**
-   - Maven、Gradle、または Web サイトから直接ライブラリをインストールします。
+**Aspose.Imaging for Java とは何ですか?**  
+Java アプリケーションでイメージを処理するための強力なライブラリ。
 
-3. **同様のテクニックで他の図形も描くことができますか?**
-   - はい、Aspose.Imaging はさまざまな図形や線をサポートしています。
+**Aspose.Imaging を使い始めるにはどうすればよいですか?**  
+Maven、Gradle、または Web サイトから直接ライブラリをインストールします。
 
-4. **楕円を描くときによくある問題は何ですか?**
-   - ペンの構成と画像の寸法が正しいことを確認します。
+**同様のテクニックで他の図形も描くことができますか?**  
+はい、Aspose.Imaging はさまざまな図形や線をサポートしています。
 
-5. **Aspose.Imaging に関するその他のリソースはどこで見つかりますか?**
-   - 訪問 [Aspose.Imaging ドキュメント](https://reference.aspose.com/imaging/java/) 包括的なガイドについては。
+**楕円を描くときによくある問題は何ですか?**  
+ペンの構成と画像の寸法が正しいことを確認します。
+
+**Aspose.Imaging に関するその他のリソースはどこで見つかりますか?**  
+訪問 [Aspose.Imaging ドキュメント](https://reference.aspose.com/imaging/java/) 包括的なガイドについては。
 
 ## リソース
 

@@ -110,22 +110,25 @@ A4: Az Aspose.Imaging for .NET számos képformátumot támogat, többek közöt
 
 A5: Természetesen! Ingyenes próba verziót tölthet le az Aspose.Imaging for .NET‑hez a [következő linken](https://releases.aspose.com/). Próbálja ki, hogy megfelel-e az igényeinek.
 
-## Gyakran Ismételt Kérdések
+### Q6: Támogatja a könyvtár a titkosított vagy jelszóval védett CDR fájlok olvasását?
 
-**Q: Támogatja a könyvtár a titkosított vagy jelszóval védett CDR fájlok olvasását?**  
-A: Jelenleg az Aspose.Imaging nem kezeli a titkosított CorelDRAW fájlokat; ezeket a betöltés előtt fel kell oldani.
+A6: Jelenleg az Aspose.Imaging nem kezeli a titkosított CorelDRAW fájlokat; ezeket a betöltés előtt fel kell oldani.
 
-**Q: Konvertálhatok közvetlenül PNG‑ra egy betöltött CDR képet?**  
-A: Igen – a CDR betöltése után meghívhatja a `image.Save("output.png", new PngOptions());` metódust.
+### Q7: Konvertálhatok közvetlenül PNG‑ra egy betöltött CDR képet?
 
-**Q: Van mód arra, hogy felsoroljam a CDR fájl összes rétegét?**  
-A: Az Aspose.Imaging a vektoradatokat a `VectorImage` osztályon keresztül teszi elérhetővé, így enumerálhatja a rétegeket és alakzatokat.
+A7: Igen – a CDR betöltése után meghívhatja a `image.Save("output.png", new PngOptions());` metódust.
 
-**Q: Hogyan skálázódik a memóriahasználat nagy CDR fájlok esetén?**  
-A: A könyvtár csak a szükséges raszteres adatot tölti be; azonban nagyon nagy fájlok esetén megnövekedett heap méretre lehet szükség. Használjon `using` blokkokat a megfelelő erőforrás‑felszabadítás biztosításához.
+### Q8: Van mód arra, hogy felsoroljam a CDR fájl összes rétegét?
 
-**Q: Vannak-e teljesítmény‑benchmarkok a CDR fájlok betöltésére?**  
-A: A betöltési idő általában 200 ms alatt van 10 MB-ig terjedő fájlok esetén modern hardveren. A teljesítmény a fájl komplexitásától függően változhat.
+A8: Az Aspose.Imaging a vektoradatokat a `VectorImage` osztályon keresztül teszi elérhetővé, így enumerálhatja a rétegeket és alakzatokat.
+
+### Q9: Hogyan skálázódik a memóriahasználat nagy CDR fájlok esetén?
+
+A9: A könyvtár csak a szükséges raszteres adatot tölti be; azonban nagyon nagy fájlok esetén megnövekedett heap méretre lehet szükség. Használjon `using` blokkokat a megfelelő erőforrás‑felszabadítás biztosításához.
+
+### Q10: Vannak-e teljesítmény‑benchmarkok a CDR fájlok betöltésére?
+
+A10: A betöltési idő általában 200 ms alatt van 10 MB-ig terjedő fájlok esetén modern hardveren. A teljesítmény a fájl komplexitásától függően változhat.
 
 ---
 

@@ -268,20 +268,20 @@ Experimentieren Sie ruhig und wenden Sie diese Methoden in Ihren nächsten Proje
 
 ## FAQ-Bereich
 
-1. **Wie kann ich Aspose.Imaging für Java installieren?**
-   - Verwenden Sie Maven, Gradle oder den direkten Download wie oben beschrieben.
+**Wie kann ich Aspose.Imaging für Java installieren?**  
+Verwenden Sie Maven, Gradle oder den direkten Download wie oben beschrieben.
 
-2. **Welche Dateiformate unterstützt Aspose.Imaging?**
-   - Aspose.Imaging unterstützt eine Vielzahl von Formaten, darunter BMP, GIF, JPEG, PNG und WMF.
+**Welche Dateiformate unterstützt Aspose.Imaging?**  
+Aspose.Imaging unterstützt eine Vielzahl von Formaten, darunter BMP, GIF, JPEG, PNG und WMF.
 
-3. **Kann ich Aspose.Imaging für kommerzielle Projekte verwenden?**
-   - Ja, aber stellen Sie sicher, dass Sie über eine entsprechende Lizenz verfügen.
+**Kann ich Aspose.Imaging für kommerzielle Projekte verwenden?**  
+Ja, aber stellen Sie sicher, dass Sie über eine entsprechende Lizenz verfügen.
 
-4. **Wie gehe ich mit Lizenzierungsproblemen mit Aspose.Imaging um?**
-   - Beginnen Sie mit einer kostenlosen Testversion oder beantragen Sie eine vorübergehende Lizenz, um die Funktionen vor dem Kauf zu testen.
+**Wie gehe ich mit Lizenzierungsproblemen mit Aspose.Imaging um?**  
+Beginnen Sie mit einer kostenlosen Testversion oder beantragen Sie eine vorübergehende Lizenz, um die Funktionen vor dem Kauf zu testen.
 
-5. **Was soll ich tun, wenn die Grafikwiedergabe langsam ist?**
-   - Optimieren Sie die Ressourcennutzung durch die Wiederverwendung von Objekten und effizientes Verwalten des Speichers.
+**Was soll ich tun, wenn die Grafikwiedergabe langsam ist?**  
+Optimieren Sie die Ressourcennutzung durch die Wiederverwendung von Objekten und effizientes Verwalten des Speichers.
 
 ## Ressourcen
 

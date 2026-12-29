@@ -156,20 +156,20 @@ Overweeg als volgende stap de aanvullende beeldmanipulatiefuncties van Aspose.Im
 
 ## FAQ-sectie
 
-**V1: Kan ik naast de helderheid ook andere beeldeigenschappen aanpassen?**
-- Ja, Aspose.Imaging voor .NET ondersteunt een reeks beeldmanipulaties, waaronder contrastaanpassingen en formaatwijziging.
+**Kan ik naast de helderheid ook andere beeldeigenschappen aanpassen?**  
+Ja, Aspose.Imaging voor .NET ondersteunt een reeks beeldmanipulaties, waaronder contrastaanpassingen en formaatwijziging.
 
-**Vraag 2: Hoe kan ik grote DICOM-bestanden efficiënt verwerken?**
-- Maak gebruik van efficiënte geheugenbeheertechnieken, zoals het weggooien van objecten en streams na gebruik. Overweeg indien mogelijk om afbeeldingen in delen te verwerken.
+**Hoe kan ik grote DICOM-bestanden efficiënt verwerken?**  
+Maak gebruik van efficiënte geheugenbeheertechnieken, zoals het weggooien van objecten en streams na gebruik. Overweeg indien mogelijk om afbeeldingen in delen te verwerken.
 
-**Vraag 3: Wat zijn de licentie-implicaties voor commerciële projecten die Aspose.Imaging gebruiken?**
-- Voor commercieel gebruik moet u een licentie aanschaffen. Proeflicenties staan evaluatie toe, maar hebben beperkingen.
+**Wat zijn de licentie-implicaties voor commerciële projecten die Aspose.Imaging gebruiken?**  
+Voor commercieel gebruik moet u een licentie aanschaffen. Proeflicenties staan evaluatie toe, maar hebben beperkingen.
 
-**V4: Is er ondersteuning beschikbaar als ik problemen ondervind?**
-- Ja, Aspose biedt communityforums en professionele ondersteuningsopties. Bezoek hun [ondersteuningspagina](https://forum.aspose.com/c/imaging/14) voor meer informatie.
+**Is er ondersteuning beschikbaar als ik problemen ondervind?**  
+Ja, Aspose biedt communityforums en professionele ondersteuningsopties. Bezoek hun [ondersteuningspagina](https://forum.aspose.com/c/imaging/14) voor meer informatie.
 
-**V5: Kan ik deze functionaliteit integreren in een webapplicatie?**
-- Absoluut! De bibliotheek is compatibel met .NET-frameworks die in webapplicaties worden gebruikt, wat zorgt voor naadloze integratie.
+**Kan ik deze functionaliteit integreren in een webapplicatie?**  
+Absoluut! De bibliotheek is compatibel met .NET-frameworks die in webapplicaties worden gebruikt, wat zorgt voor naadloze integratie.
 
 ## Bronnen
 

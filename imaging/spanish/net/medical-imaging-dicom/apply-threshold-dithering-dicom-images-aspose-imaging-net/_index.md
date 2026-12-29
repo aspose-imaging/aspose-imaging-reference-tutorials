@@ -127,20 +127,20 @@ Aprendió a aplicar tramado de umbral a imágenes DICOM con Aspose.Imaging para 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es el tramado de umbral en el procesamiento de imágenes?**
-   - Es una técnica utilizada para simular múltiples tonos de gris variando la distribución de píxeles.
+**¿Qué es el tramado de umbral en el procesamiento de imágenes?**  
+Es una técnica utilizada para simular múltiples tonos de gris variando la distribución de píxeles.
 
-2. **¿Cómo instalo Aspose.Imaging para .NET?**
-   - Utilice el Administrador de paquetes NuGet o la CLI de .NET como se describe anteriormente.
+**¿Cómo instalo Aspose.Imaging para .NET?**  
+Utilice el Administrador de paquetes NuGet o la CLI de .NET como se describe anteriormente.
 
-3. **¿Puedo aplicar esto a otros formatos de imagen?**
-   - Sí, Aspose.Imaging admite una variedad de formatos de imagen más allá de DICOM.
+**¿Puedo aplicar esto a otros formatos de imagen?**  
+Sí, Aspose.Imaging admite una variedad de formatos de imagen más allá de DICOM.
 
-4. **¿Cuáles son algunos problemas comunes al procesar imágenes grandes?**
-   - La gestión de la memoria es crucial; asegúrese de eliminar las transmisiones de forma correcta.
+**¿Cuáles son algunos problemas comunes al procesar imágenes grandes?**  
+La gestión de la memoria es crucial; asegúrese de eliminar las transmisiones de forma correcta.
 
-5. **¿Dónde puedo obtener ayuda si tengo problemas?**
-   - Visite los foros de Aspose o consulte su documentación para obtener sugerencias para la solución de problemas.
+**¿Dónde puedo obtener ayuda si tengo problemas?**  
+Visite los foros de Aspose o consulte su documentación para obtener sugerencias para la solución de problemas.
 
 ## Recursos
 

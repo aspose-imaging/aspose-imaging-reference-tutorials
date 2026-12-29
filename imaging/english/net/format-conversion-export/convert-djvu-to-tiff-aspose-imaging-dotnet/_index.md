@@ -157,16 +157,21 @@ By following this guide, you've learned how to convert DjVu images into TIFF for
 We encourage you to implement this conversion process in your projects and explore the extensive capabilities of Aspose.Imaging for .NET!
 
 ## FAQ Section
-1. **What is a DjVu file?**
-   - A DjVu format is optimized for storing scanned documents, especially those containing images like photographs or drawings.
-2. **Can I convert color DjVu files to TIFF using this method?**
-   - Yes, adjust the `TiffExpectedFormat` option in TiffOptions for colored outputs.
-3. **How do I handle large DjVu files during conversion?**
-   - Process them in smaller sections if possible and ensure your system has sufficient memory available.
-4. **What are the benefits of converting DjVu to TIFF?**
-   - Enhanced compatibility with various platforms and applications that support the TIFF format.
-5. **Is Aspose.Imaging free to use?**
-   - A free trial is available, but a license may be needed for extended or commercial use.
+
+**What is a DjVu file?**  
+A DjVu format is optimized for storing scanned documents, especially those containing images like photographs or drawings.
+
+**Can I convert color DjVu files to TIFF using this method?**  
+Yes, adjust the `TiffExpectedFormat` option in TiffOptions for colored outputs.
+
+**How do I handle large DjVu files during conversion?**  
+Process them in smaller sections if possible and ensure your system has sufficient memory available.
+
+**What are the benefits of converting DjVu to TIFF?**  
+Enhanced compatibility with various platforms and applications that support the TIFF format.
+
+**Is Aspose.Imaging free to use?**  
+A free trial is available, but a license may be needed for extended or commercial use.
 
 ## Resources
 - **Documentation**: [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/net/)

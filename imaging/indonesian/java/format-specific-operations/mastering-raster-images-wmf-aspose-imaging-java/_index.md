@@ -132,20 +132,20 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara memuat dan menggambar
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging untuk Java?**
-   - Pustaka tangguh yang dirancang untuk pemrosesan gambar, menawarkan dukungan luas untuk berbagai format termasuk WMF.
+**Apa itu Aspose.Imaging untuk Java?**  
+Pustaka tangguh yang dirancang untuk pemrosesan gambar, menawarkan dukungan luas untuk berbagai format termasuk WMF.
 
-2. **Bagaimana cara menangani gambar besar secara efisien?**
-   - Optimalkan ukuran gambar sebelum memuat dan kelola sumber daya dengan hati-hati untuk mencegah kebocoran memori.
+**Bagaimana cara menangani gambar besar secara efisien?**  
+Optimalkan ukuran gambar sebelum memuat dan kelola sumber daya dengan hati-hati untuk mencegah kebocoran memori.
 
-3. **Dapatkah saya mengintegrasikan Aspose.Imaging dengan pustaka lain?**
-   - Ya, dapat diintegrasikan secara mulus dengan pustaka Java lainnya untuk meningkatkan fungsionalitas.
+**Dapatkah saya mengintegrasikan Aspose.Imaging dengan pustaka lain?**  
+Ya, dapat diintegrasikan secara mulus dengan pustaka Java lainnya untuk meningkatkan fungsionalitas.
 
-4. **Apa saja masalah umum saat menggambar di WMF?**
-   - Pastikan jalur sudah benar, dan verifikasi bahwa semua dependensi dikonfigurasikan dengan benar.
+**Apa saja masalah umum saat menggambar di WMF?**  
+Pastikan jalur sudah benar, dan verifikasi bahwa semua dependensi dikonfigurasikan dengan benar.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya atau dukungan?**
-   - Kunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/java/) untuk panduan terperinci dan forum komunitas untuk dukungan.
+**Di mana saya dapat menemukan lebih banyak sumber daya atau dukungan?**  
+Kunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/java/) untuk panduan terperinci dan forum komunitas untuk dukungan.
 
 ## Sumber daya
 

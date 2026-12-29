@@ -173,16 +173,21 @@ Los próximos pasos incluyen integrar estas soluciones en proyectos más grandes
 
 ## Sección de preguntas frecuentes
 ### Preguntas frecuentes
-1. **¿Cómo manejo archivos DICOM grandes?**
-   - Utilice técnicas de gestión de memoria eficientes para procesar archivos grandes sin quedarse sin recursos.
-2. **¿Puedo modificar otros tipos de metadatos además de Exif?**
-   - Sí, explore las propiedades disponibles a través de la API de Aspose.Imaging para diferentes tipos de metadatos.
-3. **¿Qué pasa si mi imagen no tiene datos Exif?**
-   - El código de modificación omitirá los cambios si no hay datos Exif presentes, lo que garantiza un proceso sin problemas.
-4. **¿Es posible automatizar las tareas de gestión de metadatos?**
-   - ¡Por supuesto! Automatiza estos procesos mediante scripts o intégralos en flujos de trabajo más amplios.
-5. **¿Cómo puedo solucionar problemas con Aspose.Imaging?**
-   - Consulte la documentación oficial y los foros para obtener sugerencias para la solución de problemas y soporte de la comunidad.
+
+**¿Cómo manejo archivos DICOM grandes?**  
+Utilice técnicas de gestión de memoria eficientes para procesar archivos grandes sin quedarse sin recursos.
+
+**¿Puedo modificar otros tipos de metadatos además de Exif?**  
+Sí, explore las propiedades disponibles a través de la API de Aspose.Imaging para diferentes tipos de metadatos.
+
+**¿Qué pasa si mi imagen no tiene datos Exif?**  
+El código de modificación omitirá los cambios si no hay datos Exif presentes, lo que garantiza un proceso sin problemas.
+
+**¿Es posible automatizar las tareas de gestión de metadatos?**  
+¡Por supuesto! Automatiza estos procesos mediante scripts o intégralos en flujos de trabajo más amplios.
+
+**¿Cómo puedo solucionar problemas con Aspose.Imaging?**  
+Consulte la documentación oficial y los foros para obtener sugerencias para la solución de problemas y soporte de la comunidad.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

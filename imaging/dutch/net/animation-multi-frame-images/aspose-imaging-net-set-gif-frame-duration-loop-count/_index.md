@@ -160,16 +160,20 @@ Klaar om deze oplossingen te implementeren? Experimenteer verder met verschillen
 
 ## FAQ-sectie
 
-1. **Hoe stel ik de frameduur alleen in voor specifieke frames?**
-   - Gebruik `((GifFrameBlock)image.Pages[frameIndex]).FrameTime = milliseconds;` om individuele frames te targeten.
-2. **Kan ik Aspose.Imaging in eerste instantie zonder licentie gebruiken?**
-   - Ja, u kunt beginnen met een gratis proefperiode en later, indien nodig, een tijdelijke of volledige licentie aanschaffen.
-3. **Wat zijn de voordelen van het instellen van lusaantallen in GIF's?**
-   - Hiermee kunt u nauwkeurig bepalen hoe lang animaties worden afgespeeld, wat handig is bij herhaalde visuele signalen.
-4. **Is het mogelijk om bestanden programmatisch te verwijderen na verwerking?**
-   - Ja, controleer het bestaan en gebruik van het bestand `File.Delete()` om ze automatisch te verwijderen.
-5. **Waar moet ik rekening mee houden wat betreft de prestaties bij het gebruik van Aspose.Imaging in grote projecten?**
-   - Optimaliseer het gebruik van bronnen door geheugen effectief te beheren en de .NET-richtlijnen te volgen.
+**Hoe stel ik de frameduur alleen in voor specifieke frames?**  
+Gebruik `((GifFrameBlock)image.Pages[frameIndex]).FrameTime = milliseconds;` om individuele frames te targeten.
+
+**Kan ik Aspose.Imaging in eerste instantie zonder licentie gebruiken?**  
+Ja, u kunt beginnen met een gratis proefperiode en later, indien nodig, een tijdelijke of volledige licentie aanschaffen.
+
+**Wat zijn de voordelen van het instellen van lusaantallen in GIF's?**  
+Hiermee kunt u nauwkeurig bepalen hoe lang animaties worden afgespeeld, wat handig is bij herhaalde visuele signalen.
+
+**Is het mogelijk om bestanden programmatisch te verwijderen na verwerking?**  
+Ja, controleer het bestaan en gebruik van het bestand `File.Delete()` om ze automatisch te verwijderen.
+
+**Waar moet ik rekening mee houden wat betreft de prestaties bij het gebruik van Aspose.Imaging in grote projecten?**  
+Optimaliseer het gebruik van bronnen door geheugen effectief te beheren en de .NET-richtlijnen te volgen.
 
 ## Bronnen
 

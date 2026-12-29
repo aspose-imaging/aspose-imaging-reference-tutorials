@@ -202,9 +202,11 @@ Siap untuk mencobanya? Mulailah dengan mengunduh Aspose.Imaging dan ikuti tutori
 
 ## Bagian FAQ
 
-1. **Apa itu berkas ODG?**
-   - Berkas OpenDocument Graphic (ODG) adalah format yang digunakan untuk grafik vektor, mirip dengan SVG.
-2. **Bagaimana cara menangani berkas besar secara efisien saat mengonversi dengan Aspose.Imaging?**
-   - Pertimbangkan untuk memproses file secara batch dan mengoptimalkan penggunaan memori dengan membuang objek segera.
-3. **Bisakah saya mengonversi beberapa file ODG sekaligus?**
-   - Ya, Anda dapat mengulangi koleksi file ODG untuk memproses konversi secara batch.
+**Apa itu berkas ODG?**  
+Berkas OpenDocument Graphic (ODG) adalah format yang digunakan untuk grafik vektor, mirip dengan SVG.
+
+**Bagaimana cara menangani berkas besar secara efisien saat mengonversi dengan Aspose.Imaging?**  
+Pertimbangkan untuk memproses file secara batch dan mengoptimalkan penggunaan memori dengan membuang objek segera.
+
+**Bisakah saya mengonversi beberapa file ODG sekaligus?**  
+Ya, Anda dapat mengulangi koleksi file ODG untuk memproses konversi secara batch.

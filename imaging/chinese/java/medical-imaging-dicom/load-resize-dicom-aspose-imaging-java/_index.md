@@ -172,20 +172,20 @@ image.save(outputFile, new BmpOptions());
 
 ## 常见问题解答部分
 
-1. **什么是 DICOM？**  
-   DICOM 代表医学数字成像和通信，是存储医学图像的标准格式。
-   
-2. **如何安装 Aspose.Imaging for Java？**  
-   您可以使用 Maven 或 Gradle 将其添加为依赖项，或者直接下载 JAR。
+**什么是 DICOM？**  
+DICOM 代表医学数字成像和通信，是存储医学图像的标准格式。
 
-3. **我可以使用 Aspose.Imaging 调整其他图像格式的大小吗？**  
-   是的，Aspose.Imaging 支持除 DICOM 之外的多种图像格式。
+**如何安装 Aspose.Imaging for Java？**  
+您可以使用 Maven 或 Gradle 将其添加为依赖项，或者直接下载 JAR。
 
-4. **调整图像大小时有哪些常见问题？**  
-   常见问题包括不正确的文件路径和内存管理错误。
+**我可以使用 Aspose.Imaging 调整其他图像格式的大小吗？**  
+是的，Aspose.Imaging 支持除 DICOM 之外的多种图像格式。
 
-5. **在哪里可以找到有关 Aspose.Imaging 的更多资源？**  
-   访问 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/java/) 以获得全面的指南和示例。
+**调整图像大小时有哪些常见问题？**  
+常见问题包括不正确的文件路径和内存管理错误。
+
+**在哪里可以找到有关 Aspose.Imaging 的更多资源？**  
+访问 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/java/) 以获得全面的指南和示例。
 
 ## 资源
 

@@ -151,16 +151,20 @@ I den här handledningen har du lärt dig hur du konverterar CDR-filer till PNG 
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Imaging?**
-   - Ett omfattande bibliotek för bildbehandling i .NET, med stöd för ett brett utbud av format inklusive CDR och PNG.
-2. **Är det möjligt att konvertera andra vektorformat med den här metoden?**
-   - Ja, Aspose.Imaging stöder olika vektorfilformat utöver CDR, såsom AI och SVG.
-3. **Kan jag använda Aspose.Imaging för kommersiella projekt?**
-   - Absolut! Efter att ha fått en licens kan du integrera Aspose.Imaging i både öppen källkod och kommersiella applikationer.
-4. **Hur hanterar jag stora batchkonverteringar effektivt?**
-   - Utnyttja multitrådning eller asynkrona metoder för att bearbeta bilder parallellt, vilket minskar den totala konverteringstiden.
-5. **Vad händer om min PNG-utdata saknar transparens efter konvertering?**
-   - Säkerställa `PngOptions.ColorType` är inställd på `TruecolorWithAlpha` för att bibehålla transparens från CDR-filen.
+**Vad är Aspose.Imaging?**  
+Ett omfattande bibliotek för bildbehandling i .NET, med stöd för ett brett utbud av format inklusive CDR och PNG.
+
+**Är det möjligt att konvertera andra vektorformat med den här metoden?**  
+Ja, Aspose.Imaging stöder olika vektorfilformat utöver CDR, såsom AI och SVG.
+
+**Kan jag använda Aspose.Imaging för kommersiella projekt?**  
+Absolut! Efter att ha fått en licens kan du integrera Aspose.Imaging i både öppen källkod och kommersiella applikationer.
+
+**Hur hanterar jag stora batchkonverteringar effektivt?**  
+Utnyttja multitrådning eller asynkrona metoder för att bearbeta bilder parallellt, vilket minskar den totala konverteringstiden.
+
+**Vad händer om min PNG-utdata saknar transparens efter konvertering?**  
+Säkerställa `PngOptions.ColorType` är inställd på `TruecolorWithAlpha` för att bibehålla transparens från CDR-filen.
 
 ## Resurser
 

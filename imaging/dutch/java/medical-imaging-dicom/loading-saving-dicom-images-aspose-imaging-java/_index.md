@@ -181,20 +181,20 @@ Overweeg te experimenteren met verschillende afbeeldingsformaten en verken aanvu
 
 ## FAQ-sectie
 
-**V1: Kan ik Aspose.Imaging gebruiken voor andere afbeeldingformaten?**
-- Ja, Aspose.Imaging ondersteunt een breed scala aan afbeeldingsformaten naast DICOM en PNG.
+**V1: Kan ik Aspose.Imaging gebruiken voor andere afbeeldingformaten?**  
+Ja, Aspose.Imaging ondersteunt een breed scala aan afbeeldingsformaten naast DICOM en PNG.
 
-**V2: Hoe ga ik om met fouten bij het laden van afbeeldingen?**
-- Gebruik try-catch-blokken om uitzonderingen tijdens het laden van afbeeldingen effectief te beheren.
+**V2: Hoe ga ik om met fouten bij het laden van afbeeldingen?**  
+Gebruik try-catch-blokken om uitzonderingen tijdens het laden van afbeeldingen effectief te beheren.
 
-**V3: Is er ondersteuning voor batchverwerking van DICOM-bestanden?**
-- Batchverwerking kan worden geïmplementeerd door over een directory met DICOM-bestanden te itereren met behulp van standaard Java-bestandsverwerkingstechnieken.
+**V3: Is er ondersteuning voor batchverwerking van DICOM-bestanden?**  
+Batchverwerking kan worden geïmplementeerd door over een directory met DICOM-bestanden te itereren met behulp van standaard Java-bestandsverwerkingstechnieken.
 
-**V4: Wat zijn de licentiekosten voor Aspose.Imaging?**
-- Licentiegegevens en prijsinformatie vindt u op de [Aspose-aankooppagina](https://purchase.aspose.com/buy).
+**V4: Wat zijn de licentiekosten voor Aspose.Imaging?**  
+Licentiegegevens en prijsinformatie vindt u op de [Aspose-aankooppagina](https://purchase.aspose.com/buy).
 
-**V5: Zijn er systeemvereisten voor het uitvoeren van Aspose.Imaging?**
-- Zorg ervoor dat je een compatibele JDK hebt geïnstalleerd. Er gelden geen specifieke besturingssysteembeperkingen, waardoor het veelzijdig is op verschillende platforms.
+**V5: Zijn er systeemvereisten voor het uitvoeren van Aspose.Imaging?**  
+Zorg ervoor dat je een compatibele JDK hebt geïnstalleerd. Er gelden geen specifieke besturingssysteembeperkingen, waardoor het veelzijdig is op verschillende platforms.
 
 ## Bronnen
 

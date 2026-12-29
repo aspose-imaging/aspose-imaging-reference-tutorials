@@ -188,9 +188,11 @@ Aspose.Imaging ile becerilerinizi daha da geliştirmek için görüntü dönüş
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for .NET'i nasıl kurarım?**
-   - NuGet Paket Yöneticisi aracılığıyla yükleyin veya .NET CLI'yi kullanın `dotnet add package Aspose.Imaging`.
-2. **Aspose.Imaging kullanarak herhangi bir türdeki bozuk TIFF dosyasını kurtarabilir miyim?**
-   - Aspose.Imaging güçlü bir araç olsa da, etkinliği bozulmanın kapsamına ve niteliğine bağlı olarak değişebilir.
-3. **Aspose.Imaging'i kullanmak için lisansa ihtiyaç var mı?**
-   - Değerlendirme dışı özellikler için deneme lisansı veya tam satın alma gereklidir.
+**Aspose.Imaging for .NET'i nasıl kurarım?**  
+NuGet Paket Yöneticisi aracılığıyla yükleyin veya .NET CLI'yi kullanın `dotnet add package Aspose.Imaging`.
+
+**Aspose.Imaging kullanarak herhangi bir türdeki bozuk TIFF dosyasını kurtarabilir miyim?**  
+Aspose.Imaging güçlü bir araç olsa da, etkinliği bozulmanın kapsamına ve niteliğine bağlı olarak değişebilir.
+
+**Aspose.Imaging'i kullanmak için lisansa ihtiyaç var mı?**  
+Değerlendirme dışı özellikler için deneme lisansı veya tam satın alma gereklidir.

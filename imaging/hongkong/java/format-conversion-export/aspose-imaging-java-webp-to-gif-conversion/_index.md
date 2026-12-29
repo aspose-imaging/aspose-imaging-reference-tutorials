@@ -187,20 +187,20 @@ Files.deleteIfExists(outputFile);
 
 ## 常見問答
 
-1. **什麼是 Aspose.Imaging for Java？**  
-   - 一個功能強大的 Java 圖像處理函式庫，支援 WebP、GIF、JPEG 等多種格式。  
+**什麼是 Aspose.Imaging for Java？**  
+一個功能強大的 Java 圖像處理函式庫，支援 WebP、GIF、JPEG 等多種格式。  
 
-2. **如何在 Mac 上安裝 Aspose.Imaging？**  
-   - 使用 Homebrew 或直接從 [Aspose releases](https://releases.aspose.com/imaging/java/) 下載 JAR。  
+**如何在 Mac 上安裝 Aspose.Imaging？**  
+使用 Homebrew 或直接從 [Aspose releases](https://releases.aspose.com/imaging/java/) 下載 JAR。  
 
-3. **我可以使用 Aspose.Imaging 轉換其他圖像格式嗎？**  
-   - 可以，支援 PNG、BMP、TIFF 等多種格式。  
+**我可以使用 Aspose.Imaging 轉換其他圖像格式嗎？**  
+可以，支援 PNG、BMP、TIFF 等多種格式。  
 
-4. **執行 Aspose.Imaging 的系統需求是什麼？**  
-   - 相容的 JDK 版本（8 或以上）以及現代的 Java IDE。  
+**執行 Aspose.Imaging 的系統需求是什麼？**  
+相容的 JDK 版本（8 或以上）以及現代的 Java IDE。  
 
-5. **如何取得 Aspose.Imaging 的免費試用？**  
-   - 前往 [Aspose's free trial page](https://releases.aspose.com/imaging/java/) 下載試用套件。  
+**如何取得 Aspose.Imaging 的免費試用？**  
+前往 [Aspose's free trial page](https://releases.aspose.com/imaging/java/) 下載試用套件。  
 
 **其他問題**
 

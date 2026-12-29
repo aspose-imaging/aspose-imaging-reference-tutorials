@@ -155,20 +155,20 @@ Bu eğitimde, Java için Aspose.Imaging kullanarak resimlere yay çizmeyi ele al
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging nedir?**
-   - Aspose.Imaging, Java ve diğer dillerde görüntü işleme için kapsamlı bir kütüphanedir.
-   
-2. **Lisans satın almadan Aspose.Imaging'i kullanabilir miyim?**
-   - Evet, özelliklerini keşfetmek için ücretsiz denemeye başlayabilirsiniz.
+**Aspose.Imaging nedir?**  
+Aspose.Imaging, Java ve diğer dillerde görüntü işleme için kapsamlı bir kütüphanedir.
 
-3. **Çıktı görüntüsünü nasıl kaydedebilirim?**
-   - Kullanın `save` Resim nesnenizde dosya yolunu ve biçimini belirten bir yöntem.
+**Lisans satın almadan Aspose.Imaging'i kullanabilir miyim?**  
+Evet, özelliklerini keşfetmek için ücretsiz denemeye başlayabilirsiniz.
 
-4. **Resimlerde yay çizmenin temel kullanım durumları nelerdir?**
-   - Uygulamalar arasında grafik tasarım geliştirmeleri, veri görselleştirme ve kullanıcı arayüzü bileşeni oluşturma yer alıyor.
+**Çıktı görüntüsünü nasıl kaydedebilirim?**  
+Kullanın `save` Resim nesnenizde dosya yolunu ve biçimini belirten bir yöntem.
 
-5. **Aspose.Imaging büyük ölçekli görüntü işleme görevleri için uygun mudur?**
-   - Evet, kapsamlı görüntü düzenlemelerini etkin bir şekilde gerçekleştirecek şekilde tasarlanmıştır.
+**Resimlerde yay çizmenin temel kullanım durumları nelerdir?**  
+Uygulamalar arasında grafik tasarım geliştirmeleri, veri görselleştirme ve kullanıcı arayüzü bileşeni oluşturma yer alıyor.
+
+**Aspose.Imaging büyük ölçekli görüntü işleme görevleri için uygun mudur?**  
+Evet, kapsamlı görüntü düzenlemelerini etkin bir şekilde gerçekleştirecek şekilde tasarlanmıştır.
 
 ## Kaynaklar
 

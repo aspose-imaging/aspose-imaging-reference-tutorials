@@ -201,11 +201,14 @@ Dieses Tutorial hat Sie durch die Implementierung des Ladens und Speicherns von 
 
 ## FAQ-Bereich
 
-1. **Was ist der Unterschied zwischen den Fortschrittsereignissen beim Laden und Speichern von Bildern?**
-   - Ereignisse beim Laden des Bilds verfolgen das Lesen eines Bilds von der Festplatte, während Ereignisse beim Speichern des Bilds das Schreiben in eine Datei überwachen.
-2. **Wie kann ich die JPEG-Qualität während Speichervorgängen anpassen?**
-   - Ändern Sie die `Quality` Eigentum in `JpegOptions` beim Aufruf der `Save` Verfahren.
-3. **Wofür wird Aspose.Imaging für .NET verwendet?**
-   - Es handelt sich um eine leistungsstarke Bibliothek für verschiedene Bildverarbeitungsaufgaben, einschließlich Formatkonvertierung, Bearbeitung und Metadatenmanipulation.
-4. **Kann ich Aspose.Imaging in einem kommerziellen Projekt verwenden?**
-   - Ja, nach dem Kauf einer Lizenz können Sie eine temporäre Lizenz zur Evaluierung anfordern.
+**Was ist der Unterschied zwischen den Fortschrittsereignissen beim Laden und Speichern von Bildern?**  
+Ereignisse beim Laden des Bilds verfolgen das Lesen eines Bilds von der Festplatte, während Ereignisse beim Speichern des Bilds das Schreiben in eine Datei überwachen.
+
+**Wie kann ich die JPEG-Qualität während Speichervorgängen anpassen?**  
+Ändern Sie die `Quality` Eigentum in `JpegOptions` beim Aufruf der `Save` Verfahren.
+
+**Wofür wird Aspose.Imaging für .NET verwendet?**  
+Es handelt sich um eine leistungsstarke Bibliothek für verschiedene Bildverarbeitungsaufgaben, einschließlich Formatkonvertierung, Bearbeitung und Metadatenmanipulation.
+
+**Kann ich Aspose.Imaging in einem kommerziellen Projekt verwenden?**  
+Ja, nach dem Kauf einer Lizenz können Sie eine temporäre Lizenz zur Evaluierung anfordern.

@@ -126,16 +126,21 @@ In deze tutorial leert u hoe u BMP-opties instelt en afbeeldingen maakt met Aspo
 Overweeg vervolgens om meer functies van Aspose.Imaging te verkennen of duik dieper in andere beeldformaten die door de bibliotheek worden ondersteund. Raadpleeg onze website voor meer informatie of hulp. [ondersteuningsforum](https://forum.aspose.com/c/imaging/14).
 
 ## FAQ-sectie
-1. **Wat is Aspose.Imaging voor .NET?**
-   - Het is een krachtige bibliotheek die is ontworpen voor beeldverwerkingstaken in .NET-toepassingen.
-2. **Kan ik Aspose.Imaging gebruiken met .NET Core?**
-   - Ja, .NET Core en latere versies worden ondersteund.
-3. **Hoe kan ik het geheugengebruik efficiënt beheren?**
-   - Gooi voorwerpen na gebruik weg en maak er gebruik van `using` instructies om automatisch het opschonen van bronnen af te handelen.
-4. **Is er een limiet aan de afbeeldingsgrootte die verwerkt kan worden?**
-   - Aspose.Imaging is geoptimaliseerd voor het verwerken van grote afbeeldingen, maar houd altijd rekening met de bronnen van uw systeem.
-5. **Welke andere formaten ondersteunt Aspose.Imaging?**
-   - Het ondersteunt een breed scala aan formaten, waaronder JPEG, PNG, GIF en meer.
+
+**Wat is Aspose.Imaging voor .NET?**  
+Het is een krachtige bibliotheek die is ontworpen voor beeldverwerkingstaken in .NET-toepassingen.
+
+**Kan ik Aspose.Imaging gebruiken met .NET Core?**  
+Ja, .NET Core en latere versies worden ondersteund.
+
+**Hoe kan ik het geheugengebruik efficiënt beheren?**  
+Gooi voorwerpen na gebruik weg en maak er gebruik van `using` instructies om automatisch het opschonen van bronnen af te handelen.
+
+**Is er een limiet aan de afbeeldingsgrootte die verwerkt kan worden?**  
+Aspose.Imaging is geoptimaliseerd voor het verwerken van grote afbeeldingen, maar houd altijd rekening met de bronnen van uw systeem.
+
+**Welke andere formaten ondersteunt Aspose.Imaging?**  
+Het ondersteunt een breed scala aan formaten, waaronder JPEG, PNG, GIF en meer.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Imaging .NET-documentatie](https://reference.aspose.com/imaging/net/)

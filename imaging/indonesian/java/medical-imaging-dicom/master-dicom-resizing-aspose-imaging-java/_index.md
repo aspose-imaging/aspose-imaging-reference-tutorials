@@ -153,20 +153,20 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Cobalah teknik-teknik ini
 
 ## Bagian FAQ
 
-1. **Apa itu DICOM, dan mengapa mengubah ukurannya secara proporsional?**
-   - DICOM adalah singkatan dari Digital Imaging and Communications in Medicine, sebuah standar untuk menangani informasi pencitraan medis. Pengubahan ukuran yang proporsional mempertahankan rasio aspek gambar, yang penting untuk menjaga akurasi diagnostik.
+**Apa itu DICOM, dan mengapa mengubah ukurannya secara proporsional?**  
+DICOM adalah singkatan dari Digital Imaging and Communications in Medicine, sebuah standar untuk menangani informasi pencitraan medis. Pengubahan ukuran yang proporsional mempertahankan rasio aspek gambar, yang penting untuk menjaga akurasi diagnostik.
 
-2. **Bisakah saya menggunakan Aspose.Imaging dengan framework Java lainnya?**
-   - Ya, dapat diintegrasikan ke berbagai proyek Java, termasuk aplikasi web dan desktop.
+**Bisakah saya menggunakan Aspose.Imaging dengan framework Java lainnya?**  
+Ya, dapat diintegrasikan ke berbagai proyek Java, termasuk aplikasi web dan desktop.
 
-3. **Apa saja masalah umum saat memuat file DICOM?**
-   - Masalah umum meliputi jalur file yang salah atau format yang tidak didukung. Pastikan lingkungan Anda dikonfigurasi dengan benar untuk pemrosesan DICOM.
+**Apa saja masalah umum saat memuat file DICOM?**  
+Masalah umum meliputi jalur file yang salah atau format yang tidak didukung. Pastikan lingkungan Anda dikonfigurasi dengan benar untuk pemrosesan DICOM.
 
-4. **Bagaimana cara menangani gambar besar secara efisien di Java dengan Aspose.Imaging?**
-   - Gunakan praktik manajemen memori yang efisien dan pertimbangkan untuk memecah tugas besar menjadi bagian-bagian yang lebih kecil dan mudah dikelola.
+**Bagaimana cara menangani gambar besar secara efisien di Java dengan Aspose.Imaging?**  
+Gunakan praktik manajemen memori yang efisien dan pertimbangkan untuk memecah tugas besar menjadi bagian-bagian yang lebih kecil dan mudah dikelola.
 
-5. **Apakah ada biaya lisensi untuk menggunakan Aspose.Imaging?**
-   - Uji coba gratis tersedia; namun, penggunaan lanjutan memerlukan pembelian lisensi atau memperoleh lisensi sementara.
+**Apakah ada biaya lisensi untuk menggunakan Aspose.Imaging?**  
+Uji coba gratis tersedia; namun, penggunaan lanjutan memerlukan pembelian lisensi atau memperoleh lisensi sementara.
 
 ## Sumber daya
 

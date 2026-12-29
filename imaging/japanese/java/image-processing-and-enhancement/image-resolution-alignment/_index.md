@@ -14,6 +14,22 @@ weight: 15
 デジタル画像の絶えず進化する領域において、**java image resolution** の整合は、鮮明な印刷と完璧な画面表示を実現するための重要なステップです。写真、スキャンした文書、ベクターアートワークを扱う場合でも、水平と垂直の DPI 値が一致していることを確認することで、歪みを防ぎ、一貫した品質が保証されます。Aspose.Imaging for Java は、画像 DPI を整合、検証、変更するためのシンプルな API を提供します。このチュートリアルでは、前提条件から完全な実行可能コード例まで、必要なすべてを順に説明しますので、数分で java image resolution の取り扱いをマスターできます。
 
 ## よくある質問
+
+### Q1: 画像解像度の整合とは何ですか、そしてなぜ重要ですか？
+A1: 画像解像度の整合は、画像の水平および垂直解像度が等しいことを保証するプロセスです。リサイズや印刷時の歪みを防ぎ、画像品質を維持するために重要です。
+
+### Q2: Aspose.Imaging for Java を他のプログラミング言語と併用できますか？
+A2: Aspose.Imaging は .NET、Java、C++ など複数のプログラミング言語で利用可能です。開発環境に最適なものを選択できます。
+
+### Q3: Aspose.Imaging は無料ツールですか、それともライセンスが必要ですか？
+A3: Aspose.Imaging は商用ライブラリです。無料トライアルライセンスは [here](https://releases.aspose.com/) から取得でき、ライセンスは [here](https://purchase.aspose.com/buy) から購入できます。
+
+### Q4: Aspose.Imaging for Java のサポートはどのように受けられますか？
+A4: 問題や質問がある場合は、[support forum](https://forum.aspose.com/) の Aspose.Imaging コミュニティで支援を求めることができます。
+
+### Q5: Aspose.Imaging for Java が扱える画像のサイズやフォーマットに制限はありますか？
+A5: Aspose.Imaging for Java は幅広い画像フォーマットとサイズに対応しています。ただし、ライセンスの種類により機能が異なる場合があるため、詳細はドキュメントで確認してください。
+
 - **「java image resolution」とは何ですか？** それは、Java コードで処理された画像の DPI（dots per inch）設定を指します。  
 - **なぜ解像度を整合させるのですか？** 水平と垂直の DPI を一致させることで、印刷や拡大縮小時の伸びやつぶれを防ぎます。  
 - **どの Aspose クラスが DPI を整合させますか？** `TiffImage.alignResolutions()` は両方の軸を自動的に整合させます。  
@@ -105,23 +121,6 @@ for (TiffFrame frame : frames) {
 | `image.getFrames()` で `NullPointerException` が発生 | 画像がロードされていない（パスが間違っている） | `dataDir` とファイル名が正しいか確認する |
 | `alignResolutions()` 後も DPI 値が変わらない | 古い Aspose バージョンを使用している | 最新の Aspose.Imaging for Java リリースにアップグレードする |
 | 大きな TIFF でメモリ不足エラー | 画像全体をメモリに読み込んでいる | ストリーミング API を使用するか、JVM ヒープ (`-Xmx`) を増やす |
-
-## よくある質問
-
-### Q1: 画像解像度の整合とは何ですか、そしてなぜ重要ですか？
-A1: 画像解像度の整合は、画像の水平および垂直解像度が等しいことを保証するプロセスです。リサイズや印刷時の歪みを防ぎ、画像品質を維持するために重要です。
-
-### Q2: Aspose.Imaging for Java を他のプログラミング言語と併用できますか？
-A2: Aspose.Imaging は .NET、Java、C++ など複数のプログラミング言語で利用可能です。開発環境に最適なものを選択できます。
-
-### Q3: Aspose.Imaging は無料ツールですか、それともライセンスが必要ですか？
-A3: Aspose.Imaging は商用ライブラリです。無料トライアルライセンスは [here](https://releases.aspose.com/) から取得でき、ライセンスは [here](https://purchase.aspose.com/buy) から購入できます。
-
-### Q4: Aspose.Imaging for Java のサポートはどのように受けられますか？
-A4: 問題や質問がある場合は、[support forum](https://forum.aspose.com/) の Aspose.Imaging コミュニティで支援を求めることができます。
-
-### Q5: Aspose.Imaging for Java が扱える画像のサイズやフォーマットに制限はありますか？
-A5: Aspose.Imaging for Java は幅広い画像フォーマットとサイズに対応しています。ただし、ライセンスの種類により機能が異なる場合があるため、詳細はドキュメントで確認してください。
 
 ## 結論
 

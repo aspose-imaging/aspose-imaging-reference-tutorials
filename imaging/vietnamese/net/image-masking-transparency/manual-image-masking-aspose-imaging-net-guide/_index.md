@@ -155,16 +155,21 @@ Bây giờ bạn đã học cách che hình ảnh thủ công bằng các hình 
 Để tiếp tục khám phá các khả năng của Aspose.Imaging, hãy cân nhắc tìm hiểu sâu hơn về tài liệu hướng dẫn hoặc thử nghiệm các tính năng xử lý hình ảnh khác nhau.
 
 ## Phần Câu hỏi thường gặp
-1. **Che chắn thủ công là gì?**
-   - Che mặt thủ công cho phép bạn xác định các khu vực cụ thể của hình ảnh sẽ hiển thị hoặc ẩn bằng cách sử dụng các hình dạng tùy chỉnh.
-2. **Làm thế nào để cài đặt Aspose.Imaging cho .NET?**
-   - Sử dụng .NET CLI, Package Manager Console hoặc NuGet Package Manager UI như được nêu trong hướng dẫn này.
-3. **Tôi có thể sử dụng Aspose.Imaging với các ngôn ngữ lập trình khác không?**
-   - Có, Aspose cung cấp thư viện cho nhiều nền tảng và ngôn ngữ bao gồm Java, C++, v.v.
-4. **Một số vấn đề thường gặp khi che hình ảnh là gì?**
-   - Các vấn đề thường gặp bao gồm định nghĩa đường dẫn không chính xác, các ngoại lệ chưa được xử lý hoặc tình trạng tắc nghẽn hiệu suất do kích thước hình ảnh lớn.
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu có thêm câu hỏi?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14) để được hỗ trợ từ các chuyên gia cộng đồng và nhân viên Aspose.
+
+**Che chắn thủ công là gì?**  
+Che mặt thủ công cho phép bạn xác định các khu vực cụ thể của hình ảnh sẽ hiển thị hoặc ẩn bằng cách sử dụng các hình dạng tùy chỉnh.
+
+**Làm thế nào để cài đặt Aspose.Imaging cho .NET?**  
+Sử dụng .NET CLI, Package Manager Console hoặc NuGet Package Manager UI như được nêu trong hướng dẫn này.
+
+**Tôi có thể sử dụng Aspose.Imaging với các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp thư viện cho nhiều nền tảng và ngôn ngữ bao gồm Java, C++, v.v.
+
+**Một số vấn đề thường gặp khi che hình ảnh là gì?**  
+Các vấn đề thường gặp bao gồm định nghĩa đường dẫn không chính xác, các ngoại lệ chưa được xử lý hoặc tình trạng tắc nghẽn hiệu suất do kích thước hình ảnh lớn.
+
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu có thêm câu hỏi?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14) để được hỗ trợ từ các chuyên gia cộng đồng và nhân viên Aspose.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

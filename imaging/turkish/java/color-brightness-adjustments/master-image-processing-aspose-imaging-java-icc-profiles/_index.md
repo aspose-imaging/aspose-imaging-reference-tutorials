@@ -166,23 +166,6 @@ Artık **Aspose.Imaging for Java** nasıl kullanılır konusunda JPEG'leri yükl
 
 Kodlamanın keyfini çıkarın!
 
-## SSS Bölümü
-
-1. **ICC profili nedir?**  
-   - Bir ICC profili, bir renk giriş veya çıkış cihazını karakterize eden veri kümesidir ve farklı cihazlarda tutarlı renk üretimini sağlar.
-
-2. **Aspose.Imaging'i toplu görüntü işleme için kullanabilir miyim?**  
-   - Evet, Aspose.Imaging toplu işlemleri destekler ve birden fazla görüntüyü aynı anda işleyebilmenizi sağlar.
-
-3. **Görüntüleri yüklerken istisnaları nasıl yönetirim?**  
-   - `FileNotFoundException` gibi belirli istisnaları yönetmek için try‑catch blokları kullanın ve kodunuzun sorunsuz bir şekilde başarısız olmasını sağlayın.
-
-4. **RGB ve CMYK profilleri arasında bir performans farkı var mı?**  
-   - Fark minimaldir; her ikisi de kendi kullanım senaryoları (görüntüleme vs. baskı) için optimize edilmiştir.
-
-5. **Bir görüntüde birden fazla ICC profili birleştirebilir miyim?**  
-   - Genellikle bir görüntü aynı anda bir RGB **or** bir CMYK profili tutar; renk doğruluğunu korumak için tek bir profil kullanılmalıdır.
-
 ## Sıkça Sorulan Sorular
 
 **S: Üretim kullanımı için ücretli bir lisansa ihtiyacım var mı?**  
@@ -196,6 +179,21 @@ C: `ImageOptions` kullanarak yalnızca gerekli katmanları yükleyin ve her zama
 
 **S: Aynı dosyada hem RGB hem de CMYK profilleri gömebilir miyim?**  
 C: Hayır—bir görüntü, hedef çıktısına uygun tek bir profil içermelidir.
+
+**S: ICC profili nedir?**  
+C: Bir ICC profili, bir renk giriş veya çıkış cihazını karakterize eden veri kümesidir ve farklı cihazlarda tutarlı renk üretimini sağlar.
+
+**S: Aspose.Imaging'i toplu görüntü işleme için kullanabilir miyim?**  
+C: Evet, Aspose.Imaging toplu işlemleri destekler ve birden fazla görüntüyü aynı anda işleyebilmenizi sağlar.
+
+**S: Görüntüleri yüklerken istisnaları nasıl yönetirim?**  
+C: `FileNotFoundException` gibi belirli istisnaları yönetmek için try‑catch blokları kullanın ve kodunuzun sorunsuz bir şekilde başarısız olmasını sağlayın.
+
+**S: RGB ve CMYK profilleri arasında bir performans farkı var mı?**  
+C: Fark minimaldir; her ikisi de kendi kullanım senaryoları (görüntüleme vs. baskı) için optimize edilmiştir.
+
+**S: Bir görüntüde birden fazla ICC profili birleştirebilir miyim?**  
+C: Genellikle bir görüntü aynı anda bir RGB **or** bir CMYK profili tutar; renk doğruluğunu korumak için tek bir profil kullanılmalıdır.
 
 ## Kaynaklar
 

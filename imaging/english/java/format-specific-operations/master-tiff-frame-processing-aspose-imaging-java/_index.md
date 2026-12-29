@@ -145,20 +145,20 @@ By now, you should have a solid understanding of how to load TIFF images and sav
 
 ## FAQ Section
 
-1. **What is the primary use case for saving TIFF frames as PNGs?**
-   - Ideal for scenarios requiring individual frame analysis or display, such as medical imaging and document management.
+**What is the primary use case for saving TIFF frames as PNGs?**  
+Ideal for scenarios requiring individual frame analysis or display, such as medical imaging and document management.
 
-2. **How do I manage large TIFF files efficiently with Aspose.Imaging?**
-   - Use batch processing and optimize memory usage by leveraging try-with-resources.
+**How do I manage large TIFF files efficiently with Aspose.Imaging?**  
+Use batch processing and optimize memory usage by leveraging try-with-resources.
 
-3. **Can I customize the output PNG quality when saving frames?**
-   - Yes, adjust `PngOptions` settings to fine-tune compression and image quality.
+**Can I customize the output PNG quality when saving frames?**  
+Yes, adjust `PngOptions` settings to fine-tune compression and image quality.
 
-4. **Is it possible to automate TIFF frame extraction for bulk files?**
-   - Absolutely, you can script batch processing using Aspose.Imaging's robust APIs.
+**Is it possible to automate TIFF frame extraction for bulk files?**  
+Absolutely, you can script batch processing using Aspose.Imaging's robust APIs.
 
-5. **How do I obtain a temporary license for Aspose.Imaging?**
-   - Visit [Aspose's Temporary License page](https://purchase.aspose.com/temporary-license/) to apply and get started quickly.
+**How do I obtain a temporary license for Aspose.Imaging?**  
+Visit [Aspose's Temporary License page](https://purchase.aspose.com/temporary-license/) to apply and get started quickly.
 
 ## Resources
 

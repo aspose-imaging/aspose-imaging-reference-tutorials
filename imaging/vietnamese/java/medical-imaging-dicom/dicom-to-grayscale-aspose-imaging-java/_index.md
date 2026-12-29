@@ -126,20 +126,20 @@ Grayscale hình ảnh DICOM với Aspose.Imaging Java là một quá trình đơ
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Yêu cầu hệ thống để sử dụng Aspose.Imaging Java là gì?**
-- Yêu cầu JDK 8 trở lên và có thể chạy trên bất kỳ nền tảng nào được Java hỗ trợ.
+**Câu hỏi 1: Yêu cầu hệ thống để sử dụng Aspose.Imaging Java là gì?**  
+Yêu cầu JDK 8 trở lên và có thể chạy trên bất kỳ nền tảng nào được Java hỗ trợ.
 
-**Câu hỏi 2: Tôi có thể xử lý hình ảnh không phải DICOM bằng thiết lập này không?**
-- Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh khác ngoài DICOM.
+**Câu hỏi 2: Tôi có thể xử lý hình ảnh không phải DICOM bằng thiết lập này không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh khác ngoài DICOM.
 
-**Câu hỏi 3: Làm thế nào để xử lý các tập tin hình ảnh lớn một cách hiệu quả?**
-- Sử dụng xử lý hàng loạt và tối ưu hóa việc sử dụng bộ nhớ như đã thảo luận trong phần hiệu suất.
+**Câu hỏi 3: Làm thế nào để xử lý các tập tin hình ảnh lớn một cách hiệu quả?**  
+Sử dụng xử lý hàng loạt và tối ưu hóa việc sử dụng bộ nhớ như đã thảo luận trong phần hiệu suất.
 
-**Câu hỏi 4: Có những tùy chọn cấp phép nào cho Aspose.Imaging Java?**
-- Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời để đánh giá hoặc mua giấy phép đầy đủ.
+**Câu hỏi 4: Có những tùy chọn cấp phép nào cho Aspose.Imaging Java?**  
+Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời để đánh giá hoặc mua giấy phép đầy đủ.
 
-**Câu hỏi 5: Tính năng thang độ xám có hạn chế nào không?**
-- Tính năng này nhìn chung rất mạnh mẽ nhưng bạn hãy luôn kiểm tra với dữ liệu và loại hình ảnh cụ thể của mình.
+**Câu hỏi 5: Tính năng thang độ xám có hạn chế nào không?**  
+Tính năng này nhìn chung rất mạnh mẽ nhưng bạn hãy luôn kiểm tra với dữ liệu và loại hình ảnh cụ thể của mình.
 
 ## Tài nguyên
 

@@ -179,20 +179,20 @@ image.save(outFile, psdOptions); // 다중 페이지 및 래스터화 설정이 
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Imaging이란 무엇인가요?**
-   - 다양한 파일 형식을 지원하는 강력한 이미지 처리 라이브러리로, Java 애플리케이션에서 고급 작업을 수행할 수 있습니다.
+**Java용 Aspose.Imaging이란 무엇인가요?**  
+다양한 파일 형식을 지원하는 강력한 이미지 처리 라이브러리로, Java 애플리케이션에서 고급 작업을 수행할 수 있습니다.
 
-2. **Aspose.Imaging의 라이선스 문제를 어떻게 처리하나요?**
-   - 임시 라이센스를 적용하여 무료 체험판을 시작할 수 있습니다. [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/).
+**Aspose.Imaging의 라이선스 문제를 어떻게 처리하나요?**  
+임시 라이센스를 적용하여 무료 체험판을 시작할 수 있습니다. [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/).
 
-3. **Aspose.Imaging은 매우 큰 이미지를 처리할 수 있나요?**
-   - 네, 하지만 메모리 사용량을 효과적으로 관리하기 위해 워크플로우를 최적화하는 것을 고려하세요.
+**Aspose.Imaging은 매우 큰 이미지를 처리할 수 있나요?**  
+네, 하지만 메모리 사용량을 효과적으로 관리하기 위해 워크플로우를 최적화하는 것을 고려하세요.
 
-4. **Aspose.Imaging은 다른 파일 형식의 변환을 지원합니까?**
-   - 물론입니다! CDR과 PSD 외에도 다양한 이미지 형식을 지원합니다.
+**Aspose.Imaging은 다른 파일 형식의 변환을 지원합니까?**  
+물론입니다! CDR과 PSD 외에도 다양한 이미지 형식을 지원합니다.
 
-5. **이미지 로딩이나 저장과 관련된 문제는 어떻게 해결할 수 있나요?**
-   - 확인하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14) 일반적인 솔루션을 사용하고 라이브러리 버전이 최신 상태인지 확인하세요.
+**이미지 로딩이나 저장과 관련된 문제는 어떻게 해결할 수 있나요?**  
+확인하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14) 일반적인 솔루션을 사용하고 라이브러리 버전이 최신 상태인지 확인하세요.
 
 ## 자원
 

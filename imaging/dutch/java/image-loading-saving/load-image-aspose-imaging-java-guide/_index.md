@@ -152,20 +152,20 @@ We moedigen u aan om deze oplossing te implementeren en de meer geavanceerde fun
 
 ## FAQ-sectie (H2)
 
-**1. Wat is de minimale Java-versie die vereist is voor Aspose.Imaging?**
-- Om Aspose.Imaging voor Java effectief te kunnen gebruiken, hebt u minimaal Java 8 nodig.
+**1. Wat is de minimale Java-versie die vereist is voor Aspose.Imaging?**  
+Om Aspose.Imaging voor Java effectief te kunnen gebruiken, hebt u minimaal Java 8 nodig.
 
-**2. Hoe kan ik uitzonderingen verwerken wanneer het laden van een afbeelding mislukt?**
-- Gebruik try-catch-blokken in de code voor het laden van afbeeldingen om uitzonderingen vast te leggen en erop te reageren.
+**2. Hoe kan ik uitzonderingen verwerken wanneer het laden van een afbeelding mislukt?**  
+Gebruik try-catch-blokken in de code voor het laden van afbeeldingen om uitzonderingen vast te leggen en erop te reageren.
 
-**3. Kan ik afbeeldingen laden vanaf een URL met Aspose.Imaging?**
-- Ja, maar u moet de afbeelding eerst downloaden, omdat Aspose.Imaging op bestandspaden werkt.
+**3. Kan ik afbeeldingen laden vanaf een URL met Aspose.Imaging?**  
+Ja, maar u moet de afbeelding eerst downloaden, omdat Aspose.Imaging op bestandspaden werkt.
 
-**4. Is er ondersteuning voor batchverwerking van meerdere afbeeldingen tegelijk?**
-- Hoewel het afzonderlijk laden eenvoudig is, kunt u aangepaste scripts of lussen overwegen om meerdere bestanden efficiënt te verwerken.
+**4. Is er ondersteuning voor batchverwerking van meerdere afbeeldingen tegelijk?**  
+Hoewel het afzonderlijk laden eenvoudig is, kunt u aangepaste scripts of lussen overwegen om meerdere bestanden efficiënt te verwerken.
 
-**5. Waar kan ik meer geavanceerde tutorials over Aspose.Imaging vinden?**
-- Bezoek [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/java/) voor uitgebreide handleidingen en voorbeelden.
+**5. Waar kan ik meer geavanceerde tutorials over Aspose.Imaging vinden?**  
+Bezoek [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/java/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 

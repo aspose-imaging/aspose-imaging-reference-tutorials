@@ -148,20 +148,20 @@ Wagen Sie den Sprung und versuchen Sie noch heute, diese Lösung umzusetzen!
 
 ## FAQ-Bereich
 
-1. **Was ist DICOM?**
-   - DICOM steht für Digital Imaging and Communications in Medicine, ein Standard für die Handhabung, Speicherung, den Druck und die Übertragung von Informationen in der medizinischen Bildgebung.
+**Was ist DICOM?**  
+DICOM steht für Digital Imaging and Communications in Medicine, ein Standard für die Handhabung, Speicherung, den Druck und die Übertragung von Informationen in der medizinischen Bildgebung.
 
-2. **Wie beginne ich mit Aspose.Imaging für Java?**
-   - Beginnen Sie mit dem Herunterladen der Bibliothek von der offiziellen [Aspose.Imaging-Veröffentlichungsseite](https://releases.aspose.com/imaging/java/) und befolgen Sie die oben angegebenen Einrichtungsanweisungen.
+**Wie beginne ich mit Aspose.Imaging für Java?**  
+Beginnen Sie mit dem Herunterladen der Bibliothek von der offiziellen [Aspose.Imaging-Veröffentlichungsseite](https://releases.aspose.com/imaging/java/) und befolgen Sie die oben angegebenen Einrichtungsanweisungen.
 
-3. **Kann ich mit Aspose.Imaging andere Bildformate verarbeiten?**
-   - Ja, Aspose.Imaging unterstützt neben DICOM eine Vielzahl von Bildformaten, darunter JPEG, PNG, GIF, TIFF und mehr.
+**Kann ich mit Aspose.Imaging andere Bildformate verarbeiten?**  
+Ja, Aspose.Imaging unterstützt neben DICOM eine Vielzahl von Bildformaten, darunter JPEG, PNG, GIF, TIFF und mehr.
 
-4. **Welche Probleme treten häufig beim Laden von DICOM-Bildern auf?**
-   - Stellen Sie sicher, dass der Dateipfad korrekt ist und dass Sie über die entsprechenden Leseberechtigungen für die DICOM-Dateien verfügen.
+**Welche Probleme treten häufig beim Laden von DICOM-Bildern auf?**  
+Stellen Sie sicher, dass der Dateipfad korrekt ist und dass Sie über die entsprechenden Leseberechtigungen für die DICOM-Dateien verfügen.
 
-5. **Wie optimiere ich die Leistung in Aspose.Imaging?**
-   - Nutzen Sie effiziente Speicherverwaltungsverfahren und erwägen Sie die gleichzeitige Verarbeitung von Aufgaben, um die Leistung zu verbessern.
+**Wie optimiere ich die Leistung in Aspose.Imaging?**  
+Nutzen Sie effiziente Speicherverwaltungsverfahren und erwägen Sie die gleichzeitige Verarbeitung von Aufgaben, um die Leistung zu verbessern.
 
 ## Ressourcen
 

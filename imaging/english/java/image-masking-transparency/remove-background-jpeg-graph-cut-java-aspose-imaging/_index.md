@@ -192,20 +192,20 @@ To further enhance your skills, consider exploring other features of Aspose.Imag
 
 ## FAQ Section
 
-1. **What is the difference between manual and auto masking?**
-   - Auto masking automates background removal using algorithms like Graph Cut, saving time and ensuring consistency across images.
+**What is the difference between manual and auto masking?**  
+Auto masking automates background removal using algorithms like Graph Cut, saving time and ensuring consistency across images.
 
-2. **Can Aspose.Imaging handle non-RGB image formats?**
-   - Yes, it supports a variety of formats including PNG, JPEG, BMP, TIFF, and more.
+**Can Aspose.Imaging handle non-RGB image formats?**  
+Yes, it supports a variety of formats including PNG, JPEG, BMP, TIFF, and more.
 
-3. **How do I troubleshoot common issues with image loading?**
-   - Ensure your file paths are correct, check file permissions, and verify that the images are supported by Aspose.Imaging.
+**How do I troubleshoot common issues with image loading?**  
+Ensure your file paths are correct, check file permissions, and verify that the images are supported by Aspose.Imaging.
 
-4. **What licensing options does Aspose.Imaging offer for commercial use?**
-   - You can purchase a license or start with a free trial to evaluate its capabilities before committing.
+**What licensing options does Aspose.Imaging offer for commercial use?**  
+You can purchase a license or start with a free trial to evaluate its capabilities before committing.
 
-5. **How do I integrate Aspose.Imaging with other Java frameworks?**
-   - It seamlessly integrates with Spring Boot, Apache Maven, and Gradle projects, among others.
+**How do I integrate Aspose.Imaging with other Java frameworks?**  
+It seamlessly integrates with Spring Boot, Apache Maven, and Gradle projects, among others.
 
 ## Resources
 

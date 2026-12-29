@@ -158,16 +158,20 @@ Pour développer vos compétences, explorez les fonctionnalités supplémentaire
 
 ## Section FAQ
 
-1. **Comment gérer différents formats d'image avec Aspose.Imaging ?**
-   - Utiliser `Image.Load` pour différents formats tels que PNG ou BMP en spécifiant simplement le chemin du fichier.
-2. **Puis-je utiliser Aspose.Imaging dans une application Web ?**
-   - Oui, il s’intègre parfaitement aux applications ASP.NET pour le traitement d’images côté serveur.
-3. **Quels sont les conseils de performance lorsque vous travaillez avec des images volumineuses ?**
-   - Mettez en cache les images et traitez-les par morceaux si nécessaire pour gérer efficacement la mémoire.
-4. **Y a-t-il des frais associés à l’utilisation d’Aspose.Imaging ?**
-   - Un essai gratuit est disponible, mais l'achat d'une licence peut être nécessaire pour une utilisation à long terme.
-5. **Où puis-je trouver plus de ressources sur Aspose.Imaging ?**
-   - Explorez le [Documentation Aspose](https://reference.aspose.com/imaging/net/) et des forums pour des informations supplémentaires et un soutien communautaire.
+**Comment gérer différents formats d'image avec Aspose.Imaging ?**  
+Utiliser `Image.Load` pour différents formats tels que PNG ou BMP en spécifiant simplement le chemin du fichier.
+
+**Puis-je utiliser Aspose.Imaging dans une application Web ?**  
+Oui, il s’intègre parfaitement aux applications ASP.NET pour le traitement d’images côté serveur.
+
+**Quels sont les conseils de performance lorsque vous travaillez avec des images volumineuses ?**  
+Mettez en cache les images et traitez-les par morceaux si nécessaire pour gérer efficacement la mémoire.
+
+**Y a-t-il des frais associés à l’utilisation d’Aspose.Imaging ?**  
+Un essai gratuit est disponible, mais l'achat d'une licence peut être nécessaire pour une utilisation à long terme.
+
+**Où puis-je trouver plus de ressources sur Aspose.Imaging ?**  
+Explorez le [Documentation Aspose](https://reference.aspose.com/imaging/net/) et des forums pour des informations supplémentaires et un soutien communautaire.
 
 ## Ressources
 - **Documentation:** https://reference.aspose.com/imaging/net/

@@ -175,20 +175,20 @@ Sẵn sàng để bắt đầu thực hiện? Hãy đến [Tài liệu Aspose.Im
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phiên bản mới nhất của Aspose.Imaging cho Java là gì?**  
-   - Phiên bản mới nhất tại thời điểm viết bài là 25.5, nhưng hãy kiểm tra trang web chính thức để biết thông tin cập nhật.
+**Phiên bản mới nhất của Aspose.Imaging cho Java là gì?**  
+Phiên bản mới nhất tại thời điểm viết bài là 25.5, nhưng hãy kiểm tra trang web chính thức để biết thông tin cập nhật.
 
-2. **Làm thế nào để xử lý các tệp hình ảnh lớn một cách hiệu quả trong Java?**  
-   - Sử dụng các kỹ thuật tiết kiệm bộ nhớ như xử lý hình ảnh thành từng phần và quản lý tài nguyên một cách cẩn thận.
+**Làm thế nào để xử lý các tệp hình ảnh lớn một cách hiệu quả trong Java?**  
+Sử dụng các kỹ thuật tiết kiệm bộ nhớ như xử lý hình ảnh thành từng phần và quản lý tài nguyên một cách cẩn thận.
 
-3. **Aspose.Imaging có thể sử dụng với các framework Java khác không?**  
-   - Có, nó tích hợp tốt với Spring Boot, Java EE và các ngôn ngữ khác.
+**Aspose.Imaging có thể sử dụng với các framework Java khác không?**  
+Có, nó tích hợp tốt với Spring Boot, Java EE và các ngôn ngữ khác.
 
-4. **Có những tùy chọn cấp phép nào cho Aspose.Imaging?**  
-   - Bạn có thể xin giấy phép tạm thời để đánh giá hoặc mua giấy phép đầy đủ để sử dụng cho mục đích sản xuất.
+**Có những tùy chọn cấp phép nào cho Aspose.Imaging?**  
+Bạn có thể xin giấy phép tạm thời để đánh giá hoặc mua giấy phép đầy đủ để sử dụng cho mục đích sản xuất.
 
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14) để được cộng đồng và chính quyền hỗ trợ.
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14) để được cộng đồng và chính quyền hỗ trợ.
 
 ## Tài nguyên
 

@@ -127,20 +127,20 @@ Anda telah mempelajari cara mengaburkan gambar menggunakan Aspose.Imaging untuk 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memecahkan masalah kesalahan pemuatan gambar?**
-   - Pastikan jalur berkas benar dan dapat diakses, lalu verifikasi bahwa berkas tidak rusak.
+**Bagaimana cara memecahkan masalah kesalahan pemuatan gambar?**  
+Pastikan jalur berkas benar dan dapat diakses, lalu verifikasi bahwa berkas tidak rusak.
 
-2. **Dapatkah saya menyesuaikan intensitas kabur secara dinamis?**
-   - Ya, ubah `GaussianBlurFilterOptions` nilai radius untuk mencapai efek yang berbeda.
+**Dapatkah saya menyesuaikan intensitas kabur secara dinamis?**  
+Ya, ubah `GaussianBlurFilterOptions` nilai radius untuk mencapai efek yang berbeda.
 
-3. **Apakah Aspose.Imaging cocok untuk pemrosesan gambar berskala besar?**
-   - Tentu saja! Produk ini dirancang untuk performa dan efisiensi di lingkungan profesional.
+**Apakah Aspose.Imaging cocok untuk pemrosesan gambar berskala besar?**  
+Tentu saja! Produk ini dirancang untuk performa dan efisiensi di lingkungan profesional.
 
-4. **Bagaimana jika aplikasi saya mogok setelah menerapkan filter?**
-   - Periksa penggunaan memori dan pastikan semua sumber daya dibuang dengan benar setelah operasi.
+**Bagaimana jika aplikasi saya mogok setelah menerapkan filter?**  
+Periksa penggunaan memori dan pastikan semua sumber daya dibuang dengan benar setelah operasi.
 
-5. **Bagaimana saya dapat mempelajari lebih lanjut tentang fitur Aspose.Imaging lainnya?**
-   - Jelajahi [dokumentasi resmi](https://reference.aspose.com/imaging/net/) untuk panduan lengkap tentang kemampuan tambahan.
+**Bagaimana saya dapat mempelajari lebih lanjut tentang fitur Aspose.Imaging lainnya?**  
+Jelajahi [dokumentasi resmi](https://reference.aspose.com/imaging/net/) untuk panduan lengkap tentang kemampuan tambahan.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

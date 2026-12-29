@@ -141,20 +141,21 @@ Dalam tutorial ini, kami menjajaki cara memanfaatkan Aspose.Imaging for .NET unt
 Sebagai langkah selanjutnya, pertimbangkan untuk bereksperimen dengan fitur-fitur canggih Aspose.Imaging lainnya atau mengintegrasikan kemampuan ini ke dalam aplikasi yang lebih besar.
 
 ## Bagian FAQ
-**1. Apa itu Aspose.Imaging untuk .NET?**
-- Ini adalah pustaka yang menyediakan fitur manipulasi gambar komprehensif dalam lingkungan .NET.
 
-**2. Bagaimana cara menginstal Aspose.Imaging?**
-- Instal melalui .NET CLI, Package Manager, atau NuGet UI seperti yang ditunjukkan di atas.
+**1. Apa itu Aspose.Imaging untuk .NET?**  
+Ini adalah pustaka yang menyediakan fitur manipulasi gambar komprehensif dalam lingkungan .NET.
 
-**3. Dapatkah saya menggunakan Aspose.Imaging untuk proyek komersial?**
-- Ya, tetapi Anda perlu membeli lisensi setelah masa uji coba gratis.
+**2. Bagaimana cara menginstal Aspose.Imaging?**  
+Instal melalui .NET CLI, Package Manager, atau NuGet UI seperti yang ditunjukkan di atas.
 
-**4. Format gambar apa yang didukung Aspose.Imaging?**
-- Mendukung berbagai format termasuk PNG, JPEG, BMP, dan banyak lagi.
+**3. Dapatkah saya menggunakan Aspose.Imaging untuk proyek komersial?**  
+Ya, tetapi Anda perlu membeli lisensi setelah masa uji coba gratis.
 
-**5. Bagaimana cara menghapus tanda air dari gambar menggunakan Aspose.Imaging?**
-- Gunakan `ContentAwareFillWatermarkOptions` dengan topeng grafis untuk menargetkan dan menghapus tanda air yang tidak diinginkan.
+**4. Format gambar apa yang didukung Aspose.Imaging?**  
+Mendukung berbagai format termasuk PNG, JPEG, BMP, dan banyak lagi.
+
+**5. Bagaimana cara menghapus tanda air dari gambar menggunakan Aspose.Imaging?**  
+Gunakan `ContentAwareFillWatermarkOptions` dengan topeng grafis untuk menargetkan dan menghapus tanda air yang tidak diinginkan.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

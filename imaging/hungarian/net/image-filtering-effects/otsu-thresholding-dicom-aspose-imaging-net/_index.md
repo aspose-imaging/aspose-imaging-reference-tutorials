@@ -142,16 +142,21 @@ Most már elsajátítottad az Otsu küszöbértékű binarizálás alkalmazásá
 Fedezze fel az Aspose.Imaging további funkcióit, hogy továbbfejlessze projektjeit, vagy integrálja ezt a megoldást nagyobb munkafolyamatokba.
 
 ## GYIK szekció
-1. **Ingyenesen használhatom az Aspose.Imaging-et?**
-   - Igen, ingyenes próbaverzió érhető el. Kereskedelmi célú felhasználáshoz azonban licencet kell vásárolnia.
-2. **Milyen képformátumokat támogat az Aspose.Imaging?**
-   - Több mint 20 képformátumot támogat, beleértve a DICOM-ot, BMP-t, PNG-t és egyebeket.
-3. **Támogatott a .NET Core?**
-   - Igen, az Aspose.Imaging kompatibilis mind a .NET Framework, mind a .NET Core rendszerrel.
-4. **Hogyan kezelhetek nagy képeket anélkül, hogy elfogyna a memória?**
-   - Használja az Aspose beépített memóriakezelési technikáit a teljesítmény optimalizálásához.
-5. **Integrálható ez a meglévő rendszerekbe?**
-   - Abszolút! Az Aspose.Imaging könnyedén beépíthető különféle alkalmazásokba, javítva ezzel a jelenlegi képfeldolgozási képességeidet.
+
+**Ingyenesen használhatom az Aspose.Imaging-et?**  
+Igen, ingyenes próbaverzió érhető el. Kereskedelmi célú felhasználáshoz azonban licencet kell vásárolnia.
+
+**Milyen képformátumokat támogat az Aspose.Imaging?**  
+Több mint 20 képformátumot támogat, beleértve a DICOM-ot, BMP-t, PNG-t és egyebeket.
+
+**Támogatott a .NET Core?**  
+Igen, az Aspose.Imaging kompatibilis mind a .NET Framework, mind a .NET Core rendszerrel.
+
+**Hogyan kezelhetek nagy képeket anélkül, hogy elfogyna a memória?**  
+Használja az Aspose beépített memóriakezelési technikáit a teljesítmény optimalizálásához.
+
+**Integrálható ez a meglévő rendszerekbe?**  
+Abszolút! Az Aspose.Imaging könnyedén beépíthető különféle alkalmazásokba, javítva ezzel a jelenlegi képfeldolgozási képességeidet.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/imaging/net/)

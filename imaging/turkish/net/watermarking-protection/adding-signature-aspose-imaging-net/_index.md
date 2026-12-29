@@ -139,16 +139,20 @@ Keşfetmeye devam etmek için, yeniden boyutlandırma ve biçim dönüştürme g
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging hangi dosya formatlarını destekliyor?** 
-   TIFF, GIF, PNG, JPEG, BMP gibi çok çeşitli resim formatlarını destekler.
-2. **Büyük resimlerde performansı nasıl optimize edebilirim?**
-   Verimli bellek yönetimi uygulamalarını kullanın ve mümkünse görüntüleri daha küçük bölümler halinde işlemeyi düşünün.
-3. **Resim yerine metin yerleştirmek mümkün mü?**
-   Evet, kullanabilirsiniz `Graphics.DrawString` metin katmanları ekleme yöntemi.
-4. **Aspose.Imaging ticari olarak kullanılabilir mi?**
-   Kesinlikle! Uzun vadeli kullanım için web sitelerinden ticari lisans edinin.
-5. **Resimlerim yüklenemezse ne yapmalıyım?**
-   Dosya yollarını doğrulayın ve uygulamanızın bu dizinlere erişim iznine sahip olduğundan emin olun.
+**Aspose.Imaging hangi dosya formatlarını destekliyor?**  
+TIFF, GIF, PNG, JPEG, BMP gibi çok çeşitli resim formatlarını destekler.
+
+**Büyük resimlerde performansı nasıl optimize edebilirim?**  
+Verimli bellek yönetimi uygulamalarını kullanın ve mümkünse görüntüleri daha küçük bölümler halinde işlemeyi düşünün.
+
+**Resim yerine metin yerleştirmek mümkün mü?**  
+Evet, kullanabilirsiniz `Graphics.DrawString` metin katmanları ekleme yöntemi.
+
+**Aspose.Imaging ticari olarak kullanılabilir mi?**  
+Kesinlikle! Uzun vadeli kullanım için web sitelerinden ticari lisans edinin.
+
+**Resimlerim yüklenemezse ne yapmalıyım?**  
+Dosya yollarını doğrulayın ve uygulamanızın bu dizinlere erişim iznine sahip olduğundan emin olun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/imaging/net/)

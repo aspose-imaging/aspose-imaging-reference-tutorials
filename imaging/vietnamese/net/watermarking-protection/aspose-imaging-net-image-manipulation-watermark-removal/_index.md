@@ -141,20 +141,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tận dụng Aspose
 Bước tiếp theo, hãy cân nhắc thử nghiệm các tính năng nâng cao khác của Aspose.Imaging hoặc tích hợp các khả năng này vào các ứng dụng lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-**1. Aspose.Imaging dành cho .NET là gì?**
-- Đây là thư viện cung cấp các tính năng chỉnh sửa hình ảnh toàn diện trong môi trường .NET.
 
-**2. Làm thế nào để cài đặt Aspose.Imaging?**
-- Cài đặt thông qua .NET CLI, Package Manager hoặc NuGet UI như đã trình bày ở trên.
+**1. Aspose.Imaging dành cho .NET là gì?**  
+Đây là thư viện cung cấp các tính năng chỉnh sửa hình ảnh toàn diện trong môi trường .NET.
 
-**3. Tôi có thể sử dụng Aspose.Imaging cho các dự án thương mại không?**
-- Có, nhưng bạn cần phải mua giấy phép sau thời gian dùng thử miễn phí.
+**2. Làm thế nào để cài đặt Aspose.Imaging?**  
+Cài đặt thông qua .NET CLI, Package Manager hoặc NuGet UI như đã trình bày ở trên.
 
-**4. Aspose.Imaging hỗ trợ những định dạng hình ảnh nào?**
-- Nó hỗ trợ nhiều định dạng khác nhau bao gồm PNG, JPEG, BMP, v.v.
+**3. Tôi có thể sử dụng Aspose.Imaging cho các dự án thương mại không?**  
+Có, nhưng bạn cần phải mua giấy phép sau thời gian dùng thử miễn phí.
 
-**5. Làm thế nào để xóa hình mờ khỏi hình ảnh bằng Aspose.Imaging?**
-- Sử dụng `ContentAwareFillWatermarkOptions` với mặt nạ đồ họa để nhắm mục tiêu và xóa các hình mờ không mong muốn.
+**4. Aspose.Imaging hỗ trợ những định dạng hình ảnh nào?**  
+Nó hỗ trợ nhiều định dạng khác nhau bao gồm PNG, JPEG, BMP, v.v.
+
+**5. Làm thế nào để xóa hình mờ khỏi hình ảnh bằng Aspose.Imaging?**  
+Sử dụng `ContentAwareFillWatermarkOptions` với mặt nạ đồ họa để nhắm mục tiêu và xóa các hình mờ không mong muốn.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

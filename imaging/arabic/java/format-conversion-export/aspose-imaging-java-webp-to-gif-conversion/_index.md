@@ -186,20 +186,20 @@ Files.deleteIfExists(outputFile);
 
 ## قسم الأسئلة المتكررة
 
-1. **ما هو Aspose.Imaging for Java؟**  
-   - مكتبة جافا قوية لمعالجة الصور، تدعم صيغًا مثل WebP و GIF و JPEG وغيرها.  
+**ما هو Aspose.Imaging for Java؟**  
+مكتبة جافا قوية لمعالجة الصور، تدعم صيغًا مثل WebP و GIF و JPEG وغيرها.  
 
-2. **كيف أقوم بتثبيت Aspose.Imaging على نظام macOS؟**  
-   - استخدم Homebrew أو حمّل ملف JAR مباشرة من [Aspose releases](https://releases.aspose.com/imaging/java/).  
+**كيف أقوم بتثبيت Aspose.Imaging على نظام macOS؟**  
+استخدم Homebrew أو حمّل ملف JAR مباشرة من [Aspose releases](https://releases.aspose.com/imaging/java/).  
 
-3. **هل يمكنني تحويل صيغ صور أخرى باستخدام Aspose.Imaging؟**  
-   - نعم، يدعم PNG و BMP و TIFF والعديد غيرها.  
+**هل يمكنني تحويل صيغ صور أخرى باستخدام Aspose.Imaging؟**  
+نعم، يدعم PNG و BMP و TIFF والعديد غيرها.  
 
-4. **ما هي متطلبات النظام لتشغيل Aspose.Imaging؟**  
-   - نسخة JDK متوافقة (8 أو أعلى) وبيئة تطوير جافا حديثة.  
+**ما هي متطلبات النظام لتشغيل Aspose.Imaging؟**  
+نسخة JDK متوافقة (8 أو أعلى) وبيئة تطوير جافا حديثة.  
 
-5. **كيف أحصل على نسخة تجريبية مجانية من Aspose.Imaging؟**  
-   - زر [Aspose's free trial page](https://releases.aspose.com/imaging/java/) لتحميل حزمة التجربة.  
+**كيف أحصل على نسخة تجريبية مجانية من Aspose.Imaging؟**  
+زر [Aspose's free trial page](https://releases.aspose.com/imaging/java/) لتحميل حزمة التجربة.  
 
 **أسئلة إضافية**
 

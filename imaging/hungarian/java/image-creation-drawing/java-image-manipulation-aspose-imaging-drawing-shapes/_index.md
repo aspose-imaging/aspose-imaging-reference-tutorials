@@ -208,20 +208,20 @@ Készen állsz a következő lépésre? Próbáld ki ezeket a készségeket a sa
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Imaging for Java-t?**
-   - Ez egy hatékony képszerkesztő program, amely különféle formátumokat támogat és kiterjedt rajzolóeszközöket kínál.
-   
-2. **Testreszabhatom a színmélységet az Aspose.Imaging segítségével?**
-   - Igen! A bitek pixelenkénti beállításával `setBitsPerPixel()`, meghatározhatja a képek színminőségét.
+**Mire használják az Aspose.Imaging for Java-t?**  
+Ez egy hatékony képszerkesztő program, amely különféle formátumokat támogat és kiterjedt rajzolóeszközöket kínál.
 
-3. **Hogyan kezelhetek több alakzatot egyetlen képen belül?**
-   - Használat `GraphicsPath` és `Figure` több alakzat hatékony rendszerezésére és kezelésére.
+**Testreszabhatom a színmélységet az Aspose.Imaging segítségével?**  
+Igen! A bitek pixelenkénti beállításával `setBitsPerPixel()`, meghatározhatja a képek színminőségét.
 
-4. **Lehetséges az ösvényeket különböző mintákkal kitölteni?**
-   - Abszolút! A `HatchBrush` különféle háttér-, előtérszín- és sraffozási stílusokat tesz lehetővé.
+**Hogyan kezelhetek több alakzatot egyetlen képen belül?**  
+Használat `GraphicsPath` és `Figure` több alakzat hatékony rendszerezésére és kezelésére.
 
-5. **Melyek a legjobb gyakorlatok a képek mentésére az Aspose.Imagingben?**
-   - A try-with-resources használatával biztosítsa a helyes fájlelérési út megadását és kezelje hatékonyan az erőforrásokat.
+**Lehetséges az ösvényeket különböző mintákkal kitölteni?**  
+Abszolút! A `HatchBrush` különféle háttér-, előtérszín- és sraffozási stílusokat tesz lehetővé.
+
+**Melyek a legjobb gyakorlatok a képek mentésére az Aspose.Imagingben?**  
+A try-with-resources használatával biztosítsa a helyes fájlelérési út megadását és kezelje hatékonyan az erőforrásokat.
 
 ## Erőforrás
 

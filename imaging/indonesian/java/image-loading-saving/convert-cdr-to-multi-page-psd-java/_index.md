@@ -179,20 +179,20 @@ Dalam tutorial ini, kami telah mempelajari cara menggunakan Aspose.Imaging untuk
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging untuk Java?**
-   - Pustaka pemrosesan gambar canggih yang mendukung berbagai format berkas, memungkinkan operasi tingkat lanjut dalam aplikasi Java.
+**Apa itu Aspose.Imaging untuk Java?**  
+Pustaka pemrosesan gambar canggih yang mendukung berbagai format berkas, memungkinkan operasi tingkat lanjut dalam aplikasi Java.
 
-2. **Bagaimana cara menangani masalah lisensi dengan Aspose.Imaging?**
-   - Anda dapat memulai dengan uji coba gratis dengan menerapkan lisensi sementara dari [Situs web Aspose](https://purchase.aspose.com/temporary-license/).
+**Bagaimana cara menangani masalah lisensi dengan Aspose.Imaging?**  
+Anda dapat memulai dengan uji coba gratis dengan menerapkan lisensi sementara dari [Situs web Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **Bisakah Aspose.Imaging memproses gambar yang sangat besar?**
-   - Ya, tetapi pertimbangkan untuk mengoptimalkan alur kerja Anda untuk mengelola penggunaan memori secara efektif.
+**Bisakah Aspose.Imaging memproses gambar yang sangat besar?**  
+Ya, tetapi pertimbangkan untuk mengoptimalkan alur kerja Anda untuk mengelola penggunaan memori secara efektif.
 
-4. **Apakah Aspose.Imaging mendukung format file lain untuk konversi?**
-   - Tentu saja! Mendukung berbagai format gambar selain CDR dan PSD.
+**Apakah Aspose.Imaging mendukung format file lain untuk konversi?**  
+Tentu saja! Mendukung berbagai format gambar selain CDR dan PSD.
 
-5. **Bagaimana saya dapat memecahkan masalah saat memuat atau menyimpan gambar?**
-   - Periksa [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14) untuk solusi umum, dan pastikan versi perpustakaan Anda mutakhir.
+**Bagaimana saya dapat memecahkan masalah saat memuat atau menyimpan gambar?**  
+Periksa [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14) untuk solusi umum, dan pastikan versi perpustakaan Anda mutakhir.
 
 ## Sumber daya
 

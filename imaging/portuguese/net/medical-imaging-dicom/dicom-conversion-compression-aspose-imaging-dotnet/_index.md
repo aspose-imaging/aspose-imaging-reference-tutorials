@@ -201,5 +201,6 @@ Agora você aprendeu a converter imagens para o formato DICOM usando o Aspose.Im
 Os próximos passos podem incluir explorar recursos avançados do Aspose.Imaging ou integrar essas conversões em soluções maiores de saúde.
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Imaging gratuitamente?**
-   - Sim, você pode começar com um [teste gratuito](https://purchase.aspose.com/temporary-license/), que permite avaliar os recursos antes de comprar.
+
+**Posso usar o Aspose.Imaging gratuitamente?**  
+Sim, você pode começar com um [teste gratuito](https://purchase.aspose.com/temporary-license/), que permite avaliar os recursos antes de comprar.

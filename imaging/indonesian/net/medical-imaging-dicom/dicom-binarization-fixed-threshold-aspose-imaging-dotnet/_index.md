@@ -150,20 +150,20 @@ Dalam tutorial ini, kami membahas cara mengimplementasikan binarisasi DICOM meng
 
 ## Bagian FAQ
 
-1. **Apa itu nilai ambang batas tetap?**
-   - Tingkat yang telah ditentukan sebelumnya yang digunakan untuk mengubah gambar skala abu-abu ke dalam format biner, meningkatkan fitur tertentu atau menyederhanakan analisis.
+**Apa itu nilai ambang batas tetap?**  
+Tingkat yang telah ditentukan sebelumnya yang digunakan untuk mengubah gambar skala abu-abu ke dalam format biner, meningkatkan fitur tertentu atau menyederhanakan analisis.
 
-2. **Dapatkah saya menggunakan Aspose.Imaging untuk .NET dalam aplikasi komersial?**
-   - Ya, tetapi Anda harus membeli lisensi jika proyek Anda melampaui cakupan uji coba gratis.
+**Dapatkah saya menggunakan Aspose.Imaging untuk .NET dalam aplikasi komersial?**  
+Ya, tetapi Anda harus membeli lisensi jika proyek Anda melampaui cakupan uji coba gratis.
 
-3. **Apa saja masalah umum dengan pemrosesan gambar DICOM?**
-   - Jalur berkas dan pengaturan ambang batas yang salah dapat menyebabkan hasil yang tidak diharapkan; pastikan semuanya dikonfigurasi dengan benar.
+**Apa saja masalah umum dengan pemrosesan gambar DICOM?**  
+Jalur berkas dan pengaturan ambang batas yang salah dapat menyebabkan hasil yang tidak diharapkan; pastikan semuanya dikonfigurasi dengan benar.
 
-4. **Bagaimana cara memecahkan masalah perizinan selama pengembangan?**
-   - Periksa kembali apakah Anda telah mengajukan lisensi dengan benar atau pertimbangkan untuk memperoleh lisensi sementara untuk pengujian lanjutan.
+**Bagaimana cara memecahkan masalah perizinan selama pengembangan?**  
+Periksa kembali apakah Anda telah mengajukan lisensi dengan benar atau pertimbangkan untuk memperoleh lisensi sementara untuk pengujian lanjutan.
 
-5. **Apakah ada alternatif untuk Aspose.Imaging untuk .NET?**
-   - Meskipun banyak pustaka yang dapat menangani pemrosesan gambar, Aspose.Imaging dikenal karena rangkaian fiturnya yang komprehensif dan kemudahan penggunaan di lingkungan .NET.
+**Apakah ada alternatif untuk Aspose.Imaging untuk .NET?**  
+Meskipun banyak pustaka yang dapat menangani pemrosesan gambar, Aspose.Imaging dikenal karena rangkaian fiturnya yang komprehensif dan kemudahan penggunaan di lingkungan .NET.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/)

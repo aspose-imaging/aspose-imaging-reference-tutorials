@@ -169,20 +169,20 @@ Bước tiếp theo, hãy thử tích hợp khả năng này vào một dự án
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể xử lý các tệp TIFF lớn hơn 4GB bằng Aspose.Imaging không?**
-   - Có, Aspose.Imaging được thiết kế để xử lý các tệp lớn một cách hiệu quả.
+**Tôi có thể xử lý các tệp TIFF lớn hơn 4GB bằng Aspose.Imaging không?**  
+Có, Aspose.Imaging được thiết kế để xử lý các tệp lớn một cách hiệu quả.
 
-2. **Có mất phí khi sử dụng Aspose.Imaging không?**
-   - Mặc dù thư viện cung cấp bản dùng thử miễn phí, nhưng việc tiếp tục sử dụng sau thời gian dùng thử đòi hỏi phải mua giấy phép.
+**Có mất phí khi sử dụng Aspose.Imaging không?**  
+Mặc dù thư viện cung cấp bản dùng thử miễn phí, nhưng việc tiếp tục sử dụng sau thời gian dùng thử đòi hỏi phải mua giấy phép.
 
-3. **Làm thế nào để khắc phục lỗi khi tải ảnh TIFF?**
-   - Đảm bảo đường dẫn tệp của bạn là chính xác và bạn đã cài đặt tất cả các phụ thuộc đúng cách. Kiểm tra bất kỳ ngoại lệ nào được đưa ra trong quá trình thực thi.
+**Làm thế nào để khắc phục lỗi khi tải ảnh TIFF?**  
+Đảm bảo đường dẫn tệp của bạn là chính xác và bạn đã cài đặt tất cả các phụ thuộc đúng cách. Kiểm tra bất kỳ ngoại lệ nào được đưa ra trong quá trình thực thi.
 
-4. **Aspose.Imaging có thể xử lý các định dạng hình ảnh khác ngoài TIFF không?**
-   - Chắc chắn rồi! Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh, bao gồm JPEG, PNG, BMP, v.v.
+**Aspose.Imaging có thể xử lý các định dạng hình ảnh khác ngoài TIFF không?**  
+Chắc chắn rồi! Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh, bao gồm JPEG, PNG, BMP, v.v.
 
-5. **Yêu cầu hệ thống để sử dụng Aspose.Imaging trong Java là gì?**
-   - Cần có JDK tương thích, cùng với IDE hoặc công cụ dòng lệnh để chạy ứng dụng Java của bạn.
+**Yêu cầu hệ thống để sử dụng Aspose.Imaging trong Java là gì?**  
+Cần có JDK tương thích, cùng với IDE hoặc công cụ dòng lệnh để chạy ứng dụng Java của bạn.
 
 ## Tài nguyên
 

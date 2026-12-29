@@ -135,16 +135,21 @@ Most már elsajátítottad az SVG képek betöltésének és konvertálásának 
 Próbáld ki ezt a megoldást a projektjeidben még ma, és nézd meg, hogyan egyszerűsíti le az SVG képek kezelését!
 
 ## GYIK szekció
-1. **Hogyan kezelhetek nagy SVG fájlokat az Aspose.Imaging segítségével?**
-   - Használjon hatékony memóriakezelési gyakorlatokat, például a tárgyak azonnali megsemmisítését használat után.
-2. **Az Aspose.Imaging más vektoros formátumokat is tud konvertálni?**
-   - Igen, támogatja a különféle formátumokat, beleértve az EMF-et és a WMF-et is.
-3. **Milyen licenckorlátozások vonatkoznak az Aspose.Imagingre?**
-   - Az ingyenes próbaverziónak vannak korlátai; a megvásárolt vagy ideiglenes licenc megszünteti ezeket a korlátozásokat.
-4. **Hogyan optimalizálhatom a PNG kimenet minőségét?**
-   - Beállítás `PngOptions` beállításokat, például a felbontást és a színmélységet, szükség szerint.
-5. **Van támogatás a képek kötegelt feldolgozásához?**
-   - Igen, automatizálhatod a konverziókat ciklusok és feladatpárhuzamosság használatával a .NET-ben.
+
+**Hogyan kezelhetek nagy SVG fájlokat az Aspose.Imaging segítségével?**  
+Használjon hatékony memóriakezelési gyakorlatokat, például a tárgyak azonnali megsemmisítését használat után.
+
+**Az Aspose.Imaging más vektoros formátumokat is tud konvertálni?**  
+Igen, támogatja a különféle formátumokat, beleértve az EMF-et és a WMF-et is.
+
+**Milyen licenckorlátozások vonatkoznak az Aspose.Imagingre?**  
+Az ingyenes próbaverziónak vannak korlátai; a megvásárolt vagy ideiglenes licenc megszünteti ezeket a korlátozásokat.
+
+**Hogyan optimalizálhatom a PNG kimenet minőségét?**  
+Beállítás `PngOptions` beállításokat, például a felbontást és a színmélységet, szükség szerint.
+
+**Van támogatás a képek kötegelt feldolgozásához?**  
+Igen, automatizálhatod a konverziókat ciklusok és feladatpárhuzamosság használatával a .NET-ben.
 
 ## Erőforrás
 - [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/)

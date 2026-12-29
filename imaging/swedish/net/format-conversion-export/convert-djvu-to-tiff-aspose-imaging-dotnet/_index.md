@@ -152,16 +152,21 @@ Genom att följa den här guiden har du lärt dig hur du konverterar DjVu-bilder
 Vi uppmuntrar dig att implementera denna konverteringsprocess i dina projekt och utforska de omfattande funktionerna hos Aspose.Imaging för .NET!
 
 ## FAQ-sektion
-1. **Vad är en DjVu-fil?**
-   - Ett DjVu-format är optimerat för att lagra skannade dokument, särskilt de som innehåller bilder som fotografier eller teckningar.
-2. **Kan jag konvertera DjVu-färgfiler till TIFF med den här metoden?**
-   - Ja, justera `TiffExpectedFormat` alternativet i TiffOptions för färgade utdata.
-3. **Hur hanterar jag stora DjVu-filer under konvertering?**
-   - Bearbeta dem i mindre avsnitt om möjligt och se till att ditt system har tillräckligt med minne tillgängligt.
-4. **Vilka är fördelarna med att konvertera DjVu till TIFF?**
-   - Förbättrad kompatibilitet med olika plattformar och applikationer som stöder TIFF-formatet.
-5. **Är Aspose.Imaging gratis att använda?**
-   - En gratis provperiod är tillgänglig, men en licens kan krävas för utökad eller kommersiell användning.
+
+**Vad är en DjVu-fil?**  
+Ett DjVu-format är optimerat för att lagra skannade dokument, särskilt de som innehåller bilder som fotografier eller teckningar.
+
+**Kan jag konvertera DjVu-färgfiler till TIFF med den här metoden?**  
+Ja, justera `TiffExpectedFormat` alternativet i TiffOptions för färgade utdata.
+
+**Hur hanterar jag stora DjVu-filer under konvertering?**  
+Bearbeta dem i mindre avsnitt om möjligt och se till att ditt system har tillräckligt med minne tillgängligt.
+
+**Vilka är fördelarna med att konvertera DjVu till TIFF?**  
+Förbättrad kompatibilitet med olika plattformar och applikationer som stöder TIFF-formatet.
+
+**Är Aspose.Imaging gratis att använda?**  
+En gratis provperiod är tillgänglig, men en licens kan krävas för utökad eller kommersiell användning.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/net/)

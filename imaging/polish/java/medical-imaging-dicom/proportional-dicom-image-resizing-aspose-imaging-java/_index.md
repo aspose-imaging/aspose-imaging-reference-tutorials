@@ -177,20 +177,20 @@ tym przewodniku sprawdziliśmy, jak proporcjonalnie ładować i zmieniać rozmia
 
 ## Sekcja FAQ
 
-1. **Jaki jest najlepszy sposób, aby zagwarantować wysoką jakość zmiany rozmiaru obrazu?**
-   - Użyj metod takich jak `AdaptiveResample` dla lepszej jakości retencji.
-   
-2. **Jak wydajnie obsługiwać duże pliki DICOM?**
-   - Zarządzaj pamięcią ostrożnie, stosuj wydajne techniki ładowania/zapisywania i rozważ przetwarzanie wsadowe.
+**Jaki jest najlepszy sposób, aby zagwarantować wysoką jakość zmiany rozmiaru obrazu?**  
+Użyj metod takich jak `AdaptiveResample` dla lepszej jakości retencji.
 
-3. **Czy Aspose.Imaging może zmieniać rozmiary obrazów innych niż DICOM?**
-   - Tak, obsługuje różne formaty, w tym JPEG, PNG, TIFF itp.
+**Jak wydajnie obsługiwać duże pliki DICOM?**  
+Zarządzaj pamięcią ostrożnie, stosuj wydajne techniki ładowania/zapisywania i rozważ przetwarzanie wsadowe.
 
-4. **Jakie są opcje licencjonowania Aspose.Imaging?**
-   - Dostępne opcje to m.in. bezpłatna wersja próbna, licencje tymczasowe na potrzeby oceny oraz pełne licencje płatne.
+**Czy Aspose.Imaging może zmieniać rozmiary obrazów innych niż DICOM?**  
+Tak, obsługuje różne formaty, w tym JPEG, PNG, TIFF itp.
 
-5. **Gdzie mogę znaleźć szczegółową dokumentację dotyczącą funkcji Aspose.Imaging?**
-   - Odwiedzać [Dokumentacja Aspose.Imaging Java](https://reference.aspose.com/imaging/java/).
+**Jakie są opcje licencjonowania Aspose.Imaging?**  
+Dostępne opcje to m.in. bezpłatna wersja próbna, licencje tymczasowe na potrzeby oceny oraz pełne licencje płatne.
+
+**Gdzie mogę znaleźć szczegółową dokumentację dotyczącą funkcji Aspose.Imaging?**  
+Odwiedzać [Dokumentacja Aspose.Imaging Java](https://reference.aspose.com/imaging/java/).
 
 ## Zasoby
 

@@ -148,20 +148,20 @@ Jelajahi fitur Aspose.Imaging lainnya atau integrasikan ke dalam proyek Anda yan
 
 ## Bagian FAQ (H2)
 
-1. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Imaging?**
-   - Mengunjungi [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Imaging?**  
+Mengunjungi [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
 
-2. **Bisakah saya menggunakan perpustakaan ini dengan format gambar lain selain TIFF?**
-   - Ya, Aspose.Imaging mendukung berbagai format gambar termasuk JPEG, PNG, dan BMP.
+**Bisakah saya menggunakan perpustakaan ini dengan format gambar lain selain TIFF?**  
+Ya, Aspose.Imaging mendukung berbagai format gambar termasuk JPEG, PNG, dan BMP.
 
-3. **Apa yang harus saya lakukan jika aplikasi saya kehabisan memori saat memproses gambar?**
-   - Tingkatkan ukuran tumpukan JVM Anda atau optimalkan kode Anda untuk menangani file besar secara lebih efisien.
+**Apa yang harus saya lakukan jika aplikasi saya kehabisan memori saat memproses gambar?**  
+Tingkatkan ukuran tumpukan JVM Anda atau optimalkan kode Anda untuk menangani file besar secara lebih efisien.
 
-4. **Apakah ada dukungan untuk pemrosesan gambar bersamaan?**
-   - Aspose.Imaging bersifat thread-safe, yang memungkinkan Anda memproses beberapa gambar secara serentak.
+**Apakah ada dukungan untuk pemrosesan gambar bersamaan?**  
+Aspose.Imaging bersifat thread-safe, yang memungkinkan Anda memproses beberapa gambar secara serentak.
 
-5. **Bagaimana saya dapat berkontribusi pada proyek Aspose.Imaging?**
-   - Jelajahi [Repositori GitHub Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) untuk memberikan kesempatan berkontribusi.
+**Bagaimana saya dapat berkontribusi pada proyek Aspose.Imaging?**  
+Jelajahi [Repositori GitHub Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) untuk memberikan kesempatan berkontribusi.
 
 ## Sumber daya
 

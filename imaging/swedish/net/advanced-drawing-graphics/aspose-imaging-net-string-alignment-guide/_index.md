@@ -176,7 +176,9 @@ den här handledningen utforskade vi hur man använder Aspose.Imaging för .NET 
 Redo att testa det? Implementera den här lösningen i ditt nästa projekt och se skillnaden det gör!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Imaging för .NET?**
-   - Ett kraftfullt bibliotek för att bearbeta bilder, inklusive att rita text med olika justeringar.
-2. **Hur konfigurerar jag Aspose.Imaging för .NET?**
-   - Installera via NuGet Package Manager eller CLI enligt beskrivningen i installationsavsnittet.
+
+**Vad är Aspose.Imaging för .NET?**  
+Ett kraftfullt bibliotek för att bearbeta bilder, inklusive att rita text med olika justeringar.
+
+**Hur konfigurerar jag Aspose.Imaging för .NET?**  
+Installera via NuGet Package Manager eller CLI enligt beskrivningen i installationsavsnittet.

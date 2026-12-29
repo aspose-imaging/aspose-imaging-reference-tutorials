@@ -155,20 +155,20 @@ In diesem Tutorial haben wir gezeigt, wie man mit Aspose.Imaging für Java Böge
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Imaging?**
-   - Aspose.Imaging ist eine umfassende Bibliothek zur Bildverarbeitung in Java und anderen Sprachen.
-   
-2. **Kann ich Aspose.Imaging verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen kennenzulernen.
+**Was ist Aspose.Imaging?**  
+Aspose.Imaging ist eine umfassende Bibliothek zur Bildverarbeitung in Java und anderen Sprachen.
 
-3. **Wie speichere ich das Ausgabebild?**
-   - Verwenden Sie die `save` -Methode für Ihr Image-Objekt und geben Sie den Dateipfad und das Format an.
+**Kann ich Aspose.Imaging verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen kennenzulernen.
 
-4. **Was sind die wichtigsten Anwendungsfälle für das Zeichnen von Bögen in Bildern?**
-   - Zu den Anwendungen gehören Verbesserungen des Grafikdesigns, Datenvisualisierung und die Erstellung von UI-Komponenten.
+**Wie speichere ich das Ausgabebild?**  
+Verwenden Sie die `save` -Methode für Ihr Image-Objekt und geben Sie den Dateipfad und das Format an.
 
-5. **Ist Aspose.Imaging für umfangreiche Bildverarbeitungsaufgaben geeignet?**
-   - Ja, es ist für die effiziente Durchführung umfangreicher Bildbearbeitungen ausgelegt.
+**Was sind die wichtigsten Anwendungsfälle für das Zeichnen von Bögen in Bildern?**  
+Zu den Anwendungen gehören Verbesserungen des Grafikdesigns, Datenvisualisierung und die Erstellung von UI-Komponenten.
+
+**Ist Aspose.Imaging für umfangreiche Bildverarbeitungsaufgaben geeignet?**  
+Ja, es ist für die effiziente Durchführung umfangreicher Bildbearbeitungen ausgelegt.
 
 ## Ressourcen
 

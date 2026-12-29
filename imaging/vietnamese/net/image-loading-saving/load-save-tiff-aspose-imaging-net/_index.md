@@ -135,16 +135,21 @@ Bây giờ bạn đã học được cách tận dụng **Aspose.Imaging cho .NE
 Thử nghiệm với các định dạng hình ảnh khác nhau được Aspose.Imaging hỗ trợ hoặc tìm hiểu sâu hơn về các tính năng nâng cao như chuyển đổi hình ảnh và thao tác siêu dữ liệu.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Imaging dành cho .NET là gì?**
-   - Một thư viện cho phép các nhà phát triển xử lý hình ảnh trong các ứng dụng .NET một cách hiệu quả.
-2. **Làm thế nào để quản lý các tệp TIFF lớn bằng thư viện này?**
-   - Sử dụng phương pháp phát trực tuyến do thư viện cung cấp để xử lý hiệu quả các hình ảnh lớn.
-3. **Tôi có thể sửa đổi siêu dữ liệu hình ảnh bằng Aspose.Imaging không?**
-   - Có, nó cung cấp các tùy chọn toàn diện để đọc và chỉnh sửa siêu dữ liệu.
-4. **Có hỗ trợ các định dạng hình ảnh khác ngoài TIFF không?**
-   - Chắc chắn rồi! Aspose.Imaging hỗ trợ nhiều định dạng bao gồm JPEG, PNG, BMP, v.v.
-5. **Yêu cầu cấp phép để sử dụng Aspose.Imaging là gì?**
-   - Có thể sử dụng giấy phép tạm thời để đánh giá và để sử dụng đầy đủ, bạn phải mua giấy phép.
+
+**Aspose.Imaging dành cho .NET là gì?**  
+Một thư viện cho phép các nhà phát triển xử lý hình ảnh trong các ứng dụng .NET một cách hiệu quả.
+
+**Làm thế nào để quản lý các tệp TIFF lớn bằng thư viện này?**  
+Sử dụng phương pháp phát trực tuyến do thư viện cung cấp để xử lý hiệu quả các hình ảnh lớn.
+
+**Tôi có thể sửa đổi siêu dữ liệu hình ảnh bằng Aspose.Imaging không?**  
+Có, nó cung cấp các tùy chọn toàn diện để đọc và chỉnh sửa siêu dữ liệu.
+
+**Có hỗ trợ các định dạng hình ảnh khác ngoài TIFF không?**  
+Chắc chắn rồi! Aspose.Imaging hỗ trợ nhiều định dạng bao gồm JPEG, PNG, BMP, v.v.
+
+**Yêu cầu cấp phép để sử dụng Aspose.Imaging là gì?**  
+Có thể sử dụng giấy phép tạm thời để đánh giá và để sử dụng đầy đủ, bạn phải mua giấy phép.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

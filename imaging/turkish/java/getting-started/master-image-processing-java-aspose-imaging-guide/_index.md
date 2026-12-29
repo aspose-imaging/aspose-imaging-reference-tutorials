@@ -200,20 +200,20 @@ Artık Aspose.Imaging for Java'yı kullanarak temel görüntü yükleme ve kayde
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging için gereken minimum Java sürümü nedir?**
-   - Uyumluluğu ve tüm kütüphane özelliklerine erişimi garantilemek için JDK 8 veya üzeri önerilir.
+**Aspose.Imaging için gereken minimum Java sürümü nedir?**  
+Uyumluluğu ve tüm kütüphane özelliklerine erişimi garantilemek için JDK 8 veya üzeri önerilir.
 
-2. **Başvurumda lisansı nasıl kullanabilirim?**
-   - Lisansınızı kullanarak ayarlayın `License.setLicense("path/to/license")` Herhangi bir görüntüyü işlemeden önce.
+**Başvurumda lisansı nasıl kullanabilirim?**  
+Lisansınızı kullanarak ayarlayın `License.setLicense("path/to/license")` Herhangi bir görüntüyü işlemeden önce.
 
-3. **PNG ve JPEG formatlarını aynı anda işleyebilir miyim?**
-   - Evet, Aspose.Imaging PNG ve JPEG dahil olmak üzere çeşitli formatları sorunsuz bir şekilde destekler.
+**PNG ve JPEG formatlarını aynı anda işleyebilir miyim?**  
+Evet, Aspose.Imaging PNG ve JPEG dahil olmak üzere çeşitli formatları sorunsuz bir şekilde destekler.
 
-4. **Resim yüklerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Görüntü yolunun doğru olduğundan ve dizin için okuma izinlerinizin olduğundan emin olun.
+**Resim yüklerken karşılaşılan yaygın sorunlar nelerdir?**  
+Görüntü yolunun doğru olduğundan ve dizin için okuma izinlerinizin olduğundan emin olun.
 
-5. **Büyük resimlerde performansı nasıl optimize edebilirim?**
-   - İşleme başlamadan önce görüntüleri yeniden boyutlandırmayı veya verimli bellek yönetimi tekniklerini kullanmayı düşünün.
+**Büyük resimlerde performansı nasıl optimize edebilirim?**  
+İşleme başlamadan önce görüntüleri yeniden boyutlandırmayı veya verimli bellek yönetimi tekniklerini kullanmayı düşünün.
 
 ## Kaynaklar
 

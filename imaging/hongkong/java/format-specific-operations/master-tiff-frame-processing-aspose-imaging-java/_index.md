@@ -138,20 +138,20 @@ try (TiffImage multiImage = (TiffImage) Image.load(dataDir + "SampleTiff1.tiff")
 
 ## 常見問題部分
 
-1. **將 TIFF 幀保存為 PNG 的主要用途是什麼？**
-   - 非常適合需要單獨幀分析或顯示的場景，例如醫學影像和文件管理。
+**將 TIFF 幀保存為 PNG 的主要用途是什麼？**  
+非常適合需要單獨幀分析或顯示的場景，例如醫學影像和文件管理。
 
-2. **如何使用 Aspose.Imaging 有效管理大型 TIFF 檔案？**
-   - 使用批次並透過利用 try-with-resources 優化記憶體使用。
+**如何使用 Aspose.Imaging 有效管理大型 TIFF 檔案？**  
+使用批次並透過利用 try-with-resources 優化記憶體使用。
 
-3. **儲存幀時我可以自訂輸出 PNG 品質嗎？**
-   - 是的，調整 `PngOptions` 設定來微調壓縮和影像品質。
+**儲存幀時我可以自訂輸出 PNG 品質嗎？**  
+是的，調整 `PngOptions` 設定來微調壓縮和影像品質。
 
-4. **是否可以自動提取批次文件的 TIFF 幀？**
-   - 當然，您可以使用 Aspose.Imaging 強大的 API 編寫批次腳本。
+**是否可以自動提取批次文件的 TIFF 幀？**  
+當然，您可以使用 Aspose.Imaging 強大的 API 編寫批次腳本。
 
-5. **如何獲得 Aspose.Imaging 的臨時許可證？**
-   - 訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 申請並快速開始。
+**如何獲得 Aspose.Imaging 的臨時許可證？**  
+訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 申請並快速開始。
 
 ## 資源
 

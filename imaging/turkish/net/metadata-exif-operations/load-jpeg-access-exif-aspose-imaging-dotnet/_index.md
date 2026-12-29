@@ -144,20 +144,20 @@ Bir sonraki adım olarak Aspose.Imaging kütüphanesinin daha fazla özelliğini
 
 ## SSS Bölümü
 
-**S1: Aspose.Imaging'i ASP.NET Core ile kullanabilir miyim?**
-- Evet! Aspose.Imaging, ASP.NET Core da dahil olmak üzere çeşitli .NET framework'leriyle uyumludur.
+**S1: Aspose.Imaging'i ASP.NET Core ile kullanabilir miyim?**  
+Evet! Aspose.Imaging, ASP.NET Core da dahil olmak üzere çeşitli .NET framework'leriyle uyumludur.
 
-**S2: EXIF verisi olmayan görselleri nasıl işlerim?**
-- Kontrol edin `null` üzerinde `exif` Varolmayan meta verilere erişirken istisnaları önlemek için nesne.
+**S2: EXIF verisi olmayan görselleri nasıl işlerim?**  
+Kontrol edin `null` üzerinde `exif` Varolmayan meta verilere erişirken istisnaları önlemek için nesne.
 
-**S3: Aspose.Imaging'in işleyebileceği görüntü boyutu için bir sınır var mı?**
-- Aspose.Imaging büyük dosyaları verimli bir şekilde işlerken, işleme sırasında ortamınızın bellek sınırlarını göz önünde bulundurun.
+**S3: Aspose.Imaging'in işleyebileceği görüntü boyutu için bir sınır var mı?**  
+Aspose.Imaging büyük dosyaları verimli bir şekilde işlerken, işleme sırasında ortamınızın bellek sınırlarını göz önünde bulundurun.
 
-**S4: Aspose.Imaging kullanarak EXIF verilerini değiştirebilir miyim?**
-- Evet, Aspose.Imaging for .NET ile EXIF verilerini hem okuyabilir hem de yazabilirsiniz.
+**S4: Aspose.Imaging kullanarak EXIF verilerini değiştirebilir miyim?**  
+Evet, Aspose.Imaging for .NET ile EXIF verilerini hem okuyabilir hem de yazabilirsiniz.
 
-**S5: Kurulum sorunlarını nasıl giderebilirim?**
-- Aspose.Imaging ve .NET ortamınızın uyumlu sürümlerini kullandığınızdan emin olun. Belirli hata mesajları için resmi belgelere veya forumlara bakın.
+**S5: Kurulum sorunlarını nasıl giderebilirim?**  
+Aspose.Imaging ve .NET ortamınızın uyumlu sürümlerini kullandığınızdan emin olun. Belirli hata mesajları için resmi belgelere veya forumlara bakın.
 
 ## Kaynaklar
 

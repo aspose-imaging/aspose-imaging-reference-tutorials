@@ -152,16 +152,21 @@ By mastering these techniques, you can significantly streamline your image proce
 **Next Steps**: Implement this solution in a sample project or explore additional features like advanced image transformations.
 
 ## FAQ Section
-1. **How do I handle unsupported image formats?**
-   - Use the `else` block to throw exceptions for unsupported types.
-2. **Can I apply custom rasterization settings?**
-   - Yes, configure properties within each specific `RasterizationOptions`.
-3. **What is the difference between SmoothingMode.AntiAlias and SmoothingMode.None?**
-   - AntiAlias smooths edges, enhancing visual quality, while None retains original sharpness.
-4. **How do I update Aspose.Imaging in my project?**
-   - Use package manager commands to upgrade to the latest version.
-5. **Is there a way to batch process multiple directories?**
-   - Yes, iterate through directories and apply the same logic recursively.
+
+**How do I handle unsupported image formats?**  
+Use the `else` block to throw exceptions for unsupported types.
+
+**Can I apply custom rasterization settings?**  
+Yes, configure properties within each specific `RasterizationOptions`.
+
+**What is the difference between SmoothingMode.AntiAlias and SmoothingMode.None?**  
+AntiAlias smooths edges, enhancing visual quality, while None retains original sharpness.
+
+**How do I update Aspose.Imaging in my project?**  
+Use package manager commands to upgrade to the latest version.
+
+**Is there a way to batch process multiple directories?**  
+Yes, iterate through directories and apply the same logic recursively.
 
 ## Resources
 - [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/net/)

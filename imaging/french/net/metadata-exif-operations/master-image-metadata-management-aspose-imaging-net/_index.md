@@ -173,16 +173,21 @@ Les prochaines étapes incluent l’intégration de ces solutions dans des proje
 
 ## Section FAQ
 ### Questions courantes
-1. **Comment gérer les fichiers DICOM volumineux ?**
-   - Utilisez des techniques efficaces de gestion de la mémoire pour traiter des fichiers volumineux sans manquer de ressources.
-2. **Puis-je modifier d’autres types de métadonnées en plus d’Exif ?**
-   - Oui, explorez les propriétés disponibles via l'API d'Aspose.Imaging pour différents types de métadonnées.
-3. **Que faire si mon image ne contient aucune donnée Exif ?**
-   - Le code de modification ignorera les modifications si aucune donnée Exif n'est présente, garantissant ainsi un processus fluide.
-4. **Est-il possible d’automatiser les tâches de gestion des métadonnées ?**
-   - Absolument ! Automatisez ces processus à l'aide de scripts ou intégrez-les à des workflows plus vastes.
-5. **Comment puis-je résoudre les problèmes avec Aspose.Imaging ?**
-   - Consultez la documentation officielle et les forums pour obtenir des conseils de dépannage et le support de la communauté.
+
+**Comment gérer les fichiers DICOM volumineux ?**  
+Utilisez des techniques efficaces de gestion de la mémoire pour traiter des fichiers volumineux sans manquer de ressources.
+
+**Puis-je modifier d’autres types de métadonnées en plus d’Exif ?**  
+Oui, explorez les propriétés disponibles via l'API d'Aspose.Imaging pour différents types de métadonnées.
+
+**Que faire si mon image ne contient aucune donnée Exif ?**  
+Le code de modification ignorera les modifications si aucune donnée Exif n'est présente, garantissant ainsi un processus fluide.
+
+**Est-il possible d’automatiser les tâches de gestion des métadonnées ?**  
+Absolument ! Automatisez ces processus à l'aide de scripts ou intégrez-les à des workflows plus vastes.
+
+**Comment puis-je résoudre les problèmes avec Aspose.Imaging ?**  
+Consultez la documentation officielle et les forums pour obtenir des conseils de dépannage et le support de la communauté.
 
 ## Ressources
 - **Documentation:** [Documentation d'Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

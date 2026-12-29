@@ -120,16 +120,21 @@ Aby jeszcze bardziej rozwinąć swoje umiejętności korzystania z Aspose.Imagin
 **Następne kroki:** Spróbuj wdrożyć to rozwiązanie w przykładowym projekcie, aby wzmocnić swoje zrozumienie. Nie zapomnij sprawdzić naszych zasobów, aby uzyskać bardziej szczegółową dokumentację i opcje wsparcia.
 
 ## Sekcja FAQ
-1. **Jaka jest różnica pomiędzy formatami SVG i BMP?**
-   - SVG to format wektorowy, skalowalny bez utraty jakości, natomiast BMP to format rastrowy przeznaczony do obrazów o stałej rozdzielczości.
-2. **Czy mogę konwertować inne typy obrazów za pomocą Aspose.Imaging?**
-   - Tak, Aspose.Imaging obsługuje różne formaty, takie jak JPEG, PNG, TIFF itp., z podobnymi technikami konwersji.
-3. **Czy istnieje możliwość przetwarzania wsadowego wielu plików SVG jednocześnie?**
-   - Oczywiście! Możesz rozszerzyć dostarczony kod, iterując po katalogu plików SVG i stosując tę samą logikę konwersji.
-4. **Co zrobić, jeśli mój plik wyjściowy BMP jest zniekształcony?**
-   - Zweryfikuj swoje `SvgRasterizationOptions` ustawienia, szczególnie `PageWidth` I `PageHeight`, aby mieć pewność, że spełniają one Twoje wymagania wizerunkowe.
-5. **Jak mogę poprawić wydajność obrazów o wysokiej rozdzielczości?**
-   - Rozważ optymalizację wykorzystania pamięci poprzez przetwarzanie obrazów w mniejszych partiach lub dostosowanie parametrów rasteryzacji w celu zrównoważenia jakości i wydajności.
+
+**Jaka jest różnica pomiędzy formatami SVG i BMP?**  
+SVG to format wektorowy, skalowalny bez utraty jakości, natomiast BMP to format rastrowy przeznaczony do obrazów o stałej rozdzielczości.
+
+**Czy mogę konwertować inne typy obrazów za pomocą Aspose.Imaging?**  
+Tak, Aspose.Imaging obsługuje różne formaty, takie jak JPEG, PNG, TIFF itp., z podobnymi technikami konwersji.
+
+**Czy istnieje możliwość przetwarzania wsadowego wielu plików SVG jednocześnie?**  
+Oczywiście! Możesz rozszerzyć dostarczony kod, iterując po katalogu plików SVG i stosując tę samą logikę konwersji.
+
+**Co zrobić, jeśli mój plik wyjściowy BMP jest zniekształcony?**  
+Zweryfikuj swoje `SvgRasterizationOptions` ustawienia, szczególnie `PageWidth` I `PageHeight`, aby mieć pewność, że spełniają one Twoje wymagania wizerunkowe.
+
+**Jak mogę poprawić wydajność obrazów o wysokiej rozdzielczości?**  
+Rozważ optymalizację wykorzystania pamięci poprzez przetwarzanie obrazów w mniejszych partiach lub dostosowanie parametrów rasteryzacji w celu zrównoważenia jakości i wydajności.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/imaging/net/)

@@ -151,20 +151,20 @@ Kini Anda memiliki pemahaman menyeluruh tentang cara mengekspor file EMF ke berb
 
 ## Bagian FAQ
 
-1. **Apa keuntungan menggunakan Aspose.Imaging untuk .NET?**
-   - Ini menyediakan cara yang kuat dan fleksibel untuk memanipulasi gambar di berbagai format dengan mudah.
+**Apa keuntungan menggunakan Aspose.Imaging untuk .NET?**  
+Ini menyediakan cara yang kuat dan fleksibel untuk memanipulasi gambar di berbagai format dengan mudah.
 
-2. **Bisakah saya mengonversi file EMF dalam mode batch?**
-   - Ya, Anda dapat mengubah kode ini untuk memproses beberapa berkas dalam satu direktori.
+**Bisakah saya mengonversi file EMF dalam mode batch?**  
+Ya, Anda dapat mengubah kode ini untuk memproses beberapa berkas dalam satu direktori.
 
-3. **Bagaimana cara menangani berkas gambar besar selama konversi?**
-   - Pertimbangkan untuk menggunakan praktik hemat memori dan sesuaikan pengaturan rasterisasi seperlunya.
+**Bagaimana cara menangani berkas gambar besar selama konversi?**  
+Pertimbangkan untuk menggunakan praktik hemat memori dan sesuaikan pengaturan rasterisasi seperlunya.
 
-4. **Apa persyaratan sistem untuk Aspose.Imaging .NET?**
-   - Kompatibel dengan lingkungan .NET Framework dan .NET Core/5+/6+.
+**Apa persyaratan sistem untuk Aspose.Imaging .NET?**  
+Kompatibel dengan lingkungan .NET Framework dan .NET Core/5+/6+.
 
-5. **Apakah ada dukungan yang tersedia jika saya mengalami masalah?**
-   - Ya, Anda dapat mengakses forum komunitas dan saluran dukungan resmi melalui [Dukungan Aspose](https://forum.aspose.com/c/imaging/14).
+**Apakah ada dukungan yang tersedia jika saya mengalami masalah?**  
+Ya, Anda dapat mengakses forum komunitas dan saluran dukungan resmi melalui [Dukungan Aspose](https://forum.aspose.com/c/imaging/14).
 
 ## Sumber daya
 

@@ -182,20 +182,20 @@ Zu den nächsten Schritten gehört die Erkundung zusätzlicher Funktionen der As
 
 ## FAQ-Bereich
 
-1. **Wie erhalte ich eine vorläufige Lizenz?**
-   - Besuchen [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) um eines anzufordern.
-   
-2. **Was lässt sich mithilfe der zählerbasierten Lizenzierung verwalten?**
-   - Es hilft bei der Verfolgung und Kontrolle der API-Nutzung und gewährleistet so einen kosteneffizienten Betrieb.
+**Wie erhalte ich eine vorläufige Lizenz?**  
+Besuchen [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) um eines anzufordern.
 
-3. **Kann ich Aspose.Imaging in andere Java-Frameworks integrieren?**
-   - Ja, es lässt sich nahtlos in beliebte Frameworks wie Spring Boot oder Jakarta EE integrieren.
+**Was lässt sich mithilfe der zählerbasierten Lizenzierung verwalten?**  
+Es hilft bei der Verfolgung und Kontrolle der API-Nutzung und gewährleistet so einen kosteneffizienten Betrieb.
 
-4. **Wie überwache ich die API-Nutzung effektiv?**
-   - Verwenden Sie die `Metered.getConsumptionQuantity()` Methode vor und nach der Bildverarbeitung zur Nutzungsverfolgung.
+**Kann ich Aspose.Imaging in andere Java-Frameworks integrieren?**  
+Ja, es lässt sich nahtlos in beliebte Frameworks wie Spring Boot oder Jakarta EE integrieren.
 
-5. **Gibt es Support, wenn ich auf Probleme stoße?**
-   - Besuchen [Aspose Forum](https://forum.aspose.com/c/imaging/14) um Unterstützung durch Community-Experten.
+**Wie überwache ich die API-Nutzung effektiv?**  
+Verwenden Sie die `Metered.getConsumptionQuantity()` Methode vor und nach der Bildverarbeitung zur Nutzungsverfolgung.
+
+**Gibt es Support, wenn ich auf Probleme stoße?**  
+Besuchen [Aspose Forum](https://forum.aspose.com/c/imaging/14) um Unterstützung durch Community-Experten.
 
 ## Ressourcen
 

@@ -218,20 +218,20 @@ Tout au long de ce guide, nous avons expliqué comment charger efficacement une 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un filigrane de texte ?**
-   - Un filigrane de texte est une superposition de texte sur une image utilisée pour la marque ou la protection contre une utilisation non autorisée.
-   
-2. **Comment modifier la taille de la police de mon filigrane ?**
-   - Ajuster le `Font` paramètre du constructeur de l'objet pour augmenter ou diminuer la taille.
+**Qu'est-ce qu'un filigrane de texte ?**  
+Un filigrane de texte est une superposition de texte sur une image utilisée pour la marque ou la protection contre une utilisation non autorisée.
 
-3. **Puis-je ajouter plusieurs filigranes à une image ?**
-   - Oui, en répétant les opérations de dessin avec des positions et des styles différents pour chaque filigrane.
+**Comment modifier la taille de la police de mon filigrane ?**  
+Ajuster le `Font` paramètre du constructeur de l'objet pour augmenter ou diminuer la taille.
 
-4. **Quel est le meilleur niveau d’opacité pour un filigrane ?**
-   - Les niveaux d'opacité dépendent de vos préférences ; cependant, 50 à 100 sont généralement suffisants pour assurer la visibilité sans éclipser le contenu principal.
+**Puis-je ajouter plusieurs filigranes à une image ?**  
+Oui, en répétant les opérations de dessin avec des positions et des styles différents pour chaque filigrane.
 
-5. **Où puis-je trouver plus d'informations sur les fonctionnalités d'Aspose.Imaging ?**
-   - Visite [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/java/) pour des guides détaillés et des références API.
+**Quel est le meilleur niveau d’opacité pour un filigrane ?**  
+Les niveaux d'opacité dépendent de vos préférences ; cependant, 50 à 100 sont généralement suffisants pour assurer la visibilité sans éclipser le contenu principal.
+
+**Où puis-je trouver plus d'informations sur les fonctionnalités d'Aspose.Imaging ?**  
+Visite [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/java/) pour des guides détaillés et des références API.
 
 ## Ressources
 

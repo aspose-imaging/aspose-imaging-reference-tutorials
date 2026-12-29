@@ -112,20 +112,21 @@ Most már elsajátítottad a képbetöltés és -gyorsítótárazás alapjait az
 Készen áll a következő lépésre? Próbálja ki ezt a megoldást a projektjében még ma!
 
 ## GYIK szekció
-**1. kérdés: Hogyan telepíthetem az Aspose.Imaging for .NET programot?**
-- Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet a fent látható módon.
 
-**2. kérdés: Mi a képgyorsítótárazás, és miért fontos?**
-- A képek gyorsítótárazása csökkenti a betöltési időt azáltal, hogy az adatokat a memóriában tárolja a gyors hozzáférés érdekében, javítva az alkalmazás teljesítményét.
+**1. kérdés: Hogyan telepíthetem az Aspose.Imaging for .NET programot?**  
+Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet a fent látható módon.
 
-**3. kérdés: Használhatom az Aspose.Imaging-et ASP.NET alkalmazásokkal?**
-- Igen, zökkenőmentesen integrálható a képek webes platformokon történő kezeléséhez.
+**2. kérdés: Mi a képgyorsítótárazás, és miért fontos?**  
+A képek gyorsítótárazása csökkenti a betöltési időt azáltal, hogy az adatokat a memóriában tárolja a gyors hozzáférés érdekében, javítva az alkalmazás teljesítményét.
 
-**4. kérdés: Mit tegyek, ha a képem nem töltődik be megfelelően?**
-- Ellenőrizd a fájlelérési utakat, és győződj meg róla, hogy az Aspose.Imaging támogatja a képformátumot.
+**3. kérdés: Használhatom az Aspose.Imaging-et ASP.NET alkalmazásokkal?**  
+Igen, zökkenőmentesen integrálható a képek webes platformokon történő kezeléséhez.
 
-**5. kérdés: Hogyan optimalizálhatom a memóriahasználatot .NET-ben az Aspose.Imaging segítségével?**
-- A képek megfelelő megsemmisítése a következővel: `Dispose` vagy egy `using` blokk az erőforrások hatékony kezelésére.
+**4. kérdés: Mit tegyek, ha a képem nem töltődik be megfelelően?**  
+Ellenőrizd a fájlelérési utakat, és győződj meg róla, hogy az Aspose.Imaging támogatja a képformátumot.
+
+**5. kérdés: Hogyan optimalizálhatom a memóriahasználatot .NET-ben az Aspose.Imaging segítségével?**  
+A képek megfelelő megsemmisítése a következővel: `Dispose` vagy egy `using` blokk az erőforrások hatékony kezelésére.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/)

@@ -154,20 +154,20 @@ Dans ce tutoriel, nous avons découvert comment dessiner un arc sur une image av
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging pour .NET ?**
-   - Il s'agit d'une bibliothèque complète de traitement d'images prenant en charge diverses opérations, notamment le dessin d'arcs.
+**Qu'est-ce qu'Aspose.Imaging pour .NET ?**  
+Il s'agit d'une bibliothèque complète de traitement d'images prenant en charge diverses opérations, notamment le dessin d'arcs.
 
-2. **Puis-je utiliser Aspose.Imaging sur Linux ou macOS ?**
-   - Oui, il est multiplateforme et peut être utilisé avec n’importe quel environnement prenant en charge .NET Core.
+**Puis-je utiliser Aspose.Imaging sur Linux ou macOS ?**  
+Oui, il est multiplateforme et peut être utilisé avec n’importe quel environnement prenant en charge .NET Core.
 
-3. **Comment gérer les licences pour Aspose.Imaging ?**
-   - Commencez par un essai gratuit et demandez une licence temporaire si nécessaire. Pour les projets commerciaux, achetez une licence.
+**Comment gérer les licences pour Aspose.Imaging ?**  
+Commencez par un essai gratuit et demandez une licence temporaire si nécessaire. Pour les projets commerciaux, achetez une licence.
 
-4. **Quels formats d'image sont pris en charge par Aspose.Imaging ?**
-   - Il prend en charge les formats BMP, PNG, JPEG, GIF, TIFF et plus encore.
+**Quels formats d'image sont pris en charge par Aspose.Imaging ?**  
+Il prend en charge les formats BMP, PNG, JPEG, GIF, TIFF et plus encore.
 
-5. **Comment puis-je optimiser les performances lors de l’utilisation d’Aspose.Imaging ?**
-   - Éliminez rapidement les objets et suivez les meilleures pratiques de gestion de la mémoire .NET.
+**Comment puis-je optimiser les performances lors de l’utilisation d’Aspose.Imaging ?**  
+Éliminez rapidement les objets et suivez les meilleures pratiques de gestion de la mémoire .NET.
 
 ## Ressources
 

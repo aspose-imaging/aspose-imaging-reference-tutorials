@@ -208,20 +208,20 @@ lo largo de este tutorial, hemos explorado cómo Aspose.Imaging Java puede trans
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Imaging para Java?**
-   - Es una potente biblioteca para la manipulación de imágenes, que admite varios formatos y ofrece amplias herramientas de dibujo.
-   
-2. **¿Puedo personalizar la profundidad de color con Aspose.Imaging?**
-   - ¡Sí! Al configurar bits por píxel usando `setBitsPerPixel()`, puede definir la calidad del color de sus imágenes.
+**¿Para qué se utiliza Aspose.Imaging para Java?**  
+Es una potente biblioteca para la manipulación de imágenes, que admite varios formatos y ofrece amplias herramientas de dibujo.
 
-3. **¿Cómo puedo manejar múltiples formas en una sola imagen?**
-   - Usar `GraphicsPath` y `Figure` para organizar y gestionar múltiples formas de manera eficiente.
+**¿Puedo personalizar la profundidad de color con Aspose.Imaging?**  
+¡Sí! Al configurar bits por píxel usando `setBitsPerPixel()`, puede definir la calidad del color de sus imágenes.
 
-4. **¿Es posible rellenar rutas con diferentes patrones?**
-   - ¡Por supuesto! El `HatchBrush` Permite varios colores de fondo, de primer plano y estilos de tramado.
+**¿Cómo puedo manejar múltiples formas en una sola imagen?**  
+Usar `GraphicsPath` y `Figure` para organizar y gestionar múltiples formas de manera eficiente.
 
-5. **¿Cuáles son las mejores prácticas para guardar imágenes en Aspose.Imaging?**
-   - Asegúrese de que la especificación de la ruta del archivo sea correcta y administre los recursos de manera efectiva utilizando try-with-resources.
+**¿Es posible rellenar rutas con diferentes patrones?**  
+¡Por supuesto! El `HatchBrush` Permite varios colores de fondo, de primer plano y estilos de tramado.
+
+**¿Cuáles son las mejores prácticas para guardar imágenes en Aspose.Imaging?**  
+Asegúrese de que la especificación de la ruta del archivo sea correcta y administre los recursos de manera efectiva utilizando try-with-resources.
 
 ## Recursos
 

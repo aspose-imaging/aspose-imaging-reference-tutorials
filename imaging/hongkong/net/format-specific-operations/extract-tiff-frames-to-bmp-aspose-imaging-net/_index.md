@@ -148,16 +148,21 @@ frameCounter++;
 **後續步驟**：嘗試將此功能整合到現有專案中，或探索其他 Aspose.Imaging 功能以實現更高級的影像處理任務。
 
 ## 常見問題部分
-1. **處理大型 TIFF 檔案的最佳方法是什麼？**
-   - 使用幀提取來分解檔案並單獨處理幀以有效地管理記憶體使用情況。
-2. **我可以提取非標準 TIFF 格式嗎？**
-   - 是的，Aspose.Imaging 支援多種 TIFF 格式；請查看文件以了解具體情況。
-3. **如何取得臨時執照？**
-   - 訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 請求一個。
-4. **使用 Aspose.Imaging 的系統需求是什麼？**
-   - 確保您的系統上安裝了 .NET Framework 或 .NET Core/5+。
-5. **我可以提取的幀數量有限制嗎？**
-   - 沒有固有限制，但效能可能因影像大小和系統資源而異。
+
+**處理大型 TIFF 檔案的最佳方法是什麼？**  
+使用幀提取來分解檔案並單獨處理幀以有效地管理記憶體使用情況。
+
+**我可以提取非標準 TIFF 格式嗎？**  
+是的，Aspose.Imaging 支援多種 TIFF 格式；請查看文件以了解具體情況。
+
+**如何取得臨時執照？**  
+訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 請求一個。
+
+**使用 Aspose.Imaging 的系統需求是什麼？**  
+確保您的系統上安裝了 .NET Framework 或 .NET Core/5+。
+
+**我可以提取的幀數量有限制嗎？**  
+沒有固有限制，但效能可能因影像大小和系統資源而異。
 
 ## 資源
 - [Aspose.Imaging 文檔](https://reference.aspose.com/imaging/net/)

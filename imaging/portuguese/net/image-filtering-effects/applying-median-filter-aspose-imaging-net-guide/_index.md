@@ -147,11 +147,21 @@ Neste tutorial, exploramos como aplicar um filtro de mediana para reduzir o ruí
 Pronto para começar? Siga estas etapas e desfrute de uma qualidade de imagem aprimorada hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **O que é um filtro mediano e por que usá-lo?** Um filtro mediano reduz o ruído enquanto preserva as bordas, substituindo o valor de cada pixel pela mediana dos valores dos pixels vizinhos.
-2. **Como configuro o Aspose.Imaging para .NET na minha máquina?** Instale via NuGet usando o .NET CLI ou o Console do Gerenciador de Pacotes, conforme descrito na seção de configuração.
-3. **Posso aplicar um filtro mediano a imagens coloridas?** Sim, embora seja aplicado separadamente a cada canal (RGB).
-4. **Quais são alguns filtros alternativos disponíveis no Aspose.Imaging for .NET?** Outros filtros incluem desfoque gaussiano, filtro bilateral e filtros de nitidez, entre outros.
-5. **Como otimizo o desempenho ao processar imagens grandes?** Redimensione imagens antes de filtrar, processe arquivos em lotes e gerencie a memória de forma eficaz descartando objetos após o uso.
+
+**O que é um filtro mediano e por que usá-lo?**  
+Um filtro mediano reduz o ruído enquanto preserva as bordas, substituindo o valor de cada pixel pela mediana dos valores dos pixels vizinhos.
+
+**Como configuro o Aspose.Imaging para .NET na minha máquina?**  
+Instale via NuGet usando o .NET CLI ou o Console do Gerenciador de Pacotes, conforme descrito na seção de configuração.
+
+**Posso aplicar um filtro mediano a imagens coloridas?**  
+Sim, embora seja aplicado separadamente a cada canal (RGB).
+
+**Quais são alguns filtros alternativos disponíveis no Aspose.Imaging for .NET?**  
+Outros filtros incluem desfoque gaussiano, filtro bilateral e filtros de nitidez, entre outros.
+
+**Como otimizo o desempenho ao processar imagens grandes?**  
+Redimensione imagens antes de filtrar, processe arquivos em lotes e gerencie a memória de forma eficaz descartando objetos após o uso.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/imaging/net/)

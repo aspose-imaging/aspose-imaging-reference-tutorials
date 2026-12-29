@@ -168,20 +168,20 @@ Die nächsten Schritte könnten das Erkunden erweiterter Funktionen von Aspose.I
 
 ## FAQ-Bereich (H2)
 
-1. **Wie stelle ich sicher, dass meine Schriftarten richtig geladen werden?**
-   - Stellen Sie sicher, dass auf das Schriftartenverzeichnis zugegriffen werden kann und die Pfade korrekt sind.
-   
-2. **Was passiert, wenn eine benutzerdefinierte Schriftart nicht gefunden wird?**
-   - Die Bibliothek greift möglicherweise auf Standardsystemschriftarten zurück, was zu potenziellen Inkonsistenzen führen kann.
+**Wie stelle ich sicher, dass meine Schriftarten richtig geladen werden?**  
+Stellen Sie sicher, dass auf das Schriftartenverzeichnis zugegriffen werden kann und die Pfade korrekt sind.
 
-3. **Kann diese Funktion große Bilddateien effizient verarbeiten?**
-   - Ja, bei ordnungsgemäßer Ressourcenverwaltung kann Aspose.Imaging große Dateien gut verarbeiten.
+**Was passiert, wenn eine benutzerdefinierte Schriftart nicht gefunden wird?**  
+Die Bibliothek greift möglicherweise auf Standardsystemschriftarten zurück, was zu potenziellen Inkonsistenzen führen kann.
 
-4. **Ist es möglich, neben EMF auch andere Dateiformate zu verwenden?**
-   - Absolut! Aspose.Imaging unterstützt eine Vielzahl von Vektor- und Rasterformaten.
+**Kann diese Funktion große Bilddateien effizient verarbeiten?**  
+Ja, bei ordnungsgemäßer Ressourcenverwaltung kann Aspose.Imaging große Dateien gut verarbeiten.
 
-5. **Wie behebe ich Ladeprobleme?**
-   - Überprüfen Sie Ihre Schriftartpfade und stellen Sie sicher, dass die Schriftarten in einem lesbaren Format vorliegen (z. B. TTF, OTF).
+**Ist es möglich, neben EMF auch andere Dateiformate zu verwenden?**  
+Absolut! Aspose.Imaging unterstützt eine Vielzahl von Vektor- und Rasterformaten.
+
+**Wie behebe ich Ladeprobleme?**  
+Überprüfen Sie Ihre Schriftartpfade und stellen Sie sicher, dass die Schriftarten in einem lesbaren Format vorliegen (z. B. TTF, OTF).
 
 ## Ressourcen
 

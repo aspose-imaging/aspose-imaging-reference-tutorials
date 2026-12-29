@@ -143,16 +143,21 @@ Ebben az oktatóanyagban megtanultad, hogyan tölthetsz be egy PNG képet, hogya
 Próbáld meg megvalósítani ezeket a funkciókat a következő projektedben, hogy lásd, hogyan egyszerűsítheti a képfeldolgozási feladatokat az Aspose.Imaging for .NET. Oszd meg tapasztalataidat, vagy tegyél fel kérdéseket a... [Aspose fórum](https://forum.aspose.com/c/imaging/14) ha bármilyen kihívással találkozol.
 
 ## GYIK szekció
-1. **Mi az Aspose.Imaging .NET-hez?**
-   - Egy átfogó könyvtár, amelyet különféle képfeldolgozási feladatok kezelésére terveztek, számos formátumot támogat, beleértve az átlátszó PNG-t is.
-2. **Használhatom az Aspose.Imaging-et kereskedelmi projektekben?**
-   - Igen, de győződjön meg arról, hogy rendelkezik a megfelelő licenccel a termelési felhasználáshoz.
-3. **Hogyan telepíthetem az Aspose.Imaging csomagot a NuGet csomagkezelő felhasználói felületén keresztül?**
-   - Keresd meg az „Aspose.Imaging” fájlt, és kattints a Telepítés gombra a projektedhez való hozzáadáshoz.
-4. **Milyen rendszerkövetelmények szükségesek az Aspose.Imaging használatához?**
-   - .NET Framework vagy Core 3.0+ verzió szükséges, az Aspose dokumentációjában található kompatibilitási megjegyzésektől függően.
-5. **Hogyan alkalmazhatok átlátszósági beállításokat egy PNG képen?**
-   - Használat `PngImage` átlátszó színek beállításához és a módosított beállításokkal történő mentéshez.
+
+**Mi az Aspose.Imaging .NET-hez?**  
+Egy átfogó könyvtár, amelyet különféle képfeldolgozási feladatok kezelésére terveztek, számos formátumot támogat, beleértve az átlátszó PNG-t is.
+
+**Használhatom az Aspose.Imaging-et kereskedelmi projektekben?**  
+Igen, de győződjön meg arról, hogy rendelkezik a megfelelő licenccel a termelési felhasználáshoz.
+
+**Hogyan telepíthetem az Aspose.Imaging csomagot a NuGet csomagkezelő felhasználói felületén keresztül?**  
+Keresd meg az „Aspose.Imaging” fájlt, és kattints a Telepítés gombra a projektedhez való hozzáadáshoz.
+
+**Milyen rendszerkövetelmények szükségesek az Aspose.Imaging használatához?**  
+.NET Framework vagy Core 3.0+ verzió szükséges, az Aspose dokumentációjában található kompatibilitási megjegyzésektől függően.
+
+**Hogyan alkalmazhatok átlátszósági beállításokat egy PNG képen?**  
+Használat `PngImage` átlátszó színek beállításához és a módosított beállításokkal történő mentéshez.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/imaging/net/)

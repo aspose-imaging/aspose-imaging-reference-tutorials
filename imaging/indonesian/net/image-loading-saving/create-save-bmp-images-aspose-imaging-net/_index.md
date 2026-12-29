@@ -126,16 +126,21 @@ Tutorial ini mengajarkan Anda cara mengatur opsi BMP dan membuat gambar mengguna
 Selanjutnya, pertimbangkan untuk menjelajahi lebih banyak fitur Aspose.Imaging atau mempelajari lebih dalam format pencitraan lain yang didukung oleh pustaka tersebut. Jika Anda memiliki pertanyaan lebih lanjut atau memerlukan bantuan, lihat [forum dukungan](https://forum.aspose.com/c/imaging/14).
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Imaging untuk .NET?**
-   - Ini adalah pustaka hebat yang dirancang untuk tugas pemrosesan gambar dalam aplikasi .NET.
-2. **Bisakah saya menggunakan Aspose.Imaging dengan .NET Core?**
-   - Ya, mendukung .NET Core dan versi yang lebih baru.
-3. **Bagaimana cara mengelola penggunaan memori secara efisien?**
-   - Buang benda-benda setelah digunakan dan manfaatkan `using` pernyataan untuk menangani pembersihan sumber daya secara otomatis.
-4. **Apakah ada batasan ukuran gambar yang dapat diproses?**
-   - Aspose.Imaging dioptimalkan untuk menangani gambar besar, tetapi selalu pertimbangkan sumber daya sistem Anda.
-5. **Format lain apa yang didukung Aspose.Imaging?**
-   - Mendukung berbagai format termasuk JPEG, PNG, GIF, dan banyak lagi.
+
+**Apa itu Aspose.Imaging untuk .NET?**  
+Ini adalah pustaka hebat yang dirancang untuk tugas pemrosesan gambar dalam aplikasi .NET.
+
+**Bisakah saya menggunakan Aspose.Imaging dengan .NET Core?**  
+Ya, mendukung .NET Core dan versi yang lebih baru.
+
+**Bagaimana cara mengelola penggunaan memori secara efisien?**  
+Buang benda-benda setelah digunakan dan manfaatkan `using` pernyataan untuk menangani pembersihan sumber daya secara otomatis.
+
+**Apakah ada batasan ukuran gambar yang dapat diproses?**  
+Aspose.Imaging dioptimalkan untuk menangani gambar besar, tetapi selalu pertimbangkan sumber daya sistem Anda.
+
+**Format lain apa yang didukung Aspose.Imaging?**  
+Mendukung berbagai format termasuk JPEG, PNG, GIF, dan banyak lagi.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

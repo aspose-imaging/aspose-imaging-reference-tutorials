@@ -169,20 +169,20 @@ W kolejnym kroku spróbuj zintegrować tę funkcję z istniejącym projektem lub
 
 ## Sekcja FAQ
 
-1. **Czy mogę przetwarzać pliki TIFF większe niż 4 GB za pomocą Aspose.Imaging?**
-   - Tak, Aspose.Imaging jest zaprojektowany do wydajnej obsługi dużych plików.
+**Czy mogę przetwarzać pliki TIFF większe niż 4 GB za pomocą Aspose.Imaging?**  
+Tak, Aspose.Imaging jest zaprojektowany do wydajnej obsługi dużych plików.
 
-2. **Czy korzystanie z Aspose.Imaging wiąże się z jakimiś kosztami?**
-   - Biblioteka oferuje bezpłatny okres próbny, jednak dalsze korzystanie z niej po upływie okresu próbnego wymaga zakupu licencji.
+**Czy korzystanie z Aspose.Imaging wiąże się z jakimiś kosztami?**  
+Biblioteka oferuje bezpłatny okres próbny, jednak dalsze korzystanie z niej po upływie okresu próbnego wymaga zakupu licencji.
 
-3. **Jak rozwiązywać problemy występujące podczas ładowania obrazów TIFF?**
-   - Upewnij się, że ścieżka pliku jest poprawna i że wszystkie zależności zostały poprawnie zainstalowane. Sprawdź, czy nie wystąpiły wyjątki podczas wykonywania.
+**Jak rozwiązywać problemy występujące podczas ładowania obrazów TIFF?**  
+Upewnij się, że ścieżka pliku jest poprawna i że wszystkie zależności zostały poprawnie zainstalowane. Sprawdź, czy nie wystąpiły wyjątki podczas wykonywania.
 
-4. **Czy Aspose.Imaging obsługuje inne formaty obrazów niż TIFF?**
-   - Oczywiście! Aspose.Imaging obsługuje szeroki zakres formatów obrazów, w tym JPEG, PNG, BMP i inne.
+**Czy Aspose.Imaging obsługuje inne formaty obrazów niż TIFF?**  
+Oczywiście! Aspose.Imaging obsługuje szeroki zakres formatów obrazów, w tym JPEG, PNG, BMP i inne.
 
-5. **Jakie są wymagania systemowe do korzystania z Aspose.Imaging w Javie?**
-   - Do uruchomienia aplikacji Java wymagany jest zgodny pakiet JDK oraz środowisko IDE lub narzędzia wiersza poleceń.
+**Jakie są wymagania systemowe do korzystania z Aspose.Imaging w Javie?**  
+Do uruchomienia aplikacji Java wymagany jest zgodny pakiet JDK oraz środowisko IDE lub narzędzia wiersza poleceń.
 
 ## Zasoby
 

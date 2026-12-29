@@ -152,20 +152,20 @@ Wir empfehlen Ihnen, diese Lösung zu implementieren und die erweiterten Funktio
 
 ## FAQ-Bereich (H2)
 
-**1. Welche Java-Version ist für Aspose.Imaging mindestens erforderlich?**
-- Sie benötigen mindestens Java 8, um Aspose.Imaging für Java effektiv zu nutzen.
+**1. Welche Java-Version ist für Aspose.Imaging mindestens erforderlich?**  
+Sie benötigen mindestens Java 8, um Aspose.Imaging für Java effektiv zu nutzen.
 
-**2. Wie kann ich Ausnahmen behandeln, wenn das Laden eines Bildes fehlschlägt?**
-- Verwenden Sie Try-Catch-Blöcke um Ihren Bildladecode, um Ausnahmen zu erfassen und darauf zu reagieren.
+**2. Wie kann ich Ausnahmen behandeln, wenn das Laden eines Bildes fehlschlägt?**  
+Verwenden Sie Try-Catch-Blöcke um Ihren Bildladecode, um Ausnahmen zu erfassen und darauf zu reagieren.
 
-**3. Kann ich mit Aspose.Imaging Bilder von einer URL laden?**
-- Ja, aber Sie müssen zuerst das Bild herunterladen, da Aspose.Imaging mit Dateipfaden arbeitet.
+**3. Kann ich mit Aspose.Imaging Bilder von einer URL laden?**  
+Ja, aber Sie müssen zuerst das Bild herunterladen, da Aspose.Imaging mit Dateipfaden arbeitet.
 
-**4. Wird die Stapelverarbeitung mehrerer Bilder gleichzeitig unterstützt?**
-- Während das Laden einzelner Dateien unkompliziert ist, sollten Sie für die effiziente Handhabung mehrerer Dateien benutzerdefinierte Skripte oder Schleifen in Betracht ziehen.
+**4. Wird die Stapelverarbeitung mehrerer Bilder gleichzeitig unterstützt?**  
+Während das Laden einzelner Dateien unkompliziert ist, sollten Sie für die effiziente Handhabung mehrerer Dateien benutzerdefinierte Skripte oder Schleifen in Betracht ziehen.
 
-**5. Wo finde ich fortgeschrittenere Tutorials zu Aspose.Imaging?**
-- Besuchen [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/java/) für umfassende Anleitungen und Beispiele.
+**5. Wo finde ich fortgeschrittenere Tutorials zu Aspose.Imaging?**  
+Besuchen [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/java/) für umfassende Anleitungen und Beispiele.
 
 ## Ressourcen
 

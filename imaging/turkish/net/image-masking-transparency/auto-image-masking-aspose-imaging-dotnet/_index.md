@@ -150,7 +150,9 @@ Artık Aspose.Imaging for .NET kullanarak otomatik görüntü maskelemeyi uygula
 Aspose.Imaging'in görüntü dönüştürme ve düzenleme gibi daha fazla özelliğini keşfedin. Tam potansiyelini ortaya çıkarmak için daha büyük sistemlere entegre etmeyi düşünün.
 Denemeye hazır mısınız? Bu adımları projelerinize uygulayın ve Aspose.Imaging for .NET ile otomatik görüntü maskelemenin gücüne tanık olun!
 ## SSS Bölümü
-1. **.NET uygulamalarında otomatik görüntü maskelemenin birincil kullanımı nedir?**
-   Otomatik görüntü maskeleme, ön planı arka plandan ayırmaya yardımcı olur; e-ticaret ürün görüntüleri için idealdir.
-2. **Aspose.Imaging for .NET kullanırken performansı nasıl optimize edebilirim?**
-   Kaynakları verimli bir şekilde yönetin ve birden fazla görevi aynı anda halletmek için paralel işlemeyi göz önünde bulundurun.
+
+**.NET uygulamalarında otomatik görüntü maskelemenin birincil kullanımı nedir?**  
+Otomatik görüntü maskeleme, ön planı arka plandan ayırmaya yardımcı olur; e-ticaret ürün görüntüleri için idealdir.
+
+**Aspose.Imaging for .NET kullanırken performansı nasıl optimize edebilirim?**  
+Kaynakları verimli bir şekilde yönetin ve birden fazla görevi aynı anda halletmek için paralel işlemeyi göz önünde bulundurun.

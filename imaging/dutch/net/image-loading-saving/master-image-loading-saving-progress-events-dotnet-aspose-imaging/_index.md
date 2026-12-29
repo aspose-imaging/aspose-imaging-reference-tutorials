@@ -201,11 +201,14 @@ Deze tutorial heeft je begeleid bij het implementeren van het laden en opslaan v
 
 ## FAQ-sectie
 
-1. **Wat is het verschil tussen gebeurtenissen tijdens het laden en opslaan van afbeeldingen?**
-   - Gebeurtenissen tijdens het laden van afbeeldingen houden bij hoe een afbeelding vanaf de schijf wordt gelezen, terwijl gebeurtenissen tijdens het opslaan de voortgang bijhouden hoe een afbeelding naar een bestand wordt geschreven.
-2. **Hoe kan ik de JPEG-kwaliteit aanpassen tijdens het opslaan?**
-   - Wijzig de `Quality` eigendom in `JpegOptions` bij het bellen van de `Save` methode.
-3. **Waarvoor wordt Aspose.Imaging voor .NET gebruikt?**
-   - Het is een krachtige bibliotheek voor verschillende beeldverwerkingstaken, waaronder formaatconversie, bewerking en metagegevensmanipulatie.
-4. **Kan ik Aspose.Imaging gebruiken in een commercieel project?**
-   - Ja, na aankoop van een licentie kunt u een tijdelijke licentie ter evaluatie aanvragen.
+**Wat is het verschil tussen gebeurtenissen tijdens het laden en opslaan van afbeeldingen?**  
+Gebeurtenissen tijdens het laden van afbeeldingen houden bij hoe een afbeelding vanaf de schijf wordt gelezen, terwijl gebeurtenissen tijdens het opslaan de voortgang bijhouden hoe een afbeelding naar een bestand wordt geschreven.
+
+**Hoe kan ik de JPEG-kwaliteit aanpassen tijdens het opslaan?**  
+Wijzig de `Quality` eigendom in `JpegOptions` bij het bellen van de `Save` methode.
+
+**Waarvoor wordt Aspose.Imaging voor .NET gebruikt?**  
+Het is een krachtige bibliotheek voor verschillende beeldverwerkingstaken, waaronder formaatconversie, bewerking en metagegevensmanipulatie.
+
+**Kan ik Aspose.Imaging gebruiken in een commercieel project?**  
+Ja, na aankoop van een licentie kunt u een tijdelijke licentie ter evaluatie aanvragen.

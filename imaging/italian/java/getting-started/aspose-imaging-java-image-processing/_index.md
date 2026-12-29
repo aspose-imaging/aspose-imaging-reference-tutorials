@@ -167,20 +167,20 @@ Pronti a portare le vostre competenze di elaborazione delle immagini a un livell
 
 ## Sezione FAQ
 
-1. **Come posso gestire immagini di grandi dimensioni senza esaurire la memoria?**
-   - Utilizzo `setBufferSizeHint()` per gestire efficacemente l'utilizzo della memoria.
+**Come posso gestire immagini di grandi dimensioni senza esaurire la memoria?**  
+Utilizzo `setBufferSizeHint()` per gestire efficacemente l'utilizzo della memoria.
 
-2. **Aspose.Imaging può essere utilizzato per l'elaborazione batch?**
-   - Sì, è possibile scorrere più file e applicare gli stessi passaggi di elaborazione.
+**Aspose.Imaging può essere utilizzato per l'elaborazione batch?**  
+Sì, è possibile scorrere più file e applicare gli stessi passaggi di elaborazione.
 
-3. **Quali sono i vantaggi dell'utilizzo del dithering FloydSteinberg?**
-   - Riduce le bande di colore e crea gradienti più uniformi nelle immagini.
+**Quali sono i vantaggi dell'utilizzo del dithering FloydSteinberg?**  
+Riduce le bande di colore e crea gradienti più uniformi nelle immagini.
 
-4. **Aspose.Imaging è adatto alle applicazioni in tempo reale?**
-   - Sebbene ottimizzato per le prestazioni, tenere in considerazione i vincoli delle risorse quando utilizzato in scenari in tempo reale.
+**Aspose.Imaging è adatto alle applicazioni in tempo reale?**  
+Sebbene ottimizzato per le prestazioni, tenere in considerazione i vincoli delle risorse quando utilizzato in scenari in tempo reale.
 
-5. **Come posso ottenere una licenza temporanea per effettuare test?**
-   - Visita il [Sito web di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea.
+**Come posso ottenere una licenza temporanea per effettuare test?**  
+Visita il [Sito web di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea.
 
 ## Risorse
 

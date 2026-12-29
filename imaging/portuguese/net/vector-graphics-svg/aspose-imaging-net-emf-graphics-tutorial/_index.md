@@ -127,16 +127,21 @@ Este tutorial explorou como desenhar e salvar texto em gráficos EMF usando o As
 Pronto para começar? Experimente implementar esta solução no seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Imaging para .NET?**
-   - Instale usando o .NET CLI, o Gerenciador de Pacotes ou a interface do usuário do NuGet, conforme detalhado acima.
-2. **Posso usar o Aspose.Imaging sem uma licença?**
-   - Sim, com limitações. Considere uma licença temporária ou completa para recursos estendidos.
-3. **Para que são usados os arquivos EMF?**
-   - Arquivos EMF são formatos de gráficos vetoriais amplamente usados em ambientes Windows para imagens de alta qualidade e impressão de documentos.
-4. **Como posso alterar a cor do texto ao desenhar em um gráfico EMF?**
-   - Use o `Color` parâmetro dentro do `DrawString()` método para especificar a cor desejada.
-5. **Quais são algumas dicas de desempenho para usar o Aspose.Imaging?**
-   - Otimize as configurações de resolução, gerencie a memória descartando objetos corretamente e considere o processamento em lote para tarefas grandes.
+
+**Como instalo o Aspose.Imaging para .NET?**  
+Instale usando o .NET CLI, o Gerenciador de Pacotes ou a interface do usuário do NuGet, conforme detalhado acima.
+
+**Posso usar o Aspose.Imaging sem uma licença?**  
+Sim, com limitações. Considere uma licença temporária ou completa para recursos estendidos.
+
+**Para que são usados os arquivos EMF?**  
+Arquivos EMF são formatos de gráficos vetoriais amplamente usados em ambientes Windows para imagens de alta qualidade e impressão de documentos.
+
+**Como posso alterar a cor do texto ao desenhar em um gráfico EMF?**  
+Use o `Color` parâmetro dentro do `DrawString()` método para especificar a cor desejada.
+
+**Quais são algumas dicas de desempenho para usar o Aspose.Imaging?**  
+Otimize as configurações de resolução, gerencie a memória descartando objetos corretamente e considere o processamento em lote para tarefas grandes.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/imaging/net/)

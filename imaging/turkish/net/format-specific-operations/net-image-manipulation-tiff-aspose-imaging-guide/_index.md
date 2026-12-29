@@ -157,16 +157,20 @@ Artık Aspose.Imaging for .NET kullanarak TIFF görüntülerini yükleme, dönü
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for .NET nedir?**
-   - Format dönüştürme ve düzenleme de dahil olmak üzere kapsamlı görüntü işleme için bir kütüphanedir.
-2. **Aspose.Imaging'i ticari amaçlarla kullanabilir miyim?**
-   - Evet, ticari olarak kısıtlama olmaksızın kullanmak için lisans satın alabilirsiniz.
-3. **Aspose.Imaging ile büyük görselleri nasıl işlerim?**
-   - Nesneleri elden çıkararak bellek kullanımını optimize edin ve toplu işlemeyi göz önünde bulundurun.
-4. **TIFF dışında başka resim formatları için destek var mı?**
-   - Kesinlikle! Aspose.Imaging JPEG, PNG, BMP vb. gibi çeşitli formatları destekler.
-5. **Çağrıdan sonra çözünürlükler mükemmel bir şekilde hizalanmazsa ne olur? `AlignResolutions()`?**
-   - Giriş dosyanızın özelliklerini kontrol edin ve temel gereksinimleri karşıladığından emin olun; karmaşık sorunlar için destek forumuna başvurun.
+**Aspose.Imaging for .NET nedir?**  
+Format dönüştürme ve düzenleme de dahil olmak üzere kapsamlı görüntü işleme için bir kütüphanedir.
+
+**Aspose.Imaging'i ticari amaçlarla kullanabilir miyim?**  
+Evet, ticari olarak kısıtlama olmaksızın kullanmak için lisans satın alabilirsiniz.
+
+**Aspose.Imaging ile büyük görselleri nasıl işlerim?**  
+Nesneleri elden çıkararak bellek kullanımını optimize edin ve toplu işlemeyi göz önünde bulundurun.
+
+**TIFF dışında başka resim formatları için destek var mı?**  
+Kesinlikle! Aspose.Imaging JPEG, PNG, BMP vb. gibi çeşitli formatları destekler.
+
+**Çağrıdan sonra çözünürlükler mükemmel bir şekilde hizalanmazsa ne olur? `AlignResolutions()`?**  
+Giriş dosyanızın özelliklerini kontrol edin ve temel gereksinimleri karşıladığından emin olun; karmaşık sorunlar için destek forumuna başvurun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/imaging/net/)

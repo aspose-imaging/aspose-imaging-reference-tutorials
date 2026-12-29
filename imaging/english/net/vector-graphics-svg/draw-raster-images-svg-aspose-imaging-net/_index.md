@@ -165,20 +165,20 @@ Ready to try it out? Implement the solution in your project today!
 
 ## FAQ Section
 
-1. **How do I install Aspose.Imaging for .NET?**
-   You can use NuGet Package Manager or .NET CLI commands as shown earlier.
+**How do I install Aspose.Imaging for .NET?**  
+You can use NuGet Package Manager or .NET CLI commands as shown earlier.
 
-2. **What file formats does Aspose.Imaging support?**
-   It supports over 100 file formats, including popular ones like PNG, JPEG, SVG, and more.
+**What file formats does Aspose.Imaging support?**  
+It supports over 100 file formats, including popular ones like PNG, JPEG, SVG, and more.
 
-3. **Can I modify existing SVG files with raster images using this method?**
-   Yes, you can load an existing SVG and draw raster images onto it as demonstrated.
+**Can I modify existing SVG files with raster images using this method?**  
+Yes, you can load an existing SVG and draw raster images onto it as demonstrated.
 
-4. **Is there a limit to the size of images I can process?**
-   While Aspose.Imaging handles large files efficiently, always consider system memory limits when working with very high-resolution images.
+**Is there a limit to the size of images I can process?**  
+While Aspose.Imaging handles large files efficiently, always consider system memory limits when working with very high-resolution images.
 
-5. **How do I handle errors during image processing?**
-   Use try-catch blocks around your code to manage exceptions and ensure proper resource disposal.
+**How do I handle errors during image processing?**  
+Use try-catch blocks around your code to manage exceptions and ensure proper resource disposal.
 
 ## Resources
 

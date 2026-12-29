@@ -126,20 +126,20 @@ Redo att ta dina kunskaper vidare? Implementera den här lösningen i dina proje
 
 ## FAQ-sektion
 
-1. **Vad är ett medianfilter?**
-   Ett medianfilter minskar brus genom att ersätta varje pixels värde med medianvärdet för dess grannskap.
+**Vad är ett medianfilter?**  
+Ett medianfilter minskar brus genom att ersätta varje pixels värde med medianvärdet för dess grannskap.
 
-2. **Hur kommer jag igång med Aspose.Imaging för .NET?**
-   Installera det via NuGet och konfigurera din miljö enligt beskrivningen tidigare.
+**Hur kommer jag igång med Aspose.Imaging för .NET?**  
+Installera det via NuGet och konfigurera din miljö enligt beskrivningen tidigare.
 
-3. **Kan jag använda andra filter med Aspose.Imaging?**
-   Ja, Aspose.Imaging stöder olika bildbehandlingsoperationer utöver medianfiltrering.
+**Kan jag använda andra filter med Aspose.Imaging?**  
+Ja, Aspose.Imaging stöder olika bildbehandlingsoperationer utöver medianfiltrering.
 
-4. **Är den här metoden lämplig för alla DICOM-bilder?**
-   Allmänt tillämpligt, men specifika sammanhang kan kräva skräddarsydda metoder eller ytterligare förbehandling.
+**Är den här metoden lämplig för alla DICOM-bilder?**  
+Allmänt tillämpligt, men specifika sammanhang kan kräva skräddarsydda metoder eller ytterligare förbehandling.
 
-5. **Vilka är begränsningarna med att använda Aspose.Imaging för .NET i stora projekt?**
-   Säkerställ tillräckligt med minne och processorkraft för stora filer. Överväg att modularisera uppgifter om det behövs.
+**Vilka är begränsningarna med att använda Aspose.Imaging för .NET i stora projekt?**  
+Säkerställ tillräckligt med minne och processorkraft för stora filer. Överväg att modularisera uppgifter om det behövs.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

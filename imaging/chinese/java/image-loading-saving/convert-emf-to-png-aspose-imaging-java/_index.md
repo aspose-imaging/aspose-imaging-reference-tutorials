@@ -159,20 +159,20 @@ byte[] outputBytes = outputStream.toByteArray();
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Imaging？**
-   - 一个支持多种文件格式的综合图像处理库。
+**什么是 Aspose.Imaging？**  
+一个支持多种文件格式的综合图像处理库。
 
-2. **如何在 Java 中管理大图像的内存使用情况？**
-   - 使用缓冲流并调整 JVM 设置以有效处理更大的工作负载。
+**如何在 Java 中管理大图像的内存使用情况？**  
+使用缓冲流并调整 JVM 设置以有效处理更大的工作负载。
 
-3. **我可以使用 Aspose.Imaging 转换其他文件格式吗？**
-   - 是的，它支持除 EMF 和 PNG 之外的多种图像格式。
+**我可以使用 Aspose.Imaging 转换其他文件格式吗？**  
+是的，它支持除 EMF 和 PNG 之外的多种图像格式。
 
-4. **Aspose.Imaging 是否支持批处理？**
-   - 当然！它提供了高效处理多个文件的方法。
+**Aspose.Imaging 是否支持批处理？**  
+当然！它提供了高效处理多个文件的方法。
 
-5. **在哪里可以找到 Aspose.Imaging 中的更多高级功能？**
-   - 访问官方 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/java/) 以获取详细指南和 API 参考。
+**在哪里可以找到 Aspose.Imaging 中的更多高级功能？**  
+访问官方 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/java/) 以获取详细指南和 API 参考。
 
 ## 资源
 

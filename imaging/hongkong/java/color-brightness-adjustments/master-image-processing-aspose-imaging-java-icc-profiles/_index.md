@@ -164,23 +164,6 @@ try (JpegImage image = (JpegImage) Image.load(dataDir + "aspose-logo_tn.jpg")) {
 
 祝開發順利！
 
-## FAQ Section
-
-1. **什麼是 ICC 配置檔？**  
-   - ICC 配置檔是一組描述顏色輸入或輸出裝置的資料，確保在不同裝置間 **色彩再現一致**。
-
-2. **可以使用 Aspose.Imaging 進行批次影像處理嗎？**  
-   - 可以，Aspose.Imaging 支援批次操作，讓你同時處理多張影像。
-
-3. **載入影像時該如何處理例外？**  
-   - 使用 try‑catch 區塊捕捉如 `FileNotFoundException` 等特定例外，確保程式能優雅失敗。
-
-4. **RGB 與 CMYK 配置檔在效能上有差異嗎？**  
-   - 差異極小；兩者皆針對各自的使用情境（顯示 vs. 列印）進行最佳化。
-
-5. **一張影像可以同時嵌入多個 ICC 配置檔嗎？**  
-   - 通常影像只能包含 **RGB** **或** **CMYK** 其中一個配置檔，以維持色彩準確性。
-
 ## Frequently Asked Questions
 
 **Q: 生產環境需要付費授權嗎？**  
@@ -194,6 +177,21 @@ A: 使用 `ImageOptions` 只載入必要的層，並透過 try‑with‑resource
 
 **Q: 可以在同一檔案中同時嵌入 RGB 與 CMYK 配置檔嗎？**  
 A: 不行——影像應僅包含一個與其預期輸出媒介相符的配置檔。
+
+**Q: 什麼是 ICC 配置檔？**  
+A: ICC 配置檔是一組描述顏色輸入或輸出裝置的資料，確保在不同裝置間 **色彩再現一致**。
+
+**Q: 可以使用 Aspose.Imaging 進行批次影像處理嗎？**  
+A: 可以，Aspose.Imaging 支援批次操作，讓你同時處理多張影像。
+
+**Q: 載入影像時該如何處理例外？**  
+A: 使用 try‑catch 區塊捕捉如 `FileNotFoundException` 等特定例外，確保程式能優雅失敗。
+
+**Q: RGB 與 CMYK 配置檔在效能上有差異嗎？**  
+A: 差異極小；兩者皆針對各自的使用情境（顯示 vs. 列印）進行最佳化。
+
+**Q: 一張影像可以同時嵌入多個 ICC 配置檔嗎？**  
+A: 通常影像只能包含 **RGB** **或** **CMYK** 其中一個配置檔，以維持色彩準確性。
 
 ## 資源
 

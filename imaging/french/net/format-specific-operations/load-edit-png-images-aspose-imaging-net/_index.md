@@ -128,16 +128,21 @@ Vous savez maintenant comment charger, consulter et manipuler les données de pi
 **Prochaines étapes :** Essayez d’intégrer ces techniques dans un projet réel pour voir comment elles peuvent rationaliser votre processus de développement !
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Imaging pour d’autres formats d’image ?**
-   - Oui, il prend en charge divers formats, notamment JPEG, BMP, GIF et TIFF.
-2. **Comment gérer les exceptions lors du traitement d'image ?**
-   - Enveloppez votre code dans des blocs try-catch pour gérer les erreurs potentielles avec élégance.
-3. **Existe-t-il une limite de taille ou de résolution d'image lors de l'utilisation d'Aspose.Imaging ?**
-   - La bibliothèque gère efficacement les fichiers volumineux, mais les performances peuvent varier en fonction des ressources système.
-4. **Puis-je personnaliser la manipulation des pixels au-delà des changements de couleur de base ?**
-   - Absolument ! Vous pouvez implémenter des algorithmes complexes pour modifier les données de pixels selon vos besoins.
-5. **Comment garantir la compatibilité entre les différentes versions de .NET ?**
-   - Consultez la documentation Aspose.Imaging pour connaître les exigences de version spécifiques et les directives de test.
+
+**Puis-je utiliser Aspose.Imaging pour d’autres formats d’image ?**  
+Oui, il prend en charge divers formats, notamment JPEG, BMP, GIF et TIFF.
+
+**Comment gérer les exceptions lors du traitement d'image ?**  
+Enveloppez votre code dans des blocs try-catch pour gérer les erreurs potentielles avec élégance.
+
+**Existe-t-il une limite de taille ou de résolution d'image lors de l'utilisation d'Aspose.Imaging ?**  
+La bibliothèque gère efficacement les fichiers volumineux, mais les performances peuvent varier en fonction des ressources système.
+
+**Puis-je personnaliser la manipulation des pixels au-delà des changements de couleur de base ?**  
+Absolument ! Vous pouvez implémenter des algorithmes complexes pour modifier les données de pixels selon vos besoins.
+
+**Comment garantir la compatibilité entre les différentes versions de .NET ?**  
+Consultez la documentation Aspose.Imaging pour connaître les exigences de version spécifiques et les directives de test.
 
 ## Ressources
 - [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/)

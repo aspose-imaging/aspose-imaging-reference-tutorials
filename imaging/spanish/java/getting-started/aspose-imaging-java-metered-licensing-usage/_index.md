@@ -182,20 +182,20 @@ Los próximos pasos incluyen explorar funcionalidades adicionales de la bibliote
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo obtengo una licencia temporal?**
-   - Visita [Licencia temporal](https://purchase.aspose.com/temporary-license/) para solicitar uno.
-   
-2. **¿Qué ayuda a gestionar el licenciamiento medido?**
-   - Ayuda a rastrear y controlar el uso de la API, lo que garantiza operaciones rentables.
+**¿Cómo obtengo una licencia temporal?**  
+Visita [Licencia temporal](https://purchase.aspose.com/temporary-license/) para solicitar uno.
 
-3. **¿Puedo integrar Aspose.Imaging con otros marcos de Java?**
-   - Sí, se integra perfectamente con marcos populares como Spring Boot o Jakarta EE.
+**¿Qué ayuda a gestionar el licenciamiento medido?**  
+Ayuda a rastrear y controlar el uso de la API, lo que garantiza operaciones rentables.
 
-4. **¿Cómo puedo monitorear eficazmente el consumo de API?**
-   - Utilice el `Metered.getConsumptionQuantity()` Método antes y después de procesar imágenes para rastrear el uso.
+**¿Puedo integrar Aspose.Imaging con otros marcos de Java?**  
+Sí, se integra perfectamente con marcos populares como Spring Boot o Jakarta EE.
 
-5. **¿Hay soporte disponible si encuentro problemas?**
-   - Visita [Foro de Aspose](https://forum.aspose.com/c/imaging/14) para obtener ayuda de expertos de la comunidad.
+**¿Cómo puedo monitorear eficazmente el consumo de API?**  
+Utilice el `Metered.getConsumptionQuantity()` Método antes y después de procesar imágenes para rastrear el uso.
+
+**¿Hay soporte disponible si encuentro problemas?**  
+Visita [Foro de Aspose](https://forum.aspose.com/c/imaging/14) para obtener ayuda de expertos de la comunidad.
 
 ## Recursos
 

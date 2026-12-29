@@ -190,20 +190,20 @@ Các bước tiếp theo? Hãy thử triển khai các kỹ thuật này trong c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging cho Java là gì?**
-   - Đây là thư viện toàn diện được thiết kế để xử lý các tác vụ xử lý hình ảnh trong các ứng dụng Java.
+**Aspose.Imaging cho Java là gì?**  
+Đây là thư viện toàn diện được thiết kế để xử lý các tác vụ xử lý hình ảnh trong các ứng dụng Java.
 
-2. **Tôi có thể sử dụng Aspose.Imaging mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để đánh giá.
+**Tôi có thể sử dụng Aspose.Imaging mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để đánh giá.
 
-3. **Làm thế nào để khắc phục sự cố khi tải hình ảnh?**
-   - Đảm bảo đường dẫn tệp của bạn chính xác và bạn có đủ quyền cần thiết.
+**Làm thế nào để khắc phục sự cố khi tải hình ảnh?**  
+Đảm bảo đường dẫn tệp của bạn chính xác và bạn có đủ quyền cần thiết.
 
-4. **Có thể truy cập loại dữ liệu EXIF nào?**
-   - Dữ liệu EXIF phổ biến bao gồm cài đặt máy ảnh, dấu thời gian, tọa độ GPS, v.v.
+**Có thể truy cập loại dữ liệu EXIF nào?**  
+Dữ liệu EXIF phổ biến bao gồm cài đặt máy ảnh, dấu thời gian, tọa độ GPS, v.v.
 
-5. **Aspose.Imaging có phù hợp cho các ứng dụng hiệu suất cao không?**
-   - Có, với các kỹ thuật tối ưu hóa phù hợp, nó có thể xử lý hình ảnh quy mô lớn một cách hiệu quả.
+**Aspose.Imaging có phù hợp cho các ứng dụng hiệu suất cao không?**  
+Có, với các kỹ thuật tối ưu hóa phù hợp, nó có thể xử lý hình ảnh quy mô lớn một cách hiệu quả.
 
 ## Tài nguyên
 

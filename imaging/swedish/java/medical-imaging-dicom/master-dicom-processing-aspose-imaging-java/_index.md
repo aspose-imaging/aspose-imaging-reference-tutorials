@@ -148,20 +148,20 @@ Ta steget och prova att implementera den här lösningen idag!
 
 ## FAQ-sektion
 
-1. **Vad är DICOM?**
-   - DICOM står för Digital Imaging and Communications in Medicine, en standard för hantering, lagring, utskrift och överföring av information inom medicinsk avbildning.
+**Vad är DICOM?**  
+DICOM står för Digital Imaging and Communications in Medicine, en standard för hantering, lagring, utskrift och överföring av information inom medicinsk avbildning.
 
-2. **Hur kommer jag igång med Aspose.Imaging för Java?**
-   - Börja med att ladda ner biblioteket från den officiella [Aspose.Imaging-utgivningssida](https://releases.aspose.com/imaging/java/) och följ installationsanvisningarna ovan.
+**Hur kommer jag igång med Aspose.Imaging för Java?**  
+Börja med att ladda ner biblioteket från den officiella [Aspose.Imaging-utgivningssida](https://releases.aspose.com/imaging/java/) och följ installationsanvisningarna ovan.
 
-3. **Kan jag bearbeta andra bildformat med Aspose.Imaging?**
-   - Ja, Aspose.Imaging stöder ett brett utbud av bildformat utöver DICOM, inklusive JPEG, PNG, GIF, TIFF med flera.
+**Kan jag bearbeta andra bildformat med Aspose.Imaging?**  
+Ja, Aspose.Imaging stöder ett brett utbud av bildformat utöver DICOM, inklusive JPEG, PNG, GIF, TIFF med flera.
 
-4. **Vilka är några vanliga problem när man laddar DICOM-bilder?**
-   - Se till att filsökvägen är korrekt och att du har rätt läsbehörighet för DICOM-filerna.
+**Vilka är några vanliga problem när man laddar DICOM-bilder?**  
+Se till att filsökvägen är korrekt och att du har rätt läsbehörighet för DICOM-filerna.
 
-5. **Hur optimerar jag prestandan i Aspose.Imaging?**
-   - Använd effektiva minneshanteringsmetoder och överväg att bearbeta uppgifter samtidigt för att förbättra prestandan.
+**Hur optimerar jag prestandan i Aspose.Imaging?**  
+Använd effektiva minneshanteringsmetoder och överväg att bearbeta uppgifter samtidigt för att förbättra prestandan.
 
 ## Resurser
 

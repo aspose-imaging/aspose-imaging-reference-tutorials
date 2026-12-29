@@ -184,20 +184,20 @@ De volgende stappen zijn het verkennen van geavanceerdere functies, zoals het ve
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Imaging voor Java?**
-   - Een krachtige bibliotheek waarmee u afbeeldingen programmatisch kunt bewerken, met ondersteuning voor diverse formaten.
-   
-2. **Hoe stel ik Aspose.Imaging in mijn project in?**
-   - Gebruik Maven, Gradle of download direct zoals hierboven beschreven.
+**Wat is Aspose.Imaging voor Java?**  
+Een krachtige bibliotheek waarmee u afbeeldingen programmatisch kunt bewerken, met ondersteuning voor diverse formaten.
 
-3. **Kan ik met deze bibliotheek ook andere vormen dan lijnen tekenen?**
-   - Ja, Aspose.Imaging ondersteunt het tekenen van rechthoeken, cirkels en complexere paden.
+**Hoe stel ik Aspose.Imaging in mijn project in?**  
+Gebruik Maven, Gradle of download direct zoals hierboven beschreven.
 
-4. **Is er een limiet aan de afbeeldingsgrootte bij gebruik van Aspose.Imaging?**
-   - De limiet wordt voornamelijk bepaald door de geheugencapaciteit van uw systeem.
+**Kan ik met deze bibliotheek ook andere vormen dan lijnen tekenen?**  
+Ja, Aspose.Imaging ondersteunt het tekenen van rechthoeken, cirkels en complexere paden.
 
-5. **Wat zijn enkele best practices voor het optimaliseren van de prestaties met Aspose.Imaging?**
-   - Minimaliseer bewerkingen op afbeeldingen, gebruik efficiënte datastructuren en beheer bronnen op de juiste manier met try-with-resources.
+**Is er een limiet aan de afbeeldingsgrootte bij gebruik van Aspose.Imaging?**  
+De limiet wordt voornamelijk bepaald door de geheugencapaciteit van uw systeem.
+
+**Wat zijn enkele best practices voor het optimaliseren van de prestaties met Aspose.Imaging?**  
+Minimaliseer bewerkingen op afbeeldingen, gebruik efficiënte datastructuren en beheer bronnen op de juiste manier met try-with-resources.
 
 ## Bronnen
 

@@ -130,16 +130,21 @@ I den här handledningen har du lärt dig hur du utnyttjar kraften i Aspose.Imag
 
 ## FAQ-sektion
 ### Vanliga frågor
-1. **Vad är binär tröskelvärde?**
-   - Binär tröskelvärde konverterar en bild till svartvitt baserat på pixelintensitetsvärden.
-2. **Hur justerar jag tröskelvärdet för mina bilder?**
-   - Experimentera med olika låga och höga tröskelvärden med hjälp av `BinarizeBradley` tills du uppnår önskade resultat.
-3. **Kan Aspose.Imaging hantera andra bildformat?**
-   - Ja, den stöder ett brett utbud av bildformat, inklusive JPEG, BMP, GIF, etc.
-4. **Vad händer om jag stöter på minnesproblem under bearbetningen?**
-   - Säkerställ korrekt kassering av bildobjekt och överväg att bearbeta bilder i mindre omgångar.
-5. **Var kan jag hitta mer information om Aspose.Imaging-funktioner?**
-   - Besök [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/net/) för omfattande guider och exempel.
+
+**Vad är binär tröskelvärde?**  
+Binär tröskelvärde konverterar en bild till svartvitt baserat på pixelintensitetsvärden.
+
+**Hur justerar jag tröskelvärdet för mina bilder?**  
+Experimentera med olika låga och höga tröskelvärden med hjälp av `BinarizeBradley` tills du uppnår önskade resultat.
+
+**Kan Aspose.Imaging hantera andra bildformat?**  
+Ja, den stöder ett brett utbud av bildformat, inklusive JPEG, BMP, GIF, etc.
+
+**Vad händer om jag stöter på minnesproblem under bearbetningen?**  
+Säkerställ korrekt kassering av bildobjekt och överväg att bearbeta bilder i mindre omgångar.
+
+**Var kan jag hitta mer information om Aspose.Imaging-funktioner?**  
+Besök [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/net/) för omfattande guider och exempel.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Imaging .NET-referens](https://reference.aspose.com/imaging/net/)

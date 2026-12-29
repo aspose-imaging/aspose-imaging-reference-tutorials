@@ -105,16 +105,22 @@ File.Delete(Path.Combine(dataDir, "output.png"));
 Seguindo este tutorial, você aprendeu a carregar e salvar imagens DICOM usando o Aspose.Imaging for .NET. Esses recursos são particularmente úteis em aplicações de saúde, permitindo um processamento de imagens mais flexível.
 Para uma exploração mais aprofundada, considere se aprofundar nos recursos adicionais oferecidos pela biblioteca Aspose.Imaging, como técnicas de manipulação ou compactação de imagens.
 ## Seção de perguntas frequentes
-**P1: Como lidar com arquivos DICOM grandes de forma eficiente?**  
-A1: Use métodos de eficiência de memória e processamento de fluxo para gerenciar recursos de forma eficaz.
-**P2: Posso converter outros formatos de imagem médica usando o Aspose.Imaging?**  
-R2: Sim, a biblioteca suporta vários formatos de imagem além do DICOM.
-**P3: Quais são alguns erros comuns ao carregar imagens?**  
-R3: Problemas típicos incluem caminhos de arquivo incorretos e dependências ausentes. Certifique-se de que sua configuração esteja correta.
-**T4: Como posso otimizar ainda mais o desempenho de aplicações de larga escala?**  
-R4: Considere usar processamento assíncrono e otimizar as configurações do coletor de lixo do .NET.
-**P5: Há suporte para ambientes baseados em nuvem com o Aspose.Imaging?**  
-R5: Sim, o Aspose.Imaging oferece suporte a ambientes de nuvem, permitindo a integração em diversas plataformas SaaS.
+
+**Como lidar com arquivos DICOM grandes de forma eficiente?**  
+Use métodos de eficiência de memória e processamento de fluxo para gerenciar recursos de forma eficaz.
+
+**Posso converter outros formatos de imagem médica usando o Aspose.Imaging?**  
+Sim, a biblioteca suporta vários formatos de imagem além do DICOM.
+
+**Quais são alguns erros comuns ao carregar imagens?**  
+Problemas típicos incluem caminhos de arquivo incorretos e dependências ausentes. Certifique-se de que sua configuração esteja correta.
+
+**Como posso otimizar ainda mais o desempenho de aplicações de larga escala?**  
+Considere usar processamento assíncrono e otimizar as configurações do coletor de lixo do .NET.
+
+**Há suporte para ambientes baseados em nuvem com o Aspose.Imaging?**  
+Sim, o Aspose.Imaging oferece suporte a ambientes de nuvem, permitindo a integração em diversas plataformas SaaS.
+
 ## Recursos
 - [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - [Baixar Aspose.Imaging](https://releases.aspose.com/imaging/net/)

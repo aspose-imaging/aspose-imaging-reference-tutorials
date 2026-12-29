@@ -130,16 +130,21 @@ Je beheerst nu alfa-blending met Aspose.Imaging voor .NET! Deze krachtige functi
 - Ontdek andere Aspose.Imaging-functies zoals het bijsnijden of vergroten of verkleinen van afbeeldingen.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Imaging?** 
-   Een uitgebreide .NET-bibliotheek voor beeldverwerking, inclusief formaatconversie en -manipulatie.
-2. **Kan ik deze code gebruiken in een commercieel project?**
-   Ja, maar zorg ervoor dat u de juiste licentie van Aspose heeft.
-3. **Hoe ga ik om met afbeeldingen van verschillende formaten tijdens het blenden?**
-   Pas de grootte van de overlay of achtergrond aan, zodat deze overeenkomt met de afmetingen voordat u gaat blenden.
-4. **Welke bestandsformaten ondersteunt Aspose.Imaging?**
-   Het ondersteunt een breed scala aan bestanden, waaronder JPEG, PNG, BMP en nog veel meer.
-5. **Is alfa-blending arbeidsintensief?**
-   Het hangt af van de afbeeldingsgrootte; optimaliseer door de grootte van de afbeeldingen aan te passen indien mogelijk.
+
+**Wat is Aspose.Imaging?**  
+Een uitgebreide .NET-bibliotheek voor beeldverwerking, inclusief formaatconversie en -manipulatie.
+
+**Kan ik deze code gebruiken in een commercieel project?**  
+Ja, maar zorg ervoor dat u de juiste licentie van Aspose heeft.
+
+**Hoe ga ik om met afbeeldingen van verschillende formaten tijdens het blenden?**  
+Pas de grootte van de overlay of achtergrond aan, zodat deze overeenkomt met de afmetingen voordat u gaat blenden.
+
+**Welke bestandsformaten ondersteunt Aspose.Imaging?**  
+Het ondersteunt een breed scala aan bestanden, waaronder JPEG, PNG, BMP en nog veel meer.
+
+**Is alfa-blending arbeidsintensief?**  
+Het hangt af van de afbeeldingsgrootte; optimaliseer door de grootte van de afbeeldingen aan te passen indien mogelijk.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/imaging/net/)

@@ -200,20 +200,20 @@ Nauczyłeś się, jak ładować i konwertować obrazy WebP za pomocą Aspose.Ima
 
 ## Sekcja FAQ
 
-1. **Jaka jest zaleta korzystania z formatu WebP?**
-   - Format WebP zapewnia doskonałą kompresję, zmniejszając rozmiar plików bez utraty jakości.
+**Jaka jest zaleta korzystania z formatu WebP?**  
+Format WebP zapewnia doskonałą kompresję, zmniejszając rozmiar plików bez utraty jakości.
 
-2. **Jak uzyskać bezpłatną licencję na Aspose.Imaging?**
-   - Poproś o tymczasową licencję od [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/).
+**Jak uzyskać bezpłatną licencję na Aspose.Imaging?**  
+Poproś o tymczasową licencję od [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **Czy Aspose.Imaging obsługuje inne formaty obrazów poza WebP i GIF?**
-   - Tak, obsługuje wiele formatów, w tym JPEG, PNG, BMP, TIFF i inne.
+**Czy Aspose.Imaging obsługuje inne formaty obrazów poza WebP i GIF?**  
+Tak, obsługuje wiele formatów, w tym JPEG, PNG, BMP, TIFF i inne.
 
-4. **Co powinienem zrobić, jeśli moja aplikacja ulegnie awarii podczas przetwarzania obrazu?**
-   - Zapewnij właściwe zarządzanie pamięcią za pomocą `using` i sprawdź, czy w kodzie nie występują wyjątki.
+**Co powinienem zrobić, jeśli moja aplikacja ulegnie awarii podczas przetwarzania obrazu?**  
+Zapewnij właściwe zarządzanie pamięcią za pomocą `using` i sprawdź, czy w kodzie nie występują wyjątki.
 
-5. **Jak mogę zwiększyć szybkość konwersji obrazów za pomocą Aspose.Imaging?**
-   - Wykorzystaj przetwarzanie wsadowe i operacje asynchroniczne w celu zwiększenia wydajności.
+**Jak mogę zwiększyć szybkość konwersji obrazów za pomocą Aspose.Imaging?**  
+Wykorzystaj przetwarzanie wsadowe i operacje asynchroniczne w celu zwiększenia wydajności.
 
 ## Zasoby
 

@@ -157,20 +157,20 @@ try (JpegImage image = (JpegImage) Image.load(dataDir + "aspose-logo.jpg")) {
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Imaging for Java？**
-   - 按照“设置”部分中的 Maven 或 Gradle 设置说明进行操作。
+**如何安装 Aspose.Imaging for Java？**  
+按照“设置”部分中的 Maven 或 Gradle 设置说明进行操作。
 
-2. **我可以将 Aspose.Imaging 与其他图像格式一起使用吗？**
-   - 是的，Aspose.Imaging 支持除 JPEG 之外的多种格式。
+**我可以将 Aspose.Imaging 与其他图像格式一起使用吗？**  
+是的，Aspose.Imaging 支持除 JPEG 之外的多种格式。
 
-3. **如果图像无法正确自动旋转，我该怎么办？**
-   - 验证 EXIF 方向数据是否存在且正确；如有必要，请手动设置旋转角度。
+**如果图像无法正确自动旋转，我该怎么办？**  
+验证 EXIF 方向数据是否存在且正确；如有必要，请手动设置旋转角度。
 
-4. **同时处理图像的数量是否有限制？**
-   - 没有具体的限制，但请确保您的系统资源足以进行并发处理。
+**同时处理图像的数量是否有限制？**  
+没有具体的限制，但请确保您的系统资源足以进行并发处理。
 
-5. **如何获得临时执照？**
-   - 访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 以获取获取说明。
+**如何获得临时执照？**  
+访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 以获取获取说明。
 
 ## 资源
 

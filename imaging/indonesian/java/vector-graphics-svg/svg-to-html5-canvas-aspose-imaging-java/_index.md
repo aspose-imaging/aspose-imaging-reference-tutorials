@@ -142,20 +142,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengonversi file SVG k
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging untuk Java?**
-   - Pustaka lengkap untuk pemrosesan gambar di Java, menawarkan dukungan untuk berbagai format gambar.
-   
-2. **Bagaimana cara mendapatkan lisensi untuk Aspose.Imaging?**
-   - Mulailah dengan uji coba gratis atau minta lisensi sementara; opsi pembelian tersedia di situs web mereka.
+**Apa itu Aspose.Imaging untuk Java?**  
+Pustaka lengkap untuk pemrosesan gambar di Java, menawarkan dukungan untuk berbagai format gambar.
 
-3. **Bisakah saya mengonversi jenis file lain menggunakan Aspose.Imaging?**
-   - Ya, ia mendukung banyak format selain SVG dan kanvas HTML5.
+**Bagaimana cara mendapatkan lisensi untuk Aspose.Imaging?**  
+Mulailah dengan uji coba gratis atau minta lisensi sementara; opsi pembelian tersedia di situs web mereka.
 
-4. **Apa persyaratan sistem untuk menggunakan Aspose.Imaging?**
-   - Versi Java yang kompatibel (JDK) dan lingkungan pengembangan yang mampu menjalankan kode Anda.
+**Bisakah saya mengonversi jenis file lain menggunakan Aspose.Imaging?**  
+Ya, ia mendukung banyak format selain SVG dan kanvas HTML5.
 
-5. **Bagaimana saya dapat memecahkan masalah umum dengan konversi gambar?**
-   - Tinjau pesan kesalahan, pastikan jalur file yang benar, dan lihat dokumentasi atau forum Aspose.Imaging.
+**Apa persyaratan sistem untuk menggunakan Aspose.Imaging?**  
+Versi Java yang kompatibel (JDK) dan lingkungan pengembangan yang mampu menjalankan kode Anda.
+
+**Bagaimana saya dapat memecahkan masalah umum dengan konversi gambar?**  
+Tinjau pesan kesalahan, pastikan jalur file yang benar, dan lihat dokumentasi atau forum Aspose.Imaging.
 
 ## Sumber daya
 

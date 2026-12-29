@@ -148,16 +148,21 @@ Bu kılavuzu takip ederek, AdobeDeflate sıkıştırması ile Aspose.Imaging for
 Bu teknikleri uygulamaya hazır mısınız? Bunları projelerinize uygulamayı deneyin ve faydalarını ilk elden görün!
 
 ## SSS Bölümü
-1. **AdobeDeflate Sıkıştırma Nedir?**
-   - Lempel-Ziv-Welch (LZW) sıkıştırma ve çalışma uzunluğu kodlamasının bir kombinasyonunu kullanarak kaliteyi korurken TIFF dosya boyutlarını küçültmek için bir yöntem.
-2. **Aspose.Imaging'i diğer görüntü formatlarıyla birlikte kullanabilir miyim?**
-   - Evet, Aspose.Imaging JPEG, PNG, BMP, GIF ve daha fazlası dahil olmak üzere çok çeşitli görüntü formatlarını destekler.
-3. **Aspose.Imaging'in ücretsiz deneme sürümüne nasıl başlayabilirim?**
-   - Ücretsiz sürümü şu adresten indirin: [Aspose Sürüm Sayfası](https://releases.aspose.com/imaging/net/).
-4. **.NET uygulamalarında Aspose.Imaging'i kullanmak için en iyi uygulamalar nelerdir?**
-   - Belleği etkin bir şekilde yönetmek ve .NET'in eşzamansız işleme yeteneklerinden yararlanmak için görüntü nesnelerini her zaman elden çıkarın.
-5. **Aspose.Imaging hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/imaging/net/) Ayrıntılı kılavuzlar ve örnekler için.
+
+**AdobeDeflate Sıkıştırma Nedir?**  
+Lempel-Ziv-Welch (LZW) sıkıştırma ve çalışma uzunluğu kodlamasının bir kombinasyonunu kullanarak kaliteyi korurken TIFF dosya boyutlarını küçültmek için bir yöntem.
+
+**Aspose.Imaging'i diğer görüntü formatlarıyla birlikte kullanabilir miyim?**  
+Evet, Aspose.Imaging JPEG, PNG, BMP, GIF ve daha fazlası dahil olmak üzere çok çeşitli görüntü formatlarını destekler.
+
+**Aspose.Imaging'in ücretsiz deneme sürümüne nasıl başlayabilirim?**  
+Ücretsiz sürümü şu adresten indirin: [Aspose Sürüm Sayfası](https://releases.aspose.com/imaging/net/).
+
+**.NET uygulamalarında Aspose.Imaging'i kullanmak için en iyi uygulamalar nelerdir?**  
+Belleği etkin bir şekilde yönetmek ve .NET'in eşzamansız işleme yeteneklerinden yararlanmak için görüntü nesnelerini her zaman elden çıkarın.
+
+**Aspose.Imaging hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/imaging/net/) Ayrıntılı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeler:** [Daha fazla bilgi edin](https://reference.aspose.com/imaging/net/)

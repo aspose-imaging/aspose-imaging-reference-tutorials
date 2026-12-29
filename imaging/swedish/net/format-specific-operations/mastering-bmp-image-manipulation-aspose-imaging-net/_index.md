@@ -187,20 +187,20 @@ Som nästa steg, utforska mer avancerade funktioner i [officiell dokumentation](
 
 ## FAQ-sektion
 
-1. **Hur kan jag ändra färgdjupet på mina BMP-bilder?**
-   - Justera `BitsPerPixel` din egendom `BmpOptions`.
+**Hur kan jag ändra färgdjupet på mina BMP-bilder?**  
+Justera `BitsPerPixel` din egendom `BmpOptions`.
 
-2. **Kan jag rita komplexa former med Aspose.Imaging?**
-   - Ja, använd `GraphicsPath` att kombinera flera former till komplexa figurer.
+**Kan jag rita komplexa former med Aspose.Imaging?**  
+Ja, använd `GraphicsPath` att kombinera flera former till komplexa figurer.
 
-3. **Vilka är några vanliga problem när man använder HatchBrush?**
-   - Se till att penselstilar och färger är korrekt inställda för att undvika oväntade resultat.
+**Vilka är några vanliga problem när man använder HatchBrush?**  
+Se till att penselstilar och färger är korrekt inställda för att undvika oväntade resultat.
 
-4. **Hur hanterar jag minne effektivt med stora bilder?**
-   - Kassera bildobjekt omedelbart efter bearbetning för att frigöra resurser.
+**Hur hanterar jag minne effektivt med stora bilder?**  
+Kassera bildobjekt omedelbart efter bearbetning för att frigöra resurser.
 
-5. **Är Aspose.Imaging lämplig för realtidsapplikationer?**
-   - Även om den är kraftfull beror prestandan på systemets kapacitet och bildens komplexitet.
+**Är Aspose.Imaging lämplig för realtidsapplikationer?**  
+Även om den är kraftfull beror prestandan på systemets kapacitet och bildens komplexitet.
 
 ## Resurser
 

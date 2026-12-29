@@ -127,16 +127,20 @@ Készen állsz a megvalósításra? Merülj el az Aspose.Imaging világában, é
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Imaging for .NET-et?**
-   - Ez egy hatékony képfeldolgozó könyvtár, amely lehetővé teszi a képek betöltését, szerkesztését és mentését különféle formátumokban.
-2. **Használhatom az Aspose.Imaging programot licenc vásárlása nélkül?**
-   - Igen, ingyenes próbaverzióval tesztelheti a funkcióit.
-3. **Az Aspose.Imaging minden képformátumot támogat?**
-   - Támogatja a leggyakoribb formátumokat, mint például a JPEG, PNG, GIF, BMP és egyebek.
-4. **Hogyan kezeljem hatékonyan a nagyméretű képeket?**
-   - Kisebb tételekben dolgozzon fel, és biztosítsa a megfelelő erőforrás-gazdálkodást.
-5. **Hol találok további forrásokat az Aspose.Imaging for .NET-hez?**
-   - Nézd meg a [Aspose dokumentáció](https://reference.aspose.com/imaging/net/) és a közösségi fórumaikon.
+**Mire használják az Aspose.Imaging for .NET-et?**  
+Ez egy hatékony képfeldolgozó könyvtár, amely lehetővé teszi a képek betöltését, szerkesztését és mentését különféle formátumokban.
+
+**Használhatom az Aspose.Imaging programot licenc vásárlása nélkül?**  
+Igen, ingyenes próbaverzióval tesztelheti a funkcióit.
+
+**Az Aspose.Imaging minden képformátumot támogat?**  
+Támogatja a leggyakoribb formátumokat, mint például a JPEG, PNG, GIF, BMP és egyebek.
+
+**Hogyan kezeljem hatékonyan a nagyméretű képeket?**  
+Kisebb tételekben dolgozzon fel, és biztosítsa a megfelelő erőforrás-gazdálkodást.
+
+**Hol találok további forrásokat az Aspose.Imaging for .NET-hez?**  
+Nézd meg a [Aspose dokumentáció](https://reference.aspose.com/imaging/net/) és a közösségi fórumaikon.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/imaging/net/)

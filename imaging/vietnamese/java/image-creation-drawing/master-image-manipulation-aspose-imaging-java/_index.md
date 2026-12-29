@@ -181,20 +181,20 @@ Xin chúc mừng! Bạn đã học cách tải, thao tác và lưu hình ảnh b
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Imaging cho Java?**
-   - Thêm phụ thuộc Maven/Gradle hoặc tải xuống trực tiếp từ [trang phát hành](https://releases.aspose.com/imaging/java/).
+**Làm thế nào để cài đặt Aspose.Imaging cho Java?**  
+Thêm phụ thuộc Maven/Gradle hoặc tải xuống trực tiếp từ [trang phát hành](https://releases.aspose.com/imaging/java/).
 
-2. **Tôi có thể sử dụng Aspose.Imaging trong dự án thương mại không?**
-   - Có, nhưng bạn sẽ cần phải mua giấy phép.
+**Tôi có thể sử dụng Aspose.Imaging trong dự án thương mại không?**  
+Có, nhưng bạn sẽ cần phải mua giấy phép.
 
-3. **Aspose.Imaging có tương thích với tất cả các phiên bản Java không?**
-   - Nó thường tương thích với JDK hiện đại; hãy kiểm tra tài liệu để biết các yêu cầu cụ thể.
+**Aspose.Imaging có tương thích với tất cả các phiên bản Java không?**  
+Nó thường tương thích với JDK hiện đại; hãy kiểm tra tài liệu để biết các yêu cầu cụ thể.
 
-4. **Aspose.Imaging hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ hơn 50 định dạng hình ảnh bao gồm JPEG, PNG, TIFF, v.v.
+**Aspose.Imaging hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ hơn 50 định dạng hình ảnh bao gồm JPEG, PNG, TIFF, v.v.
 
-5. **Tôi có thể nhận được trợ giúp như thế nào nếu gặp vấn đề?**
-   - Thăm nom [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14) để được hỗ trợ và tư vấn từ cộng đồng.
+**Tôi có thể nhận được trợ giúp như thế nào nếu gặp vấn đề?**  
+Thăm nom [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14) để được hỗ trợ và tư vấn từ cộng đồng.
 
 ## Tài nguyên
 

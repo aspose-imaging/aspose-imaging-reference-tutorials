@@ -155,20 +155,20 @@ Bir sonraki adımı atın ve bu çözümü projelerinize uygulamaya hemen başla
 
 ## SSS Bölümü
 
-1. **Çerçeveleri başka formatlarda kaydedebilir miyim?**
-   - Evet, Aspose.Imaging, ilgili formatları kullanarak JPEG, BMP, GIF vb. gibi çok çeşitli formatları destekler. `ImageOptions`.
+**Çerçeveleri başka formatlarda kaydedebilir miyim?**  
+Evet, Aspose.Imaging, ilgili formatları kullanarak JPEG, BMP, GIF vb. gibi çok çeşitli formatları destekler. `ImageOptions`.
 
-2. **Ya TIFF dosyam çok büyükse?**
-   - Görüntüyü daha küçük parçalara bölerek işlemeyi veya ortamınızın bellek ayarlarını iyileştirmeyi düşünün.
+**Ya TIFF dosyam çok büyükse?**  
+Görüntüyü daha küçük parçalara bölerek işlemeyi veya ortamınızın bellek ayarlarını iyileştirmeyi düşünün.
 
-3. **Aspose.Imaging kullanırken farklı .NET sürümleri arasında performans farkı var mı?**
-   - Performans değişebilir; en iyi yapılandırmayı belirlemek için kendi kurulumunuzda test yapmanız önerilir.
+**Aspose.Imaging kullanırken farklı .NET sürümleri arasında performans farkı var mı?**  
+Performans değişebilir; en iyi yapılandırmayı belirlemek için kendi kurulumunuzda test yapmanız önerilir.
 
-4. **Gömülü renk profilleri içeren TIFF dosyalarını nasıl işlerim?**
-   - Aspose.Imaging, işleme sırasında renk profillerini korur, bu nedenle kaydedilen PNG'lerde bozulmadan kalmaları gerekir.
+**Gömülü renk profilleri içeren TIFF dosyalarını nasıl işlerim?**  
+Aspose.Imaging, işleme sırasında renk profillerini korur, bu nedenle kaydedilen PNG'lerde bozulmadan kalmaları gerekir.
 
-5. **Bu kütüphaneyi web uygulamalarımda kullanabilir miyim?**
-   - Evet, Aspose.Imaging, ASP.NET projelerinde kullanılabilir ve görüntü verilerinin sunucu tarafında düzgün bir şekilde işlenmesini sağlar.
+**Bu kütüphaneyi web uygulamalarımda kullanabilir miyim?**  
+Evet, Aspose.Imaging, ASP.NET projelerinde kullanılabilir ve görüntü verilerinin sunucu tarafında düzgün bir şekilde işlenmesini sağlar.
 
 ## Kaynaklar
 

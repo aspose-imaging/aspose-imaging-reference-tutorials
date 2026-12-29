@@ -127,16 +127,21 @@ W tym samouczku pokazano, jak rysować i zapisywać tekst w grafice EMF przy uż
 Gotowy do rozpoczęcia? Spróbuj wdrożyć to rozwiązanie w swoim następnym projekcie!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Imaging dla .NET?**
-   - Zainstaluj za pomocą interfejsu wiersza poleceń .NET, Menedżera pakietów lub interfejsu użytkownika NuGet, jak opisano powyżej.
-2. **Czy mogę używać Aspose.Imaging bez licencji?**
-   - Tak, z ograniczeniami. Rozważ tymczasową lub pełną licencję na rozszerzone funkcje.
-3. **Do czego służą pliki EMF?**
-   - Pliki EMF to formaty grafiki wektorowej powszechnie stosowane w środowiskach Windows do drukowania wysokiej jakości obrazów i dokumentów.
-4. **Jak mogę zmienić kolor tekstu podczas rysowania na grafice EMF?**
-   - Użyj `Color` parametr w ramach `DrawString()` metoda umożliwiająca określenie pożądanego koloru.
-5. **Jakie są wskazówki dotyczące wydajności korzystania z Aspose.Imaging?**
-   - Zoptymalizuj ustawienia rozdzielczości, zarządzaj pamięcią poprzez prawidłowe rozmieszczanie obiektów i rozważ przetwarzanie wsadowe w przypadku dużych zadań.
+
+**Jak zainstalować Aspose.Imaging dla .NET?**  
+Zainstaluj za pomocą interfejsu wiersza poleceń .NET, Menedżera pakietów lub interfejsu użytkownika NuGet, jak opisano powyżej.
+
+**Czy mogę używać Aspose.Imaging bez licencji?**  
+Tak, z ograniczeniami. Rozważ tymczasową lub pełną licencję na rozszerzone funkcje.
+
+**Do czego służą pliki EMF?**  
+Pliki EMF to formaty grafiki wektorowej powszechnie stosowane w środowiskach Windows do drukowania wysokiej jakości obrazów i dokumentów.
+
+**Jak mogę zmienić kolor tekstu podczas rysowania na grafice EMF?**  
+Użyj `Color` parametr w ramach `DrawString()` metoda umożliwiająca określenie pożądanego koloru.
+
+**Jakie są wskazówki dotyczące wydajności korzystania z Aspose.Imaging?**  
+Zoptymalizuj ustawienia rozdzielczości, zarządzaj pamięcią poprzez prawidłowe rozmieszczanie obiektów i rozważ przetwarzanie wsadowe w przypadku dużych zadań.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/imaging/net/)

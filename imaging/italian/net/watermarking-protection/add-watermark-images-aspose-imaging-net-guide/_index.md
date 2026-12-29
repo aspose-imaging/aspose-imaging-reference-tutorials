@@ -136,16 +136,21 @@ Seguendo questa guida, hai imparato come aggiungere filigrane alle immagini util
 - Integrare la filigrana in un flusso di lavoro automatizzato.
 
 ## Sezione FAQ (H2)
-1. **Posso usare un font personalizzato per le filigrane?**
-   - Sì, assicurati che il font personalizzato sia installato sul tuo computer per evitare errori durante il rendering.
-2. **Come posso modificare l'opacità della mia filigrana?**
-   - Regolare il `Opacity` proprietà del `SolidBrush` oggetto utilizzato per disegnare il testo.
-3. **È possibile aggiungere un logo come filigrana al posto del testo?**
-   - Certamente, utilizza un'immagine per la filigrana, caricandola e utilizzando operazioni grafiche per posizionarla sull'immagine principale.
-4. **Posso applicare filigrane a più immagini contemporaneamente?**
-   - Sì, esegui un ciclo in una directory di immagini e applica la stessa logica a ogni iterazione.
-5. **Cosa devo fare se la mia filigrana appare distorta?**
-   - Controllare le impostazioni DPI o utilizzare font vettoriali per una resa più nitida su immagini di diverse dimensioni.
+
+**Posso usare un font personalizzato per le filigrane?**  
+Sì, assicurati che il font personalizzato sia installato sul tuo computer per evitare errori durante il rendering.
+
+**Come posso modificare l'opacità della mia filigrana?**  
+Regolare il `Opacity` proprietà del `SolidBrush` oggetto utilizzato per disegnare il testo.
+
+**È possibile aggiungere un logo come filigrana al posto del testo?**  
+Certamente, utilizza un'immagine per la filigrana, caricandola e utilizzando operazioni grafiche per posizionarla sull'immagine principale.
+
+**Posso applicare filigrane a più immagini contemporaneamente?**  
+Sì, esegui un ciclo in una directory di immagini e applica la stessa logica a ogni iterazione.
+
+**Cosa devo fare se la mia filigrana appare distorta?**  
+Controllare le impostazioni DPI o utilizzare font vettoriali per una resa più nitida su immagini di diverse dimensioni.
 
 ## Risorse
 - [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/net/)

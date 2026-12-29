@@ -138,20 +138,20 @@ Sie sollten nun ein solides Verständnis dafür haben, wie Sie TIFF-Bilder laden
 
 ## FAQ-Bereich
 
-1. **Was ist der primäre Anwendungsfall für das Speichern von TIFF-Frames als PNGs?**
-   - Ideal für Szenarien, die eine individuelle Frameanalyse oder -anzeige erfordern, wie etwa medizinische Bildgebung und Dokumentenverwaltung.
+**Was ist der primäre Anwendungsfall für das Speichern von TIFF-Frames als PNGs?**  
+Ideal für Szenarien, die eine individuelle Frameanalyse oder -anzeige erfordern, wie etwa medizinische Bildgebung und Dokumentenverwaltung.
 
-2. **Wie verwalte ich große TIFF-Dateien effizient mit Aspose.Imaging?**
-   - Verwenden Sie die Stapelverarbeitung und optimieren Sie die Speichernutzung durch Ausnutzen von Try-with-Resources.
+**Wie verwalte ich große TIFF-Dateien effizient mit Aspose.Imaging?**  
+Verwenden Sie die Stapelverarbeitung und optimieren Sie die Speichernutzung durch Ausnutzen von Try-with-Resources.
 
-3. **Kann ich die PNG-Ausgabequalität beim Speichern von Frames anpassen?**
-   - Ja, anpassen `PngOptions` Einstellungen zur Feinabstimmung der Komprimierung und Bildqualität.
+**Kann ich die PNG-Ausgabequalität beim Speichern von Frames anpassen?**  
+Ja, anpassen `PngOptions` Einstellungen zur Feinabstimmung der Komprimierung und Bildqualität.
 
-4. **Ist es möglich, die TIFF-Frame-Extraktion für Massendateien zu automatisieren?**
-   - Natürlich können Sie Stapelverarbeitungen mit den robusten APIs von Aspose.Imaging skripten.
+**Ist es möglich, die TIFF-Frame-Extraktion für Massendateien zu automatisieren?**  
+Natürlich können Sie Stapelverarbeitungen mit den robusten APIs von Aspose.Imaging skripten.
 
-5. **Wie erhalte ich eine temporäre Lizenz für Aspose.Imaging?**
-   - Besuchen [Seite „Temporäre Lizenz“ von Aspose](https://purchase.aspose.com/temporary-license/) um sich zu bewerben und schnell loszulegen.
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Imaging?**  
+Besuchen [Seite „Temporäre Lizenz“ von Aspose](https://purchase.aspose.com/temporary-license/) um sich zu bewerben und schnell loszulegen.
 
 ## Ressourcen
 

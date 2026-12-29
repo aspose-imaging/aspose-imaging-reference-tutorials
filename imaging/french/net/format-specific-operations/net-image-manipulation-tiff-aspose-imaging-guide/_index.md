@@ -157,16 +157,20 @@ Vous maîtrisez désormais les bases du chargement, de la conversion et de l'ali
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging pour .NET ?**
-   - Il s'agit d'une bibliothèque pour le traitement complet des images, y compris la conversion et la manipulation des formats.
-2. **Puis-je utiliser Aspose.Imaging à des fins commerciales ?**
-   - Oui, achetez une licence pour l'utiliser à des fins commerciales sans restrictions.
-3. **Comment gérer les images volumineuses avec Aspose.Imaging ?**
-   - Optimisez l’utilisation de la mémoire en supprimant les objets et en envisageant le traitement par lots.
-4. **Existe-t-il un support pour d’autres formats d’image en plus du TIFF ?**
-   - Absolument ! Aspose.Imaging prend en charge différents formats, notamment JPEG, PNG, BMP, etc.
-5. **Que se passe-t-il si les résolutions ne s'alignent pas parfaitement après l'appel ? `AlignResolutions()`?**
-   - Vérifiez les propriétés de votre fichier d'entrée et assurez-vous qu'il répond aux exigences de base ; consultez le forum d'assistance pour les problèmes complexes.
+**Qu'est-ce qu'Aspose.Imaging pour .NET ?**  
+Il s'agit d'une bibliothèque pour le traitement complet des images, y compris la conversion et la manipulation des formats.
+
+**Puis-je utiliser Aspose.Imaging à des fins commerciales ?**  
+Oui, achetez une licence pour l'utiliser à des fins commerciales sans restrictions.
+
+**Comment gérer les images volumineuses avec Aspose.Imaging ?**  
+Optimisez l’utilisation de la mémoire en supprimant les objets et en envisageant le traitement par lots.
+
+**Existe-t-il un support pour d’autres formats d’image en plus du TIFF ?**  
+Absolument ! Aspose.Imaging prend en charge différents formats, notamment JPEG, PNG, BMP, etc.
+
+**Que se passe-t-il si les résolutions ne s'alignent pas parfaitement après l'appel ? `AlignResolutions()`?**  
+Vérifiez les propriétés de votre fichier d'entrée et assurez-vous qu'il répond aux exigences de base ; consultez le forum d'assistance pour les problèmes complexes.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/imaging/net/)

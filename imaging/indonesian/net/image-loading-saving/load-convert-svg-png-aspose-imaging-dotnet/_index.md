@@ -135,16 +135,21 @@ Anda kini telah menguasai dasar-dasar memuat dan mengonversi gambar SVG mengguna
 Cobalah menerapkan solusi ini dalam proyek Anda hari ini dan lihat bagaimana solusi ini menyederhanakan penanganan gambar SVG!
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani file SVG besar dengan Aspose.Imaging?**
-   - Gunakan praktik manajemen memori yang efisien, seperti membuang benda segera setelah digunakan.
-2. **Bisakah Aspose.Imaging mengonversi format vektor lainnya?**
-   - Ya, ini mendukung berbagai format termasuk EMF dan WMF.
-3. **Apa batasan lisensi untuk Aspose.Imaging?**
-   - Uji coba gratis memiliki batasan; lisensi yang dibeli atau sementara menghapus batasan ini.
-4. **Bagaimana cara mengoptimalkan kualitas keluaran PNG?**
-   - Menyesuaikan `PngOptions` pengaturan seperti resolusi dan kedalaman warna sesuai kebutuhan.
-5. **Apakah ada dukungan untuk pemrosesan gambar secara batch?**
-   - Ya, Anda dapat mengotomatiskan konversi menggunakan loop dan paralelisme tugas di .NET.
+
+**Bagaimana cara menangani file SVG besar dengan Aspose.Imaging?**  
+Gunakan praktik manajemen memori yang efisien, seperti membuang benda segera setelah digunakan.
+
+**Bisakah Aspose.Imaging mengonversi format vektor lainnya?**  
+Ya, ini mendukung berbagai format termasuk EMF dan WMF.
+
+**Apa batasan lisensi untuk Aspose.Imaging?**  
+Uji coba gratis memiliki batasan; lisensi yang dibeli atau sementara menghapus batasan ini.
+
+**Bagaimana cara mengoptimalkan kualitas keluaran PNG?**  
+Menyesuaikan `PngOptions` pengaturan seperti resolusi dan kedalaman warna sesuai kebutuhan.
+
+**Apakah ada dukungan untuk pemrosesan gambar secara batch?**  
+Ya, Anda dapat mengotomatiskan konversi menggunakan loop dan paralelisme tugas di .NET.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/)

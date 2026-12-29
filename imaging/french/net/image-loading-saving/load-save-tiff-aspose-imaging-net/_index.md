@@ -135,16 +135,21 @@ Vous avez maintenant appris à tirer parti **Aspose.Imaging pour .NET** Pour cha
 Expérimentez avec différents formats d'image pris en charge par Aspose.Imaging ou approfondissez ses fonctionnalités avancées telles que la transformation d'image et la manipulation des métadonnées.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Imaging pour .NET ?**
-   - Une bibliothèque qui permet aux développeurs de gérer efficacement les images dans les applications .NET.
-2. **Comment gérer des fichiers TIFF volumineux avec cette bibliothèque ?**
-   - Utilisez les méthodes de streaming fournies par la bibliothèque pour traiter efficacement les images volumineuses.
-3. **Puis-je modifier les métadonnées de l’image à l’aide d’Aspose.Imaging ?**
-   - Oui, il fournit des options complètes pour la lecture et l’édition des métadonnées.
-4. **Existe-t-il un support pour d’autres formats d’image en plus du TIFF ?**
-   - Absolument ! Aspose.Imaging prend en charge une large gamme de formats, notamment JPEG, PNG, BMP, etc.
-5. **Quelles sont les exigences de licence pour utiliser Aspose.Imaging ?**
-   - Une licence temporaire est disponible à des fins d'évaluation et une utilisation complète nécessite l'achat d'une licence.
+
+**Qu'est-ce qu'Aspose.Imaging pour .NET ?**  
+Une bibliothèque qui permet aux développeurs de gérer efficacement les images dans les applications .NET.
+
+**Comment gérer des fichiers TIFF volumineux avec cette bibliothèque ?**  
+Utilisez les méthodes de streaming fournies par la bibliothèque pour traiter efficacement les images volumineuses.
+
+**Puis-je modifier les métadonnées de l’image à l’aide d’Aspose.Imaging ?**  
+Oui, il fournit des options complètes pour la lecture et l’édition des métadonnées.
+
+**Existe-t-il un support pour d’autres formats d’image en plus du TIFF ?**  
+Absolument ! Aspose.Imaging prend en charge une large gamme de formats, notamment JPEG, PNG, BMP, etc.
+
+**Quelles sont les exigences de licence pour utiliser Aspose.Imaging ?**  
+Une licence temporaire est disponible à des fins d'évaluation et une utilisation complète nécessite l'achat d'une licence.
 
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

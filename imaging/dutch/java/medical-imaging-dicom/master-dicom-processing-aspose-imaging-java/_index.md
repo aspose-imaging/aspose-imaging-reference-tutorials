@@ -148,20 +148,20 @@ Neem de stap en probeer deze oplossing vandaag nog uit!
 
 ## FAQ-sectie
 
-1. **Wat is DICOM?**
-   - DICOM staat voor Digital Imaging and Communications in Medicine, een standaard voor het verwerken, opslaan, afdrukken en verzenden van informatie in medische beeldvorming.
+**Wat is DICOM?**  
+DICOM staat voor Digital Imaging and Communications in Medicine, een standaard voor het verwerken, opslaan, afdrukken en verzenden van informatie in medische beeldvorming.
 
-2. **Hoe ga ik aan de slag met Aspose.Imaging voor Java?**
-   - Begin met het downloaden van de bibliotheek van de officiële [Aspose.Imaging releasepagina](https://releases.aspose.com/imaging/java/) en volg de bovenstaande installatie-instructies.
+**Hoe ga ik aan de slag met Aspose.Imaging voor Java?**  
+Begin met het downloaden van de bibliotheek van de officiële [Aspose.Imaging releasepagina](https://releases.aspose.com/imaging/java/) en volg de bovenstaande installatie-instructies.
 
-3. **Kan ik andere afbeeldingformaten verwerken met Aspose.Imaging?**
-   - Ja, Aspose.Imaging ondersteunt een breed scala aan afbeeldingsformaten naast DICOM, waaronder JPEG, PNG, GIF, TIFF en meer.
+**Kan ik andere afbeeldingformaten verwerken met Aspose.Imaging?**  
+Ja, Aspose.Imaging ondersteunt een breed scala aan afbeeldingsformaten naast DICOM, waaronder JPEG, PNG, GIF, TIFF en meer.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het laden van DICOM-afbeeldingen?**
-   - Controleer of het bestandspad correct is en of u de juiste leesmachtigingen voor de DICOM-bestanden hebt.
+**Wat zijn enkele veelvoorkomende problemen bij het laden van DICOM-afbeeldingen?**  
+Controleer of het bestandspad correct is en of u de juiste leesmachtigingen voor de DICOM-bestanden hebt.
 
-5. **Hoe optimaliseer ik de prestaties van Aspose.Imaging?**
-   - Maak gebruik van efficiënte geheugenbeheerpraktijken en overweeg om taken gelijktijdig te verwerken om de prestaties te verbeteren.
+**Hoe optimaliseer ik de prestaties van Aspose.Imaging?**  
+Maak gebruik van efficiënte geheugenbeheerpraktijken en overweeg om taken gelijktijdig te verwerken om de prestaties te verbeteren.
 
 ## Bronnen
 

@@ -168,20 +168,20 @@ Sonraki adımlar arasında Aspose.Imaging'in daha gelişmiş özelliklerini keş
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging ile farklı görüntü formatlarını nasıl işlerim?**
-   - Aspose.Imaging çok çeşitli formatları destekler ve JPEG, PNG, BMP gibi formatlardaki görüntüleri yüklemenize ve kaydetmenize olanak tanır.
+**Aspose.Imaging ile farklı görüntü formatlarını nasıl işlerim?**  
+Aspose.Imaging çok çeşitli formatları destekler ve JPEG, PNG, BMP gibi formatlardaki görüntüleri yüklemenize ve kaydetmenize olanak tanır.
 
-2. **Aspose.Imaging for Java'yı bir web uygulamasında kullanabilir miyim?**
-   - Kesinlikle! Sunucu tarafındaki Java uygulamalarıyla kusursuz bir şekilde entegre olur.
+**Aspose.Imaging for Java'yı bir web uygulamasında kullanabilir miyim?**  
+Kesinlikle! Sunucu tarafındaki Java uygulamalarıyla kusursuz bir şekilde entegre olur.
 
-3. **Resim yüklemem başarısız olursa ne yapmalıyım?**
-   - Dosya yolunu kontrol edin ve uygulamanızın dosyaya erişmek için gerekli izinlere sahip olduğundan emin olun.
+**Resim yüklemem başarısız olursa ne yapmalıyım?**  
+Dosya yolunu kontrol edin ve uygulamanızın dosyaya erişmek için gerekli izinlere sahip olduğundan emin olun.
 
-4. **Toplu görüntü işleme desteği var mı?**
-   - Evet, birden fazla dosya arasında geçiş yapabilir ve toplu olarak işlemler uygulayabilirsiniz.
+**Toplu görüntü işleme desteği var mı?**  
+Evet, birden fazla dosya arasında geçiş yapabilir ve toplu olarak işlemler uygulayabilirsiniz.
 
-5. **Aspose.Imaging kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - Ziyaret edin [Aspose.Imaging GitHub Deposu](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) Kod örnekleri ve eğitimler için.
+**Aspose.Imaging kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Ziyaret edin [Aspose.Imaging GitHub Deposu](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) Kod örnekleri ve eğitimler için.
 
 ## Kaynaklar
 

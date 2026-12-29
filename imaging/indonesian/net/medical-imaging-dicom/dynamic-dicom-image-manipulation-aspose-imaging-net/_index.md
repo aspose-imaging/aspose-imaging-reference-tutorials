@@ -191,20 +191,20 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Cobalah menerapkan teknik
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.Imaging?**
-   - Mengunjungi [Halaman lisensi sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta lisensi evaluasi gratis.
+**Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.Imaging?**  
+Mengunjungi [Halaman lisensi sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta lisensi evaluasi gratis.
 
-2. **Bisakah saya menggambar bentuk khusus pada gambar DICOM dengan Aspose.Imaging?**
-   - Ya, Anda dapat membuat objek grafik khusus dan menentukan logika gambar Anda sendiri.
+**Bisakah saya menggambar bentuk khusus pada gambar DICOM dengan Aspose.Imaging?**  
+Ya, Anda dapat membuat objek grafik khusus dan menentukan logika gambar Anda sendiri.
 
-3. **Apa persyaratan sistem untuk menggunakan Aspose.Imaging?**
-   - Lingkungan .NET yang kompatibel (versi 3.1 atau lebih tinggi) diperlukan untuk menggunakan Aspose.Imaging secara efektif.
+**Apa persyaratan sistem untuk menggunakan Aspose.Imaging?**  
+Lingkungan .NET yang kompatibel (versi 3.1 atau lebih tinggi) diperlukan untuk menggunakan Aspose.Imaging secara efektif.
 
-4. **Bagaimana cara menangani file DICOM besar secara efisien dengan Aspose.Imaging?**
-   - Memanfaatkan metode pemrosesan streaming dan asinkron untuk mengelola penggunaan memori dengan lebih baik.
+**Bagaimana cara menangani file DICOM besar secara efisien dengan Aspose.Imaging?**  
+Memanfaatkan metode pemrosesan streaming dan asinkron untuk mengelola penggunaan memori dengan lebih baik.
 
-5. **Apakah mungkin untuk mengintegrasikan Aspose.Imaging dengan pustaka pencitraan lainnya?**
-   - Ya, Aspose.Imaging dapat dikombinasikan dengan alat pencitraan lain yang kompatibel dengan .NET untuk meningkatkan fungsionalitas.
+**Apakah mungkin untuk mengintegrasikan Aspose.Imaging dengan pustaka pencitraan lainnya?**  
+Ya, Aspose.Imaging dapat dikombinasikan dengan alat pencitraan lain yang kompatibel dengan .NET untuk meningkatkan fungsionalitas.
 
 ## Sumber daya
 

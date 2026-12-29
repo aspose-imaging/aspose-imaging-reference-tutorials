@@ -138,16 +138,20 @@ Teraz odkryłeś, jak wykorzystać Aspose.Imaging dla .NET do ustawiania niestan
 
 ## Sekcja FAQ
 
-1. **Jak rozpocząć korzystanie z Aspose.Imaging?**
-   - Zainstaluj za pomocą NuGet i skonfiguruj licencję zgodnie z opisem w tym przewodniku.
-2. **Czy mogę używać Aspose.Imaging do przetwarzania wsadowego obrazów?**
-   - Tak, obsługuje wydajne operacje wsadowe.
-3. **Jakie formaty obrazów są obsługiwane?**
-   - Szeroka gama obejmująca pliki JPEG, PNG, GIF, TIFF i inne.
-4. **Czy istnieje darmowa wersja Aspose.Imaging?**
-   - Możesz zacząć od 30-dniowego bezpłatnego okresu próbnego, aby sprawdzić funkcje.
-5. **Jak radzić sobie z dużymi plikami obrazów, nie napotykając problemów z pamięcią?**
-   - Wykorzystać `using` oświadczenia dotyczące prawidłowej utylizacji i rozważenie przetwarzania w częściach.
+**Jak rozpocząć korzystanie z Aspose.Imaging?**  
+Zainstaluj za pomocą NuGet i skonfiguruj licencję zgodnie z opisem w tym przewodniku.
+
+**Czy mogę używać Aspose.Imaging do przetwarzania wsadowego obrazów?**  
+Tak, obsługuje wydajne operacje wsadowe.
+
+**Jakie formaty obrazów są obsługiwane?**  
+Szeroka gama obejmująca pliki JPEG, PNG, GIF, TIFF i inne.
+
+**Czy istnieje darmowa wersja Aspose.Imaging?**  
+Możesz zacząć od 30-dniowego bezpłatnego okresu próbnego, aby sprawdzić funkcje.
+
+**Jak radzić sobie z dużymi plikami obrazów, nie napotykając problemów z pamięcią?**  
+Wykorzystać `using` oświadczenia dotyczące prawidłowej utylizacji i rozważenie przetwarzania w częściach.
 
 ## Zasoby
 - [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/)

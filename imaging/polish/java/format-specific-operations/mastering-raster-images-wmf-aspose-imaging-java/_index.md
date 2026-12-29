@@ -132,20 +132,20 @@ Dzięki temu samouczkowi nauczyłeś się, jak ładować i rysować obrazy rastr
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Imaging dla Java?**
-   - Solidna biblioteka przeznaczona do przetwarzania obrazów, oferująca szerokie wsparcie dla różnych formatów, w tym WMF.
+**Czym jest Aspose.Imaging dla Java?**  
+Solidna biblioteka przeznaczona do przetwarzania obrazów, oferująca szerokie wsparcie dla różnych formatów, w tym WMF.
 
-2. **Jak efektywnie obsługiwać duże obrazy?**
-   - Przed załadowaniem obrazów należy zoptymalizować ich rozmiary i ostrożnie zarządzać zasobami, aby zapobiec wyciekom pamięci.
+**Jak efektywnie obsługiwać duże obrazy?**  
+Przed załadowaniem obrazów należy zoptymalizować ich rozmiary i ostrożnie zarządzać zasobami, aby zapobiec wyciekom pamięci.
 
-3. **Czy mogę zintegrować Aspose.Imaging z innymi bibliotekami?**
-   - Tak, można ją bezproblemowo zintegrować z innymi bibliotekami Java w celu zwiększenia funkcjonalności.
+**Czy mogę zintegrować Aspose.Imaging z innymi bibliotekami?**  
+Tak, można ją bezproblemowo zintegrować z innymi bibliotekami Java w celu zwiększenia funkcjonalności.
 
-4. **Jakie typowe problemy występują podczas rysowania w WMF?**
-   - Sprawdź, czy ścieżki są poprawne i czy wszystkie zależności są poprawnie skonfigurowane.
+**Jakie typowe problemy występują podczas rysowania w WMF?**  
+Sprawdź, czy ścieżki są poprawne i czy wszystkie zależności są poprawnie skonfigurowane.
 
-5. **Gdzie mogę znaleźć więcej materiałów i pomocy?**
-   - Odwiedź [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/java/) Aby uzyskać szczegółowe przewodniki i uzyskać wsparcie na forach społecznościowych.
+**Gdzie mogę znaleźć więcej materiałów i pomocy?**  
+Odwiedź [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/java/) Aby uzyskać szczegółowe przewodniki i uzyskać wsparcie na forach społecznościowych.
 
 ## Zasoby
 

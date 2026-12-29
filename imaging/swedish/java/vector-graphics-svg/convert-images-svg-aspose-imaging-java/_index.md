@@ -174,20 +174,20 @@ Den här handledningen har utrustat dig med kunskapen för att ladda flera bildf
 
 ## FAQ-sektion
 
-1. **Vad är SVG, och varför ska jag konvertera mina bilder till det?**
-   - SVG står för skalbar vektorgrafik. Det är idealiskt för högkvalitativa bilder som behöver ändra storlek utan att förlora skärpa.
+**Vad är SVG, och varför ska jag konvertera mina bilder till det?**  
+SVG står för skalbar vektorgrafik. Det är idealiskt för högkvalitativa bilder som behöver ändra storlek utan att förlora skärpa.
 
-2. **Kan Aspose.Imaging hantera alla bildformat?**
-   - Ja, Aspose.Imaging stöder ett brett utbud av raster- och vektorformat. Kontrollera [dokumentation](https://reference.aspose.com/imaging/java/) för detaljer.
+**Kan Aspose.Imaging hantera alla bildformat?**  
+Ja, Aspose.Imaging stöder ett brett utbud av raster- och vektorformat. Kontrollera [dokumentation](https://reference.aspose.com/imaging/java/) för detaljer.
 
-3. **Hur får jag en gratis provlicens för Aspose.Imaging?**
-   - Besök [Asposes lanseringssida](https://releases.aspose.com/imaging/java/) för att ladda ner en testversion.
+**Hur får jag en gratis provlicens för Aspose.Imaging?**  
+Besök [Asposes lanseringssida](https://releases.aspose.com/imaging/java/) för att ladda ner en testversion.
 
-4. **Vad ska jag göra om min SVG-utdata inte är som förväntat?**
-   - Kontrollera rasteriseringsinställningarna och se till att de matchar bildens dimensioner.
+**Vad ska jag göra om min SVG-utdata inte är som förväntat?**  
+Kontrollera rasteriseringsinställningarna och se till att de matchar bildens dimensioner.
 
-5. **Är Aspose.Imaging lämpligt för batchbehandling av bilder?**
-   - Absolut! Aspose.Imaging är optimerad för att hantera flera bilder effektivt.
+**Är Aspose.Imaging lämpligt för batchbehandling av bilder?**  
+Absolut! Aspose.Imaging är optimerad för att hantera flera bilder effektivt.
 
 ## Resurser
 

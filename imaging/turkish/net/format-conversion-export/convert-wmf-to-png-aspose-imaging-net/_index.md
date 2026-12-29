@@ -110,16 +110,21 @@ Aspose.Imaging .NET kullanarak bir WMF dosyasını PNG'ye dönüştürmeyi başa
 **Harekete Geçme Çağrısı:** Bu çözümü bir sonraki projenizde uygulamaya çalışın! Sonuçlarınızı ve sorularınızı paylaşın [Aspose forumu](https://forum.aspose.com/c/imaging/14).
 
 ## SSS Bölümü
-1. **WMF dosyası nedir?**
-   - Windows Meta Dosyası (WMF), genellikle eski uygulamalarda kullanılan vektör verilerini depolamak için kullanılan bir grafik biçimidir.
-2. **Aspose.Imaging ile diğer görüntü formatlarını dönüştürebilir miyim?**
-   - Evet, Aspose.Imaging JPEG, TIFF ve BMP dahil olmak üzere çok sayıda formatı destekler.
-3. **İşleyebileceğim görsellerin boyutunda bir sınır var mı?**
-   - Kesin bir sınır olmamakla birlikte, büyük resimler dikkatli bellek yönetimi gerektirebilir.
-4. **Dönüştürdüğüm PNG orijinal WMF'den farklı görünüyorsa ne olur?**
-   - Rasterleştirme ayarlarını kontrol edin; arka plan renginin ve boyutlarının doğru yapılandırıldığından emin olun.
-5. **Ticari kullanım için lisanslamayı nasıl hallederim?**
-   - Lisans satın al [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) Tam erişim ve destek için.
+
+**WMF dosyası nedir?**  
+Windows Meta Dosyası (WMF), genellikle eski uygulamalarda kullanılan vektör verilerini depolamak için kullanılan bir grafik biçimidir.
+
+**Aspose.Imaging ile diğer görüntü formatlarını dönüştürebilir miyim?**  
+Evet, Aspose.Imaging JPEG, TIFF ve BMP dahil olmak üzere çok sayıda formatı destekler.
+
+**İşleyebileceğim görsellerin boyutunda bir sınır var mı?**  
+Kesin bir sınır olmamakla birlikte, büyük resimler dikkatli bellek yönetimi gerektirebilir.
+
+**Dönüştürdüğüm PNG orijinal WMF'den farklı görünüyorsa ne olur?**  
+Rasterleştirme ayarlarını kontrol edin; arka plan renginin ve boyutlarının doğru yapılandırıldığından emin olun.
+
+**Ticari kullanım için lisanslamayı nasıl hallederim?**  
+Lisans satın al [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) Tam erişim ve destek için.
 
 ## Kaynaklar
 - **Belgeler:** Kapsamlı kılavuzu şu adreste keşfedin: [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/).

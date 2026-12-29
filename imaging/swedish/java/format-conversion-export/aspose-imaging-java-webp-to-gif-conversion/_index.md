@@ -188,20 +188,20 @@ Redo att implementera? Dyk in i Aspose.Imaging för Java och höj ditt arbetsfl�
 
 ## FAQ‑sektion
 
-1. **Vad är Aspose.Imaging för Java?**  
-   - Ett kraftfullt Java‑bibliotek för bildbehandling, som stödjer format som WebP, GIF, JPEG och fler.  
+**Vad är Aspose.Imaging för Java?**  
+Ett kraftfullt Java‑bibliotek för bildbehandling, som stödjer format som WebP, GIF, JPEG och fler.  
 
-2. **Hur installerar jag Aspose.Imaging på en Mac?**  
-   - Använd Homebrew eller ladda ner JAR‑filen direkt från [Aspose releases](https://releases.aspose.com/imaging/java/).  
+**Hur installerar jag Aspose.Imaging på en Mac?**  
+Använd Homebrew eller ladda ner JAR‑filen direkt från [Aspose releases](https://releases.aspose.com/imaging/java/).  
 
-3. **Kan jag konvertera andra bildformat med Aspose.Imaging?**  
-   - Ja, det stödjer PNG, BMP, TIFF och många andra.  
+**Kan jag konvertera andra bildformat med Aspose.Imaging?**  
+Ja, det stödjer PNG, BMP, TIFF och många andra.  
 
-4. **Vilka är systemkraven för att köra Aspose.Imaging?**  
-   - En kompatibel JDK‑version (8 eller högre) och en modern Java‑IDE.  
+**Vilka är systemkraven för att köra Aspose.Imaging?**  
+En kompatibel JDK‑version (8 eller högre) och en modern Java‑IDE.  
 
-5. **Hur får jag en gratis provversion av Aspose.Imaging?**  
-   - Besök [Aspose's free trial page](https://releases.aspose.com/imaging/java/) för att ladda ner provpaketet.  
+**Hur får jag en gratis provversion av Aspose.Imaging?**  
+Besök [Aspose's free trial page](https://releases.aspose.com/imaging/java/) för att ladda ner provpaketet.  
 
 **Ytterligare frågor**
 

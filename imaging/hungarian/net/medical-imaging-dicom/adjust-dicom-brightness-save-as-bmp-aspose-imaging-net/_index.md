@@ -156,20 +156,20 @@ Következő lépésként érdemes lehet megfontolni az Aspose.Imaging által biz
 
 ## GYIK szekció
 
-**1. kérdés: A fényerőn kívül más képtulajdonságokat is módosíthatok?**
-- Igen, az Aspose.Imaging for .NET számos képmanipulációs műveletet támogat, beleértve a kontrasztbeállításokat és az átméretezést.
+**1. kérdés: A fényerőn kívül más képtulajdonságokat is módosíthatok?**  
+Igen, az Aspose.Imaging for .NET számos képmanipulációs műveletet támogat, beleértve a kontrasztbeállításokat és az átméretezést.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű DICOM fájlokat?**
-- Használjon hatékony memóriakezelési gyakorlatokat, például az objektumok és adatfolyamok használat utáni megsemmisítését, és ha alkalmazható, fontolja meg a képek darabokban történő feldolgozását.
+**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű DICOM fájlokat?**  
+Használjon hatékony memóriakezelési gyakorlatokat, például az objektumok és adatfolyamok használat utáni megsemmisítését, és ha alkalmazható, fontolja meg a képek darabokban történő feldolgozását.
 
-**3. kérdés: Milyen licencelési következményekkel jár az Aspose.Imaging-et használó kereskedelmi projektek esetében?**
-- Kereskedelmi használathoz licencet kell vásárolnia. A próbalicencek lehetővé teszik az értékelést, de korlátozásokkal járnak.
+**3. kérdés: Milyen licencelési következményekkel jár az Aspose.Imaging-et használó kereskedelmi projektek esetében?**  
+Kereskedelmi használathoz licencet kell vásárolnia. A próbalicencek lehetővé teszik az értékelést, de korlátozásokkal járnak.
 
-**4. kérdés: Van-e elérhető támogatás, ha problémákba ütközöm?**
-- Igen, az Aspose közösségi fórumokat és professzionális támogatási lehetőségeket kínál. Látogassa meg a következőt: [támogatási oldal](https://forum.aspose.com/c/imaging/14) további információkért.
+**4. kérdés: Van-e elérhető támogatás, ha problémákba ütközöm?**  
+Igen, az Aspose közösségi fórumokat és professzionális támogatási lehetőségeket kínál. Látogassa meg a következőt: [támogatási oldal](https://forum.aspose.com/c/imaging/14) további információkért.
 
-**K5: Integrálhatom ezt a funkciót egy webes alkalmazásba?**
-- Abszolút! A könyvtár kompatibilis a webes alkalmazásokban használt .NET keretrendszerekkel, így zökkenőmentes integrációt tesz lehetővé.
+**Integrálhatom ezt a funkciót egy webes alkalmazásba?**  
+Abszolút! A könyvtár kompatibilis a webes alkalmazásokban használt .NET keretrendszerekkel, így zökkenőmentes integrációt tesz lehetővé.
 
 ## Erőforrás
 

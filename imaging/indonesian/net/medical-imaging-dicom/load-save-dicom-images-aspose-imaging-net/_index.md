@@ -105,16 +105,22 @@ File.Delete(Path.Combine(dataDir, "output.png"));
 Dengan mengikuti tutorial ini, Anda telah mempelajari cara memuat dan menyimpan gambar DICOM menggunakan Aspose.Imaging for .NET. Kemampuan ini sangat berguna dalam aplikasi perawatan kesehatan, yang memungkinkan penanganan gambar yang lebih fleksibel.
 Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami lebih jauh fitur-fitur tambahan yang ditawarkan oleh pustaka Aspose.Imaging, seperti manipulasi gambar atau teknik kompresi.
 ## Bagian FAQ
+
 **Q1: Bagaimana cara menangani file DICOM besar secara efisien?**  
 A1: Gunakan metode hemat memori dan pemrosesan aliran untuk mengelola sumber daya secara efektif.
+
 **Q2: Dapatkah saya mengonversi format gambar medis lain menggunakan Aspose.Imaging?**  
 A2: Ya, perpustakaan mendukung berbagai format gambar di luar DICOM.
+
 **Q3: Apa saja kesalahan umum saat memuat gambar?**  
 A3: Masalah yang umum terjadi meliputi jalur file yang salah dan dependensi yang hilang. Pastikan pengaturan Anda sudah benar.
+
 **Q4: Bagaimana saya dapat lebih mengoptimalkan kinerja untuk aplikasi berskala besar?**  
 A4: Pertimbangkan untuk menggunakan pemrosesan asinkron dan mengoptimalkan pengaturan pengumpul sampah .NET.
+
 **Q5: Apakah ada dukungan untuk lingkungan berbasis cloud dengan Aspose.Imaging?**  
 A5: Ya, Aspose.Imaging mendukung lingkungan cloud, memungkinkan integrasi ke berbagai platform SaaS.
+
 ## Sumber daya
 - [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - [Unduh Aspose.Imaging](https://releases.aspose.com/imaging/net/)

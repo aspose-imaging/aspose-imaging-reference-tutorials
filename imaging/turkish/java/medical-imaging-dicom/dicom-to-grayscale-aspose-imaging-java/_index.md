@@ -126,20 +126,20 @@ DICOM görüntülerini Aspose.Imaging Java ile gri tonlama, görüntü işleme i
 
 ## SSS Bölümü
 
-**S1: Aspose.Imaging Java'yı kullanmak için sistem gereksinimleri nelerdir?**
-- JDK 8 veya üzeri gerektirir ve Java tarafından desteklenen herhangi bir platformda çalışabilir.
+**S1: Aspose.Imaging Java'yı kullanmak için sistem gereksinimleri nelerdir?**  
+JDK 8 veya üzeri gerektirir ve Java tarafından desteklenen herhangi bir platformda çalışabilir.
 
-**S2: Bu kurulumla DICOM dışı görüntüleri işleyebilir miyim?**
-- Evet, Aspose.Imaging DICOM'un ötesinde çeşitli görüntü formatlarını destekler.
+**S2: Bu kurulumla DICOM dışı görüntüleri işleyebilir miyim?**  
+Evet, Aspose.Imaging DICOM'un ötesinde çeşitli görüntü formatlarını destekler.
 
-**S3: Büyük resim dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-- Performans bölümünde anlatıldığı gibi toplu işlemeyi kullanın ve bellek kullanımını optimize edin.
+**S3: Büyük resim dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Performans bölümünde anlatıldığı gibi toplu işlemeyi kullanın ve bellek kullanımını optimize edin.
 
-**S4: Aspose.Imaging Java için hangi lisanslama seçenekleri mevcuttur?**
-- Seçenekler arasında ücretsiz deneme, değerlendirme için geçici lisans veya tam lisans satın alma yer alıyor.
+**S4: Aspose.Imaging Java için hangi lisanslama seçenekleri mevcuttur?**  
+Seçenekler arasında ücretsiz deneme, değerlendirme için geçici lisans veya tam lisans satın alma yer alıyor.
 
-**S5: Gri tonlama özelliğinin herhangi bir sınırlaması var mı?**
-- Özellik genel olarak sağlamdır ancak her zaman kendi özel görüntü türleriniz ve verilerinizle test edin.
+**S5: Gri tonlama özelliğinin herhangi bir sınırlaması var mı?**  
+Özellik genel olarak sağlamdır ancak her zaman kendi özel görüntü türleriniz ve verilerinizle test edin.
 
 ## Kaynaklar
 

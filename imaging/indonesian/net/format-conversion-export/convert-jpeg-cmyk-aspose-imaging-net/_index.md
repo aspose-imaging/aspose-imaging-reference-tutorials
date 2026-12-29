@@ -115,16 +115,22 @@ Saat menggunakan Aspose.Imaging di .NET, pertimbangkan kiat kinerja berikut:
 ## Kesimpulan
 Sepanjang tutorial ini, Anda telah mempelajari cara menyimpan gambar JPEG dalam format CMYK lossless dan mengonversinya ke PNG menggunakan Aspose.Imaging untuk .NET. Keterampilan ini sangat berharga untuk menjaga kualitas gambar di berbagai platform dan aplikasi. Pertimbangkan untuk menjelajahi fitur lanjutan Aspose.Imaging lainnya atau mengintegrasikannya dengan sistem tambahan untuk menyempurnakan proyek Anda.
 ## Bagian FAQ
-**1. Apa keuntungan mengkonversi JPEG ke CMYK?**
+
+**1. Apa keuntungan mengkonversi JPEG ke CMYK?**  
 Mengonversi gambar JPEG ke format CMYK sangat penting untuk media cetak, memastikan akurasi warna dan keluaran berkualitas tinggi.
-**2. Bagaimana kompresi lossless memengaruhi kualitas gambar?**
+
+**2. Bagaimana kompresi lossless memengaruhi kualitas gambar?**  
 Kompresi lossless mempertahankan semua data asli, mencegah penurunan kualitas gambar selama pengurangan ukuran file.
-**3. Dapatkah Aspose.Imaging menangani format gambar lain selain JPEG dan PNG?**
+
+**3. Dapatkah Aspose.Imaging menangani format gambar lain selain JPEG dan PNG?**  
 Ya, Aspose.Imaging mendukung berbagai format termasuk TIFF, BMP, GIF, dan banyak lagi.
-**4. Apakah ada biaya yang terkait dengan penggunaan Aspose.Imaging untuk .NET?**
+
+**4. Apakah ada biaya yang terkait dengan penggunaan Aspose.Imaging untuk .NET?**  
 Meskipun uji coba gratis tersedia, penggunaan yang diperpanjang mungkin memerlukan pembelian lisensi atau memperoleh lisensi sementara.
-**5. Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Imaging?**
+
+**5. Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Imaging?**  
 Lihat dokumentasi resmi dan tautan unduhan di bagian Sumber Daya untuk panduan lengkap.
+
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)
 - **Unduh**: [Unduhan Aspose.Imaging](https://releases.aspose.com/imaging/net/)

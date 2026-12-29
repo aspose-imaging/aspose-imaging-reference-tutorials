@@ -112,16 +112,22 @@ Genom att följa dessa bästa metoder säkerställer du att din applikation för
 I den här handledningen har vi gått igenom hur man läser pixelvärden från 16-bitars TIFF-bilder med hjälp av Aspose.Imaging för .NET. Du har lärt dig hur man konfigurerar biblioteket, läser och bearbetar pixeldata och tillämpar det i verkliga scenarier. 
 Som nästa steg, överväg att utforska ytterligare funktioner i Aspose.Imaging eller integrera med andra bildformat som stöds av biblioteket.
 ## FAQ-sektion
-1. **Hur hanterar jag olika TIFF-bitdjup?**
-   - Konfigurera `LoadOptions` för att passa specifika behov för varje bildtyp.
-2. **Kan jag bearbeta flersidiga TIFF-filer?**
-   - Ja, iterera genom sidor med Aspose.Imagings sidhanteringsmetoder.
-3. **Vad händer om min ansökan kräver bearbetning i realtid?**
-   - Optimera genom att använda asynkrona operationer och effektiva strategier för minneshantering.
-4. **Finns det licenskostnader för kommersiellt bruk?**
-   - En gratis provperiod är tillgänglig; köp en licens för kommersiella applikationer för att låsa upp alla funktioner.
-5. **Hur åtgärdar jag fel vid bildinläsning?**
-   - Säkerställ korrekt filsökväg, formatkompatibilitet och tillräckliga behörigheter.
+
+**Hur hanterar jag olika TIFF-bitdjup?**  
+Konfigurera `LoadOptions` för att passa specifika behov för varje bildtyp.
+
+**Kan jag bearbeta flersidiga TIFF-filer?**  
+Ja, iterera genom sidor med Aspose.Imagings sidhanteringsmetoder.
+
+**Vad händer om min ansökan kräver bearbetning i realtid?**  
+Optimera genom att använda asynkrona operationer och effektiva strategier för minneshantering.
+
+**Finns det licenskostnader för kommersiellt bruk?**  
+En gratis provperiod är tillgänglig; köp en licens för kommersiella applikationer för att låsa upp alla funktioner.
+
+**Hur åtgärdar jag fel vid bildinläsning?**  
+Säkerställ korrekt filsökväg, formatkompatibilitet och tillräckliga behörigheter.
+
 ## Resurser
 - [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/net/)
 - [Ladda ner Aspose.Imaging för .NET](https://releases.aspose.com/imaging/net/)

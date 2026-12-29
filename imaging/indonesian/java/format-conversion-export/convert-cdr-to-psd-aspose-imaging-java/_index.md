@@ -189,8 +189,6 @@ J: Ya, Aspose.Imaging mendukung beragam format gambar. Lihat [dokumentasi](https
 **T: Di mana saya dapat menemukan bantuan jika mengalami masalah?**  
 J: Kunjungi [forum dukungan Aspose](https://forum.aspose.com/c/imaging/14) untuk bantuan dari komunitas dan pakar Aspose.
 
-## Pertanyaan yang Sering Diajukan
-
 **T: Apakah konversi mempertahankan teks yang dapat diedit?**  
 J: Ketika CDR asli berisi teks sebagai objek terpisah, Aspose.Imaging dapat mempertahankannya sebagai lapisan teks yang dapat diedit di PSD.
 

@@ -147,20 +147,20 @@ Sie haben nun gelernt, wie Sie mit Aspose.Imaging für Java Bilder laden und das
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Imaging für Java?**
-   - Es handelt sich um eine leistungsstarke Bibliothek zur Bildverarbeitung in Java-Anwendungen, die verschiedene Bildformate und -vorgänge unterstützt.
+**Was ist Aspose.Imaging für Java?**  
+Es handelt sich um eine leistungsstarke Bibliothek zur Bildverarbeitung in Java-Anwendungen, die verschiedene Bildformate und -vorgänge unterstützt.
 
-2. **Wie fange ich mit Aspose.Imaging an?**
-   - Laden Sie es über Maven oder Gradle herunter, richten Sie Ihre Umgebung ein und verwenden Sie die bereitgestellten Beispiele, um mit der Codierung zu beginnen.
+**Wie fange ich mit Aspose.Imaging an?**  
+Laden Sie es über Maven oder Gradle herunter, richten Sie Ihre Umgebung ein und verwenden Sie die bereitgestellten Beispiele, um mit der Codierung zu beginnen.
 
-3. **Kann ich mit Aspose.Imaging mehrere Bildformate verarbeiten?**
-   - Ja, Aspose.Imaging unterstützt eine Vielzahl von Bildformaten, darunter JPEG, PNG, GIF, BMP und mehr.
+**Kann ich mit Aspose.Imaging mehrere Bildformate verarbeiten?**  
+Ja, Aspose.Imaging unterstützt eine Vielzahl von Bildformaten, darunter JPEG, PNG, GIF, BMP und mehr.
 
-4. **Ist es möglich, neben Änderungsdaten auch andere Metadaten abzurufen?**
-   - Absolut! Sie können auf verschiedene Arten von Metadaten wie EXIF-, IPTC- und XMP-Daten zugreifen.
+**Ist es möglich, neben Änderungsdaten auch andere Metadaten abzurufen?**  
+Absolut! Sie können auf verschiedene Arten von Metadaten wie EXIF-, IPTC- und XMP-Daten zugreifen.
 
-5. **Was soll ich tun, wenn meiner Anwendung beim Verarbeiten von Bildern nicht genügend Speicher zur Verfügung steht?**
-   - Stellen Sie sicher, dass Sie Bildobjekte ordnungsgemäß entsorgen, erwägen Sie die Verarbeitung von Bildern in kleineren Stapeln oder erhöhen Sie die Heap-Größe Ihrer JVM.
+**Was soll ich tun, wenn meiner Anwendung beim Verarbeiten von Bildern nicht genügend Speicher zur Verfügung steht?**  
+Stellen Sie sicher, dass Sie Bildobjekte ordnungsgemäß entsorgen, erwägen Sie die Verarbeitung von Bildern in kleineren Stapeln oder erhöhen Sie die Heap-Größe Ihrer JVM.
 
 ## Ressourcen
 

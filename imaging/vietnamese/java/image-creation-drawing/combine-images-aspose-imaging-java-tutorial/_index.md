@@ -150,20 +150,20 @@ Sẵn sàng bắt đầu triển khai? Hãy tự tin dấn thân vào thế gi�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging cho Java là gì?**  
-   Một thư viện mạnh mẽ để xử lý hình ảnh trong các ứng dụng Java.
+**Aspose.Imaging cho Java là gì?**  
+Một thư viện mạnh mẽ để xử lý hình ảnh trong các ứng dụng Java.
 
-2. **Làm thế nào để kết hợp nhiều hơn hai hình ảnh?**  
-   Mở rộng logic vẽ bằng cách tải và định vị thêm hình ảnh khi cần.
+**Làm thế nào để kết hợp nhiều hơn hai hình ảnh?**  
+Mở rộng logic vẽ bằng cách tải và định vị thêm hình ảnh khi cần.
 
-3. **Tôi có thể sử dụng nó với các định dạng hình ảnh khác không?**  
-   Có, Aspose.Imaging hỗ trợ nhiều định dạng khác ngoài JPEG.
+**Tôi có thể sử dụng nó với các định dạng hình ảnh khác không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng khác ngoài JPEG.
 
-4. **Tôi phải làm gì nếu ứng dụng của tôi bị sập do vấn đề bộ nhớ?**  
-   Đảm bảo quản lý tài nguyên hiệu quả bằng cách đóng tất cả `Image` các trường hợp sau khi xử lý.
+**Tôi phải làm gì nếu ứng dụng của tôi bị sập do vấn đề bộ nhớ?**  
+Đảm bảo quản lý tài nguyên hiệu quả bằng cách đóng tất cả `Image` các trường hợp sau khi xử lý.
 
-5. **Tôi có thể tìm thêm tài liệu ở đâu?**  
-   Ghé thăm [Tài liệu Aspose.Imaging cho Java](https://reference.aspose.com/imaging/java/) để biết thông tin chi tiết và ví dụ.
+**Tôi có thể tìm thêm tài liệu ở đâu?**  
+Ghé thăm [Tài liệu Aspose.Imaging cho Java](https://reference.aspose.com/imaging/java/) để biết thông tin chi tiết và ví dụ.
 
 ## Tài nguyên
 

@@ -112,16 +112,22 @@ You've now learned how to resize images proportionally using Aspose.Imaging for 
 - Explore integrating these techniques into larger projects.
 Ready to try it out? Implement this solution in your next project!
 ## FAQ Section
-1. **What is the best image format for proportional resizing?**
-   - JPEG and PNG are commonly used formats due to their balance between quality and file size.
-2. **How can I optimize performance when resizing multiple images?**
-   - Consider using batch processing techniques and caching strategies.
-3. **Does Aspose.Imaging support all .NET versions?**
-   - Yes, it supports a wide range of .NET frameworks, ensuring compatibility with most projects.
-4. **Can Aspose.Imaging handle large image files efficiently?**
-   - Yes, its efficient memory management helps process large images smoothly.
-5. **What are some common errors in proportional resizing and how can I fix them?**
-   - Common issues include incorrect file paths or unsupported formats; ensure your setup is correct for smooth operation.
+
+**What is the best image format for proportional resizing?**  
+JPEG and PNG are commonly used formats due to their balance between quality and file size.
+
+**How can I optimize performance when resizing multiple images?**  
+Consider using batch processing techniques and caching strategies.
+
+**Does Aspose.Imaging support all .NET versions?**  
+Yes, it supports a wide range of .NET frameworks, ensuring compatibility with most projects.
+
+**Can Aspose.Imaging handle large image files efficiently?**  
+Yes, its efficient memory management helps process large images smoothly.
+
+**What are some common errors in proportional resizing and how can I fix them?**  
+Common issues include incorrect file paths or unsupported formats; ensure your setup is correct for smooth operation.
+
 ## Resources
 - [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/net/)
 - [Download Aspose.Imaging](https://releases.aspose.com/imaging/net/)

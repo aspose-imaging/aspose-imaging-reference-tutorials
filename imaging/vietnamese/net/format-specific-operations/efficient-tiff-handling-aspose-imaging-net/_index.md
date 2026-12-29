@@ -167,20 +167,20 @@ Hãy thử áp dụng các giải pháp này vào dự án của bạn ngay hôm
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging dành cho .NET là gì?**
-   - Đây là thư viện mạnh mẽ để xử lý hình ảnh trong các ứng dụng .NET, hỗ trợ nhiều định dạng bao gồm TIFF.
+**Aspose.Imaging dành cho .NET là gì?**  
+Đây là thư viện mạnh mẽ để xử lý hình ảnh trong các ứng dụng .NET, hỗ trợ nhiều định dạng bao gồm TIFF.
 
-2. **Làm thế nào để thiết lập gợi ý về kích thước bộ đệm khi tải hình ảnh?**
-   - Sử dụng `LoadOptions { BufferSizeHint = <size> }` trong khi gọi `Image.Load`.
+**Làm thế nào để thiết lập gợi ý về kích thước bộ đệm khi tải hình ảnh?**  
+Sử dụng `LoadOptions { BufferSizeHint = <size> }` trong khi gọi `Image.Load`.
 
-3. **Aspose.Imaging có thể xử lý các định dạng hình ảnh khác ngoài TIFF không?**
-   - Có, nó hỗ trợ nhiều định dạng hình ảnh bao gồm JPEG, PNG, BMP, v.v.
+**Aspose.Imaging có thể xử lý các định dạng hình ảnh khác ngoài TIFF không?**  
+Có, nó hỗ trợ nhiều định dạng hình ảnh bao gồm JPEG, PNG, BMP, v.v.
 
-4. **Có mất phí gì khi sử dụng Aspose.Imaging không?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng để có đầy đủ tính năng, bạn có thể cần phải mua giấy phép.
+**Có mất phí gì khi sử dụng Aspose.Imaging không?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng để có đầy đủ tính năng, bạn có thể cần phải mua giấy phép.
 
-5. **Lợi ích của việc lưu ảnh TIFF với tùy chọn mặc định là gì?**
-   - Nó đảm bảo hình ảnh của bạn duy trì được khả năng tương thích và chất lượng mà không cần phải cấu hình nhiều.
+**Lợi ích của việc lưu ảnh TIFF với tùy chọn mặc định là gì?**  
+Nó đảm bảo hình ảnh của bạn duy trì được khả năng tương thích và chất lượng mà không cần phải cấu hình nhiều.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)

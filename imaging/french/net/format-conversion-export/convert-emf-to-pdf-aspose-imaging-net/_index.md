@@ -144,16 +144,21 @@ Vous disposez désormais d'un guide complet pour convertir des fichiers EMF en P
 Pour une exploration plus approfondie, envisagez d’explorer d’autres fonctionnalités d’Aspose.Imaging ou d’intégrer cette fonctionnalité à des architectures système plus larges.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Imaging pour .NET ?**
-   - Une bibliothèque puissante qui permet aux développeurs de manipuler les formats d'image dans les applications .NET.
-2. **Puis-je utiliser Aspose.Imaging sans acheter de licence ?**
-   - Oui, vous pouvez commencer par un essai gratuit et obtenir ultérieurement une licence temporaire ou permanente selon vos besoins.
-3. **Quels formats de fichiers Aspose.Imaging prend-il en charge pour la conversion ?**
-   - Il prend en charge divers formats, notamment JPEG, PNG, TIFF, BMP et EMF.
-4. **Comment gérer les fichiers EMF volumineux lors de la conversion ?**
-   - Utilisez des pratiques efficaces de gestion de la mémoire pour garantir un traitement fluide.
-5. **Existe-t-il des limitations à la conversion d’EMF en PDF ?**
-   - Assurez-vous que la source EMF est valide ; sinon, la bibliothèque peut générer des exceptions.
+
+**Qu'est-ce qu'Aspose.Imaging pour .NET ?**  
+Une bibliothèque puissante qui permet aux développeurs de manipuler les formats d'image dans les applications .NET.
+
+**Puis-je utiliser Aspose.Imaging sans acheter de licence ?**  
+Oui, vous pouvez commencer par un essai gratuit et obtenir ultérieurement une licence temporaire ou permanente selon vos besoins.
+
+**Quels formats de fichiers Aspose.Imaging prend-il en charge pour la conversion ?**  
+Il prend en charge divers formats, notamment JPEG, PNG, TIFF, BMP et EMF.
+
+**Comment gérer les fichiers EMF volumineux lors de la conversion ?**  
+Utilisez des pratiques efficaces de gestion de la mémoire pour garantir un traitement fluide.
+
+**Existe-t-il des limitations à la conversion d’EMF en PDF ?**  
+Assurez-vous que la source EMF est valide ; sinon, la bibliothèque peut générer des exceptions.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/imaging/net/)

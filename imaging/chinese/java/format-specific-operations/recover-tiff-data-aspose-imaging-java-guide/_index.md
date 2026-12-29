@@ -209,20 +209,20 @@ tiffImage.close();
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Imaging for Java？**
-   - 用于管理和处理 Java 应用程序中图像的强大库。
+**什么是 Aspose.Imaging for Java？**  
+用于管理和处理 Java 应用程序中图像的强大库。
 
-2. **如何有效地处理大型 TIFF 文件？**
-   - 以更小的块处理它们并认真管理资源以避免内存问题。
+**如何有效地处理大型 TIFF 文件？**  
+以更小的块处理它们并认真管理资源以避免内存问题。
 
-3. **我可以从损坏的 TIFF 图像中恢复所有数据吗？**
-   - 虽然 Aspose.Imaging 可以最大限度地恢复，但恢复程度取决于损坏程度。
+**我可以从损坏的 TIFF 图像中恢复所有数据吗？**  
+虽然 Aspose.Imaging 可以最大限度地恢复，但恢复程度取决于损坏程度。
 
-4. **Aspose.Imaging 适合商业用途吗？**
-   - 是的，有了适当的许可，它非常适合专业和企业应用程序。
+**Aspose.Imaging 适合商业用途吗？**  
+是的，有了适当的许可，它非常适合专业和企业应用程序。
 
-5. **在哪里可以找到有关 Aspose.Imaging 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/imaging/java/) 和 [支持论坛](https://forum.aspose.com/c/imaging/14) 以获得详细指南和社区帮助。
+**在哪里可以找到有关 Aspose.Imaging 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/imaging/java/) 和 [支持论坛](https://forum.aspose.com/c/imaging/14) 以获得详细指南和社区帮助。
 
 ## 资源
 

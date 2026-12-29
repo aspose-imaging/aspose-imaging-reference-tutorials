@@ -239,19 +239,17 @@ R4: Usa classi di opzioni specifiche come `PngOptions`, `JpegOptions`, ecc., per
 **D5: Cosa devo fare se la mia applicazione di elaborazione immagini è lenta?**  
 R5: Assicurati di memorizzare nella cache le immagini dopo il caricamento, ridimensiona in modo efficiente usando i metodi proporzionali e gestisci la memoria rilasciando le risorse tempestivamente.
 
-## Domande frequenti
+**D6: Aspose.Imaging è adatto per l'elaborazione batch su larga scala?**  
+R6: Assolutamente. Combinando la cache con le API di streaming, è possibile elaborare migliaia di immagini con un minimo utilizzo di memoria.
 
-**D: Aspose.Imaging è adatto per l'elaborazione batch su larga scala?**  
-R: Assolutamente. Combinando la cache con le API di streaming, è possibile elaborare migliaia di immagini con un minimo utilizzo di memoria.
+**D7: La libreria supporta il ridimensionamento di GIF animate?**  
+R7: Sì, Aspose.Imaging può gestire formati animati preservando i dati dei fotogrammi durante le operazioni di ridimensionamento.
 
-**D: La libreria supporta il ridimensionamento di GIF animate?**  
-R: Sì, Aspose.Imaging può gestire formati animati preservando i dati dei fotogrammi durante le operazioni di ridimensionamento.
+**D8: Posso integrare questo flusso di lavoro in un servizio Spring Boot?**  
+R8: Certamente. Basta iniettare il codice di gestione delle immagini in un bean di servizio e esporre endpoint REST per l'ottimizzazione on‑the‑fly.
 
-**D: Posso integrare questo flusso di lavoro in un servizio Spring Boot?**  
-R: Certamente. Basta iniettare il codice di gestione delle immagini in un bean di servizio e esporre endpoint REST per l'ottimizzazione on‑the‑fly.
-
-**D: Ci sono restrizioni di licenza per sviluppo vs. produzione?**  
-R: La versione di prova è illimitata per sviluppo e test. Le distribuzioni in produzione richiedono una licenza acquistata o una licenza temporanea per valutazioni a breve termine.
+**D9: Ci sono restrizioni di licenza per sviluppo vs. produzione?**  
+R9: La versione di prova è illimitata per sviluppo e test. Le distribuzioni in produzione richiedono una licenza acquistata o una licenza temporanea per valutazioni a breve termine.
 
 ## Conclusione
 

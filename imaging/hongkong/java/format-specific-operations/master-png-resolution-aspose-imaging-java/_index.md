@@ -248,23 +248,6 @@ Aspose.Imaging 支援 **70+ 種影像格式**，且可處理高達 **2 GB** �
 
 **後續步驟** – 嘗試不同的 DPI 值，結合色彩空間轉換，或將此流程整合至即時處理使用者上傳影像的微服務中。
 
-## FAQ Section
-
-1. **如何使用 Aspose.Imaging 處理不同的影像格式？**  
-   使用 `PngImage`、`JpegImage` 等格式專屬類別，或使用通用的 `RasterImage` 處理大多數點陣圖格式。
-
-2. **儲存後影像解析度仍不正確該怎麼辦？**  
-   確認 `setResolutionSettings()` 收到正確的 DPI 值，且使用相同的 `PngOptions` 實例進行儲存。
-
-3. **可以在不將影像完整載入記憶體的情況下操作嗎？**  
-   可以——Aspose.Imaging 提供 `ImageLoadOptions` 的串流選項，讓您有效處理大型檔案。
-
-4. **除了 Java，還支援其他程式語言嗎？**  
-   Aspose.Imaging 亦提供 .NET、C++ 等平台的程式庫。
-
-5. **如何將 Aspose.Imaging 整合至雲端服務？**  
-   可參考 [Aspose Cloud APIs](https://products.aspose.cloud/imaging/family/) 以在雲端使用 RESTful 影像處理。
-
 ## Frequently asked questions
 
 **Q: 設定 DPI 會影響影像尺寸嗎？**  
@@ -281,6 +264,21 @@ A: 完全可以——Aspose.Imaging 為純 Java 程式庫，無需圖形環境�
 
 **Q: 我可以同時處理多少個 PNG 檔案？**  
 A: 程式庫具備執行緒安全性，理論上可同時處理數十個檔案，受限於伺服器的 CPU 與記憶體資源。
+
+**Q: 如何使用 Aspose.Imaging 處理不同的影像格式？**  
+A: 使用 `PngImage`、`JpegImage` 等格式專屬類別，或使用通用的 `RasterImage` 處理大多數點陣圖格式。
+
+**Q: 儲存後影像解析度仍不正確該怎麼辦？**  
+A: 確認 `setResolutionSettings()` 收到正確的 DPI 值，且使用相同的 `PngOptions` 實例進行儲存。
+
+**Q: 可以在不將影像完整載入記憶體的情況下操作嗎？**  
+A: 可以——Aspose.Imaging 提供 `ImageLoadOptions` 的串流選項，讓您有效處理大型檔案。
+
+**Q: 除了 Java，還支援其他程式語言嗎？**  
+A: Aspose.Imaging 亦提供 .NET、C++ 等平台的程式庫。
+
+**Q: 如何將 Aspose.Imaging 整合至雲端服務？**  
+A: 可參考 [Aspose Cloud APIs](https://products.aspose.cloud/imaging/family/) 以在雲端使用 RESTful 影像處理。
 
 ## 資源
 

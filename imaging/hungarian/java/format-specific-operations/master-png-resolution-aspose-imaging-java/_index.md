@@ -252,23 +252,6 @@ A **hogyan állítsuk be a png** felbontás lépéseinek elsajátításával, a 
 
 **Következő lépések** – kísérletezzen különböző DPI értékekkel, kombinálja ezt a megközelítést színterek átalakításával, vagy integrálja egy mikro-szolgáltatásba, amely valós időben dolgozza fel a felhasználók által feltöltött képeket.
 
-## GyIK szakasz
-
-1. **Hogyan kezeljek különböző képfájlformátumokat az Aspose.Imaging‑kel?**  
-   Használja a formátum‑specifikus osztályokat, mint a `PngImage`, `JpegImage`, vagy a generikus `RasterImage` a legtöbb raszteres formátumhoz.
-
-2. **Mi van, ha a kép felbontása nem megfelelő a mentés után?**  
-   Ellenőrizze, hogy a `setResolutionSettings()` megkapta a kívánt DPI értékeket, és hogy a képet ugyanazzal a `PngOptions` példánnyal mentette.
-
-3. **Manipulálhatok képeket anélkül, hogy teljesen betölteném őket a memóriába?**  
-   Igen – az Aspose.Imaging streaming opciókat kínál az `ImageLoadOptions`‑on keresztül a nagy fájlok hatékony kezeléséhez.
-
-4. **Van támogatás más programozási nyelvekhez is a Java mellett?**  
-   Az Aspose.Imaging könyvtárakat kínál .NET, C++ és más platformok számára is.
-
-5. **Hogyan integráljam az Aspose.Imaging‑et felhőszolgáltatásokkal?**  
-   Tekintse meg az [Aspose Cloud API‑kat](https://products.aspose.cloud/imaging/family/) a felhőben történő REST‑alapú képfeldolgozáshoz.
-
 ## Gyakran ismételt kérdések
 
 **Q: Befolyásolja a DPI beállítása a kép méreteit?**  
@@ -285,6 +268,21 @@ A: Teljesen – az Aspose.Imaging tiszta Java, és nem függ grafikus környezet
 
 **Q: Hány PNG fájlt tudok párhuzamosan feldolgozni?**  
 A: A könyvtár szálbiztos; tucatokat is feldolgozhat egyszerre, csak a szerver CPU‑ja és memóriája korlátozza.
+
+**Q: Hogyan kezeljek különböző képfájlformátumokat az Aspose.Imaging‑kel?**  
+A: Használja a formátum‑specifikus osztályokat, mint a `PngImage`, `JpegImage`, vagy a generikus `RasterImage` a legtöbb raszteres formátumhoz.
+
+**Q: Mi van, ha a kép felbontása nem megfelelő a mentés után?**  
+A: Ellenőrizze, hogy a `setResolutionSettings()` megkapta a kívánt DPI értékeket, és hogy a képet ugyanazzal a `PngOptions` példánnyal mentette.
+
+**Q: Manipulálhatok képeket anélkül, hogy teljesen betölteném őket a memóriába?**  
+A: Igen – az Aspose.Imaging streaming opciókat kínál az `ImageLoadOptions`‑on keresztül a nagy fájlok hatékony kezeléséhez.
+
+**Q: Van támogatás más programozási nyelvekhez is a Java mellett?**  
+A: Az Aspose.Imaging könyvtárakat kínál .NET, C++ és más platformok számára is.
+
+**Q: Hogyan integráljam az Aspose.Imaging‑et felhőszolgáltatásokkal?**  
+A: Tekintse meg az [Aspose Cloud API‑kat](https://products.aspose.cloud/imaging/family/) a felhőben történő REST‑alapú képfeldolgozáshoz.
 
 ## Források
 

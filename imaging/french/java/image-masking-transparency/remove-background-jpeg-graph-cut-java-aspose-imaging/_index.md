@@ -185,20 +185,20 @@ Pour améliorer vos compétences, explorez d'autres fonctionnalités d'Aspose.Im
 
 ## Section FAQ
 
-1. **Quelle est la différence entre le masquage manuel et le masquage automatique ?**
-   - Le masquage automatique automatise la suppression de l'arrière-plan à l'aide d'algorithmes tels que Graph Cut, ce qui permet de gagner du temps et de garantir la cohérence entre les images.
+**Quelle est la différence entre le masquage manuel et le masquage automatique ?**  
+Le masquage automatique automatise la suppression de l'arrière-plan à l'aide d'algorithmes tels que Graph Cut, ce qui permet de gagner du temps et de garantir la cohérence entre les images.
 
-2. **Aspose.Imaging peut-il gérer les formats d'image non RVB ?**
-   - Oui, il prend en charge une variété de formats, notamment PNG, JPEG, BMP, TIFF, etc.
+**Aspose.Imaging peut-il gérer les formats d'image non RVB ?**  
+Oui, il prend en charge une variété de formats, notamment PNG, JPEG, BMP, TIFF, etc.
 
-3. **Comment résoudre les problèmes courants liés au chargement d’images ?**
-   - Assurez-vous que vos chemins de fichiers sont corrects, vérifiez les autorisations de fichiers et vérifiez que les images sont prises en charge par Aspose.Imaging.
+**Comment résoudre les problèmes courants liés au chargement d’images ?**  
+Assurez-vous que vos chemins de fichiers sont corrects, vérifiez les autorisations de fichiers et vérifiez que les images sont prises en charge par Aspose.Imaging.
 
-4. **Quelles options de licence Aspose.Imaging propose-t-il pour une utilisation commerciale ?**
-   - Vous pouvez acheter une licence ou commencer par un essai gratuit pour évaluer ses capacités avant de vous engager.
+**Quelles options de licence Aspose.Imaging propose-t-il pour une utilisation commerciale ?**  
+Vous pouvez acheter une licence ou commencer par un essai gratuit pour évaluer ses capacités avant de vous engager.
 
-5. **Comment intégrer Aspose.Imaging avec d'autres frameworks Java ?**
-   - Il s'intègre parfaitement aux projets Spring Boot, Apache Maven et Gradle, entre autres.
+**Comment intégrer Aspose.Imaging avec d'autres frameworks Java ?**  
+Il s'intègre parfaitement aux projets Spring Boot, Apache Maven et Gradle, entre autres.
 
 ## Ressources
 

@@ -81,7 +81,23 @@ weight: 1
 - BMP 选项提升图像处理的实际场景  
 - 大规模位图处理的性能优化技术  
 
-## 常见问题快速解答
+## 常见问答
+
+**问：在 Java 中设置 BMP 选项的主要用途是什么？**  
+答：设置 BMP 选项可控制颜色深度、压缩和分辨率，确保输出满足尺寸和质量要求。
+
+**问：如何排查 Aspose.Imaging 的许可证问题？**  
+答：验证许可证文件路径，确认使用兼容的库版本，如有问题请访问 [Aspose's support forum](https://forum.aspose.com/c/imaging/14) 寻求帮助。
+
+**问：我可以使用 Aspose.Imaging 批量处理图像吗？**  
+答：可以，库支持批量操作；在循环中处理图像或使用 `ImageProcessor` API 可显著提升吞吐量。
+
+**问：在 BMP 设置中使用 24 位每像素有什么好处？**  
+答：24 bpp 提供真彩质量（1600 万色），且文件大小对大多数桌面和 Web 应用而言可控。
+
+**问：是否有 Aspose.Imaging 之外的 BMP 转换替代方案？**  
+答：虽然还有其他库，但 Aspose.Imaging 提供全面的格式支持、流式功能以及单一 API 体验，受到许多开发者青睐。
+
 - **我可以将任何图像格式转换为 BMP 吗？** 是的，Aspose.Imaging 支持 60 多种输入格式进行 BMP 转换。  
 - **需要哪个 Java 版本？** Java 8 或更高；该库兼容 Java 11、 17 以及更高版本。  
 - **开发需要许可证吗？** 免费试用可用于评估；生产使用需购买许可证。  
@@ -221,23 +237,6 @@ bmpOptions.setBitsPerPixel(24);
 ## 结论
 
 您现在已经了解如何使用 Aspose.Imaging for Java **将图像转换为 BMP**，配置每像素位数、压缩和 DPI，并应用最佳实践的性能技巧。可以尝试其他特定格式选项或将此工作流集成到更大的图像处理管道中。欲获取更深入的细节，请查阅官方的 [Aspose.Imaging documentation](https://reference.aspose.com/imaging/java/)。
-
-## 常见问答
-
-**问：在 Java 中设置 BMP 选项的主要用途是什么？**  
-答：设置 BMP 选项可控制颜色深度、压缩和分辨率，确保输出满足尺寸和质量要求。
-
-**问：如何排查 Aspose.Imaging 的许可证问题？**  
-答：验证许可证文件路径，确认使用兼容的库版本，如有问题请访问 [Aspose's support forum](https://forum.aspose.com/c/imaging/14) 寻求帮助。
-
-**问：我可以使用 Aspose.Imaging 批量处理图像吗？**  
-答：可以，库支持批量操作；在循环中处理图像或使用 `ImageProcessor` API 可显著提升吞吐量。
-
-**问：在 BMP 设置中使用 24 位每像素有什么好处？**  
-答：24 bpp 提供真彩质量（1600 万色），且文件大小对大多数桌面和 Web 应用而言可控。
-
-**问：是否有 Aspose.Imaging 之外的 BMP 转换替代方案？**  
-答：虽然还有其他库，但 Aspose.Imaging 提供全面的格式支持、流式功能以及单一 API 体验，受到许多开发者青睐。
 
 **最后更新：** 2026-08-06  
 **测试环境：** Aspose.Imaging 25.5 for Java  

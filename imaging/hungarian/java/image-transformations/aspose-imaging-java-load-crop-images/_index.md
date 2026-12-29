@@ -130,20 +130,20 @@ Készen áll a megoldás megvalósítására? Kísérletezz különböző képt�
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging elsődleges felhasználása Java-ban?**
-   - Leegyszerűsíti az összetett képfeldolgozási feladatokat a Java alkalmazásokon belül.
+**Mi az Aspose.Imaging elsődleges felhasználása Java-ban?**  
+Leegyszerűsíti az összetett képfeldolgozási feladatokat a Java alkalmazásokon belül.
 
-2. **Hogyan biztosíthatom a kompatibilitást a különböző képformátumok között?**
-   - Használjon feltételes ellenőrzéseket formátumspecifikus műveletek alkalmazásához a bemutatott módon.
+**Hogyan biztosíthatom a kompatibilitást a különböző képformátumok között?**  
+Használjon feltételes ellenőrzéseket formátumspecifikus műveletek alkalmazásához a bemutatott módon.
 
-3. **Integrálhatom az Aspose.Imaging-et felhőszolgáltatásokkal?**
-   - Igen, kombinálható felhőalapú tárolással a skálázható megoldások érdekében.
+**Integrálhatom az Aspose.Imaging-et felhőszolgáltatásokkal?**  
+Igen, kombinálható felhőalapú tárolással a skálázható megoldások érdekében.
 
-4. **Milyen rendszerkövetelmények szükségesek az Aspose.Imaging használatához?**
-   - Java fejlesztői készlet (JDK) és egy kompatibilis IDE.
+**Milyen rendszerkövetelmények szükségesek az Aspose.Imaging használatához?**  
+Java fejlesztői készlet (JDK) és egy kompatibilis IDE.
 
-5. **Van elérhető támogatás a problémák elhárításához?**
-   - Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14) segítségért.
+**Van elérhető támogatás a problémák elhárításához?**  
+Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14) segítségért.
 
 ## Erőforrás
 

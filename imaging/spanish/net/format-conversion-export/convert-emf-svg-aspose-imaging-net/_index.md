@@ -167,16 +167,20 @@ Este tutorial exploró la conversión de archivos EMF a formato SVG con Aspose.I
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo maneja Aspose.Imaging las imágenes grandes durante la conversión?** 
-   Administra la memoria de manera eficiente, pero considere optimizar el tamaño de las imágenes antes de procesarlas.
-2. **¿Puedo convertir otros formatos usando Aspose.Imaging?**
-   Sí, admite una amplia gama de formatos más allá de EMF y SVG.
-3. **¿Qué pasa si el SVG de salida no coincide con mis expectativas?**
-   Ajuste la configuración de rasterización como `PageWidth` y `PageHeight` para obtener mejores resultados.
-4. **¿Es Aspose.Imaging adecuado para proyectos comerciales?**
-   Por supuesto, está diseñado para satisfacer las necesidades tanto empresariales como individuales.
-5. **¿Cómo puedo solucionar problemas comunes durante la conversión?**
-   Consulte la documentación oficial o los foros de la comunidad para obtener soluciones a problemas frecuentes.
+**¿Cómo maneja Aspose.Imaging las imágenes grandes durante la conversión?**  
+Administra la memoria de manera eficiente, pero considere optimizar el tamaño de las imágenes antes de procesarlas.
+
+**¿Puedo convertir otros formatos usando Aspose.Imaging?**  
+Sí, admite una amplia gama de formatos más allá de EMF y SVG.
+
+**¿Qué pasa si el SVG de salida no coincide con mis expectativas?**  
+Ajuste la configuración de rasterización como `PageWidth` y `PageHeight` para obtener mejores resultados.
+
+**¿Es Aspose.Imaging adecuado para proyectos comerciales?**  
+Por supuesto, está diseñado para satisfacer las necesidades tanto empresariales como individuales.
+
+**¿Cómo puedo solucionar problemas comunes durante la conversión?**  
+Consulte la documentación oficial o los foros de la comunidad para obtener soluciones a problemas frecuentes.
 
 ## Recursos
 - [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/)

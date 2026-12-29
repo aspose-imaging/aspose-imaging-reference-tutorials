@@ -267,8 +267,6 @@ A: Használja a könyvtár színkonverziós segédeszközeit – tekintse meg a 
 **Q: Vannak-e buktatók PNG‑k átlátszósággal való mentésekor?**  
 A: Győződjön meg róla, hogy `PngOptions`‑t használ, és a célfájl kiterjesztése `.png`. JPEG‑be mentés eldobja az alfa csatornát.
 
-## GyIK
-
 **Q: Használhatom ezt a kódot egy Spring Boot mikro-szolgáltatásban?**  
 A: Igen, az Aspose.Imaging tisztán Java, és zökkenőmentesen működik a Spring Boot‑ban, amennyiben felveszi a Maven/Gradle függőséget és érvényes licencet.
 

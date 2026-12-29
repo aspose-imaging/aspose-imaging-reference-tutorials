@@ -135,16 +135,21 @@ image.Save(output1, tiffOptions);
 嘗試 Aspose.Imaging 支援的不同影像格式，或深入研究其高級功能，如影像轉換和元資料處理。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Imaging for .NET？**
-   - 一個使開發人員能夠有效地處理 .NET 應用程式中的映像的程式庫。
-2. **如何使用此程式庫管理大型 TIFF 檔案？**
-   - 使用庫提供的流方法有效地處理大圖像。
-3. **我可以使用 Aspose.Imaging 修改圖片元資料嗎？**
-   - 是的，它提供了讀取和編輯元資料的全面選項。
-4. **除了 TIFF 之外還支援其他影像格式嗎？**
-   - 當然！ Aspose.Imaging 支援多種格式，包括 JPEG、PNG、BMP 等。
-5. **使用 Aspose.Imaging 的許可要求是什麼？**
-   - 臨時許可證僅供評估之用，完整使用則需要購買許可證。
+
+**什麼是 Aspose.Imaging for .NET？**  
+一個使開發人員能夠有效地處理 .NET 應用程式中的映像的程式庫。
+
+**如何使用此程式庫管理大型 TIFF 檔案？**  
+使用庫提供的流方法有效地處理大圖像。
+
+**我可以使用 Aspose.Imaging 修改圖片元資料嗎？**  
+是的，它提供了讀取和編輯元資料的全面選項。
+
+**除了 TIFF 之外還支援其他影像格式嗎？**  
+當然！ Aspose.Imaging 支援多種格式，包括 JPEG、PNG、BMP 等。
+
+**使用 Aspose.Imaging 的許可要求是什麼？**  
+臨時許可證僅供評估之用，完整使用則需要購買許可證。
 
 ## 資源
 - **文件**： [Aspose.Imaging .NET文檔](https://reference.aspose.com/imaging/net/)

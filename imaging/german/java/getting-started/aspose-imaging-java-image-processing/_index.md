@@ -167,20 +167,20 @@ Sind Sie bereit, Ihre Bildverarbeitungsfähigkeiten auf die nächste Stufe zu he
 
 ## FAQ-Bereich
 
-1. **Wie kann ich große Bilder verarbeiten, ohne dass mir der Speicher ausgeht?**
-   - Verwenden `setBufferSizeHint()` um die Speichernutzung effektiv zu verwalten.
+**Wie kann ich große Bilder verarbeiten, ohne dass mir der Speicher ausgeht?**  
+Verwenden `setBufferSizeHint()` um die Speichernutzung effektiv zu verwalten.
 
-2. **Kann Aspose.Imaging für die Stapelverarbeitung verwendet werden?**
-   - Ja, Sie können mehrere Dateien durchlaufen und dieselben Verarbeitungsschritte anwenden.
+**Kann Aspose.Imaging für die Stapelverarbeitung verwendet werden?**  
+Ja, Sie können mehrere Dateien durchlaufen und dieselben Verarbeitungsschritte anwenden.
 
-3. **Welche Vorteile bietet die Verwendung von FloydSteinberg-Dithering?**
-   - Es reduziert Farbstreifen und erzeugt weichere Verläufe in Bildern.
+**Welche Vorteile bietet die Verwendung von FloydSteinberg-Dithering?**  
+Es reduziert Farbstreifen und erzeugt weichere Verläufe in Bildern.
 
-4. **Ist Aspose.Imaging für Echtzeitanwendungen geeignet?**
-   - Obwohl die Leistung optimiert ist, sollten Sie bei der Verwendung in Echtzeitszenarien Ressourcenbeschränkungen berücksichtigen.
+**Ist Aspose.Imaging für Echtzeitanwendungen geeignet?**  
+Obwohl die Leistung optimiert ist, sollten Sie bei der Verwendung in Echtzeitszenarien Ressourcenbeschränkungen berücksichtigen.
 
-5. **Wie erhalte ich eine temporäre Lizenz zum Testen?**
-   - Besuchen Sie die [Aspose-Website](https://purchase.aspose.com/temporary-license/) um eine vorläufige Lizenz anzufordern.
+**Wie erhalte ich eine temporäre Lizenz zum Testen?**  
+Besuchen Sie die [Aspose-Website](https://purchase.aspose.com/temporary-license/) um eine vorläufige Lizenz anzufordern.
 
 ## Ressourcen
 

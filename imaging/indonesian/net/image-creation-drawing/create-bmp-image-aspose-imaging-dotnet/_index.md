@@ -120,16 +120,21 @@ Jelajahi fungsi tambahan Aspose.Imaging dengan mengunjungi [dokumentasi](https:/
 **Ajakan Bertindak:** Cobalah menerapkan solusi ini dalam proyek Anda berikutnya untuk menyederhanakan tugas pemrosesan gambar!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Imaging untuk .NET?**
-   - Pustaka yang menyediakan kemampuan pemrosesan gambar tingkat lanjut.
-2. **Bagaimana cara menginstal Aspose.Imaging?**
-   - Instal melalui NuGet Package Manager atau menggunakan .NET CLI seperti yang ditunjukkan di atas.
-3. **Dapatkah saya menggunakan Aspose.Imaging dalam proyek komersial?**
-   - Ya, setelah memperoleh lisensi yang sesuai.
-4. **Apa saja masalah umum saat pembuatan file BMP?**
-   - Masalah umum meliputi jalur direktori yang salah dan izin yang tidak memadai.
-5. **Bagaimana cara mengoptimalkan kinerja menggunakan Aspose.Imaging?**
-   - Memanfaatkan praktik manajemen memori dan mempertimbangkan pemrosesan asinkron.
+
+**Apa itu Aspose.Imaging untuk .NET?**  
+Pustaka yang menyediakan kemampuan pemrosesan gambar tingkat lanjut.
+
+**Bagaimana cara menginstal Aspose.Imaging?**  
+Instal melalui NuGet Package Manager atau menggunakan .NET CLI seperti yang ditunjukkan di atas.
+
+**Dapatkah saya menggunakan Aspose.Imaging dalam proyek komersial?**  
+Ya, setelah memperoleh lisensi yang sesuai.
+
+**Apa saja masalah umum saat pembuatan file BMP?**  
+Masalah umum meliputi jalur direktori yang salah dan izin yang tidak memadai.
+
+**Bagaimana cara mengoptimalkan kinerja menggunakan Aspose.Imaging?**  
+Memanfaatkan praktik manajemen memori dan mempertimbangkan pemrosesan asinkron.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/imaging/net/)

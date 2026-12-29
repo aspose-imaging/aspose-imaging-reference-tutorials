@@ -168,16 +168,21 @@ Bu kılavuzu takip ederek, Aspose.Imaging kullanarak CMX görüntülerini TIFF'e
 Bu becerileri uygulamaya koymaya hazır mısınız? Aspose.Imaging'in yeteneklerini bugün daha derinlemesine inceleyin!
 
 ## SSS Bölümü
-1. **TIFF formatı nedir ve neden resim dönüştürmelerinde kullanılır?**
-   - TIFF (Etiketli Görüntü Dosya Biçimi), tek bir dosyada birden fazla görüntüyü desteklemesi ve kayıpsız sıkıştırma sağlaması nedeniyle tercih edilir.
-2. **Aspose.Imaging ile büyük CMX dosyalarını nasıl işlerim?**
-   - Aşağıdaki gibi verimli bellek yönetimi tekniklerini kullanın: `using` kaynakların derhal serbest bırakılmasını sağlayacak bir açıklama.
-3. **Aspose.Imaging'i kullanarak diğer formatları dönüştürebilir miyim?**
-   - Evet, Aspose.Imaging dönüştürme ve işleme için geniş yelpazede görüntü formatlarını destekler.
-4. **Dönüştürme işleminden sonra TIFF dosyalarım bozuk görünüyorsa ne yapmalıyım?**
-   - Rasterleştirme seçeneklerinin görüntünüzün gereksinimleriyle eşleştiğini doğrulayın ve dosya yollarında hata olup olmadığını kontrol edin.
-5. **Aspose.Imaging ile ilgili sorunlarla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Evet, ziyaret edin [Aspose forumu](https://forum.aspose.com/c/imaging/14) Topluluk desteği için veya doğrudan destek ekibiyle iletişime geçin.
+
+**TIFF formatı nedir ve neden resim dönüştürmelerinde kullanılır?**  
+TIFF (Etiketli Görüntü Dosya Biçimi), tek bir dosyada birden fazla görüntüyü desteklemesi ve kayıpsız sıkıştırma sağlaması nedeniyle tercih edilir.
+
+**Aspose.Imaging ile büyük CMX dosyalarını nasıl işlerim?**  
+Aşağıdaki gibi verimli bellek yönetimi tekniklerini kullanın: `using` kaynakların derhal serbest bırakılmasını sağlayacak bir açıklama.
+
+**Aspose.Imaging'i kullanarak diğer formatları dönüştürebilir miyim?**  
+Evet, Aspose.Imaging dönüştürme ve işleme için geniş yelpazede görüntü formatlarını destekler.
+
+**Dönüştürme işleminden sonra TIFF dosyalarım bozuk görünüyorsa ne yapmalıyım?**  
+Rasterleştirme seçeneklerinin görüntünüzün gereksinimleriyle eşleştiğini doğrulayın ve dosya yollarında hata olup olmadığını kontrol edin.
+
+**Aspose.Imaging ile ilgili sorunlarla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Evet, ziyaret edin [Aspose forumu](https://forum.aspose.com/c/imaging/14) Topluluk desteği için veya doğrudan destek ekibiyle iletişime geçin.
 
 ## Kaynaklar
 - [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/)

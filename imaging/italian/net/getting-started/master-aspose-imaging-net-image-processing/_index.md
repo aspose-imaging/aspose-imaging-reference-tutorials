@@ -145,16 +145,21 @@ Ora hai imparato come caricare, filtrare e salvare le immagini utilizzando Aspos
 **invito all'azione**: Implementa queste funzionalità nel tuo prossimo progetto e scopri la differenza che fanno!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Imaging .NET?**
-   - Una libreria robusta per la gestione di varie attività di elaborazione delle immagini nelle applicazioni .NET.
-2. **Come faccio a installare Aspose.Imaging?**
-   - Utilizzare la CLI fornita, i comandi di Package Manager o tramite l'interfaccia utente di NuGet come descritto in precedenza.
-3. **Posso utilizzare Aspose.Imaging in un progetto commerciale?**
-   - Sì, ma assicurati di avere la licenza appropriata per l'uso commerciale.
-4. **Quali formati di file supporta Aspose.Imaging?**
-   - Supporta oltre 100 formati di immagine, tra cui JPEG, PNG, GIF e altri.
-5. **Come posso risolvere i problemi più comuni con Aspose.Imaging?**
-   - Fare riferimento a [Forum di supporto di Aspose](https://forum.aspose.com/c/imaging/14) per trovare soluzioni o consultare la documentazione dettagliata.
+
+**Che cos'è Aspose.Imaging .NET?**  
+Una libreria robusta per la gestione di varie attività di elaborazione delle immagini nelle applicazioni .NET.
+
+**Come faccio a installare Aspose.Imaging?**  
+Utilizzare la CLI fornita, i comandi di Package Manager o tramite l'interfaccia utente di NuGet come descritto in precedenza.
+
+**Posso utilizzare Aspose.Imaging in un progetto commerciale?**  
+Sì, ma assicurati di avere la licenza appropriata per l'uso commerciale.
+
+**Quali formati di file supporta Aspose.Imaging?**  
+Supporta oltre 100 formati di immagine, tra cui JPEG, PNG, GIF e altri.
+
+**Come posso risolvere i problemi più comuni con Aspose.Imaging?**  
+Fare riferimento a [Forum di supporto di Aspose](https://forum.aspose.com/c/imaging/14) per trovare soluzioni o consultare la documentazione dettagliata.
 
 ## Risorse
 - **Documentazione**: Guide complete su [Documentazione di Aspose](https://reference.aspose.com/imaging/net/)

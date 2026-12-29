@@ -130,16 +130,21 @@ Bây giờ bạn đã thành thạo pha trộn alpha bằng Aspose.Imaging cho .
 - Khám phá các chức năng khác của Aspose.Imaging như cắt hoặc thay đổi kích thước hình ảnh.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Imaging là gì?** 
-   Một thư viện .NET toàn diện để xử lý hình ảnh, bao gồm chuyển đổi định dạng và chỉnh sửa.
-2. **Tôi có thể sử dụng mã này cho dự án thương mại không?**
-   Có, nhưng hãy đảm bảo bạn có giấy phép phù hợp từ Aspose.
-3. **Làm thế nào để xử lý các hình ảnh có kích thước khác nhau trong quá trình pha trộn?**
-   Thay đổi kích thước lớp phủ hoặc nền cho phù hợp với kích thước trước khi hòa trộn.
-4. **Aspose.Imaging hỗ trợ những định dạng tệp nào?**
-   Nó hỗ trợ nhiều định dạng, bao gồm JPEG, PNG, BMP và nhiều định dạng khác nữa.
-5. **Việc pha trộn alpha có tốn nhiều tài nguyên không?**
-   Tùy thuộc vào kích thước hình ảnh; hãy tối ưu hóa bằng cách thay đổi kích thước hình ảnh khi có thể.
+
+**Aspose.Imaging là gì?**  
+Một thư viện .NET toàn diện để xử lý hình ảnh, bao gồm chuyển đổi định dạng và chỉnh sửa.
+
+**Tôi có thể sử dụng mã này cho dự án thương mại không?**  
+Có, nhưng hãy đảm bảo bạn có giấy phép phù hợp từ Aspose.
+
+**Làm thế nào để xử lý các hình ảnh có kích thước khác nhau trong quá trình pha trộn?**  
+Thay đổi kích thước lớp phủ hoặc nền cho phù hợp với kích thước trước khi hòa trộn.
+
+**Aspose.Imaging hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng, bao gồm JPEG, PNG, BMP và nhiều định dạng khác nữa.
+
+**Việc pha trộn alpha có tốn nhiều tài nguyên không?**  
+Tùy thuộc vào kích thước hình ảnh; hãy tối ưu hóa bằng cách thay đổi kích thước hình ảnh khi có thể.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/imaging/net/)

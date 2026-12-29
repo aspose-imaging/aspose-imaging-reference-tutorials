@@ -175,20 +175,20 @@ Prêt à développer vos compétences ? Essayez dès aujourd'hui d'appliquer ce
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Imaging pour Java ?**
-   - Il fournit une suite complète d'outils de traitement d'image, notamment la conversion de format, l'édition et le filigrane.
+**À quoi sert Aspose.Imaging pour Java ?**  
+Il fournit une suite complète d'outils de traitement d'image, notamment la conversion de format, l'édition et le filigrane.
 
-2. **Comment obtenir une licence d'essai gratuite pour Aspose.Imaging ?**
-   - Visitez le [Site Aspose](https://purchase.aspose.com/temporary-license/) demander une licence temporaire à des fins d'évaluation.
+**Comment obtenir une licence d'essai gratuite pour Aspose.Imaging ?**  
+Visitez le [Site Aspose](https://purchase.aspose.com/temporary-license/) demander une licence temporaire à des fins d'évaluation.
 
-3. **Aspose.Imaging peut-il gérer des formats autres que PNG ?**
-   - Oui, il prend en charge une large gamme de formats d’image, notamment JPEG, TIFF, GIF et BMP.
+**Aspose.Imaging peut-il gérer des formats autres que PNG ?**  
+Oui, il prend en charge une large gamme de formats d’image, notamment JPEG, TIFF, GIF et BMP.
 
-4. **Quels sont les problèmes courants lors du chargement d’images avec Aspose.Imaging ?**
-   - Assurez-vous que le chemin du fichier est correct et que vous disposez des autorisations de lecture nécessaires pour le répertoire.
+**Quels sont les problèmes courants lors du chargement d’images avec Aspose.Imaging ?**  
+Assurez-vous que le chemin du fichier est correct et que vous disposez des autorisations de lecture nécessaires pour le répertoire.
 
-5. **Comment puis-je optimiser les performances lors du traitement d’images volumineuses ?**
-   - Envisagez d’utiliser des pratiques efficaces de gestion de la mémoire et d’exploiter le multithreading lorsque cela est possible.
+**Comment puis-je optimiser les performances lors du traitement d’images volumineuses ?**  
+Envisagez d’utiliser des pratiques efficaces de gestion de la mémoire et d’exploiter le multithreading lorsque cela est possible.
 
 ## Ressources
 

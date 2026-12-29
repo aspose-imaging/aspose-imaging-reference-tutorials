@@ -137,16 +137,20 @@ Trong hướng dẫn này, bạn đã khám phá cách vẽ hình chữ nhật t
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging là gì?**
-   - Một thư viện mạnh mẽ để xử lý hình ảnh trong các ứng dụng .NET.
-2. **Làm thế nào để cài đặt Aspose.Imaging cho .NET?**
-   - Sử dụng NuGet Package Manager, .NET CLI hoặc Package Manager Console như minh họa ở trên.
-3. **Tôi có thể sử dụng Aspose.Imaging miễn phí không?**
-   - Có, phiên bản dùng thử có sẵn với một số tính năng hạn chế.
-4. **Aspose.Imaging hỗ trợ những định dạng hình ảnh nào?**
-   - Nó hỗ trợ nhiều định dạng khác nhau bao gồm BMP, PNG, JPEG, v.v.
-5. **Làm thế nào để tối ưu hóa hiệu suất khi xử lý hình ảnh?**
-   - Thực hiện các biện pháp quản lý bộ nhớ tốt nhất và cân nhắc sử dụng các kỹ thuật lập trình song song.
+**Aspose.Imaging là gì?**  
+Một thư viện mạnh mẽ để xử lý hình ảnh trong các ứng dụng .NET.
+
+**Làm thế nào để cài đặt Aspose.Imaging cho .NET?**  
+Sử dụng NuGet Package Manager, .NET CLI hoặc Package Manager Console như minh họa ở trên.
+
+**Tôi có thể sử dụng Aspose.Imaging miễn phí không?**  
+Có, phiên bản dùng thử có sẵn với một số tính năng hạn chế.
+
+**Aspose.Imaging hỗ trợ những định dạng hình ảnh nào?**  
+Nó hỗ trợ nhiều định dạng khác nhau bao gồm BMP, PNG, JPEG, v.v.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi xử lý hình ảnh?**  
+Thực hiện các biện pháp quản lý bộ nhớ tốt nhất và cân nhắc sử dụng các kỹ thuật lập trình song song.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

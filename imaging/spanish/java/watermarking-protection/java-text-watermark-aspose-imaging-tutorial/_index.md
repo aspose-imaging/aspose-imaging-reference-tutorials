@@ -218,20 +218,20 @@ A lo largo de esta guía, hemos explicado cómo cargar una imagen de manera efic
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es una marca de agua de texto?**
-   - Una marca de agua de texto es una superposición de texto sobre una imagen que se utiliza con fines de marca o protección contra el uso no autorizado.
-   
-2. **¿Cómo cambio el tamaño de fuente de mi marca de agua?**
-   - Ajustar el `Font` parámetro constructor del objeto para aumentar o disminuir el tamaño.
+**¿Qué es una marca de agua de texto?**  
+Una marca de agua de texto es una superposición de texto sobre una imagen que se utiliza con fines de marca o protección contra el uso no autorizado.
 
-3. **¿Puedo agregar varias marcas de agua a una imagen?**
-   - Sí, repitiendo operaciones de dibujo con diferentes posiciones y estilos para cada marca de agua.
+**¿Cómo cambio el tamaño de fuente de mi marca de agua?**  
+Ajustar el `Font` parámetro constructor del objeto para aumentar o disminuir el tamaño.
 
-4. **¿Cuál es el mejor nivel de opacidad para una marca de agua?**
-   - Los niveles de opacidad dependen de sus preferencias; sin embargo, entre 50 y 100 suele ser suficiente para lograr visibilidad sin eclipsar el contenido principal.
+**¿Puedo agregar varias marcas de agua a una imagen?**  
+Sí, repitiendo operaciones de dibujo con diferentes posiciones y estilos para cada marca de agua.
 
-5. **¿Dónde puedo encontrar más información sobre las funciones de Aspose.Imaging?**
-   - Visita [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/java/) para guías detalladas y referencias API.
+**¿Cuál es el mejor nivel de opacidad para una marca de agua?**  
+Los niveles de opacidad dependen de sus preferencias; sin embargo, entre 50 y 100 suele ser suficiente para lograr visibilidad sin eclipsar el contenido principal.
+
+**¿Dónde puedo encontrar más información sobre las funciones de Aspose.Imaging?**  
+Visita [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/java/) para guías detalladas y referencias API.
 
 ## Recursos
 

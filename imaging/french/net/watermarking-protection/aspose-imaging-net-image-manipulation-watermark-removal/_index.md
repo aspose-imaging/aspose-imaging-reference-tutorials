@@ -141,20 +141,21 @@ Dans ce tutoriel, nous avons découvert comment exploiter Aspose.Imaging pour .N
 Dans les prochaines étapes, envisagez d’expérimenter d’autres fonctionnalités avancées d’Aspose.Imaging ou d’intégrer ces fonctionnalités dans des applications plus volumineuses.
 
 ## Section FAQ
-**1. Qu'est-ce qu'Aspose.Imaging pour .NET ?**
-- Il s'agit d'une bibliothèque qui fournit des fonctionnalités complètes de manipulation d'images dans l'environnement .NET.
 
-**2. Comment installer Aspose.Imaging ?**
-- Installez-le via .NET CLI, Package Manager ou NuGet UI comme démontré ci-dessus.
+**1. Qu'est-ce qu'Aspose.Imaging pour .NET ?**  
+Il s'agit d'une bibliothèque qui fournit des fonctionnalités complètes de manipulation d'images dans l'environnement .NET.
 
-**3. Puis-je utiliser Aspose.Imaging pour des projets commerciaux ?**
-- Oui, mais vous devez acheter une licence après votre période d'essai gratuite.
+**2. Comment installer Aspose.Imaging ?**  
+Installez-le via .NET CLI, Package Manager ou NuGet UI comme démontré ci-dessus.
 
-**4. Quels formats d'image Aspose.Imaging prend-il en charge ?**
-- Il prend en charge divers formats, notamment PNG, JPEG, BMP, etc.
+**3. Puis-je utiliser Aspose.Imaging pour des projets commerciaux ?**  
+Oui, mais vous devez acheter une licence après votre période d'essai gratuite.
 
-**5. Comment supprimer les filigranes des images à l'aide d'Aspose.Imaging ?**
-- Utilisez le `ContentAwareFillWatermarkOptions` avec un masque graphique pour cibler et supprimer les filigranes indésirables.
+**4. Quels formats d'image Aspose.Imaging prend-il en charge ?**  
+Il prend en charge divers formats, notamment PNG, JPEG, BMP, etc.
+
+**5. Comment supprimer les filigranes des images à l'aide d'Aspose.Imaging ?**  
+Utilisez le `ContentAwareFillWatermarkOptions` avec un masque graphique pour cibler et supprimer les filigranes indésirables.
 
 ## Ressources
 - **Documentation**: [Référence Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

@@ -142,20 +142,20 @@ Az útmutató követésével megtanultad, hogyan konvertálhatsz SVG fájlokat H
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging Java-hoz?**
-   - Egy átfogó könyvtár Java képfeldolgozáshoz, amely számos képformátumot támogat.
-   
-2. **Hogyan szerezhetek licencet az Aspose.Imaginghez?**
-   - Kezdj egy ingyenes próbaverzióval, vagy kérj ideiglenes licencet; a vásárlási lehetőségek elérhetők a weboldalukon.
+**Mi az Aspose.Imaging Java-hoz?**  
+Egy átfogó könyvtár Java képfeldolgozáshoz, amely számos képformátumot támogat.
 
-3. **Konvertálhatok más fájltípusokat az Aspose.Imaging segítségével?**
-   - Igen, az SVG-n és a HTML5 canvas-on kívül számos formátumot támogat.
+**Hogyan szerezhetek licencet az Aspose.Imaginghez?**  
+Kezdj egy ingyenes próbaverzióval, vagy kérj ideiglenes licencet; a vásárlási lehetőségek elérhetők a weboldalukon.
 
-4. **Milyen rendszerkövetelmények szükségesek az Aspose.Imaging használatához?**
-   - Egy kompatibilis Java verzió (JDK) és egy fejlesztői környezet, amely képes a kód futtatására.
+**Konvertálhatok más fájltípusokat az Aspose.Imaging segítségével?**  
+Igen, az SVG-n és a HTML5 canvas-on kívül számos formátumot támogat.
 
-5. **Hogyan oldhatom meg a képkonverzióval kapcsolatos gyakori problémákat?**
-   - Tekintse át a hibaüzeneteket, gondoskodjon a fájlelérési utak helyességéről, és tekintse meg az Aspose.Imaging dokumentációját vagy fórumait.
+**Milyen rendszerkövetelmények szükségesek az Aspose.Imaging használatához?**  
+Egy kompatibilis Java verzió (JDK) és egy fejlesztői környezet, amely képes a kód futtatására.
+
+**Hogyan oldhatom meg a képkonverzióval kapcsolatos gyakori problémákat?**  
+Tekintse át a hibaüzeneteket, gondoskodjon a fájlelérési utak helyességéről, és tekintse meg az Aspose.Imaging dokumentációját vagy fórumait.
 
 ## Erőforrás
 

@@ -176,20 +176,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie WMF-Dateien mit Aspose.Imaging in 
 
 ## FAQ-Bereich
 
-1. **Was ist, wenn die PDF-Ausgabe verzerrt aussieht?**
-   - Stellen Sie sicher, dass die Rasterungsabmessungen dem Seitenverhältnis Ihrer WMF-Datei entsprechen.
-   
-2. **Kann ich mit Aspose.Imaging andere Vektorformate konvertieren?**
-   - Ja, Aspose.Imaging unterstützt eine Vielzahl von Bild- und Vektorformaten.
+**Was ist, wenn die PDF-Ausgabe verzerrt aussieht?**  
+Stellen Sie sicher, dass die Rasterungsabmessungen dem Seitenverhältnis Ihrer WMF-Datei entsprechen.
 
-3. **Wie kann ich die Hintergrundfarbe in der PDF-Ausgabe ändern?**
-   - Verwenden `wmfRasterizationOptions.setBackgroundColor(Color.YOUR_CHOICE)` anpassen.
+**Kann ich mit Aspose.Imaging andere Vektorformate konvertieren?**  
+Ja, Aspose.Imaging unterstützt eine Vielzahl von Bild- und Vektorformaten.
 
-4. **Ist es möglich, mehrere WMF-Dateien stapelweise zu konvertieren?**
-   - Ja, Sie können ein Verzeichnis mit WMF-Dateien durchlaufen und denselben Konvertierungsprozess anwenden.
+**Wie kann ich die Hintergrundfarbe in der PDF-Ausgabe ändern?**  
+Verwenden `wmfRasterizationOptions.setBackgroundColor(Color.YOUR_CHOICE)` anpassen.
 
-5. **Wie gehe ich mit Fehlern beim Laden oder Speichern von Bildern um?**
-   - Implementieren Sie Try-Catch-Blöcke um Ihre Dateivorgänge, um Ausnahmen ordnungsgemäß zu verwalten.
+**Ist es möglich, mehrere WMF-Dateien stapelweise zu konvertieren?**  
+Ja, Sie können ein Verzeichnis mit WMF-Dateien durchlaufen und denselben Konvertierungsprozess anwenden.
+
+**Wie gehe ich mit Fehlern beim Laden oder Speichern von Bildern um?**  
+Implementieren Sie Try-Catch-Blöcke um Ihre Dateivorgänge, um Ausnahmen ordnungsgemäß zu verwalten.
 
 ## Ressourcen
 

@@ -129,16 +129,21 @@ Vous avez appris à convertir des images CMX en PNG avec Aspose.Imaging pour .NE
 Prêt à essayer ? Mettez en œuvre ces étapes dans votre projet et constatez les résultats !
 
 ## Section FAQ
-1. **Puis-je convertir d’autres formats d’image à l’aide d’Aspose.Imaging ?**
-   - Oui, Aspose.Imaging prend en charge une large gamme de formats d'image pour la conversion.
-2. **Comment gérer des images volumineuses sans manquer de mémoire ?**
-   - Utilisez des techniques efficaces de gestion de la mémoire et traitez les images par lots gérables.
-3. **Quels sont les avantages de la conversion de CMX en PNG ?**
-   - Le format PNG offre une meilleure compression et un meilleur support de transparence, ce qui le rend idéal pour une utilisation sur le Web.
-4. **Puis-je automatiser les tâches de traitement d’image à l’aide d’Aspose.Imaging ?**
-   - Absolument ! Aspose.Imaging est conçu pour automatiser les processus complexes de traitement d'images.
-5. **Où puis-je trouver plus de ressources sur Aspose.Imaging ?**
-   - Visitez la documentation officielle et les forums d'assistance pour des guides complets et une assistance communautaire.
+
+**Puis-je convertir d’autres formats d’image à l’aide d’Aspose.Imaging ?**  
+Oui, Aspose.Imaging prend en charge une large gamme de formats d'image pour la conversion.
+
+**Comment gérer des images volumineuses sans manquer de mémoire ?**  
+Utilisez des techniques efficaces de gestion de la mémoire et traitez les images par lots gérables.
+
+**Quels sont les avantages de la conversion de CMX en PNG ?**  
+Le format PNG offre une meilleure compression et un meilleur support de transparence, ce qui le rend idéal pour une utilisation sur le Web.
+
+**Puis-je automatiser les tâches de traitement d’image à l’aide d’Aspose.Imaging ?**  
+Absolument ! Aspose.Imaging est conçu pour automatiser les processus complexes de traitement d'images.
+
+**Où puis-je trouver plus de ressources sur Aspose.Imaging ?**  
+Visitez la documentation officielle et les forums d'assistance pour des guides complets et une assistance communautaire.
 
 ## Ressources
 - **Documentation**: [Référence Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

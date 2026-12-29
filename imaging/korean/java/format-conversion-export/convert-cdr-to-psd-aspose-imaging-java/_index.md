@@ -188,15 +188,13 @@ Aspose.Imaging의 포괄적인 [문서](https://reference.aspose.com/imaging/jav
 **Q:** 문제가 발생했을 때 어디에서 도움을 받을 수 있나요?  
 **A:** [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14)을 방문하면 커뮤니티와 Aspose 전문가에게 도움을 받을 수 있습니다.
 
-## 자주 묻는 질문
-
-**Q:** 변환 시 텍스트가 편집 가능하게 유지되나요?  
+**Q: 변환 시 텍스트가 편집 가능하게 유지되나요?**  
 **A:** 원본 CDR에 텍스트가 별도 객체로 포함된 경우, Aspose.Imaging은 이를 PSD의 편집 가능한 텍스트 레이어로 보존할 수 있습니다.
 
-**Q:** 출력 PSD에 다른 색상 프로파일을 지정할 수 있나요?  
+**Q: 출력 PSD에 다른 색상 프로파일을 지정할 수 있나요?**  
 **A:** 예, 파일을 저장하기 전에 `PsdOptions`에서 색상 프로파일을 설정할 수 있습니다.
 
-**Q:** CDR을 PDF와 같은 다른 Adobe 형식으로 변환할 수 있나요?  
+**Q: CDR을 PDF와 같은 다른 Adobe 형식으로 변환할 수 있나요?**  
 **A:** 물론 가능합니다 – Aspose.Imaging은 PDF, PNG, JPEG 등 다양한 형식으로의 변환도 지원합니다.
 
 ## 리소스

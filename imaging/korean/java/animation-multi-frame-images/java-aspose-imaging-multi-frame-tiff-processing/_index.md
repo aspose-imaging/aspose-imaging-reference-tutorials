@@ -164,22 +164,6 @@ for (TiffFrame frame : frames) {
 ### 다음 단계
 리사이징, 크롭, 필터 적용 등 더 많은 기능을 탐색하려면 [official documentation](https://reference.aspose.com/imaging/java/)을 방문하십시오. 다른 출력 형식(PNG, BMP)도 실험해 보며 툴킷을 확장해 보세요.
 
-## FAQ 섹션
-- **멀티 프레임 TIFF란 무엇인가요?**  
-  멀티 프레임 TIFF는 단일 파일에 여러 이미지를 포함하며, 스캔이나 애니메이션과 같은 시퀀스를 저장하는 데 자주 사용됩니다.  
-
-- **다른 이미지 형식을 Aspose.Imaging으로 변환할 수 있나요?**  
-  예, Aspose.Imaging은 PNG, BMP, GIF 등 다양한 형식을 지원합니다.  
-
-- **Aspose.Imaging을 실행하기 위한 시스템 요구 사항은 무엇인가요?**  
-  Java가 설치되어 있고, IDE가 필요에 따라 Maven 또는 Gradle을 사용하도록 구성되어 있는지 확인하십시오.  
-
-- **대용량 TIFF 파일을 어떻게 처리하나요?**  
-  메모리 관리를 위해 try‑with‑resources를 활용하고, 필요에 따라 이미지를 청크 단위로 처리하십시오.  
-
-- **Aspose.Imaging으로 추가 이미지 조작을 지원하나요?**  
-  물론입니다—리사이즈, 크롭, 필터 적용 등 다양한 작업을 수행할 수 있습니다.
-
 ## 자주 묻는 질문
 **Q: Maven 종속성에 네이티브 라이브러리가 포함되어 있나요?**  
 A: 예, Aspose.Imaging Maven 패키지는 지원되는 플랫폼에 필요한 모든 네이티브 바이너리를 포함합니다.
@@ -195,6 +179,21 @@ A: 각 `TiffFrame`은 EXIF 및 기타 TIFF 태그를 반환하는 `getMetadata()
 
 **Q: TIFF가 압축(LZW, CCITT)을 사용하고 있다면 어떻게 되나요?**  
 A: Aspose.Imaging은 로드 중에 지원되는 TIFF 압축 방식을 자동으로 해제합니다.
+
+- **멀티 프레임 TIFF란 무엇인가요?**  
+  멀티 프레임 TIFF는 단일 파일에 여러 이미지를 포함하며, 스캔이나 애니메이션과 같은 시퀀스를 저장하는 데 자주 사용됩니다.  
+
+- **다른 이미지 형식을 Aspose.Imaging으로 변환할 수 있나요?**  
+  예, Aspose.Imaging은 PNG, BMP, GIF 등 다양한 형식을 지원합니다.  
+
+- **Aspose.Imaging을 실행하기 위한 시스템 요구 사항은 무엇인가요?**  
+  Java가 설치되어 있고, IDE가 필요에 따라 Maven 또는 Gradle을 사용하도록 구성되어 있는지 확인하십시오.  
+
+- **대용량 TIFF 파일을 어떻게 처리하나요?**  
+  메모리 관리를 위해 try‑with‑resources를 활용하고, 필요에 따라 이미지를 청크 단위로 처리하십시오.  
+
+- **Aspose.Imaging으로 추가 이미지 조작을 지원하나요?**  
+  물론입니다—리사이즈, 크롭, 필터 적용 등 다양한 작업을 수행할 수 있습니다.
 
 ## 리소스
 - [Aspose.Imaging 문서](https://reference.aspose.com/imaging/java/)  

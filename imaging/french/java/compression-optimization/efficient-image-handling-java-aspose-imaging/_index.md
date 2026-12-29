@@ -224,34 +224,32 @@ Pour garantir des performances optimales lors de l'utilisation d'Aspose.Imaging 
 
 ## FAQ Section
 
-**Q1 : Comment installer Aspose.Imaging dans mon projet ?**  
-R1 : Vous pouvez l'ajouter via les dépendances Maven ou Gradle comme indiqué dans ce tutoriel. Pour plus de détails, consultez [Documentation Aspose.Imaging](https://reference.aspose.com/imaging/java/).
+**Q1: Comment installer Aspose.Imaging dans mon projet ?**  
+R1: Vous pouvez l'ajouter via les dépendances Maven ou Gradle comme indiqué dans ce tutoriel. Pour plus de détails, consultez [Documentation Aspose.Imaging](https://reference.aspose.com/imaging/java/).
 
-**Q2 : Quels sont les avantages de la mise en cache des images avec Aspose.Imaging ?**  
-R2 : Le cache réduit les opérations de chargement redondantes, améliorant ainsi les performances de l'application et les temps de réponse.
+**Q2: Quels sont les avantages de la mise en cache des images avec Aspose.Imaging ?**  
+R2: Le cache réduit les opérations de chargement redondantes, améliorant ainsi les performances de l'application et les temps de réponse.
 
-**Q3 : Puis-je redimensionner une image sans perdre son ratio d'aspect avec Aspose.Imaging ?**  
-R3 : Oui, en utilisant des méthodes comme `resizeWidthProportionally` ou `resizeHeightProportionally`, vous pouvez conserver le ratio d'aspect original lors du redimensionnement.
+**Q3: Puis-je redimensionner une image sans perdre son ratio d'aspect avec Aspose.Imaging ?**  
+R3: Oui, en utilisant des méthodes comme `resizeWidthProportionally` ou `resizeHeightProportionally`, vous pouvez conserver le ratio d'aspect original lors du redimensionnement.
 
-**Q4 : Comment enregistrer des images dans différents formats avec Aspose.Imaging ?**  
-R4 : Utilisez des classes d'options spécifiques telles que `PngOptions`, `JpegOptions`, etc., pour configurer et enregistrer les images dans divers formats.
+**Q4: Comment enregistrer des images dans différents formats avec Aspose.Imaging ?**  
+R4: Utilisez des classes d'options spécifiques telles que `PngOptions`, `JpegOptions`, etc., pour configurer et enregistrer les images dans divers formats.
 
-**Q5 : Que faire si mon application de traitement d'images est lente ?**  
-R5 : Assurez-vous de mettre en cache les images après le chargement, de redimensionner efficacement en utilisant les méthodes proportionnelles, et de gérer la mémoire efficacement en libérant rapidement les ressources.
+**Q5: Que faire si mon application de traitement d'images est lente ?**  
+R5: Assurez-vous de mettre en cache les images après le chargement, de redimensionner efficacement en utilisant les méthodes proportionnelles, et de gérer la mémoire efficacement en libérant rapidement les ressources.
 
-## Frequently Asked Questions
+**Q6: Aspose.Imaging convient‑il au traitement par lots à grande échelle ?**  
+R6: Absolument. En combinant la mise en cache avec les API de streaming, vous pouvez traiter des milliers d'images avec une surcharge mémoire minimale.
 
-**Q : Aspose.Imaging convient‑il au traitement par lots à grande échelle ?**  
-R : Absolument. En combinant la mise en cache avec les API de streaming, vous pouvez traiter des milliers d'images avec une surcharge mémoire minimale.
+**Q7: La bibliothèque prend‑elle en charge le redimensionnement des GIF animés ?**  
+R7: Oui, Aspose.Imaging peut gérer les formats animés tout en préservant les données des images lors des opérations de redimensionnement.
 
-**Q : La bibliothèque prend‑elle en charge le redimensionnement des GIF animés ?**  
-R : Oui, Aspose.Imaging peut gérer les formats animés tout en préservant les données des images lors des opérations de redimensionnement.
+**Q8: Puis‑je intégrer ce flux de travail dans un service Spring Boot ?**  
+R8: Bien sûr. Il suffit d'injecter le code de gestion d'images dans un bean de service et d'exposer des points de terminaison REST pour l'optimisation à la volée.
 
-**Q : Puis‑je intégrer ce flux de travail dans un service Spring Boot ?**  
-R : Bien sûr. Il suffit d'injecter le code de gestion d'images dans un bean de service et d'exposer des points de terminaison REST pour l'optimisation à la volée.
-
-**Q : Existe‑t‑il des restrictions de licence pour le développement vs. la production ?**  
-R : La version d'essai gratuite est sans restriction pour le développement et les tests. Les déploiements en production nécessitent une licence achetée ou une licence temporaire pour une évaluation à court terme.
+**Q9: Existe‑t‑il des restrictions de licence pour le développement vs. la production ?**  
+R9: La version d'essai gratuite est sans restriction pour le développement et les tests. Les déploiements en production nécessitent une licence achetée ou une licence temporaire pour une évaluation à court terme.
 
 ## Conclusion
 

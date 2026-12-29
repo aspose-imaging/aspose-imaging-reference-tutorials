@@ -189,19 +189,19 @@ Most már elsajátítottad a JPG képek átméretezését és a több képkocká
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging?**  
-   Egy hatékony könyvtár különféle képfeldolgozási feladatok kezelésére Java alkalmazásokban.
+**Mi az Aspose.Imaging?**  
+Egy hatékony könyvtár különféle képfeldolgozási feladatok kezelésére Java alkalmazásokban.
 
-2. **Hogyan telepíthetem az Aspose.Imaging programot Java-hoz Maven használatával?**  
-   Adja hozzá a fent megadott függőségi kódrészletet a `pom.xml`.
+**Hogyan telepíthetem az Aspose.Imaging programot Java-hoz Maven használatával?**  
+Adja hozzá a fent megadott függőségi kódrészletet a `pom.xml`.
 
-3. **Átméretezhetem a JPG formátumon kívül más képeket is?**  
-   Igen, az Aspose.Imaging több formátumot is támogat, beleértve a PNG-t és a BMP-t.
+**Átméretezhetem a JPG formátumon kívül más képeket is?**  
+Igen, az Aspose.Imaging több formátumot is támogat, beleértve a PNG-t és a BMP-t.
 
-4. **Mi a legközelebbi szomszéd újramintavételezése?**  
-   Egy olyan módszer, amely az átméretezés során a legközelebbi pixelérték kiválasztásával megőrzi az éles éleket.
+**Mi a legközelebbi szomszéd újramintavételezése?**  
+Egy olyan módszer, amely az átméretezés során a legközelebbi pixelérték kiválasztásával megőrzi az éles éleket.
 
-5. **Hogyan javítják a TIFF keretek a képkezelést?**  
-   Több kép egyetlen fájlba való összevonásával megkönnyíti a kapcsolódó képek nagyméretű gyűjteményeinek kezelését és terjesztését.
+**Hogyan javítják a TIFF keretek a képkezelést?**  
+Több kép egyetlen fájlba való összevonásával megkönnyíti a kapcsolódó képek nagyméretű gyűjteményeinek kezelését és terjesztését.
 
 További forrásokért lásd az Aspose.Imaging oldalát. [dokumentáció](https://reference.aspose.com/imaging/java/) és fedezd fel a [letöltési oldal](https://releases.aspose.com/imaging/java/) a legújabb frissítésekért. Bármilyen támogatási kérdés esetén látogassa meg a következőt: [Aspose fórum](https://forum.aspose.com/c/imaging/14).

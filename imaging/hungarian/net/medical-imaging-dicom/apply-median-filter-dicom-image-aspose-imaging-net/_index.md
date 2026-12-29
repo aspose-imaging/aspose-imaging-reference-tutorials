@@ -126,20 +126,20 @@ Készen állsz arra, hogy továbbfejleszd a képességeidet? Alkalmazd ezt a meg
 
 ## GYIK szekció
 
-1. **Mi az a medián szűrő?**
-   A mediánszűrő úgy csökkenti a zajt, hogy minden pixel értékét a környezetének mediánjával helyettesíti.
+**Mi az a medián szűrő?**  
+A mediánszűrő úgy csökkenti a zajt, hogy minden pixel értékét a környezetének mediánjával helyettesíti.
 
-2. **Hogyan kezdhetem el az Aspose.Imaging for .NET használatát?**
-   Telepítsd a NuGet-en keresztül, és állítsd be a környezetedet a korábban leírtak szerint.
+**Hogyan kezdhetem el az Aspose.Imaging for .NET használatát?**  
+Telepítsd a NuGet-en keresztül, és állítsd be a környezetedet a korábban leírtak szerint.
 
-3. **Alkalmazhatok más szűrőket az Aspose.Imaging segítségével?**
-   Igen, az Aspose.Imaging a medián szűrésen túl számos képfeldolgozási műveletet támogat.
+**Alkalmazhatok más szűrőket az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging a medián szűrésen túl számos képfeldolgozási műveletet támogat.
 
-4. **Ez a módszer minden DICOM képhez alkalmas?**
-   Általánosan alkalmazható, de bizonyos kontextusok testreszabott megközelítéseket vagy további előfeldolgozást igényelhetnek.
+**Ez a módszer minden DICOM képhez alkalmas?**  
+Általánosan alkalmazható, de bizonyos kontextusok testreszabott megközelítéseket vagy további előfeldolgozást igényelhetnek.
 
-5. **Milyen korlátai vannak az Aspose.Imaging for .NET használatának nagyméretű projektekben?**
-   Biztosítson elegendő memóriát és feldolgozási teljesítményt nagy fájlokhoz. Szükség esetén fontolja meg a feladatok modularizálását.
+**Milyen korlátai vannak az Aspose.Imaging for .NET használatának nagyméretű projektekben?**  
+Biztosítson elegendő memóriát és feldolgozási teljesítményt nagy fájlokhoz. Szükség esetén fontolja meg a feladatok modularizálását.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/imaging/net/)

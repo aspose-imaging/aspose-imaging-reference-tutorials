@@ -218,20 +218,20 @@ Trong suốt hướng dẫn này, chúng tôi đã đề cập đến cách tả
 
 ## Phần Câu hỏi thường gặp
 
-1. **Hình mờ văn bản là gì?**
-   - Hình mờ văn bản là lớp phủ văn bản trên hình ảnh được sử dụng để xây dựng thương hiệu hoặc bảo vệ chống lại việc sử dụng trái phép.
-   
-2. **Làm thế nào để thay đổi kích thước phông chữ của hình mờ?**
-   - Điều chỉnh `Font` tham số xây dựng của đối tượng để tăng hoặc giảm kích thước.
+**Hình mờ văn bản là gì?**  
+Hình mờ văn bản là lớp phủ văn bản trên hình ảnh được sử dụng để xây dựng thương hiệu hoặc bảo vệ chống lại việc sử dụng trái phép.
 
-3. **Tôi có thể thêm nhiều hình mờ vào một hình ảnh không?**
-   - Có, bằng cách lặp lại các thao tác vẽ với các vị trí và kiểu khác nhau cho mỗi hình mờ.
+**Làm thế nào để thay đổi kích thước phông chữ của hình mờ?**  
+Điều chỉnh `Font` tham số xây dựng của đối tượng để tăng hoặc giảm kích thước.
 
-4. **Mức độ mờ tốt nhất cho hình mờ là bao nhiêu?**
-   - Mức độ mờ đục tùy thuộc vào sở thích của bạn; tuy nhiên, mức 50-100 thường đủ để hiển thị mà không làm lu mờ nội dung chính.
+**Tôi có thể thêm nhiều hình mờ vào một hình ảnh không?**  
+Có, bằng cách lặp lại các thao tác vẽ với các vị trí và kiểu khác nhau cho mỗi hình mờ.
 
-5. **Tôi có thể tìm thêm thông tin về các tính năng của Aspose.Imaging ở đâu?**
-   - Thăm nom [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
+**Mức độ mờ tốt nhất cho hình mờ là bao nhiêu?**  
+Mức độ mờ đục tùy thuộc vào sở thích của bạn; tuy nhiên, mức 50-100 thường đủ để hiển thị mà không làm lu mờ nội dung chính.
+
+**Tôi có thể tìm thêm thông tin về các tính năng của Aspose.Imaging ở đâu?**  
+Thăm nom [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
 
 ## Tài nguyên
 

@@ -126,16 +126,21 @@ Trong hướng dẫn này, bạn đã học cách thay đổi kích thước hì
 Bước tiếp theo, hãy cân nhắc khám phá các tính năng khác của Aspose.Imaging hoặc tìm hiểu sâu hơn về các kỹ thuật xử lý hình ảnh. Sẵn sàng thử chưa? Bắt đầu bằng cách triển khai giải pháp này trong một dự án nhỏ và mở rộng từ đó!
 
 ## Phần Câu hỏi thường gặp
-1. **Lấy mẫu lại của Lanczos là gì?**
-   - Một thuật toán tinh vi để thay đổi kích thước hình ảnh, giảm thiểu tình trạng mất chất lượng.
-2. **Tôi có thể thay đổi kích thước các định dạng không phải JPEG bằng Aspose.Imaging không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng như PNG, BMP và TIFF.
-3. **Có giới hạn kích thước hình ảnh khi thay đổi kích thước không?**
-   - Không có giới hạn cụ thể, nhưng hãy lưu ý đến dung lượng bộ nhớ sử dụng đối với những hình ảnh có dung lượng rất lớn.
-4. **Tôi phải xử lý ngoại lệ trong mã của mình như thế nào?**
-   - Sử dụng các khối try-catch xung quanh logic xử lý hình ảnh của bạn để quản lý lỗi một cách hiệu quả.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Imaging ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/imaging/net/) để có hướng dẫn và ví dụ toàn diện.
+
+**Lấy mẫu lại của Lanczos là gì?**  
+Một thuật toán tinh vi để thay đổi kích thước hình ảnh, giảm thiểu tình trạng mất chất lượng.
+
+**Tôi có thể thay đổi kích thước các định dạng không phải JPEG bằng Aspose.Imaging không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng như PNG, BMP và TIFF.
+
+**Có giới hạn kích thước hình ảnh khi thay đổi kích thước không?**  
+Không có giới hạn cụ thể, nhưng hãy lưu ý đến dung lượng bộ nhớ sử dụng đối với những hình ảnh có dung lượng rất lớn.
+
+**Tôi phải xử lý ngoại lệ trong mã của mình như thế nào?**  
+Sử dụng các khối try-catch xung quanh logic xử lý hình ảnh của bạn để quản lý lỗi một cách hiệu quả.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Imaging ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/imaging/net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu**: https://reference.aspose.com/imaging/net/

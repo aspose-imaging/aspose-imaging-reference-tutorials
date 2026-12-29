@@ -138,20 +138,20 @@ In this tutorial, we explored how to open and process images using streams with 
 
 ## FAQ Section
 
-1. **What is the primary benefit of using streams to open images?**
-   - Streams allow direct processing without intermediate storage, saving time and resources.
-   
-2. **Can I use Aspose.Imaging with other Java frameworks like Spring Boot?**
-   - Yes, integrating Aspose.Imaging into a Spring Boot application follows standard dependency management practices.
+**What is the primary benefit of using streams to open images?**  
+Streams allow direct processing without intermediate storage, saving time and resources.
 
-3. **How do I handle large image files in memory-constrained environments?**
-   - Use buffered streams and process images in chunks to optimize memory usage.
+**Can I use Aspose.Imaging with other Java frameworks like Spring Boot?**  
+Yes, integrating Aspose.Imaging into a Spring Boot application follows standard dependency management practices.
 
-4. **What are the supported image formats with Aspose.Imaging for Java?**
-   - Aspose.Imaging supports a wide range of formats, including BMP, JPEG, PNG, GIF, TIFF, and more.
+**How do I handle large image files in memory-constrained environments?**  
+Use buffered streams and process images in chunks to optimize memory usage.
 
-5. **Is it possible to modify an image before saving it back to disk?**
-   - Absolutely! Use Aspose.Imaging's manipulation methods to edit images after loading them from streams.
+**What are the supported image formats with Aspose.Imaging for Java?**  
+Aspose.Imaging supports a wide range of formats, including BMP, JPEG, PNG, GIF, TIFF, and more.
+
+**Is it possible to modify an image before saving it back to disk?**  
+Absolutely! Use Aspose.Imaging's manipulation methods to edit images after loading them from streams.
 
 ## Resources
 

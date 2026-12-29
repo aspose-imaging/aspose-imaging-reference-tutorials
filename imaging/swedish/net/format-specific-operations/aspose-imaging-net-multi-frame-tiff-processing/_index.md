@@ -145,16 +145,20 @@ Du har nu bemästrat hur man laddar och sparar TIFF-bilder med Aspose.Imaging f�
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora TIFF-filer?**
-   - Bryt ner bearbetningsarbetsbelastningen med hjälp av effektiva minneshanteringstekniker och överväg multitrådning om det behövs.
-2. **Kan jag använda den här metoden för att konvertera TIFF-ramar till andra format?**
-   - Ja, Aspose.Imaging stöder olika bildformat för konvertering.
-3. **Vilka är några vanliga fel när man laddar en TIFF-fil?**
-   - Kontrollera filsökvägen och se till att filen inte är skadad eller i ett format som inte stöds.
-4. **Hur kan jag optimera prestandan ytterligare?**
-   - Använd buffrade strömmar och bearbeta bilder parallellt om det är tillämpligt i ditt användningsfall.
-5. **Finns det stöd för andra bildformat utöver TIFF?**
-   - Absolut, Aspose.Imaging stöder många format som PNG, JPEG, BMP, etc.
+**Hur hanterar jag stora TIFF-filer?**  
+Bryt ner bearbetningsarbetsbelastningen med hjälp av effektiva minneshanteringstekniker och överväg multitrådning om det behövs.
+
+**Kan jag använda den här metoden för att konvertera TIFF-ramar till andra format?**  
+Ja, Aspose.Imaging stöder olika bildformat för konvertering.
+
+**Vilka är några vanliga fel när man laddar en TIFF-fil?**  
+Kontrollera filsökvägen och se till att filen inte är skadad eller i ett format som inte stöds.
+
+**Hur kan jag optimera prestandan ytterligare?**  
+Använd buffrade strömmar och bearbeta bilder parallellt om det är tillämpligt i ditt användningsfall.
+
+**Finns det stöd för andra bildformat utöver TIFF?**  
+Absolut, Aspose.Imaging stöder många format som PNG, JPEG, BMP, etc.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Imaging .NET-referens](https://reference.aspose.com/imaging/net/)

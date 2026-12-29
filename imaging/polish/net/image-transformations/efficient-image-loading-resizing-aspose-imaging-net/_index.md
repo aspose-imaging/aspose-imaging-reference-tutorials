@@ -188,9 +188,12 @@ W tym przewodniku omówiliśmy, jak efektywnie ładować i zmieniać rozmiar obr
 Gotowy, aby to wypróbować? Zacznij wdrażać te rozwiązania w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Imaging for .NET?**
-   - Jest to biblioteka umożliwiająca ładowanie, przetwarzanie i zapisywanie obrazów w różnych formatach w aplikacjach .NET.
-2. **Czy mogę zmieniać rozmiar obrazów bez utraty jakości korzystając z Aspose.Imaging?**
-   - Tak, możesz to zrobić, wybierając odpowiednie metody ponownego próbkowania, np. Lanczos lub Nearest Neighbor, w zależności od potrzeb.
-3. **Czy korzystanie z Aspose.Imaging dla .NET wiąże się z jakimiś kosztami?**
-   - Choć aplikacja oferuje bezpłatny okres próbny, jej długoterminowe użytkowanie wymaga zakupu licencji na stronie internetowej.
+
+**Do czego służy Aspose.Imaging for .NET?**  
+Jest to biblioteka umożliwiająca ładowanie, przetwarzanie i zapisywanie obrazów w różnych formatach w aplikacjach .NET.
+
+**Czy mogę zmieniać rozmiar obrazów bez utraty jakości korzystając z Aspose.Imaging?**  
+Tak, możesz to zrobić, wybierając odpowiednie metody ponownego próbkowania, np. Lanczos lub Nearest Neighbor, w zależności od potrzeb.
+
+**Czy korzystanie z Aspose.Imaging dla .NET wiąże się z jakimiś kosztami?**  
+Choć aplikacja oferuje bezpłatny okres próbny, jej długoterminowe użytkowanie wymaga zakupu licencji na stronie internetowej.

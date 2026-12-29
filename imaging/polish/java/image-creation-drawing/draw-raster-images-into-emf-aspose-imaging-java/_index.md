@@ -187,20 +187,20 @@ Gotowy do zastosowania tego, czego się nauczyłeś? Spróbuj wdrożyć te techn
 
 ## Sekcja FAQ
 
-1. **Jak efektywnie obsługiwać duże obrazy?**
-   - Przed załadowaniem obrazów do programu należy je wstępnie przetworzyć pod kątem zmniejszenia rozmiaru. `RasterImage` obiekt.
+**Jak efektywnie obsługiwać duże obrazy?**  
+Przed załadowaniem obrazów do programu należy je wstępnie przetworzyć pod kątem zmniejszenia rozmiaru. `RasterImage` obiekt.
 
-2. **Czy mogę umieścić wiele obrazów w jednym pliku EMF?**
-   - Tak, wykorzystuj wiele `drawImage` wywołuje w kontekście graficznym warstwy obrazów.
+**Czy mogę umieścić wiele obrazów w jednym pliku EMF?**  
+Tak, wykorzystuj wiele `drawImage` wywołuje w kontekście graficznym warstwy obrazów.
 
-3. **Co zrobić, jeśli mój obraz rastrowy nie ładuje się prawidłowo?**
-   - Sprawdź, czy ścieżka jest prawidłowa i czy format pliku jest obsługiwany przez Aspose.Imaging.
+**Co zrobić, jeśli mój obraz rastrowy nie ładuje się prawidłowo?**  
+Sprawdź, czy ścieżka jest prawidłowa i czy format pliku jest obsługiwany przez Aspose.Imaging.
 
-4. **Jak uaktualnić istniejący plik EMF o nowe obrazy?**
-   - Załaduj istniejący EMF, narysuj nowe obrazy za pomocą `EmfRecorderGraphics2D`, a następnie zapisz ponownie.
+**Jak uaktualnić istniejący plik EMF o nowe obrazy?**  
+Załaduj istniejący EMF, narysuj nowe obrazy za pomocą `EmfRecorderGraphics2D`, a następnie zapisz ponownie.
 
-5. **Jakie są najczęstsze przypadki użycia tej funkcji?**
-   - Integrowanie elementów rastrowych z diagramami wektorowymi, tworzenie szablonów gotowych do druku i automatyzacja nakładek graficznych w systemach przetwarzania dokumentów.
+**Jakie są najczęstsze przypadki użycia tej funkcji?**  
+Integrowanie elementów rastrowych z diagramami wektorowymi, tworzenie szablonów gotowych do druku i automatyzacja nakładek graficznych w systemach przetwarzania dokumentów.
 
 ## Zasoby
 

@@ -172,20 +172,20 @@ Gotowy, aby przenieść swoje projekty Java na wyższy poziom? Zanurz się we wd
 
 ## Sekcja FAQ
 
-1. **Jak rozwiązać błąd „Nie znaleziono obrazu”?**
-   - Upewnij się, że ścieżki do plików są poprawnie określone i dostępne.
-  
-2. **Czy Aspose.Imaging obsługuje inne formaty obrazów niż SVG?**
-   - Tak, obsługuje szeroką gamę formatów, w tym JPEG, PNG, BMP i inne.
+**Jak rozwiązać błąd „Nie znaleziono obrazu”?**  
+Upewnij się, że ścieżki do plików są poprawnie określone i dostępne.
 
-3. **Co powinienem zrobić, jeśli biblioteka nie ładuje się prawidłowo w moim projekcie?**
-   - Sprawdź, czy konfiguracja narzędzia do kompilacji (Maven/Gradle) jest poprawna i czy zależności zostały rozwiązane.
+**Czy Aspose.Imaging obsługuje inne formaty obrazów niż SVG?**  
+Tak, obsługuje szeroką gamę formatów, w tym JPEG, PNG, BMP i inne.
 
-4. **Jak mogę zoptymalizować wydajność podczas przetwarzania dużych obrazów?**
-   - Rozważ zastosowanie kompresji obrazu, przetwarzania fragmentów lub funkcji wielowątkowości Javy.
+**Co powinienem zrobić, jeśli biblioteka nie ładuje się prawidłowo w moim projekcie?**  
+Sprawdź, czy konfiguracja narzędzia do kompilacji (Maven/Gradle) jest poprawna i czy zależności zostały rozwiązane.
 
-5. **Czy korzystanie z Aspose.Imaging dla Java jest płatne?**
-   - Dostępna jest bezpłatna wersja próbna. W przypadku dłuższego użytkowania może być konieczne zakupienie licencji.
+**Jak mogę zoptymalizować wydajność podczas przetwarzania dużych obrazów?**  
+Rozważ zastosowanie kompresji obrazu, przetwarzania fragmentów lub funkcji wielowątkowości Javy.
+
+**Czy korzystanie z Aspose.Imaging dla Java jest płatne?**  
+Dostępna jest bezpłatna wersja próbna. W przypadku dłuższego użytkowania może być konieczne zakupienie licencji.
 
 ## Zasoby
 

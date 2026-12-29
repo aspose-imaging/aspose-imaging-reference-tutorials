@@ -155,20 +155,20 @@ Este tutorial ofrece una guía completa sobre cómo aprovechar Aspose.Imaging pa
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo guardar marcos en otros formatos?**
-   - Sí, Aspose.Imaging admite una amplia gama de formatos como JPEG, BMP, GIF, etc., utilizando sus respectivos `ImageOptions`.
+**¿Puedo guardar marcos en otros formatos?**  
+Sí, Aspose.Imaging admite una amplia gama de formatos como JPEG, BMP, GIF, etc., utilizando sus respectivos `ImageOptions`.
 
-2. **¿Qué pasa si mi archivo TIFF es demasiado grande?**
-   - Considere procesar la imagen en fragmentos más pequeños u optimizar la configuración de memoria de su entorno.
+**¿Qué pasa si mi archivo TIFF es demasiado grande?**  
+Considere procesar la imagen en fragmentos más pequeños u optimizar la configuración de memoria de su entorno.
 
-3. **¿Existe una diferencia de rendimiento entre las distintas versiones de .NET al utilizar Aspose.Imaging?**
-   - El rendimiento puede variar; se recomienda realizar pruebas en su configuración específica para determinar la mejor configuración.
+**¿Existe una diferencia de rendimiento entre las distintas versiones de .NET al utilizar Aspose.Imaging?**  
+El rendimiento puede variar; se recomienda realizar pruebas en su configuración específica para determinar la mejor configuración.
 
-4. **¿Cómo manejo archivos TIFF con perfiles de color integrados?**
-   - Aspose.Imaging conserva los perfiles de color durante el procesamiento, por lo que deben permanecer intactos en los PNG guardados.
+**¿Cómo manejo archivos TIFF con perfiles de color integrados?**  
+Aspose.Imaging conserva los perfiles de color durante el procesamiento, por lo que deben permanecer intactos en los PNG guardados.
 
-5. **¿Puedo utilizar esta biblioteca para aplicaciones web?**
-   - Sí, Aspose.Imaging se puede utilizar en proyectos ASP.NET, lo que garantiza un manejo adecuado de los datos de imagen en el lado del servidor.
+**¿Puedo utilizar esta biblioteca para aplicaciones web?**  
+Sí, Aspose.Imaging se puede utilizar en proyectos ASP.NET, lo que garantiza un manejo adecuado de los datos de imagen en el lado del servidor.
 
 ## Recursos
 

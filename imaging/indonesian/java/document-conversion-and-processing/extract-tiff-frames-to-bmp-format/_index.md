@@ -138,22 +138,25 @@ A4: Ya, Anda dapat menjelajahi Aspose.Imaging untuk Java dengan percobaan gratis
 
 A5: Untuk pertanyaan, masalah, atau dukungan terkait Aspose.Imaging untuk Java, Anda dapat mengunjungi forum dukungan **[here](https://forum.aspose.com/)**.
 
-## Pertanyaan yang Sering Diajukan
+### Q6: Bisakah saya mengonversi TIFF multi‑halaman ke format lain (mis., PNG) menggunakan pendekatan yang sama?
 
-**Q: Bisakah saya mengonversi TIFF multi‑halaman ke format lain (mis., PNG) menggunakan pendekatan yang sama?**  
-A: Tentu saja. Ganti `BmpOptions` dengan kelas opsi yang sesuai (mis., `PngOptions`) dan sesuaikan ekstensi file di path `FileCreateSource`.
+A6: Tentu saja. Ganti `BmpOptions` dengan kelas opsi yang sesuai (mis., `PngOptions`) dan sesuaikan ekstensi file di path `FileCreateSource`.
 
-**Q: Apakah Aspose.Imaging menangani TIFF terkompresi (LZW, CCITT)?**  
-A: Ya, pustaka secara transparan mendekompresi skema kompresi TIFF yang didukung selama ekstraksi frame.
+### Q7: Apakah Aspose.Imaging menangani TIFF terkompresi (LZW, CCITT)?
 
-**Q: Apakah memungkinkan untuk mempertahankan metadata EXIF saat mengonversi ke BMP?**  
-A: BMP tidak mendukung metadata EXIF. Jika Anda perlu menyimpan metadata, pertimbangkan mengonversi ke format yang mendukungnya (mis., PNG) atau menyalin metadata secara manual setelah konversi.
+A7: Ya, pustaka secara transparan mendekompresi skema kompresi TIFF yang didukung selama ekstraksi frame.
 
-**Q: Bagaimana cara memproses batch beberapa file TIFF dalam sebuah folder?**  
-A: Bungkus kode di atas dalam loop yang mengiterasi objek `File` dalam sebuah direktori, memperbarui `dataDir` dan nama file sumber untuk setiap file.
+### Q8: Apakah memungkinkan untuk mempertahankan metadata EXIF saat mengonversi ke BMP?
 
-**Q: Lisensi apa yang saya perlukan untuk penyebaran komersial?**  
-A: Lisensi Aspose.Imaging untuk Java berbayar diperlukan untuk penggunaan produksi. Lisensi percobaan sementara dapat digunakan selama pengembangan.
+A8: BMP tidak mendukung metadata EXIF. Jika Anda perlu menyimpan metadata, pertimbangkan mengonversi ke format yang mendukungnya (mis., PNG) atau menyalin metadata secara manual setelah konversi.
+
+### Q9: Bagaimana cara memproses batch beberapa file TIFF dalam sebuah folder?
+
+A9: Bungkus kode di atas dalam loop yang mengiterasi objek `File` dalam sebuah direktori, memperbarui `dataDir` dan nama file sumber untuk setiap file.
+
+### Q10: Lisensi apa yang saya perlukan untuk penyebaran komersial?
+
+A10: Lisensi Aspose.Imaging untuk Java berbayar diperlukan untuk penggunaan produksi. Lisensi percobaan sementara dapat digunakan selama pengembangan.
 
 ---
 

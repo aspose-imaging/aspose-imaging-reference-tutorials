@@ -183,20 +183,20 @@ Prêt à donner une nouvelle dimension à vos projets d'imagerie ? Essayez ces 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging pour Java ?**  
-   Il s'agit d'une bibliothèque robuste pour le traitement et la manipulation d'images dans les applications Java, prenant en charge divers formats et opérations.
+**Qu'est-ce qu'Aspose.Imaging pour Java ?**  
+Il s'agit d'une bibliothèque robuste pour le traitement et la manipulation d'images dans les applications Java, prenant en charge divers formats et opérations.
 
-2. **Comment configurer Aspose.Imaging dans mon projet ?**  
-   Utilisez les dépendances Maven ou Gradle comme indiqué précédemment pour l'intégrer de manière transparente dans votre processus de construction.
+**Comment configurer Aspose.Imaging dans mon projet ?**  
+Utilisez les dépendances Maven ou Gradle comme indiqué précédemment pour l'intégrer de manière transparente dans votre processus de construction.
 
-3. **Puis-je utiliser Aspose.Imaging sans licence ?**  
-   Oui, vous pouvez commencer par un essai gratuit, mais pour bénéficier de toutes les fonctionnalités, envisagez d'acquérir une licence temporaire ou permanente.
+**Puis-je utiliser Aspose.Imaging sans licence ?**  
+Oui, vous pouvez commencer par un essai gratuit, mais pour bénéficier de toutes les fonctionnalités, envisagez d'acquérir une licence temporaire ou permanente.
 
-4. **Que sont les images vectorielles multipages ?**  
-   Il s'agit de fichiers image contenant plusieurs pages de graphiques vectoriels, souvent utilisés dans des documents et des illustrations nécessitant une évolutivité.
+**Que sont les images vectorielles multipages ?**  
+Il s'agit de fichiers image contenant plusieurs pages de graphiques vectoriels, souvent utilisés dans des documents et des illustrations nécessitant une évolutivité.
 
-5. **Comment gérer les exceptions lors de la création d’options de rastérisation ?**  
-   Utilisez des blocs try-catch pour gérer `InstantiationException` et `IllegalAccessException`, garantissant que votre application reste robuste.
+**Comment gérer les exceptions lors de la création d’options de rastérisation ?**  
+Utilisez des blocs try-catch pour gérer `InstantiationException` et `IllegalAccessException`, garantissant que votre application reste robuste.
 
 ## Ressources
 

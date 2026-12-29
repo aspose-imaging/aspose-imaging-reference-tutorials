@@ -110,22 +110,25 @@ A4: Aspose.Imaging for .NET ondersteunt een breed scala aan beeldformaten, waaro
 
 A5: Zeker! Je kunt een gratis proefversie van Aspose.Imaging for .NET krijgen via [deze link](https://releases.aspose.com/). Probeer het uit om te zien of het aan je behoeften voldoet.
 
-## Veelgestelde vragen
+### Q6: Ondersteunt de bibliotheek het lezen van versleutelde of met een wachtwoord beveiligde CDR‑bestanden?
 
-**Q: Ondersteunt de bibliotheek het lezen van versleutelde of met een wachtwoord beveiligde CDR‑bestanden?**  
-A: Momenteel ondersteunt Aspose.Imaging geen versleutelde CorelDRAW‑bestanden; je moet ze eerst ontsleutelen voordat je ze laadt.
+A6: Momenteel ondersteunt Aspose.Imaging geen versleutelde CorelDRAW‑bestanden; je moet ze eerst ontsleutelen voordat je ze laadt.
 
-**Q: Kan ik een geladen CDR‑afbeelding direct naar PNG converteren?**  
-A: Ja — zodra de CDR is geladen, kun je `image.Save("output.png", new PngOptions());` aanroepen.
+### Q7: Kan ik een geladen CDR‑afbeelding direct naar PNG converteren?
 
-**Q: Is er een manier om alle lagen binnen een CDR‑bestand te tonen?**  
-A: Aspose.Imaging maakt vectordata beschikbaar via de `VectorImage`‑klasse, waardoor je lagen en vormen kunt enumereren.
+A7: Ja — zodra de CDR is geladen, kun je `image.Save("output.png", new PngOptions());` aanroepen.
 
-**Q: Hoe schaalt het geheugenverbruik bij grote CDR‑bestanden?**  
-A: De bibliotheek laadt alleen de noodzakelijke rasterdata; zeer grote bestanden kunnen echter een grotere heap‑grootte vereisen. Gebruik `using`‑statements om een correcte opruiming te garanderen.
+### Q8: Is er een manier om alle lagen binnen een CDR‑bestand te tonen?
 
-**Q: Zijn er prestatietests beschikbaar voor het laden van CDR‑bestanden?**  
-A: Laadtijden liggen doorgaans onder de 200 ms voor bestanden tot 10 MB op moderne hardware. De prestaties kunnen variëren afhankelijk van de complexiteit van het bestand.
+A8: Aspose.Imaging maakt vectordata beschikbaar via de `VectorImage`‑klasse, waardoor je lagen en vormen kunt enumereren.
+
+### Q9: Hoe schaalt het geheugenverbruik bij grote CDR‑bestanden?
+
+A9: De bibliotheek laadt alleen de noodzakelijke rasterdata; zeer grote bestanden kunnen echter een grotere heap‑grootte vereisen. Gebruik `using`‑statements om een correcte opruiming te garanderen.
+
+### Q10: Zijn er prestatietests beschikbaar voor het laden van CDR‑bestanden?
+
+A10: Laadtijden liggen doorgaans onder de 200 ms voor bestanden tot 10 MB op moderne hardware. De prestaties kunnen variëren afhankelijk van de complexiteit van het bestand.
 
 **Laatst bijgewerkt:** 2026-02-12  
 **Getest met:** Aspose.Imaging 24.12 for .NET  

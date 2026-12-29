@@ -141,16 +141,21 @@ By following this guide, you've learned how to add watermarks to images using As
 - Integrate watermarking into an automated workflow.
 
 ## FAQ Section (H2)
-1. **Can I use a custom font for watermarks?**
-   - Yes, ensure the custom font is installed on your machine to avoid errors during rendering.
-2. **How do I change the opacity of my watermark?**
-   - Adjust the `Opacity` property of the `SolidBrush` object used in drawing text.
-3. **Is it possible to add a logo as a watermark instead of text?**
-   - Absolutely, use an image for your watermark by loading it and using graphics operations to place it on your main image.
-4. **Can I apply watermarks to multiple images at once?**
-   - Yes, loop through a directory of images and apply the same logic within each iteration.
-5. **What should I do if my watermark appears distorted?**
-   - Check the DPI settings or use vector-based fonts for clearer rendering on different image sizes.
+
+**Can I use a custom font for watermarks?**  
+Yes, ensure the custom font is installed on your machine to avoid errors during rendering.
+
+**How do I change the opacity of my watermark?**  
+Adjust the `Opacity` property of the `SolidBrush` object used in drawing text.
+
+**Is it possible to add a logo as a watermark instead of text?**  
+Absolutely, use an image for your watermark by loading it and using graphics operations to place it on your main image.
+
+**Can I apply watermarks to multiple images at once?**  
+Yes, loop through a directory of images and apply the same logic within each iteration.
+
+**What should I do if my watermark appears distorted?**  
+Check the DPI settings or use vector-based fonts for clearer rendering on different image sizes.
 
 ## Resources
 - [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/net/)

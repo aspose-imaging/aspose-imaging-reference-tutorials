@@ -126,20 +126,21 @@ Pour approfondir vos compétences, explorez les [Documentation d'Aspose.Imaging]
 Prêt à implémenter cette solution dans vos projets ? Découvrez Aspose.Imaging dès aujourd'hui !
 
 ## Section FAQ
-**Q1 : Puis-je utiliser Aspose.Imaging gratuitement ?**
-- Oui, vous pouvez utiliser une version d'essai. Pour des fonctionnalités étendues, envisagez l'achat d'une licence.
 
-**Q2 : Quels formats Aspose.Imaging prend-il en charge en plus d'EMF ?**
-- Aspose.Imaging prend en charge plus de 50 formats d'image, notamment PNG, JPEG, TIFF, etc.
+**Q1: Puis-je utiliser Aspose.Imaging gratuitement ?**  
+Oui, vous pouvez utiliser une version d'essai. Pour des fonctionnalités étendues, envisagez l'achat d'une licence.
 
-**Q3 : Comment gérer efficacement les fichiers EMF volumineux dans .NET ?**
-- Utilisez des pratiques efficaces de gestion de la mémoire et des techniques de traitement par lots pour optimiser les performances.
+**Q2: Quels formats Aspose.Imaging prend-il en charge en plus d'EMF ?**  
+Aspose.Imaging prend en charge plus de 50 formats d'image, notamment PNG, JPEG, TIFF, etc.
 
-**Q4 : Existe-t-il une limite au nombre d'images que je peux traiter avec Aspose.Imaging ?**
-- Aucune limite spécifique n'est imposée par Aspose.Imaging, mais la capacité de traitement dépend des ressources de votre système.
+**Q3: Comment gérer efficacement les fichiers EMF volumineux dans .NET ?**  
+Utilisez des pratiques efficaces de gestion de la mémoire et des techniques de traitement par lots pour optimiser les performances.
 
-**Q5 : Comment résoudre les problèmes de chargement des fichiers EMF ?**
-- Vérifiez les chemins d'accès et les autorisations des fichiers. Assurez-vous que le fichier n'est pas corrompu et compatible avec les formats Aspose.Imaging.
+**Q4: Existe-t-il une limite au nombre d'images que je peux traiter avec Aspose.Imaging ?**  
+Aucune limite spécifique n'est imposée par Aspose.Imaging, mais la capacité de traitement dépend des ressources de votre système.
+
+**Q5: Comment résoudre les problèmes de chargement des fichiers EMF ?**  
+Vérifiez les chemins d'accès et les autorisations des fichiers. Assurez-vous que le fichier n'est pas corrompu et compatible avec les formats Aspose.Imaging.
 
 ## Ressources
 - **Documentation:** [Aspose.Imaging pour .NET](https://reference.aspose.com/imaging/net/)

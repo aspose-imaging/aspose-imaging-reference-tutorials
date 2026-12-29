@@ -150,25 +150,20 @@ Sẵn sàng nâng cao kỹ năng của bạn hơn nữa? Hãy thử áp dụng g
 
 ## Phần Câu hỏi thường gặp
 
-1. **Yêu cầu hệ thống để sử dụng Aspose.Imaging cho Java là gì?**
+**Yêu cầu hệ thống để sử dụng Aspose.Imaging cho Java là gì?**  
+Đảm bảo bạn có JDK 8 trở lên và IDE tương thích được thiết lập trên máy của bạn.
 
-   Đảm bảo bạn có JDK 8 trở lên và IDE tương thích được thiết lập trên máy của bạn.
+**Tôi có thể tải hình ảnh từ nhiều định dạng khác nhau bằng Aspose.Imaging không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh như BMP, JPEG, PNG, GIF, v.v.
 
-2. **Tôi có thể tải hình ảnh từ nhiều định dạng khác nhau bằng Aspose.Imaging không?**
+**Tôi phải xử lý thế nào khi việc tải hình ảnh không thành công?**  
+Sử dụng các khối try-catch để quản lý lỗi không tìm thấy tệp hoặc các sự cố IO khác một cách hiệu quả.
 
-   Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh như BMP, JPEG, PNG, GIF, v.v.
+**Có thể tích hợp Aspose.Imaging với các dịch vụ đám mây không?**  
+Có, bạn có thể sử dụng API Aspose.Imaging kết hợp với các giải pháp lưu trữ đám mây để tăng khả năng mở rộng.
 
-3. **Tôi phải xử lý thế nào khi việc tải hình ảnh không thành công?**
-
-   Sử dụng các khối try-catch để quản lý lỗi không tìm thấy tệp hoặc các sự cố IO khác một cách hiệu quả.
-
-4. **Có thể tích hợp Aspose.Imaging với các dịch vụ đám mây không?**
-
-   Có, bạn có thể sử dụng API Aspose.Imaging kết hợp với các giải pháp lưu trữ đám mây để tăng khả năng mở rộng.
-
-5. **Lợi ích của việc sử dụng giấy phép tạm thời cho Aspose.Imaging là gì?**
-
-   Giấy phép tạm thời cung cấp quyền truy cập vào tất cả các tính năng mà không có hình mờ, cho phép kiểm tra kỹ lưỡng trước khi mua.
+**Lợi ích của việc sử dụng giấy phép tạm thời cho Aspose.Imaging là gì?**  
+Giấy phép tạm thời cung cấp quyền truy cập vào tất cả các tính năng mà không có hình mờ, cho phép kiểm tra kỹ lưỡng trước khi mua.
 
 ## Tài nguyên
 

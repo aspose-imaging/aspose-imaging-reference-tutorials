@@ -184,20 +184,20 @@ tym samouczku omówiliśmy podstawy ładowania, kopiowania i zapisywania ramek T
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Imaging dla Java?**
-   - Postępuj zgodnie z instrukcją konfiguracji, używając Maven, Gradle lub pobierając bezpośrednio.
+**Jak zainstalować Aspose.Imaging dla Java?**  
+Postępuj zgodnie z instrukcją konfiguracji, używając Maven, Gradle lub pobierając bezpośrednio.
 
-2. **Jakie są najczęstsze problemy występujące przy ładowaniu obrazów TIFF?**
-   - Upewnij się, że ścieżki plików są poprawne i że właściwie obsługujesz wyjątki, aby zarządzać błędami związanymi z przesyłaniem strumieniowym.
+**Jakie są najczęstsze problemy występujące przy ładowaniu obrazów TIFF?**  
+Upewnij się, że ścieżki plików są poprawne i że właściwie obsługujesz wyjątki, aby zarządzać błędami związanymi z przesyłaniem strumieniowym.
 
-3. **Czy mogę manipulować wieloma klatkami jednocześnie?**
-   - Tak, Aspose.Imaging obsługuje przetwarzanie wsadowe klatek w celu zapewnienia wydajnej obsługi.
+**Czy mogę manipulować wieloma klatkami jednocześnie?**  
+Tak, Aspose.Imaging obsługuje przetwarzanie wsadowe klatek w celu zapewnienia wydajnej obsługi.
 
-4. **Jak zoptymalizować wydajność w przypadku dużych obrazów?**
-   - Użyj opcji przesyłania strumieniowego i metod oszczędzania pamięci udostępnianych przez bibliotekę.
+**Jak zoptymalizować wydajność w przypadku dużych obrazów?**  
+Użyj opcji przesyłania strumieniowego i metod oszczędzania pamięci udostępnianych przez bibliotekę.
 
-5. **Gdzie mogę znaleźć więcej dokumentacji na temat manipulacji ramkami TIFF?**
-   - Odwiedzać [Dokumentacja Aspose.Imaging Java](https://reference.aspose.com/imaging/java/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
+**Gdzie mogę znaleźć więcej dokumentacji na temat manipulacji ramkami TIFF?**  
+Odwiedzać [Dokumentacja Aspose.Imaging Java](https://reference.aspose.com/imaging/java/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
 
 ## Zasoby
 

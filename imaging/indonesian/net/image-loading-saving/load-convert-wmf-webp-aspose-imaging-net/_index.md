@@ -169,16 +169,20 @@ Siap untuk menerapkan keterampilan baru Anda? Cobalah menerapkan fitur-fitur ini
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Imaging for .NET digunakan?**
-   - Ini adalah pustaka serbaguna untuk manipulasi gambar, termasuk konversi format, pengeditan, dan pemrosesan dalam aplikasi .NET.
-2. **Bagaimana cara mengonversi format lain menggunakan Aspose.Imaging?**
-   - Mirip dengan WMF ke WebP, konfigurasikan opsi rasterisasi khusus untuk format keluaran yang diinginkan dan gunakan yang sesuai `ImageOptionsBase` kelas.
-3. **Bisakah Aspose.Imaging menangani konversi gambar batch?**
-   - Ya, Anda dapat melakukan pengulangan melalui direktori gambar dan menerapkan logika konversi ke setiap file secara terprogram.
-4. **Apa saja masalah umum saat memuat gambar di .NET?**
-   - Masalah sering kali muncul dari jalur yang salah atau format yang tidak didukung; pastikan pengaturan Anda sesuai dengan persyaratan perpustakaan.
-5. **Apakah Aspose.Imaging cocok untuk proyek komersial?**
-   - Tentu saja, ia mendukung berbagai fitur dan tersedia dalam berbagai pilihan lisensi untuk menyesuaikan skala proyek yang berbeda-beda.
+**Untuk apa Aspose.Imaging for .NET digunakan?**  
+Ini adalah pustaka serbaguna untuk manipulasi gambar, termasuk konversi format, pengeditan, dan pemrosesan dalam aplikasi .NET.
+
+**Bagaimana cara mengonversi format lain menggunakan Aspose.Imaging?**  
+Mirip dengan WMF ke WebP, konfigurasikan opsi rasterisasi khusus untuk format keluaran yang diinginkan dan gunakan yang sesuai `ImageOptionsBase` kelas.
+
+**Bisakah Aspose.Imaging menangani konversi gambar batch?**  
+Ya, Anda dapat melakukan pengulangan melalui direktori gambar dan menerapkan logika konversi ke setiap file secara terprogram.
+
+**Apa saja masalah umum saat memuat gambar di .NET?**  
+Masalah sering kali muncul dari jalur yang salah atau format yang tidak didukung; pastikan pengaturan Anda sesuai dengan persyaratan perpustakaan.
+
+**Apakah Aspose.Imaging cocok untuk proyek komersial?**  
+Tentu saja, ia mendukung berbagai fitur dan tersedia dalam berbagai pilihan lisensi untuk menyesuaikan skala proyek yang berbeda-beda.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/imaging/net/)

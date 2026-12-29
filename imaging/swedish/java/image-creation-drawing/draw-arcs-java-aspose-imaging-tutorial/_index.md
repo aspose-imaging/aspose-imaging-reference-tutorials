@@ -155,20 +155,20 @@ den här handledningen har vi gått igenom hur man ritar bågar på bilder med A
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Imaging?**
-   - Aspose.Imaging är ett omfattande bibliotek för bildbehandling i Java och andra språk.
-   
-2. **Kan jag använda Aspose.Imaging utan att köpa en licens?**
-   - Ja, du kan börja med en gratis provperiod för att utforska dess funktioner.
+**Vad är Aspose.Imaging?**  
+Aspose.Imaging är ett omfattande bibliotek för bildbehandling i Java och andra språk.
 
-3. **Hur sparar jag utdatabilden?**
-   - Använd `save` metod på ditt bildobjekt och anger filens sökväg och format.
+**Kan jag använda Aspose.Imaging utan att köpa en licens?**  
+Ja, du kan börja med en gratis provperiod för att utforska dess funktioner.
 
-4. **Vilka är de primära användningsområdena för att rita bågar i bilder?**
-   - Tillämpningar inkluderar förbättringar av grafisk design, datavisualisering och skapande av UI-komponenter.
+**Hur sparar jag utdatabilden?**  
+Använd `save` metod på ditt bildobjekt och anger filens sökväg och format.
 
-5. **Är Aspose.Imaging lämplig för storskaliga bildbehandlingsuppgifter?**
-   - Ja, den är utformad för att hantera omfattande bildmanipulation effektivt.
+**Vilka är de primära användningsområdena för att rita bågar i bilder?**  
+Tillämpningar inkluderar förbättringar av grafisk design, datavisualisering och skapande av UI-komponenter.
+
+**Är Aspose.Imaging lämplig för storskaliga bildbehandlingsuppgifter?**  
+Ja, den är utformad för att hantera omfattande bildmanipulation effektivt.
 
 ## Resurser
 

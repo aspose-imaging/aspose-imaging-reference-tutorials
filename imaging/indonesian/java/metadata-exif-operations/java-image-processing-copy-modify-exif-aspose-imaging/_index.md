@@ -180,20 +180,20 @@ Bereksperimenlah dengan berbagai bidang EXIF dan jelajahi fitur-fitur yang lebih
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.Imaging untuk gambar non-JPEG?**
-   - Ya, ia mendukung berbagai format gambar termasuk PNG, BMP, TIFF, dll.
-   
-2. **Bagaimana cara menangani pengecualian selama operasi file?**
-   - Gunakan blok try-catch untuk mengelola `IOException` dan kesalahan potensial lainnya.
+**Dapatkah saya menggunakan Aspose.Imaging untuk gambar non-JPEG?**  
+Ya, ia mendukung berbagai format gambar termasuk PNG, BMP, TIFF, dll.
 
-3. **Apa kegunaan data EXIF dalam gambar?**
-   - Menyimpan metadata seperti pengaturan kamera, info GPS, stempel waktu, dll., berguna untuk mengatur dan memproses berkas gambar.
+**Bagaimana cara menangani pengecualian selama operasi file?**  
+Gunakan blok try-catch untuk mengelola `IOException` dan kesalahan potensial lainnya.
 
-4. **Apakah Aspose.Imaging cocok untuk aplikasi skala besar?**
-   - Tentu saja, ia dirancang untuk menangani persyaratan kinerja tinggi secara efektif.
+**Apa kegunaan data EXIF dalam gambar?**  
+Menyimpan metadata seperti pengaturan kamera, info GPS, stempel waktu, dll., berguna untuk mengatur dan memproses berkas gambar.
 
-5. **Bagaimana saya dapat berkontribusi pada komunitas atau mencari bantuan terkait permasalahan?**
-   - Bergabunglah dengan [Forum Aspose](https://forum.aspose.com/c/imaging/14) untuk mengajukan pertanyaan dan berbagi wawasan.
+**Apakah Aspose.Imaging cocok untuk aplikasi skala besar?**  
+Tentu saja, ia dirancang untuk menangani persyaratan kinerja tinggi secara efektif.
+
+**Bagaimana saya dapat berkontribusi pada komunitas atau mencari bantuan terkait permasalahan?**  
+Bergabunglah dengan [Forum Aspose](https://forum.aspose.com/c/imaging/14) untuk mengajukan pertanyaan dan berbagi wawasan.
 
 ## Sumber daya
 

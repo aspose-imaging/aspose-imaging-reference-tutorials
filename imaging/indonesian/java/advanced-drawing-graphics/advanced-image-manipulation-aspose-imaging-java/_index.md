@@ -267,8 +267,6 @@ A: Use the library’s color conversion utilities—refer to the official docume
 **Q: Are there any pitfalls when saving PNGs with transparency?**  
 A: Ensure you use `PngOptions` and that the target file extension is `.png`. Saving to JPEG will discard the alpha channel.
 
-## FAQ
-
 **Q: Can I use this code in a Spring Boot microservice?**  
 A: Yes, Aspose.Imaging is pure Java and works seamlessly inside Spring Boot, provided you include the Maven/Gradle dependency and a valid license.
 

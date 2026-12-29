@@ -180,20 +180,20 @@ try (Image image = Image.load(workFile)) {
 
 ## 常见问题解答部分
 
-1. **我可以将 Aspose.Imaging 用于非 JPEG 图像吗？**
-   - 是的，它支持多种图像格式，包括 PNG、BMP、TIFF 等。
-   
-2. **文件操作过程中出现异常如何处理？**
-   - 使用 try-catch 块来管理 `IOException` 以及其他潜在错误。
+**我可以将 Aspose.Imaging 用于非 JPEG 图像吗？**  
+是的，它支持多种图像格式，包括 PNG、BMP、TIFF 等。
 
-3. **图像中的 EXIF 数据用于什么？**
-   - 它存储相机设置、GPS 信息、时间戳等元数据，可用于组织和处理图像文件。
+**文件操作过程中出现异常如何处理？**  
+使用 try-catch 块来管理 `IOException` 以及其他潜在错误。
 
-4. **Aspose.Imaging 适合大规模应用吗？**
-   - 当然，它的设计是为了有效地处理高性能要求。
+**图像中的 EXIF 数据用于什么？**  
+它存储相机设置、GPS 信息、时间戳等元数据，可用于组织和处理图像文件。
 
-5. **我如何为社区做出贡献或寻求问题帮助？**
-   - 加入 [Aspose 论坛](https://forum.aspose.com/c/imaging/14) 提出问题并分享见解。
+**Aspose.Imaging 适合大规模应用吗？**  
+当然，它的设计是为了有效地处理高性能要求。
+
+**我如何为社区做出贡献或寻求问题帮助？**  
+加入 [Aspose 论坛](https://forum.aspose.com/c/imaging/14) 提出问题并分享见解。
 
 ## 资源
 

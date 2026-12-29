@@ -153,20 +153,21 @@ Den här guiden har visat dig hur du ritar Bézier-kurvor med Aspose.Imaging fö
 Redo att tillämpa dessa färdigheter? Börja skapa anpassade grafiska element idag!
 
 ## FAQ-sektion
-**F1: Hur installerar jag Aspose.Imaging för .NET?**
-- Installera via NuGet Package Manager eller CLI med `dotnet add package Aspose.Imaging`.
 
-**F2: Vad är en Bezier-kurva, och varför ska man använda den?**
-- En Bezier-kurva möjliggör mjuka övergångar mellan punkter. Den används ofta inom grafisk design för precision.
+**F1: Hur installerar jag Aspose.Imaging för .NET?**  
+Installera via NuGet Package Manager eller CLI med `dotnet add package Aspose.Imaging`.
 
-**F3: Kan jag ändra färgen på Bezier-kurvan?**
-- Ja, genom att modifiera `Pen` föremål med olika färger.
+**F2: Vad är en Bezier-kurva, och varför ska man använda den?**  
+En Bezier-kurva möjliggör mjuka övergångar mellan punkter. Den används ofta inom grafisk design för precision.
 
-**F4: Vilka är vanliga fel när man ritar kurvor?**
-- Vanliga problem inkluderar felaktiga filsökvägar och felkonfigurerade bildalternativ.
+**F3: Kan jag ändra färgen på Bezier-kurvan?**  
+Ja, genom att modifiera `Pen` föremål med olika färger.
 
-**F5: Hur kan jag lära mig mer om Aspose.Imaging-funktionerna?**
-- Utforska [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/net/) för detaljerade insikter.
+**F4: Vilka är vanliga fel när man ritar kurvor?**  
+Vanliga problem inkluderar felaktiga filsökvägar och felkonfigurerade bildalternativ.
+
+**F5: Hur kan jag lära mig mer om Aspose.Imaging-funktionerna?**  
+Utforska [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/net/) för detaljerade insikter.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Imaging .NET-referens](https://reference.aspose.com/imaging/net/)

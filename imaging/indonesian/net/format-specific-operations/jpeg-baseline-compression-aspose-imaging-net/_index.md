@@ -125,16 +125,20 @@ Siap untuk meningkatkan keterampilan pemrosesan gambar Anda ke tingkat berikutny
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Imaging untuk .NET?**
-   - Gunakan NuGet atau CLI seperti yang ditunjukkan sebelumnya.
-2. **Bisakah kompresi dasar digunakan untuk semua gambar JPEG?**
-   - Ya, tetapi selalu uji untuk memastikan kualitas memenuhi standar Anda.
-3. **Apa manfaat menggunakan petunjuk ukuran buffer?**
-   - Mereka membantu mengoptimalkan penggunaan memori selama pemrosesan gambar.
-4. **Bagaimana cara menangani kumpulan gambar yang besar secara efisien?**
-   - Pertimbangkan pemrosesan asinkron dan teknik manajemen batch.
-5. **Mungkinkah mengotomatiskan kompresi JPEG dalam jalur CI/CD?**
-   - Ya, integrasikan Aspose.Imaging ke dalam skrip build Anda untuk tugas otomatis.
+**Bagaimana cara menginstal Aspose.Imaging untuk .NET?**  
+Gunakan NuGet atau CLI seperti yang ditunjukkan sebelumnya.
+
+**Bisakah kompresi dasar digunakan untuk semua gambar JPEG?**  
+Ya, tetapi selalu uji untuk memastikan kualitas memenuhi standar Anda.
+
+**Apa manfaat menggunakan petunjuk ukuran buffer?**  
+Mereka membantu mengoptimalkan penggunaan memori selama pemrosesan gambar.
+
+**Bagaimana cara menangani kumpulan gambar yang besar secara efisien?**  
+Pertimbangkan pemrosesan asinkron dan teknik manajemen batch.
+
+**Mungkinkah mengotomatiskan kompresi JPEG dalam jalur CI/CD?**  
+Ya, integrasikan Aspose.Imaging ke dalam skrip build Anda untuk tugas otomatis.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

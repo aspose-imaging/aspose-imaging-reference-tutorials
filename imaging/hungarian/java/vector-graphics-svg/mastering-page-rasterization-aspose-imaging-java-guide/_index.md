@@ -183,20 +183,20 @@ Készen áll arra, hogy képalkotási projektjeit a következő szintre emelje? 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging Java-hoz?**  
-   Ez egy robusztus könyvtár a képek feldolgozásához és manipulálásához Java alkalmazásokban, amely különféle formátumokat és műveleteket támogat.
+**Mi az Aspose.Imaging Java-hoz?**  
+Ez egy robusztus könyvtár a képek feldolgozásához és manipulálásához Java alkalmazásokban, amely különféle formátumokat és műveleteket támogat.
 
-2. **Hogyan tudom beállítani az Aspose.Imaging-et a projektemben?**  
-   Használj Maven vagy Gradle függőségeket a korábban bemutatott módon, hogy zökkenőmentesen integrálhasd a build folyamatodba.
+**Hogyan tudom beállítani az Aspose.Imaging-et a projektemben?**  
+Használj Maven vagy Gradle függőségeket a korábban bemutatott módon, hogy zökkenőmentesen integrálhasd a build folyamatodba.
 
-3. **Használhatom az Aspose.Imaging-et licenc nélkül?**  
-   Igen, elkezdheti egy ingyenes próbaverzióval, de a teljes funkcionalitás eléréséhez érdemes lehet ideiglenes vagy állandó licencet vásárolni.
+**Használhatom az Aspose.Imaging-et licenc nélkül?**  
+Igen, elkezdheti egy ingyenes próbaverzióval, de a teljes funkcionalitás eléréséhez érdemes lehet ideiglenes vagy állandó licencet vásárolni.
 
-4. **Mik azok a vektoros többoldalas képek?**  
-   Ezek több oldalnyi vektorgrafikát tartalmazó képfájlok, amelyeket gyakran használnak skálázhatóságot igénylő dokumentumokban és illusztrációkban.
+**Mik azok a vektoros többoldalas képek?**  
+Ezek több oldalnyi vektorgrafikát tartalmazó képfájlok, amelyeket gyakran használnak skálázhatóságot igénylő dokumentumokban és illusztrációkban.
 
-5. **Hogyan kezeljem a kivételeket raszterizálási beállítások létrehozásakor?**  
-   Használjon try-catch blokkokat a kezeléshez `InstantiationException` és `IllegalAccessException`, biztosítva az alkalmazás robusztusságát.
+**Hogyan kezeljem a kivételeket raszterizálási beállítások létrehozásakor?**  
+Használjon try-catch blokkokat a kezeléshez `InstantiationException` és `IllegalAccessException`, biztosítva az alkalmazás robusztusságát.
 
 ## Erőforrás
 

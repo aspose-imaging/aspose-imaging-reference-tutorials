@@ -179,16 +179,21 @@ Door deze technieken onder de knie te krijgen, kunt u Aspose.Imaging voor .NET g
 - Integreer deze technieken in grotere projecten.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Imaging voor .NET?**
-   - Een krachtige bibliotheek voor het verwerken van verschillende afbeeldingsformaten, waaronder PNG, JPEG en GIF.
-2. **Hoe stel ik Aspose.Imaging in mijn project in?**
-   - Installeer via NuGet Package Manager of de .NET CLI zoals hierboven weergegeven.
-3. **Kan ik Aspose.Imaging gratis gebruiken?**
-   - Ja, er is een gratis proefversie beschikbaar met gebruiksbeperkingen.
-4. **Wat zijn geïndexeerde kleuren in PNG's?**
-   - Geïndexeerde kleurenpaletten verkleinen de bestandsgrootte door het aantal unieke kleuren te beperken.
-5. **Hoe beïnvloeden compressieniveaus de beeldkwaliteit?**
-   - Hogere compressieniveaus verkleinen de bestandsgrootte, maar kunnen de helderheid van de afbeelding verminderen.
+
+**Wat is Aspose.Imaging voor .NET?**  
+Een krachtige bibliotheek voor het verwerken van verschillende afbeeldingsformaten, waaronder PNG, JPEG en GIF.
+
+**Hoe stel ik Aspose.Imaging in mijn project in?**  
+Installeer via NuGet Package Manager of de .NET CLI zoals hierboven weergegeven.
+
+**Kan ik Aspose.Imaging gratis gebruiken?**  
+Ja, er is een gratis proefversie beschikbaar met gebruiksbeperkingen.
+
+**Wat zijn geïndexeerde kleuren in PNG's?**  
+Geïndexeerde kleurenpaletten verkleinen de bestandsgrootte door het aantal unieke kleuren te beperken.
+
+**Hoe beïnvloeden compressieniveaus de beeldkwaliteit?**  
+Hogere compressieniveaus verkleinen de bestandsgrootte, maar kunnen de helderheid van de afbeelding verminderen.
 
 ## Bronnen
 - [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/)

@@ -154,16 +154,21 @@ Dengan panduan ini, Anda telah menguasai cara memuat dan mengekspor file CAD men
 **Langkah Berikutnya**: Bereksperimenlah dengan konfigurasi yang berbeda atau integrasikan fungsi-fungsi ini ke dalam aplikasi yang lebih besar.
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Imaging?**
-   - Gunakan .NET CLI, Konsol Manajer Paket, atau UI NuGet seperti yang dijelaskan di atas.
-2. **Bisakah saya mengekspor file CAD ke format selain PSD?**
-   - Ya, Aspose.Imaging mendukung berbagai format keluaran; periksa [Dokumentasi Aspose](https://reference.aspose.com/imaging/net/) untuk rinciannya.
-3. **Apa yang harus saya lakukan jika aplikasi saya kehabisan memori?**
-   - Pastikan Anda membuang benda-benda menggunakan `.Dispose()` dan pertimbangkan untuk memproses gambar dalam kelompok yang lebih kecil.
-4. **Apakah ada batasan ukuran file CAD yang dapat saya proses?**
-   - Memproses file besar mungkin memerlukan lebih banyak memori; optimalkan sesuai kebutuhan berdasarkan kemampuan sistem Anda.
-5. **Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**
-   - Mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14) untuk bantuan dan saran komunitas.
+
+**Bagaimana cara menginstal Aspose.Imaging?**  
+Gunakan .NET CLI, Konsol Manajer Paket, atau UI NuGet seperti yang dijelaskan di atas.
+
+**Bisakah saya mengekspor file CAD ke format selain PSD?**  
+Ya, Aspose.Imaging mendukung berbagai format keluaran; periksa [Dokumentasi Aspose](https://reference.aspose.com/imaging/net/) untuk rinciannya.
+
+**Apa yang harus saya lakukan jika aplikasi saya kehabisan memori?**  
+Pastikan Anda membuang benda-benda menggunakan `.Dispose()` dan pertimbangkan untuk memproses gambar dalam kelompok yang lebih kecil.
+
+**Apakah ada batasan ukuran file CAD yang dapat saya proses?**  
+Memproses file besar mungkin memerlukan lebih banyak memori; optimalkan sesuai kebutuhan berdasarkan kemampuan sistem Anda.
+
+**Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**  
+Mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14) untuk bantuan dan saran komunitas.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi selengkapnya [Dokumentasi Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

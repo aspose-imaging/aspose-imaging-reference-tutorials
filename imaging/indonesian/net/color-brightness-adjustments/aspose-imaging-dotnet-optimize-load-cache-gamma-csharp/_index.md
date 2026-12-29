@@ -190,20 +190,20 @@ Dengan memanfaatkan Aspose.Imaging untuk .NET, Anda telah mempelajari cara memua
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging untuk .NET?**
-   - Pustaka canggih untuk pemrosesan gambar dalam aplikasi .NET, menawarkan berbagai fungsi termasuk memuat, menyimpan dalam cache, mengedit, dan menyimpan gambar.
+**Apa itu Aspose.Imaging untuk .NET?**  
+Pustaka canggih untuk pemrosesan gambar dalam aplikasi .NET, menawarkan berbagai fungsi termasuk memuat, menyimpan dalam cache, mengedit, dan menyimpan gambar.
 
-2. **Bagaimana caching meningkatkan kinerja?**
-   - Caching menyimpan data gambar dalam memori, mengurangi kebutuhan untuk memuat ulang dari disk pada akses berikutnya, sehingga mempercepat operasi.
+**Bagaimana caching meningkatkan kinerja?**  
+Caching menyimpan data gambar dalam memori, mengurangi kebutuhan untuk memuat ulang dari disk pada akses berikutnya, sehingga mempercepat operasi.
 
-3. **Dapatkah saya menyesuaikan pengaturan gamma untuk gambar skala abu-abu?**
-   - Ya, meskipun perubahan terutama akan memengaruhi saluran RGB; Anda masih dapat mengubah kecerahan dan kontras sesuai kebutuhan.
+**Dapatkah saya menyesuaikan pengaturan gamma untuk gambar skala abu-abu?**  
+Ya, meskipun perubahan terutama akan memengaruhi saluran RGB; Anda masih dapat mengubah kecerahan dan kontras sesuai kebutuhan.
 
-4. **Format apa yang didukung Aspose.Imaging untuk menyimpan file?**
-   - Mendukung berbagai format termasuk JPEG, PNG, BMP, TIFF, dan banyak lagi.
+**Format apa yang didukung Aspose.Imaging untuk menyimpan file?**  
+Mendukung berbagai format termasuk JPEG, PNG, BMP, TIFF, dan banyak lagi.
 
-5. **Apakah ada uji coba gratis yang tersedia untuk Aspose.Imaging?**
-   - Ya, Anda bisa memulai dengan [uji coba gratis](https://releases.aspose.com/imaging/net/) untuk menjelajahi fitur-fiturnya sebelum membeli.
+**Apakah ada uji coba gratis yang tersedia untuk Aspose.Imaging?**  
+Ya, Anda bisa memulai dengan [uji coba gratis](https://releases.aspose.com/imaging/net/) untuk menjelajahi fitur-fiturnya sebelum membeli.
 
 ## Sumber daya
 

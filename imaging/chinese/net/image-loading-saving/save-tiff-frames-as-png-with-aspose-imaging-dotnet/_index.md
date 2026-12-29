@@ -155,20 +155,20 @@ foreach (var tiffFrame in multiImage.Frames)
 
 ## 常见问题解答部分
 
-1. **我可以将帧保存为其他格式吗？**
-   - 是的，Aspose.Imaging 支持多种格式，如 JPEG、BMP、GIF 等，使用各自的 `ImageOptions`。
+**我可以将帧保存为其他格式吗？**  
+是的，Aspose.Imaging 支持多种格式，如 JPEG、BMP、GIF 等，使用各自的 `ImageOptions`。
 
-2. **如果我的 TIFF 文件太大怎么办？**
-   - 考虑以更小的块处理图像或优化环境的内存设置。
+**如果我的 TIFF 文件太大怎么办？**  
+考虑以更小的块处理图像或优化环境的内存设置。
 
-3. **使用 Aspose.Imaging 时不同 .NET 版本之间是否存在性能差异？**
-   - 性能可能会有所不同；建议对您的特定设置进行测试以确定最佳配置。
+**使用 Aspose.Imaging 时不同 .NET 版本之间是否存在性能差异？**  
+性能可能会有所不同；建议对您的特定设置进行测试以确定最佳配置。
 
-4. **如何处理嵌入颜色配置文件的 TIFF 文件？**
-   - Aspose.Imaging 在处理过程中保留颜色配置文件，因此它们在保存的 PNG 中应该保持完整。
+**如何处理嵌入颜色配置文件的 TIFF 文件？**  
+Aspose.Imaging 在处理过程中保留颜色配置文件，因此它们在保存的 PNG 中应该保持完整。
 
-5. **我可以将此库用于 Web 应用程序吗？**
-   - 是的，Aspose.Imaging 可用于 ASP.NET 项目，确保服务器端正确处理图像数据。
+**我可以将此库用于 Web 应用程序吗？**  
+是的，Aspose.Imaging 可用于 ASP.NET 项目，确保服务器端正确处理图像数据。
 
 ## 资源
 

@@ -267,8 +267,6 @@ A: Gebruik de kleurconversie‑hulpmiddelen van de bibliotheek — raadpleeg de 
 **Q: Zijn er valkuilen bij het opslaan van PNG's met transparantie?**  
 A: Zorg ervoor dat je `PngOptions` gebruikt en dat de doelbestandsextensie `.png` is. Opslaan als JPEG verwijdert het alfa‑kanaal.
 
-## FAQ
-
 **Q: Kan ik deze code gebruiken in een Spring Boot‑microservice?**  
 A: Ja, Aspose.Imaging is pure Java en werkt naadloos binnen Spring Boot, mits je de Maven/Gradle‑dependency en een geldige licentie opneemt.
 

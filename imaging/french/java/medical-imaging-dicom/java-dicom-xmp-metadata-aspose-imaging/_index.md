@@ -201,20 +201,20 @@ Dans ce tutoriel, vous avez appris à charger, modifier et enregistrer des image
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging pour Java ?**
-   - Une bibliothèque puissante qui permet la manipulation de divers formats d'image, y compris DICOM, dans les applications Java.
+**Qu'est-ce qu'Aspose.Imaging pour Java ?**  
+Une bibliothèque puissante qui permet la manipulation de divers formats d'image, y compris DICOM, dans les applications Java.
 
-2. **Comment démarrer avec Aspose.Imaging pour Java ?**
-   - Incluez-le en tant que dépendance via Maven ou Gradle, téléchargez le JAR depuis leur [page de sortie](https://releases.aspose.com/imaging/java/), et configurez votre environnement de développement en conséquence.
+**Comment démarrer avec Aspose.Imaging pour Java ?**  
+Incluez-le en tant que dépendance via Maven ou Gradle, téléchargez le JAR depuis leur [page de sortie](https://releases.aspose.com/imaging/java/), et configurez votre environnement de développement en conséquence.
 
-3. **Puis-je ajouter n’importe quel type de métadonnées aux images DICOM ?**
-   - Oui, vous pouvez personnaliser et ajouter différents types de métadonnées XMP à l’aide de la classe DicomPackage.
+**Puis-je ajouter n’importe quel type de métadonnées aux images DICOM ?**  
+Oui, vous pouvez personnaliser et ajouter différents types de métadonnées XMP à l’aide de la classe DicomPackage.
 
-4. **Quels sont les problèmes courants rencontrés lors de l’utilisation de fichiers DICOM en Java ?**
-   - Compatibilité des formats de fichiers et garantie d'élimination correcte des objets d'image pour éviter les fuites de mémoire.
+**Quels sont les problèmes courants rencontrés lors de l’utilisation de fichiers DICOM en Java ?**  
+Compatibilité des formats de fichiers et garantie d'élimination correcte des objets d'image pour éviter les fuites de mémoire.
 
-5. **Aspose.Imaging pour Java est-il gratuit à utiliser ?**
-   - Il propose une version d'essai, mais vous devez acheter une licence pour une utilisation en production. 
+**Aspose.Imaging pour Java est-il gratuit à utiliser ?**  
+Il propose une version d'essai, mais vous devez acheter une licence pour une utilisation en production. 
 
 ## Ressources
 

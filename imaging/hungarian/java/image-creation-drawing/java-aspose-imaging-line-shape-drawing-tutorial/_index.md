@@ -214,20 +214,20 @@ Megtanultad, hogyan használhatod az Aspose.Imaging könyvtárat vonalak, alakza
 
 ## GYIK szekció
 
-1. **Hogyan kezdjem el használni az Aspose.Imaging-et Java-ban?**
-   - Kezdje azzal, hogy beállítja a környezetét a szükséges könyvtárakkal, és beszerzi a teljes funkcionalitáshoz szükséges licencet.
+**Hogyan kezdjem el használni az Aspose.Imaging-et Java-ban?**  
+Kezdje azzal, hogy beállítja a környezetét a szükséges könyvtárakkal, és beszerzi a teljes funkcionalitáshoz szükséges licencet.
 
-2. **Rajzolhatok összetett alakzatokat az Aspose.Imaging segítségével?**
-   - Igen, használhatod `EmfRecorderGraphics2D` bonyolult terveket hozhat létre különféle stílusokkal és mintákkal.
+**Rajzolhatok összetett alakzatokat az Aspose.Imaging segítségével?**  
+Igen, használhatod `EmfRecorderGraphics2D` bonyolult terveket hozhat létre különféle stílusokkal és mintákkal.
 
-3. **Milyen gyakori problémák merülhetnek fel grafika rajzolásakor?**
-   - Gyakori problémák lehetnek a helytelen tollbeállítások vagy a helytelenül konfigurált vászonméretek. Győződjön meg arról, hogy minden paraméter megfelel a tervezési specifikációknak.
+**Milyen gyakori problémák merülhetnek fel grafika rajzolásakor?**  
+Gyakori problémák lehetnek a helytelen tollbeállítások vagy a helytelenül konfigurált vászonméretek. Győződjön meg arról, hogy minden paraméter megfelel a tervezési specifikációknak.
 
-4. **Hogyan menthetem el a grafikáimat PDF formátumban?**
-   - Használd a `EmfImage.save()` módszer megfelelő opciókkal a grafika különböző formátumokba exportálásához.
+**Hogyan menthetem el a grafikáimat PDF formátumban?**  
+Használd a `EmfImage.save()` módszer megfelelő opciókkal a grafika különböző formátumokba exportálásához.
 
-5. **Alkalmas az Aspose.Imaging nagy teljesítményű alkalmazásokhoz?**
-   - Igen, teljesítményre van optimalizálva; azonban ügyeljen arra, hogy kövesse a memória- és erőforrás-kezelés legjobb gyakorlatait.
+**Alkalmas az Aspose.Imaging nagy teljesítményű alkalmazásokhoz?**  
+Igen, teljesítményre van optimalizálva; azonban ügyeljen arra, hogy kövesse a memória- és erőforrás-kezelés legjobb gyakorlatait.
 
 ## Erőforrás
 

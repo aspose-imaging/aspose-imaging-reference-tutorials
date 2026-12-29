@@ -141,20 +141,20 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk bereksperimen dengan kombinas
 
 ## Bagian FAQ
 
-1. **Apa itu Kompresi JPEG Lossless?**
-   - Suatu metode yang mengkompres gambar tanpa kehilangan data apa pun, dengan tetap mempertahankan kualitas asli.
+**Apa itu Kompresi JPEG Lossless?**  
+Suatu metode yang mengkompres gambar tanpa kehilangan data apa pun, dengan tetap mempertahankan kualitas asli.
 
-2. **Mengapa menggunakan profil RGB dan CMYK khusus?**
-   - Untuk memastikan konsistensi warna di berbagai perangkat dan jenis media.
+**Mengapa menggunakan profil RGB dan CMYK khusus?**  
+Untuk memastikan konsistensi warna di berbagai perangkat dan jenis media.
 
-3. **Bagaimana cara mengelola berkas gambar besar secara efisien dengan Aspose.Imaging?**
-   - Gunakan aliran memori dan buang sumber daya dengan benar untuk menangani gambar besar tanpa penurunan kinerja.
+**Bagaimana cara mengelola berkas gambar besar secara efisien dengan Aspose.Imaging?**  
+Gunakan aliran memori dan buang sumber daya dengan benar untuk menangani gambar besar tanpa penurunan kinerja.
 
-4. **Bisakah metode ini digunakan untuk pemrosesan batch?**
-   - Ya, lakukan pengulangan melalui beberapa gambar dan terapkan logika yang sama untuk pemrosesan batch yang efisien.
+**Bisakah metode ini digunakan untuk pemrosesan batch?**  
+Ya, lakukan pengulangan melalui beberapa gambar dan terapkan logika yang sama untuk pemrosesan batch yang efisien.
 
-5. **Apa praktik terbaik untuk menyiapkan Aspose.Imaging di lingkungan produksi?**
-   - Pastikan Anda telah memperoleh lisensi yang sesuai dan menyiapkan penanganan kesalahan yang tepat untuk mengelola pengecualian dengan baik.
+**Apa praktik terbaik untuk menyiapkan Aspose.Imaging di lingkungan produksi?**  
+Pastikan Anda telah memperoleh lisensi yang sesuai dan menyiapkan penanganan kesalahan yang tepat untuk mengelola pengecualian dengan baik.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/imaging/net/)

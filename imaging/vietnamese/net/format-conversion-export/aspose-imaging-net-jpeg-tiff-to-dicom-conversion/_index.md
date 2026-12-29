@@ -141,16 +141,20 @@ Các bước tiếp theo bao gồm khám phá các tính năng nâng cao hơn c�
 
 ## Phần Câu hỏi thường gặp
 
-1. **DICOM là gì và tại sao nó lại quan trọng đối với việc chuyển đổi hình ảnh?**
-   - DICOM là viết tắt của Digital Imaging and Communications in Medicine (Hình ảnh và truyền thông kỹ thuật số trong y học). Đây là định dạng chuẩn được sử dụng trên toàn cầu trong hình ảnh y tế.
-2. **Aspose.Imaging có thể xử lý các định dạng khác ngoài JPEG và TIFF không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng, bao gồm PNG, BMP và GIF.
-3. **Làm thế nào để khắc phục sự cố chuyển đổi hình ảnh bằng Aspose.Imaging?**
-   - Kiểm tra các lỗi phổ biến như đường dẫn tệp không đúng hoặc định dạng không được hỗ trợ. Tham khảo tài liệu của Aspose để biết hướng dẫn.
-4. **Có giới hạn về kích thước hình ảnh tôi có thể chuyển đổi không?**
-   - Mặc dù Aspose.Imaging xử lý tốt các tệp lớn, hãy đảm bảo hệ thống của bạn có đủ tài nguyên để xử lý.
-5. **Một số giải pháp thay thế cho Aspose.Imaging cho .NET là gì?**
-   - Các thư viện khác bao gồm ImageMagick và Magick.NET, nhưng Aspose.Imaging cung cấp hỗ trợ toàn diện dành riêng cho các định dạng hình ảnh y tế như DICOM.
+**DICOM là gì và tại sao nó lại quan trọng đối với việc chuyển đổi hình ảnh?**  
+DICOM là viết tắt của Digital Imaging and Communications in Medicine (Hình ảnh và truyền thông kỹ thuật số trong y học). Đây là định dạng chuẩn được sử dụng trên toàn cầu trong hình ảnh y tế.
+
+**Aspose.Imaging có thể xử lý các định dạng khác ngoài JPEG và TIFF không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng, bao gồm PNG, BMP và GIF.
+
+**Làm thế nào để khắc phục sự cố chuyển đổi hình ảnh bằng Aspose.Imaging?**  
+Kiểm tra các lỗi phổ biến như đường dẫn tệp không đúng hoặc định dạng không được hỗ trợ. Tham khảo tài liệu của Aspose để biết hướng dẫn.
+
+**Có giới hạn về kích thước hình ảnh tôi có thể chuyển đổi không?**  
+Mặc dù Aspose.Imaging xử lý tốt các tệp lớn, hãy đảm bảo hệ thống của bạn có đủ tài nguyên để xử lý.
+
+**Một số giải pháp thay thế cho Aspose.Imaging cho .NET là gì?**  
+Các thư viện khác bao gồm ImageMagick và Magick.NET, nhưng Aspose.Imaging cung cấp hỗ trợ toàn diện dành riêng cho các định dạng hình ảnh y tế như DICOM.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/imaging/net/)

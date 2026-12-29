@@ -177,20 +177,20 @@ public class FeatureResizeHeightProportional {
 
 ## 常见问题解答部分
 
-1. **确保高质量图像调整大小的最佳方法是什么？**
-   - 使用类似方法 `AdaptiveResample` 以达到更好的质量保持效果。
-   
-2. **如何有效地处理大型 DICOM 文件？**
-   - 谨慎管理内存，使用高效的加载/保存技术，并考虑批处理。
+**确保高质量图像调整大小的最佳方法是什么？**  
+使用类似方法 `AdaptiveResample` 以达到更好的质量保持效果。
 
-3. **Aspose.Imaging 可以调整除 DICOM 之外的其他图像的大小吗？**
-   - 是的，它支持各种格式，包括 JPEG、PNG、TIFF 等。
+**如何有效地处理大型 DICOM 文件？**  
+谨慎管理内存，使用高效的加载/保存技术，并考虑批处理。
 
-4. **Aspose.Imaging 有哪些许可选项？**
-   - 选项包括免费试用、评估临时许可证和完整购买许可证。
+**Aspose.Imaging 可以调整除 DICOM 之外的其他图像的大小吗？**  
+是的，它支持各种格式，包括 JPEG、PNG、TIFF 等。
 
-5. **在哪里可以找到有关 Aspose.Imaging 功能的详细文档？**
-   - 访问 [Aspose.Imaging Java 文档](https://reference。aspose.com/imaging/java/).
+**Aspose.Imaging 有哪些许可选项？**  
+选项包括免费试用、评估临时许可证和完整购买许可证。
+
+**在哪里可以找到有关 Aspose.Imaging 功能的详细文档？**  
+访问 [Aspose.Imaging Java 文档](https://reference。aspose.com/imaging/java/).
 
 ## 资源
 

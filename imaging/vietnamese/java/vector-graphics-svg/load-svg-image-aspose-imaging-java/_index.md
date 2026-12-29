@@ -151,20 +151,20 @@ Trong hướng dẫn này, bạn đã học cách tải hình ảnh SVG bằng A
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Imaging cho Java?**
-   - Sử dụng Maven hoặc Gradle hoặc tải trực tiếp từ trang web của họ.
+**Làm thế nào để cài đặt Aspose.Imaging cho Java?**  
+Sử dụng Maven hoặc Gradle hoặc tải trực tiếp từ trang web của họ.
 
-2. **Có những tùy chọn cấp phép nào cho Aspose.Imaging?**
-   - Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời và mua giấy phép đầy đủ.
+**Có những tùy chọn cấp phép nào cho Aspose.Imaging?**  
+Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời và mua giấy phép đầy đủ.
 
-3. **Tôi có thể sử dụng Aspose.Imaging với các ngôn ngữ lập trình khác không?**
-   - Có, nó hỗ trợ nhiều ngôn ngữ bao gồm .NET, C++ và nhiều ngôn ngữ khác.
+**Tôi có thể sử dụng Aspose.Imaging với các ngôn ngữ lập trình khác không?**  
+Có, nó hỗ trợ nhiều ngôn ngữ bao gồm .NET, C++ và nhiều ngôn ngữ khác.
 
-4. **Tôi phải xử lý ngoại lệ như thế nào khi tải hình ảnh?**
-   - Sử dụng khối try-catch để quản lý các lỗi thường gặp như không tìm thấy tệp hoặc sự cố đọc.
+**Tôi phải xử lý ngoại lệ như thế nào khi tải hình ảnh?**  
+Sử dụng khối try-catch để quản lý các lỗi thường gặp như không tìm thấy tệp hoặc sự cố đọc.
 
-5. **Có giới hạn nào về số lượng tệp SVG có thể tải không?**
-   - Aspose.Imaging hỗ trợ nhiều tính năng SVG, nhưng hãy luôn xác minh khả năng tương thích với các phiên bản SVG cụ thể nếu cần.
+**Có giới hạn nào về số lượng tệp SVG có thể tải không?**  
+Aspose.Imaging hỗ trợ nhiều tính năng SVG, nhưng hãy luôn xác minh khả năng tương thích với các phiên bản SVG cụ thể nếu cần.
 
 ## Tài nguyên
 

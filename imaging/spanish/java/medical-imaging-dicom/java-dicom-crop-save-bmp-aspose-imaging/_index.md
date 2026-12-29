@@ -193,20 +193,20 @@ En este tutorial, exploramos cómo cargar, recortar y guardar imágenes DICOM co
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el uso principal de las imágenes DICOM en Java?**
-   - Las imágenes DICOM se utilizan ampliamente en aplicaciones de imágenes médicas para almacenar y procesar información de diagnóstico.
+**¿Cuál es el uso principal de las imágenes DICOM en Java?**  
+Las imágenes DICOM se utilizan ampliamente en aplicaciones de imágenes médicas para almacenar y procesar información de diagnóstico.
 
-2. **¿Cómo puedo solucionar errores al cargar archivos DICOM?**
-   - Asegúrese de que la ruta del archivo sea correcta y verifique si el formato del archivo es compatible con Aspose.Imaging.
+**¿Cómo puedo solucionar errores al cargar archivos DICOM?**  
+Asegúrese de que la ruta del archivo sea correcta y verifique si el formato del archivo es compatible con Aspose.Imaging.
 
-3. **¿Puedo utilizar Aspose.Imaging para el procesamiento por lotes de imágenes?**
-   - Sí, puedes procesar múltiples imágenes en un bucle, aplicando las mismas operaciones a cada una.
+**¿Puedo utilizar Aspose.Imaging para el procesamiento por lotes de imágenes?**  
+Sí, puedes procesar múltiples imágenes en un bucle, aplicando las mismas operaciones a cada una.
 
-4. **¿Cuáles son las opciones de licencia para Aspose.Imaging?**
-   - Puede comenzar con una prueba gratuita o comprar una licencia para tener acceso completo a las funciones.
+**¿Cuáles son las opciones de licencia para Aspose.Imaging?**  
+Puede comenzar con una prueba gratuita o comprar una licencia para tener acceso completo a las funciones.
 
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Imaging?**
-   - Visita [Documentación de Aspose](https://reference.aspose.com/imaging/java/) y sus foros de soporte para obtener información adicional y asistencia.
+**¿Dónde puedo encontrar más recursos sobre Aspose.Imaging?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/imaging/java/) y sus foros de soporte para obtener información adicional y asistencia.
 
 ## Recursos
 

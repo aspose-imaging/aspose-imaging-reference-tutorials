@@ -146,20 +146,20 @@ Denemeye hazır mısınız? Bu çözümü bugün projenize uygulayın!
 
 ## SSS Bölümü
 
-1. **DICOM binarizasyonu nedir?**
-   - İkilileştirme, gri tonlamalı görüntüleri ikili (siyah-beyaz) biçime dönüştürür; genellikle tıbbi görüntülemede netliği artırmak için kullanılır.
+**DICOM binarizasyonu nedir?**  
+İkilileştirme, gri tonlamalı görüntüleri ikili (siyah-beyaz) biçime dönüştürür; genellikle tıbbi görüntülemede netliği artırmak için kullanılır.
 
-2. **Java için Aspose.Imaging'i neden kullanmalısınız?**
-   - Minimum kurulumla DICOM manipülasyonu gibi karmaşık görevler için uygun, sağlam görüntü işleme yetenekleri sunar.
+**Java için Aspose.Imaging'i neden kullanmalısınız?**  
+Minimum kurulumla DICOM manipülasyonu gibi karmaşık görevler için uygun, sağlam görüntü işleme yetenekleri sunar.
 
-3. **Çıktı formatını JPEG veya PNG olarak değiştirebilir miyim?**
-   - Evet, ayarlayabilirsiniz `image.save` Aspose.Imaging tarafından desteklenen diğer biçimleri belirtmek için yöntem parametreleri.
+**Çıktı formatını JPEG veya PNG olarak değiştirebilir miyim?**  
+Evet, ayarlayabilirsiniz `image.save` Aspose.Imaging tarafından desteklenen diğer biçimleri belirtmek için yöntem parametreleri.
 
-4. **Çok büyük DICOM dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Java'nın çöp toplama özelliğini etkin bir şekilde kullanarak bellek yönetimi için ortamınızı ve kodunuzu optimize edin.
+**Çok büyük DICOM dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Java'nın çöp toplama özelliğini etkin bir şekilde kullanarak bellek yönetimi için ortamınızı ve kodunuzu optimize edin.
 
-5. **Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Yardım isteyebilirsiniz [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14).
+**Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Yardım isteyebilirsiniz [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14).
 
 ## Kaynaklar
 

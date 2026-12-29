@@ -126,20 +126,21 @@ image.Save(outputPath, new EmfOptions());
 準備好在您的專案中實施此解決方案了嗎？立即深入了解 Aspose.Imaging！
 
 ## 常見問題部分
-**問題1：我可以免費使用Aspose.Imaging嗎？**
-- 是的，您可以使用試用版。如果需要擴充功能，請考慮購買許可證。
 
-**問題2：除了 EMF 之外，Aspose.Imaging 還支援哪些格式？**
-- Aspose.Imaging 支援超過 50 種影像格式，包括 PNG、JPEG、TIFF 等。
+**我可以免費使用Aspose.Imaging嗎？**  
+是的，您可以使用試用版。如果需要擴充功能，請考慮購買許可證。
 
-**Q3：如何在.NET 中有效處理大型 EMF 檔案？**
-- 使用高效的記憶體管理實務和批次技術來優化效能。
+**除了 EMF 之外，Aspose.Imaging 還支援哪些格式？**  
+Aspose.Imaging 支援超過 50 種影像格式，包括 PNG、JPEG、TIFF 等。
 
-**問題 4：使用 Aspose.Imaging 處理的圖像數量有限制嗎？**
-- Aspose.Imaging 沒有施加任何特定限制，但處理能力取決於系統資源。
+**如何在.NET 中有效處理大型 EMF 檔案？**  
+使用高效的記憶體管理實務和批次技術來優化效能。
 
-**問題 5：如何解決載入 EMF 檔案時出現的問題？**
-- 檢查檔案路徑和權限。確保檔案未損壞且與 Aspose.Imaging 格式相容。
+**使用 Aspose.Imaging 處理的圖像數量有限制嗎？**  
+Aspose.Imaging 沒有施加任何特定限制，但處理能力取決於系統資源。
+
+**如何解決載入 EMF 檔案時出現的問題？**  
+檢查檔案路徑和權限。確保檔案未損壞且與 Aspose.Imaging 格式相容。
 
 ## 資源
 - **文件:** [Aspose.Imaging for .NET](https://reference.aspose.com/imaging/net/)

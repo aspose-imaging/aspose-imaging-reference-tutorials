@@ -149,16 +149,20 @@ Vous devriez maintenant maîtriser la binarisation d'images BMP avec Aspose.Imag
 
 ## Section FAQ
 
-1. **Qu'est-ce que l'algorithme de seuil de Bradley ?**
-   - Il s'agit d'une technique de binarisation locale qui adapte les seuils en fonction des voisinages de pixels pour de meilleurs résultats.
-2. **Puis-je utiliser Aspose.Imaging avec d’autres versions de .NET ?**
-   - Oui, il prend en charge plusieurs versions de .NET Framework et .NET Core.
-3. **Comment gérer efficacement les fichiers image volumineux ?**
-   - Envisagez de traiter les images en morceaux plus petits ou d’optimiser vos ressources matérielles.
-4. **Quelles sont les options de licence pour Aspose.Imaging ?**
-   - Les options incluent un essai gratuit, une licence temporaire ou l’achat d’une licence complète.
-5. **Où puis-je trouver la documentation sur les fonctionnalités avancées ?**
-   - Visite [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/) pour des guides complets et des références API.
+**Qu'est-ce que l'algorithme de seuil de Bradley ?**  
+Il s'agit d'une technique de binarisation locale qui adapte les seuils en fonction des voisinages de pixels pour de meilleurs résultats.
+
+**Puis-je utiliser Aspose.Imaging avec d’autres versions de .NET ?**  
+Oui, il prend en charge plusieurs versions de .NET Framework et .NET Core.
+
+**Comment gérer efficacement les fichiers image volumineux ?**  
+Envisagez de traiter les images en morceaux plus petits ou d’optimiser vos ressources matérielles.
+
+**Quelles sont les options de licence pour Aspose.Imaging ?**  
+Les options incluent un essai gratuit, une licence temporaire ou l’achat d’une licence complète.
+
+**Où puis-je trouver la documentation sur les fonctionnalités avancées ?**  
+Visite [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/) pour des guides complets et des références API.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

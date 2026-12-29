@@ -197,20 +197,20 @@ Bây giờ bạn đã có một phương pháp hoàn chỉnh, sẵn sàng cho s�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Các yêu cầu trước khi sử dụng Aspose.Imaging Java là gì?**  
-   Bạn cần JDK 8+ và kiến thức Java cơ bản; một IDE tương thích Maven được khuyến nghị.
+**Các yêu cầu trước khi sử dụng Aspose.Imaging Java là gì?**  
+Bạn cần JDK 8+ và kiến thức Java cơ bản; một IDE tương thích Maven được khuyến nghị.
 
-2. **Tôi có thể sử dụng Aspose.Imaging mà không có giấy phép không?**  
-   Có, bản dùng thử miễn phí có sẵn, nhưng nó áp đặt các giới hạn đánh giá như watermark và số trang bị hạn chế.
+**Tôi có thể sử dụng Aspose.Imaging mà không có giấy phép không?**  
+Có, bản dùng thử miễn phí có sẵn, nhưng nó áp đặt các giới hạn đánh giá như watermark và số trang bị hạn chế.
 
-3. **Làm thế nào để xử lý các tệp TIFF lớn một cách hiệu quả?**  
-   Sử dụng API truyền dữ liệu của thư viện, tăng heap JVM nếu cần, và xử lý tệp theo các lô.
+**Làm thế nào để xử lý các tệp TIFF lớn một cách hiệu quả?**  
+Sử dụng API truyền dữ liệu của thư viện, tăng heap JVM nếu cần, và xử lý tệp theo các lô.
 
-4. **Có thể tùy chỉnh loại nén trong hình ảnh TIFF không?**  
-   Chắc chắn—đặt `TiffOptions.setCompression` thành `LZW`, `CCITT4`, `Deflate`, hoặc `None` tùy nhu cầu.
+**Có thể tùy chỉnh loại nén trong hình ảnh TIFF không?**  
+Chắc chắn—đặt `TiffOptions.setCompression` thành `LZW`, `CCITT4`, `Deflate`, hoặc `None` tùy nhu cầu.
 
-5. **Những vấn đề thường gặp khi nối các khung TIFF là gì?**  
-   Đường dẫn tệp không đúng, kích thước hình ảnh không khớp, hoặc không hỗ trợ không gian màu có thể gây lỗi; luôn xác thực các tệp nguồn trước khi hợp nhất.
+**Những vấn đề thường gặp khi nối các khung TIFF là gì?**  
+Đường dẫn tệp không đúng, kích thước hình ảnh không khớp, hoặc không hỗ trợ không gian màu có thể gây lỗi; luôn xác thực các tệp nguồn trước khi hợp nhất.
 
 **Additional Q&A**
 

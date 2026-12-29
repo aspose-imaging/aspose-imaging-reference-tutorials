@@ -148,20 +148,20 @@ Sẵn sàng thử chưa? Hãy khám phá sâu hơn [Tài liệu Aspose.Imaging](
 
 ## Phần Câu hỏi thường gặp
 
-1. **Ưu điểm của việc sử dụng SVG so với WMF là gì?**
-   - SVG có khả năng mở rộng tốt hơn và kích thước tệp nhỏ hơn, lý tưởng cho các ứng dụng web.
+**Ưu điểm của việc sử dụng SVG so với WMF là gì?**  
+SVG có khả năng mở rộng tốt hơn và kích thước tệp nhỏ hơn, lý tưởng cho các ứng dụng web.
 
-2. **Aspose.Imaging có thể xử lý chuyển đổi hàng loạt không?**
-   - Có, bạn có thể tự động chuyển đổi nhiều hình ảnh trong một luồng ứng dụng duy nhất.
+**Aspose.Imaging có thể xử lý chuyển đổi hàng loạt không?**  
+Có, bạn có thể tự động chuyển đổi nhiều hình ảnh trong một luồng ứng dụng duy nhất.
 
-3. **Tôi phải làm sao để khắc phục sự cố nếu đầu ra SVG của tôi trông bị vỡ hình?**
-   - Điều chỉnh các tùy chọn rasterization để đảm bảo kích thước và cài đặt chất lượng chính xác.
+**Tôi phải làm sao để khắc phục sự cố nếu đầu ra SVG của tôi trông bị vỡ hình?**  
+Điều chỉnh các tùy chọn rasterization để đảm bảo kích thước và cài đặt chất lượng chính xác.
 
-4. **Có thể chuyển đổi trực tiếp các tệp WMF mà không cần tải chúng trước không?**
-   - Cần phải tải để cấu hình các tham số chuyển đổi trước khi lưu dưới dạng SVG.
+**Có thể chuyển đổi trực tiếp các tệp WMF mà không cần tải chúng trước không?**  
+Cần phải tải để cấu hình các tham số chuyển đổi trước khi lưu dưới dạng SVG.
 
-5. **Từ khóa đuôi dài liên quan đến quá trình này là gì?**
-   - "Chuyển đổi Aspose.Imaging .NET WMF sang SVG" và "cấu hình các tùy chọn rasterization trong Aspose.Imaging."
+**Từ khóa đuôi dài liên quan đến quá trình này là gì?**  
+"Chuyển đổi Aspose.Imaging .NET WMF sang SVG" và "cấu hình các tùy chọn rasterization trong Aspose.Imaging."
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)

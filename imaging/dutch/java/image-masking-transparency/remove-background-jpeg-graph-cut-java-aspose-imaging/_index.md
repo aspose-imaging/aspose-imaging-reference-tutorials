@@ -185,20 +185,20 @@ Om je vaardigheden verder te verbeteren, kun je ook andere functies van Aspose.I
 
 ## FAQ-sectie
 
-1. **Wat is het verschil tussen handmatig en automatisch maskeren?**
-   - Met automatisch maskeren wordt de achtergrond automatisch verwijderd met behulp van algoritmen zoals Graph Cut. Hiermee bespaart u tijd en zorgt u voor consistentie in alle afbeeldingen.
+**Wat is het verschil tussen handmatig en automatisch maskeren?**  
+Met automatisch maskeren wordt de achtergrond automatisch verwijderd met behulp van algoritmen zoals Graph Cut. Hiermee bespaart u tijd en zorgt u voor consistentie in alle afbeeldingen.
 
-2. **Kan Aspose.Imaging niet-RGB-afbeeldingsformaten verwerken?**
-   - Ja, het ondersteunt verschillende formaten, waaronder PNG, JPEG, BMP, TIFF en meer.
+**Kan Aspose.Imaging niet-RGB-afbeeldingsformaten verwerken?**  
+Ja, het ondersteunt verschillende formaten, waaronder PNG, JPEG, BMP, TIFF en meer.
 
-3. **Hoe los ik veelvoorkomende problemen met het laden van afbeeldingen op?**
-   - Zorg ervoor dat de bestandspaden correct zijn, controleer de bestandsrechten en verifieer of de afbeeldingen door Aspose.Imaging worden ondersteund.
+**Hoe los ik veelvoorkomende problemen met het laden van afbeeldingen op?**  
+Zorg ervoor dat de bestandspaden correct zijn, controleer de bestandsrechten en verifieer of de afbeeldingen door Aspose.Imaging worden ondersteund.
 
-4. **Welke licentieopties biedt Aspose.Imaging voor commercieel gebruik?**
-   - U kunt een licentie aanschaffen of beginnen met een gratis proefperiode om de mogelijkheden ervan te evalueren voordat u zich vastlegt.
+**Welke licentieopties biedt Aspose.Imaging voor commercieel gebruik?**  
+U kunt een licentie aanschaffen of beginnen met een gratis proefperiode om de mogelijkheden ervan te evalueren voordat u zich vastlegt.
 
-5. **Hoe integreer ik Aspose.Imaging met andere Java-frameworks?**
-   - Het integreert naadloos met onder andere Spring Boot, Apache Maven en Gradle-projecten.
+**Hoe integreer ik Aspose.Imaging met andere Java-frameworks?**  
+Het integreert naadloos met onder andere Spring Boot, Apache Maven en Gradle-projecten.
 
 ## Bronnen
 

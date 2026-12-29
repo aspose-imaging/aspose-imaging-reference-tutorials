@@ -162,20 +162,20 @@ Teraz wiesz, jak łączyć wiele obrazów w jeden, używając Aspose.Imaging dla
 
 ## Sekcja FAQ
 
-1. **Jakie formaty obsługuje Aspose.Imaging?**
-   - Obsługuje szeroki zakres formatów, w tym BMP, JPEG, PNG, TIFF, GIF i wiele innych.
+**Jakie formaty obsługuje Aspose.Imaging?**  
+Obsługuje szeroki zakres formatów, w tym BMP, JPEG, PNG, TIFF, GIF i wiele innych.
 
-2. **Czy mogę połączyć więcej niż dwa obrazy na raz?**
-   - Tak, można rozszerzyć logikę tak, aby obsługiwała wiele obrazów, odpowiednio dostosowując współrzędne i wymiary.
+**Czy mogę połączyć więcej niż dwa obrazy na raz?**  
+Tak, można rozszerzyć logikę tak, aby obsługiwała wiele obrazów, odpowiednio dostosowując współrzędne i wymiary.
 
-3. **Jak radzić sobie z błędami podczas przetwarzania obrazu?**
-   - Wykorzystuj bloki try-catch do obsługi błędów i rejestrowania, zapewniając płynne wykonywanie.
+**Jak radzić sobie z błędami podczas przetwarzania obrazu?**  
+Wykorzystuj bloki try-catch do obsługi błędów i rejestrowania, zapewniając płynne wykonywanie.
 
-4. **Czy Aspose.Imaging jest platformą wieloplatformową?**
-   - Oczywiście! Obsługuje każdą platformę, na której można uruchomić .NET, w tym Windows, Linux i macOS.
+**Czy Aspose.Imaging jest platformą wieloplatformową?**  
+Oczywiście! Obsługuje każdą platformę, na której można uruchomić .NET, w tym Windows, Linux i macOS.
 
-5. **Jakie są koszty licencji?**
-   - Ceny różnią się w zależności od sposobu użytkowania; należy wziąć pod uwagę ich [strona zakupu](https://purchase.aspose.com/buy) aby zobaczyć szczegółowe plany.
+**Jakie są koszty licencji?**  
+Ceny różnią się w zależności od sposobu użytkowania; należy wziąć pod uwagę ich [strona zakupu](https://purchase.aspose.com/buy) aby zobaczyć szczegółowe plany.
 
 ## Zasoby
 

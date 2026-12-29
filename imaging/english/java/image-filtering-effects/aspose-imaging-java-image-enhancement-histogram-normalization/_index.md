@@ -159,25 +159,20 @@ Take action today by trying out these techniques on your own image projects!
 
 ## FAQ Section
 
-1. **What is histogram normalization?**
+**What is histogram normalization?**  
+Histogram normalization redistributes pixel intensity values across the entire range, improving contrast and brightness in an image.
 
-   Histogram normalization redistributes pixel intensity values across the entire range, improving contrast and brightness in an image.
+**Can Aspose.Imaging Java be used for batch processing images?**  
+Yes, it can handle multiple images efficiently using looping structures or parallel processing methods.
 
-2. **Can Aspose.Imaging Java be used for batch processing images?**
+**Is there a limit to image size when using Aspose.Imaging Java?**  
+The library supports large images; however, performance may vary based on available system resources.
 
-   Yes, it can handle multiple images efficiently using looping structures or parallel processing methods.
+**How do I obtain a temporary license for full-feature evaluation?**  
+Visit [Aspose’s temporary license page](https://purchase.aspose.com/temporary-license/) to request one.
 
-3. **Is there a limit to image size when using Aspose.Imaging Java?**
-
-   The library supports large images; however, performance may vary based on available system resources.
-
-4. **How do I obtain a temporary license for full-feature evaluation?**
-
-   Visit [Aspose’s temporary license page](https://purchase.aspose.com/temporary-license/) to request one.
-
-5. **What are some common issues with image processing in Java?**
-
-   Common issues include memory leaks due to improper resource handling and incorrect path configurations leading to file access errors.
+**What are some common issues with image processing in Java?**  
+Common issues include memory leaks due to improper resource handling and incorrect path configurations leading to file access errors.
 
 ## Resources
 

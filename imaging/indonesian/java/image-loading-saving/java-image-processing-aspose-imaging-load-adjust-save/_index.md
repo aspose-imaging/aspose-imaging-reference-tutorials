@@ -188,20 +188,20 @@ Anda kini telah menguasai dasar-dasar pemrosesan gambar Java dengan Aspose.Imagi
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mendapatkan uji coba gratis Aspose.Imaging?**
-   - Kunjungi [halaman uji coba gratis](https://releases.aspose.com/imaging/java/) untuk memulai.
-   
-2. **Bisakah saya memproses gambar dalam format selain TIFF?**
-   - Ya, Aspose.Imaging mendukung berbagai format gambar.
+**Bagaimana cara mendapatkan uji coba gratis Aspose.Imaging?**  
+Kunjungi [halaman uji coba gratis](https://releases.aspose.com/imaging/java/) untuk memulai.
 
-3. **Apa saja masalah umum saat memuat gambar?**
-   - Pastikan jalur berkas sudah benar dan izin ditetapkan dengan benar.
+**Bisakah saya memproses gambar dalam format selain TIFF?**  
+Ya, Aspose.Imaging mendukung berbagai format gambar.
 
-4. **Bagaimana cara menyesuaikan kecerahan menggunakan Aspose.Imaging?**
-   - Gunakan `adjustBrightness()` metode pada suatu `RasterImage`.
+**Apa saja masalah umum saat memuat gambar?**  
+Pastikan jalur berkas sudah benar dan izin ditetapkan dengan benar.
 
-5. **Di mana saya dapat menemukan dokumentasi yang lebih rinci?**
-   - Mengacu pada [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/java/).
+**Bagaimana cara menyesuaikan kecerahan menggunakan Aspose.Imaging?**  
+Gunakan `adjustBrightness()` metode pada suatu `RasterImage`.
+
+**Di mana saya dapat menemukan dokumentasi yang lebih rinci?**  
+Mengacu pada [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/java/).
 
 ## Sumber daya
 

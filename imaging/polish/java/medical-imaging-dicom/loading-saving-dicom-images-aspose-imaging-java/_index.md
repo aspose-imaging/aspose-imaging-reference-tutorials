@@ -181,20 +181,20 @@ Rozważ eksperymentowanie z różnymi formatami obrazów i zapoznaj się z dodat
 
 ## Sekcja FAQ
 
-**P1: Czy mogę używać Aspose.Imaging do innych formatów obrazów?**
-- Tak, Aspose.Imaging obsługuje szeroką gamę formatów obrazów poza DICOM i PNG.
+**P1: Czy mogę używać Aspose.Imaging do innych formatów obrazów?**  
+Tak, Aspose.Imaging obsługuje szeroką gamę formatów obrazów poza DICOM i PNG.
 
-**P2: Jak poradzić sobie z błędami występującymi podczas ładowania obrazów?**
-- Użyj bloków try-catch do efektywnego zarządzania wyjątkami podczas procesu ładowania obrazu.
+**P2: Jak poradzić sobie z błędami występującymi podczas ładowania obrazów?**  
+Użyj bloków try-catch do efektywnego zarządzania wyjątkami podczas procesu ładowania obrazu.
 
-**P3: Czy istnieje wsparcie dla przetwarzania wsadowego plików DICOM?**
-- Przetwarzanie wsadowe można zaimplementować poprzez iterowanie po katalogu plików DICOM, korzystając ze standardowych technik obsługi plików Java.
+**P3: Czy istnieje wsparcie dla przetwarzania wsadowego plików DICOM?**  
+Przetwarzanie wsadowe można zaimplementować poprzez iterowanie po katalogu plików DICOM, korzystając ze standardowych technik obsługi plików Java.
 
-**P4: Jakie są koszty licencji na Aspose.Imaging?**
-- Szczegóły dotyczące licencji i cen można znaleźć na stronie [Strona zakupu Aspose](https://purchase.aspose.com/buy).
+**P4: Jakie są koszty licencji na Aspose.Imaging?**  
+Szczegóły dotyczące licencji i cen można znaleźć na stronie [Strona zakupu Aspose](https://purchase.aspose.com/buy).
 
-**P5: Czy istnieją jakieś wymagania systemowe dla uruchomienia Aspose.Imaging?**
-- Upewnij się, że masz zainstalowany zgodny JDK. Nie ma żadnych konkretnych ograniczeń systemu operacyjnego, co czyni go wszechstronnym na różnych platformach.
+**P5: Czy istnieją jakieś wymagania systemowe dla uruchomienia Aspose.Imaging?**  
+Upewnij się, że masz zainstalowany zgodny JDK. Nie ma żadnych konkretnych ograniczeń systemu operacyjnego, co czyni go wszechstronnym na różnych platformach.
 
 ## Zasoby
 

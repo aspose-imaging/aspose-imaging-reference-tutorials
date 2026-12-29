@@ -152,25 +152,20 @@ Gör något idag genom att testa dessa tekniker på dina egna bildprojekt!
 
 ## FAQ-sektion
 
-1. **Vad är histogramnormalisering?**
+**Vad är histogramnormalisering?**  
+Histogramnormalisering omfördelar pixelintensitetsvärden över hela intervallet, vilket förbättrar kontrast och ljusstyrka i en bild.
 
-   Histogramnormalisering omfördelar pixelintensitetsvärden över hela intervallet, vilket förbättrar kontrast och ljusstyrka i en bild.
+**Kan Aspose.Imaging Java användas för batchbehandling av bilder?**  
+Ja, den kan hantera flera bilder effektivt med hjälp av loopstrukturer eller parallella bearbetningsmetoder.
 
-2. **Kan Aspose.Imaging Java användas för batchbehandling av bilder?**
+**Finns det en gräns för bildstorleken när man använder Aspose.Imaging Java?**  
+Biblioteket stöder stora bilder; prestandan kan dock variera beroende på tillgängliga systemresurser.
 
-   Ja, den kan hantera flera bilder effektivt med hjälp av loopstrukturer eller parallella bearbetningsmetoder.
+**Hur får jag en tillfällig licens för utvärdering av alla funktioner?**  
+Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/) att begära en.
 
-3. **Finns det en gräns för bildstorleken när man använder Aspose.Imaging Java?**
-
-   Biblioteket stöder stora bilder; prestandan kan dock variera beroende på tillgängliga systemresurser.
-
-4. **Hur får jag en tillfällig licens för utvärdering av alla funktioner?**
-
-   Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/) att begära en.
-
-5. **Vilka är några vanliga problem med bildbehandling i Java?**
-
-   Vanliga problem inkluderar minnesläckor på grund av felaktig resurshantering och felaktiga sökvägskonfigurationer som leder till filåtkomstfel.
+**Vilka är några vanliga problem med bildbehandling i Java?**  
+Vanliga problem inkluderar minnesläckor på grund av felaktig resurshantering och felaktiga sökvägskonfigurationer som leder till filåtkomstfel.
 
 ## Resurser
 

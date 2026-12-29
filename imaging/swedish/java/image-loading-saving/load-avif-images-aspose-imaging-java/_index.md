@@ -169,20 +169,20 @@ Redo att ta dina Java-projekt till nästa nivå? Kasta dig in och börja impleme
 
 ## FAQ-sektion
 
-**F1: Hur hanterar jag undantag när jag laddar en AVIF-bild med Aspose.Imaging?**
-- Använd try-catch-block runt din `Image.load()` metod för att fånga och hantera eventuella fel som uppstår vid filläsning.
+**F1: Hur hanterar jag undantag när jag laddar en AVIF-bild med Aspose.Imaging?**  
+Använd try-catch-block runt din `Image.load()` metod för att fånga och hantera eventuella fel som uppstår vid filläsning.
 
-**F2: Kan Aspose.Imaging bearbeta andra bildformat förutom AVIF?**
-- Ja, Aspose.Imaging stöder ett brett utbud av format, inklusive JPEG, PNG, TIFF med flera. Se dokumentationen för specifik information om varje format.
+**F2: Kan Aspose.Imaging bearbeta andra bildformat förutom AVIF?**  
+Ja, Aspose.Imaging stöder ett brett utbud av format, inklusive JPEG, PNG, TIFF med flera. Se dokumentationen för specifik information om varje format.
 
-**F3: Finns det stöd för batchbehandling av bilder med Aspose.Imaging?**
-- Absolut! Du kan bearbeta flera bilder i en loop och tillämpa samma logik på varje fil individuellt.
+**F3: Finns det stöd för batchbehandling av bilder med Aspose.Imaging?**  
+Absolut! Du kan bearbeta flera bilder i en loop och tillämpa samma logik på varje fil individuellt.
 
-**F4: Hur säkerställer jag att min applikation är optimerad när jag använder Aspose.Imaging?**
-- Övervaka minnesanvändningen och optimera din kod genom att använda buffrade strömmar och hantera resurser effektivt i try-with-resources-satser.
+**F4: Hur säkerställer jag att min applikation är optimerad när jag använder Aspose.Imaging?**  
+Övervaka minnesanvändningen och optimera din kod genom att använda buffrade strömmar och hantera resurser effektivt i try-with-resources-satser.
 
-**F5: Var kan jag hitta fler exempel på hur man använder Aspose.Imaging för Java?**
-- De [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/java/) ger ett flertal exempel och användningsfall som hjälper dig att komma igång med olika bildbehandlingsuppgifter.
+**F5: Var kan jag hitta fler exempel på hur man använder Aspose.Imaging för Java?**  
+De [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/java/) ger ett flertal exempel och användningsfall som hjälper dig att komma igång med olika bildbehandlingsuppgifter.
 
 ## Resurser
 

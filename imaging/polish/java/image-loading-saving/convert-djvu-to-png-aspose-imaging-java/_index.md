@@ -186,20 +186,20 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć te rozwiązania w swoich proj
 
 ## Sekcja FAQ
 
-1. **Jaki jest najlepszy sposób obsługi dużych plików DJVU za pomocą Aspose.Imaging Java?**
-   - Zoptymalizuj wykorzystanie pamięci, dostosowując wskazówki dotyczące rozmiaru bufora i zapewniając odpowiednią ilość miejsca na stercie JVM.
+**Jaki jest najlepszy sposób obsługi dużych plików DJVU za pomocą Aspose.Imaging Java?**  
+Zoptymalizuj wykorzystanie pamięci, dostosowując wskazówki dotyczące rozmiaru bufora i zapewniając odpowiednią ilość miejsca na stercie JVM.
 
-2. **Czy mogę używać Aspose.Imaging Java na platformie chmurowej?**
-   - Tak, możesz wdrażać aplikacje Java wykorzystujące Aspose.Imaging w dowolnej usłudze chmurowej obsługującej JVM.
+**Czy mogę używać Aspose.Imaging Java na platformie chmurowej?**  
+Tak, możesz wdrażać aplikacje Java wykorzystujące Aspose.Imaging w dowolnej usłudze chmurowej obsługującej JVM.
 
-3. **Jak rozwiązywać problemy z ładowaniem obrazów w Aspose.Imaging?**
-   - Sprawdź ścieżki i uprawnienia plików oraz upewnij się, że biblioteka jest poprawnie skonfigurowana w zależnościach projektu.
+**Jak rozwiązywać problemy z ładowaniem obrazów w Aspose.Imaging?**  
+Sprawdź ścieżki i uprawnienia plików oraz upewnij się, że biblioteka jest poprawnie skonfigurowana w zależnościach projektu.
 
-4. **Czy możliwa jest konwersja innych formatów przy użyciu Aspose.Imaging Java?**
-   - Oczywiście! Aspose.Imaging obsługuje szeroki zakres formatów obrazów poza DJVU i PNG.
+**Czy możliwa jest konwersja innych formatów przy użyciu Aspose.Imaging Java?**  
+Oczywiście! Aspose.Imaging obsługuje szeroki zakres formatów obrazów poza DJVU i PNG.
 
-5. **Jak uzyskać bezpłatną licencję próbną na Aspose.Imaging?**
-   - Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) aby poprosić o tymczasową licencję.
+**Jak uzyskać bezpłatną licencję próbną na Aspose.Imaging?**  
+Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) aby poprosić o tymczasową licencję.
 
 ## Zasoby
 

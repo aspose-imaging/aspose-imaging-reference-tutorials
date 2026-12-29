@@ -141,16 +141,20 @@ Nästa steg inkluderar att utforska mer avancerade funktioner i Aspose.Imaging e
 
 ## FAQ-sektion
 
-1. **Vad är DICOM, och varför är det viktigt för bildkonvertering?**
-   - DICOM står för Digital Imaging and Communications in Medicine. Det är ett standardformat som används globalt inom medicinsk avbildning.
-2. **Kan Aspose.Imaging hantera andra format förutom JPEG och TIFF?**
-   - Ja, Aspose.Imaging stöder många format, inklusive PNG, BMP och GIF.
-3. **Hur felsöker jag problem med bildkonvertering med Aspose.Imaging?**
-   - Kontrollera vanliga fel som felaktiga sökvägar eller format som inte stöds. Se Asposes dokumentation för vägledning.
-4. **Finns det någon gräns för storleken på bilder jag kan konvertera?**
-   - Även om Aspose.Imaging hanterar stora filer bra, se till att ditt system har tillräckliga resurser för bearbetning.
-5. **Vilka alternativ finns det till Aspose.Imaging för .NET?**
-   - Andra bibliotek inkluderar ImageMagick och Magick.NET, men Aspose.Imaging erbjuder omfattande stöd specifikt för medicinska bildformat som DICOM.
+**Vad är DICOM, och varför är det viktigt för bildkonvertering?**  
+DICOM står för Digital Imaging and Communications in Medicine. Det är ett standardformat som används globalt inom medicinsk avbildning.
+
+**Kan Aspose.Imaging hantera andra format förutom JPEG och TIFF?**  
+Ja, Aspose.Imaging stöder många format, inklusive PNG, BMP och GIF.
+
+**Hur felsöker jag problem med bildkonvertering med Aspose.Imaging?**  
+Kontrollera vanliga fel som felaktiga sökvägar eller format som inte stöds. Se Asposes dokumentation för vägledning.
+
+**Finns det någon gräns för storleken på bilder jag kan konvertera?**  
+Även om Aspose.Imaging hanterar stora filer bra, se till att ditt system har tillräckliga resurser för bearbetning.
+
+**Vilka alternativ finns det till Aspose.Imaging för .NET?**  
+Andra bibliotek inkluderar ImageMagick och Magick.NET, men Aspose.Imaging erbjuder omfattande stöd specifikt för medicinska bildformat som DICOM.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

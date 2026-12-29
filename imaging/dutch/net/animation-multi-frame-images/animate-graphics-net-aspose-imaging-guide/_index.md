@@ -175,11 +175,21 @@ Om de prestaties te optimaliseren:
 Je hebt geleerd hoe je geanimeerde afbeeldingen maakt met Aspose.Imaging voor .NET. Door scènes op te zetten, animaties te definiëren en grafische objecten te renderen, kun je dynamische beelden tot leven brengen in je applicaties. Ontdek de mogelijkheden verder door deze technieken te integreren in grotere projecten of te experimenteren met verschillende animatiestijlen.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Imaging?** Een bibliotheek voor beeldverwerking in .NET-toepassingen.
-2. **Hoe installeer ik Aspose.Imaging?** Gebruik de NuGet-pakketbeheerder om de bibliotheek aan uw project toe te voegen.
-3. **Kan ik complexe scènes animeren?** Ja, door meerdere animaties en objecten te combineren.
-4. **Wat zijn veelvoorkomende animatietypen?** Lineaire, parallelle en sequentiële animaties.
-5. **Hoe optimaliseer ik de prestaties van animaties?** Gebruik efficiënte coderingsmethoden en beheer het gebruik van bronnen zorgvuldig.
+
+**Wat is Aspose.Imaging?**  
+Een bibliotheek voor beeldverwerking in .NET-toepassingen.
+
+**Hoe installeer ik Aspose.Imaging?**  
+Gebruik de NuGet-pakketbeheerder om de bibliotheek aan uw project toe te voegen.
+
+**Kan ik complexe scènes animeren?**  
+Ja, door meerdere animaties en objecten te combineren.
+
+**Wat zijn veelvoorkomende animatietypen?**  
+Lineaire, parallelle en sequentiële animaties.
+
+**Hoe optimaliseer ik de prestaties van animaties?**  
+Gebruik efficiënte coderingsmethoden en beheer het gebruik van bronnen zorgvuldig.
 
 ## Bronnen
 - [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/)

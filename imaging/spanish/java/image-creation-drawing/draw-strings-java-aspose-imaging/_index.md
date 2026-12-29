@@ -177,20 +177,20 @@ Ahora sabe cómo dibujar cadenas con diferentes alineaciones en imágenes usando
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Imaging para Java?**
-   - Una biblioteca para tareas avanzadas de procesamiento y manipulación de imágenes en aplicaciones Java.
+**¿Qué es Aspose.Imaging para Java?**  
+Una biblioteca para tareas avanzadas de procesamiento y manipulación de imágenes en aplicaciones Java.
 
-2. **¿Cómo cambio el tamaño de fuente dinámicamente?**
-   - Utilice valores diferentes en el `fontSizes` Matriz para ajustar las dimensiones del texto según sea necesario.
+**¿Cómo cambio el tamaño de fuente dinámicamente?**  
+Utilice valores diferentes en el `fontSizes` Matriz para ajustar las dimensiones del texto según sea necesario.
 
-3. **¿Puedo usar fuentes personalizadas con este código?**
-   - Sí, asegúrese de que sus fuentes personalizadas estén instaladas en el sistema o inclúyalas en los recursos de su proyecto.
+**¿Puedo usar fuentes personalizadas con este código?**  
+Sí, asegúrese de que sus fuentes personalizadas estén instaladas en el sistema o inclúyalas en los recursos de su proyecto.
 
-4. **¿Qué pasa si la imagen que salgo está borrosa?**
-   - Verifique la configuración de resolución de imagen y asegúrese de que las opciones de renderizado de alta calidad estén habilitadas.
+**¿Qué pasa si la imagen que salgo está borrosa?**  
+Verifique la configuración de resolución de imagen y asegúrese de que las opciones de renderizado de alta calidad estén habilitadas.
 
-5. **¿Es posible alinear el texto también verticalmente?**
-   - Si bien este tutorial se centra en la alineación horizontal, explore `StringFormatFlags` para capacidades de formato adicionales.
+**¿Es posible alinear el texto también verticalmente?**  
+Si bien este tutorial se centra en la alineación horizontal, explore `StringFormatFlags` para capacidades de formato adicionales.
 
 ## Recursos
 

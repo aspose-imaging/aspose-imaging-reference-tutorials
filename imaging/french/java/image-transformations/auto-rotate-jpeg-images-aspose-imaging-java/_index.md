@@ -157,20 +157,20 @@ Prêt à relever le prochain défi ? Mettez en pratique ces techniques et voyez
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Imaging pour Java ?**
-   - Suivez les instructions de configuration Maven ou Gradle dans la section « Configuration ».
+**Comment installer Aspose.Imaging pour Java ?**  
+Suivez les instructions de configuration Maven ou Gradle dans la section « Configuration ».
 
-2. **Puis-je utiliser Aspose.Imaging avec d’autres formats d’image ?**
-   - Oui, Aspose.Imaging prend en charge une large gamme de formats au-delà du JPEG.
+**Puis-je utiliser Aspose.Imaging avec d’autres formats d’image ?**  
+Oui, Aspose.Imaging prend en charge une large gamme de formats au-delà du JPEG.
 
-3. **Que dois-je faire si une image ne pivote pas automatiquement correctement ?**
-   - Vérifiez que les données d’orientation EXIF sont présentes et correctes ; définissez manuellement l’angle de rotation si nécessaire.
+**Que dois-je faire si une image ne pivote pas automatiquement correctement ?**  
+Vérifiez que les données d’orientation EXIF sont présentes et correctes ; définissez manuellement l’angle de rotation si nécessaire.
 
-4. **Existe-t-il une limite au nombre d’images pouvant être traitées simultanément ?**
-   - Il n'y a pas de limite spécifique, mais assurez-vous que les ressources de votre système sont suffisantes pour le traitement simultané.
+**Existe-t-il une limite au nombre d’images pouvant être traitées simultanément ?**  
+Il n'y a pas de limite spécifique, mais assurez-vous que les ressources de votre système sont suffisantes pour le traitement simultané.
 
-5. **Comment obtenir un permis temporaire ?**
-   - Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour obtenir des instructions sur la façon d'en obtenir un.
+**Comment obtenir un permis temporaire ?**  
+Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour obtenir des instructions sur la façon d'en obtenir un.
 
 ## Ressources
 

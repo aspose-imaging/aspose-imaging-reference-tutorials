@@ -134,16 +134,21 @@ writer.write("This is a sample output.\n");
 透過將這些技術整合到您的專案中或嘗試使用其他 Aspose 產品（如 Aspose.Cells）來進一步探索更複雜的資料操作任務。
 
 ## 常見問題部分
-1. **如何處理檔案 I/O 操作中的異常？**
-   - 使用 try-catch 區塊來優雅地管理 `IOExceptions`。
-2. **我可以將 Aspose 庫用於大型應用程式嗎？**
-   - 是的，Aspose 庫專為企業級應用程式而設計，並提供強大的效能。
-3. **我應該使用什麼編碼來讀取文件？**
-   - UTF-8 是一種廣泛支持和推薦的選擇。
-4. **如何確保我的檔案路徑在不同的作業系統上都是正確的？**
-   - 使用 `Paths.get()` 處理作業系統之間的檔案路徑差異。
-5. **在哪裡可以找到有關 Aspose 庫的更多資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/imaging/net/) 以獲得全面的指南和範例。
+
+**如何處理檔案 I/O 操作中的異常？**  
+使用 try-catch 區塊來優雅地管理 `IOExceptions`。
+
+**我可以將 Aspose 庫用於大型應用程式嗎？**  
+是的，Aspose 庫專為企業級應用程式而設計，並提供強大的效能。
+
+**我應該使用什麼編碼來讀取文件？**  
+UTF-8 是一種廣泛支持和推薦的選擇。
+
+**如何確保我的檔案路徑在不同的作業系統上都是正確的？**  
+使用 `Paths.get()` 處理作業系統之間的檔案路徑差異。
+
+**在哪裡可以找到有關 Aspose 庫的更多資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/imaging/net/) 以獲得全面的指南和範例。
 
 ## 資源
 - [文件](https://reference.aspose.com/imaging/net/)

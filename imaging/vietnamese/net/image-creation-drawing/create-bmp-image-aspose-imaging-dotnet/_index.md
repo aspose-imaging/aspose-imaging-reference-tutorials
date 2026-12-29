@@ -120,16 +120,21 @@ Khám phá các chức năng bổ sung của Aspose.Imaging bằng cách truy c�
 **Kêu gọi hành động:** Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn để hợp lý hóa các tác vụ xử lý hình ảnh!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Imaging dành cho .NET là gì?**
-   - Một thư viện cung cấp khả năng xử lý hình ảnh tiên tiến.
-2. **Làm thế nào để cài đặt Aspose.Imaging?**
-   - Cài đặt thông qua NuGet Package Manager hoặc sử dụng .NET CLI như minh họa ở trên.
-3. **Tôi có thể sử dụng Aspose.Imaging trong các dự án thương mại không?**
-   - Có, sau khi có được giấy phép phù hợp.
-4. **Một số vấn đề thường gặp khi tạo tệp BMP là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn thư mục không chính xác và quyền không đủ.
-5. **Làm thế nào để tối ưu hóa hiệu suất khi sử dụng Aspose.Imaging?**
-   - Sử dụng các biện pháp quản lý bộ nhớ và cân nhắc xử lý không đồng bộ.
+
+**Aspose.Imaging dành cho .NET là gì?**  
+Một thư viện cung cấp khả năng xử lý hình ảnh tiên tiến.
+
+**Làm thế nào để cài đặt Aspose.Imaging?**  
+Cài đặt thông qua NuGet Package Manager hoặc sử dụng .NET CLI như minh họa ở trên.
+
+**Tôi có thể sử dụng Aspose.Imaging trong các dự án thương mại không?**  
+Có, sau khi có được giấy phép phù hợp.
+
+**Một số vấn đề thường gặp khi tạo tệp BMP là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn thư mục không chính xác và quyền không đủ.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi sử dụng Aspose.Imaging?**  
+Sử dụng các biện pháp quản lý bộ nhớ và cân nhắc xử lý không đồng bộ.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/imaging/net/)

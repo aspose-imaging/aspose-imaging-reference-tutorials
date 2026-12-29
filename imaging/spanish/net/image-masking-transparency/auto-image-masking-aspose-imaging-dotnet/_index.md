@@ -150,7 +150,9 @@ Ya domina la implementación del enmascaramiento automático de imágenes con As
 Explora más funciones de Aspose.Imaging, como la conversión y manipulación de imágenes. Considera integrarlo en sistemas más grandes para aprovechar al máximo su potencial.
 ¿Listo para probarlo? Implementa estos pasos en tus proyectos y descubre el poder del enmascaramiento automatizado de imágenes con Aspose.Imaging para .NET.
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el uso principal del enmascaramiento automático de imágenes en aplicaciones .NET?**
-   El enmascaramiento automático de imágenes ayuda a separar el primer plano del fondo, ideal para imágenes de productos de comercio electrónico.
-2. **¿Cómo optimizo el rendimiento al utilizar Aspose.Imaging para .NET?**
-   Administre los recursos de manera eficiente y considere el procesamiento paralelo para manejar múltiples tareas simultáneamente.
+
+**¿Cuál es el uso principal del enmascaramiento automático de imágenes en aplicaciones .NET?**  
+El enmascaramiento automático de imágenes ayuda a separar el primer plano del fondo, ideal para imágenes de productos de comercio electrónico.
+
+**¿Cómo optimizo el rendimiento al utilizar Aspose.Imaging para .NET?**  
+Administre los recursos de manera eficiente y considere el procesamiento paralelo para manejar múltiples tareas simultáneamente.

@@ -169,20 +169,20 @@ Sẵn sàng tiến xa hơn nữa? Hãy thử áp dụng các kỹ thuật này v
 
 ## Phần Câu hỏi thường gặp
 
-1. **Dữ liệu EXIF là gì?**
-   - Siêu dữ liệu Định dạng tệp hình ảnh có thể trao đổi (EXIF) bao gồm cài đặt máy ảnh, thông tin hướng và nhiều thông tin khác, rất quan trọng để tự động xoay hình ảnh.
+**Dữ liệu EXIF là gì?**  
+Siêu dữ liệu Định dạng tệp hình ảnh có thể trao đổi (EXIF) bao gồm cài đặt máy ảnh, thông tin hướng và nhiều thông tin khác, rất quan trọng để tự động xoay hình ảnh.
 
-2. **Tôi có thể sử dụng Aspose.Imaging với .NET Core không?**
-   - Có, Aspose.Imaging hỗ trợ các ứng dụng .NET Core một cách liền mạch.
+**Tôi có thể sử dụng Aspose.Imaging với .NET Core không?**  
+Có, Aspose.Imaging hỗ trợ các ứng dụng .NET Core một cách liền mạch.
 
-3. **Tôi phải xử lý dữ liệu EXIF bị thiếu như thế nào?**
-   - Triển khai logic định hướng mặc định hoặc nhắc người dùng chỉnh sửa hình ảnh theo cách thủ công.
+**Tôi phải xử lý dữ liệu EXIF bị thiếu như thế nào?**  
+Triển khai logic định hướng mặc định hoặc nhắc người dùng chỉnh sửa hình ảnh theo cách thủ công.
 
-4. **Có ảnh hưởng gì đến hiệu suất khi sử dụng tính năng xoay tự động trên hình ảnh lớn không?**
-   - Hãy cân nhắc xử lý theo từng đợt và sử dụng các phương pháp không đồng bộ để có hiệu suất tối ưu.
+**Có ảnh hưởng gì đến hiệu suất khi sử dụng tính năng xoay tự động trên hình ảnh lớn không?**  
+Hãy cân nhắc xử lý theo từng đợt và sử dụng các phương pháp không đồng bộ để có hiệu suất tối ưu.
 
-5. **Aspose.Imaging có thể được sử dụng trong các ứng dụng thương mại không?**
-   - Có, nhưng hãy đảm bảo bạn có giấy phép phù hợp với nhu cầu sử dụng của mình.
+**Aspose.Imaging có thể được sử dụng trong các ứng dụng thương mại không?**  
+Có, nhưng hãy đảm bảo bạn có giấy phép phù hợp với nhu cầu sử dụng của mình.
 
 ## Tài nguyên
 

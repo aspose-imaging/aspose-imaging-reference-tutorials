@@ -151,16 +151,20 @@ En este tutorial, aprendió a convertir archivos CDR a PNG con Aspose.Imaging pa
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Imaging?**
-   - Una biblioteca completa para el procesamiento de imágenes en .NET, compatible con una amplia gama de formatos, incluidos CDR y PNG.
-2. **¿Es posible convertir otros formatos vectoriales utilizando este método?**
-   - Sí, Aspose.Imaging admite varios formatos de archivos vectoriales además de CDR, como AI y SVG.
-3. **¿Puedo utilizar Aspose.Imaging para proyectos comerciales?**
-   - ¡Por supuesto! Tras obtener una licencia, podrá integrar Aspose.Imaging en aplicaciones de código abierto y comerciales.
-4. **¿Cómo puedo gestionar conversiones de lotes grandes de manera eficiente?**
-   - Aproveche los métodos multihilo o asincrónicos para procesar imágenes en paralelo, lo que reduce el tiempo de conversión general.
-5. **¿Qué pasa si mi salida PNG carece de transparencia después de la conversión?**
-   - Asegurar `PngOptions.ColorType` está configurado para `TruecolorWithAlpha` para mantener la transparencia del archivo CDR.
+**¿Qué es Aspose.Imaging?**  
+Una biblioteca completa para el procesamiento de imágenes en .NET, compatible con una amplia gama de formatos, incluidos CDR y PNG.
+
+**¿Es posible convertir otros formatos vectoriales utilizando este método?**  
+Sí, Aspose.Imaging admite varios formatos de archivos vectoriales además de CDR, como AI y SVG.
+
+**¿Puedo utilizar Aspose.Imaging para proyectos comerciales?**  
+¡Por supuesto! Tras obtener una licencia, podrá integrar Aspose.Imaging en aplicaciones de código abierto y comerciales.
+
+**¿Cómo puedo gestionar conversiones de lotes grandes de manera eficiente?**  
+Aproveche los métodos multihilo o asincrónicos para procesar imágenes en paralelo, lo que reduce el tiempo de conversión general.
+
+**¿Qué pasa si mi salida PNG carece de transparencia después de la conversión?**  
+Asegurar `PngOptions.ColorType` está configurado para `TruecolorWithAlpha` para mantener la transparencia del archivo CDR.
 
 ## Recursos
 

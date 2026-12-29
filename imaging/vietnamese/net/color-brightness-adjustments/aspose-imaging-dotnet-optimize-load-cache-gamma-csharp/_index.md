@@ -190,20 +190,20 @@ Bằng cách tận dụng Aspose.Imaging cho .NET, bạn đã học được cá
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để xử lý hình ảnh trong các ứng dụng .NET, cung cấp nhiều chức năng bao gồm tải, lưu trữ đệm, chỉnh sửa và lưu hình ảnh.
+**Aspose.Imaging dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để xử lý hình ảnh trong các ứng dụng .NET, cung cấp nhiều chức năng bao gồm tải, lưu trữ đệm, chỉnh sửa và lưu hình ảnh.
 
-2. **Bộ nhớ đệm cải thiện hiệu suất như thế nào?**
-   - Bộ nhớ đệm lưu trữ dữ liệu hình ảnh trong bộ nhớ, giảm nhu cầu tải lại dữ liệu từ đĩa trong những lần truy cập tiếp theo, do đó tăng tốc các hoạt động.
+**Bộ nhớ đệm cải thiện hiệu suất như thế nào?**  
+Bộ nhớ đệm lưu trữ dữ liệu hình ảnh trong bộ nhớ, giảm nhu cầu tải lại dữ liệu từ đĩa trong những lần truy cập tiếp theo, do đó tăng tốc các hoạt động.
 
-3. **Tôi có thể điều chỉnh cài đặt gamma cho hình ảnh thang độ xám không?**
-   - Có, mặc dù những thay đổi chủ yếu sẽ ảnh hưởng đến kênh RGB; bạn vẫn có thể điều chỉnh độ sáng và độ tương phản khi cần.
+**Tôi có thể điều chỉnh cài đặt gamma cho hình ảnh thang độ xám không?**  
+Có, mặc dù những thay đổi chủ yếu sẽ ảnh hưởng đến kênh RGB; bạn vẫn có thể điều chỉnh độ sáng và độ tương phản khi cần.
 
-4. **Aspose.Imaging hỗ trợ những định dạng nào để lưu tệp?**
-   - Nó hỗ trợ nhiều định dạng khác nhau bao gồm JPEG, PNG, BMP, TIFF, v.v.
+**Aspose.Imaging hỗ trợ những định dạng nào để lưu tệp?**  
+Nó hỗ trợ nhiều định dạng khác nhau bao gồm JPEG, PNG, BMP, TIFF, v.v.
 
-5. **Có bản dùng thử miễn phí nào cho Aspose.Imaging không?**
-   - Vâng, bạn có thể bắt đầu với một [dùng thử miễn phí](https://releases.aspose.com/imaging/net/) để khám phá các tính năng của sản phẩm trước khi mua.
+**Có bản dùng thử miễn phí nào cho Aspose.Imaging không?**  
+Vâng, bạn có thể bắt đầu với một [dùng thử miễn phí](https://releases.aspose.com/imaging/net/) để khám phá các tính năng của sản phẩm trước khi mua.
 
 ## Tài nguyên
 

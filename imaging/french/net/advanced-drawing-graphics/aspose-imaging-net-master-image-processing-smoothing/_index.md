@@ -147,16 +147,21 @@ En maîtrisant ces techniques, vous pouvez considérablement optimiser vos flux 
 **Prochaines étapes**:Implémentez cette solution dans un exemple de projet ou explorez des fonctionnalités supplémentaires telles que les transformations d’images avancées.
 
 ## Section FAQ
-1. **Comment gérer les formats d’image non pris en charge ?**
-   - Utilisez le `else` bloc pour lever des exceptions pour les types non pris en charge.
-2. **Puis-je appliquer des paramètres de rastérisation personnalisés ?**
-   - Oui, configurez les propriétés dans chaque spécifique `RasterizationOptions`.
-3. **Quelle est la différence entre SmoothingMode.AntiAlias et SmoothingMode.None ?**
-   - AntiAlias lisse les bords, améliorant ainsi la qualité visuelle, tandis que None conserve la netteté d'origine.
-4. **Comment mettre à jour Aspose.Imaging dans mon projet ?**
-   - Utilisez les commandes du gestionnaire de packages pour effectuer la mise à niveau vers la dernière version.
-5. **Existe-t-il un moyen de traiter par lots plusieurs répertoires ?**
-   - Oui, parcourez les répertoires et appliquez la même logique de manière récursive.
+
+**Comment gérer les formats d’image non pris en charge ?**  
+Utilisez le `else` bloc pour lever des exceptions pour les types non pris en charge.
+
+**Puis-je appliquer des paramètres de rastérisation personnalisés ?**  
+Oui, configurez les propriétés dans chaque spécifique `RasterizationOptions`.
+
+**Quelle est la différence entre SmoothingMode.AntiAlias et SmoothingMode.None ?**  
+AntiAlias lisse les bords, améliorant ainsi la qualité visuelle, tandis que None conserve la netteté d'origine.
+
+**Comment mettre à jour Aspose.Imaging dans mon projet ?**  
+Utilisez les commandes du gestionnaire de packages pour effectuer la mise à niveau vers la dernière version.
+
+**Existe-t-il un moyen de traiter par lots plusieurs répertoires ?**  
+Oui, parcourez les répertoires et appliquez la même logique de manière récursive.
 
 ## Ressources
 - [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/)

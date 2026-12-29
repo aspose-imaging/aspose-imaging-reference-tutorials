@@ -212,20 +212,20 @@ Langkah selanjutnya adalah menjelajahi lebih banyak fitur Aspose.Imaging atau me
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging?**
-   - Pustaka yang tangguh untuk manipulasi gambar di berbagai format, termasuk BMP, PNG, dan JPEG.
+**Apa itu Aspose.Imaging?**  
+Pustaka yang tangguh untuk manipulasi gambar di berbagai format, termasuk BMP, PNG, dan JPEG.
 
-2. **Bagaimana cara mengelola berkas sementara di Java dengan Aspose.Imaging?**
-   - Menggunakan `File.createTempFile` untuk membuat dan `deleteOnExit()` untuk menjadwalkan penghapusan.
+**Bagaimana cara mengelola berkas sementara di Java dengan Aspose.Imaging?**  
+Menggunakan `File.createTempFile` untuk membuat dan `deleteOnExit()` untuk menjadwalkan penghapusan.
 
-3. **Bisakah Aspose.Imaging menangani gambar besar secara efisien?**
-   - Ya, melalui pengelolaan memori dan penanganan aliran yang dioptimalkan.
+**Bisakah Aspose.Imaging menangani gambar besar secara efisien?**  
+Ya, melalui pengelolaan memori dan penanganan aliran yang dioptimalkan.
 
-4. **Apa keuntungan menggunakan Aspose.Imaging dibandingkan pustaka lain?**
-   - Dukungan format yang komprehensif, keluaran berkualitas tinggi, dan kemudahan integrasi dengan aplikasi Java.
+**Apa keuntungan menggunakan Aspose.Imaging dibandingkan pustaka lain?**  
+Dukungan format yang komprehensif, keluaran berkualitas tinggi, dan kemudahan integrasi dengan aplikasi Java.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Imaging untuk Java?**
-   - Mengunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/java/) untuk panduan dan contoh terperinci.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Imaging untuk Java?**  
+Mengunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/java/) untuk panduan dan contoh terperinci.
 
 ## Sumber daya
 

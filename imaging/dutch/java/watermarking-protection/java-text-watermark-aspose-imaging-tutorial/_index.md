@@ -218,20 +218,20 @@ In deze handleiding hebben we besproken hoe u effectief een afbeelding kunt lade
 
 ## FAQ-sectie
 
-1. **Wat is een tekstwatermerk?**
-   - Een tekstwatermerk is een tekstlaag op een afbeelding die wordt gebruikt voor branding of bescherming tegen ongeoorloofd gebruik.
-   
-2. **Hoe verander ik de lettergrootte van mijn watermerk?**
-   - Pas de `Font` constructorparameter van een object om de grootte te vergroten of te verkleinen.
+**Wat is een tekstwatermerk?**  
+Een tekstwatermerk is een tekstlaag op een afbeelding die wordt gebruikt voor branding of bescherming tegen ongeoorloofd gebruik.
 
-3. **Kan ik meerdere watermerken aan één afbeelding toevoegen?**
-   - Ja, door tekenbewerkingen te herhalen met verschillende posities en stijlen voor elk watermerk.
+**Hoe verander ik de lettergrootte van mijn watermerk?**  
+Pas de `Font` constructorparameter van een object om de grootte te vergroten of te verkleinen.
 
-4. **Wat is het beste dekkingsniveau voor een watermerk?**
-   - De mate van dekking is afhankelijk van uw voorkeur, maar 50-100 is doorgaans voldoende voor de zichtbaarheid zonder dat de hoofdinhoud wordt overschaduwd.
+**Kan ik meerdere watermerken aan één afbeelding toevoegen?**  
+Ja, door tekenbewerkingen te herhalen met verschillende posities en stijlen voor elk watermerk.
 
-5. **Waar kan ik meer informatie vinden over de functies van Aspose.Imaging?**
-   - Bezoek [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/java/) voor gedetailleerde handleidingen en API-referenties.
+**Wat is het beste dekkingsniveau voor een watermerk?**  
+De mate van dekking is afhankelijk van uw voorkeur, maar 50-100 is doorgaans voldoende voor de zichtbaarheid zonder dat de hoofdinhoud wordt overschaduwd.
+
+**Waar kan ik meer informatie vinden over de functies van Aspose.Imaging?**  
+Bezoek [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/java/) voor gedetailleerde handleidingen en API-referenties.
 
 ## Bronnen
 

@@ -159,20 +159,20 @@ Jelajahi lebih banyak fitur Aspose.Imaging atau coba konversi format gambar lain
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging?**
-   - Pustaka lengkap untuk pemrosesan gambar yang mendukung berbagai format berkas.
+**Apa itu Aspose.Imaging?**  
+Pustaka lengkap untuk pemrosesan gambar yang mendukung berbagai format berkas.
 
-2. **Bagaimana cara mengelola penggunaan memori dengan gambar besar di Java?**
-   - Gunakan aliran buffer dan sesuaikan pengaturan JVM untuk menangani beban kerja yang lebih besar secara efektif.
+**Bagaimana cara mengelola penggunaan memori dengan gambar besar di Java?**  
+Gunakan aliran buffer dan sesuaikan pengaturan JVM untuk menangani beban kerja yang lebih besar secara efektif.
 
-3. **Bisakah saya mengonversi format file lain menggunakan Aspose.Imaging?**
-   - Ya, ia mendukung berbagai format gambar selain EMF dan PNG.
+**Bisakah saya mengonversi format file lain menggunakan Aspose.Imaging?**  
+Ya, ia mendukung berbagai format gambar selain EMF dan PNG.
 
-4. **Apakah ada dukungan untuk pemrosesan batch dengan Aspose.Imaging?**
-   - Tentu saja! Aplikasi ini menyediakan metode untuk menangani banyak berkas secara efisien.
+**Apakah ada dukungan untuk pemrosesan batch dengan Aspose.Imaging?**  
+Tentu saja! Aplikasi ini menyediakan metode untuk menangani banyak berkas secara efisien.
 
-5. **Di mana saya dapat menemukan fitur yang lebih canggih di Aspose.Imaging?**
-   - Kunjungi situs resminya [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/java/) untuk panduan terperinci dan referensi API.
+**Di mana saya dapat menemukan fitur yang lebih canggih di Aspose.Imaging?**  
+Kunjungi situs resminya [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/java/) untuk panduan terperinci dan referensi API.
 
 ## Sumber daya
 

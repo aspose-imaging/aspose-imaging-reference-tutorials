@@ -152,20 +152,20 @@ Zachęcamy do wypróbowania wdrożenia tego rozwiązania i eksploracji bardziej 
 
 ## Sekcja FAQ (H2)
 
-**1. Jaka jest minimalna wersja Java wymagana dla Aspose.Imaging?**
-- Aby efektywnie korzystać z Aspose.Imaging for Java, potrzebna jest co najmniej wersja Java 8.
+**1. Jaka jest minimalna wersja Java wymagana dla Aspose.Imaging?**  
+Aby efektywnie korzystać z Aspose.Imaging for Java, potrzebna jest co najmniej wersja Java 8.
 
-**2. Jak poradzić sobie z wyjątkami w przypadku niepowodzenia ładowania obrazu?**
-- Użyj bloków try-catch w kodzie ładowania obrazów, aby przechwytywać i reagować na wszelkie wyjątki.
+**2. Jak poradzić sobie z wyjątkami w przypadku niepowodzenia ładowania obrazu?**  
+Użyj bloków try-catch w kodzie ładowania obrazów, aby przechwytywać i reagować na wszelkie wyjątki.
 
-**3. Czy mogę ładować obrazy z adresu URL za pomocą Aspose.Imaging?**
-- Tak, ale najpierw musisz pobrać obraz, ponieważ Aspose.Imaging działa na ścieżkach plików.
+**3. Czy mogę ładować obrazy z adresu URL za pomocą Aspose.Imaging?**  
+Tak, ale najpierw musisz pobrać obraz, ponieważ Aspose.Imaging działa na ścieżkach plików.
 
-**4. Czy istnieje możliwość przetwarzania wsadowego wielu obrazów jednocześnie?**
-- Chociaż ładowanie pojedynczych plików jest proste, warto rozważyć zastosowanie niestandardowych skryptów lub pętli w celu wydajnej obsługi wielu plików.
+**4. Czy istnieje możliwość przetwarzania wsadowego wielu obrazów jednocześnie?**  
+Chociaż ładowanie pojedynczych plików jest proste, warto rozważyć zastosowanie niestandardowych skryptów lub pętli w celu wydajnej obsługi wielu plików.
 
-**5. Gdzie mogę znaleźć bardziej zaawansowane samouczki dotyczące Aspose.Imaging?**
-- Odwiedzać [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/java/) aby uzyskać kompleksowe przewodniki i przykłady.
+**5. Gdzie mogę znaleźć bardziej zaawansowane samouczki dotyczące Aspose.Imaging?**  
+Odwiedzać [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/java/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 

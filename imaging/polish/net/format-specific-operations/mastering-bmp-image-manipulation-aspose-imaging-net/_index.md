@@ -187,20 +187,20 @@ W kolejnym kroku zapoznaj się z bardziej zaawansowanymi funkcjami w [oficjalna 
 
 ## Sekcja FAQ
 
-1. **Jak mogę zmienić głębię kolorów w moich obrazach BMP?**
-   - Dostosuj `BitsPerPixel` Twoja własność `BmpOptions`.
+**Jak mogę zmienić głębię kolorów w moich obrazach BMP?**  
+Dostosuj `BitsPerPixel` Twoja własność `BmpOptions`.
 
-2. **Czy mogę rysować złożone kształty za pomocą Aspose.Imaging?**
-   - Tak, użyj `GraphicsPath` łączenie wielu kształtów w złożone figury.
+**Czy mogę rysować złożone kształty za pomocą Aspose.Imaging?**  
+Tak, użyj `GraphicsPath` łączenie wielu kształtów w złożone figury.
 
-3. **Jakie są najczęstsze problemy podczas korzystania z HatchBrush?**
-   - Upewnij się, że style i kolory pędzli są ustawione poprawnie, aby uniknąć nieoczekiwanych rezultatów.
+**Jakie są najczęstsze problemy podczas korzystania z HatchBrush?**  
+Upewnij się, że style i kolory pędzli są ustawione poprawnie, aby uniknąć nieoczekiwanych rezultatów.
 
-4. **Jak efektywnie zarządzać pamięcią w przypadku dużych obrazów?**
-   - Usuń obiekty obrazu niezwłocznie po przetworzeniu, aby zwolnić zasoby.
+**Jak efektywnie zarządzać pamięcią w przypadku dużych obrazów?**  
+Usuń obiekty obrazu niezwłocznie po przetworzeniu, aby zwolnić zasoby.
 
-5. **Czy Aspose.Imaging nadaje się do zastosowań w czasie rzeczywistym?**
-   - Mimo że jest to potężne narzędzie, jego wydajność zależy od możliwości systemu i złożoności obrazu.
+**Czy Aspose.Imaging nadaje się do zastosowań w czasie rzeczywistym?**  
+Mimo że jest to potężne narzędzie, jego wydajność zależy od możliwości systemu i złożoności obrazu.
 
 ## Zasoby
 

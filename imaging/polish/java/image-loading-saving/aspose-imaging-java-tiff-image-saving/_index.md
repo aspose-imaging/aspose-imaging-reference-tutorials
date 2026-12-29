@@ -148,20 +148,20 @@ Poznaj inne funkcje pakietu Aspose.Imaging lub zintegruj go ze swoimi istniejąc
 
 ## Sekcja FAQ (H2)
 
-1. **Jak uzyskać tymczasową licencję na Aspose.Imaging?**
-   - Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
+**Jak uzyskać tymczasową licencję na Aspose.Imaging?**  
+Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
 
-2. **Czy mogę używać tej biblioteki z innymi formatami obrazów niż TIFF?**
-   - Tak, Aspose.Imaging obsługuje szeroką gamę formatów obrazów, w tym JPEG, PNG i BMP.
+**Czy mogę używać tej biblioteki z innymi formatami obrazów niż TIFF?**  
+Tak, Aspose.Imaging obsługuje szeroką gamę formatów obrazów, w tym JPEG, PNG i BMP.
 
-3. **Co powinienem zrobić, jeśli podczas przetwarzania obrazów w mojej aplikacji zabraknie pamięci?**
-   - Zwiększ rozmiar sterty maszyny wirtualnej Java (JVM) lub zoptymalizuj kod, aby wydajniej obsługiwać duże pliki.
+**Co powinienem zrobić, jeśli podczas przetwarzania obrazów w mojej aplikacji zabraknie pamięci?**  
+Zwiększ rozmiar sterty maszyny wirtualnej Java (JVM) lub zoptymalizuj kod, aby wydajniej obsługiwać duże pliki.
 
-4. **Czy istnieje wsparcie dla jednoczesnego przetwarzania obrazu?**
-   - Aspose.Imaging jest bezpieczny dla wątków, co pozwala na przetwarzanie wielu obrazów jednocześnie.
+**Czy istnieje wsparcie dla jednoczesnego przetwarzania obrazu?**  
+Aspose.Imaging jest bezpieczny dla wątków, co pozwala na przetwarzanie wielu obrazów jednocześnie.
 
-5. **W jaki sposób mogę przyczynić się do rozwoju projektu Aspose.Imaging?**
-   - Odkryj [Repozytorium GitHub Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) za wnoszenie wkładu w możliwości.
+**W jaki sposób mogę przyczynić się do rozwoju projektu Aspose.Imaging?**  
+Odkryj [Repozytorium GitHub Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) za wnoszenie wkładu w możliwości.
 
 ## Zasoby
 

@@ -160,20 +160,20 @@ Deze tutorial heeft u begeleid bij het laden, wijzigen, opslaan en verifiëren v
 
 ## FAQ-sectie
 
-1. **Wat is DICOM?**
-   - DICOM staat voor Digital Imaging and Communications in Medicine, een standaard voor het verwerken, opslaan, afdrukken en verzenden van informatie in medische beeldvorming.
+**Wat is DICOM?**  
+DICOM staat voor Digital Imaging and Communications in Medicine, een standaard voor het verwerken, opslaan, afdrukken en verzenden van informatie in medische beeldvorming.
 
-2. **Kan ik meerdere DICOM-bestanden tegelijk wijzigen met Aspose.Imaging?**
-   - Ja, met de functionaliteit voor batchverwerking kunt u meerdere bestanden efficiënt verwerken.
+**Kan ik meerdere DICOM-bestanden tegelijk wijzigen met Aspose.Imaging?**  
+Ja, met de functionaliteit voor batchverwerking kunt u meerdere bestanden efficiënt verwerken.
 
-3. **Hoe verkrijg ik een licentie voor Aspose.Imaging?**
-   - Bezoek de [Aspose-licentiepagina](https://purchase.aspose.com/buy) om een tijdelijke licentie te kopen of aan te vragen.
+**Hoe verkrijg ik een licentie voor Aspose.Imaging?**  
+Bezoek de [Aspose-licentiepagina](https://purchase.aspose.com/buy) om een tijdelijke licentie te kopen of aan te vragen.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het werken met DICOM-metadata?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden, niet-overeenkomende gegevensformaten en onvoldoende machtigingen.
+**Wat zijn enkele veelvoorkomende problemen bij het werken met DICOM-metadata?**  
+Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden, niet-overeenkomende gegevensformaten en onvoldoende machtigingen.
 
-5. **Waar kan ik meer informatie over Aspose.Imaging vinden?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/imaging/net/) voor gedetailleerde handleidingen en API-referenties.
+**Waar kan ik meer informatie over Aspose.Imaging vinden?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/imaging/net/) voor gedetailleerde handleidingen en API-referenties.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Imaging voor .NET-documentatie](https://reference.aspose.com/imaging/net/)

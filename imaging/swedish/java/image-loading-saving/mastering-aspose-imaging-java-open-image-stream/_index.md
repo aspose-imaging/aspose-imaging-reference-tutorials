@@ -131,20 +131,20 @@ I den här handledningen utforskade vi hur man öppnar och bearbetar bilder med 
 
 ## FAQ-sektion
 
-1. **Vad är den främsta fördelen med att använda strömmar för att öppna bilder?**
-   - Strömmar möjliggör direkt bearbetning utan mellanlagring, vilket sparar tid och resurser.
-   
-2. **Kan jag använda Aspose.Imaging med andra Java-ramverk som Spring Boot?**
-   - Ja, integrering av Aspose.Imaging i en Spring Boot-applikation följer standardmetoder för beroendehantering.
+**Vad är den främsta fördelen med att använda strömmar för att öppna bilder?**  
+Strömmar möjliggör direkt bearbetning utan mellanlagring, vilket sparar tid och resurser.
 
-3. **Hur hanterar jag stora bildfiler i miljöer med begränsat minne?**
-   - Använd buffrade strömmar och bearbeta bilder i bitar för att optimera minnesanvändningen.
+**Kan jag använda Aspose.Imaging med andra Java-ramverk som Spring Boot?**  
+Ja, integrering av Aspose.Imaging i en Spring Boot-applikation följer standardmetoder för beroendehantering.
 
-4. **Vilka bildformat stöds med Aspose.Imaging för Java?**
-   - Aspose.Imaging stöder ett brett utbud av format, inklusive BMP, JPEG, PNG, GIF, TIFF och mer.
+**Hur hanterar jag stora bildfiler i miljöer med begränsat minne?**  
+Använd buffrade strömmar och bearbeta bilder i bitar för att optimera minnesanvändningen.
 
-5. **Är det möjligt att modifiera en bild innan man sparar den tillbaka till disken?**
-   - Absolut! Använd Aspose.Imagings manipulationsmetoder för att redigera bilder efter att de har laddats från strömmar.
+**Vilka bildformat stöds med Aspose.Imaging för Java?**  
+Aspose.Imaging stöder ett brett utbud av format, inklusive BMP, JPEG, PNG, GIF, TIFF och mer.
+
+**Är det möjligt att modifiera en bild innan man sparar den tillbaka till disken?**  
+Absolut! Använd Aspose.Imagings manipulationsmetoder för att redigera bilder efter att de har laddats från strömmar.
 
 ## Resurser
 

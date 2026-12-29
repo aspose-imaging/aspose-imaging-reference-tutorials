@@ -164,20 +164,20 @@ Para aprimorar ainda mais seus recursos, explore recursos adicionais do Aspose.I
 
 ## Seção de perguntas frequentes
 
-1. **O que é um arquivo BigTIFF?**
-   - Um arquivo BigTIFF é uma extensão do formato TIFF, permitindo tamanhos de arquivo maiores ao oferecer suporte a deslocamentos de 64 bits.
+**O que é um arquivo BigTIFF?**  
+Um arquivo BigTIFF é uma extensão do formato TIFF, permitindo tamanhos de arquivo maiores ao oferecer suporte a deslocamentos de 64 bits.
 
-2. **Como instalo o Aspose.Imaging para Java usando Maven ou Gradle?**
-   - Adicione a dependência ao seu `pom.xml` ou `build.gradle` conforme mostrado na seção de configuração.
+**Como instalo o Aspose.Imaging para Java usando Maven ou Gradle?**  
+Adicione a dependência ao seu `pom.xml` ou `build.gradle` conforme mostrado na seção de configuração.
 
-3. **Posso usar o Aspose.Imaging sem uma licença?**
-   - Você pode começar com uma avaliação gratuita, mas alguns recursos podem ser restritos até que você adquira uma licença completa.
+**Posso usar o Aspose.Imaging sem uma licença?**  
+Você pode começar com uma avaliação gratuita, mas alguns recursos podem ser restritos até que você adquira uma licença completa.
 
-4. **Em quais formatos posso salvar imagens BigTIFF usando o Aspose.Imaging?**
-   - Você pode converter e salvar imagens BigTIFF em vários subformatos TIFF, como TiffLzwRgba, bem como outros formatos de imagem suportados pelo Aspose.Imaging.
+**Em quais formatos posso salvar imagens BigTIFF usando o Aspose.Imaging?**  
+Você pode converter e salvar imagens BigTIFF em vários subformatos TIFF, como TiffLzwRgba, bem como outros formatos de imagem suportados pelo Aspose.Imaging.
 
-5. **Como lidar com erros ao carregar ou salvar imagens com o Aspose.Imaging?**
-   - Use blocos try-catch para gerenciar exceções de forma eficaz, garantindo que seu aplicativo lide com problemas relacionados a arquivos com elegância.
+**Como lidar com erros ao carregar ou salvar imagens com o Aspose.Imaging?**  
+Use blocos try-catch para gerenciar exceções de forma eficaz, garantindo que seu aplicativo lide com problemas relacionados a arquivos com elegância.
 
 ## Recursos
 

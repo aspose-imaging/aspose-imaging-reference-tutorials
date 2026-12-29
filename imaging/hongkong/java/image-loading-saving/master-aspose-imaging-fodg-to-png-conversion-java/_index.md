@@ -186,20 +186,20 @@ public class FeatureSaveImageAsPng {
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Imaging for Java？**
-   - 一個支援各種圖像格式的綜合庫，允許開發人員在 Java 應用程式中以程式設計方式處理圖像。
+**什麼是 Aspose.Imaging for Java？**  
+一個支援各種圖像格式的綜合庫，允許開發人員在 Java 應用程式中以程式設計方式處理圖像。
 
-2. **我可以使用 Aspose.Imaging 轉換其他文件類型嗎？**
-   - 是的，Aspose.Imaging 支援多種格式，包括 JPEG、TIFF、BMP 等。
+**我可以使用 Aspose.Imaging 轉換其他文件類型嗎？**  
+是的，Aspose.Imaging 支援多種格式，包括 JPEG、TIFF、BMP 等。
 
-3. **Aspose.Imaging 適合大型專案嗎？**
-   - 當然！它旨在高效處理大量影像處理任務。
+**Aspose.Imaging 適合大型專案嗎？**  
+當然！它旨在高效處理大量影像處理任務。
 
-4. **如何使用 Aspose.Imaging 處理影像處理中的異常？**
-   - 在影像操作周圍使用 try-catch 區塊來優雅地管理異常。
+**如何使用 Aspose.Imaging 處理影像處理中的異常？**  
+在影像操作周圍使用 try-catch 區塊來優雅地管理異常。
 
-5. **在哪裡可以找到更多有關 Aspose.Imaging for Java 的資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/imaging/java/) 以及他們的支援論壇，提供全面的指南和社區援助。
+**在哪裡可以找到更多有關 Aspose.Imaging for Java 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/imaging/java/) 以及他們的支援論壇，提供全面的指南和社區援助。
 
 ## 資源
 

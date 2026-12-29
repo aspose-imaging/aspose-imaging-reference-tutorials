@@ -134,16 +134,21 @@ Ten samouczek przeprowadził Cię przez podstawy tworzenia i rysowania obrazów 
 Gotowy, aby zacząć tworzyć oszałamiające obrazy BMP? Wdróż te kroki już dziś i odblokuj pełny potencjał Aspose.Imaging w swoich aplikacjach .NET!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Imaging dla .NET?**
-   - Biblioteka zapewniająca szerokie możliwości przetwarzania obrazu, w tym konwersję formatu, manipulację i tworzenie.
-2. **Czy mogę tworzyć inne typy obrazów za pomocą Aspose.Imaging?**
-   - Tak, obsługuje różne formaty, takie jak PNG, JPEG, TIFF itp., poza BMP.
-3. **Jak postępować w przypadku licencjonowania do użytku komercyjnego?**
-   - Aby mieć pewność zgodności z przepisami i nieprzerwanej usługi, należy nabyć licencję za pośrednictwem oficjalnego kanału zakupu.
-4. **Co zrobić, jeśli obraz wyjściowy nie jest zgodny z oczekiwaniami?**
-   - Sprawdź dokładnie ustawienia konfiguracji, takie jak `BitsPerPixel` lub specyfikacji kolorów w poleceniach rysunkowych.
-5. **Czy Aspose.Imaging nadaje się do przetwarzania dużych ilości obrazów?**
-   - Tak, ale należy zoptymalizować wykorzystanie zasobów i rozważyć zastosowanie przetwarzania równoległego, aby wydajnie obsługiwać duże partie.
+
+**Czym jest Aspose.Imaging dla .NET?**  
+Biblioteka zapewniająca szerokie możliwości przetwarzania obrazu, w tym konwersję formatu, manipulację i tworzenie.
+
+**Czy mogę tworzyć inne typy obrazów za pomocą Aspose.Imaging?**  
+Tak, obsługuje różne formaty, takie jak PNG, JPEG, TIFF itp., poza BMP.
+
+**Jak postępować w przypadku licencjonowania do użytku komercyjnego?**  
+Aby mieć pewność zgodności z przepisami i nieprzerwanej usługi, należy nabyć licencję za pośrednictwem oficjalnego kanału zakupu.
+
+**Co zrobić, jeśli obraz wyjściowy nie jest zgodny z oczekiwaniami?**  
+Sprawdź dokładnie ustawienia konfiguracji, takie jak `BitsPerPixel` lub specyfikacji kolorów w poleceniach rysunkowych.
+
+**Czy Aspose.Imaging nadaje się do przetwarzania dużych ilości obrazów?**  
+Tak, ale należy zoptymalizować wykorzystanie zasobów i rozważyć zastosowanie przetwarzania równoległego, aby wydajnie obsługiwać duże partie.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

@@ -194,16 +194,20 @@ Triển khai các giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Imaging cho .NET?**
-   - Sử dụng .NET CLI, Package Manager Console hoặc NuGet Package Manager UI như đã nêu ở trên.
-2. **Tôi có thể thay đổi kích thước hình ảnh mà không làm giảm chất lượng không?**
-   - Có, sử dụng phương pháp lấy mẫu chất lượng cao đảm bảo giảm thiểu tình trạng mất chất lượng hình ảnh.
-3. **Aspose.Imaging hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ nhiều định dạng khác nhau bao gồm WebP, JPEG, PNG, v.v.
-4. **Làm thế nào để tôi có được giấy phép dùng thử miễn phí cho Aspose.Imaging?**
-   - Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để xin giấy phép tạm thời.
-5. **Có thể tự động xử lý hình ảnh ở chế độ hàng loạt không?**
-   - Có, bạn có thể xử lý nhiều hình ảnh theo chương trình bằng cách lặp lại các tệp và áp dụng các phép chuyển đổi.
+**Làm thế nào để cài đặt Aspose.Imaging cho .NET?**  
+Sử dụng .NET CLI, Package Manager Console hoặc NuGet Package Manager UI như đã nêu ở trên.
+
+**Tôi có thể thay đổi kích thước hình ảnh mà không làm giảm chất lượng không?**  
+Có, sử dụng phương pháp lấy mẫu chất lượng cao đảm bảo giảm thiểu tình trạng mất chất lượng hình ảnh.
+
+**Aspose.Imaging hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng khác nhau bao gồm WebP, JPEG, PNG, v.v.
+
+**Làm thế nào để tôi có được giấy phép dùng thử miễn phí cho Aspose.Imaging?**  
+Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để xin giấy phép tạm thời.
+
+**Có thể tự động xử lý hình ảnh ở chế độ hàng loạt không?**  
+Có, bạn có thể xử lý nhiều hình ảnh theo chương trình bằng cách lặp lại các tệp và áp dụng các phép chuyển đổi.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)

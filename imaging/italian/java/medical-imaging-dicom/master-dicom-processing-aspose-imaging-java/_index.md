@@ -148,20 +148,20 @@ Fai il grande passo e prova a implementare questa soluzione oggi stesso!
 
 ## Sezione FAQ
 
-1. **Che cosa è DICOM?**
-   - DICOM è l'acronimo di Digital Imaging and Communications in Medicine, uno standard per la gestione, l'archiviazione, la stampa e la trasmissione delle informazioni nell'ambito dell'imaging medico.
+**Che cosa è DICOM?**  
+DICOM è l'acronimo di Digital Imaging and Communications in Medicine, uno standard per la gestione, l'archiviazione, la stampa e la trasmissione delle informazioni nell'ambito dell'imaging medico.
 
-2. **Come posso iniziare a usare Aspose.Imaging per Java?**
-   - Inizia scaricando la libreria dal sito ufficiale [Pagina delle release di Aspose.Imaging](https://releases.aspose.com/imaging/java/) e seguire le istruzioni di installazione fornite sopra.
+**Come posso iniziare a usare Aspose.Imaging per Java?**  
+Inizia scaricando la libreria dal sito ufficiale [Pagina delle release di Aspose.Imaging](https://releases.aspose.com/imaging/java/) e seguire le istruzioni di installazione fornite sopra.
 
-3. **Posso elaborare altri formati di immagine utilizzando Aspose.Imaging?**
-   - Sì, Aspose.Imaging supporta un'ampia gamma di formati immagine oltre a DICOM, tra cui JPEG, PNG, GIF, TIFF e altri.
+**Posso elaborare altri formati di immagine utilizzando Aspose.Imaging?**  
+Sì, Aspose.Imaging supporta un'ampia gamma di formati immagine oltre a DICOM, tra cui JPEG, PNG, GIF, TIFF e altri.
 
-4. **Quali sono alcuni problemi comuni durante il caricamento di immagini DICOM?**
-   - Assicurarsi che il percorso del file sia corretto e di disporre delle autorizzazioni di lettura appropriate per i file DICOM.
+**Quali sono alcuni problemi comuni durante il caricamento di immagini DICOM?**  
+Assicurarsi che il percorso del file sia corretto e di disporre delle autorizzazioni di lettura appropriate per i file DICOM.
 
-5. **Come posso ottimizzare le prestazioni in Aspose.Imaging?**
-   - Utilizzare pratiche di gestione efficiente della memoria e valutare l'elaborazione simultanea delle attività per migliorare le prestazioni.
+**Come posso ottimizzare le prestazioni in Aspose.Imaging?**  
+Utilizzare pratiche di gestione efficiente della memoria e valutare l'elaborazione simultanea delle attività per migliorare le prestazioni.
 
 ## Risorse
 

@@ -159,16 +159,21 @@ With this guide, you've mastered loading and exporting CAD files using Aspose.Im
 **Next Steps**: Experiment with different configurations or integrate these functionalities into larger applications.
 
 ## FAQ Section
-1. **How do I install Aspose.Imaging?**
-   - Use the .NET CLI, Package Manager Console, or NuGet UI as described above.
-2. **Can I export CAD files to formats other than PSD?**
-   - Yes, Aspose.Imaging supports various output formats; check [Aspose Documentation](https://reference.aspose.com/imaging/net/) for details.
-3. **What should I do if my application runs out of memory?**
-   - Ensure you dispose of objects using `.Dispose()` and consider processing images in smaller batches.
-4. **Is there a limit to the size of CAD files I can process?**
-   - Processing large files may require more memory; optimize as needed based on your system's capabilities.
-5. **Where can I find support if I encounter issues?**
-   - Visit [Aspose Support Forum](https://forum.aspose.com/c/imaging/14) for assistance and community advice.
+
+**How do I install Aspose.Imaging?**  
+Use the .NET CLI, Package Manager Console, or NuGet UI as described above.
+
+**Can I export CAD files to formats other than PSD?**  
+Yes, Aspose.Imaging supports various output formats; check [Aspose Documentation](https://reference.aspose.com/imaging/net/) for details.
+
+**What should I do if my application runs out of memory?**  
+Ensure you dispose of objects using `.Dispose()` and consider processing images in smaller batches.
+
+**Is there a limit to the size of CAD files I can process?**  
+Processing large files may require more memory; optimize as needed based on your system's capabilities.
+
+**Where can I find support if I encounter issues?**  
+Visit [Aspose Support Forum](https://forum.aspose.com/c/imaging/14) for assistance and community advice.
 
 ## Resources
 - **Documentation**: Explore the full [Aspose.Imaging .NET Documentation](https://reference.aspose.com/imaging/net/)

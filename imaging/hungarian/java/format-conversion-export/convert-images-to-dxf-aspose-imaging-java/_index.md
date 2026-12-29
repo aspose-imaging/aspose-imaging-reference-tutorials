@@ -164,23 +164,6 @@ Utils.deleteFile(outDir + "output.dxf");
 | **A szöveg blokkokként jelenik meg** | Állítsd be `options.setTextAsLines(true)` és `options.setConvertTextBeziers(true)` értékeket a szöveg renderelés javításához. |
 | **Memória‑hiány (Out‑of‑Memory) hibák** | Növeld a JVM heap méretét vagy dolgozz a képeken kisebb darabokban. |
 
-## GYIK szakasz
-
-1. **Használhatom az Aspose.Imaging‑et más fájlformátumokkal?**  
-   - Igen! Az Aspose.Imaging több tucat raszter és vektor formátumot támogat a DXF‑en kívül is.
-
-2. **Mi a teendő, ha a kép nem konvertálódik megfelelően?**  
-   - Ellenőrizd a DXF opciókat, és győződj meg róla, hogy a forráskép típusa támogatott.
-
-3. **Hogyan kezeljek nagy mennyiségű képet?**  
-   - Csomagold a mintakódot egy ciklusba, és használd ugyanazt a `DxfOptions` példányt a teljesítmény javítása érdekében.
-
-4. **Van korlátozás a konvertálható képméretekre?**  
-   - A korlát a rendelkezésre álló JVM memória mennyiségétől függ; nagyobb fájlokhoz több heap-et kell allokálni.
-
-5. **Tovább testreszabhatom a DXF kimenetet?**  
-   - Természetesen. Fedezd fel a `DxfOptions` további tulajdonságait, például a `setExportLayers` és `setExportText` beállításokat.
-
 ## Gyakran Ismételt Kérdések
 
 **K: Működik ez a módszer PNG vagy JPEG fájlokkal?**  
@@ -194,6 +177,21 @@ V: Hozz létre egy fájlútvonal‑listát, és iterálj a betöltés, opció‑
 
 **K: Szükség van külön licencre minden telepítési környezethez?**  
 V: Egy licenc lefedi az összes környezetet, ahol az alkalmazás fut, amennyiben betartod a licencfeltételeket.
+
+**K: Használhatom az Aspose.Imaging‑et más fájlformátumokkal?**  
+V: Igen! Az Aspose.Imaging több tucat raszter és vektor formátumot támogat a DXF‑en kívül is.
+
+**K: Mi a teendő, ha a kép nem konvertálódik megfelelően?**  
+V: Ellenőrizd a DXF opciókat, és győződj meg róla, hogy a forráskép típusa támogatott.
+
+**K: Hogyan kezeljek nagy mennyiségű képet?**  
+V: Csomagold a mintakódot egy ciklusba, és használd ugyanazt a `DxfOptions` példányt a teljesítmény javítása érdekében.
+
+**K: Van korlátozás a konvertálható képméretekre?**  
+V: A korlát a rendelkezésre álló JVM memória mennyiségétől függ; nagyobb fájlokhoz több heap-et kell allokálni.
+
+**K: Tovább testreszabhatom a DXF kimenetet?**  
+V: Természetesen. Fedezd fel a `DxfOptions` további tulajdonságait, például a `setExportLayers` és `setExportText` beállításokat.
 
 ## Erőforrások
 

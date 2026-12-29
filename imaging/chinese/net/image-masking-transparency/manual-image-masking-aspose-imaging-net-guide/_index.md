@@ -155,16 +155,21 @@ using (RasterImage image = (RasterImage)Image.Load(sourceFileName))
 要继续探索 Aspose.Imaging 的功能，请考虑深入了解其文档或尝试不同的图像处理功能。
 
 ## 常见问题解答部分
-1. **什么是手动遮罩？**
-   - 手动遮罩允许您使用自定义形状定义图像的特定区域可见或隐藏。
-2. **如何安装 Aspose.Imaging for .NET？**
-   - 按照本教程中概述的方式使用 .NET CLI、包管理器控制台或 NuGet 包管理器 UI。
-3. **我可以将 Aspose.Imaging 与其他编程语言一起使用吗？**
-   - 是的，Aspose 为多种平台和语言提供库，包括 Java、C++ 等。
-4. **遮罩图像时有哪些常见问题？**
-   - 常见问题包括路径定义不正确、未处理的异常或由于图像尺寸过大而导致的性能瓶颈。
-5. **如果我有其他问题，可以在哪里找到支持？**
-   - 访问 [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14) 寻求社区专家和 Aspose 员工的帮助。
+
+**什么是手动遮罩？**  
+手动遮罩允许您使用自定义形状定义图像的特定区域可见或隐藏。
+
+**如何安装 Aspose.Imaging for .NET？**  
+按照本教程中概述的方式使用 .NET CLI、包管理器控制台或 NuGet 包管理器 UI。
+
+**我可以将 Aspose.Imaging 与其他编程语言一起使用吗？**  
+是的，Aspose 为多种平台和语言提供库，包括 Java、C++ 等。
+
+**遮罩图像时有哪些常见问题？**  
+常见问题包括路径定义不正确、未处理的异常或由于图像尺寸过大而导致的性能瓶颈。
+
+**如果我有其他问题，可以在哪里找到支持？**  
+访问 [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14) 寻求社区专家和 Aspose 员工的帮助。
 
 ## 资源
 - **文档**： [Aspose.Imaging .NET文档](https://reference.aspose.com/imaging/net/)

@@ -132,20 +132,20 @@ Prêt à implémenter ces solutions dans votre propre projet ? Commencez à exp
 
 ## Section FAQ
 
-**Q1 : Comment configurer Aspose.Imaging sur un Mac ?**
-- R : Vous pouvez utiliser .NET Core, qui est multiplateforme, vous permettant d’exécuter Aspose.Imaging également sur macOS.
+**Q1: Comment configurer Aspose.Imaging sur un Mac ?**  
+Vous pouvez utiliser .NET Core, qui est multiplateforme, vous permettant d’exécuter Aspose.Imaging également sur macOS.
 
-**Q2 : Aspose.Imaging peut-il gérer efficacement les images volumineuses ?**
-- R : Oui, avec une mise en cache et une gestion de la mémoire appropriées, il gère efficacement les images volumineuses.
+**Q2: Aspose.Imaging peut-il gérer efficacement les images volumineuses ?**  
+Oui, avec une mise en cache et une gestion de la mémoire appropriées, il gère efficacement les images volumineuses.
 
-**Q3 : Existe-t-il une limite au nombre de transformations d’images que je peux effectuer ?**
-- : Il n’y a pas de limite définie ; cependant, les performances peuvent varier en fonction des ressources de votre système.
+**Q3: Existe-t-il une limite au nombre de transformations d’images que je peux effectuer ?**  
+: Il n’y a pas de limite définie ; cependant, les performances peuvent varier en fonction des ressources de votre système.
 
-**Q4 : Comment puis-je obtenir de l’aide si je rencontre des problèmes avec Aspose.Imaging ?**
-- R : Vous pouvez les contacter via leur forum d'assistance officiel pour obtenir de l'aide.
+**Q4: Comment puis-je obtenir de l’aide si je rencontre des problèmes avec Aspose.Imaging ?**  
+Vous pouvez les contacter via leur forum d'assistance officiel pour obtenir de l'aide.
 
-**Q5 : Quels sont les pièges courants lors de l’utilisation d’Aspose.Imaging pour .NET ?**
-- R : Ne pas mettre en cache les images fréquemment consultées ou ne pas gérer correctement la mémoire peut entraîner des problèmes de performances.
+**Q5: Quels sont les pièges courants lors de l’utilisation d’Aspose.Imaging pour .NET ?**  
+Ne pas mettre en cache les images fréquemment consultées ou ne pas gérer correctement la mémoire peut entraîner des problèmes de performances.
 
 ## Ressources
 Pour des informations et des ressources plus détaillées, consultez les éléments suivants :

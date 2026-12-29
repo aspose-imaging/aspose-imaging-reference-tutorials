@@ -185,20 +185,20 @@ Para aprimorar ainda mais suas habilidades, considere explorar outros recursos d
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a diferença entre mascaramento manual e automático?**
-   - O mascaramento automático automatiza a remoção do fundo usando algoritmos como o Graph Cut, economizando tempo e garantindo consistência em todas as imagens.
+**Qual é a diferença entre mascaramento manual e automático?**  
+O mascaramento automático automatiza a remoção do fundo usando algoritmos como o Graph Cut, economizando tempo e garantindo consistência em todas as imagens.
 
-2. **O Aspose.Imaging pode lidar com formatos de imagem não RGB?**
-   - Sim, ele suporta uma variedade de formatos, incluindo PNG, JPEG, BMP, TIFF e mais.
+**O Aspose.Imaging pode lidar com formatos de imagem não RGB?**  
+Sim, ele suporta uma variedade de formatos, incluindo PNG, JPEG, BMP, TIFF e mais.
 
-3. **Como soluciono problemas comuns com o carregamento de imagens?**
-   - Certifique-se de que os caminhos dos arquivos estejam corretos, verifique as permissões dos arquivos e verifique se as imagens são suportadas pelo Aspose.Imaging.
+**Como soluciono problemas comuns com o carregamento de imagens?**  
+Certifique-se de que os caminhos dos arquivos estejam corretos, verifique as permissões dos arquivos e verifique se as imagens são suportadas pelo Aspose.Imaging.
 
-4. **Quais opções de licenciamento o Aspose.Imaging oferece para uso comercial?**
-   - Você pode comprar uma licença ou começar com um teste gratuito para avaliar seus recursos antes de se comprometer.
+**Quais opções de licenciamento o Aspose.Imaging oferece para uso comercial?**  
+Você pode comprar uma licença ou começar com um teste gratuito para avaliar seus recursos antes de se comprometer.
 
-5. **Como integro o Aspose.Imaging com outras estruturas Java?**
-   - Ele se integra perfeitamente com projetos Spring Boot, Apache Maven e Gradle, entre outros.
+**Como integro o Aspose.Imaging com outras estruturas Java?**  
+Ele se integra perfeitamente com projetos Spring Boot, Apache Maven e Gradle, entre outros.
 
 ## Recursos
 

@@ -112,20 +112,21 @@ Anda kini telah menguasai dasar-dasar pemuatan dan penyimpanan gambar dengan Asp
 Siap untuk melangkah ke tahap berikutnya? Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-**Q1: Bagaimana cara menginstal Aspose.Imaging untuk .NET?**
-- Gunakan NuGet Package Manager atau .NET CLI seperti yang ditunjukkan di atas.
 
-**Q2: Apa itu caching gambar, dan mengapa itu penting?**
-- Menyimpan gambar dalam cache mengurangi waktu muat dengan menyimpan data dalam memori untuk akses cepat, sehingga meningkatkan kinerja aplikasi.
+**Q1: Bagaimana cara menginstal Aspose.Imaging untuk .NET?**  
+Gunakan NuGet Package Manager atau .NET CLI seperti yang ditunjukkan di atas.
 
-**Q3: Dapatkah saya menggunakan Aspose.Imaging dengan aplikasi ASP.NET?**
-- Ya, ini terintegrasi secara mulus untuk menangani gambar di platform web.
+**Q2: Apa itu caching gambar, dan mengapa itu penting?**  
+Menyimpan gambar dalam cache mengurangi waktu muat dengan menyimpan data dalam memori untuk akses cepat, sehingga meningkatkan kinerja aplikasi.
 
-**Q4: Apa yang harus saya lakukan jika gambar saya tidak dimuat dengan benar?**
-- Periksa ulang jalur berkas Anda dan pastikan format gambar didukung oleh Aspose.Imaging.
+**Q3: Dapatkah saya menggunakan Aspose.Imaging dengan aplikasi ASP.NET?**  
+Ya, ini terintegrasi secara mulus untuk menangani gambar di platform web.
 
-**Q5: Bagaimana cara mengoptimalkan penggunaan memori di .NET dengan Aspose.Imaging?**
-- Buang gambar dengan benar menggunakan `Dispose` atau dalam suatu `using` blok untuk mengelola sumber daya secara efisien.
+**Q4: Apa yang harus saya lakukan jika gambar saya tidak dimuat dengan benar?**  
+Periksa ulang jalur berkas Anda dan pastikan format gambar didukung oleh Aspose.Imaging.
+
+**Q5: Bagaimana cara mengoptimalkan penggunaan memori di .NET dengan Aspose.Imaging?**  
+Buang gambar dengan benar menggunakan `Dispose` atau dalam suatu `using` blok untuk mengelola sumber daya secara efisien.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/)

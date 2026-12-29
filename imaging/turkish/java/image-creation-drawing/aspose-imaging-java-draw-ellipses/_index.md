@@ -179,20 +179,20 @@ Bu kılavuzu takip ederek, Aspose.Imaging for Java kullanarak hem noktalı hem d
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Imaging nedir?**
-   - Java uygulamalarında görüntü işleme için güçlü bir kütüphane.
-   
-2. **Aspose.Imaging'i kullanmaya nasıl başlarım?**
-   - Kütüphaneyi Maven, Gradle kullanarak veya doğrudan web sitelerinden yükleyebilirsiniz.
+**Java için Aspose.Imaging nedir?**  
+Java uygulamalarında görüntü işleme için güçlü bir kütüphane.
 
-3. **Benzer tekniklerle başka şekiller çizebilir miyim?**
-   - Evet, Aspose.Imaging çeşitli şekilleri ve çizgileri destekler.
+**Aspose.Imaging'i kullanmaya nasıl başlarım?**  
+Kütüphaneyi Maven, Gradle kullanarak veya doğrudan web sitelerinden yükleyebilirsiniz.
 
-4. **Elips çizerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Kalem yapılandırmalarının ve görüntü boyutlarının doğru olduğundan emin olun.
+**Benzer tekniklerle başka şekiller çizebilir miyim?**  
+Evet, Aspose.Imaging çeşitli şekilleri ve çizgileri destekler.
 
-5. **Aspose.Imaging hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/java/) Kapsamlı rehberler için.
+**Elips çizerken karşılaşılan yaygın sorunlar nelerdir?**  
+Kalem yapılandırmalarının ve görüntü boyutlarının doğru olduğundan emin olun.
+
+**Aspose.Imaging hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/java/) Kapsamlı rehberler için.
 
 ## Kaynaklar
 

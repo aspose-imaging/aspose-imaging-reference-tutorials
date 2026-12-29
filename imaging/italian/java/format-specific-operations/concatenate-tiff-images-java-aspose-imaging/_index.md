@@ -198,20 +198,20 @@ Ora hai un metodo completo, pronto per la produzione, per **unire più file tiff
 
 ## Sezione FAQ
 
-1. **Quali sono i prerequisiti per usare Aspose.Imaging Java?**  
-   Hai bisogno di JDK 8+ e conoscenza di base di Java; è consigliato un IDE compatibile con Maven.
+**Quali sono i prerequisiti per usare Aspose.Imaging Java?**  
+Hai bisogno di JDK 8+ e conoscenza di base di Java; è consigliato un IDE compatibile con Maven.
 
-2. **Posso usare Aspose.Imaging senza licenza?**  
-   Sì, è disponibile una prova gratuita, ma impone limiti di valutazione come filigrane e conteggio pagine limitato.
+**Posso usare Aspose.Imaging senza licenza?**  
+Sì, è disponibile una prova gratuita, ma impone limiti di valutazione come filigrane e conteggio pagine limitato.
 
-3. **Come gestire efficientemente file TIFF di grandi dimensioni?**  
-   Usa l'API di streaming della libreria, aumenta l'heap JVM se necessario e elabora i file in batch.
+**Come gestire efficientemente file TIFF di grandi dimensioni?**  
+Usa l'API di streaming della libreria, aumenta l'heap JVM se necessario e elabora i file in batch.
 
-4. **È possibile personalizzare il tipo di compressione nelle immagini TIFF?**  
-   Assolutamente—imposta `TiffOptions.setCompression` su `LZW`, `CCITT4`, `Deflate` o `None` secondo necessità.
+**È possibile personalizzare il tipo di compressione nelle immagini TIFF?**  
+Assolutamente—imposta `TiffOptions.setCompression` su `LZW`, `CCITT4`, `Deflate` o `None` secondo necessità.
 
-5. **Quali problemi comuni si verificano durante la concatenazione dei frame TIFF?**  
-   Percorsi file errati, dimensioni immagine non corrispondenti o spazi colore non supportati possono causare errori; valida sempre i file di origine prima di unirli.
+**Quali problemi comuni si verificano durante la concatenazione dei frame TIFF?**  
+Percorsi file errati, dimensioni immagine non corrispondenti o spazi colore non supportati possono causare errori; valida sempre i file di origine prima di unirli.
 
 **Domande aggiuntive**
 

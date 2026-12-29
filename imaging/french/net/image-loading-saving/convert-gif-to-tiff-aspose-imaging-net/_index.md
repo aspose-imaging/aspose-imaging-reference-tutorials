@@ -128,20 +128,20 @@ Dans ce tutoriel, vous avez appris à convertir des images individuelles d'un GI
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging pour .NET ?**
-   - Il s'agit d'une puissante bibliothèque de traitement d'images qui prend en charge divers formats et offre des capacités de manipulation avancées.
-   
-2. **Comment puis-je tester Aspose.Imaging avant d'acheter ?**
-   - Vous pouvez télécharger une version d'essai gratuite à partir du [Site Web d'Aspose](https://releases.aspose.com/imaging/net/).
+**Qu'est-ce qu'Aspose.Imaging pour .NET ?**  
+Il s'agit d'une puissante bibliothèque de traitement d'images qui prend en charge divers formats et offre des capacités de manipulation avancées.
 
-3. **Puis-je traiter plusieurs GIF à la fois avec cette bibliothèque ?**
-   - Oui, le traitement par lots est possible en itérant sur les répertoires d'images.
+**Comment puis-je tester Aspose.Imaging avant d'acheter ?**  
+Vous pouvez télécharger une version d'essai gratuite à partir du [Site Web d'Aspose](https://releases.aspose.com/imaging/net/).
 
-4. **Quels formats Aspose.Imaging prend-il en charge en plus de GIF et TIFF ?**
-   - Il prend en charge une large gamme de formats, notamment JPEG, PNG, BMP, etc.
+**Puis-je traiter plusieurs GIF à la fois avec cette bibliothèque ?**  
+Oui, le traitement par lots est possible en itérant sur les répertoires d'images.
 
-5. **Comment gérer les erreurs lors de l'utilisation d'Aspose.Imaging ?**
-   - Utilisez les blocs try-catch pour gérer les exceptions et vous assurer que vous disposez de la dernière version de la bibliothèque pour les corrections de bogues.
+**Quels formats Aspose.Imaging prend-il en charge en plus de GIF et TIFF ?**  
+Il prend en charge une large gamme de formats, notamment JPEG, PNG, BMP, etc.
+
+**Comment gérer les erreurs lors de l'utilisation d'Aspose.Imaging ?**  
+Utilisez les blocs try-catch pour gérer les exceptions et vous assurer que vous disposez de la dernière version de la bibliothèque pour les corrections de bogues.
 
 ## Ressources
 

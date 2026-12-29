@@ -128,20 +128,20 @@ try-with-resources 語句確保資源得到有效管理。
 
 ## 常見問題部分
 
-1. **什麼是資料恢復模式？**
-   - 這是一個選項，用於指定 Aspose.Imaging 如何嘗試恢復損壞的圖像資料。
+**什麼是資料恢復模式？**  
+這是一個選項，用於指定 Aspose.Imaging 如何嘗試恢復損壞的圖像資料。
 
-2. **我可以使用其他背景顏色嗎？**
-   - 是的，任何顏色 `Color` 類別可以用作 `DataBackgroundColor`。
+**我可以使用其他背景顏色嗎？**  
+是的，任何顏色 `Color` 類別可以用作 `DataBackgroundColor`。
 
-3. **Aspose.Imaging 如何處理無法修復的損壞文件？**
-   - 它會盡力恢復，但如果損壞嚴重，可能無法恢復所有細節。
+**Aspose.Imaging 如何處理無法修復的損壞文件？**  
+它會盡力恢復，但如果損壞嚴重，可能無法恢復所有細節。
 
-4. **是否支援其他圖像格式？**
-   - 是的，Aspose.Imaging 支援多種格式，如 JPEG、PNG 等。
+**是否支援其他圖像格式？**  
+是的，Aspose.Imaging 支援多種格式，如 JPEG、PNG 等。
 
-5. **在哪裡可以找到有關 Aspose.Imaging 的其他資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/imaging/java/) 或瀏覽下載部分 [Aspose 發佈頁面](https://releases。aspose.com/imaging/java/).
+**在哪裡可以找到有關 Aspose.Imaging 的其他資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/imaging/java/) 或瀏覽下載部分 [Aspose 發佈頁面](https://releases。aspose.com/imaging/java/).
 
 ## 資源
 

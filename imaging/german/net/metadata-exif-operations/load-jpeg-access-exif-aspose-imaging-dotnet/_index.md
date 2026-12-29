@@ -144,20 +144,20 @@ Erwägen Sie als nächste Schritte, weitere Funktionen der Aspose.Imaging-Biblio
 
 ## FAQ-Bereich
 
-**F1: Kann ich Aspose.Imaging mit ASP.NET Core verwenden?**
-- Ja! Aspose.Imaging ist mit verschiedenen .NET-Frameworks kompatibel, einschließlich ASP.NET Core.
+**F1: Kann ich Aspose.Imaging mit ASP.NET Core verwenden?**  
+Ja! Aspose.Imaging ist mit verschiedenen .NET-Frameworks kompatibel, einschließlich ASP.NET Core.
 
-**F2: Wie gehe ich mit Bildern ohne EXIF-Daten um?**
-- Prüfen Sie auf `null` auf der `exif` Objekt, um Ausnahmen beim Zugriff auf nicht vorhandene Metadaten zu vermeiden.
+**F2: Wie gehe ich mit Bildern ohne EXIF-Daten um?**  
+Prüfen Sie auf `null` auf der `exif` Objekt, um Ausnahmen beim Zugriff auf nicht vorhandene Metadaten zu vermeiden.
 
-**F3: Gibt es eine Begrenzung für die Bildgröße, die Aspose.Imaging verarbeiten kann?**
-- Obwohl Aspose.Imaging große Dateien effizient verarbeitet, sollten Sie bei der Verarbeitung die Speichergrenzen Ihrer Umgebung berücksichtigen.
+**F3: Gibt es eine Begrenzung für die Bildgröße, die Aspose.Imaging verarbeiten kann?**  
+Obwohl Aspose.Imaging große Dateien effizient verarbeitet, sollten Sie bei der Verarbeitung die Speichergrenzen Ihrer Umgebung berücksichtigen.
 
-**F4: Kann ich EXIF-Daten mit Aspose.Imaging ändern?**
-- Ja, Sie können mit Aspose.Imaging für .NET EXIF-Daten sowohl lesen als auch schreiben.
+**F4: Kann ich EXIF-Daten mit Aspose.Imaging ändern?**  
+Ja, Sie können mit Aspose.Imaging für .NET EXIF-Daten sowohl lesen als auch schreiben.
 
-**F5: Wie behebe ich Installationsprobleme?**
-- Stellen Sie sicher, dass Sie kompatible Versionen von Aspose.Imaging und Ihrer .NET-Umgebung verwenden. Spezifische Fehlermeldungen finden Sie in der offiziellen Dokumentation oder in den Foren.
+**F5: Wie behebe ich Installationsprobleme?**  
+Stellen Sie sicher, dass Sie kompatible Versionen von Aspose.Imaging und Ihrer .NET-Umgebung verwenden. Spezifische Fehlermeldungen finden Sie in der offiziellen Dokumentation oder in den Foren.
 
 ## Ressourcen
 

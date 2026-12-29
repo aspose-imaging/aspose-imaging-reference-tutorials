@@ -186,20 +186,20 @@ Készen állsz a mélyebb elmélyülésre? Próbáld ki ezeket a megoldásokat a
 
 ## GYIK szekció
 
-1. **Mi a legjobb módja a nagy DJVU fájlok kezelésének Aspose.Imaging Java segítségével?**
-   - Optimalizálja a memóriahasználatot a pufferméret-mutatók módosításával és a megfelelő JVM-memóriaterület biztosításával.
+**Mi a legjobb módja a nagy DJVU fájlok kezelésének Aspose.Imaging Java segítségével?**  
+Optimalizálja a memóriahasználatot a pufferméret-mutatók módosításával és a megfelelő JVM-memóriaterület biztosításával.
 
-2. **Használhatom az Aspose.Imaging Java-t egy felhőplatformon?**
-   - Igen, az Aspose.Imaging-et használó Java-alkalmazásokat bármely, a JVM-et támogató felhőszolgáltatáson telepítheti.
+**Használhatom az Aspose.Imaging Java-t egy felhőplatformon?**  
+Igen, az Aspose.Imaging-et használó Java-alkalmazásokat bármely, a JVM-et támogató felhőszolgáltatáson telepítheti.
 
-3. **Hogyan oldhatom meg a képbetöltési hibákat az Aspose.Imagingben?**
-   - Ellenőrizze a fájlok elérési útját és jogosultságait, és győződjön meg arról, hogy a függvénytár megfelelően van konfigurálva a projekt függőségei között.
+**Hogyan oldhatom meg a képbetöltési hibákat az Aspose.Imagingben?**  
+Ellenőrizze a fájlok elérési útját és jogosultságait, és győződjön meg arról, hogy a függvénytár megfelelően van konfigurálva a projekt függőségei között.
 
-4. **Lehetséges más formátumokat konvertálni az Aspose.Imaging Java használatával?**
-   - Abszolút! Az Aspose.Imaging a DJVU-n és a PNG-n túl számos képformátumot támogat.
+**Lehetséges más formátumokat konvertálni az Aspose.Imaging Java használatával?**  
+Abszolút! Az Aspose.Imaging a DJVU-n és a PNG-n túl számos képformátumot támogat.
 
-5. **Hogyan szerezhetek ingyenes próbalicencet az Aspose.Imaginghez?**
-   - Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
+**Hogyan szerezhetek ingyenes próbalicencet az Aspose.Imaginghez?**  
+Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
 
 ## Erőforrás
 

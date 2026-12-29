@@ -133,20 +133,21 @@ Siguiendo este tutorial, ha aprendido a gestionar eficazmente los perfiles de co
 ¿Listo para probarlo? ¡Descárgalo y pruébalo en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes (H2)
-1. **¿Qué son los perfiles ICC y por qué son importantes?**
-   - Los perfiles ICC ayudan a garantizar la consistencia del color en diferentes dispositivos al definir cómo deben interpretarse los colores.
 
-2. **¿Cómo puedo manejar errores al cargar imágenes con Aspose.Imaging?**
-   - Utilice bloques try-catch para administrar excepciones y proporcionar mensajes de error significativos o alternativas.
+**¿Qué son los perfiles ICC y por qué son importantes?**  
+Los perfiles ICC ayudan a garantizar la consistencia del color en diferentes dispositivos al definir cómo deben interpretarse los colores.
 
-3. **¿Es posible procesar por lotes varios archivos JPEG utilizando este método?**
-   - Sí, puedes recorrer un directorio de imágenes y aplicar los mismos pasos de procesamiento a cada archivo.
+**¿Cómo puedo manejar errores al cargar imágenes con Aspose.Imaging?**  
+Utilice bloques try-catch para administrar excepciones y proporcionar mensajes de error significativos o alternativas.
 
-4. **¿Puedo convertir perfiles distintos a RGB y CMYK?**
-   - Aspose.Imaging admite varios espacios de color; consulte su documentación para obtener más detalles.
+**¿Es posible procesar por lotes varios archivos JPEG utilizando este método?**  
+Sí, puedes recorrer un directorio de imágenes y aplicar los mismos pasos de procesamiento a cada archivo.
 
-5. **¿Cuáles son algunas de las mejores prácticas al trabajar con archivos de imagen en .NET?**
-   - Administre siempre los recursos de forma eficiente, utilice herramientas de creación de perfiles para optimizar el rendimiento y realice pruebas en diferentes entornos.
+**¿Puedo convertir perfiles distintos a RGB y CMYK?**  
+Aspose.Imaging admite varios espacios de color; consulte su documentación para obtener más detalles.
+
+**¿Cuáles son algunas de las mejores prácticas al trabajar con archivos de imagen en .NET?**  
+Administre siempre los recursos de forma eficiente, utilice herramientas de creación de perfiles para optimizar el rendimiento y realice pruebas en diferentes entornos.
 
 ## Recursos
 - [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/)

@@ -179,16 +179,21 @@ Ezen technikák elsajátításával az Aspose.Imaging for .NET segítségével h
 - Integrálja ezeket a technikákat nagyobb projektekbe.
 
 ## GYIK szekció
-1. **Mi az Aspose.Imaging .NET-hez?**
-   - Egy nagy teljesítményű könyvtár különféle képformátumok, többek között PNG, JPEG és GIF kezelésére.
-2. **Hogyan tudom beállítani az Aspose.Imaging-et a projektemben?**
-   - Telepítse a NuGet Package Manageren vagy a .NET CLI-n keresztül a fent látható módon.
-3. **Ingyenesen használhatom az Aspose.Imaging-et?**
-   - Igen, van egy ingyenes próbaverzió, használati korlátozásokkal.
-4. **Mik azok az indexelt színek a PNG-kben?**
-   - Az indexelt színpaletták az egyedi színek számának korlátozásával csökkentik a fájlméretet.
-5. **Hogyan befolyásolják a tömörítési szintek a képminőséget?**
-   - A magasabb tömörítési szint csökkenti a fájlméretet, de ronthatja a kép tisztaságát.
+
+**Mi az Aspose.Imaging .NET-hez?**  
+Egy nagy teljesítményű könyvtár különféle képformátumok, többek között PNG, JPEG és GIF kezelésére.
+
+**Hogyan tudom beállítani az Aspose.Imaging-et a projektemben?**  
+Telepítse a NuGet Package Manageren vagy a .NET CLI-n keresztül a fent látható módon.
+
+**Ingyenesen használhatom az Aspose.Imaging-et?**  
+Igen, van egy ingyenes próbaverzió, használati korlátozásokkal.
+
+**Mik azok az indexelt színek a PNG-kben?**  
+Az indexelt színpaletták az egyedi színek számának korlátozásával csökkentik a fájlméretet.
+
+**Hogyan befolyásolják a tömörítési szintek a képminőséget?**  
+A magasabb tömörítési szint csökkenti a fájlméretet, de ronthatja a kép tisztaságát.
 
 ## Erőforrás
 - [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/)

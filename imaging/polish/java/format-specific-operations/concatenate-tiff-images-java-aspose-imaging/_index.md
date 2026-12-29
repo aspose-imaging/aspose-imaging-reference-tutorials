@@ -198,20 +198,20 @@ Masz teraz kompletną, gotową do produkcji metodę **scalania wielu plików TIF
 
 ## Sekcja FAQ
 
-1. **Jakie są wymagania wstępne do używania Aspose.Imaging Java?**  
-   Potrzebujesz JDK 8+ oraz podstawowej znajomości Javy; zalecane jest IDE obsługujące Maven.
+**Jakie są wymagania wstępne do używania Aspose.Imaging Java?**  
+Potrzebujesz JDK 8+ oraz podstawowej znajomości Javy; zalecane jest IDE obsługujące Maven.
 
-2. **Czy mogę używać Aspose.Imaging bez licencji?**  
-   Tak, dostępna jest wersja próbna, ale nakłada ona ograniczenia, takie jak znaki wodne i limit liczby stron.
+**Czy mogę używać Aspose.Imaging bez licencji?**  
+Tak, dostępna jest wersja próbna, ale nakłada ona ograniczenia, takie jak znaki wodne i limit liczby stron.
 
-3. **Jak efektywnie obsługiwać duże pliki TIFF?**  
-   Skorzystaj z API strumieniowego biblioteki, zwiększ stertę JVM w razie potrzeby i przetwarzaj pliki w partiach.
+**Jak efektywnie obsługiwać duże pliki TIFF?**  
+Skorzystaj z API strumieniowego biblioteki, zwiększ stertę JVM w razie potrzeby i przetwarzaj pliki w partiach.
 
-4. **Czy można dostosować typ kompresji w obrazach TIFF?**  
-   Oczywiście – ustaw `TiffOptions.setCompression` na `LZW`, `CCITT4`, `Deflate` lub `None` według potrzeb.
+**Czy można dostosować typ kompresji w obrazach TIFF?**  
+Oczywiście – ustaw `TiffOptions.setCompression` na `LZW`, `CCITT4`, `Deflate` lub `None` według potrzeb.
 
-5. **Jakie typowe problemy pojawiają się przy scalaniu klatek TIFF?**  
-   Nieprawidłowe ścieżki plików, niezgodne wymiary obrazów lub nieobsługiwane przestrzenie kolorów mogą powodować błędy; zawsze weryfikuj pliki źródłowe przed łączeniem.
+**Jakie typowe problemy pojawiają się przy scalaniu klatek TIFF?**  
+Nieprawidłowe ścieżki plików, niezgodne wymiary obrazów lub nieobsługiwane przestrzenie kolorów mogą powodować błędy; zawsze weryfikuj pliki źródłowe przed łączeniem.
 
 **Dodatkowe Q&A**
 

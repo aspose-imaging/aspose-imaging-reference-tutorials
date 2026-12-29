@@ -179,20 +179,20 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách sử dụng Aspose.
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging cho Java là gì?**
-   - Một thư viện xử lý hình ảnh mạnh mẽ hỗ trợ nhiều định dạng tệp khác nhau, cho phép thực hiện các thao tác nâng cao trong các ứng dụng Java.
+**Aspose.Imaging cho Java là gì?**  
+Một thư viện xử lý hình ảnh mạnh mẽ hỗ trợ nhiều định dạng tệp khác nhau, cho phép thực hiện các thao tác nâng cao trong các ứng dụng Java.
 
-2. **Tôi phải xử lý các vấn đề cấp phép với Aspose.Imaging như thế nào?**
-   - Bạn có thể bắt đầu với bản dùng thử miễn phí bằng cách áp dụng giấy phép tạm thời từ [Trang web Aspose](https://purchase.aspose.com/temporary-license/).
+**Tôi phải xử lý các vấn đề cấp phép với Aspose.Imaging như thế nào?**  
+Bạn có thể bắt đầu với bản dùng thử miễn phí bằng cách áp dụng giấy phép tạm thời từ [Trang web Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **Aspose.Imaging có thể xử lý hình ảnh rất lớn không?**
-   - Có, nhưng hãy cân nhắc tối ưu hóa quy trình làm việc để quản lý việc sử dụng bộ nhớ hiệu quả.
+**Aspose.Imaging có thể xử lý hình ảnh rất lớn không?**  
+Có, nhưng hãy cân nhắc tối ưu hóa quy trình làm việc để quản lý việc sử dụng bộ nhớ hiệu quả.
 
-4. **Aspose.Imaging có hỗ trợ chuyển đổi các định dạng tệp khác không?**
-   - Hoàn toàn có thể! Nó hỗ trợ nhiều định dạng hình ảnh khác nhau ngoài CDR và PSD.
+**Aspose.Imaging có hỗ trợ chuyển đổi các định dạng tệp khác không?**  
+Hoàn toàn có thể! Nó hỗ trợ nhiều định dạng hình ảnh khác nhau ngoài CDR và PSD.
 
-5. **Tôi có thể khắc phục sự cố khi tải hoặc lưu hình ảnh như thế nào?**
-   - Kiểm tra [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14) để biết các giải pháp phổ biến và đảm bảo phiên bản thư viện của bạn được cập nhật.
+**Tôi có thể khắc phục sự cố khi tải hoặc lưu hình ảnh như thế nào?**  
+Kiểm tra [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14) để biết các giải pháp phổ biến và đảm bảo phiên bản thư viện của bạn được cập nhật.
 
 ## Tài nguyên
 

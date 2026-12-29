@@ -182,20 +182,20 @@ Nästa steg inkluderar att utforska ytterligare funktioner i Aspose.Imaging-bibl
 
 ## FAQ-sektion
 
-1. **Hur får jag en tillfällig licens?**
-   - Besök [Tillfällig licens](https://purchase.aspose.com/temporary-license/) att begära en.
-   
-2. **Vad hjälper mätlicensiering till att hantera?**
-   - Det hjälper till att spåra och kontrollera API-användning, vilket säkerställer kostnadseffektiv drift.
+**Hur får jag en tillfällig licens?**  
+Besök [Tillfällig licens](https://purchase.aspose.com/temporary-license/) att begära en.
 
-3. **Kan jag integrera Aspose.Imaging med andra Java-ramverk?**
-   - Ja, det integreras sömlöst med populära ramverk som Spring Boot eller Jakarta EE.
+**Vad hjälper mätlicensiering till att hantera?**  
+Det hjälper till att spåra och kontrollera API-användning, vilket säkerställer kostnadseffektiv drift.
 
-4. **Hur övervakar jag API-förbrukning effektivt?**
-   - Använd `Metered.getConsumptionQuantity()` metod före och efter bearbetning av bilder för att spåra användning.
+**Kan jag integrera Aspose.Imaging med andra Java-ramverk?**  
+Ja, det integreras sömlöst med populära ramverk som Spring Boot eller Jakarta EE.
 
-5. **Finns det support tillgänglig om jag stöter på problem?**
-   - Besök [Aspose-forumet](https://forum.aspose.com/c/imaging/14) för hjälp från samhällsexperter.
+**Hur övervakar jag API-förbrukning effektivt?**  
+Använd `Metered.getConsumptionQuantity()` metod före och efter bearbetning av bilder för att spåra användning.
+
+**Finns det support tillgänglig om jag stöter på problem?**  
+Besök [Aspose-forumet](https://forum.aspose.com/c/imaging/14) för hjälp från samhällsexperter.
 
 ## Resurser
 

@@ -153,20 +153,21 @@ Hướng dẫn này đã chỉ cho bạn cách vẽ đường cong Bezier bằng
 Bạn đã sẵn sàng áp dụng những kỹ năng này chưa? Hãy bắt đầu tạo các thành phần đồ họa tùy chỉnh ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Làm thế nào để cài đặt Aspose.Imaging cho .NET?**
-- Cài đặt thông qua NuGet Package Manager hoặc CLI bằng cách sử dụng `dotnet add package Aspose.Imaging`.
 
-**Câu hỏi 2: Đường cong Bezier là gì và tại sao lại sử dụng nó?**
-- Đường cong Bezier cho phép chuyển tiếp mượt mà giữa các điểm. Nó được sử dụng rộng rãi trong thiết kế đồ họa để có độ chính xác.
+**Câu hỏi 1: Làm thế nào để cài đặt Aspose.Imaging cho .NET?**  
+Cài đặt thông qua NuGet Package Manager hoặc CLI bằng cách sử dụng `dotnet add package Aspose.Imaging`.
 
-**Câu hỏi 3: Tôi có thể thay đổi màu của đường cong Bezier không?**
-- Có, bằng cách sửa đổi `Pen` vật thể có màu sắc khác nhau.
+**Câu hỏi 2: Đường cong Bezier là gì và tại sao lại sử dụng nó?**  
+Đường cong Bezier cho phép chuyển tiếp mượt mà giữa các điểm. Nó được sử dụng rộng rãi trong thiết kế đồ họa để có độ chính xác.
 
-**Câu 4: Những lỗi thường gặp khi vẽ đường cong là gì?**
-- Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và tùy chọn hình ảnh được cấu hình sai.
+**Câu hỏi 3: Tôi có thể thay đổi màu của đường cong Bezier không?**  
+Có, bằng cách sửa đổi `Pen` vật thể có màu sắc khác nhau.
 
-**Câu hỏi 5: Tôi có thể tìm hiểu thêm về các tính năng của Aspose.Imaging bằng cách nào?**
-- Khám phá [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/) để có thông tin chi tiết.
+**Những lỗi thường gặp khi vẽ đường cong là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và tùy chọn hình ảnh được cấu hình sai.
+
+**Câu hỏi 5: Tôi có thể tìm hiểu thêm về các tính năng của Aspose.Imaging bằng cách nào?**  
+Khám phá [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/) để có thông tin chi tiết.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

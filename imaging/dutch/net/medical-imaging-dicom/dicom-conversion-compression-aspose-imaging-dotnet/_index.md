@@ -201,5 +201,6 @@ Je hebt nu geleerd hoe je afbeeldingen kunt converteren naar DICOM-formaat met A
 Volgende stappen kunnen bestaan uit het verkennen van geavanceerde functies van Aspose.Imaging of het integreren van deze conversies in grotere oplossingen voor de gezondheidszorg.
 
 ## FAQ-sectie
-1. **Kan ik Aspose.Imaging gratis gebruiken?**
-   - Ja, je kunt beginnen met een [gratis proefperiode](https://purchase.aspose.com/temporary-license/), waarmee u de functies kunt beoordelen voordat u tot aankoop overgaat.
+
+**Kan ik Aspose.Imaging gratis gebruiken?**  
+Ja, je kunt beginnen met een [gratis proefperiode](https://purchase.aspose.com/temporary-license/), waarmee u de functies kunt beoordelen voordat u tot aankoop overgaat.

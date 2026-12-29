@@ -163,23 +163,6 @@ Utils.deleteFile(outDir + "output.dxf");
 | **Text appears as blocks** | Set `options.setTextAsLines(true)` and `options.setConvertTextBeziers(true)` to improve text rendering. |
 | **Out‑of‑Memory errors** | Increase JVM heap size or process images in smaller chunks. |
 
-## Раздел FAQ
-
-1. **Можно ли использовать Aspose.Imaging с другими форматами файлов?**  
-   - Yes! Aspose.Imaging supports dozens of raster and vector formats beyond DXF.
-
-2. **Что делать, если изображение конвертируется некорректно?**  
-   - Double‑check the DXF options and confirm that the source image type is supported.
-
-3. **Как обрабатывать большие партии изображений?**  
-   - Wrap the sample code in a loop and reuse a single `DxfOptions` instance to improve performance.
-
-4. **Есть ли ограничение по размеру изображений для конверсии?**  
-   - The limit is bound by available JVM memory; allocate more heap for larger files.
-
-5. **Можно ли дополнительно настроить вывод DXF?**  
-   - Absolutely. Explore additional properties of `DxfOptions` such as `setExportLayers` and `setExportText`.
-
 ## Часто задаваемые вопросы
 
 **Q: Работает ли этот метод для файлов PNG или JPEG?**  
@@ -193,6 +176,21 @@ A: Create a list of file paths and iterate over the loading, option configuratio
 
 **Q: Нужна ли отдельная лицензия для каждой среды развертывания?**  
 A: One license covers all environments where the application runs, as long as you adhere to the licensing terms.
+
+**Q: Можно ли использовать Aspose.Imaging с другими форматами файлов?**  
+A: Yes! Aspose.Imaging supports dozens of raster and vector formats beyond DXF.
+
+**Q: Что делать, если изображение конвертируется некорректно?**  
+A: Double‑check the DXF options and confirm that the source image type is supported.
+
+**Q: Как обрабатывать большие партии изображений?**  
+A: Wrap the sample code in a loop and reuse a single `DxfOptions` instance to improve performance.
+
+**Q: Есть ли ограничение по размеру изображений для конверсии?**  
+A: The limit is bound by available JVM memory; allocate more heap for larger files.
+
+**Q: Можно ли дополнительно настроить вывод DXF?**  
+A: Absolutely. Explore additional properties of `DxfOptions` such as `setExportLayers` and `setExportText`.
 
 ## Ресурсы
 

@@ -118,16 +118,21 @@ Bạn đã học cách chuyển đổi hình ảnh TIFF RGB sang CMYK bằng Asp
 **Các bước tiếp theo**:Hãy thử chuyển đổi các định dạng hình ảnh khác hoặc thử nghiệm với các không gian màu khác nhau trong thư viện.
 
 ## Phần Câu hỏi thường gặp
-1. **Nếu tệp TIFF của tôi không chuyển đổi được thì sao?**
-   - Đảm bảo rằng ổ đĩa không bị khóa bởi ứng dụng khác và bạn có quyền đọc/ghi.
-2. **Tôi có thể chuyển đổi nhiều hình ảnh cùng lúc không?**
-   - Có, hãy sử dụng vòng lặp để xử lý hàng loạt hiệu quả.
-3. **Aspose.Imaging có miễn phí cho mục đích thương mại không?**
-   - Có bản dùng thử; cần phải mua giấy phép để sử dụng thương mại lâu dài.
-4. **Tôi phải xử lý hồ sơ màu sắc trong quá trình chuyển đổi như thế nào?**
-   - Thư viện xử lý các chuyển đổi cơ bản; các cấu hình nâng cao có thể cần cấu hình bổ sung.
-5. **Phiên bản Aspose.Imaging miễn phí có những hạn chế gì?**
-   - Chức năng có thể bị hạn chế và hình mờ có thể xuất hiện trên hình ảnh.
+
+**Nếu tệp TIFF của tôi không chuyển đổi được thì sao?**  
+Đảm bảo rằng ổ đĩa không bị khóa bởi ứng dụng khác và bạn có quyền đọc/ghi.
+
+**Tôi có thể chuyển đổi nhiều hình ảnh cùng lúc không?**  
+Có, hãy sử dụng vòng lặp để xử lý hàng loạt hiệu quả.
+
+**Aspose.Imaging có miễn phí cho mục đích thương mại không?**  
+Có bản dùng thử; cần phải mua giấy phép để sử dụng thương mại lâu dài.
+
+**Tôi phải xử lý hồ sơ màu sắc trong quá trình chuyển đổi như thế nào?**  
+Thư viện xử lý các chuyển đổi cơ bản; các cấu hình nâng cao có thể cần cấu hình bổ sung.
+
+**Phiên bản Aspose.Imaging miễn phí có những hạn chế gì?**  
+Chức năng có thể bị hạn chế và hình mờ có thể xuất hiện trên hình ảnh.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)

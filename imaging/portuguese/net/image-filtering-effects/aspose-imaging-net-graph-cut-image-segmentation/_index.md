@@ -157,16 +157,20 @@ Próximos passos? Experimente diferentes configurações ou integre este recurso
 
 ## Seção de perguntas frequentes
 
-1. **O que é segmentação de corte de gráfico no Aspose.Imaging?**
-   - É uma técnica usada para segmentar imagens com base na teoria dos grafos, isolando eficientemente partes específicas da imagem.
-2. **Como lidar com arquivos grandes com o Aspose.Imaging?**
-   - Considere dividir tarefas e otimizar configurações como `FeatheringRadius` para melhor desempenho.
-3. **O Aspose.Imaging pode ser usado em projetos comerciais?**
-   - Sim, mas certifique-se de ter a licença apropriada após o término do período de teste.
-4. **É possível alterar parâmetros de segmentação dinamicamente?**
-   - Com certeza! Ajuste opções como `CalculateDefaultStrokes` e `FeatheringRadius` com base em suas necessidades.
-5. **Onde posso encontrar mais exemplos de uso do Aspose.Imaging?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/imaging/net/) para guias detalhados e exemplos de código.
+**O que é segmentação de corte de gráfico no Aspose.Imaging?**  
+É uma técnica usada para segmentar imagens com base na teoria dos grafos, isolando eficientemente partes específicas da imagem.
+
+**Como lidar com arquivos grandes com o Aspose.Imaging?**  
+Considere dividir tarefas e otimizar configurações como `FeatheringRadius` para melhor desempenho.
+
+**O Aspose.Imaging pode ser usado em projetos comerciais?**  
+Sim, mas certifique-se de ter a licença apropriada após o término do período de teste.
+
+**É possível alterar parâmetros de segmentação dinamicamente?**  
+Com certeza! Ajuste opções como `CalculateDefaultStrokes` e `FeatheringRadius` com base em suas necessidades.
+
+**Onde posso encontrar mais exemplos de uso do Aspose.Imaging?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/imaging/net/) para guias detalhados e exemplos de código.
 
 ## Recursos
 

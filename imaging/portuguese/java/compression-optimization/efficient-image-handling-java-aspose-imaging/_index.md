@@ -218,23 +218,6 @@ try (Image image = Image.load(dataDir + "aspose-logo.jpg")) {
 | Imagem em cache ainda carrega do disco | `cacheData()` não foi chamado | Garanta que a verificação `image.isCached()` seja seguida por `image.cacheData()`. |
 | PNG salvo é maior que o esperado | Compressão padrão é baixa | Configure `PngOptions.setCompressionLevel()` para um valor mais alto. |
 
-## Seção de Perguntas Frequentes (FAQ)
-
-**Q1: Como instalo o Aspose.Imaging no meu projeto?**  
-A1: Você pode adicioná‑lo via dependências Maven ou Gradle conforme mostrado neste tutorial. Para mais detalhes, consulte a [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/java/).
-
-**Q2: Quais são os benefícios de cachear imagens com Aspose.Imaging?**  
-A2: O cache reduz operações de carregamento redundantes, melhorando o desempenho da aplicação e os tempos de resposta.
-
-**Q3: Posso redimensionar uma imagem sem perder sua proporção usando Aspose.Imaging?**  
-A3: Sim, usando métodos como `resizeWidthProportionally` ou `resizeHeightProportionally`, você pode manter a proporção original durante o redimensionamento.
-
-**Q4: Como salvo imagens em diferentes formatos com Aspose.Imaging?**  
-A4: Use classes de opções específicas, como `PngOptions`, `JpegOptions`, etc., para configurar e salvar imagens em vários formatos.
-
-**Q5: O que devo fazer se minha aplicação de processamento de imagens estiver lenta?**  
-A5: Certifique‑se de cachear imagens após o carregamento, redimensionar eficientemente usando métodos proporcionais e gerenciar a memória de forma eficaz descartando recursos prontamente.
-
 ## Perguntas Frequentes Adicionais
 
 **Q: O Aspose.Imaging é adequado para processamento em lote em grande escala?**  
@@ -248,6 +231,21 @@ A: Certamente. Basta injetar o código de manipulação de imagens em um bean de
 
 **Q: Existem restrições de licenciamento para desenvolvimento versus produção?**  
 A: O teste gratuito é ilimitado para desenvolvimento e testes. Implantações em produção requerem licença adquirida ou uma licença temporária para avaliação de curto prazo.
+
+**Q: Como instalo o Aspose.Imaging no meu projeto?**  
+A: Você pode adicioná‑lo via dependências Maven ou Gradle conforme mostrado neste tutorial. Para mais detalhes, consulte a [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/java/).
+
+**Q: Quais são os benefícios de cachear imagens com Aspose.Imaging?**  
+A: O cache reduz operações de carregamento redundantes, melhorando o desempenho da aplicação e os tempos de resposta.
+
+**Q: Posso redimensionar uma imagem sem perder sua proporção usando Aspose.Imaging?**  
+A: Sim, usando métodos como `resizeWidthProportionally` ou `resizeHeightProportionally`, você pode manter a proporção original durante o redimensionamento.
+
+**Q: Como salvo imagens em diferentes formatos com Aspose.Imaging?**  
+A: Use classes de opções específicas, como `PngOptions`, `JpegOptions`, etc., para configurar e salvar imagens em vários formatos.
+
+**Q: O que devo fazer se minha aplicação de processamento de imagens estiver lenta?**  
+A: Certifique‑se de cachear imagens após o carregamento, redimensionar eficientemente usando métodos proporcionais e gerenciar a memória de forma eficaz descartando recursos prontamente.
 
 ## Conclusão
 

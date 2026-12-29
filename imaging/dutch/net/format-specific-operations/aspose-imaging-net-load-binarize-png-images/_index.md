@@ -130,16 +130,21 @@ In deze tutorial heb je geleerd hoe je de kracht van Aspose.Imaging voor .NET ku
 
 ## FAQ-sectie
 ### Veelgestelde vragen
-1. **Wat is binaire drempelwaardebepaling?**
-   - Met binaire drempelwaarden wordt een afbeelding omgezet naar zwart-wit op basis van de pixelintensiteitswaarden.
-2. **Hoe pas ik de drempelwaarde voor mijn afbeeldingen aan?**
-   - Experimenteer met verschillende lage en hoge drempelwaarden met behulp van `BinarizeBradley` totdat u het gewenste resultaat bereikt.
-3. **Kan Aspose.Imaging andere afbeeldingformaten verwerken?**
-   - Ja, het ondersteunt een breed scala aan afbeeldingformaten, waaronder JPEG, BMP, GIF, etc.
-4. **Wat moet ik doen als ik tijdens de verwerking geheugenproblemen ervaar?**
-   - Zorg ervoor dat u de afbeeldingen op de juiste manier afvoert en overweeg om de afbeeldingen in kleinere batches te verwerken.
-5. **Waar kan ik meer informatie vinden over de functies van Aspose.Imaging?**
-   - Bezoek de [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/) voor uitgebreide handleidingen en voorbeelden.
+
+**Wat is binaire drempelwaardebepaling?**  
+Met binaire drempelwaarden wordt een afbeelding omgezet naar zwart-wit op basis van de pixelintensiteitswaarden.
+
+**Hoe pas ik de drempelwaarde voor mijn afbeeldingen aan?**  
+Experimenteer met verschillende lage en hoge drempelwaarden met behulp van `BinarizeBradley` totdat u het gewenste resultaat bereikt.
+
+**Kan Aspose.Imaging andere afbeeldingformaten verwerken?**  
+Ja, het ondersteunt een breed scala aan afbeeldingformaten, waaronder JPEG, BMP, GIF, etc.
+
+**Wat moet ik doen als ik tijdens de verwerking geheugenproblemen ervaar?**  
+Zorg ervoor dat u de afbeeldingen op de juiste manier afvoert en overweeg om de afbeeldingen in kleinere batches te verwerken.
+
+**Waar kan ik meer informatie vinden over de functies van Aspose.Imaging?**  
+Bezoek de [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Imaging .NET-referentie](https://reference.aspose.com/imaging/net/)

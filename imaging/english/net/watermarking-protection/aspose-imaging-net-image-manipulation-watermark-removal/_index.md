@@ -146,20 +146,21 @@ In this tutorial, we explored how to leverage Aspose.Imaging for .NET to perform
 As next steps, consider experimenting with other advanced features of Aspose.Imaging or integrating these capabilities into larger applications.
 
 ## FAQ Section
-**1. What is Aspose.Imaging for .NET?**
-- It’s a library that provides comprehensive image manipulation features in the .NET environment.
 
-**2. How do I install Aspose.Imaging?**
-- Install it via .NET CLI, Package Manager, or NuGet UI as demonstrated above.
+**1. What is Aspose.Imaging for .NET?**  
+It’s a library that provides comprehensive image manipulation features in the .NET environment.
 
-**3. Can I use Aspose.Imaging for commercial projects?**
-- Yes, but you need to purchase a license after your free trial period.
+**2. How do I install Aspose.Imaging?**  
+Install it via .NET CLI, Package Manager, or NuGet UI as demonstrated above.
 
-**4. What image formats does Aspose.Imaging support?**
-- It supports various formats including PNG, JPEG, BMP, and more.
+**3. Can I use Aspose.Imaging for commercial projects?**  
+Yes, but you need to purchase a license after your free trial period.
 
-**5. How do I remove watermarks from images using Aspose.Imaging?**
-- Use the `ContentAwareFillWatermarkOptions` with a graphics mask to target and remove unwanted watermarks.
+**4. What image formats does Aspose.Imaging support?**  
+It supports various formats including PNG, JPEG, BMP, and more.
+
+**5. How do I remove watermarks from images using Aspose.Imaging?**  
+Use the `ContentAwareFillWatermarkOptions` with a graphics mask to target and remove unwanted watermarks.
 
 ## Resources
 - **Documentation**: [Aspose.Imaging .NET Reference](https://reference.aspose.com/imaging/net/)

@@ -127,16 +127,20 @@ Uygulamaya başlamaya hazır mısınız? Aspose.Imaging'e dalın ve tüm potansi
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for .NET ne için kullanılır?**
-   - Görüntü işleme için güçlü bir kütüphanedir; çeşitli formatlarda yükleme, düzenleme ve kaydetme olanağı sağlar.
-2. **Lisans satın almadan Aspose.Imaging'i kullanabilir miyim?**
-   - Evet, özelliklerini test etmek için ücretsiz denemeye başlayabilirsiniz.
-3. **Aspose.Imaging tüm görüntü formatlarını destekliyor mu?**
-   - JPEG, PNG, GIF, BMP ve daha fazlası gibi en yaygın formatları destekler.
-4. **Büyük görselleri nasıl verimli bir şekilde kullanabilirim?**
-   - İşlemleri daha küçük gruplar halinde gerçekleştirin ve uygun kaynak yönetimini sağlayın.
-5. **Aspose.Imaging for .NET hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Şuna bir göz atın: [Aspose Belgeleri](https://reference.aspose.com/imaging/net/) ve topluluk forumları.
+**Aspose.Imaging for .NET ne için kullanılır?**  
+Görüntü işleme için güçlü bir kütüphanedir; çeşitli formatlarda yükleme, düzenleme ve kaydetme olanağı sağlar.
+
+**Lisans satın almadan Aspose.Imaging'i kullanabilir miyim?**  
+Evet, özelliklerini test etmek için ücretsiz denemeye başlayabilirsiniz.
+
+**Aspose.Imaging tüm görüntü formatlarını destekliyor mu?**  
+JPEG, PNG, GIF, BMP ve daha fazlası gibi en yaygın formatları destekler.
+
+**Büyük görselleri nasıl verimli bir şekilde kullanabilirim?**  
+İşlemleri daha küçük gruplar halinde gerçekleştirin ve uygun kaynak yönetimini sağlayın.
+
+**Aspose.Imaging for .NET hakkında daha fazla kaynağı nerede bulabilirim?**  
+Şuna bir göz atın: [Aspose Belgeleri](https://reference.aspose.com/imaging/net/) ve topluluk forumları.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/imaging/net/)

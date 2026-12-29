@@ -161,20 +161,20 @@ As next steps, consider exploring additional image manipulation features provide
 
 ## FAQ Section
 
-**Q1: Can I adjust other image properties besides brightness?**
-- Yes, Aspose.Imaging for .NET supports a range of image manipulations including contrast adjustments and resizing.
+**Q1: Can I adjust other image properties besides brightness?**  
+Yes, Aspose.Imaging for .NET supports a range of image manipulations including contrast adjustments and resizing.
 
-**Q2: How do I handle large DICOM files efficiently?**
-- Use efficient memory management practices such as disposing of objects and streams after use, and consider processing images in chunks if applicable.
+**Q2: How do I handle large DICOM files efficiently?**  
+Use efficient memory management practices such as disposing of objects and streams after use, and consider processing images in chunks if applicable.
 
-**Q3: What are the licensing implications for commercial projects using Aspose.Imaging?**
-- For commercial use, you will need to purchase a license. Trial licenses allow evaluation but come with limitations.
+**Q3: What are the licensing implications for commercial projects using Aspose.Imaging?**  
+For commercial use, you will need to purchase a license. Trial licenses allow evaluation but come with limitations.
 
-**Q4: Is there support available if I encounter issues?**
-- Yes, Aspose offers community forums and professional support options. Visit their [support page](https://forum.aspose.com/c/imaging/14) for more information.
+**Q4: Is there support available if I encounter issues?**  
+Yes, Aspose offers community forums and professional support options. Visit their [support page](https://forum.aspose.com/c/imaging/14) for more information.
 
-**Q5: Can I integrate this functionality into a web application?**
-- Absolutely! The library is compatible with .NET frameworks used in web applications, allowing seamless integration.
+**Q5: Can I integrate this functionality into a web application?**  
+Absolutely! The library is compatible with .NET frameworks used in web applications, allowing seamless integration.
 
 ## Resources
 

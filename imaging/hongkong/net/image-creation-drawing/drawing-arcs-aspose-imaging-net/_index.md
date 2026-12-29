@@ -154,20 +154,20 @@ image.Save();
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Imaging for .NET？**
-   - 它是一個綜合的影像處理庫，支援各種操作，包括繪製圓弧。
+**什麼是 Aspose.Imaging for .NET？**  
+它是一個綜合的影像處理庫，支援各種操作，包括繪製圓弧。
 
-2. **我可以在 Linux 或 macOS 上使用 Aspose.Imaging 嗎？**
-   - 是的，它是跨平台的，可以在任何支援 .NET Core 的環境中使用。
+**我可以在 Linux 或 macOS 上使用 Aspose.Imaging 嗎？**  
+是的，它是跨平台的，可以在任何支援 .NET Core 的環境中使用。
 
-3. **如何管理 Aspose.Imaging 的許可？**
-   - 先免費試用，如有需要，請申請臨時許可證。對於商業項目，請購買許可證。
+**如何管理 Aspose.Imaging 的許可？**  
+先免費試用，如有需要，請申請臨時許可證。對於商業項目，請購買許可證。
 
-4. **Aspose.Imaging 支援哪些圖像格式？**
-   - 它支援 BMP、PNG、JPEG、GIF、TIFF 等。
+**Aspose.Imaging 支援哪些圖像格式？**  
+它支援 BMP、PNG、JPEG、GIF、TIFF 等。
 
-5. **使用 Aspose.Imaging 時如何優化效能？**
-   - 及時處理物件並遵循.NET 記憶體管理最佳實務。
+**使用 Aspose.Imaging 時如何優化效能？**  
+及時處理物件並遵循.NET 記憶體管理最佳實務。
 
 ## 資源
 

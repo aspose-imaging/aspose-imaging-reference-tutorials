@@ -143,20 +143,20 @@ Bạn đã sẵn sàng đưa quá trình xử lý hình ảnh của mình lên m
 
 ## Phần Câu hỏi thường gặp
 
-1. **Gợi ý về kích thước bộ đệm trong Aspose.Imaging cho Java là gì?**  
-   Nó đặt giới hạn bộ nhớ khi tải hình ảnh, đảm bảo sử dụng tài nguyên hiệu quả.
-   
-2. **Làm thế nào để áp dụng các bộ lọc khác nhau khi sử dụng Aspose.Imaging?**  
-   Khám phá `com.aspose.imaging.imagefilters` gói cho nhiều tùy chọn lọc khác nhau ngoài lọc trung bình.
+**Gợi ý về kích thước bộ đệm trong Aspose.Imaging cho Java là gì?**  
+Nó đặt giới hạn bộ nhớ khi tải hình ảnh, đảm bảo sử dụng tài nguyên hiệu quả.
 
-3. **Tôi có thể sử dụng Aspose.Imaging với các framework Java khác như Spring Boot không?**  
-   Có, tích hợp nó một cách liền mạch vào các ứng dụng Java hiện có của bạn.
+**Làm thế nào để áp dụng các bộ lọc khác nhau khi sử dụng Aspose.Imaging?**  
+Khám phá `com.aspose.imaging.imagefilters` gói cho nhiều tùy chọn lọc khác nhau ngoài lọc trung bình.
 
-4. **Lợi ích của việc sử dụng bộ lọc trung vị trong xử lý hình ảnh là gì?**  
-   Nó có tác dụng giảm nhiễu và làm mịn hình ảnh một cách hiệu quả mà không làm mờ đáng kể các cạnh.
+**Tôi có thể sử dụng Aspose.Imaging với các framework Java khác như Spring Boot không?**  
+Có, tích hợp nó một cách liền mạch vào các ứng dụng Java hiện có của bạn.
 
-5. **Tôi có thể tìm thêm tài liệu về Aspose.Imaging ở đâu?**  
-   Thăm nom [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+**Lợi ích của việc sử dụng bộ lọc trung vị trong xử lý hình ảnh là gì?**  
+Nó có tác dụng giảm nhiễu và làm mịn hình ảnh một cách hiệu quả mà không làm mờ đáng kể các cạnh.
+
+**Tôi có thể tìm thêm tài liệu về Aspose.Imaging ở đâu?**  
+Thăm nom [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 

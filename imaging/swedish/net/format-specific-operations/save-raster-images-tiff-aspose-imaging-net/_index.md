@@ -148,16 +148,21 @@ Genom att följa den här guiden har du lärt dig hur du sparar en rasterbild so
 Redo att implementera dessa tekniker? Försök att tillämpa dem i dina projekt och se fördelarna på nära håll!
 
 ## FAQ-sektion
-1. **Vad är AdobeDeflate-komprimering?**
-   - En metod för att minska TIFF-filstorlekar samtidigt som kvaliteten bibehålls, med hjälp av en kombination av Lempel-Ziv-Welch (LZW)-komprimering och run-length-kodning.
-2. **Kan jag använda Aspose.Imaging med andra bildformat?**
-   - Ja, Aspose.Imaging stöder ett brett utbud av bildformat, inklusive JPEG, PNG, BMP, GIF och mer.
-3. **Hur börjar jag med en gratis provperiod på Aspose.Imaging?**
-   - Ladda ner gratisversionen från [Aspose-utgivningssida](https://releases.aspose.com/imaging/net/).
-4. **Vilka är några bästa metoder för att använda Aspose.Imaging i .NET-applikationer?**
-   - Kassera alltid bildobjekt för att hantera minne effektivt och utnyttja .NETs asynkrona bearbetningsmöjligheter.
-5. **Var kan jag hitta fler resurser om Aspose.Imaging?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/imaging/net/) för detaljerade guider och exempel.
+
+**Vad är AdobeDeflate-komprimering?**  
+En metod för att minska TIFF-filstorlekar samtidigt som kvaliteten bibehålls, med hjälp av en kombination av Lempel-Ziv-Welch (LZW)-komprimering och run-length-kodning.
+
+**Kan jag använda Aspose.Imaging med andra bildformat?**  
+Ja, Aspose.Imaging stöder ett brett utbud av bildformat, inklusive JPEG, PNG, BMP, GIF och mer.
+
+**Hur börjar jag med en gratis provperiod på Aspose.Imaging?**  
+Ladda ner gratisversionen från [Aspose-utgivningssida](https://releases.aspose.com/imaging/net/).
+
+**Vilka är några bästa metoder för att använda Aspose.Imaging i .NET-applikationer?**  
+Kassera alltid bildobjekt för att hantera minne effektivt och utnyttja .NETs asynkrona bearbetningsmöjligheter.
+
+**Var kan jag hitta fler resurser om Aspose.Imaging?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/imaging/net/) för detaljerade guider och exempel.
 
 ## Resurser
 - **Dokumentation:** [Läs mer](https://reference.aspose.com/imaging/net/)

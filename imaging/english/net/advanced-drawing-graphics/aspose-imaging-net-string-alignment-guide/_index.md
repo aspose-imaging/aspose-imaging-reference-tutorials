@@ -181,7 +181,9 @@ In this tutorial, we explored how to use Aspose.Imaging for .NET to draw strings
 Ready to try it out? Implement this solution in your next project and see the difference it makes!
 
 ## FAQ Section
-1. **What is Aspose.Imaging for .NET?**
-   - A powerful library for processing images, including drawing text with various alignments.
-2. **How do I set up Aspose.Imaging for .NET?**
-   - Install via NuGet Package Manager or CLI as described in the setup section.
+
+**What is Aspose.Imaging for .NET?**  
+A powerful library for processing images, including drawing text with various alignments.
+
+**How do I set up Aspose.Imaging for .NET?**  
+Install via NuGet Package Manager or CLI as described in the setup section.

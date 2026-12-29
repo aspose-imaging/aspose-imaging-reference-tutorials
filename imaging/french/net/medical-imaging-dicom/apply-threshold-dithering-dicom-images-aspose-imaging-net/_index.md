@@ -127,20 +127,20 @@ Prêt à approfondir vos compétences en traitement d'images DICOM ? Adoptez la
 
 ## Section FAQ
 
-1. **Qu'est-ce que le tramage de seuil dans le traitement d'image ?**
-   - C'est une technique utilisée pour simuler plusieurs nuances de gris en faisant varier la distribution des pixels.
+**Qu'est-ce que le tramage de seuil dans le traitement d'image ?**  
+C'est une technique utilisée pour simuler plusieurs nuances de gris en faisant varier la distribution des pixels.
 
-2. **Comment installer Aspose.Imaging pour .NET ?**
-   - Utilisez le gestionnaire de packages NuGet ou .NET CLI comme indiqué ci-dessus.
+**Comment installer Aspose.Imaging pour .NET ?**  
+Utilisez le gestionnaire de packages NuGet ou .NET CLI comme indiqué ci-dessus.
 
-3. **Puis-je appliquer cela à d’autres formats d’image ?**
-   - Oui, Aspose.Imaging prend en charge une variété de formats d'image au-delà de DICOM.
+**Puis-je appliquer cela à d’autres formats d’image ?**  
+Oui, Aspose.Imaging prend en charge une variété de formats d'image au-delà de DICOM.
 
-4. **Quels sont les problèmes courants lors du traitement d’images volumineuses ?**
-   - La gestion de la mémoire est cruciale ; assurez-vous de supprimer correctement les flux.
+**Quels sont les problèmes courants lors du traitement d’images volumineuses ?**  
+La gestion de la mémoire est cruciale ; assurez-vous de supprimer correctement les flux.
 
-5. **Où puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Visitez les forums Aspose ou consultez leur documentation pour obtenir des conseils de dépannage.
+**Où puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visitez les forums Aspose ou consultez leur documentation pour obtenir des conseils de dépannage.
 
 ## Ressources
 

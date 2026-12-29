@@ -184,20 +184,20 @@ image.save("YOUR_OUTPUT_DIRECTORY" + "/Sample.svgz", svgOptions);
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Imaging for Java？**
-   - 使用 Maven 或 Gradle 依赖项进行安装，或直接从其发布页面下载。
+**如何安装 Aspose.Imaging for Java？**  
+使用 Maven 或 Gradle 依赖项进行安装，或直接从其发布页面下载。
 
-2. **我可以使用 Aspose.Imaging 压缩其他图像格式吗？**
-   - 是的，Aspose.Imaging 支持除 SVG 之外的各种图像格式。
+**我可以使用 Aspose.Imaging 压缩其他图像格式吗？**  
+是的，Aspose.Imaging 支持除 SVG 之外的各种图像格式。
 
-3. **压缩 SVG 文件有什么好处？**
-   - 压缩 SVG 可以在不损失质量的情况下减小文件大小，从而缩短加载时间并节省存储空间。
+**压缩 SVG 文件有什么好处？**  
+压缩 SVG 可以在不损失质量的情况下减小文件大小，从而缩短加载时间并节省存储空间。
 
-4. **SVG 文件的压缩程度有限制吗？**
-   - 压缩效率各不相同；然而，Aspose.Imaging 可确保以最小的损失实现高质量的输出。
+**SVG 文件的压缩程度有限制吗？**  
+压缩效率各不相同；然而，Aspose.Imaging 可确保以最小的损失实现高质量的输出。
 
-5. **如何获得 Aspose.Imaging 的许可证？**
-   - 您可以通过他们的官方网站申请免费试用或购买许可证。
+**如何获得 Aspose.Imaging 的许可证？**  
+您可以通过他们的官方网站申请免费试用或购买许可证。
 
 ## 资源
 

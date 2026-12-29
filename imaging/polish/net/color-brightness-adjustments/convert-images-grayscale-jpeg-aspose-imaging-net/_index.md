@@ -137,20 +137,21 @@ Nauczyłeś się, jak konwertować obrazy do plików JPEG w skali szarości przy
 Gotowy na głębsze nurkowanie? Spróbuj wdrożyć te techniki już dziś!
 
 ## Sekcja FAQ
-1. **Czy mogę konwertować obrazy do formatów innych niż JPEG za pomocą Aspose.Imaging?**
-   Tak, Aspose.Imaging obsługuje różne formaty obrazów, w tym PNG, BMP, TIFF itp.
 
-2. **Jak radzić sobie z wyjątkami podczas konwersji obrazu?**
-   Stosuj bloki try-catch w kodzie przetwarzania obrazu w celu sprawnego zarządzania błędami.
+**Czy mogę konwertować obrazy do formatów innych niż JPEG za pomocą Aspose.Imaging?**  
+Tak, Aspose.Imaging obsługuje różne formaty obrazów, w tym PNG, BMP, TIFF itp.
 
-3. **Jakie są wymagania systemowe do uruchomienia Aspose.Imaging?**
-   Upewnij się, że masz zainstalowany .NET Framework lub .NET Core i wystarczające zasoby pamięci.
+**Jak radzić sobie z wyjątkami podczas konwersji obrazu?**  
+Stosuj bloki try-catch w kodzie przetwarzania obrazu w celu sprawnego zarządzania błędami.
 
-4. **Czy Aspose.Imaging można używać w środowisku komercyjnym?**
-   Tak, można go wykorzystywać w dowolnym środowisku produkcyjnym po zakupieniu licencji.
+**Jakie są wymagania systemowe do uruchomienia Aspose.Imaging?**  
+Upewnij się, że masz zainstalowany .NET Framework lub .NET Core i wystarczające zasoby pamięci.
 
-5. **Czy istnieje pomoc techniczna dotycząca rozwiązywania problemów z Aspose.Imaging?**
-   Tak, możesz szukać pomocy u [Fora Aspose](https://forum.aspose.com/c/imaging/14).
+**Czy Aspose.Imaging można używać w środowisku komercyjnym?**  
+Tak, można go wykorzystywać w dowolnym środowisku produkcyjnym po zakupieniu licencji.
+
+**Czy istnieje pomoc techniczna dotycząca rozwiązywania problemów z Aspose.Imaging?**  
+Tak, możesz szukać pomocy u [Fora Aspose](https://forum.aspose.com/c/imaging/14).
 
 ## Zasoby
 - **Dokumentacja:** https://reference.aspose.com/imaging/net/

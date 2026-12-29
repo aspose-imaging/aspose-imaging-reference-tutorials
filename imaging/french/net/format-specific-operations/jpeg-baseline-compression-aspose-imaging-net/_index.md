@@ -125,16 +125,20 @@ Prêt à améliorer vos compétences en traitement d'images ? Implémentez cett
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Imaging pour .NET ?**
-   - Utilisez NuGet ou la CLI comme indiqué précédemment.
-2. **La compression de base peut-elle être utilisée pour toutes les images JPEG ?**
-   - Oui, mais effectuez toujours des tests pour vous assurer que la qualité répond à vos normes.
-3. **Quels sont les avantages de l’utilisation d’indices de taille de tampon ?**
-   - Ils aident à optimiser l’utilisation de la mémoire lors du traitement de l’image.
-4. **Comment gérer efficacement de grands lots d’images ?**
-   - Envisagez des techniques de traitement asynchrone et de gestion par lots.
-5. **Est-il possible d'automatiser la compression JPEG dans un pipeline CI/CD ?**
-   - Oui, intégrez Aspose.Imaging dans vos scripts de build pour les tâches automatisées.
+**Comment installer Aspose.Imaging pour .NET ?**  
+Utilisez NuGet ou la CLI comme indiqué précédemment.
+
+**La compression de base peut-elle être utilisée pour toutes les images JPEG ?**  
+Oui, mais effectuez toujours des tests pour vous assurer que la qualité répond à vos normes.
+
+**Quels sont les avantages de l’utilisation d’indices de taille de tampon ?**  
+Ils aident à optimiser l’utilisation de la mémoire lors du traitement de l’image.
+
+**Comment gérer efficacement de grands lots d’images ?**  
+Envisagez des techniques de traitement asynchrone et de gestion par lots.
+
+**Est-il possible d'automatiser la compression JPEG dans un pipeline CI/CD ?**  
+Oui, intégrez Aspose.Imaging dans vos scripts de build pour les tâches automatisées.
 
 ## Ressources
 - [Documentation d'Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

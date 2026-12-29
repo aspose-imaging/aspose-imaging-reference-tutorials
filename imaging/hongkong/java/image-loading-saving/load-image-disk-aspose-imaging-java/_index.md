@@ -150,25 +150,20 @@ Aspose.Imaging for Java 可用於各種場景：
 
 ## 常見問題部分
 
-1. **使用 Aspose.Imaging for Java 的系統需求是什麼？**
+**使用 Aspose.Imaging for Java 的系統需求是什麼？**  
+確保您的機器上安裝了 JDK 8 或更高版本以及相容的 IDE。
 
-   確保您的機器上安裝了 JDK 8 或更高版本以及相容的 IDE。
+**我可以使用 Aspose.Imaging 載入不同格式的圖片嗎？**  
+是的，Aspose.Imaging 支援各種圖片格式，例如 BMP、JPEG、PNG、GIF 等。
 
-2. **我可以使用 Aspose.Imaging 載入不同格式的圖片嗎？**
+**載入圖片失敗時如何處理異常？**  
+使用 try-catch 區塊來優雅地管理檔案未找到錯誤或其他 IO 問題。
 
-   是的，Aspose.Imaging 支援各種圖片格式，例如 BMP、JPEG、PNG、GIF 等。
+**可以將 Aspose.Imaging 與雲端服務整合嗎？**  
+是的，您可以將 Aspose.Imaging API 與雲端儲存解決方案結合使用以增強可擴充性。
 
-3. **載入圖片失敗時如何處理異常？**
-
-   使用 try-catch 區塊來優雅地管理檔案未找到錯誤或其他 IO 問題。
-
-4. **可以將 Aspose.Imaging 與雲端服務整合嗎？**
-
-   是的，您可以將 Aspose.Imaging API 與雲端儲存解決方案結合使用以增強可擴充性。
-
-5. **使用 Aspose.Imaging 臨時授權有哪些好處？**
-
-   臨時許可證允許存取所有無浮水印的功能，允許在購買前進行徹底的測試。
+**使用 Aspose.Imaging 臨時授權有哪些好處？**  
+臨時許可證允許存取所有無浮水印的功能，允許在購買前進行徹底的測試。
 
 ## 資源
 

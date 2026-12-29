@@ -129,16 +129,21 @@ Du har lärt dig hur man konverterar CMX-bilder till PNG med Aspose.Imaging för
 Redo att prova själv? Implementera dessa steg i ditt projekt och se resultaten!
 
 ## FAQ-sektion
-1. **Kan jag konvertera andra bildformat med Aspose.Imaging?**
-   - Ja, Aspose.Imaging stöder ett brett utbud av bildformat för konvertering.
-2. **Hur hanterar jag stora bilder utan att minnet tar slut?**
-   - Använd effektiva minneshanteringstekniker och bearbeta bilder i hanterbara omgångar.
-3. **Vilka är fördelarna med att konvertera CMX till PNG?**
-   - PNG erbjuder bättre komprimering och stöd för transparens, vilket gör den idealisk för webbanvändning.
-4. **Kan jag automatisera bildbehandlingsuppgifter med Aspose.Imaging?**
-   - Absolut! Aspose.Imaging är utformat för att automatisera komplexa bildbehandlingsarbetsflöden.
-5. **Var kan jag hitta fler resurser om Aspose.Imaging?**
-   - Besök den officiella dokumentationen och supportforumen för omfattande guider och community-stöd.
+
+**Kan jag konvertera andra bildformat med Aspose.Imaging?**  
+Ja, Aspose.Imaging stöder ett brett utbud av bildformat för konvertering.
+
+**Hur hanterar jag stora bilder utan att minnet tar slut?**  
+Använd effektiva minneshanteringstekniker och bearbeta bilder i hanterbara omgångar.
+
+**Vilka är fördelarna med att konvertera CMX till PNG?**  
+PNG erbjuder bättre komprimering och stöd för transparens, vilket gör den idealisk för webbanvändning.
+
+**Kan jag automatisera bildbehandlingsuppgifter med Aspose.Imaging?**  
+Absolut! Aspose.Imaging är utformat för att automatisera komplexa bildbehandlingsarbetsflöden.
+
+**Var kan jag hitta fler resurser om Aspose.Imaging?**  
+Besök den officiella dokumentationen och supportforumen för omfattande guider och community-stöd.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Imaging .NET-referens](https://reference.aspose.com/imaging/net/)

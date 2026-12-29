@@ -270,20 +270,20 @@ Herzlichen Glückwunsch! Sie haben erfolgreich gelernt, wie Sie DjVu-Bilder mit 
 
 ## FAQ-Bereich
 
-1. **Kann ich mit Aspose.Imaging andere Bildformate konvertieren?**
-   - Ja, Aspose.Imaging unterstützt eine Vielzahl von Formaten, darunter JPEG, PNG, BMP, GIF und mehr.
+**Kann ich mit Aspose.Imaging andere Bildformate konvertieren?**  
+Ja, Aspose.Imaging unterstützt eine Vielzahl von Formaten, darunter JPEG, PNG, BMP, GIF und mehr.
 
-2. **Welche Probleme treten häufig beim Konvertieren von Bildern auf?**
-   - Zu den häufigsten Problemen zählen falsche Dateipfade, nicht unterstützte Formatvorgaben und Speicherlecks aufgrund unsachgemäßer Ressourcenverwaltung.
+**Welche Probleme treten häufig beim Konvertieren von Bildern auf?**  
+Zu den häufigsten Problemen zählen falsche Dateipfade, nicht unterstützte Formatvorgaben und Speicherlecks aufgrund unsachgemäßer Ressourcenverwaltung.
 
-3. **Wie gehe ich effizient mit großen DjVu-Dateien um?**
-   - Verwenden Sie die Stapelverarbeitung und optimieren Sie Ihre Exporteinstellungen, um große Dateien effektiv zu verwalten, ohne übermäßige Ressourcen zu verbrauchen.
+**Wie gehe ich effizient mit großen DjVu-Dateien um?**  
+Verwenden Sie die Stapelverarbeitung und optimieren Sie Ihre Exporteinstellungen, um große Dateien effektiv zu verwalten, ohne übermäßige Ressourcen zu verbrauchen.
 
-4. **Ist Aspose.Imaging für Bildkonvertierungsaufgaben mit großem Volumen geeignet?**
-   - Absolut! Dank seiner robusten Leistung eignet es sich ideal für umfangreiche und komplexe Bildverarbeitungsszenarien.
+**Ist Aspose.Imaging für Bildkonvertierungsaufgaben mit großem Volumen geeignet?**  
+Absolut! Dank seiner robusten Leistung eignet es sich ideal für umfangreiche und komplexe Bildverarbeitungsszenarien.
 
-5. **Kann ich die Farbtiefe von TIFF-Exporten ändern?**
-   - Ja, Sie können die Farbtiefeneinstellungen in `TiffOptions` um Ihren Bedürfnissen gerecht zu werden.
+**Kann ich die Farbtiefe von TIFF-Exporten ändern?**  
+Ja, Sie können die Farbtiefeneinstellungen in `TiffOptions` um Ihren Bedürfnissen gerecht zu werden.
 
 ## Ressourcen
 

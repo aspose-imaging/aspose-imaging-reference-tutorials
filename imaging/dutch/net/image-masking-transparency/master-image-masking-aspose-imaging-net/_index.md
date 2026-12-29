@@ -173,16 +173,21 @@ Houd bij het werken met beeldverwerking rekening met het volgende:
 Je zou nu een goed begrip moeten hebben van hoe je afbeeldingsmaskers kunt maken en bewerken met Aspose.Imaging voor .NET. Deze krachtige tool biedt een scala aan functies die je projecten aanzienlijk kunnen verbeteren. Blijf de documentatie bestuderen en experimenteer met verschillende instellingen om je vaardigheden verder te verfijnen.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Imaging?**
-   - Een uitgebreide bibliotheek voor beeldmanipulatie in .NET-toepassingen.
-2. **Hoe begin ik met Aspose.Imaging?**
-   - Installeer via NuGet, stel de licentie in en begin met coderen zoals hierboven weergegeven.
-3. **Kan ik Aspose.Imaging op elk platform gebruiken?**
-   - Ja, het is compatibel met verschillende .NET-omgevingen.
-4. **Wat als het maskergebruik traag verloopt?**
-   - Optimaliseer instellingen en zorg voor efficiënt beheer van bronnen.
-5. **Waar kan ik meer informatie vinden?**
-   - Bezoek de [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/).
+
+**Wat is Aspose.Imaging?**  
+Een uitgebreide bibliotheek voor beeldmanipulatie in .NET-toepassingen.
+
+**Hoe begin ik met Aspose.Imaging?**  
+Installeer via NuGet, stel de licentie in en begin met coderen zoals hierboven weergegeven.
+
+**Kan ik Aspose.Imaging op elk platform gebruiken?**  
+Ja, het is compatibel met verschillende .NET-omgevingen.
+
+**Wat als het maskergebruik traag verloopt?**  
+Optimaliseer instellingen en zorg voor efficiënt beheer van bronnen.
+
+**Waar kan ik meer informatie vinden?**  
+Bezoek de [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/).
 
 ## Bronnen
 - **Documentatie:** [Aspose.Imaging voor .NET](https://reference.aspose.com/imaging/net/)

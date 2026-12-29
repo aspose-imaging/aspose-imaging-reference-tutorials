@@ -131,16 +131,21 @@ In this guide, you've learned how to resize images using the powerful Lanczos re
 As next steps, consider exploring other features of Aspose.Imaging or delve deeper into image processing techniques. Ready to try it out? Begin by implementing this solution in a small project and expand from there!
 
 ## FAQ Section
-1. **What is Lanczos resampling?**
-   - A sophisticated algorithm for resizing images that minimizes quality loss.
-2. **Can I resize non-JPEG formats with Aspose.Imaging?**
-   - Yes, Aspose.Imaging supports various formats like PNG, BMP, and TIFF.
-3. **Is there a limit to image dimensions when resizing?**
-   - No specific limit, but be mindful of memory usage for very large images.
-4. **How do I handle exceptions in my code?**
-   - Use try-catch blocks around your image processing logic to manage errors gracefully.
-5. **Where can I find more resources on Aspose.Imaging?**
-   - Visit the [Aspose documentation](https://reference.aspose.com/imaging/net/) for comprehensive guides and examples.
+
+**What is Lanczos resampling?**  
+A sophisticated algorithm for resizing images that minimizes quality loss.
+
+**Can I resize non-JPEG formats with Aspose.Imaging?**  
+Yes, Aspose.Imaging supports various formats like PNG, BMP, and TIFF.
+
+**Is there a limit to image dimensions when resizing?**  
+No specific limit, but be mindful of memory usage for very large images.
+
+**How do I handle exceptions in my code?**  
+Use try-catch blocks around your image processing logic to manage errors gracefully.
+
+**Where can I find more resources on Aspose.Imaging?**  
+Visit the [Aspose documentation](https://reference.aspose.com/imaging/net/) for comprehensive guides and examples.
 
 ## Resources
 - **Documentation**: https://reference.aspose.com/imaging/net/

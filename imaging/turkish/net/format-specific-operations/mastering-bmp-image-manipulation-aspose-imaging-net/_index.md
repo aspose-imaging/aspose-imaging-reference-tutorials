@@ -187,20 +187,20 @@ Bir sonraki adım olarak, daha gelişmiş özellikleri keşfedin [resmi belgeler
 
 ## SSS Bölümü
 
-1. **BMP resimlerimin renk derinliğini nasıl değiştirebilirim?**
-   - Ayarla `BitsPerPixel` senin mülkün `BmpOptions`.
+**BMP resimlerimin renk derinliğini nasıl değiştirebilirim?**  
+Ayarla `BitsPerPixel` senin mülkün `BmpOptions`.
 
-2. **Aspose.Imaging kullanarak karmaşık şekiller çizebilir miyim?**
-   - Evet, kullan `GraphicsPath` birden fazla şekli birleştirerek karmaşık şekiller elde etmek.
+**Aspose.Imaging kullanarak karmaşık şekiller çizebilir miyim?**  
+Evet, kullan `GraphicsPath` birden fazla şekli birleştirerek karmaşık şekiller elde etmek.
 
-3. **HatchBrush kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Beklenmeyen sonuçlardan kaçınmak için fırça stilleri ve renklerinin doğru ayarlandığından emin olun.
+**HatchBrush kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Beklenmeyen sonuçlardan kaçınmak için fırça stilleri ve renklerinin doğru ayarlandığından emin olun.
 
-4. **Büyük resimlerle hafızayı nasıl verimli bir şekilde yönetebilirim?**
-   - Kaynakları serbest bırakmak için görüntü nesnelerini işledikten hemen sonra atın.
+**Büyük resimlerle hafızayı nasıl verimli bir şekilde yönetebilirim?**  
+Kaynakları serbest bırakmak için görüntü nesnelerini işledikten hemen sonra atın.
 
-5. **Aspose.Imaging gerçek zamanlı uygulamalar için uygun mudur?**
-   - Güçlü olmasına rağmen performansı sistem yeteneklerine ve görüntü karmaşıklığına bağlıdır.
+**Aspose.Imaging gerçek zamanlı uygulamalar için uygun mudur?**  
+Güçlü olmasına rağmen performansı sistem yeteneklerine ve görüntü karmaşıklığına bağlıdır.
 
 ## Kaynaklar
 

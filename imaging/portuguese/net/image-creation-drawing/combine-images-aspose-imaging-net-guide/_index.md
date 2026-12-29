@@ -162,20 +162,20 @@ Agora você aprendeu a combinar várias imagens em uma usando o Aspose.Imaging p
 
 ## Seção de perguntas frequentes
 
-1. **Quais formatos o Aspose.Imaging suporta?**
-   - Ele suporta uma ampla variedade de formatos, incluindo BMP, JPEG, PNG, TIFF, GIF e muito mais.
+**Quais formatos o Aspose.Imaging suporta?**  
+Ele suporta uma ampla variedade de formatos, incluindo BMP, JPEG, PNG, TIFF, GIF e muito mais.
 
-2. **Posso combinar mais de duas imagens de uma só vez?**
-   - Sim, você pode estender a lógica para acomodar múltiplas imagens ajustando coordenadas e dimensões adequadamente.
+**Posso combinar mais de duas imagens de uma só vez?**  
+Sim, você pode estender a lógica para acomodar múltiplas imagens ajustando coordenadas e dimensões adequadamente.
 
-3. **Como lidar com erros durante o processamento de imagens?**
-   - Utilize blocos try-catch para tratamento e registro de erros, garantindo uma execução tranquila.
+**Como lidar com erros durante o processamento de imagens?**  
+Utilize blocos try-catch para tratamento e registro de erros, garantindo uma execução tranquila.
 
-4. **O Aspose.Imaging é multiplataforma?**
-   - Com certeza! Ele suporta qualquer plataforma onde o .NET possa ser executado, incluindo Windows, Linux e macOS.
+**O Aspose.Imaging é multiplataforma?**  
+Com certeza! Ele suporta qualquer plataforma onde o .NET possa ser executado, incluindo Windows, Linux e macOS.
 
-5. **Quais são os custos de licenciamento?**
-   - Os preços variam de acordo com o uso; considere seus [página de compra](https://purchase.aspose.com/buy) para planos detalhados.
+**Quais são os custos de licenciamento?**  
+Os preços variam de acordo com o uso; considere seus [página de compra](https://purchase.aspose.com/buy) para planos detalhados.
 
 ## Recursos
 

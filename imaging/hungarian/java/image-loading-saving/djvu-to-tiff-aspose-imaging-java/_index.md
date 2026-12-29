@@ -270,20 +270,20 @@ Gratulálunk! Sikeresen megtanultad, hogyan konvertálhatsz DjVu képeket TIFF f
 
 ## GYIK szekció
 
-1. **Konvertálhatok más képformátumokat az Aspose.Imaging segítségével?**
-   - Igen, az Aspose.Imaging számos formátumot támogat, beleértve a JPEG, PNG, BMP, GIF és egyebeket.
+**Konvertálhatok más képformátumokat az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging számos formátumot támogat, beleértve a JPEG, PNG, BMP, GIF és egyebeket.
 
-2. **Milyen gyakori problémák merülhetnek fel a képek konvertálásakor?**
-   - Gyakori problémák közé tartoznak a helytelen fájlelérési utak, a nem támogatott formátumbeállítások és a nem megfelelő erőforrás-kezelés miatti memóriaszivárgások.
+**Milyen gyakori problémák merülhetnek fel a képek konvertálásakor?**  
+Gyakori problémák közé tartoznak a helytelen fájlelérési utak, a nem támogatott formátumbeállítások és a nem megfelelő erőforrás-kezelés miatti memóriaszivárgások.
 
-3. **Hogyan kezelhetem hatékonyan a nagy DjVu fájlokat?**
-   - Használjon kötegelt feldolgozást és optimalizálja az exportálási beállításokat, hogy hatékonyan kezelhesse a nagy fájlokat anélkül, hogy túlzott erőforrásokat fogyasztana.
+**Hogyan kezelhetem hatékonyan a nagy DjVu fájlokat?**  
+Használjon kötegelt feldolgozást és optimalizálja az exportálási beállításokat, hogy hatékonyan kezelhesse a nagy fájlokat anélkül, hogy túlzott erőforrásokat fogyasztana.
 
-4. **Alkalmas az Aspose.Imaging nagy volumenű képkonverziós feladatokhoz?**
-   - Abszolút! Robusztus teljesítménye ideálissá teszi nagy volumenű és összetett képfeldolgozási forgatókönyvekhez.
+**Alkalmas az Aspose.Imaging nagy volumenű képkonverziós feladatokhoz?**  
+Abszolút! Robusztus teljesítménye ideálissá teszi nagy volumenű és összetett képfeldolgozási forgatókönyvekhez.
 
-5. **Módosíthatom a TIFF exportok színmélységét?**
-   - Igen, a színmélység beállításait itt konfigurálhatja: `TiffOptions` hogy megfeleljen az igényeidnek.
+**Módosíthatom a TIFF exportok színmélységét?**  
+Igen, a színmélység beállításait itt konfigurálhatja: `TiffOptions` hogy megfeleljen az igényeidnek.
 
 ## Erőforrás
 

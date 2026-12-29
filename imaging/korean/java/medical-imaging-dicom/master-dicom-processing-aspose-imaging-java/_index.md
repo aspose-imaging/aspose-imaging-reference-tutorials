@@ -148,20 +148,20 @@ DICOM 파일과 같은 대용량 데이터 세트를 다룰 때는 성능 최적
 
 ## FAQ 섹션
 
-1. **DICOM이란 무엇인가요?**
-   - DICOM은 Digital Imaging and Communications in Medicine의 약자로, 의료 영상에서 정보를 처리, 저장, 인쇄, 전송하기 위한 표준입니다.
+**DICOM이란 무엇인가요?**  
+DICOM은 Digital Imaging and Communications in Medicine의 약자로, 의료 영상에서 정보를 처리, 저장, 인쇄, 전송하기 위한 표준입니다.
 
-2. **Java용 Aspose.Imaging을 시작하려면 어떻게 해야 하나요?**
-   - 공식 라이브러리를 다운로드하여 시작하세요. [Aspose.Imaging 릴리스 페이지](https://releases.aspose.com/imaging/java/) 위에 제공된 설정 지침을 따르세요.
+**Java용 Aspose.Imaging을 시작하려면 어떻게 해야 하나요?**  
+공식 라이브러리를 다운로드하여 시작하세요. [Aspose.Imaging 릴리스 페이지](https://releases.aspose.com/imaging/java/) 위에 제공된 설정 지침을 따르세요.
 
-3. **Aspose.Imaging을 사용하여 다른 이미지 포맷을 처리할 수 있나요?**
-   - 네, Aspose.Imaging은 DICOM 외에도 JPEG, PNG, GIF, TIFF 등 다양한 이미지 형식을 지원합니다.
+**Aspose.Imaging을 사용하여 다른 이미지 포맷을 처리할 수 있나요?**  
+네, Aspose.Imaging은 DICOM 외에도 JPEG, PNG, GIF, TIFF 등 다양한 이미지 형식을 지원합니다.
 
-4. **DICOM 이미지를 로드할 때 흔히 발생하는 문제는 무엇입니까?**
-   - 파일 경로가 올바른지 확인하고 DICOM 파일에 대한 적절한 읽기 권한이 있는지 확인하세요.
+**DICOM 이미지를 로드할 때 흔히 발생하는 문제는 무엇입니까?**  
+파일 경로가 올바른지 확인하고 DICOM 파일에 대한 적절한 읽기 권한이 있는지 확인하세요.
 
-5. **Aspose.Imaging에서 성능을 최적화하려면 어떻게 해야 하나요?**
-   - 효율적인 메모리 관리 관행을 활용하고, 성능 향상을 위해 작업을 동시에 처리하는 것을 고려하세요.
+**Aspose.Imaging에서 성능을 최적화하려면 어떻게 해야 하나요?**  
+효율적인 메모리 관리 관행을 활용하고, 성능 향상을 위해 작업을 동시에 처리하는 것을 고려하세요.
 
 ## 자원
 

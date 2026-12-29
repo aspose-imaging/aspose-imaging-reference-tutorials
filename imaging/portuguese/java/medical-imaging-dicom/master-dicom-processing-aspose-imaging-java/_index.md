@@ -148,20 +148,20 @@ Arrisque-se e tente implementar esta solução hoje mesmo!
 
 ## Seção de perguntas frequentes
 
-1. **que é DICOM?**
-   - DICOM significa Digital Imaging and Communications in Medicine, um padrão para manuseio, armazenamento, impressão e transmissão de informações em imagens médicas.
+**que é DICOM?**  
+DICOM significa Digital Imaging and Communications in Medicine, um padrão para manuseio, armazenamento, impressão e transmissão de informações em imagens médicas.
 
-2. **Como começo a usar o Aspose.Imaging para Java?**
-   - Comece baixando a biblioteca do site oficial [Página de lançamentos do Aspose.Imaging](https://releases.aspose.com/imaging/java/) e siga as instruções de configuração fornecidas acima.
+**Como começo a usar o Aspose.Imaging para Java?**  
+Comece baixando a biblioteca do site oficial [Página de lançamentos do Aspose.Imaging](https://releases.aspose.com/imaging/java/) e siga as instruções de configuração fornecidas acima.
 
-3. **Posso processar outros formatos de imagem usando o Aspose.Imaging?**
-   - Sim, o Aspose.Imaging suporta uma ampla variedade de formatos de imagem além do DICOM, incluindo JPEG, PNG, GIF, TIFF e muito mais.
+**Posso processar outros formatos de imagem usando o Aspose.Imaging?**  
+Sim, o Aspose.Imaging suporta uma ampla variedade de formatos de imagem além do DICOM, incluindo JPEG, PNG, GIF, TIFF e muito mais.
 
-4. **Quais são alguns problemas comuns ao carregar imagens DICOM?**
-   - Certifique-se de que o caminho do arquivo esteja correto e que você tenha permissões de leitura adequadas para os arquivos DICOM.
+**Quais são alguns problemas comuns ao carregar imagens DICOM?**  
+Certifique-se de que o caminho do arquivo esteja correto e que você tenha permissões de leitura adequadas para os arquivos DICOM.
 
-5. **Como otimizar o desempenho no Aspose.Imaging?**
-   - Utilize práticas eficientes de gerenciamento de memória e considere processar tarefas simultaneamente para melhorar o desempenho.
+**Como otimizar o desempenho no Aspose.Imaging?**  
+Utilize práticas eficientes de gerenciamento de memória e considere processar tarefas simultaneamente para melhorar o desempenho.
 
 ## Recursos
 

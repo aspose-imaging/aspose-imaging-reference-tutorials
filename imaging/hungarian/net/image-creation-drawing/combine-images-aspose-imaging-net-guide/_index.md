@@ -162,20 +162,20 @@ Most már megtanultad, hogyan kombinálhatsz több képet egyetlen képpé az As
 
 ## GYIK szekció
 
-1. **Milyen formátumokat támogat az Aspose.Imaging?**
-   - Széles skáláját támogatja, beleértve a BMP, JPEG, PNG, TIFF, GIF és egyebeket.
+**Milyen formátumokat támogat az Aspose.Imaging?**  
+Széles skáláját támogatja, beleértve a BMP, JPEG, PNG, TIFF, GIF és egyebeket.
 
-2. **Több képet is össze lehet illeszteni egyszerre?**
-   - Igen, a logika kiterjeszthető több kép befogadására a koordináták és méretek megfelelő módosításával.
+**Több képet is össze lehet illeszteni egyszerre?**  
+Igen, a logika kiterjeszthető több kép befogadására a koordináták és méretek megfelelő módosításával.
 
-3. **Hogyan kezeljem a képfeldolgozás során fellépő hibákat?**
-   - Használjon try-catch blokkokat a hibák kezeléséhez és naplózásához, biztosítva a zökkenőmentes végrehajtást.
+**Hogyan kezeljem a képfeldolgozás során fellépő hibákat?**  
+Használjon try-catch blokkokat a hibák kezeléséhez és naplózásához, biztosítva a zökkenőmentes végrehajtást.
 
-4. **Az Aspose.Imaging több platformon is elérhető?**
-   - Abszolút! Minden olyan platformot támogat, ahol a .NET futtatható, beleértve a Windowst, Linuxot és macOS-t is.
+**Az Aspose.Imaging több platformon is elérhető?**  
+Abszolút! Minden olyan platformot támogat, ahol a .NET futtatható, beleértve a Windowst, Linuxot és macOS-t is.
 
-5. **Milyen költségekkel jár a licencelés?**
-   - Az árak a használattól függően változnak; vegye figyelembe a [vásárlási oldal](https://purchase.aspose.com/buy) részletes tervekért.
+**Milyen költségekkel jár a licencelés?**  
+Az árak a használattól függően változnak; vegye figyelembe a [vásárlási oldal](https://purchase.aspose.com/buy) részletes tervekért.
 
 ## Erőforrás
 

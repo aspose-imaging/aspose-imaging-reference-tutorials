@@ -127,16 +127,21 @@ A további feltáráshoz érdemes lehet ezt a funkciót nagyobb rendszerekbe int
 Készen állsz, hogy próbára tedd új készségeidet? Alkalmazd ezt a megoldást a következő projektedben, és tapasztald meg a különbséget első kézből!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Imaging for .NET-et?**
-   - Ez egy képfeldolgozási feladatokhoz tervezett könyvtár, beleértve a TIFF képek kötegelt konvertálását is.
-2. **Elforgathatom a TIFF oldalakat 90 foktól eltérő szögben?**
-   - Igen, szükség szerint módosíthatja az elforgatási szöget a kódban.
-3. **Lehetséges nem TIFF formátumokat feldolgozni az Aspose.Imaging segítségével?**
-   - Abszolút! Az Aspose.Imaging a TIFF-en kívül számos képformátumot támogat.
-4. **Hogyan kezelhetem hatékonyan a nagy TIFF fájlokat?**
-   - Kötegelt feldolgozás implementálása és a megfelelő memóriakezelési technikák biztosítása.
-5. **Hol találok további forrásokat az Aspose.Imaging .NET-hez való használatáról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/imaging/net/) és további átfogó útmutatókhoz és támogatáshoz biztosított linkek.
+
+**Mire használják az Aspose.Imaging for .NET-et?**  
+Ez egy képfeldolgozási feladatokhoz tervezett könyvtár, beleértve a TIFF képek kötegelt konvertálását is.
+
+**Elforgathatom a TIFF oldalakat 90 foktól eltérő szögben?**  
+Igen, szükség szerint módosíthatja az elforgatási szöget a kódban.
+
+**Lehetséges nem TIFF formátumokat feldolgozni az Aspose.Imaging segítségével?**  
+Abszolút! Az Aspose.Imaging a TIFF-en kívül számos képformátumot támogat.
+
+**Hogyan kezelhetem hatékonyan a nagy TIFF fájlokat?**  
+Kötegelt feldolgozás implementálása és a megfelelő memóriakezelési technikák biztosítása.
+
+**Hol találok további forrásokat az Aspose.Imaging .NET-hez való használatáról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/imaging/net/) és további átfogó útmutatókhoz és támogatáshoz biztosított linkek.
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Imaging .NET referencia](https://reference.aspose.com/imaging/net/)

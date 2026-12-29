@@ -127,20 +127,20 @@ Você aprendeu como desfocar uma imagem usando o Aspose.Imaging para .NET, com e
 
 ## Seção de perguntas frequentes
 
-1. **Como soluciono erros de carregamento de imagens?**
-   - Certifique-se de que o caminho do arquivo esteja correto e acessível e verifique se o arquivo não está corrompido.
+**Como soluciono erros de carregamento de imagens?**  
+Certifique-se de que o caminho do arquivo esteja correto e acessível e verifique se o arquivo não está corrompido.
 
-2. **Posso ajustar a intensidade do desfoque dinamicamente?**
-   - Sim, modifique o `GaussianBlurFilterOptions` valores de raio para obter efeitos diferentes.
+**Posso ajustar a intensidade do desfoque dinamicamente?**  
+Sim, modifique o `GaussianBlurFilterOptions` valores de raio para obter efeitos diferentes.
 
-3. **O Aspose.Imaging é adequado para processamento de imagens em larga escala?**
-   - Com certeza! Ele foi projetado para desempenho e eficiência em ambientes profissionais.
+**O Aspose.Imaging é adequado para processamento de imagens em larga escala?**  
+Com certeza! Ele foi projetado para desempenho e eficiência em ambientes profissionais.
 
-4. **E se meu aplicativo travar depois de aplicar filtros?**
-   - Verifique o uso da memória e garanta que todos os recursos sejam descartados corretamente após as operações.
+**E se meu aplicativo travar depois de aplicar filtros?**  
+Verifique o uso da memória e garanta que todos os recursos sejam descartados corretamente após as operações.
 
-5. **Como posso aprender mais sobre outros recursos do Aspose.Imaging?**
-   - Explorar o [documentação oficial](https://reference.aspose.com/imaging/net/) para guias abrangentes sobre recursos adicionais.
+**Como posso aprender mais sobre outros recursos do Aspose.Imaging?**  
+Explorar o [documentação oficial](https://reference.aspose.com/imaging/net/) para guias abrangentes sobre recursos adicionais.
 
 ## Recursos
 - **Documentação**: [Referência do Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

@@ -191,8 +191,6 @@ A: 支援，Aspose.Imaging 支援多種影像格式。請參閱[文件說明](ht
 **Q: 若遇到問題，該向哪裡尋求協助？**  
 A: 前往[Aspose 支援論壇](https://forum.aspose.com/c/imaging/14)尋求社群與 Aspose 專家的協助。
 
-## 常見問題
-
 **Q: 轉換後文字仍可編輯嗎？**  
 A: 若原始 CDR 中的文字是以獨立物件存在，Aspose.Imaging 可將其保留為 PSD 中可編輯的文字圖層。
 

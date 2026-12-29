@@ -133,20 +133,21 @@ Ao seguir este tutorial, você aprendeu a gerenciar perfis de cores JPEG com efi
 Pronto para experimentar? Baixe e teste a solução em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes (H2)
-1. **O que são perfis ICC e por que eles são importantes?**
-   - Os perfis ICC ajudam a garantir a consistência de cores em diferentes dispositivos, definindo como as cores devem ser interpretadas.
 
-2. **Como posso lidar com erros ao carregar imagens com o Aspose.Imaging?**
-   - Use blocos try-catch para gerenciar exceções e fornecer mensagens de erro significativas ou fallbacks.
+**O que são perfis ICC e por que eles são importantes?**  
+Os perfis ICC ajudam a garantir a consistência de cores em diferentes dispositivos, definindo como as cores devem ser interpretadas.
 
-3. **É possível processar em lote vários arquivos JPEG usando esse método?**
-   - Sim, você pode percorrer um diretório de imagens e aplicar as mesmas etapas de processamento a cada arquivo.
+**Como posso lidar com erros ao carregar imagens com o Aspose.Imaging?**  
+Use blocos try-catch para gerenciar exceções e fornecer mensagens de erro significativas ou fallbacks.
 
-4. **Posso converter perfis diferentes de RGB e CMYK?**
-   - O Aspose.Imaging suporta vários espaços de cores; consulte a documentação para mais detalhes.
+**É possível processar em lote vários arquivos JPEG usando esse método?**  
+Sim, você pode percorrer um diretório de imagens e aplicar as mesmas etapas de processamento a cada arquivo.
 
-5. **Quais são algumas práticas recomendadas ao trabalhar com arquivos de imagem no .NET?**
-   - Gerencie sempre os recursos com eficiência, use ferramentas de criação de perfil para otimizar o desempenho e teste em diferentes ambientes.
+**Posso converter perfis diferentes de RGB e CMYK?**  
+O Aspose.Imaging suporta vários espaços de cores; consulte a documentação para mais detalhes.
+
+**Quais são algumas práticas recomendadas ao trabalhar com arquivos de imagem no .NET?**  
+Gerencie sempre os recursos com eficiência, use ferramentas de criação de perfil para otimizar o desempenho e teste em diferentes ambientes.
 
 ## Recursos
 - [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/net/)

@@ -137,20 +137,21 @@ Aprendió a convertir imágenes en archivos JPEG en escala de grises utilizando 
 ¿Listo para profundizar? ¡Prueba estas técnicas hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo convertir imágenes a formatos distintos de JPEG usando Aspose.Imaging?**
-   Sí, Aspose.Imaging admite varios formatos de imagen, incluidos PNG, BMP, TIFF, etc.
 
-2. **¿Cómo manejo las excepciones durante la conversión de imágenes?**
-   Utilice bloques try-catch alrededor de su código de procesamiento de imágenes para una gestión elegante de errores.
+**¿Puedo convertir imágenes a formatos distintos de JPEG usando Aspose.Imaging?**  
+Sí, Aspose.Imaging admite varios formatos de imagen, incluidos PNG, BMP, TIFF, etc.
 
-3. **¿Cuáles son los requisitos del sistema para ejecutar Aspose.Imaging?**
-   Asegúrese de tener .NET Framework o .NET Core instalado con suficientes recursos de memoria.
+**¿Cómo manejo las excepciones durante la conversión de imágenes?**  
+Utilice bloques try-catch alrededor de su código de procesamiento de imágenes para una gestión elegante de errores.
 
-4. **¿Se puede utilizar Aspose.Imaging en un entorno comercial?**
-   Sí, se puede utilizar en cualquier entorno de producción después de comprar una licencia.
+**¿Cuáles son los requisitos del sistema para ejecutar Aspose.Imaging?**  
+Asegúrese de tener .NET Framework o .NET Core instalado con suficientes recursos de memoria.
 
-5. **¿Hay soporte disponible para solucionar problemas con Aspose.Imaging?**
-   Sí, puedes buscar ayuda en el [Foros de Aspose](https://forum.aspose.com/c/imaging/14).
+**¿Se puede utilizar Aspose.Imaging en un entorno comercial?**  
+Sí, se puede utilizar en cualquier entorno de producción después de comprar una licencia.
+
+**¿Hay soporte disponible para solucionar problemas con Aspose.Imaging?**  
+Sí, puedes buscar ayuda en el [Foros de Aspose](https://forum.aspose.com/c/imaging/14).
 
 ## Recursos
 - **Documentación:** https://reference.aspose.com/imaging/net/

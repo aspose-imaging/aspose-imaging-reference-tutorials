@@ -164,20 +164,20 @@ Om uw mogelijkheden verder te vergroten, kunt u de extra functies van Aspose.Ima
 
 ## FAQ-sectie
 
-1. **Wat is een BigTIFF-bestand?**
-   - Een BigTIFF-bestand is een uitbreiding van het TIFF-formaat, waardoor grotere bestanden mogelijk zijn door de ondersteuning van 64-bits offsets.
+**Wat is een BigTIFF-bestand?**  
+Een BigTIFF-bestand is een uitbreiding van het TIFF-formaat, waardoor grotere bestanden mogelijk zijn door de ondersteuning van 64-bits offsets.
 
-2. **Hoe installeer ik Aspose.Imaging voor Java met behulp van Maven of Gradle?**
-   - Voeg de afhankelijkheid toe aan uw `pom.xml` of `build.gradle` zoals getoond in het installatiegedeelte.
+**Hoe installeer ik Aspose.Imaging voor Java met behulp van Maven of Gradle?**  
+Voeg de afhankelijkheid toe aan uw `pom.xml` of `build.gradle` zoals getoond in het installatiegedeelte.
 
-3. **Kan ik Aspose.Imaging gebruiken zonder licentie?**
-   - U kunt beginnen met een gratis proefperiode, maar sommige functies kunnen beperkt zijn totdat u een volledige licentie aanschaft.
+**Kan ik Aspose.Imaging gebruiken zonder licentie?**  
+U kunt beginnen met een gratis proefperiode, maar sommige functies kunnen beperkt zijn totdat u een volledige licentie aanschaft.
 
-4. **In welke formaten kan ik BigTIFF-afbeeldingen opslaan met Aspose.Imaging?**
-   - U kunt BigTIFF-afbeeldingen converteren en opslaan naar verschillende TIFF-subformaten, zoals TiffLzwRgba en andere ondersteunde afbeeldingsformaten van Aspose.Imaging.
+**In welke formaten kan ik BigTIFF-afbeeldingen opslaan met Aspose.Imaging?**  
+U kunt BigTIFF-afbeeldingen converteren en opslaan naar verschillende TIFF-subformaten, zoals TiffLzwRgba en andere ondersteunde afbeeldingsformaten van Aspose.Imaging.
 
-5. **Hoe ga ik om met fouten bij het laden of opslaan van afbeeldingen met Aspose.Imaging?**
-   - Gebruik try-catch-blokken om uitzonderingen effectief te beheren en zorg ervoor dat uw toepassing bestandgerelateerde problemen op een correcte manier afhandelt.
+**Hoe ga ik om met fouten bij het laden of opslaan van afbeeldingen met Aspose.Imaging?**  
+Gebruik try-catch-blokken om uitzonderingen effectief te beheren en zorg ervoor dat uw toepassing bestandgerelateerde problemen op een correcte manier afhandelt.
 
 ## Bronnen
 

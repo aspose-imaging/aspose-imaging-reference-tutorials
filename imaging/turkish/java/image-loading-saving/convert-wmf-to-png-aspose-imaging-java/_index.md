@@ -167,20 +167,20 @@ Diğer vektör grafikleri için format dönüştürme veya gelişmiş düzenleme
 
 ## SSS Bölümü
 
-1. **WMF'yi PNG'ye dönüştürmenin faydaları nelerdir?**
-   - PNG kayıpsız sıkıştırma sunar ve platformlar arasında yaygın olarak desteklenir; bu da onu web kullanımı için ideal hale getirir.
-   
-2. **Rasterleştirme ayarlarını daha fazla özelleştirebilir miyim?**
-   - Evet, Aspose.Imaging rasterleştirme parametrelerini ince ayarlamak için çeşitli seçenekler sunar.
+**WMF'yi PNG'ye dönüştürmenin faydaları nelerdir?**  
+PNG kayıpsız sıkıştırma sunar ve platformlar arasında yaygın olarak desteklenir; bu da onu web kullanımı için ideal hale getirir.
 
-3. **Dönüştürme sırasında görüntü boyutu veya çözünürlük konusunda bir sınırlama var mı?**
-   - Aspose.Imaging büyük resimleri verimli bir şekilde işlerken, sisteminizin yüksek çözünürlüklü dönüşümler için yeterli kaynaklara sahip olduğundan emin olun.
-   
-4. **Dönüştürme sırasında istisnaları nasıl ele alırım?**
-   - Olası IOException'ları ve diğer istisnaları yönetmek için uygun try-catch bloklarını uygulayın.
+**Rasterleştirme ayarlarını daha fazla özelleştirebilir miyim?**  
+Evet, Aspose.Imaging rasterleştirme parametrelerini ince ayarlamak için çeşitli seçenekler sunar.
 
-5. **Bu süreç toplu modda otomatikleştirilebilir mi?**
-   - Kesinlikle! Dönüştürme sürecini otomatikleştirmek için dizinler arasında döngü oluşturan betikler veya uygulamalar oluşturabilirsiniz.
+**Dönüştürme sırasında görüntü boyutu veya çözünürlük konusunda bir sınırlama var mı?**  
+Aspose.Imaging büyük resimleri verimli bir şekilde işlerken, sisteminizin yüksek çözünürlüklü dönüşümler için yeterli kaynaklara sahip olduğundan emin olun.
+
+**Dönüştürme sırasında istisnaları nasıl ele alırım?**  
+Olası IOException'ları ve diğer istisnaları yönetmek için uygun try-catch bloklarını uygulayın.
+
+**Bu süreç toplu modda otomatikleştirilebilir mi?**  
+Kesinlikle! Dönüştürme sürecini otomatikleştirmek için dizinler arasında döngü oluşturan betikler veya uygulamalar oluşturabilirsiniz.
 
 ## Kaynaklar
 

@@ -163,19 +163,6 @@ Utils.deleteFile(outDir + "output.dxf");
 | **Metin bloklar halinde görünüyor** | Set `options.setTextAsLines(true)` and `options.setConvertTextBeziers(true)` to improve text rendering. |
 | **Bellek yetersizliği hataları** | Increase JVM heap size or process images in smaller chunks. |
 
-## SSS Bölümü
-
-1. **Aspose.Imaging'i diğer dosya formatlarıyla kullanabilir miyim?**  
-   - Evet! Aspose.Imaging DXF'in ötesinde onlarca raster ve vektör formatını destekler.  
-2. **Görselim düzgün dönüştürülmezse ne olur?**  
-   - DXF seçeneklerini tekrar kontrol edin ve kaynak görüntü tipinin desteklendiğinden emin olun.  
-3. **Büyük miktarda görüntüyü nasıl işleyebilirim?**  
-   - Örnek kodu bir döngü içinde sarın ve performansı artırmak için tek bir `DxfOptions` örneğini yeniden kullanın.  
-4. **Dönüştürebileceğim görüntü boyutu için bir limit var mı?**  
-   - Limit, mevcut JVM belleğiyle sınırlıdır; daha büyük dosyalar için daha fazla yığın ayırın.  
-5. **DXF çıktısını daha da özelleştirebilir miyim?**  
-   - Kesinlikle. `DxfOptions`'ın `setExportLayers` ve `setExportText` gibi ek özelliklerini keşfedin.
-
 ## Sık Sorulan Sorular
 
 **Q: Bu yöntem PNG veya JPEG dosyaları için çalışır mı?**  
@@ -189,6 +176,21 @@ A: Dosya yolu listesi oluşturun ve `for` döngüsü içinde yükleme, seçenek 
 
 **Q: Her dağıtım ortamı için ayrı bir lisansa ihtiyacım var mı?**  
 A: Uygulamanın çalıştığı tüm ortamları tek bir lisans kapsar, lisans koşullarına uyduğunuz sürece.
+
+**Q: Aspose.Imaging'i diğer dosya formatlarıyla kullanabilir miyim?**  
+A: Evet! Aspose.Imaging DXF'in ötesinde onlarca raster ve vektör formatını destekler.  
+
+**Q: Görselim düzgün dönüştürülmezse ne olur?**  
+A: DXF seçeneklerini tekrar kontrol edin ve kaynak görüntü tipinin desteklendiğinden emin olun.  
+
+**Q: Büyük miktarda görüntüyü nasıl işleyebilirim?**  
+A: Örnek kodu bir döngü içinde sarın ve performansı artırmak için tek bir `DxfOptions` örneğini yeniden kullanın.  
+
+**Q: Dönüştürebileceğim görüntü boyutu için bir limit var mı?**  
+A: Limit, mevcut JVM belleğiyle sınırlıdır; daha büyük dosyalar için daha fazla yığın ayırın.  
+
+**Q: DXF çıktısını daha da özelleştirebilir miyim?**  
+A: Kesinlikle. `DxfOptions`'ın `setExportLayers` ve `setExportText` gibi ek özelliklerini keşfedin.
 
 ## Kaynaklar
 

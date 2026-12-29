@@ -177,20 +177,20 @@ In dieser Anleitung haben wir untersucht, wie Sie DICOM-Bilder mit Aspose.Imagin
 
 ## FAQ-Bereich
 
-1. **Wie kann eine qualitativ hochwertige Größenänderung von Bildern am besten gewährleistet werden?**
-   - Verwenden Sie Methoden wie `AdaptiveResample` für eine bessere Qualitätserhaltung.
-   
-2. **Wie gehe ich effizient mit großen DICOM-Dateien um?**
-   - Verwalten Sie den Speicher sorgfältig, verwenden Sie effiziente Lade./Speichertechniken und ziehen Sie die Stapelverarbeitung in Betracht.
+**Wie kann eine qualitativ hochwertige Größenänderung von Bildern am besten gewährleistet werden?**  
+Verwenden Sie Methoden wie `AdaptiveResample` für eine bessere Qualitätserhaltung.
 
-3. **Kann Aspose.Imaging die Größe anderer Bilder als DICOM ändern?**
-   - Ja, es unterstützt verschiedene Formate, darunter JPEG, PNG, TIFF usw.
+**Wie gehe ich effizient mit großen DICOM-Dateien um?**  
+Verwalten Sie den Speicher sorgfältig, verwenden Sie effiziente Lade./Speichertechniken und ziehen Sie die Stapelverarbeitung in Betracht.
 
-4. **Welche Lizenzierungsoptionen gibt es für Aspose.Imaging?**
-   - Zu den Optionen gehören eine kostenlose Testversion, temporäre Lizenzen zur Evaluierung und vollständige Kauflizenzen.
+**Kann Aspose.Imaging die Größe anderer Bilder als DICOM ändern?**  
+Ja, es unterstützt verschiedene Formate, darunter JPEG, PNG, TIFF usw.
 
-5. **Wo finde ich eine ausführliche Dokumentation zu den Aspose.Imaging-Funktionen?**
-   - Besuchen [Aspose.Imaging Java-Dokumentation](https://reference.aspose.com/imaging/java/).
+**Welche Lizenzierungsoptionen gibt es für Aspose.Imaging?**  
+Zu den Optionen gehören eine kostenlose Testversion, temporäre Lizenzen zur Evaluierung und vollständige Kauflizenzen.
+
+**Wo finde ich eine ausführliche Dokumentation zu den Aspose.Imaging-Funktionen?**  
+Besuchen [Aspose.Imaging Java-Dokumentation](https://reference.aspose.com/imaging/java/).
 
 ## Ressourcen
 

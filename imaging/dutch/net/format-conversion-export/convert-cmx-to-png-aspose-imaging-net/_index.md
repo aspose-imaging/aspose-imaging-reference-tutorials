@@ -129,16 +129,21 @@ Je hebt geleerd hoe je CMX-afbeeldingen naar PNG kunt converteren met Aspose.Ima
 Klaar om het zelf te proberen? Implementeer deze stappen in uw project en zie de resultaten!
 
 ## FAQ-sectie
-1. **Kan ik andere afbeeldingformaten converteren met Aspose.Imaging?**
-   - Ja, Aspose.Imaging ondersteunt een breed scala aan afbeeldingformaten voor conversie.
-2. **Hoe kan ik grote afbeeldingen verwerken zonder dat het geheugen vol raakt?**
-   - Maak gebruik van efficiënte geheugenbeheertechnieken en verwerk afbeeldingen in beheersbare batches.
-3. **Wat zijn de voordelen van het converteren van CMX naar PNG?**
-   - PNG biedt betere ondersteuning voor compressie en transparantie, waardoor het ideaal is voor gebruik op internet.
-4. **Kan ik beeldverwerkingstaken automatiseren met Aspose.Imaging?**
-   - Absoluut! Aspose.Imaging is ontworpen voor het automatiseren van complexe beeldverwerkingsworkflows.
-5. **Waar kan ik meer informatie over Aspose.Imaging vinden?**
-   - Bezoek de officiële documentatie en ondersteuningsforums voor uitgebreide handleidingen en hulp van de community.
+
+**Kan ik andere afbeeldingformaten converteren met Aspose.Imaging?**  
+Ja, Aspose.Imaging ondersteunt een breed scala aan afbeeldingformaten voor conversie.
+
+**Hoe kan ik grote afbeeldingen verwerken zonder dat het geheugen vol raakt?**  
+Maak gebruik van efficiënte geheugenbeheertechnieken en verwerk afbeeldingen in beheersbare batches.
+
+**Wat zijn de voordelen van het converteren van CMX naar PNG?**  
+PNG biedt betere ondersteuning voor compressie en transparantie, waardoor het ideaal is voor gebruik op internet.
+
+**Kan ik beeldverwerkingstaken automatiseren met Aspose.Imaging?**  
+Absoluut! Aspose.Imaging is ontworpen voor het automatiseren van complexe beeldverwerkingsworkflows.
+
+**Waar kan ik meer informatie over Aspose.Imaging vinden?**  
+Bezoek de officiële documentatie en ondersteuningsforums voor uitgebreide handleidingen en hulp van de community.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Imaging .NET-referentie](https://reference.aspose.com/imaging/net/)

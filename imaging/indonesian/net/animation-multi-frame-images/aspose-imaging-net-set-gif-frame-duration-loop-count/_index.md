@@ -160,16 +160,20 @@ Siap menerapkan solusi ini? Jelajahi lebih jauh dengan bereksperimen dengan berb
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengatur durasi bingkai untuk bingkai tertentu saja?**
-   - Menggunakan `((GifFrameBlock)image.Pages[frameIndex]).FrameTime = milliseconds;` untuk menargetkan frame individual.
-2. **Dapatkah saya menggunakan Aspose.Imaging tanpa lisensi pada awalnya?**
-   - Ya, mulailah dengan uji coba gratis dan kemudian dapatkan lisensi sementara atau penuh sesuai kebutuhan.
-3. **Apa manfaat pengaturan jumlah putaran pada GIF?**
-   - Memungkinkan kontrol yang tepat terhadap durasi animasi diputar, berguna untuk isyarat visual yang berulang.
-4. **Apakah mungkin untuk menghapus file secara terprogram setelah pemrosesan?**
-   - Ya, periksa keberadaan file dan gunakan `File.Delete()` untuk menghapusnya secara otomatis.
-5. **Apa yang harus saya pertimbangkan untuk kinerja saat menggunakan Aspose.Imaging dalam proyek besar?**
-   - Optimalkan penggunaan sumber daya dengan mengelola memori secara efektif dan mengikuti pedoman .NET.
+**Bagaimana cara mengatur durasi bingkai untuk bingkai tertentu saja?**  
+Menggunakan `((GifFrameBlock)image.Pages[frameIndex]).FrameTime = milliseconds;` untuk menargetkan frame individual.
+
+**Dapatkah saya menggunakan Aspose.Imaging tanpa lisensi pada awalnya?**  
+Ya, mulailah dengan uji coba gratis dan kemudian dapatkan lisensi sementara atau penuh sesuai kebutuhan.
+
+**Apa manfaat pengaturan jumlah putaran pada GIF?**  
+Memungkinkan kontrol yang tepat terhadap durasi animasi diputar, berguna untuk isyarat visual yang berulang.
+
+**Apakah mungkin untuk menghapus file secara terprogram setelah pemrosesan?**  
+Ya, periksa keberadaan file dan gunakan `File.Delete()` untuk menghapusnya secara otomatis.
+
+**Apa yang harus saya pertimbangkan untuk kinerja saat menggunakan Aspose.Imaging dalam proyek besar?**  
+Optimalkan penggunaan sumber daya dengan mengelola memori secara efektif dan mengikuti pedoman .NET.
 
 ## Sumber daya
 

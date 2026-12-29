@@ -147,20 +147,20 @@ Prêt à essayer ? Mettez en œuvre ces solutions et découvrez comment elles p
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Imaging .NET ?**
-   - Il s'agit d'une bibliothèque puissante pour la gestion et la manipulation d'images dans les applications .NET, offrant une prise en charge de formats très variés, y compris les conversions.
+**À quoi sert Aspose.Imaging .NET ?**  
+Il s'agit d'une bibliothèque puissante pour la gestion et la manipulation d'images dans les applications .NET, offrant une prise en charge de formats très variés, y compris les conversions.
 
-2. **Puis-je convertir de gros lots de fichiers WebP en utilisant cette méthode ?**
-   - Oui, vous pouvez automatiser le processus dans des boucles pour gérer efficacement plusieurs fichiers.
+**Puis-je convertir de gros lots de fichiers WebP en utilisant cette méthode ?**  
+Oui, vous pouvez automatiser le processus dans des boucles pour gérer efficacement plusieurs fichiers.
 
-3. **Aspose.Imaging est-il compatible avec toutes les versions de .NET ?**
-   - Il prend en charge à la fois .NET Framework et .NET Core/5+, ce qui le rend polyvalent pour divers environnements de projet.
+**Aspose.Imaging est-il compatible avec toutes les versions de .NET ?**  
+Il prend en charge à la fois .NET Framework et .NET Core/5+, ce qui le rend polyvalent pour divers environnements de projet.
 
-4. **Quels sont les avantages de la conversion de WebP en JPEG ou PNG ?**
-   - Ces formats offrent une compatibilité plus large entre les plates-formes et les applications, améliorant ainsi l’accessibilité.
+**Quels sont les avantages de la conversion de WebP en JPEG ou PNG ?**  
+Ces formats offrent une compatibilité plus large entre les plates-formes et les applications, améliorant ainsi l’accessibilité.
 
-5. **Comment puis-je gérer les erreurs lors de la conversion d’image ?**
-   - Implémentez des blocs try-catch autour de votre code de conversion pour gérer les exceptions et résoudre les problèmes efficacement.
+**Comment puis-je gérer les erreurs lors de la conversion d’image ?**  
+Implémentez des blocs try-catch autour de votre code de conversion pour gérer les exceptions et résoudre les problèmes efficacement.
 
 ## Ressources
 - **Documentation**: [Référence Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

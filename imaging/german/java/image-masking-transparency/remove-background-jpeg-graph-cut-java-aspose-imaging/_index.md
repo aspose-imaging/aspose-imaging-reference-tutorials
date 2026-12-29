@@ -185,20 +185,20 @@ Um Ihre Fähigkeiten weiter zu verbessern, erkunden Sie weitere Funktionen von A
 
 ## FAQ-Bereich
 
-1. **Was ist der Unterschied zwischen manueller und automatischer Maskierung?**
-   - Die automatische Maskierung automatisiert die Hintergrundentfernung mithilfe von Algorithmen wie Graph Cut, spart Zeit und gewährleistet die Konsistenz aller Bilder.
+**Was ist der Unterschied zwischen manueller und automatischer Maskierung?**  
+Die automatische Maskierung automatisiert die Hintergrundentfernung mithilfe von Algorithmen wie Graph Cut, spart Zeit und gewährleistet die Konsistenz aller Bilder.
 
-2. **Kann Aspose.Imaging nicht-RGB-Bildformate verarbeiten?**
-   - Ja, es unterstützt eine Vielzahl von Formaten, darunter PNG, JPEG, BMP, TIFF und mehr.
+**Kann Aspose.Imaging nicht-RGB-Bildformate verarbeiten?**  
+Ja, es unterstützt eine Vielzahl von Formaten, darunter PNG, JPEG, BMP, TIFF und mehr.
 
-3. **Wie behebe ich häufige Probleme beim Laden von Bildern?**
-   - Stellen Sie sicher, dass Ihre Dateipfade korrekt sind, überprüfen Sie die Dateiberechtigungen und stellen Sie sicher, dass die Bilder von Aspose.Imaging unterstützt werden.
+**Wie behebe ich häufige Probleme beim Laden von Bildern?**  
+Stellen Sie sicher, dass Ihre Dateipfade korrekt sind, überprüfen Sie die Dateiberechtigungen und stellen Sie sicher, dass die Bilder von Aspose.Imaging unterstützt werden.
 
-4. **Welche Lizenzoptionen bietet Aspose.Imaging für die kommerzielle Nutzung?**
-   - Sie können eine Lizenz erwerben oder mit einer kostenlosen Testversion beginnen, um die Funktionen zu prüfen, bevor Sie sich festlegen.
+**Welche Lizenzoptionen bietet Aspose.Imaging für die kommerzielle Nutzung?**  
+Sie können eine Lizenz erwerben oder mit einer kostenlosen Testversion beginnen, um die Funktionen zu prüfen, bevor Sie sich festlegen.
 
-5. **Wie integriere ich Aspose.Imaging mit anderen Java-Frameworks?**
-   - Es lässt sich nahtlos in Spring Boot-, Apache Maven- und Gradle-Projekte integrieren.
+**Wie integriere ich Aspose.Imaging mit anderen Java-Frameworks?**  
+Es lässt sich nahtlos in Spring Boot-, Apache Maven- und Gradle-Projekte integrieren.
 
 ## Ressourcen
 

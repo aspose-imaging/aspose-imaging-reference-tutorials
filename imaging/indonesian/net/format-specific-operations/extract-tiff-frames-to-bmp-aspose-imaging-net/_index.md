@@ -148,16 +148,21 @@ Anda kini telah mempelajari cara mengekstrak bingkai dari gambar TIFF dan menyim
 **Langkah Berikutnya**: Coba integrasikan fitur ini ke dalam proyek yang sudah ada atau jelajahi kemampuan Aspose.Imaging tambahan untuk tugas pemrosesan gambar yang lebih canggih.
 
 ## Bagian FAQ
-1. **Apa cara terbaik untuk menangani file TIFF berukuran besar?**
-   - Memecah berkas menggunakan ekstraksi bingkai dan memproses bingkai secara individual untuk mengelola penggunaan memori secara efektif.
-2. **Bisakah saya mengekstrak format TIFF non-standar?**
-   - Ya, Aspose.Imaging mendukung berbagai format TIFF; periksa dokumentasi untuk kasus spesifik.
-3. **Bagaimana cara memperoleh lisensi sementara?**
-   - Mengunjungi [Halaman lisensi sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
-4. **Apa persyaratan sistem untuk menggunakan Aspose.Imaging?**
-   - Pastikan Anda telah menginstal .NET Framework atau .NET Core/5+ di sistem Anda.
-5. **Apakah ada batasan jumlah bingkai yang dapat saya ekstrak?**
-   - Tidak ada batasan yang melekat, tetapi kinerja dapat bervariasi berdasarkan ukuran gambar dan sumber daya sistem.
+
+**Apa cara terbaik untuk menangani file TIFF berukuran besar?**  
+Memecah berkas menggunakan ekstraksi bingkai dan memproses bingkai secara individual untuk mengelola penggunaan memori secara efektif.
+
+**Bisakah saya mengekstrak format TIFF non-standar?**  
+Ya, Aspose.Imaging mendukung berbagai format TIFF; periksa dokumentasi untuk kasus spesifik.
+
+**Bagaimana cara memperoleh lisensi sementara?**  
+Mengunjungi [Halaman lisensi sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
+
+**Apa persyaratan sistem untuk menggunakan Aspose.Imaging?**  
+Pastikan Anda telah menginstal .NET Framework atau .NET Core/5+ di sistem Anda.
+
+**Apakah ada batasan jumlah bingkai yang dapat saya ekstrak?**  
+Tidak ada batasan yang melekat, tetapi kinerja dapat bervariasi berdasarkan ukuran gambar dan sumber daya sistem.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/)

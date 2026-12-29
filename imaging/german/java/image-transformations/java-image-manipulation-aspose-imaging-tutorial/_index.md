@@ -186,20 +186,20 @@ Sind Sie bereit, das Gelernte in die Praxis umzusetzen? Versuchen Sie noch heute
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Imaging für Java in meiner IDE?**
-   - Verwenden Sie Maven/Gradle-Abhängigkeiten oder laden Sie die JAR-Datei direkt herunter und fügen Sie sie dem Bibliothekspfad Ihres Projekts hinzu.
+**Wie installiere ich Aspose.Imaging für Java in meiner IDE?**  
+Verwenden Sie Maven/Gradle-Abhängigkeiten oder laden Sie die JAR-Datei direkt herunter und fügen Sie sie dem Bibliothekspfad Ihres Projekts hinzu.
 
-2. **Kann ich mit Aspose.Imaging Bilder von URLs laden?**
-   - Ja, Sie können Bilder von einer URL laden, indem Sie anstelle eines lokalen Dateipfads die URL-Zeichenfolge angeben.
+**Kann ich mit Aspose.Imaging Bilder von URLs laden?**  
+Ja, Sie können Bilder von einer URL laden, indem Sie anstelle eines lokalen Dateipfads die URL-Zeichenfolge angeben.
 
-3. **Welche Formate unterstützt Aspose.Imaging zum Speichern von Bildern?**
-   - Es unterstützt verschiedene Formate, darunter PNG, JPEG, BMP, TIFF und mehr.
+**Welche Formate unterstützt Aspose.Imaging zum Speichern von Bildern?**  
+Es unterstützt verschiedene Formate, darunter PNG, JPEG, BMP, TIFF und mehr.
 
-4. **Gibt es Einschränkungen bei der Nutzung der kostenlosen Testversion von Aspose.Imaging?**
-   - Die kostenlose Testversion umfasst Bewertungswasserzeichen auf verarbeiteten Bildern, bietet jedoch vollen Zugriff auf alle Funktionen.
+**Gibt es Einschränkungen bei der Nutzung der kostenlosen Testversion von Aspose.Imaging?**  
+Die kostenlose Testversion umfasst Bewertungswasserzeichen auf verarbeiteten Bildern, bietet jedoch vollen Zugriff auf alle Funktionen.
 
-5. **Wie kann ich die Bildverarbeitungsleistung mit Aspose.Imaging optimieren?**
-   - Verwenden Sie effiziente Speicherverwaltungsverfahren wie das Entsorgen von Objekten und ziehen Sie die Stapelverarbeitung für große Datensätze in Betracht.
+**Wie kann ich die Bildverarbeitungsleistung mit Aspose.Imaging optimieren?**  
+Verwenden Sie effiziente Speicherverwaltungsverfahren wie das Entsorgen von Objekten und ziehen Sie die Stapelverarbeitung für große Datensätze in Betracht.
 
 ## Ressourcen
 

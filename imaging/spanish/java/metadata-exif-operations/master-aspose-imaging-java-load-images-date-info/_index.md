@@ -147,20 +147,20 @@ Ya has aprendido a cargar imágenes y recuperar las fechas de última modificaci
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Imaging para Java?**
-   - Es una potente biblioteca para procesar imágenes en aplicaciones Java, que admite varios formatos y operaciones de imágenes.
+**¿Qué es Aspose.Imaging para Java?**  
+Es una potente biblioteca para procesar imágenes en aplicaciones Java, que admite varios formatos y operaciones de imágenes.
 
-2. **¿Cómo puedo empezar a utilizar Aspose.Imaging?**
-   - Descárguelo a través de Maven o Gradle, configure su entorno y utilice los ejemplos proporcionados para comenzar a codificar.
+**¿Cómo puedo empezar a utilizar Aspose.Imaging?**  
+Descárguelo a través de Maven o Gradle, configure su entorno y utilice los ejemplos proporcionados para comenzar a codificar.
 
-3. **¿Puedo procesar múltiples formatos de imagen con Aspose.Imaging?**
-   - Sí, Aspose.Imaging admite una amplia gama de formatos de imagen, incluidos JPEG, PNG, GIF, BMP y más.
+**¿Puedo procesar múltiples formatos de imagen con Aspose.Imaging?**  
+Sí, Aspose.Imaging admite una amplia gama de formatos de imagen, incluidos JPEG, PNG, GIF, BMP y más.
 
-4. **¿Es posible recuperar otros metadatos además de las fechas de modificación?**
-   - ¡Por supuesto! Puedes acceder a varios tipos de metadatos, como datos EXIF, IPTC y XMP.
+**¿Es posible recuperar otros metadatos además de las fechas de modificación?**  
+¡Por supuesto! Puedes acceder a varios tipos de metadatos, como datos EXIF, IPTC y XMP.
 
-5. **¿Qué debo hacer si mi aplicación se queda sin memoria mientras procesa imágenes?**
-   - Asegúrese de desechar los objetos de imagen de forma adecuada, considere procesar las imágenes en lotes más pequeños o aumente el tamaño de almacenamiento dinámico de su JVM.
+**¿Qué debo hacer si mi aplicación se queda sin memoria mientras procesa imágenes?**  
+Asegúrese de desechar los objetos de imagen de forma adecuada, considere procesar las imágenes en lotes más pequeños o aumente el tamaño de almacenamiento dinámico de su JVM.
 
 ## Recursos
 

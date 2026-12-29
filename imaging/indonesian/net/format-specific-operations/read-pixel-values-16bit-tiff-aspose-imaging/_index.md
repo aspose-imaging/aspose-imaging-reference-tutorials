@@ -112,16 +112,22 @@ Dengan mematuhi praktik terbaik ini, Anda memastikan bahwa aplikasi Anda tetap b
 Dalam tutorial ini, kami telah membahas cara membaca nilai piksel dari gambar TIFF 16-bit menggunakan Aspose.Imaging untuk .NET. Anda telah mempelajari cara menyiapkan pustaka, membaca dan memproses data piksel, dan menerapkannya dalam skenario dunia nyata. 
 Sebagai langkah berikutnya, pertimbangkan untuk menjelajahi fitur-fitur tambahan Aspose.Imaging atau mengintegrasikan dengan format gambar lain yang didukung oleh perpustakaan.
 ## Bagian FAQ
-1. **Bagaimana cara menangani kedalaman bit TIFF yang berbeda?**
-   - Konfigurasi `LoadOptions` untuk memenuhi kebutuhan spesifik setiap jenis gambar.
-2. **Bisakah saya memproses TIFF multi-halaman?**
-   - Ya, ulangi melalui halaman menggunakan metode penanganan halaman Aspose.Imaging.
-3. **Bagaimana jika aplikasi saya memerlukan pemrosesan waktu nyata?**
-   - Optimalkan dengan menggunakan operasi asinkron dan strategi manajemen memori yang efisien.
-4. **Apakah ada biaya lisensi untuk penggunaan komersial?**
-   - Uji coba gratis tersedia; beli lisensi untuk aplikasi komersial untuk membuka fitur lengkap.
-5. **Bagaimana cara mengatasi kesalahan pemuatan gambar?**
-   - Pastikan jalur file yang benar, kompatibilitas format, dan izin yang memadai.
+
+**Bagaimana cara menangani kedalaman bit TIFF yang berbeda?**  
+Konfigurasi `LoadOptions` untuk memenuhi kebutuhan spesifik setiap jenis gambar.
+
+**Bisakah saya memproses TIFF multi-halaman?**  
+Ya, ulangi melalui halaman menggunakan metode penanganan halaman Aspose.Imaging.
+
+**Bagaimana jika aplikasi saya memerlukan pemrosesan waktu nyata?**  
+Optimalkan dengan menggunakan operasi asinkron dan strategi manajemen memori yang efisien.
+
+**Apakah ada biaya lisensi untuk penggunaan komersial?**  
+Uji coba gratis tersedia; beli lisensi untuk aplikasi komersial untuk membuka fitur lengkap.
+
+**Bagaimana cara mengatasi kesalahan pemuatan gambar?**  
+Pastikan jalur file yang benar, kompatibilitas format, dan izin yang memadai.
+
 ## Sumber daya
 - [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - [Unduh Aspose.Imaging untuk .NET](https://releases.aspose.com/imaging/net/)

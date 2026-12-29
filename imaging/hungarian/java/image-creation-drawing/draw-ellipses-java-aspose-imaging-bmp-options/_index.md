@@ -164,20 +164,20 @@ Következő lépésként érdemes lehet megfontolni a könyvtár által biztosí
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging?**
-   - Egy hatékony Java könyvtár haladó képfeldolgozási feladatokhoz.
-   
-2. **Hogyan telepíthetem az Aspose.Imaging-et a projektemhez?**
-   - Használj Mavent vagy Gradle-t, vagy töltsd le közvetlenül a hivatalos oldalról.
-   
-3. **Használhatom az Aspose.Imaging-et kereskedelmi projektekhez?**
-   - Igen, hosszú távú kereskedelmi célú felhasználáshoz engedély szükséges.
+**Mi az Aspose.Imaging?**  
+Egy hatékony Java könyvtár haladó képfeldolgozási feladatokhoz.
 
-4. **Milyen gyakori problémák merülnek fel a Java képfeldolgozásával kapcsolatban?**
-   - Megfelelő erőforrás-kezelés nélkül memóriaszivárgás és lassú teljesítmény léphet fel.
+**Hogyan telepíthetem az Aspose.Imaging-et a projektemhez?**  
+Használj Mavent vagy Gradle-t, vagy töltsd le közvetlenül a hivatalos oldalról.
 
-5. **Hogyan optimalizálhatom a képeket webes használatra?**
-   - Az Aspose.Imaging segítségével állíthatja be a felbontást és hatékonyan tömörítheti a képeket.
+**Használhatom az Aspose.Imaging-et kereskedelmi projektekhez?**  
+Igen, hosszú távú kereskedelmi célú felhasználáshoz engedély szükséges.
+
+**Milyen gyakori problémák merülnek fel a Java képfeldolgozásával kapcsolatban?**  
+Megfelelő erőforrás-kezelés nélkül memóriaszivárgás és lassú teljesítmény léphet fel.
+
+**Hogyan optimalizálhatom a képeket webes használatra?**  
+Az Aspose.Imaging segítségével állíthatja be a felbontást és hatékonyan tömörítheti a képeket.
 
 ## Erőforrás
 

@@ -167,22 +167,6 @@ for (TiffFrame frame : frames) {
 ### ขั้นตอนต่อไป
 สำรวจความสามารถเพิ่มเติม—เช่น การปรับขนาด, การครอป, หรือการใช้ฟิลเตอร์—โดยเยี่ยมชม [official documentation](https://reference.aspose.com/imaging/java/). ทดลองใช้รูปแบบผลลัพธ์อื่น ๆ (PNG, BMP) เพื่อขยายชุดเครื่องมือของคุณ.
 
-## ส่วนคำถามที่พบบ่อย
-- **What is a multi‑frame TIFF?**  
-  TIFF แบบหลายเฟรมมีหลายภาพภายในไฟล์เดียว, มักใช้เก็บลำดับเช่นการสแกนหรือแอนิเมชัน.  
-
-- **Can I convert other image formats using Aspose.Imaging?**  
-  ใช่, Aspose.Imaging รองรับ PNG, BMP, GIF, และรูปแบบอื่น ๆ อีกมาก.  
-
-- **What are the system requirements for running Aspose.Imaging?**  
-  ตรวจสอบให้แน่ใจว่ามี Java ติดตั้งและ IDE ของคุณตั้งค่าให้ใช้ Maven หรือ Gradle ตามต้องการ.  
-
-- **How do I handle large TIFF files?**  
-  ใช้ try‑with‑resources เพื่อจัดการหน่วยความจำและประมวลผลภาพเป็นชิ้น ๆ หากจำเป็น.  
-
-- **Is there support for additional image manipulations with Aspose.Imaging?**  
-  แน่นอน—คุณสามารถปรับขนาด, ครอป, ใส่ฟิลเตอร์, และอื่น ๆ ได้.
-
 ## คำถามที่พบบ่อย
 
 **Q: Does the Maven dependency include native libraries?**  
@@ -199,6 +183,21 @@ A: แต่ละ `TiffFrame` มีเมธอด `getMetadata()` ที่�
 
 **Q: What if the TIFF uses compression (LZW, CCITT)?**  
 A: Aspose.Imaging จะทำการดีคอมเพรสสก์แบบ TIFF ที่รองรับโดยอัตโนมัติในระหว่างการโหลด.
+
+- **What is a multi‑frame TIFF?**  
+  TIFF แบบหลายเฟรมมีหลายภาพภายในไฟล์เดียว, มักใช้เก็บลำดับเช่นการสแกนหรือแอนิเมชัน.  
+
+- **Can I convert other image formats using Aspose.Imaging?**  
+  ใช่, Aspose.Imaging รองรับ PNG, BMP, GIF, และรูปแบบอื่น ๆ อีกมาก.  
+
+- **What are the system requirements for running Aspose.Imaging?**  
+  ตรวจสอบให้แน่ใจว่ามี Java ติดตั้งและ IDE ของคุณตั้งค่าให้ใช้ Maven หรือ Gradle ตามต้องการ.  
+
+- **How do I handle large TIFF files?**  
+  ใช้ try‑with‑resources เพื่อจัดการหน่วยความจำและประมวลผลภาพเป็นชิ้น ๆ หากจำเป็น.  
+
+- **Is there support for additional image manipulations with Aspose.Imaging?**  
+  แน่นอน—คุณสามารถปรับขนาด, ครอป, ใส่ฟิลเตอร์, และอื่น ๆ ได้.
 
 ## แหล่งข้อมูล
 - [เอกสาร Aspose.Imaging](https://reference.aspose.com/imaging/java/)  

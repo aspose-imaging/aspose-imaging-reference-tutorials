@@ -122,20 +122,21 @@ Utforska ytterligare funktioner i Aspose.Imaging-biblioteket eller utöka den h�
 Redo att börja konvertera? Gå till [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/net/) för mer detaljerad information!
 
 ## FAQ-sektion
-1. **Kan jag konvertera andra bildformat med Aspose.Imaging?**
-   - Ja, Aspose.Imaging stöder olika raster- och vektorformat utöver GIF-filer.
 
-2. **Finns det en gräns för hur många bilder jag kan konvertera samtidigt?**
-   - Det finns ingen specifik gräns, men prestandan kan variera beroende på systemresurser.
+**Kan jag konvertera andra bildformat med Aspose.Imaging?**  
+Ja, Aspose.Imaging stöder olika raster- och vektorformat utöver GIF-filer.
 
-3. **Hur hanterar jag licensiering för kommersiella projekt?**
-   - Skaffa en kommersiell licens från Asposes köpsida för att ta bort eventuella utvärderingsbegränsningar.
+**Finns det en gräns för hur många bilder jag kan konvertera samtidigt?**  
+Det finns ingen specifik gräns, men prestandan kan variera beroende på systemresurser.
 
-4. **Vad händer om min PDF-utdata inte är som förväntat?**
-   - Dubbelkolla din `PdfOptions` inställningar och se till att inmatningsbildens kvalitet uppfyller dina krav.
+**Hur hanterar jag licensiering för kommersiella projekt?**  
+Skaffa en kommersiell licens från Asposes köpsida för att ta bort eventuella utvärderingsbegränsningar.
 
-5. **Kan jag automatisera den här processen för batchkonverteringar?**
-   - Absolut, du kan loopa igenom flera bilder i en katalog för att utföra batchbearbetning.
+**Vad händer om min PDF-utdata inte är som förväntat?**  
+Dubbelkolla din `PdfOptions` inställningar och se till att inmatningsbildens kvalitet uppfyller dina krav.
+
+**Kan jag automatisera den här processen för batchkonverteringar?**  
+Absolut, du kan loopa igenom flera bilder i en katalog för att utföra batchbearbetning.
 
 ## Resurser
 - [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/net/)

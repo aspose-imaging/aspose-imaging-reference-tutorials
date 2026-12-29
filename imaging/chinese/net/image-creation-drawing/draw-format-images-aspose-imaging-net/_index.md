@@ -137,16 +137,20 @@ image.Save();
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Imaging？**
-   - 用于 .NET 应用程序中图像处理的强大库。
-2. **如何安装 Aspose.Imaging for .NET？**
-   - 使用 NuGet 包管理器、.NET CLI 或包管理器控制台，如上所示。
-3. **我可以免费使用 Aspose.Imaging 吗？**
-   - 是的，试用版可用，但功能有限。
-4. **Aspose.Imaging 支持哪些图像格式？**
-   - 它支持多种格式，包括 BMP、PNG、JPEG 等。
-5. **如何优化处理图像时的性能？**
-   - 遵循内存管理的最佳实践并考虑使用并行编程技术。
+**什么是 Aspose.Imaging？**  
+用于 .NET 应用程序中图像处理的强大库。
+
+**如何安装 Aspose.Imaging for .NET？**  
+使用 NuGet 包管理器、.NET CLI 或包管理器控制台，如上所示。
+
+**我可以免费使用 Aspose.Imaging 吗？**  
+是的，试用版可用，但功能有限。
+
+**Aspose.Imaging 支持哪些图像格式？**  
+它支持多种格式，包括 BMP、PNG、JPEG 等。
+
+**如何优化处理图像时的性能？**  
+遵循内存管理的最佳实践并考虑使用并行编程技术。
 
 ## 资源
 - [Aspose.Imaging .NET文档](https://reference.aspose.com/imaging/net/)

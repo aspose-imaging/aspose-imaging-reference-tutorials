@@ -199,17 +199,17 @@ Next steps? Try integrating these features into a sample project or explore addi
 
 ## FAQ Section
 
-**1. How do I handle missing fonts in custom directories?**
-- Ensure all required fonts are present in the specified folder; otherwise, text rendering may not occur as expected.
+**1. How do I handle missing fonts in custom directories?**  
+Ensure all required fonts are present in the specified folder; otherwise, text rendering may not occur as expected.
 
-**2. Can I export SVG files directly using Aspose.Imaging?**
-- Yes, Aspose.Imaging supports direct conversion from SVG to PNG and other formats.
+**2. Can I export SVG files directly using Aspose.Imaging?**  
+Yes, Aspose.Imaging supports direct conversion from SVG to PNG and other formats.
 
-**3. What if my PNG output appears distorted after conversion?**
-- Check vector rasterization settings like page dimensions and resolution; adjust them to match the original file's scale.
+**3. What if my PNG output appears distorted after conversion?**  
+Check vector rasterization settings like page dimensions and resolution; adjust them to match the original file's scale.
 
-**4. Is it possible to use multiple custom fonts in a single project?**
-- Yes, Aspose.Imaging allows specifying different font folders for various needs within your application.
+**4. Is it possible to use multiple custom fonts in a single project?**  
+Yes, Aspose.Imaging allows specifying different font folders for various needs within your application.
 
-**5. What should I do if my exported PNG files appear blurry or pixelated?**
-- Increase the resolution settings in `PngOptions` to enhance image clarity.
+**5. What should I do if my exported PNG files appear blurry or pixelated?**  
+Increase the resolution settings in `PngOptions` to enhance image clarity.

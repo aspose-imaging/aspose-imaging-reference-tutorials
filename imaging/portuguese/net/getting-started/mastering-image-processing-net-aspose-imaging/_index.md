@@ -161,11 +161,15 @@ Agora você domina os conceitos básicos do Aspose.Imaging for .NET para carrega
 - Explore recursos adicionais do Aspose.Imaging para casos de uso mais avançados.
 Pronto para aprimorar suas habilidades? Mergulhe no abrangente [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/net/) para mais insights e exemplos.
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Imaging e por que devo usá-lo?**
-   - Aspose.Imaging fornece uma biblioteca robusta para processamento de imagens em aplicativos .NET, oferecendo recursos como conversão de formato, manipulação e otimização.
-2. **Como lidar com diferentes formatos de arquivo com o Aspose.Imaging?**
-   - Use classes específicas (por exemplo, `OdImage`) para verificar e processar vários tipos de arquivos adequadamente.
-3. **Posso usar o Aspose.Imaging para processamento em lote de imagens?**
-   - Sim, você pode automatizar o carregamento, o processamento e o salvamento de várias imagens em um loop ou usando tarefas paralelas.
-4. **Quais são as melhores práticas para gerenciamento de memória com o Aspose.Imaging?**
-   - Descarte objetos de imagem imediatamente após o uso para liberar recursos.
+
+**O que é Aspose.Imaging e por que devo usá-lo?**  
+Aspose.Imaging fornece uma biblioteca robusta para processamento de imagens em aplicativos .NET, oferecendo recursos como conversão de formato, manipulação e otimização.
+
+**Como lidar com diferentes formatos de arquivo com o Aspose.Imaging?**  
+Use classes específicas (por exemplo, `OdImage`) para verificar e processar vários tipos de arquivos adequadamente.
+
+**Posso usar o Aspose.Imaging para processamento em lote de imagens?**  
+Sim, você pode automatizar o carregamento, o processamento e o salvamento de várias imagens em um loop ou usando tarefas paralelas.
+
+**Quais são as melhores práticas para gerenciamento de memória com o Aspose.Imaging?**  
+Descarte objetos de imagem imediatamente após o uso para liberar recursos.

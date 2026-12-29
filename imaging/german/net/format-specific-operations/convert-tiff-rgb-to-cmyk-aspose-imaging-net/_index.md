@@ -118,16 +118,21 @@ Sie haben gelernt, wie Sie TIFF-RGB-Bilder mit Aspose.Imaging für .NET in CMYK 
 **Nächste Schritte**: Versuchen Sie, andere Bildformate zu konvertieren, oder experimentieren Sie mit verschiedenen Farbräumen innerhalb der Bibliothek.
 
 ## FAQ-Bereich
-1. **Was ist, wenn meine TIFF-Datei nicht konvertiert wird?**
-   - Stellen Sie sicher, dass es nicht durch eine andere Anwendung gesperrt ist und Sie über Lese./Schreibberechtigungen verfügen.
-2. **Kann ich mehrere Bilder gleichzeitig konvertieren?**
-   - Ja, verwenden Sie Schleifen für eine effiziente Stapelverarbeitung.
-3. **Ist Aspose.Imaging für die kommerzielle Nutzung kostenlos?**
-   - Eine Testversion ist verfügbar. Für die langfristige kommerzielle Nutzung ist der Erwerb einer Lizenz erforderlich.
-4. **Wie gehe ich mit Farbprofilen bei der Konvertierung um?**
-   - Die Bibliothek verarbeitet grundlegende Konvertierungen. Erweiterte Profile erfordern möglicherweise eine zusätzliche Konfiguration.
-5. **Welche Einschränkungen gibt es bei der kostenlosen Aspose.Imaging-Version?**
-   - Die Funktionalität kann eingeschränkt sein und auf den Bildern können Wasserzeichen erscheinen.
+
+**Was ist, wenn meine TIFF-Datei nicht konvertiert wird?**  
+Stellen Sie sicher, dass es nicht durch eine andere Anwendung gesperrt ist und Sie über Lese./Schreibberechtigungen verfügen.
+
+**Kann ich mehrere Bilder gleichzeitig konvertieren?**  
+Ja, verwenden Sie Schleifen für eine effiziente Stapelverarbeitung.
+
+**Ist Aspose.Imaging für die kommerzielle Nutzung kostenlos?**  
+Eine Testversion ist verfügbar. Für die langfristige kommerzielle Nutzung ist der Erwerb einer Lizenz erforderlich.
+
+**Wie gehe ich mit Farbprofilen bei der Konvertierung um?**  
+Die Bibliothek verarbeitet grundlegende Konvertierungen. Erweiterte Profile erfordern möglicherweise eine zusätzliche Konfiguration.
+
+**Welche Einschränkungen gibt es bei der kostenlosen Aspose.Imaging-Version?**  
+Die Funktionalität kann eingeschränkt sein und auf den Bildern können Wasserzeichen erscheinen.
 
 ## Ressourcen
 - [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/net/)

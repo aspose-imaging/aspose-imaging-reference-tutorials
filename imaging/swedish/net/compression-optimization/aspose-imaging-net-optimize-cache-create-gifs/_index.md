@@ -167,20 +167,20 @@ Utforska fler funktioner som erbjuds av Aspose.Imaging i deras [officiell dokume
 
 ## FAQ-sektion
 
-1. **Vad är fördelen med att använda cacheoptimering?**
-   - Cacheoptimering minskar disk- och minnesanvändning, vilket förbättrar prestandan under bildbehandlingsuppgifter.
-   
-2. **Kan jag skapa GIF-bilder med fler än 256 färger?**
-   - Även om du kan definiera en anpassad palett med upp till 256 färger i Aspose.Imaging för .NET, är det avgörande att balansera kvalitet och filstorlek.
+**Vad är fördelen med att använda cacheoptimering?**  
+Cacheoptimering minskar disk- och minnesanvändning, vilket förbättrar prestandan under bildbehandlingsuppgifter.
 
-3. **Hur hanterar jag storskalig bildbehandling effektivt?**
-   - Använd cacheinställningar för att hantera resursallokering effektivt och överväg batchbearbetningstekniker.
+**Kan jag skapa GIF-bilder med fler än 256 färger?**  
+Även om du kan definiera en anpassad palett med upp till 256 färger i Aspose.Imaging för .NET, är det avgörande att balansera kvalitet och filstorlek.
 
-4. **Finns det någon support tillgänglig om jag stöter på problem med Aspose.Imaging?**
-   - Ja, du kan få hjälp på [Aspose Supportforum](https://forum.aspose.com/c/imaging/14).
+**Hur hanterar jag storskalig bildbehandling effektivt?**  
+Använd cacheinställningar för att hantera resursallokering effektivt och överväg batchbearbetningstekniker.
 
-5. **Vilka är några bästa metoder för att använda anpassade paletter i GIF-filer?**
-   - Välj färger som stämmer väl överens med dina designmål och testa olika kombinationer för att uppnå optimala resultat.
+**Finns det någon support tillgänglig om jag stöter på problem med Aspose.Imaging?**  
+Ja, du kan få hjälp på [Aspose Supportforum](https://forum.aspose.com/c/imaging/14).
+
+**Vilka är några bästa metoder för att använda anpassade paletter i GIF-filer?**  
+Välj färger som stämmer väl överens med dina designmål och testa olika kombinationer för att uppnå optimala resultat.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Imaging .NET-dokumentation](https://reference.aspose.com/imaging/net/)

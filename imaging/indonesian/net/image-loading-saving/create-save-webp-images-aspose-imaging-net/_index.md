@@ -162,20 +162,20 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Terapkan teknik-teknik in
 
 ## Bagian FAQ
 
-1. **Apa itu WebP, dan mengapa menggunakannya?**
-   - WebP adalah format gambar modern yang menyediakan kompresi superior untuk gambar di web tanpa mengorbankan kualitas.
+**Apa itu WebP, dan mengapa menggunakannya?**  
+WebP adalah format gambar modern yang menyediakan kompresi superior untuk gambar di web tanpa mengorbankan kualitas.
 
-2. **Bagaimana cara menginstal Aspose.Imaging untuk .NET?**
-   - Gunakan .NET CLI atau Konsol Manajer Paket untuk menambahkan paket ke proyek Anda.
+**Bagaimana cara menginstal Aspose.Imaging untuk .NET?**  
+Gunakan .NET CLI atau Konsol Manajer Paket untuk menambahkan paket ke proyek Anda.
 
-3. **Dapatkah saya menggunakan Aspose.Imaging secara gratis?**
-   - Ya, Anda dapat memulai dengan uji coba gratis dan menjelajahi fitur-fiturnya.
+**Dapatkah saya menggunakan Aspose.Imaging secara gratis?**  
+Ya, Anda dapat memulai dengan uji coba gratis dan menjelajahi fitur-fiturnya.
 
-4. **Apa petunjuk ukuran buffer dalam opsi WebP?**
-   - Ia mengontrol penggunaan memori selama pemrosesan gambar, membantu mengoptimalkan kinerja.
+**Apa petunjuk ukuran buffer dalam opsi WebP?**  
+Ia mengontrol penggunaan memori selama pemrosesan gambar, membantu mengoptimalkan kinerja.
 
-5. **Bagaimana cara memecahkan masalah saat membuat gambar?**
-   - Periksa jalur direktori, pastikan memori cukup, dan sesuaikan ukuran buffer sesuai kebutuhan.
+**Bagaimana cara memecahkan masalah saat membuat gambar?**  
+Periksa jalur direktori, pastikan memori cukup, dan sesuaikan ukuran buffer sesuai kebutuhan.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

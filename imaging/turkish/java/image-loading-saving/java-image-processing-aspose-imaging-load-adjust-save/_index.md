@@ -188,20 +188,20 @@ Artık Aspose.Imaging ile Java görüntü işlemenin temellerine hakim oldunuz. 
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging'in ücretsiz deneme sürümünü nasıl edinebilirim?**
-   - Ziyaret edin [ücretsiz deneme sayfası](https://releases.aspose.com/imaging/java/) Başlamak için.
-   
-2. **TIFF dışındaki formatlardaki görüntüleri işleyebilir miyim?**
-   - Evet, Aspose.Imaging çeşitli görüntü formatlarını destekler.
+**Aspose.Imaging'in ücretsiz deneme sürümünü nasıl edinebilirim?**  
+Ziyaret edin [ücretsiz deneme sayfası](https://releases.aspose.com/imaging/java/) Başlamak için.
 
-3. **Resim yüklerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Dosya yollarının doğru olduğundan ve izinlerin düzgün ayarlandığından emin olun.
+**TIFF dışındaki formatlardaki görüntüleri işleyebilir miyim?**  
+Evet, Aspose.Imaging çeşitli görüntü formatlarını destekler.
 
-4. **Aspose.Imaging kullanarak parlaklığı nasıl ayarlarım?**
-   - Kullanın `adjustBrightness()` bir yöntem üzerinde `RasterImage`.
+**Resim yüklerken karşılaşılan yaygın sorunlar nelerdir?**  
+Dosya yollarının doğru olduğundan ve izinlerin düzgün ayarlandığından emin olun.
 
-5. **Daha detaylı dokümanları nerede bulabilirim?**
-   - Başvurun [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/java/).
+**Aspose.Imaging kullanarak parlaklığı nasıl ayarlarım?**  
+Kullanın `adjustBrightness()` bir yöntem üzerinde `RasterImage`.
+
+**Daha detaylı dokümanları nerede bulabilirim?**  
+Başvurun [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/java/).
 
 ## Kaynaklar
 

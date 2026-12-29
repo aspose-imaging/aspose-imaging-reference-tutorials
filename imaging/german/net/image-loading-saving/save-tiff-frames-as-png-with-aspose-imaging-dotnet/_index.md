@@ -155,20 +155,20 @@ Machen Sie den nächsten Schritt und beginnen Sie noch heute mit der Implementie
 
 ## FAQ-Bereich
 
-1. **Kann ich Frames in anderen Formaten speichern?**
-   - Ja, Aspose.Imaging unterstützt eine Vielzahl von Formaten wie JPEG, BMP, GIF usw. unter Verwendung ihrer jeweiligen `ImageOptions`.
+**Kann ich Frames in anderen Formaten speichern?**  
+Ja, Aspose.Imaging unterstützt eine Vielzahl von Formaten wie JPEG, BMP, GIF usw. unter Verwendung ihrer jeweiligen `ImageOptions`.
 
-2. **Was ist, wenn meine TIFF-Datei zu groß ist?**
-   - Erwägen Sie, das Bild in kleineren Teilen zu verarbeiten oder die Speichereinstellungen Ihrer Umgebung zu optimieren.
+**Was ist, wenn meine TIFF-Datei zu groß ist?**  
+Erwägen Sie, das Bild in kleineren Teilen zu verarbeiten oder die Speichereinstellungen Ihrer Umgebung zu optimieren.
 
-3. **Gibt es einen Leistungsunterschied zwischen verschiedenen .NET-Versionen bei der Verwendung von Aspose.Imaging?**
-   - Die Leistung kann variieren. Um die beste Konfiguration zu ermitteln, wird ein Test an Ihrem spezifischen Setup empfohlen.
+**Gibt es einen Leistungsunterschied zwischen verschiedenen .NET-Versionen bei der Verwendung von Aspose.Imaging?**  
+Die Leistung kann variieren. Um die beste Konfiguration zu ermitteln, wird ein Test an Ihrem spezifischen Setup empfohlen.
 
-4. **Wie gehe ich mit TIFF-Dateien mit eingebetteten Farbprofilen um?**
-   - Aspose.Imaging behält Farbprofile während der Verarbeitung bei, sodass sie in gespeicherten PNGs erhalten bleiben sollten.
+**Wie gehe ich mit TIFF-Dateien mit eingebetteten Farbprofilen um?**  
+Aspose.Imaging behält Farbprofile während der Verarbeitung bei, sodass sie in gespeicherten PNGs erhalten bleiben sollten.
 
-5. **Kann ich diese Bibliothek für Webanwendungen verwenden?**
-   - Ja, Aspose.Imaging kann in ASP.NET-Projekten verwendet werden, um eine ordnungsgemäße serverseitige Verarbeitung der Bilddaten sicherzustellen.
+**Kann ich diese Bibliothek für Webanwendungen verwenden?**  
+Ja, Aspose.Imaging kann in ASP.NET-Projekten verwendet werden, um eine ordnungsgemäße serverseitige Verarbeitung der Bilddaten sicherzustellen.
 
 ## Ressourcen
 

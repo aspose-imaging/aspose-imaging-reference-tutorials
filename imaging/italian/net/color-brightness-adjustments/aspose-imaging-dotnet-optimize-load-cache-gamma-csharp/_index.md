@@ -190,20 +190,20 @@ Utilizzando Aspose.Imaging per .NET, hai imparato a caricare e memorizzare nella
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Imaging per .NET?**
-   - Una potente libreria per l'elaborazione delle immagini nelle applicazioni .NET, che offre un'ampia gamma di funzionalità, tra cui caricamento, memorizzazione nella cache, modifica e salvataggio delle immagini.
+**Che cos'è Aspose.Imaging per .NET?**  
+Una potente libreria per l'elaborazione delle immagini nelle applicazioni .NET, che offre un'ampia gamma di funzionalità, tra cui caricamento, memorizzazione nella cache, modifica e salvataggio delle immagini.
 
-2. **In che modo la memorizzazione nella cache migliora le prestazioni?**
-   - La memorizzazione nella cache memorizza i dati delle immagini nella memoria, riducendo la necessità di ricaricarli dal disco agli accessi successivi e velocizzando così le operazioni.
+**In che modo la memorizzazione nella cache migliora le prestazioni?**  
+La memorizzazione nella cache memorizza i dati delle immagini nella memoria, riducendo la necessità di ricaricarli dal disco agli accessi successivi e velocizzando così le operazioni.
 
-3. **Posso regolare le impostazioni gamma per le immagini in scala di grigi?**
-   - Sì, anche se le modifiche interesseranno principalmente i canali RGB, puoi comunque regolare luminosità e contrasto secondo necessità.
+**Posso regolare le impostazioni gamma per le immagini in scala di grigi?**  
+Sì, anche se le modifiche interesseranno principalmente i canali RGB, puoi comunque regolare luminosità e contrasto secondo necessità.
 
-4. **Quali formati supporta Aspose.Imaging per il salvataggio dei file?**
-   - Supporta numerosi formati, tra cui JPEG, PNG, BMP, TIFF e altri.
+**Quali formati supporta Aspose.Imaging per il salvataggio dei file?**  
+Supporta numerosi formati, tra cui JPEG, PNG, BMP, TIFF e altri.
 
-5. **È disponibile una versione di prova gratuita per Aspose.Imaging?**
-   - Sì, puoi iniziare con un [prova gratuita](https://releases.aspose.com/imaging/net/) per esplorarne le caratteristiche prima dell'acquisto.
+**È disponibile una versione di prova gratuita per Aspose.Imaging?**  
+Sì, puoi iniziare con un [prova gratuita](https://releases.aspose.com/imaging/net/) per esplorarne le caratteristiche prima dell'acquisto.
 
 ## Risorse
 

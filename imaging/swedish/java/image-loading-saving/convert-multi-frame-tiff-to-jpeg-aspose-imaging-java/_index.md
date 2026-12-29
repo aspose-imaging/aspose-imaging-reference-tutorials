@@ -229,20 +229,20 @@ Redo att implementera den här lösningen? Testa den och se hur den förbättrar
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Imaging för Java?**  
-   Det är ett omfattande bibliotek utformat för robust bildbehandling i Java-applikationer, och stöder flera format inklusive TIFF och JPEG.
+**Vad är Aspose.Imaging för Java?**  
+Det är ett omfattande bibliotek utformat för robust bildbehandling i Java-applikationer, och stöder flera format inklusive TIFF och JPEG.
 
-2. **Kan jag konvertera andra bildformat med Aspose.Imaging?**  
-   Ja, Aspose.Imaging stöder ett brett utbud av format utöver bara TIFF och JPEG, till exempel PNG, BMP, GIF och mer.
+**Kan jag konvertera andra bildformat med Aspose.Imaging?**  
+Ja, Aspose.Imaging stöder ett brett utbud av format utöver bara TIFF och JPEG, till exempel PNG, BMP, GIF och mer.
 
-3. **Vilka systemkrav finns det för att använda Aspose.Imaging i Java?**  
-   Biblioteket kräver Java 8 eller senare för att fungera effektivt.
+**Vilka systemkrav finns det för att använda Aspose.Imaging i Java?**  
+Biblioteket kräver Java 8 eller senare för att fungera effektivt.
 
-4. **Hur hanterar jag stora TIFF-filer utan att stöta på minnesproblem?**  
-   Bearbeta en bildruta i taget och se till att din JVM har tillräckligt med heap-utrymme konfigurerat för att hantera större bilder effektivt.
+**Hur hanterar jag stora TIFF-filer utan att stöta på minnesproblem?**  
+Bearbeta en bildruta i taget och se till att din JVM har tillräckligt med heap-utrymme konfigurerat för att hantera större bilder effektivt.
 
-5. **Finns det stöd för batchbehandling av flera TIFF-filer?**  
-   Absolut! Du kan loopa igenom kataloger som innehåller flera TIFF-filer och tillämpa samma konverteringslogik på varje fil i tur och ordning.
+**Finns det stöd för batchbehandling av flera TIFF-filer?**  
+Absolut! Du kan loopa igenom kataloger som innehåller flera TIFF-filer och tillämpa samma konverteringslogik på varje fil i tur och ordning.
 
 ## Resurser
 

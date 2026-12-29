@@ -184,20 +184,20 @@ In this guide, we’ve explored how to load and resize DICOM images proportional
 
 ## FAQ Section
 
-1. **What is the best way to ensure high-quality image resizing?**
-   - Use methods like `AdaptiveResample` for better quality retention.
-   
-2. **How do I handle large DICOM files efficiently?**
-   - Manage memory carefully, use efficient loading/saving techniques, and consider batch processing.
+**What is the best way to ensure high-quality image resizing?**  
+Use methods like `AdaptiveResample` for better quality retention.
 
-3. **Can Aspose.Imaging resize images other than DICOM?**
-   - Yes, it supports various formats including JPEG, PNG, TIFF, etc.
+**How do I handle large DICOM files efficiently?**  
+Manage memory carefully, use efficient loading/saving techniques, and consider batch processing.
 
-4. **What are the licensing options for Aspose.Imaging?**
-   - Options include a free trial, temporary licenses for evaluation, and full purchase licenses.
+**Can Aspose.Imaging resize images other than DICOM?**  
+Yes, it supports various formats including JPEG, PNG, TIFF, etc.
 
-5. **Where can I find detailed documentation on Aspose.Imaging functions?**
-   - Visit [Aspose.Imaging Java Documentation](https://reference.aspose.com/imaging/java/).
+**What are the licensing options for Aspose.Imaging?**  
+Options include a free trial, temporary licenses for evaluation, and full purchase licenses.
+
+**Where can I find detailed documentation on Aspose.Imaging functions?**  
+Visit [Aspose.Imaging Java Documentation](https://reference.aspose.com/imaging/java/).
 
 ## Resources
 

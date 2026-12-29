@@ -184,20 +184,20 @@ In deze tutorial hebben we de basisprincipes behandeld van het laden, kopiëren 
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Imaging voor Java?**
-   - Volg de installatiehandleiding via Maven, Gradle of download deze direct.
+**Hoe installeer ik Aspose.Imaging voor Java?**  
+Volg de installatiehandleiding via Maven, Gradle of download deze direct.
 
-2. **Wat zijn enkele veelvoorkomende problemen bij het laden van TIFF-afbeeldingen?**
-   - Zorg ervoor dat de bestandspaden correct zijn en dat u uitzonderingen correct afhandelt om streamgerelateerde fouten te beheren.
+**Wat zijn enkele veelvoorkomende problemen bij het laden van TIFF-afbeeldingen?**  
+Zorg ervoor dat de bestandspaden correct zijn en dat u uitzonderingen correct afhandelt om streamgerelateerde fouten te beheren.
 
-3. **Kan ik meerdere frames tegelijk bewerken?**
-   - Ja, Aspose.Imaging ondersteunt batchverwerking van frames voor efficiënte verwerking.
+**Kan ik meerdere frames tegelijk bewerken?**  
+Ja, Aspose.Imaging ondersteunt batchverwerking van frames voor efficiënte verwerking.
 
-4. **Hoe optimaliseer ik de prestaties van grote afbeeldingen?**
-   - Maak gebruik van de streamingopties en geheugenefficiënte methoden die de bibliotheek biedt.
+**Hoe optimaliseer ik de prestaties van grote afbeeldingen?**  
+Maak gebruik van de streamingopties en geheugenefficiënte methoden die de bibliotheek biedt.
 
-5. **Waar kan ik meer documentatie vinden over het manipuleren van TIFF-frames?**
-   - Bezoek [Aspose.Imaging Java-documentatie](https://reference.aspose.com/imaging/java/) voor gedetailleerde handleidingen en API-referenties.
+**Waar kan ik meer documentatie vinden over het manipuleren van TIFF-frames?**  
+Bezoek [Aspose.Imaging Java-documentatie](https://reference.aspose.com/imaging/java/) voor gedetailleerde handleidingen en API-referenties.
 
 ## Bronnen
 

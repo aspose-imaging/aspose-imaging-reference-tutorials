@@ -129,16 +129,21 @@ Aprendió a convertir imágenes CMX a PNG con Aspose.Imaging para .NET. Esta gu�
 ¿Listo para probarlo tú mismo? ¡Implementa estos pasos en tu proyecto y observa los resultados!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo convertir otros formatos de imagen usando Aspose.Imaging?**
-   - Sí, Aspose.Imaging admite una amplia gama de formatos de imagen para la conversión.
-2. **¿Cómo puedo manejar imágenes grandes sin quedarme sin memoria?**
-   - Utilice técnicas de gestión de memoria eficientes y procese imágenes en lotes manejables.
-3. **¿Cuáles son los beneficios de convertir CMX a PNG?**
-   - PNG ofrece una mejor compresión y soporte de transparencia, lo que lo hace ideal para uso web.
-4. **¿Puedo automatizar tareas de procesamiento de imágenes utilizando Aspose.Imaging?**
-   - ¡Por supuesto! Aspose.Imaging está diseñado para automatizar flujos de trabajo complejos de procesamiento de imágenes.
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Imaging?**
-   - Visite la documentación oficial y los foros de soporte para obtener guías completas y asistencia de la comunidad.
+
+**¿Puedo convertir otros formatos de imagen usando Aspose.Imaging?**  
+Sí, Aspose.Imaging admite una amplia gama de formatos de imagen para la conversión.
+
+**¿Cómo puedo manejar imágenes grandes sin quedarme sin memoria?**  
+Utilice técnicas de gestión de memoria eficientes y procese imágenes en lotes manejables.
+
+**¿Cuáles son los beneficios de convertir CMX a PNG?**  
+PNG ofrece una mejor compresión y soporte de transparencia, lo que lo hace ideal para uso web.
+
+**¿Puedo automatizar tareas de procesamiento de imágenes utilizando Aspose.Imaging?**  
+¡Por supuesto! Aspose.Imaging está diseñado para automatizar flujos de trabajo complejos de procesamiento de imágenes.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.Imaging?**  
+Visite la documentación oficial y los foros de soporte para obtener guías completas y asistencia de la comunidad.
 
 ## Recursos
 - **Documentación**: [Referencia de Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

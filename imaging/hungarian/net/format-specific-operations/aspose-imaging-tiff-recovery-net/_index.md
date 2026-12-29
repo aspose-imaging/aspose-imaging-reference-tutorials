@@ -188,9 +188,11 @@ Az Aspose.Imaging használatában szerzett ismereteid további fejlesztéséhez 
 
 ## GYIK szekció
 
-1. **Hogyan tudom beállítani az Aspose.Imaging-et .NET-hez?**
-   - Telepítse a NuGet csomagkezelőn keresztül, vagy használja a .NET parancssori felületet (CLI) a következővel: `dotnet add package Aspose.Imaging`.
-2. **Vissza tudom állítani bármilyen sérült TIFF fájlt az Aspose.Imaging segítségével?**
-   - Bár az Aspose.Imaging hatékony módszer, hatékonysága a sérülés mértékétől és jellegétől függően változhat.
-3. **Szükséges licenc az Aspose.Imaging használatához?**
-   - A nem értékelési célú funkciókhoz próbalicenc vagy teljes vásárlás szükséges.
+**Hogyan tudom beállítani az Aspose.Imaging-et .NET-hez?**  
+Telepítse a NuGet csomagkezelőn keresztül, vagy használja a .NET parancssori felületet (CLI) a következővel: `dotnet add package Aspose.Imaging`.
+
+**Vissza tudom állítani bármilyen sérült TIFF fájlt az Aspose.Imaging segítségével?**  
+Bár az Aspose.Imaging hatékony módszer, hatékonysága a sérülés mértékétől és jellegétől függően változhat.
+
+**Szükséges licenc az Aspose.Imaging használatához?**  
+A nem értékelési célú funkciókhoz próbalicenc vagy teljes vásárlás szükséges.

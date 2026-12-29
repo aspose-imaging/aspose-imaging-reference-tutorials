@@ -162,20 +162,20 @@ Klaar om je vaardigheden verder te ontwikkelen? Implementeer deze technieken van
 
 ## FAQ-sectie
 
-1. **Wat is WebP en waarom zou u het gebruiken?**
-   - WebP is een modern afbeeldingsformaat dat superieure compressie biedt voor afbeeldingen op het web, zonder dat dit ten koste gaat van de kwaliteit.
+**Wat is WebP en waarom zou u het gebruiken?**  
+WebP is een modern afbeeldingsformaat dat superieure compressie biedt voor afbeeldingen op het web, zonder dat dit ten koste gaat van de kwaliteit.
 
-2. **Hoe installeer ik Aspose.Imaging voor .NET?**
-   - Gebruik de .NET CLI of Package Manager Console om het pakket aan uw project toe te voegen.
+**Hoe installeer ik Aspose.Imaging voor .NET?**  
+Gebruik de .NET CLI of Package Manager Console om het pakket aan uw project toe te voegen.
 
-3. **Kan ik Aspose.Imaging gratis gebruiken?**
-   - Ja, u kunt beginnen met een gratis proefperiode en de functies ervan verkennen.
+**Kan ik Aspose.Imaging gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proefperiode en de functies ervan verkennen.
 
-4. **Wat is buffergroottehint in WebP-opties?**
-   - Hiermee wordt het geheugengebruik tijdens de beeldverwerking geregeld en worden de prestaties geoptimaliseerd.
+**Wat is buffergroottehint in WebP-opties?**  
+Hiermee wordt het geheugengebruik tijdens de beeldverwerking geregeld en worden de prestaties geoptimaliseerd.
 
-5. **Hoe los ik problemen op bij het maken van afbeeldingen?**
-   - Controleer de directorypaden, zorg voor voldoende geheugen en pas indien nodig de buffergroottes aan.
+**Hoe los ik problemen op bij het maken van afbeeldingen?**  
+Controleer de directorypaden, zorg voor voldoende geheugen en pas indien nodig de buffergroottes aan.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Imaging .NET-documentatie](https://reference.aspose.com/imaging/net/)

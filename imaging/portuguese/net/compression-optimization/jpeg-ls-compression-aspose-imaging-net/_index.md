@@ -167,20 +167,20 @@ Agora você aprendeu a compactar imagens com JPEG-LS e convertê-las novamente p
 
 ## Seção de perguntas frequentes
 
-1. **O que é compactação JPEG-LS?**
-   - JPEG-LS é um padrão de compressão sem perdas e quase sem perdas usado para armazenamento de imagens de alta qualidade.
+**O que é compactação JPEG-LS?**  
+JPEG-LS é um padrão de compressão sem perdas e quase sem perdas usado para armazenamento de imagens de alta qualidade.
 
-2. **Como a redução de bits por canal afeta a qualidade da imagem?**
-   - Reduzir bits por canal diminui o tamanho do arquivo, mas pode levar a alguma degradação nos detalhes da imagem, dependendo do grau de redução.
+**Como a redução de bits por canal afeta a qualidade da imagem?**  
+Reduzir bits por canal diminui o tamanho do arquivo, mas pode levar a alguma degradação nos detalhes da imagem, dependendo do grau de redução.
 
-3. **Posso usar o Aspose.Imaging .NET com qualquer versão do .NET Framework?**
-   - Sim, desde que você esteja usando o .NET Core ou o .NET Framework 4.6 e superior.
+**Posso usar o Aspose.Imaging .NET com qualquer versão do .NET Framework?**  
+Sim, desde que você esteja usando o .NET Core ou o .NET Framework 4.6 e superior.
 
-4. **E se minhas imagens não forem compactadas corretamente?**
-   - Verifique os caminhos da imagem, garanta referências corretas à biblioteca e verifique suas configurações para compactação JPEG-LS.
+**E se minhas imagens não forem compactadas corretamente?**  
+Verifique os caminhos da imagem, garanta referências corretas à biblioteca e verifique suas configurações para compactação JPEG-LS.
 
-5. **Onde posso encontrar mais recursos no Aspose.Imaging?**
-   - Visite o [documentação oficial](https://reference.aspose.com/imaging/net/) ou fóruns para obter mais orientações.
+**Onde posso encontrar mais recursos no Aspose.Imaging?**  
+Visite o [documentação oficial](https://reference.aspose.com/imaging/net/) ou fóruns para obter mais orientações.
 
 ## Recursos
 

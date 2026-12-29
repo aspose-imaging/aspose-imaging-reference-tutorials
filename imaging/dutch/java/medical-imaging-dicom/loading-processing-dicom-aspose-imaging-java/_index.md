@@ -155,20 +155,20 @@ Als u verder wilt ontdekken wat Aspose.Imaging te bieden heeft, kunt u ook ander
 
 ## FAQ-sectie
 
-1. **Wat is een DICOM-bestand?**
-   - In een DICOM-bestand (Digital Imaging and Communications in Medicine) worden medische beeldinformatie en patiëntgegevens opgeslagen.
+**Wat is een DICOM-bestand?**  
+In een DICOM-bestand (Digital Imaging and Communications in Medicine) worden medische beeldinformatie en patiëntgegevens opgeslagen.
 
-2. **Waarom Otsu's methode gebruiken voor binarisatie?**
-   - Met de drempelwaarde van Otsu wordt automatisch een optimale globale drempelwaarde berekend, ideaal voor het scheiden van voorgrond en achtergrond.
+**Waarom Otsu's methode gebruiken voor binarisatie?**  
+Met de drempelwaarde van Otsu wordt automatisch een optimale globale drempelwaarde berekend, ideaal voor het scheiden van voorgrond en achtergrond.
 
-3. **Kan ik meerdere afbeeldingen tegelijk verwerken?**
-   - Ja, u kunt door mappen heen lussen en deze methoden toepassen op batchverwerking van afbeeldingen.
+**Kan ik meerdere afbeeldingen tegelijk verwerken?**  
+Ja, u kunt door mappen heen lussen en deze methoden toepassen op batchverwerking van afbeeldingen.
 
-4. **Hoe ga ik om met fouten in de beeldverwerking?**
-   - Implementeer try-catch-blokken in uw code om uitzonderingen op een elegante manier te beheren.
+**Hoe ga ik om met fouten in de beeldverwerking?**  
+Implementeer try-catch-blokken in uw code om uitzonderingen op een elegante manier te beheren.
 
-5. **Is Aspose.Imaging voor Java geschikt voor medische beeldvormingstoepassingen met een groot volume?**
-   - Absoluut! Het is geoptimaliseerd voor prestaties, waardoor het ideaal is voor het efficiënt verwerken van grote hoeveelheden afbeeldingen.
+**Is Aspose.Imaging voor Java geschikt voor medische beeldvormingstoepassingen met een groot volume?**  
+Absoluut! Het is geoptimaliseerd voor prestaties, waardoor het ideaal is voor het efficiënt verwerken van grote hoeveelheden afbeeldingen.
 
 ## Bronnen
 

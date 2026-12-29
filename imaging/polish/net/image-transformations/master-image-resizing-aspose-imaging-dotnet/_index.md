@@ -126,16 +126,21 @@ W tym przewodniku dowiedziałeś się, jak zmieniać rozmiar obrazów, korzystaj
 Jako kolejne kroki rozważ eksplorację innych funkcji Aspose.Imaging lub zagłębij się w techniki przetwarzania obrazu. Gotowy, aby to wypróbować? Zacznij od wdrożenia tego rozwiązania w małym projekcie i rozwijaj je od tego momentu!
 
 ## Sekcja FAQ
-1. **Na czym polega resampling Lanczosa?**
-   - Zaawansowany algorytm zmiany rozmiaru obrazów, który minimalizuje utratę jakości.
-2. **Czy mogę zmieniać rozmiary plików innych niż JPEG za pomocą Aspose.Imaging?**
-   - Tak, Aspose.Imaging obsługuje różne formaty, takie jak PNG, BMP i TIFF.
-3. **Czy istnieje ograniczenie wymiarów obrazu przy zmianie rozmiaru?**
-   - Nie ma konkretnego limitu, ale należy pamiętać o wykorzystaniu pamięci w przypadku bardzo dużych obrazów.
-4. **Jak radzić sobie z wyjątkami w kodzie?**
-   - Stosuj bloki try-catch w logice przetwarzania obrazu, aby sprawnie zarządzać błędami.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Imaging?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/imaging/net/) aby uzyskać kompleksowe przewodniki i przykłady.
+
+**Na czym polega resampling Lanczosa?**  
+Zaawansowany algorytm zmiany rozmiaru obrazów, który minimalizuje utratę jakości.
+
+**Czy mogę zmieniać rozmiary plików innych niż JPEG za pomocą Aspose.Imaging?**  
+Tak, Aspose.Imaging obsługuje różne formaty, takie jak PNG, BMP i TIFF.
+
+**Czy istnieje ograniczenie wymiarów obrazu przy zmianie rozmiaru?**  
+Nie ma konkretnego limitu, ale należy pamiętać o wykorzystaniu pamięci w przypadku bardzo dużych obrazów.
+
+**Jak radzić sobie z wyjątkami w kodzie?**  
+Stosuj bloki try-catch w logice przetwarzania obrazu, aby sprawnie zarządzać błędami.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Imaging?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/imaging/net/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - **Dokumentacja**: https://reference.aspose.com/imaging/net/

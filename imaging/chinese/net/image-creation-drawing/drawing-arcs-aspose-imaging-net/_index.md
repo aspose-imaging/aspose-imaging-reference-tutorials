@@ -154,20 +154,20 @@ image.Save();
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Imaging for .NET？**
-   - 它是一个综合的图像处理库，支持各种操作，包括绘制圆弧。
+**什么是 Aspose.Imaging for .NET？**  
+它是一个综合的图像处理库，支持各种操作，包括绘制圆弧。
 
-2. **我可以在 Linux 或 macOS 上使用 Aspose.Imaging 吗？**
-   - 是的，它是跨平台的，可以在任何支持 .NET Core 的环境中使用。
+**我可以在 Linux 或 macOS 上使用 Aspose.Imaging 吗？**  
+是的，它是跨平台的，可以在任何支持 .NET Core 的环境中使用。
 
-3. **如何管理 Aspose.Imaging 的许可？**
-   - 先免费试用，如有需要，请申请临时许可证。对于商业项目，请购买许可证。
+**如何管理 Aspose.Imaging 的许可？**  
+先免费试用，如有需要，请申请临时许可证。对于商业项目，请购买许可证。
 
-4. **Aspose.Imaging 支持哪些图像格式？**
-   - 它支持 BMP、PNG、JPEG、GIF、TIFF 等。
+**Aspose.Imaging 支持哪些图像格式？**  
+它支持 BMP、PNG、JPEG、GIF、TIFF 等。
 
-5. **使用 Aspose.Imaging 时如何优化性能？**
-   - 及时处理对象并遵循.NET 内存管理最佳实践。
+**使用 Aspose.Imaging 时如何优化性能？**  
+及时处理对象并遵循.NET 内存管理最佳实践。
 
 ## 资源
 

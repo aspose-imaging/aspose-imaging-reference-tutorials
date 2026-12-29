@@ -177,20 +177,20 @@ Ora hai le conoscenze necessarie per disegnare stringhe con diversi allineamenti
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Imaging per Java?**
-   - Una libreria per attività avanzate di elaborazione e manipolazione delle immagini nelle applicazioni Java.
+**Che cos'è Aspose.Imaging per Java?**  
+Una libreria per attività avanzate di elaborazione e manipolazione delle immagini nelle applicazioni Java.
 
-2. **Come posso modificare dinamicamente la dimensione del carattere?**
-   - Utilizzare valori diversi nel `fontSizes` array per adattare le dimensioni del testo in base alle esigenze.
+**Come posso modificare dinamicamente la dimensione del carattere?**  
+Utilizzare valori diversi nel `fontSizes` array per adattare le dimensioni del testo in base alle esigenze.
 
-3. **Posso usare font personalizzati con questo codice?**
-   - Sì, assicurati che i tuoi font personalizzati siano installati sul sistema o includili nelle risorse del progetto.
+**Posso usare font personalizzati con questo codice?**  
+Sì, assicurati che i tuoi font personalizzati siano installati sul sistema o includili nelle risorse del progetto.
 
-4. **Cosa succede se l'immagine risulta sfocata?**
-   - Controlla le impostazioni di risoluzione dell'immagine e assicurati che siano abilitate le opzioni di rendering di alta qualità.
+**Cosa succede se l'immagine risulta sfocata?**  
+Controlla le impostazioni di risoluzione dell'immagine e assicurati che siano abilitate le opzioni di rendering di alta qualità.
 
-5. **È possibile allineare il testo anche verticalmente?**
-   - Sebbene questo tutorial si concentri sull'allineamento orizzontale, esplora `StringFormatFlags` per funzionalità di formattazione aggiuntive.
+**È possibile allineare il testo anche verticalmente?**  
+Sebbene questo tutorial si concentri sull'allineamento orizzontale, esplora `StringFormatFlags` per funzionalità di formattazione aggiuntive.
 
 ## Risorse
 

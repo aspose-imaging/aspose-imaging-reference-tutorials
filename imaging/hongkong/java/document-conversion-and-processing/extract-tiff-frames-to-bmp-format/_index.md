@@ -116,42 +116,45 @@ try (TiffImage multiImage = (TiffImage) Image.load(dataDir + "sample.tiff"))
 
 ## 常見問答
 
-### Q1：什麼是 Aspose.Imaging for Java？
+### Q1: 什麼是 Aspose.Imaging for Java？
 
-A1：Aspose.Imaging for Java 是一個提供廣泛影像處理功能的 Java 函式庫，讓您能處理各種影像格式，並執行如轉換、編輯與操作等工作。
+A1: Aspose.Imaging for Java 是一個提供廣泛影像處理功能的 Java 函式庫，讓您能處理各種影像格式，並執行如轉換、編輯與操作等工作。
 
-### Q2：我可以在 Aspose.Imaging for Java 中使用不同的影像格式嗎？
+### Q2: 我可以在 Aspose.Imaging for Java 中使用不同的影像格式嗎？
 
-A2：是的，Aspose.Imaging for Java 支援多種影像格式，包括 TIFF、BMP、JPEG、PNG 等等，是影像相關任務的多功能工具。
+A2: 是的，Aspose.Imaging for Java 支援多種影像格式，包括 TIFF、BMP、JPEG、PNG 等等，是影像相關任務的多功能工具。
 
-### Q3：在哪裡可以找到 Aspose.Imaging for Java 的文件？
+### Q3: 在哪裡可以找到 Aspose.Imaging for Java 的文件？
 
-A3：您可在 **[here](https://reference.aspose.com/imaging/java/)** 找到 Aspose.Imaging for Java 的詳細文件。
+A3: 您可在 **[here](https://reference.aspose.com/imaging/java/)** 找到 Aspose.Imaging for Java 的詳細文件。
 
-### Q4：Aspose.Imaging for Java 有提供免費試用嗎？
+### Q4: Aspose.Imaging for Java 有提供免費試用嗎？
 
-A4：是的，您可在 **[here](https://releases.aspose.com/)** 取得 Aspose.Imaging for Java 的免費試用版。
+A4: 是的，您可在 **[here](https://releases.aspose.com/)** 取得 Aspose.Imaging for Java 的免費試用版。
 
-### Q5：如何取得 Aspose.Imaging for Java 的支援？
+### Q5: 如何取得 Aspose.Imaging for Java 的支援？
 
-A5：若有任何關於 Aspose.Imaging for Java 的問題、疑慮或需要支援，請前往支援論壇 **[here](https://forum.aspose.com/)**。
+A5: 若有任何關於 Aspose.Imaging for Java 的問題、疑慮或需要支援，請前往支援論壇 **[here](https://forum.aspose.com/)**。
 
-## 常見問題
+### Q6: 我可以使用相同方法將多頁 TIFF 轉換為其他格式（例如 PNG）嗎？
 
-**Q：我可以使用相同方法將多頁 TIFF 轉換為其他格式（例如 PNG）嗎？**  
-A：當然可以。將 `BmpOptions` 替換為相應的選項類別（例如 `PngOptions`），並在 `FileCreateSource` 路徑中調整檔案副檔名。
+A6: 當然可以。將 `BmpOptions` 替換為相應的選項類別（例如 `PngOptions`），並在 `FileCreateSource` 路徑中調整檔案副檔名。
 
-**Q：Aspose.Imaging 能處理壓縮的 TIFF（LZW、CCITT）嗎？**  
-A：可以，函式庫會在提取幀時自動解壓支援的 TIFF 壓縮方式。
+### Q7: Aspose.Imaging 能處理壓縮的 TIFF（LZW、CCITT）嗎？
 
-**Q：轉換為 BMP 時能保留 EXIF 中繼資料嗎？**  
-A：BMP 不支援 EXIF 中繼資料。若需保留中繼資料，請考慮轉換為支援的格式（如 PNG）或在轉換後手動複製中繼資料。
+A7: 可以，函式庫會在提取幀時自動解壓支援的 TIFF 壓縮方式。
 
-**Q：如何批次處理資料夾中的多個 TIFF 檔案？**  
-A：將上述程式碼包在迴圈中，遍歷目錄中的 `File` 物件，為每個檔案更新 `dataDir` 及來源檔名。
+### Q8: 轉換為 BMP 時能保留 EXIF 中繼資料嗎？
 
-**Q：商業部署需要什麼授權？**  
-A：生產環境需要付費的 Aspose.Imaging for Java 授權。開發期間可使用臨時試用授權。
+A8: BMP 不支援 EXIF 中繼資料。若需保留中繼資料，請考慮轉換為支援的格式（如 PNG）或在轉換後手動複製中繼資料。
+
+### Q9: 如何批次處理資料夾中的多個 TIFF 檔案？
+
+A9: 將上述程式碼包在迴圈中，遍歷目錄中的 `File` 物件，為每個檔案更新 `dataDir` 及來源檔名。
+
+### Q10: 商業部署需要什麼授權？
+
+A10: 生產環境需要付費的 Aspose.Imaging for Java 授權。開發期間可使用臨時試用授權。
 
 **最後更新：** 2026-05-03  
 **測試環境：** Aspose.Imaging for Java 24.12（撰寫時的最新版本）  

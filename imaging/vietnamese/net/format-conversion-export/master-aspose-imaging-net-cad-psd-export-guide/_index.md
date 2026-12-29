@@ -154,16 +154,21 @@ Với hướng dẫn này, bạn đã thành thạo việc tải và xuất các
 **Các bước tiếp theo**:Thử nghiệm các cấu hình khác nhau hoặc tích hợp các chức năng này vào các ứng dụng lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Imaging?**
-   - Sử dụng .NET CLI, Package Manager Console hoặc NuGet UI như mô tả ở trên.
-2. **Tôi có thể xuất tệp CAD sang các định dạng khác ngoài PSD không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng đầu ra khác nhau; hãy kiểm tra [Tài liệu Aspose](https://reference.aspose.com/imaging/net/) để biết thêm chi tiết.
-3. **Tôi phải làm gì nếu ứng dụng của tôi hết bộ nhớ?**
-   - Đảm bảo bạn loại bỏ các đối tượng bằng cách sử dụng `.Dispose()` và cân nhắc xử lý hình ảnh theo từng đợt nhỏ hơn.
-4. **Có giới hạn về kích thước tệp CAD mà tôi có thể xử lý không?**
-   - Xử lý các tệp lớn có thể cần nhiều bộ nhớ hơn; hãy tối ưu hóa khi cần dựa trên khả năng của hệ thống.
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Thăm nom [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14) để được hỗ trợ và tư vấn từ cộng đồng.
+
+**Làm thế nào để cài đặt Aspose.Imaging?**  
+Sử dụng .NET CLI, Package Manager Console hoặc NuGet UI như mô tả ở trên.
+
+**Tôi có thể xuất tệp CAD sang các định dạng khác ngoài PSD không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng đầu ra khác nhau; hãy kiểm tra [Tài liệu Aspose](https://reference.aspose.com/imaging/net/) để biết thêm chi tiết.
+
+**Tôi phải làm gì nếu ứng dụng của tôi hết bộ nhớ?**  
+Đảm bảo bạn loại bỏ các đối tượng bằng cách sử dụng `.Dispose()` và cân nhắc xử lý hình ảnh theo từng đợt nhỏ hơn.
+
+**Có giới hạn về kích thước tệp CAD mà tôi có thể xử lý không?**  
+Xử lý các tệp lớn có thể cần nhiều bộ nhớ hơn; hãy tối ưu hóa khi cần dựa trên khả năng của hệ thống.
+
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Thăm nom [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14) để được hỗ trợ và tư vấn từ cộng đồng.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá đầy đủ [Tài liệu Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

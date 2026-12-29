@@ -177,20 +177,20 @@ den här guiden har vi utforskat hur man laddar och ändrar storlek på DICOM-bi
 
 ## FAQ-sektion
 
-1. **Vilket är det bästa sättet att säkerställa högkvalitativ bildstorleksändring?**
-   - Använd metoder som `AdaptiveResample` för bättre kvalitetsbevarande.
-   
-2. **Hur hanterar jag stora DICOM-filer effektivt?**
-   - Hantera minne noggrant, använd effektiva laddnings./spartekniker och överväg batchbearbetning.
+**Vilket är det bästa sättet att säkerställa högkvalitativ bildstorleksändring?**  
+Använd metoder som `AdaptiveResample` för bättre kvalitetsbevarande.
 
-3. **Kan Aspose.Imaging ändra storlek på andra bilder än DICOM?**
-   - Ja, den stöder olika format inklusive JPEG, PNG, TIFF, etc.
+**Hur hanterar jag stora DICOM-filer effektivt?**  
+Hantera minne noggrant, använd effektiva laddnings./spartekniker och överväg batchbearbetning.
 
-4. **Vilka licensalternativ finns det för Aspose.Imaging?**
-   - Alternativen inkluderar en gratis provperiod, tillfälliga licenser för utvärdering och fullständiga köplicenser.
+**Kan Aspose.Imaging ändra storlek på andra bilder än DICOM?**  
+Ja, den stöder olika format inklusive JPEG, PNG, TIFF, etc.
 
-5. **Var kan jag hitta detaljerad dokumentation om Aspose.Imaging-funktioner?**
-   - Besök [Aspose.Imaging Java-dokumentation](https://reference.aspose.com/imaging/java/).
+**Vilka licensalternativ finns det för Aspose.Imaging?**  
+Alternativen inkluderar en gratis provperiod, tillfälliga licenser för utvärdering och fullständiga köplicenser.
+
+**Var kan jag hitta detaljerad dokumentation om Aspose.Imaging-funktioner?**  
+Besök [Aspose.Imaging Java-dokumentation](https://reference.aspose.com/imaging/java/).
 
 ## Resurser
 

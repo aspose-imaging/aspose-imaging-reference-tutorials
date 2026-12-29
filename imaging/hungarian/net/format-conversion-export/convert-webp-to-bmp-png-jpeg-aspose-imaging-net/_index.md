@@ -147,20 +147,20 @@ Készen állsz kipróbálni? Implementáld ezeket a megoldásokat, és nézd meg
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Imaging .NET-et?**
-   - Ez egy hatékony könyvtár a .NET alkalmazásokban található képek kezelésére és manipulálására, széleskörű formátumtámogatást kínálva, beleértve a konverziókat is.
+**Mire használják az Aspose.Imaging .NET-et?**  
+Ez egy hatékony könyvtár a .NET alkalmazásokban található képek kezelésére és manipulálására, széleskörű formátumtámogatást kínálva, beleértve a konverziókat is.
 
-2. **Konvertálhatok nagy mennyiségű WebP fájlt ezzel a módszerrel?**
-   - Igen, automatizálhatja a folyamatot ciklusokon belül, hogy hatékonyan kezelhessen több fájlt.
+**Konvertálhatok nagy mennyiségű WebP fájlt ezzel a módszerrel?**  
+Igen, automatizálhatja a folyamatot ciklusokon belül, hogy hatékonyan kezelhessen több fájlt.
 
-3. **Az Aspose.Imaging kompatibilis az összes .NET verzióval?**
-   - Támogatja mind a .NET Framework, mind a .NET Core/5+ rendszereket, így sokoldalúan használható különféle projektkörnyezetekben.
+**Az Aspose.Imaging kompatibilis az összes .NET verzióval?**  
+Támogatja mind a .NET Framework, mind a .NET Core/5+ rendszereket, így sokoldalúan használható különféle projektkörnyezetekben.
 
-4. **Milyen előnyei vannak a WebP JPEG vagy PNG formátumba konvertálásának?**
-   - Ezek a formátumok szélesebb körű kompatibilitást kínálnak a platformok és alkalmazások között, javítva az akadálymentességet.
+**Milyen előnyei vannak a WebP JPEG vagy PNG formátumba konvertálásának?**  
+Ezek a formátumok szélesebb körű kompatibilitást kínálnak a platformok és alkalmazások között, javítva az akadálymentességet.
 
-5. **Hogyan kezelhetem a képkonvertálás során fellépő hibákat?**
-   - Implementálj try-catch blokkokat a konverziós kódod köré a kivételek kezelése és a hatékony hibaelhárítás érdekében.
+**Hogyan kezelhetem a képkonvertálás során fellépő hibákat?**  
+Implementálj try-catch blokkokat a konverziós kódod köré a kivételek kezelése és a hatékony hibaelhárítás érdekében.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Imaging .NET referencia](https://reference.aspose.com/imaging/net/)

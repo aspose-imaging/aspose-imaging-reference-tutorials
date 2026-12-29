@@ -186,20 +186,20 @@ Aspose.Imaging을 사용할 때 성능을 최적화하려면:
 
 ## FAQ 섹션
 
-1. **Aspose.Imaging Java를 사용하여 대용량 DJVU 파일을 처리하는 가장 좋은 방법은 무엇입니까?**
-   - 버퍼 크기 힌트를 조정하고 적절한 JVM 힙 공간을 확보하여 메모리 사용을 최적화합니다.
+**Aspose.Imaging Java를 사용하여 대용량 DJVU 파일을 처리하는 가장 좋은 방법은 무엇입니까?**  
+버퍼 크기 힌트를 조정하고 적절한 JVM 힙 공간을 확보하여 메모리 사용을 최적화합니다.
 
-2. **클라우드 플랫폼에서 Aspose.Imaging Java를 사용할 수 있나요?**
-   - 네, Aspose.Imaging을 활용하는 Java 애플리케이션을 JVM을 지원하는 모든 클라우드 서비스에 배포할 수 있습니다.
+**클라우드 플랫폼에서 Aspose.Imaging Java를 사용할 수 있나요?**  
+네, Aspose.Imaging을 활용하는 Java 애플리케이션을 JVM을 지원하는 모든 클라우드 서비스에 배포할 수 있습니다.
 
-3. **Aspose.Imaging에서 이미지 로딩 오류를 해결하려면 어떻게 해야 하나요?**
-   - 파일 경로와 권한을 확인하고, 프로젝트 종속성에서 라이브러리가 올바르게 구성되었는지 확인하세요.
+**Aspose.Imaging에서 이미지 로딩 오류를 해결하려면 어떻게 해야 하나요?**  
+파일 경로와 권한을 확인하고, 프로젝트 종속성에서 라이브러리가 올바르게 구성되었는지 확인하세요.
 
-4. **Aspose.Imaging Java를 사용하여 다른 형식을 변환하는 것이 가능합니까?**
-   - 물론입니다! Aspose.Imaging은 DJVU와 PNG 외에도 다양한 이미지 형식을 지원합니다.
+**Aspose.Imaging Java를 사용하여 다른 형식을 변환하는 것이 가능합니까?**  
+물론입니다! Aspose.Imaging은 DJVU와 PNG 외에도 다양한 이미지 형식을 지원합니다.
 
-5. **Aspose.Imaging의 무료 평가판 라이선스를 받으려면 어떻게 해야 하나요?**
-   - 방문하세요 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 임시 면허를 요청합니다.
+**Aspose.Imaging의 무료 평가판 라이선스를 받으려면 어떻게 해야 하나요?**  
+방문하세요 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 임시 면허를 요청합니다.
 
 ## 자원
 

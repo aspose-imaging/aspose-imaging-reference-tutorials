@@ -176,7 +176,9 @@ In deze tutorial hebben we uitgelegd hoe je Aspose.Imaging voor .NET kunt gebrui
 Klaar om het uit te proberen? Implementeer deze oplossing in uw volgende project en zie het verschil!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Imaging voor .NET?**
-   - Een krachtige bibliotheek voor het verwerken van afbeeldingen, inclusief het tekenen van tekst met verschillende uitlijningen.
-2. **Hoe stel ik Aspose.Imaging in voor .NET?**
-   - Installeer via NuGet Package Manager of CLI zoals beschreven in het installatiegedeelte.
+
+**Wat is Aspose.Imaging voor .NET?**  
+Een krachtige bibliotheek voor het verwerken van afbeeldingen, inclusief het tekenen van tekst met verschillende uitlijningen.
+
+**Hoe stel ik Aspose.Imaging in voor .NET?**  
+Installeer via NuGet Package Manager of CLI zoals beschreven in het installatiegedeelte.

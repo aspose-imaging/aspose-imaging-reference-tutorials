@@ -248,23 +248,6 @@ Aspose.Imaging 支持 **70 多种图像格式**，并且得益于其流式架构
 
 **下一步** – 试验不同的 DPI 值，将此方法与颜色空间转换相结合，或将其集成到实时处理用户上传图像的微服务中。
 
-## 常见问题章节
-
-1. **如何使用 Aspose.Imaging 处理不同的图像格式？**  
-   使用特定格式的类，如 `PngImage`、`JpegImage`，或对大多数光栅格式使用通用的 `RasterImage`。
-
-2. **如果保存后图像分辨率未正确设置怎么办？**  
-   验证 `setResolutionSettings()` 收到了预期的 DPI 值，并且使用相同的 `PngOptions` 实例保存了图像。
-
-3. **我可以在不将图像完整加载到内存的情况下操作图像吗？**  
-   可以——Aspose.Imaging 通过 `ImageLoadOptions` 提供流式选项，以高效处理大文件。
-
-4. **除了 Java 外，还支持其他编程语言吗？**  
-   Aspose.Imaging 还提供 .NET、C++ 等平台的库。
-
-5. **如何将 Aspose.Imaging 与云服务集成？**  
-   查看 [Aspose Cloud APIs](https://products.aspose.cloud/imaging/family/) 以在云端进行 RESTful 图像处理。
-
 ## 常见问答
 
 **Q: 设置 DPI 会影响图像尺寸吗？**  
@@ -281,6 +264,21 @@ A: 完全可以——Aspose.Imaging 纯 Java 实现，不依赖图形环境。
 
 **Q: 我可以并行处理多少个 PNG 文件？**  
 A: 该库是线程安全的；您可以并发处理数十个文件，唯一限制是服务器的 CPU 和内存。
+
+**Q: 如何使用 Aspose.Imaging 处理不同的图像格式？**  
+A: 使用特定格式的类，如 `PngImage`、`JpegImage`，或对大多数光栅格式使用通用的 `RasterImage`。
+
+**Q: 如果保存后图像分辨率未正确设置怎么办？**  
+A: 验证 `setResolutionSettings()` 收到了预期的 DPI 值，并且使用相同的 `PngOptions` 实例保存了图像。
+
+**Q: 我可以在不将图像完整加载到内存的情况下操作图像吗？**  
+A: 可以——Aspose.Imaging 通过 `ImageLoadOptions` 提供流式选项，以高效处理大文件。
+
+**Q: 除了 Java 外，还支持其他编程语言吗？**  
+A: Aspose.Imaging 还提供 .NET、C++ 等平台的库。
+
+**Q: 如何将 Aspose.Imaging 与云服务集成？**  
+A: 查看 [Aspose Cloud APIs](https://products.aspose.cloud/imaging/family/) 以在云端进行 RESTful 图像处理。
 
 ## 资源
 

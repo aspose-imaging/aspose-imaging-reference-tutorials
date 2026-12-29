@@ -153,20 +153,20 @@ Becerilerinizi daha da ileriye taşımaya hazır mısınız? Bu teknikleri deney
 
 ## SSS Bölümü
 
-1. **DICOM nedir ve neden orantılı olarak yeniden boyutlandırılmalıdır?**
-   - DICOM, tıbbi görüntüleme bilgilerinin işlenmesi için bir standart olan Tıpta Dijital Görüntüleme ve İletişim anlamına gelir. Orantılı yeniden boyutlandırma, tanısal doğruluğun korunması için önemli olan görüntünün en boy oranını korur.
+**DICOM nedir ve neden orantılı olarak yeniden boyutlandırılmalıdır?**  
+DICOM, tıbbi görüntüleme bilgilerinin işlenmesi için bir standart olan Tıpta Dijital Görüntüleme ve İletişim anlamına gelir. Orantılı yeniden boyutlandırma, tanısal doğruluğun korunması için önemli olan görüntünün en boy oranını korur.
 
-2. **Aspose.Imaging'i diğer Java framework'leriyle birlikte kullanabilir miyim?**
-   - Evet, web ve masaüstü uygulamaları da dahil olmak üzere çeşitli Java projelerine entegre edilebilir.
+**Aspose.Imaging'i diğer Java framework'leriyle birlikte kullanabilir miyim?**  
+Evet, web ve masaüstü uygulamaları da dahil olmak üzere çeşitli Java projelerine entegre edilebilir.
 
-3. **DICOM dosyalarını yüklerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış dosya yolları veya desteklenmeyen biçimler bulunur. Ortamınızın DICOM işleme için doğru şekilde yapılandırıldığından emin olun.
+**DICOM dosyalarını yüklerken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları veya desteklenmeyen biçimler bulunur. Ortamınızın DICOM işleme için doğru şekilde yapılandırıldığından emin olun.
 
-4. **Aspose.Imaging ile Java'da büyük resimleri nasıl verimli bir şekilde işleyebilirim?**
-   - Verimli bellek yönetimi uygulamalarını kullanın ve büyük görevleri daha küçük, yönetilebilir parçalara bölmeyi düşünün.
+**Aspose.Imaging ile Java'da büyük resimleri nasıl verimli bir şekilde işleyebilirim?**  
+Verimli bellek yönetimi uygulamalarını kullanın ve büyük görevleri daha küçük, yönetilebilir parçalara bölmeyi düşünün.
 
-5. **Aspose.Imaging'i kullanmak için lisans ücreti var mı?**
-   - Ücretsiz deneme sürümü mevcut; ancak, devamlı kullanım için lisans satın alınması veya geçici lisans edinilmesi gerekiyor.
+**Aspose.Imaging'i kullanmak için lisans ücreti var mı?**  
+Ücretsiz deneme sürümü mevcut; ancak, devamlı kullanım için lisans satın alınması veya geçici lisans edinilmesi gerekiyor.
 
 ## Kaynaklar
 

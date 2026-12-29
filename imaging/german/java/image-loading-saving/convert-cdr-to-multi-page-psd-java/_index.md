@@ -179,20 +179,20 @@ In diesem Tutorial haben wir untersucht, wie Sie mit Aspose.Imaging für Java CD
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Imaging für Java?**
-   - Eine leistungsstarke Bildverarbeitungsbibliothek, die verschiedene Dateiformate unterstützt und erweiterte Vorgänge in Java-Anwendungen ermöglicht.
+**Was ist Aspose.Imaging für Java?**  
+Eine leistungsstarke Bildverarbeitungsbibliothek, die verschiedene Dateiformate unterstützt und erweiterte Vorgänge in Java-Anwendungen ermöglicht.
 
-2. **Wie gehe ich mit Lizenzierungsproblemen mit Aspose.Imaging um?**
-   - Sie können mit einer kostenlosen Testversion beginnen, indem Sie eine temporäre Lizenz von der [Aspose-Website](https://purchase.aspose.com/temporary-license/).
+**Wie gehe ich mit Lizenzierungsproblemen mit Aspose.Imaging um?**  
+Sie können mit einer kostenlosen Testversion beginnen, indem Sie eine temporäre Lizenz von der [Aspose-Website](https://purchase.aspose.com/temporary-license/).
 
-3. **Kann Aspose.Imaging sehr große Bilder verarbeiten?**
-   - Ja, aber denken Sie darüber nach, Ihren Arbeitsablauf zu optimieren, um die Speichernutzung effektiv zu verwalten.
+**Kann Aspose.Imaging sehr große Bilder verarbeiten?**  
+Ja, aber denken Sie darüber nach, Ihren Arbeitsablauf zu optimieren, um die Speichernutzung effektiv zu verwalten.
 
-4. **Unterstützt Aspose.Imaging andere Dateiformate für die Konvertierung?**
-   - Absolut! Es unterstützt eine Vielzahl von Bildformaten über CDR und PSD hinaus.
+**Unterstützt Aspose.Imaging andere Dateiformate für die Konvertierung?**  
+Absolut! Es unterstützt eine Vielzahl von Bildformaten über CDR und PSD hinaus.
 
-5. **Wie kann ich Probleme beim Laden oder Speichern von Bildern beheben?**
-   - Überprüfen Sie die [Aspose Support Forum](https://forum.aspose.com/c/imaging/14) für allgemeine Lösungen und stellen Sie sicher, dass Ihre Bibliotheksversion auf dem neuesten Stand ist.
+**Wie kann ich Probleme beim Laden oder Speichern von Bildern beheben?**  
+Überprüfen Sie die [Aspose Support Forum](https://forum.aspose.com/c/imaging/14) für allgemeine Lösungen und stellen Sie sicher, dass Ihre Bibliotheksversion auf dem neuesten Stand ist.
 
 ## Ressourcen
 

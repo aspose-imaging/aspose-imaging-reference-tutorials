@@ -159,20 +159,20 @@ Découvrez davantage de fonctionnalités d’Aspose.Imaging ou essayez de conver
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging ?**
-   - Une bibliothèque complète pour le traitement d'images qui prend en charge plusieurs formats de fichiers.
+**Qu'est-ce qu'Aspose.Imaging ?**  
+Une bibliothèque complète pour le traitement d'images qui prend en charge plusieurs formats de fichiers.
 
-2. **Comment gérer l’utilisation de la mémoire avec des images volumineuses en Java ?**
-   - Utilisez des flux mis en mémoire tampon et ajustez les paramètres JVM pour gérer efficacement des charges de travail plus importantes.
+**Comment gérer l’utilisation de la mémoire avec des images volumineuses en Java ?**  
+Utilisez des flux mis en mémoire tampon et ajustez les paramètres JVM pour gérer efficacement des charges de travail plus importantes.
 
-3. **Puis-je convertir d’autres formats de fichiers à l’aide d’Aspose.Imaging ?**
-   - Oui, il prend en charge une large gamme de formats d'image au-delà d'EMF et PNG.
+**Puis-je convertir d’autres formats de fichiers à l’aide d’Aspose.Imaging ?**  
+Oui, il prend en charge une large gamme de formats d'image au-delà d'EMF et PNG.
 
-4. **Existe-t-il un support pour le traitement par lots avec Aspose.Imaging ?**
-   - Absolument ! Il fournit des méthodes pour gérer efficacement plusieurs fichiers.
+**Existe-t-il un support pour le traitement par lots avec Aspose.Imaging ?**  
+Absolument ! Il fournit des méthodes pour gérer efficacement plusieurs fichiers.
 
-5. **Où puis-je trouver des fonctionnalités plus avancées dans Aspose.Imaging ?**
-   - Visitez le site officiel [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/java/) pour des guides détaillés et des références API.
+**Où puis-je trouver des fonctionnalités plus avancées dans Aspose.Imaging ?**  
+Visitez le site officiel [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/java/) pour des guides détaillés et des références API.
 
 ## Ressources
 

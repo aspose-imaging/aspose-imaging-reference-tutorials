@@ -218,20 +218,20 @@ try (TiffImage image = (TiffImage) Image.load("YOUR_DOCUMENT_DIRECTORY" + "TestD
 
 ## 常见问题解答部分
 
-1. **什么是 TIFF 文件？**
-   - TIFF（标记图像文件格式）是一种灵活、适应性强的格式，用于存储可能包含多页和多层信息的图像。
+**什么是 TIFF 文件？**  
+TIFF（标记图像文件格式）是一种灵活、适应性强的格式，用于存储可能包含多页和多层信息的图像。
 
-2. **如何有效处理大型 TIFF 文件？**
-   - 使用 Aspose.Imaging 的内存管理功能并优化您的代码以处理大文件而不会耗尽资源。
+**如何有效处理大型 TIFF 文件？**  
+使用 Aspose.Imaging 的内存管理功能并优化您的代码以处理大文件而不会耗尽资源。
 
-3. **我可以在实时应用程序中处理 TIFF 文件吗？**
-   - 是的，通过适当的优化和资源管理，您可以将 TIFF 处理纳入实时应用程序。
+**我可以在实时应用程序中处理 TIFF 文件吗？**  
+是的，通过适当的优化和资源管理，您可以将 TIFF 处理纳入实时应用程序。
 
-4. **使用 Aspose.Imaging for Java 有哪些限制？**
-   - 虽然功能强大，但请确保您的系统满足必要的要求，以避免性能瓶颈，尤其是在处理大文件时。
+**使用 Aspose.Imaging for Java 有哪些限制？**  
+虽然功能强大，但请确保您的系统满足必要的要求，以避免性能瓶颈，尤其是在处理大文件时。
 
-5. **在哪里可以找到有关 Aspose.Imaging 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/imaging/java/) 并探索社区论坛以获取支持和更多信息。
+**在哪里可以找到有关 Aspose.Imaging 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/imaging/java/) 并探索社区论坛以获取支持和更多信息。
 
 ## 资源
 

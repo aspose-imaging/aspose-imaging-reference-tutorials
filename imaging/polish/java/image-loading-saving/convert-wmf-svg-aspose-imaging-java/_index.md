@@ -163,20 +163,20 @@ Gratulacje ukończenia tego przewodnika! Teraz masz umiejętności konwertowania
 
 ## Sekcja FAQ
 
-1. **Czy mogę przekonwertować pliki WMF do SVG bez instalowania programu Aspose.Imaging?**
-   - Nie, do procesu konwersji wymagany jest Aspose.Imaging ze względu na jego specjalistyczną obsługę formatów obrazów.
-   
-2. **Co zrobić, jeśli mój plik wyjściowy SVG ma niską jakość?**
-   - Sprawdź i dostosuj opcje rasteryzacji, aby zapewnić optymalne ustawienia dla konkretnych obrazów.
+**Czy mogę przekonwertować pliki WMF do SVG bez instalowania programu Aspose.Imaging?**  
+Nie, do procesu konwersji wymagany jest Aspose.Imaging ze względu na jego specjalistyczną obsługę formatów obrazów.
 
-3. **Jak wydajnie obsługiwać duże partie plików WMF?**
-   - Rozważ wdrożenie technik przetwarzania wielowątkowego lub asynchronicznego w celu zarządzania większymi obciążeniami.
+**Co zrobić, jeśli mój plik wyjściowy SVG ma niską jakość?**  
+Sprawdź i dostosuj opcje rasteryzacji, aby zapewnić optymalne ustawienia dla konkretnych obrazów.
 
-4. **Czy Aspose.Imaging Java jest darmowy?**
-   - Dostępna jest wersja próbna z ograniczeniami; aby uzyskać pełen zakres funkcji, należy zakupić licencję.
+**Jak wydajnie obsługiwać duże partie plików WMF?**  
+Rozważ wdrożenie technik przetwarzania wielowątkowego lub asynchronicznego w celu zarządzania większymi obciążeniami.
 
-5. **Jakie inne formaty obrazów obsługuje Aspose.Imaging?**
-   - Oprócz WMF i SVG obsługuje wiele formatów, w tym PNG, JPEG, TIFF, BMP i inne.
+**Czy Aspose.Imaging Java jest darmowy?**  
+Dostępna jest wersja próbna z ograniczeniami; aby uzyskać pełen zakres funkcji, należy zakupić licencję.
+
+**Jakie inne formaty obrazów obsługuje Aspose.Imaging?**  
+Oprócz WMF i SVG obsługuje wiele formatów, w tym PNG, JPEG, TIFF, BMP i inne.
 
 ## Zasoby
 

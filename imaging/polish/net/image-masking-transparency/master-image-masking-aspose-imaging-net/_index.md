@@ -173,16 +173,21 @@ Podczas przetwarzania obrazu należy wziąć pod uwagę następujące kwestie:
 Teraz powinieneś mieć solidne zrozumienie, jak tworzyć i manipulować maskami obrazów za pomocą Aspose.Imaging dla .NET. To potężne narzędzie oferuje szereg funkcji, które mogą znacznie ulepszyć Twoje projekty. Kontynuuj eksplorację dokumentacji i eksperymentuj z różnymi ustawieniami, aby jeszcze bardziej udoskonalić swoje umiejętności.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Imaging?**
-   - Kompleksowa biblioteka do obróbki obrazów w aplikacjach .NET.
-2. **Jak rozpocząć korzystanie z Aspose.Imaging?**
-   - Zainstaluj za pomocą NuGet, skonfiguruj licencję i zacznij kodować, jak pokazano powyżej.
-3. **Czy mogę używać Aspose.Imaging na dowolnej platformie?**
-   - Tak, jest kompatybilny z różnymi środowiskami .NET.
-4. **Co zrobić, jeśli działanie mojej maski jest powolne?**
-   - Optymalizacja ustawień i zapewnienie efektywnego zarządzania zasobami.
-5. **Gdzie mogę znaleźć więcej informacji?**
-   - Odwiedź [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/).
+
+**Czym jest Aspose.Imaging?**  
+Kompleksowa biblioteka do obróbki obrazów w aplikacjach .NET.
+
+**Jak rozpocząć korzystanie z Aspose.Imaging?**  
+Zainstaluj za pomocą NuGet, skonfiguruj licencję i zacznij kodować, jak pokazano powyżej.
+
+**Czy mogę używać Aspose.Imaging na dowolnej platformie?**  
+Tak, jest kompatybilny z różnymi środowiskami .NET.
+
+**Co zrobić, jeśli działanie mojej maski jest powolne?**  
+Optymalizacja ustawień i zapewnienie efektywnego zarządzania zasobami.
+
+**Gdzie mogę znaleźć więcej informacji?**  
+Odwiedź [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/).
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Imaging dla .NET](https://reference.aspose.com/imaging/net/)

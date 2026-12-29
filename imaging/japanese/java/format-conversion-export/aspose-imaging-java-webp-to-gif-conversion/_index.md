@@ -186,20 +186,20 @@ WebP から GIF への変換は多くのシナリオで有用です。
 
 ## FAQ Section
 
-1. **Aspose.Imaging for Java とは何ですか？**  
-   - WebP、GIF、JPEG などのフォーマットをサポートする、強力な Java 画像処理ライブラリです。
+**Aspose.Imaging for Java とは何ですか？**  
+WebP、GIF、JPEG などのフォーマットをサポートする、強力な Java 画像処理ライブラリです。
 
-2. **Mac に Aspose.Imaging をインストールする方法は？**  
-   - Homebrew を使用するか、[Aspose releases](https://releases.aspose.com/imaging/java/) から JAR を直接ダウンロードしてください。
+**Mac に Aspose.Imaging をインストールする方法は？**  
+Homebrew を使用するか、[Aspose releases](https://releases.aspose.com/imaging/java/) から JAR を直接ダウンロードしてください。
 
-3. **他の画像フォーマットも Aspose.Imaging で変換できますか？**  
-   - はい、PNG、BMP、TIFF など多数をサポートしています。
+**他の画像フォーマットも Aspose.Imaging で変換できますか？**  
+はい、PNG、BMP、TIFF など多数をサポートしています。
 
-4. **Aspose.Imaging のシステム要件は何ですか？**  
-   - 互換性のある JDK バージョン（8 以上）と最新の Java IDE が必要です。
+**Aspose.Imaging のシステム要件は何ですか？**  
+互換性のある JDK バージョン（8 以上）と最新の Java IDE が必要です。
 
-5. **Aspose.Imaging の無料トライアルはどうやって取得しますか？**  
-   - [Aspose の無料トライアルページ](https://releases.aspose.com/imaging/java/) にアクセスして、トライアルパッケージをダウンロードしてください。
+**Aspose.Imaging の無料トライアルはどうやって取得しますか？**  
+[Aspose の無料トライアルページ](https://releases.aspose.com/imaging/java/) にアクセスして、トライアルパッケージをダウンロードしてください。
 
 **Additional Questions**
 

@@ -156,16 +156,20 @@ Bereit, diese Techniken auszuprobieren? Implementieren Sie sie in Ihrem nächste
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Imaging für .NET verwendet?**
-   - Es wird zum programmgesteuerten Erstellen, Bearbeiten und Konvertieren von Bildern in .NET-Anwendungen verwendet.
-2. **Wie installiere ich Aspose.Imaging in meinem .NET-Projekt?**
-   - Verwenden Sie die .NET CLI oder den Paketmanager mit `dotnet add package Aspose.Imaging` oder `Install-Package Aspose.Imaging`.
-3. **Kann ich mit Aspose.Imaging benutzerdefinierte Formen in Bildern erstellen?**
-   - Ja, Sie können mit dem Grafikobjekt verschiedene Formen wie Ellipsen und Polygone zeichnen.
-4. **Welche Vorteile bietet die Verwendung eines Verlaufspinsels bei der Bildverarbeitung?**
-   - Verlaufspinsel verleihen Grafiken durch sanftes Vermischen der Farben optische Spannung und Tiefe.
-5. **Wie verwalte ich Lizenzen für Aspose.Imaging?**
-   - Holen Sie sich je nach Bedarf eine kostenlose Testversion, eine temporäre Lizenz oder erwerben Sie eine Volllizenz.
+**Wofür wird Aspose.Imaging für .NET verwendet?**  
+Es wird zum programmgesteuerten Erstellen, Bearbeiten und Konvertieren von Bildern in .NET-Anwendungen verwendet.
+
+**Wie installiere ich Aspose.Imaging in meinem .NET-Projekt?**  
+Verwenden Sie die .NET CLI oder den Paketmanager mit `dotnet add package Aspose.Imaging` oder `Install-Package Aspose.Imaging`.
+
+**Kann ich mit Aspose.Imaging benutzerdefinierte Formen in Bildern erstellen?**  
+Ja, Sie können mit dem Grafikobjekt verschiedene Formen wie Ellipsen und Polygone zeichnen.
+
+**Welche Vorteile bietet die Verwendung eines Verlaufspinsels bei der Bildverarbeitung?**  
+Verlaufspinsel verleihen Grafiken durch sanftes Vermischen der Farben optische Spannung und Tiefe.
+
+**Wie verwalte ich Lizenzen für Aspose.Imaging?**  
+Holen Sie sich je nach Bedarf eine kostenlose Testversion, eine temporäre Lizenz oder erwerben Sie eine Volllizenz.
 
 ## Ressourcen
 

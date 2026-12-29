@@ -127,16 +127,21 @@ Daha fazla araştırma yapmak için bu işlevselliği daha büyük sistemlere en
 Yeni becerilerinizi test etmeye hazır mısınız? Bu çözümü bir sonraki projenizde uygulayın ve farkı ilk elden deneyimleyin!
 
 ## SSS Bölümü
-1. **Aspose.Imaging for .NET ne için kullanılır?**
-   - TIFF görüntülerinin toplu dönüştürülmesi de dahil olmak üzere görüntü işleme görevleri için tasarlanmış bir kütüphanedir.
-2. **TIFF sayfalarını 90 derecenin dışında bir açıyla döndürebilir miyim?**
-   - Evet, ihtiyacınıza göre dönüş açısını kodda değiştirebilirsiniz.
-3. **Aspose.Imaging ile TIFF dışındaki formatları işlemek mümkün müdür?**
-   - Kesinlikle! Aspose.Imaging TIFF'in ötesinde çok çeşitli görüntü formatlarını destekler.
-4. **Büyük TIFF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Toplu işlemeyi uygulayın ve uygun bellek yönetim tekniklerinin yerinde olduğundan emin olun.
-5. **Aspose.Imaging for .NET kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/imaging/net/) ve kapsamlı kılavuzlar ve destek için sağlanan diğer bağlantılar.
+
+**Aspose.Imaging for .NET ne için kullanılır?**  
+TIFF görüntülerinin toplu dönüştürülmesi de dahil olmak üzere görüntü işleme görevleri için tasarlanmış bir kütüphanedir.
+
+**TIFF sayfalarını 90 derecenin dışında bir açıyla döndürebilir miyim?**  
+Evet, ihtiyacınıza göre dönüş açısını kodda değiştirebilirsiniz.
+
+**Aspose.Imaging ile TIFF dışındaki formatları işlemek mümkün müdür?**  
+Kesinlikle! Aspose.Imaging TIFF'in ötesinde çok çeşitli görüntü formatlarını destekler.
+
+**Büyük TIFF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Toplu işlemeyi uygulayın ve uygun bellek yönetim tekniklerinin yerinde olduğundan emin olun.
+
+**Aspose.Imaging for .NET kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/imaging/net/) ve kapsamlı kılavuzlar ve destek için sağlanan diğer bağlantılar.
 
 ## Kaynaklar
 - Belgeler: [Aspose.Imaging .NET Referansı](https://reference.aspose.com/imaging/net/)

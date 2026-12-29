@@ -161,16 +161,20 @@ if (exif != null)
 
 ## 常见问题解答部分
 
-1. **如何处理没有 EXIF 数据的图像？**
-   - 确保检查 `exif` 为空，才能访问其属性，以避免出现异常。
-2. **我可以使用 Aspose.Imaging 提取其他类型的元数据吗？**
-   - 是的，Aspose.Imaging 支持 EXIF 以外的各种元数据格式。
-3. **是否可以修改 JPEG 图像中的 EXIF 数据？**
-   - 当然！您可以编辑并将更改保存回图像文件。
-4. **使用 Aspose.Imaging for .NET 时常见错误有哪些？**
-   - 常见问题包括缺少许可证、路径不正确或使用过时的库版本。
-5. **如何确保不同图像格式之间的兼容性？**
-   - 利用特定的类，例如 `JpegImage` 用于 JPEG 特定的操作并探索 Aspose.Imaging 支持的其他格式的类似类。
+**如何处理没有 EXIF 数据的图像？**  
+确保检查 `exif` 为空，才能访问其属性，以避免出现异常。
+
+**我可以使用 Aspose.Imaging 提取其他类型的元数据吗？**  
+是的，Aspose.Imaging 支持 EXIF 以外的各种元数据格式。
+
+**是否可以修改 JPEG 图像中的 EXIF 数据？**  
+当然！您可以编辑并将更改保存回图像文件。
+
+**使用 Aspose.Imaging for .NET 时常见错误有哪些？**  
+常见问题包括缺少许可证、路径不正确或使用过时的库版本。
+
+**如何确保不同图像格式之间的兼容性？**  
+利用特定的类，例如 `JpegImage` 用于 JPEG 特定的操作并探索 Aspose.Imaging 支持的其他格式的类似类。
 
 ## 资源
 - [Aspose.Imaging 文档](https://reference.aspose.com/imaging/net/)

@@ -145,20 +145,20 @@ Pronto para experimentar? Implemente esta solução no seu projeto e veja como e
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a finalidade de adicionar uma miniatura aos dados EXIF?**
-   - Incorporar miniaturas diretamente no EXIF melhora o gerenciamento de metadados, permitindo visualizações mais rápidas sem precisar acessar imagens em tamanho real.
+**Qual é a finalidade de adicionar uma miniatura aos dados EXIF?**  
+Incorporar miniaturas diretamente no EXIF melhora o gerenciamento de metadados, permitindo visualizações mais rápidas sem precisar acessar imagens em tamanho real.
 
-2. **Como lidar com a memória de forma eficiente ao processar imagens com o Aspose.Imaging?**
-   - Usar `using` declarações e descarte os recursos imediatamente após o uso.
+**Como lidar com a memória de forma eficiente ao processar imagens com o Aspose.Imaging?**  
+Usar `using` declarações e descarte os recursos imediatamente após o uso.
 
-3. **Posso processar imagens em massa usando o Aspose.Imaging?**
-   - Sim, o processamento em lote é suportado para manuseio eficiente de imagens.
+**Posso processar imagens em massa usando o Aspose.Imaging?**  
+Sim, o processamento em lote é suportado para manuseio eficiente de imagens.
 
-4. **É necessária uma licença para usar o Aspose.Imaging?**
-   - Embora uma licença de teste gratuita ou temporária esteja disponível para avaliação, o uso em produção exige a compra de uma licença completa.
+**É necessária uma licença para usar o Aspose.Imaging?**  
+Embora uma licença de teste gratuita ou temporária esteja disponível para avaliação, o uso em produção exige a compra de uma licença completa.
 
-5. **Quais são os benefícios de usar o MemoryStream para manipulação de imagens?**
-   - Ele permite o processamento na memória sem gravar arquivos no disco, melhorando o desempenho e a segurança.
+**Quais são os benefícios de usar o MemoryStream para manipulação de imagens?**  
+Ele permite o processamento na memória sem gravar arquivos no disco, melhorando o desempenho e a segurança.
 
 ## Recursos
 

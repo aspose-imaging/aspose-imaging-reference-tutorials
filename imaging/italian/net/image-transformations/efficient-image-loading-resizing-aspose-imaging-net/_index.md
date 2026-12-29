@@ -188,9 +188,12 @@ In questa guida abbiamo spiegato come caricare e ridimensionare le immagini in m
 Pronti a provarlo? Iniziate a implementare queste soluzioni nei vostri progetti oggi stesso!
 
 ## Sezione FAQ
-1. **A cosa serve Aspose.Imaging per .NET?**
-   - È una libreria per caricare, elaborare e salvare immagini in vari formati all'interno delle applicazioni .NET.
-2. **Posso ridimensionare le immagini senza perdere qualità utilizzando Aspose.Imaging?**
-   - Sì, scegliendo metodi di ricampionamento appropriati, come Lanczos o Nearest Neighbor, in base alle tue esigenze.
-3. **Ci sono costi associati all'utilizzo di Aspose.Imaging per .NET?**
-   - Sebbene offra una prova gratuita, per un utilizzo a lungo termine è necessario acquistare una licenza dal sito web.
+
+**A cosa serve Aspose.Imaging per .NET?**  
+È una libreria per caricare, elaborare e salvare immagini in vari formati all'interno delle applicazioni .NET.
+
+**Posso ridimensionare le immagini senza perdere qualità utilizzando Aspose.Imaging?**  
+Sì, scegliendo metodi di ricampionamento appropriati, come Lanczos o Nearest Neighbor, in base alle tue esigenze.
+
+**Ci sono costi associati all'utilizzo di Aspose.Imaging per .NET?**  
+Sebbene offra una prova gratuita, per un utilizzo a lungo termine è necessario acquistare una licenza dal sito web.

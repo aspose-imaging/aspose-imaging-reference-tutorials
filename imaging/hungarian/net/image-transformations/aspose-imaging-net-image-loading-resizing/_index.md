@@ -143,16 +143,21 @@ Készen állsz alkalmazni ezeket a készségeket? Próbáld ki ezt a megoldást 
 
 ## GYIK szekció
 ### Gyakori kérdések:
-1. **Mi az Aspose.Imaging .NET?**
-   - Ez egy átfogó könyvtár, amelyet a .NET alkalmazásokon belüli haladó képfeldolgozási feladatokhoz terveztek.
-2. **Hogyan kezeljem hatékonyan a nagyméretű képeket?**
-   - Használd a `BufferSizeHint` memóriakorlátok beállításához a kép betöltése során.
-3. **Átméretezhetem a képeket minőségromlás nélkül?**
-   - Igen, a Lanczos-féle újramintavételezéshez hasonló algoritmusok használata kiváló minőségű eredményeket biztosít.
-4. **Alkalmas az Aspose.Imaging webes alkalmazásokhoz?**
-   - Abszolút! Hatékonyan optimalizálja a képeket a gyorsabb oldalbetöltés érdekében.
-5. **Milyen licencelési lehetőségek vannak az Aspose.Imaginghez?**
-   - Ingyenes próbaverzióval kezdhetsz, és az igényeidnek megfelelően választhatsz ideiglenes vagy teljes licencek közül.
+
+**Mi az Aspose.Imaging .NET?**  
+Ez egy átfogó könyvtár, amelyet a .NET alkalmazásokon belüli haladó képfeldolgozási feladatokhoz terveztek.
+
+**Hogyan kezeljem hatékonyan a nagyméretű képeket?**  
+Használd a `BufferSizeHint` memóriakorlátok beállításához a kép betöltése során.
+
+**Átméretezhetem a képeket minőségromlás nélkül?**  
+Igen, a Lanczos-féle újramintavételezéshez hasonló algoritmusok használata kiváló minőségű eredményeket biztosít.
+
+**Alkalmas az Aspose.Imaging webes alkalmazásokhoz?**  
+Abszolút! Hatékonyan optimalizálja a képeket a gyorsabb oldalbetöltés érdekében.
+
+**Milyen licencelési lehetőségek vannak az Aspose.Imaginghez?**  
+Ingyenes próbaverzióval kezdhetsz, és az igényeidnek megfelelően választhatsz ideiglenes vagy teljes licencek közül.
 
 ## Erőforrás
 További információkért tekintse meg ezeket a forrásokat:

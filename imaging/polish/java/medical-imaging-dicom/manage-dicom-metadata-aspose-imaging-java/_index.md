@@ -155,20 +155,20 @@ Zarządzanie metadanymi DICOM za pomocą Aspose.Imaging for Java to potężna fu
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Imaging dla Java?**
-   - Użyj zależności Maven lub Gradle albo pobierz bezpośrednio ze strony z wersjami.
+**Jak zainstalować Aspose.Imaging dla Java?**  
+Użyj zależności Maven lub Gradle albo pobierz bezpośrednio ze strony z wersjami.
 
-2. **Czy mogę skorzystać z bezpłatnej wersji próbnej, aby przetestować Aspose.Imaging?**
-   - Tak, zacznij od bezpłatnego okresu próbnego i rozważ nabycie tymczasowej licencji na potrzeby dłuższego testowania.
+**Czy mogę skorzystać z bezpłatnej wersji próbnej, aby przetestować Aspose.Imaging?**  
+Tak, zacznij od bezpłatnego okresu próbnego i rozważ nabycie tymczasowej licencji na potrzeby dłuższego testowania.
 
-3. **Które wersje JDK są kompatybilne?**
-   - Zalecany jest JDK 8 lub nowszy.
+**Które wersje JDK są kompatybilne?**  
+Zalecany jest JDK 8 lub nowszy.
 
-4. **W jaki sposób można modyfikować metadane bez wpływu na jakość obrazu?**
-   - Manipulacja metadanymi nie zmienia danych pikseli, co zapewnia nienaruszoną jakość obrazu.
+**W jaki sposób można modyfikować metadane bez wpływu na jakość obrazu?**  
+Manipulacja metadanymi nie zmienia danych pikseli, co zapewnia nienaruszoną jakość obrazu.
 
-5. **Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**
-   - Odwiedź [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging/14) aby uzyskać pomoc od ekspertów społeczności i pracowników Aspose.
+**Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**  
+Odwiedź [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging/14) aby uzyskać pomoc od ekspertów społeczności i pracowników Aspose.
 
 ## Zasoby
 

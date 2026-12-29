@@ -127,16 +127,21 @@ using (EmfImage image = new EmfRecorderGraphics2D().EndRecording())
 准备好了吗？不妨在你的下一个项目中尝试一下这个解决方案！
 
 ## 常见问题解答部分
-1. **如何安装 Aspose.Imaging for .NET？**
-   - 按照上面详细说明使用 .NET CLI、包管理器或 NuGet UI 进行安装。
-2. **我可以在没有许可证的情况下使用 Aspose.Imaging 吗？**
-   - 是的，但有限制。您可以考虑购买临时许可证或完整许可证，以扩展功能。
-3. **EMF 文件用于什么？**
-   - EMF 文件是矢量图形格式，广泛用于 Windows 环境中的高质量图像和文档打印。
-4. **在 EMF 图形上绘图时如何更改文本颜色？**
-   - 使用 `Color` 参数内的 `DrawString()` 方法来指定您想要的颜色。
-5. **使用 Aspose.Imaging 有哪些性能技巧？**
-   - 优化分辨率设置，通过正确处置对象来管理内存，并考虑对大型任务进行批处理。
+
+**如何安装 Aspose.Imaging for .NET？**  
+按照上面详细说明使用 .NET CLI、包管理器或 NuGet UI 进行安装。
+
+**我可以在没有许可证的情况下使用 Aspose.Imaging 吗？**  
+是的，但有限制。您可以考虑购买临时许可证或完整许可证，以扩展功能。
+
+**EMF 文件用于什么？**  
+EMF 文件是矢量图形格式，广泛用于 Windows 环境中的高质量图像和文档打印。
+
+**在 EMF 图形上绘图时如何更改文本颜色？**  
+使用 `Color` 参数内的 `DrawString()` 方法来指定您想要的颜色。
+
+**使用 Aspose.Imaging 有哪些性能技巧？**  
+优化分辨率设置，通过正确处置对象来管理内存，并考虑对大型任务进行批处理。
 
 ## 资源
 - [文档](https://reference.aspose.com/imaging/net/)

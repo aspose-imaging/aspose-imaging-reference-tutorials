@@ -148,16 +148,21 @@ Je hebt nu geleerd hoe je frames uit een TIFF-afbeelding haalt en deze opslaat a
 **Volgende stappen**: Probeer deze functie te integreren in een bestaand project of ontdek aanvullende Aspose.Imaging-mogelijkheden voor geavanceerdere beeldverwerkingstaken.
 
 ## FAQ-sectie
-1. **Wat is de beste manier om grote TIFF-bestanden te verwerken?**
-   - Splits het bestand op met behulp van frame-extractie en verwerk frames afzonderlijk om het geheugengebruik effectief te beheren.
-2. **Kan ik niet-standaard TIFF-formaten extraheren?**
-   - Ja, Aspose.Imaging ondersteunt een breed scala aan TIFF-formaten. Raadpleeg de documentatie voor specifieke gevallen.
-3. **Hoe verkrijg ik een tijdelijk rijbewijs?**
-   - Bezoek [Tijdelijke licentiepagina van Aspose](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
-4. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Imaging?**
-   - Zorg ervoor dat .NET Framework of .NET Core/5+ op uw systeem is geïnstalleerd.
-5. **Zit er een limiet aan het aantal frames dat ik kan extraheren?**
-   - Er is geen inherente limiet, maar de prestaties kunnen variëren afhankelijk van de afbeeldingsgrootte en systeembronnen.
+
+**Wat is de beste manier om grote TIFF-bestanden te verwerken?**  
+Splits het bestand op met behulp van frame-extractie en verwerk frames afzonderlijk om het geheugengebruik effectief te beheren.
+
+**Kan ik niet-standaard TIFF-formaten extraheren?**  
+Ja, Aspose.Imaging ondersteunt een breed scala aan TIFF-formaten. Raadpleeg de documentatie voor specifieke gevallen.
+
+**Hoe verkrijg ik een tijdelijk rijbewijs?**  
+Bezoek [Tijdelijke licentiepagina van Aspose](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
+
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Imaging?**  
+Zorg ervoor dat .NET Framework of .NET Core/5+ op uw systeem is geïnstalleerd.
+
+**Zit er een limiet aan het aantal frames dat ik kan extraheren?**  
+Er is geen inherente limiet, maar de prestaties kunnen variëren afhankelijk van de afbeeldingsgrootte en systeembronnen.
 
 ## Bronnen
 - [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/)

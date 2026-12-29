@@ -120,16 +120,21 @@ Pour améliorer davantage vos compétences avec Aspose.Imaging, explorez des fon
 **Prochaines étapes :** Essayez d'implémenter cette solution dans un exemple de projet pour approfondir vos connaissances. N'hésitez pas à consulter nos ressources pour une documentation plus détaillée et des options d'assistance.
 
 ## Section FAQ
-1. **Quelle est la différence entre les formats SVG et BMP ?**
-   - SVG est un format vectoriel, évolutif sans perte de qualité, tandis que BMP est un format raster adapté aux images à résolution fixe.
-2. **Puis-je convertir d’autres types d’images à l’aide d’Aspose.Imaging ?**
-   - Oui, Aspose.Imaging prend en charge divers formats tels que JPEG, PNG, TIFF, etc., avec des techniques de conversion similaires.
-3. **Existe-t-il un moyen de traiter par lots plusieurs fichiers SVG à la fois ?**
-   - Absolument ! Vous pouvez étendre le code fourni en parcourant un répertoire de fichiers SVG et en appliquant la même logique de conversion.
-4. **Que dois-je faire si mon fichier BMP de sortie est déformé ?**
-   - Vérifiez votre `SvgRasterizationOptions` paramètres, en particulier `PageWidth` et `PageHeight`, pour garantir qu'ils répondent à vos exigences en matière d'image.
-5. **Comment puis-je améliorer les performances des images haute résolution ?**
-   - Envisagez d’optimiser l’utilisation de la mémoire en traitant les images par lots plus petits ou en ajustant les paramètres de rastérisation pour équilibrer la qualité et les performances.
+
+**Quelle est la différence entre les formats SVG et BMP ?**  
+SVG est un format vectoriel, évolutif sans perte de qualité, tandis que BMP est un format raster adapté aux images à résolution fixe.
+
+**Puis-je convertir d’autres types d’images à l’aide d’Aspose.Imaging ?**  
+Oui, Aspose.Imaging prend en charge divers formats tels que JPEG, PNG, TIFF, etc., avec des techniques de conversion similaires.
+
+**Existe-t-il un moyen de traiter par lots plusieurs fichiers SVG à la fois ?**  
+Absolument ! Vous pouvez étendre le code fourni en parcourant un répertoire de fichiers SVG et en appliquant la même logique de conversion.
+
+**Que dois-je faire si mon fichier BMP de sortie est déformé ?**  
+Vérifiez votre `SvgRasterizationOptions` paramètres, en particulier `PageWidth` et `PageHeight`, pour garantir qu'ils répondent à vos exigences en matière d'image.
+
+**Comment puis-je améliorer les performances des images haute résolution ?**  
+Envisagez d’optimiser l’utilisation de la mémoire en traitant les images par lots plus petits ou en ajustant les paramètres de rastérisation pour équilibrer la qualité et les performances.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/imaging/net/)

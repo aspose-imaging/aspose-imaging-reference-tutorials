@@ -142,16 +142,21 @@ Agora você domina a aplicação da binarização de limiar Otsu em imagens DICO
 Explore recursos adicionais do Aspose.Imaging para aprimorar ainda mais seus projetos ou integrar esta solução em fluxos de trabalho maiores.
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Imaging gratuitamente?**
-   - Sim, um teste gratuito está disponível. No entanto, para uso comercial, você precisará adquirir uma licença.
-2. **Quais formatos de imagem o Aspose.Imaging suporta?**
-   - Ele suporta mais de 20 formatos de imagem, incluindo DICOM, BMP, PNG e mais.
-3. **O .NET Core é compatível?**
-   - Sim, o Aspose.Imaging é compatível com o .NET Framework e o .NET Core.
-4. **Como posso lidar com imagens grandes sem ficar sem memória?**
-   - Use as técnicas de gerenciamento de memória integradas do Aspose para otimizar o desempenho.
-5. **Isso pode ser integrado aos sistemas existentes?**
-   - Com certeza! O Aspose.Imaging pode ser facilmente incorporado a diversos aplicativos, aprimorando suas capacidades atuais de processamento de imagens.
+
+**Posso usar o Aspose.Imaging gratuitamente?**  
+Sim, um teste gratuito está disponível. No entanto, para uso comercial, você precisará adquirir uma licença.
+
+**Quais formatos de imagem o Aspose.Imaging suporta?**  
+Ele suporta mais de 20 formatos de imagem, incluindo DICOM, BMP, PNG e mais.
+
+**O .NET Core é compatível?**  
+Sim, o Aspose.Imaging é compatível com o .NET Framework e o .NET Core.
+
+**Como posso lidar com imagens grandes sem ficar sem memória?**  
+Use as técnicas de gerenciamento de memória integradas do Aspose para otimizar o desempenho.
+
+**Isso pode ser integrado aos sistemas existentes?**  
+Com certeza! O Aspose.Imaging pode ser facilmente incorporado a diversos aplicativos, aprimorando suas capacidades atuais de processamento de imagens.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/imaging/net/)

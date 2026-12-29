@@ -132,16 +132,20 @@ Trong hướng dẫn này, bạn đã học cách sửa đổi dữ liệu JPEG 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Dữ liệu EXIF là gì?**
-   - Định dạng tệp hình ảnh có thể trao đổi (EXIF) là tiêu chuẩn để lưu trữ siêu dữ liệu trong tệp hình ảnh.
-2. **Tôi có thể chỉnh sửa bất kỳ hình ảnh JPEG nào bằng phương pháp này không?**
-   - Có, miễn là hình ảnh có chứa dữ liệu EXIF và bạn có quyền thích hợp để chỉnh sửa nó.
-3. **Việc sửa đổi dữ liệu EXIF có ảnh hưởng đến chất lượng hình ảnh không?**
-   - Không, việc sửa đổi siêu dữ liệu không làm thay đổi nội dung trực quan của hình ảnh.
-4. **Tôi có thể sử dụng Aspose.Imaging cho các định dạng tệp khác không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh và tài liệu ngoài JPEG.
-5. **Tôi phải làm gì nếu các sửa đổi của tôi không được lưu đúng cách?**
-   - Đảm bảo thư mục đầu ra của bạn có thể ghi được và xác minh rằng `Save()` đường dẫn phương pháp khớp với vị trí mong muốn của bạn.
+**Dữ liệu EXIF là gì?**  
+Định dạng tệp hình ảnh có thể trao đổi (EXIF) là tiêu chuẩn để lưu trữ siêu dữ liệu trong tệp hình ảnh.
+
+**Tôi có thể chỉnh sửa bất kỳ hình ảnh JPEG nào bằng phương pháp này không?**  
+Có, miễn là hình ảnh có chứa dữ liệu EXIF và bạn có quyền thích hợp để chỉnh sửa nó.
+
+**Việc sửa đổi dữ liệu EXIF có ảnh hưởng đến chất lượng hình ảnh không?**  
+Không, việc sửa đổi siêu dữ liệu không làm thay đổi nội dung trực quan của hình ảnh.
+
+**Tôi có thể sử dụng Aspose.Imaging cho các định dạng tệp khác không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh và tài liệu ngoài JPEG.
+
+**Tôi phải làm gì nếu các sửa đổi của tôi không được lưu đúng cách?**  
+Đảm bảo thư mục đầu ra của bạn có thể ghi được và xác minh rằng `Save()` đường dẫn phương pháp khớp với vị trí mong muốn của bạn.
 
 ## Tài nguyên
 

@@ -184,20 +184,20 @@ Neste tutorial, exploramos como carregar, configurar e salvar arquivos SVG compa
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Imaging para Java?**
-   - Instale usando dependências do Maven ou Gradle, ou baixe diretamente da página de lançamentos.
+**Como instalo o Aspose.Imaging para Java?**  
+Instale usando dependências do Maven ou Gradle, ou baixe diretamente da página de lançamentos.
 
-2. **Posso compactar outros formatos de imagem com o Aspose.Imaging?**
-   - Sim, o Aspose.Imaging suporta vários formatos de imagem além do SVG.
+**Posso compactar outros formatos de imagem com o Aspose.Imaging?**  
+Sim, o Aspose.Imaging suporta vários formatos de imagem além do SVG.
 
-3. **Quais são os benefícios de compactar arquivos SVG?**
-   - A compactação de SVGs reduz o tamanho do arquivo sem perder qualidade, melhorando os tempos de carregamento e economizando espaço de armazenamento.
+**Quais são os benefícios de compactar arquivos SVG?**  
+A compactação de SVGs reduz o tamanho do arquivo sem perder qualidade, melhorando os tempos de carregamento e economizando espaço de armazenamento.
 
-4. **Existe um limite para o quanto posso compactar um arquivo SVG?**
-   - A eficiência da compressão varia; no entanto, o Aspose.Imaging garante saída de alta qualidade com perda mínima.
+**Existe um limite para o quanto posso compactar um arquivo SVG?**  
+A eficiência da compressão varia; no entanto, o Aspose.Imaging garante saída de alta qualidade com perda mínima.
 
-5. **Como obtenho uma licença para o Aspose.Imaging?**
-   - Você pode solicitar um teste gratuito ou comprar uma licença pelo site oficial.
+**Como obtenho uma licença para o Aspose.Imaging?**  
+Você pode solicitar um teste gratuito ou comprar uma licença pelo site oficial.
 
 ## Recursos
 

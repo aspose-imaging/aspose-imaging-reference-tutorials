@@ -127,16 +127,20 @@ Bereit zur Implementierung? Tauchen Sie ein in Aspose.Imaging und entfesseln Sie
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Imaging für .NET verwendet?**
-   - Es handelt sich um eine leistungsstarke Bibliothek zur Bildverarbeitung, die das Laden, Bearbeiten und Speichern in verschiedenen Formaten ermöglicht.
-2. **Kann ich Aspose.Imaging verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen zu testen.
-3. **Unterstützt Aspose.Imaging alle Bildformate?**
-   - Es unterstützt die gängigsten Formate wie JPEG, PNG, GIF, BMP und mehr.
-4. **Wie gehe ich effizient mit großen Bildern um?**
-   - Verarbeiten Sie in kleineren Chargen und sorgen Sie für ein angemessenes Ressourcenmanagement.
-5. **Wo finde ich weitere Ressourcen zu Aspose.Imaging für .NET?**
-   - Schauen Sie sich die [Aspose-Dokumentation](https://reference.aspose.com/imaging/net/) und ihre Community-Foren.
+**Wofür wird Aspose.Imaging für .NET verwendet?**  
+Es handelt sich um eine leistungsstarke Bibliothek zur Bildverarbeitung, die das Laden, Bearbeiten und Speichern in verschiedenen Formaten ermöglicht.
+
+**Kann ich Aspose.Imaging verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen zu testen.
+
+**Unterstützt Aspose.Imaging alle Bildformate?**  
+Es unterstützt die gängigsten Formate wie JPEG, PNG, GIF, BMP und mehr.
+
+**Wie gehe ich effizient mit großen Bildern um?**  
+Verarbeiten Sie in kleineren Chargen und sorgen Sie für ein angemessenes Ressourcenmanagement.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Imaging für .NET?**  
+Schauen Sie sich die [Aspose-Dokumentation](https://reference.aspose.com/imaging/net/) und ihre Community-Foren.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

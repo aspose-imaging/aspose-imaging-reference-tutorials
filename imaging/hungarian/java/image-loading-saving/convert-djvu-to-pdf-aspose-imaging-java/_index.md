@@ -179,20 +179,20 @@ Készen állsz arra, hogy ezt a tudást a gyakorlatba is átültesd? Merülj el 
 
 ## GYIK szekció
 
-1. **Mi az előnye az Aspose.Imaging Java-ban való használatának más könyvtárakkal szemben?**  
-   - Az Aspose.Imaging átfogó támogatást nyújt több képformátumhoz, beleértve a DjVu-t is, fejlett testreszabási lehetőségekkel.
+**Mi az előnye az Aspose.Imaging Java-ban való használatának más könyvtárakkal szemben?**  
+Az Aspose.Imaging átfogó támogatást nyújt több képformátumhoz, beleértve a DjVu-t is, fejlett testreszabási lehetőségekkel.
 
-2. **Konvertálhatok képeket kötegelt módban?**  
-   - Igen, ciklusokat vagy többszálú feldolgozást használhat több fájl egyidejű feldolgozásához.
+**Konvertálhatok képeket kötegelt módban?**  
+Igen, ciklusokat vagy többszálú feldolgozást használhat több fájl egyidejű feldolgozásához.
 
-3. **Van-e méretkorlátozás a DjVu fájlok kezelésére az Aspose.Imaging által?**  
-   - Bár nincs explicit fájlméret-korlát, a teljesítmény a rendszer erőforrásaitól függően változhat.
+**Van-e méretkorlátozás a DjVu fájlok kezelésére az Aspose.Imaging által?**  
+Bár nincs explicit fájlméret-korlát, a teljesítmény a rendszer erőforrásaitól függően változhat.
 
-4. **Hogyan oldjam meg a hibát, ha a konverzióm sikertelen?**  
-   - Ellenőrizze a kivételeket, és győződjön meg arról, hogy minden szükséges konfiguráció megfelelően van beállítva. Segítségért tekintse meg a dokumentációt vagy a támogatási fórumokat.
+**Hogyan oldjam meg a hibát, ha a konverzióm sikertelen?**  
+Ellenőrizze a kivételeket, és győződjön meg arról, hogy minden szükséges konfiguráció megfelelően van beállítva. Segítségért tekintse meg a dokumentációt vagy a támogatási fórumokat.
 
-5. **Használható az Aspose.Imaging kereskedelmi alkalmazásokban?**  
-   - Igen, de kereskedelmi használatra licencet kell vásárolnia. Értékelési célokra ingyenes próbaverzió áll rendelkezésre.
+**Használható az Aspose.Imaging kereskedelmi alkalmazásokban?**  
+Igen, de kereskedelmi használatra licencet kell vásárolnia. Értékelési célokra ingyenes próbaverzió áll rendelkezésre.
 
 ## Erőforrás
 

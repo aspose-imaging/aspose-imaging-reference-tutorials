@@ -157,16 +157,20 @@ Aspose.Imaging을 사용할 때 최적의 성능을 보장하려면:
 
 ## FAQ 섹션
 
-1. **Aspose.Imaging의 그래프 컷 분할이란 무엇인가요?**
-   - 그래프 이론을 기반으로 이미지를 분할하고 특정 이미지 부분을 효율적으로 분리하는 데 사용되는 기술입니다.
-2. **Aspose.Imaging을 사용하여 대용량 파일을 어떻게 처리하나요?**
-   - 작업을 분할하고 설정을 최적화하는 것을 고려하세요. `FeatheringRadius` 더 나은 성능을 위해.
-3. **Aspose.Imaging을 상업 프로젝트에 사용할 수 있나요?**
-   - 네, 하지만 체험 기간이 종료된 후에는 적절한 라이선스가 있는지 확인하세요.
-4. **세분화 매개변수를 동적으로 변경할 수 있나요?**
-   - 물론입니다! 다음과 같은 옵션을 조정하세요. `CalculateDefaultStrokes` 그리고 `FeatheringRadius` 귀하의 요구 사항에 따라.
-5. **Aspose.Imaging 사용에 대한 더 많은 예는 어디에서 볼 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/imaging/net/) 자세한 가이드와 코드 샘플을 확인하세요.
+**Aspose.Imaging의 그래프 컷 분할이란 무엇인가요?**  
+그래프 이론을 기반으로 이미지를 분할하고 특정 이미지 부분을 효율적으로 분리하는 데 사용되는 기술입니다.
+
+**Aspose.Imaging을 사용하여 대용량 파일을 어떻게 처리하나요?**  
+작업을 분할하고 설정을 최적화하는 것을 고려하세요. `FeatheringRadius` 더 나은 성능을 위해.
+
+**Aspose.Imaging을 상업 프로젝트에 사용할 수 있나요?**  
+네, 하지만 체험 기간이 종료된 후에는 적절한 라이선스가 있는지 확인하세요.
+
+**세분화 매개변수를 동적으로 변경할 수 있나요?**  
+물론입니다! 다음과 같은 옵션을 조정하세요. `CalculateDefaultStrokes` 그리고 `FeatheringRadius` 귀하의 요구 사항에 따라.
+
+**Aspose.Imaging 사용에 대한 더 많은 예는 어디에서 볼 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/imaging/net/) 자세한 가이드와 코드 샘플을 확인하세요.
 
 ## 자원
 

@@ -150,20 +150,20 @@ if (opacity == 0) {
 
 ## 常見問題部分
 
-1. **PNG 不透明度是什麼？為什麼它在 Java 開發中很重要？**
-   - PNG 不透明度可讓您管理影像透明度級別，這對於創建與不同背景無縫整合的視覺吸引力圖形至關重要。
+**PNG 不透明度是什麼？為什麼它在 Java 開發中很重要？**  
+PNG 不透明度可讓您管理影像透明度級別，這對於創建與不同背景無縫整合的視覺吸引力圖形至關重要。
 
-2. **使用 Aspose.Imaging 載入圖片時如何處理錯誤？**
-   - 使用 try-catch 區塊來捕獲異常，例如 `FileNotFoundException` 或者 `IOException`，確保您的應用程式具有強大的錯誤處理能力。
+**使用 Aspose.Imaging 載入圖片時如何處理錯誤？**  
+使用 try-catch 區塊來捕獲異常，例如 `FileNotFoundException` 或者 `IOException`，確保您的應用程式具有強大的錯誤處理能力。
 
-3. **我可以將此功能用於非 PNG 圖像格式嗎？**
-   - 雖然 PNG 是透明度的理想選擇，但請探索 Aspose.Imaging 支援的其他格式，它們可能適合不同的需求。
+**我可以將此功能用於非 PNG 圖像格式嗎？**  
+雖然 PNG 是透明度的理想選擇，但請探索 Aspose.Imaging 支援的其他格式，它們可能適合不同的需求。
 
-4. **處理大影像時會對效能產生影響嗎？**
-   - 是的，更大的影像需要更多的記憶體和處理能力；透過使用適當的解析度和格式設定進行最佳化。
+**處理大影像時會對效能產生影響嗎？**  
+是的，更大的影像需要更多的記憶體和處理能力；透過使用適當的解析度和格式設定進行最佳化。
 
-5. **如何更新到 Aspose.Imaging for Java 的最新版本？**
-   - 使用最新版本號更新您的 Maven 或 Gradle 配置 [Aspose 發佈頁面](https://releases。aspose.com/imaging/java/).
+**如何更新到 Aspose.Imaging for Java 的最新版本？**  
+使用最新版本號更新您的 Maven 或 Gradle 配置 [Aspose 發佈頁面](https://releases。aspose.com/imaging/java/).
 
 ## 資源
 

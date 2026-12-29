@@ -179,16 +179,21 @@ Dengan menguasai teknik-teknik ini, Anda dapat memanfaatkan Aspose.Imaging for .
 - Integrasikan teknik ini ke dalam proyek yang lebih besar.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Imaging untuk .NET?**
-   - Pustaka yang canggih untuk menangani berbagai format gambar, termasuk PNG, JPEG, dan GIF.
-2. **Bagaimana cara mengatur Aspose.Imaging di proyek saya?**
-   - Instal melalui NuGet Package Manager atau .NET CLI seperti yang ditunjukkan di atas.
-3. **Dapatkah saya menggunakan Aspose.Imaging secara gratis?**
-   - Ya, tersedia uji coba gratis dengan batasan penggunaan.
-4. **Apa warna yang diindeks dalam PNG?**
-   - Palet warna yang diindeks mengurangi ukuran file dengan membatasi jumlah warna yang unik.
-5. **Bagaimana tingkat kompresi memengaruhi kualitas gambar?**
-   - Tingkat kompresi yang lebih tinggi mengurangi ukuran berkas tetapi dapat mengurangi kejernihan gambar.
+
+**Apa itu Aspose.Imaging untuk .NET?**  
+Pustaka yang canggih untuk menangani berbagai format gambar, termasuk PNG, JPEG, dan GIF.
+
+**Bagaimana cara mengatur Aspose.Imaging di proyek saya?**  
+Instal melalui NuGet Package Manager atau .NET CLI seperti yang ditunjukkan di atas.
+
+**Dapatkah saya menggunakan Aspose.Imaging secara gratis?**  
+Ya, tersedia uji coba gratis dengan batasan penggunaan.
+
+**Apa warna yang diindeks dalam PNG?**  
+Palet warna yang diindeks mengurangi ukuran file dengan membatasi jumlah warna yang unik.
+
+**Bagaimana tingkat kompresi memengaruhi kualitas gambar?**  
+Tingkat kompresi yang lebih tinggi mengurangi ukuran berkas tetapi dapat mengurangi kejernihan gambar.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/)

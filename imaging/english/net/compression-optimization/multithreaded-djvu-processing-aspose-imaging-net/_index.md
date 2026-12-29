@@ -168,20 +168,20 @@ By implementing multithreaded DJVU processing with Aspose.Imaging .NET, you can 
 
 ## FAQ Section
 
-1. **What is multithreading, and why use it with DJVU files?**
-   - Multithreading allows concurrent execution of tasks, significantly speeding up image processing by utilizing multiple CPU cores.
+**What is multithreading, and why use it with DJVU files?**  
+Multithreading allows concurrent execution of tasks, significantly speeding up image processing by utilizing multiple CPU cores.
 
-2. **How do I handle exceptions during multithreaded processing?**
-   - Use try-catch blocks within each task to gracefully handle any errors without affecting other threads.
+**How do I handle exceptions during multithreaded processing?**  
+Use try-catch blocks within each task to gracefully handle any errors without affecting other threads.
 
-3. **Can I process non-DJVU images using this method?**
-   - Yes, Aspose.Imaging supports various formats; adjust the code for different input types as needed.
+**Can I process non-DJVU images using this method?**  
+Yes, Aspose.Imaging supports various formats; adjust the code for different input types as needed.
 
-4. **What are the system requirements for optimal performance?**
-   - A multi-core processor and sufficient RAM to handle multiple tasks simultaneously are recommended.
+**What are the system requirements for optimal performance?**  
+A multi-core processor and sufficient RAM to handle multiple tasks simultaneously are recommended.
 
-5. **How can I troubleshoot if my application crashes during processing?**
-   - Check thread counts, ensure proper resource management, and implement detailed logging within each task for debugging.
+**How can I troubleshoot if my application crashes during processing?**  
+Check thread counts, ensure proper resource management, and implement detailed logging within each task for debugging.
 
 ## Resources
 - [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/net/)

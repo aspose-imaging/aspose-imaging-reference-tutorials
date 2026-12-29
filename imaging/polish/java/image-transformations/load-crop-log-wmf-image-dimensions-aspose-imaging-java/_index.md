@@ -141,20 +141,20 @@ Następne kroki mogą obejmować eksplorację innych formatów obrazów obsługi
 
 ## Sekcja FAQ
 
-1. **Jakie jest główne zastosowanie obrazów WMF?**
-   - Pliki WMF są często używane do grafiki wektorowej w systemach Windows.
+**Jakie jest główne zastosowanie obrazów WMF?**  
+Pliki WMF są często używane do grafiki wektorowej w systemach Windows.
 
-2. **Jak wydajnie obsługiwać duże partie obrazów?**
-   - Przetwarzaj je w mniejszych grupach i upewnij się, że zasoby są udostępniane szybko.
+**Jak wydajnie obsługiwać duże partie obrazów?**  
+Przetwarzaj je w mniejszych grupach i upewnij się, że zasoby są udostępniane szybko.
 
-3. **Czy Aspose.Imaging obsługuje inne formaty obrazów?**
-   - Tak, obsługuje różne formaty, takie jak PNG, JPEG, BMP i inne.
+**Czy Aspose.Imaging obsługuje inne formaty obrazów?**  
+Tak, obsługuje różne formaty, takie jak PNG, JPEG, BMP i inne.
 
-4. **Co zrobić, jeśli przycięty obszar nie jest taki, jakiego oczekiwałem?**
-   - Sprawdź jeszcze raz współrzędne prostokąta, aby mieć pewność, że dotyczą właściwej części obrazu.
+**Co zrobić, jeśli przycięty obszar nie jest taki, jakiego oczekiwałem?**  
+Sprawdź jeszcze raz współrzędne prostokąta, aby mieć pewność, że dotyczą właściwej części obrazu.
 
-5. **Gdzie mogę znaleźć dodatkowe materiały na temat Aspose.Imaging?**
-   - Odwiedzać [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/java/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+**Gdzie mogę znaleźć dodatkowe materiały na temat Aspose.Imaging?**  
+Odwiedzać [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/java/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 

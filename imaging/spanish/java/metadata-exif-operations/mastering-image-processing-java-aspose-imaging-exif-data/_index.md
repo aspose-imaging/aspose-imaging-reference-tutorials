@@ -190,20 +190,20 @@ Hemos explorado cómo cargar imágenes JPEG y acceder a datos EXIF con Aspose.Im
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Imaging para Java?**
-   - Es una biblioteca completa diseñada para manejar tareas de procesamiento de imágenes en aplicaciones Java.
+**¿Qué es Aspose.Imaging para Java?**  
+Es una biblioteca completa diseñada para manejar tareas de procesamiento de imágenes en aplicaciones Java.
 
-2. **¿Puedo utilizar Aspose.Imaging sin comprar una licencia?**
-   - Sí, puedes comenzar con una prueba gratuita o una licencia temporal para fines de evaluación.
+**¿Puedo utilizar Aspose.Imaging sin comprar una licencia?**  
+Sí, puedes comenzar con una prueba gratuita o una licencia temporal para fines de evaluación.
 
-3. **¿Cómo puedo solucionar problemas con la carga de imágenes?**
-   - Asegúrese de que la ruta del archivo sea correcta y de que tenga los permisos necesarios.
+**¿Cómo puedo solucionar problemas con la carga de imágenes?**  
+Asegúrese de que la ruta del archivo sea correcta y de que tenga los permisos necesarios.
 
-4. **¿A qué tipos de datos EXIF se puede acceder?**
-   - Los datos EXIF comunes incluyen configuraciones de la cámara, marcas de tiempo, coordenadas GPS, etc.
+**¿A qué tipos de datos EXIF se puede acceder?**  
+Los datos EXIF comunes incluyen configuraciones de la cámara, marcas de tiempo, coordenadas GPS, etc.
 
-5. **¿Es Aspose.Imaging adecuado para aplicaciones de alto rendimiento?**
-   - Sí, con técnicas de optimización adecuadas, puede gestionar el procesamiento de imágenes a gran escala de manera eficiente.
+**¿Es Aspose.Imaging adecuado para aplicaciones de alto rendimiento?**  
+Sí, con técnicas de optimización adecuadas, puede gestionar el procesamiento de imágenes a gran escala de manera eficiente.
 
 ## Recursos
 

@@ -128,16 +128,21 @@ Aspose.Imaging for .NET を使ったインデックス付き PSD ファイル作
 さらに詳しく知りたいですか？実際のシナリオでソリューションを実装してみましょう。
 
 ## FAQセクション
-1. **Aspose.Imaging for .NET とは何ですか?**
-   - 開発者が PSD ファイルを含む画像形式を操作できるようにする強力なライブラリ。
-2. **Aspose.Imaging を商用プロジェクトに使用できますか?**
-   - はい、ただし適切なライセンスを取得する必要があります。 [アポーズ](https://purchase。aspose.com/buy).
-3. **Aspose.Imaging を使用して PSD ファイルのサイズを縮小するにはどうすればよいですか?**
-   - RLE 圧縮とインデックスカラーを使用して、ファイル サイズを効果的に最小化します。
-4. **Aspose.Imaging for .NET の代替品は何ですか?**
-   - 特定のニーズに応じて、ImageMagick や Magick.NET などのライブラリを検討してください。
-5. **Aspose.Imaging で大きな画像を処理するにはどうすればよいでしょうか?**
-   - オブジェクトを適切に破棄し、効率的な圧縮方法を使用することで、メモリ使用量を最適化します。
+
+**Aspose.Imaging for .NET とは何ですか?**  
+開発者が PSD ファイルを含む画像形式を操作できるようにする強力なライブラリ。
+
+**Aspose.Imaging を商用プロジェクトに使用できますか?**  
+はい、ただし適切なライセンスを取得する必要があります。 [アポーズ](https://purchase。aspose.com/buy).
+
+**Aspose.Imaging を使用して PSD ファイルのサイズを縮小するにはどうすればよいですか?**  
+RLE 圧縮とインデックスカラーを使用して、ファイル サイズを効果的に最小化します。
+
+**Aspose.Imaging for .NET の代替品は何ですか?**  
+特定のニーズに応じて、ImageMagick や Magick.NET などのライブラリを検討してください。
+
+**Aspose.Imaging で大きな画像を処理するにはどうすればよいでしょうか?**  
+オブジェクトを適切に破棄し、効率的な圧縮方法を使用することで、メモリ使用量を最適化します。
 
 ## リソース
 - **ドキュメント:** [Aspose.Imaging .NET 版](https://reference.aspose.com/imaging/net/)

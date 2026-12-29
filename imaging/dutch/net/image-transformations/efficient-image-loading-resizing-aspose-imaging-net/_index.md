@@ -188,9 +188,12 @@ In deze handleiding hebben we behandeld hoe je afbeeldingen efficiënt kunt lade
 Klaar om het uit te proberen? Begin vandaag nog met de implementatie van deze oplossingen in uw projecten!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.Imaging voor .NET gebruikt?**
-   - Het is een bibliotheek voor het laden, verwerken en opslaan van afbeeldingen in verschillende formaten binnen .NET-toepassingen.
-2. **Kan ik met Aspose.Imaging het formaat van afbeeldingen wijzigen zonder kwaliteitsverlies?**
-   - Ja, door de juiste resampling-methoden te kiezen, zoals Lanczos of Nearest Neighbor, op basis van uw behoeften.
-3. **Zijn er kosten verbonden aan het gebruik van Aspose.Imaging voor .NET?**
-   - Er is een gratis proefperiode beschikbaar, maar voor langdurig gebruik dient u een licentie aan te schaffen via hun website.
+
+**Waarvoor wordt Aspose.Imaging voor .NET gebruikt?**  
+Het is een bibliotheek voor het laden, verwerken en opslaan van afbeeldingen in verschillende formaten binnen .NET-toepassingen.
+
+**Kan ik met Aspose.Imaging het formaat van afbeeldingen wijzigen zonder kwaliteitsverlies?**  
+Ja, door de juiste resampling-methoden te kiezen, zoals Lanczos of Nearest Neighbor, op basis van uw behoeften.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Imaging voor .NET?**  
+Er is een gratis proefperiode beschikbaar, maar voor langdurig gebruik dient u een licentie aan te schaffen via hun website.

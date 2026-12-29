@@ -156,20 +156,20 @@ Siguiendo esta guía, ha aprendido a usar Aspose.Imaging para Java eficazmente p
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo manejar imágenes grandes de manera eficiente?**
-   - Utilice transmisiones en búfer y administre la memoria con cuidado para evitar cuellos de botella en el rendimiento.
+**¿Cómo puedo manejar imágenes grandes de manera eficiente?**  
+Utilice transmisiones en búfer y administre la memoria con cuidado para evitar cuellos de botella en el rendimiento.
 
-2. **¿Puedo dibujar otras formas además de rectángulos?**
-   - Sí, explora métodos como `drawEllipse()` o `drawLine()` para funcionalidades adicionales.
+**¿Puedo dibujar otras formas además de rectángulos?**  
+Sí, explora métodos como `drawEllipse()` o `drawLine()` para funcionalidades adicionales.
 
-3. **¿Qué pasa si la imagen no se guarda correctamente?**
-   - Asegúrese de que su directorio de salida sea válido y accesible, y verifique los permisos de archivo.
+**¿Qué pasa si la imagen no se guarda correctamente?**  
+Asegúrese de que su directorio de salida sea válido y accesible, y verifique los permisos de archivo.
 
-4. **¿Cómo cambio los colores del rectángulo dinámicamente?**
-   - Modifique los objetos de lápiz o pincel con diferentes valores de color antes de dibujar.
+**¿Cómo cambio los colores del rectángulo dinámicamente?**  
+Modifique los objetos de lápiz o pincel con diferentes valores de color antes de dibujar.
 
-5. **¿Se puede utilizar Aspose.Imaging en aplicaciones web?**
-   - Sí, intégrelo en servicios web basados en Java para tareas de procesamiento de imágenes del lado del servidor.
+**¿Se puede utilizar Aspose.Imaging en aplicaciones web?**  
+Sí, intégrelo en servicios web basados en Java para tareas de procesamiento de imágenes del lado del servidor.
 
 ## Recursos
 

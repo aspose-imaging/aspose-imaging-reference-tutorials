@@ -138,16 +138,20 @@ Ya ha explorado cómo aprovechar Aspose.Imaging para .NET para configurar fuente
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo empezar a utilizar Aspose.Imaging?**
-   - Instálelo mediante NuGet y configure una licencia como se describe en esta guía.
-2. **¿Puedo utilizar Aspose.Imaging para procesar imágenes por lotes?**
-   - Sí, admite operaciones por lotes de manera eficiente.
-3. **¿Cuáles son los formatos de imagen admitidos?**
-   - Una amplia gama que incluye JPEG, PNG, GIF, TIFF y más.
-4. **¿Existe una versión gratuita de Aspose.Imaging?**
-   - Puede comenzar con una prueba gratuita de 30 días para probar las funciones.
-5. **¿Cómo puedo manejar archivos de imágenes grandes sin tener problemas de memoria?**
-   - Utilizar `using` Declaraciones para su correcta eliminación y considerar su procesamiento en trozos.
+**¿Cómo puedo empezar a utilizar Aspose.Imaging?**  
+Instálelo mediante NuGet y configure una licencia como se describe en esta guía.
+
+**¿Puedo utilizar Aspose.Imaging para procesar imágenes por lotes?**  
+Sí, admite operaciones por lotes de manera eficiente.
+
+**¿Cuáles son los formatos de imagen admitidos?**  
+Una amplia gama que incluye JPEG, PNG, GIF, TIFF y más.
+
+**¿Existe una versión gratuita de Aspose.Imaging?**  
+Puede comenzar con una prueba gratuita de 30 días para probar las funciones.
+
+**¿Cómo puedo manejar archivos de imágenes grandes sin tener problemas de memoria?**  
+Utilizar `using` Declaraciones para su correcta eliminación y considerar su procesamiento en trozos.
 
 ## Recursos
 - [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/)

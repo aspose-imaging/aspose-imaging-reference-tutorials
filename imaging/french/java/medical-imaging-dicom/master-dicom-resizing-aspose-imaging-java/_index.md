@@ -153,20 +153,20 @@ Prêt à développer vos compétences ? Essayez ces techniques et découvrez co
 
 ## Section FAQ
 
-1. **Qu'est-ce que DICOM et pourquoi le redimensionner proportionnellement ?**
-   - DICOM (Digital Imaging and Communications in Medicine) est une norme de traitement des données d'imagerie médicale. Le redimensionnement proportionnel préserve le rapport hauteur/largeur de l'image, essentiel à la précision du diagnostic.
+**Qu'est-ce que DICOM et pourquoi le redimensionner proportionnellement ?**  
+DICOM (Digital Imaging and Communications in Medicine) est une norme de traitement des données d'imagerie médicale. Le redimensionnement proportionnel préserve le rapport hauteur/largeur de l'image, essentiel à la précision du diagnostic.
 
-2. **Puis-je utiliser Aspose.Imaging avec d'autres frameworks Java ?**
-   - Oui, il peut être intégré dans divers projets Java, y compris des applications Web et de bureau.
+**Puis-je utiliser Aspose.Imaging avec d'autres frameworks Java ?**  
+Oui, il peut être intégré dans divers projets Java, y compris des applications Web et de bureau.
 
-3. **Quels sont les problèmes courants lors du chargement de fichiers DICOM ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects ou des formats non pris en charge. Assurez-vous que votre environnement est correctement configuré pour le traitement DICOM.
+**Quels sont les problèmes courants lors du chargement de fichiers DICOM ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects ou des formats non pris en charge. Assurez-vous que votre environnement est correctement configuré pour le traitement DICOM.
 
-4. **Comment gérer efficacement les images volumineuses en Java avec Aspose.Imaging ?**
-   - Utilisez des pratiques efficaces de gestion de la mémoire et envisagez de diviser les tâches volumineuses en morceaux plus petits et gérables.
+**Comment gérer efficacement les images volumineuses en Java avec Aspose.Imaging ?**  
+Utilisez des pratiques efficaces de gestion de la mémoire et envisagez de diviser les tâches volumineuses en morceaux plus petits et gérables.
 
-5. **Existe-t-il des frais de licence pour l’utilisation d’Aspose.Imaging ?**
-   - Un essai gratuit est disponible ; cependant, une utilisation continue nécessite l'achat d'une licence ou l'obtention d'une licence temporaire.
+**Existe-t-il des frais de licence pour l’utilisation d’Aspose.Imaging ?**  
+Un essai gratuit est disponible ; cependant, une utilisation continue nécessite l'achat d'une licence ou l'obtention d'une licence temporaire.
 
 ## Ressources
 

@@ -137,20 +137,21 @@ Megtanultad, hogyan konvertálhatsz képeket szürkeárnyalatos JPEG fájlokká 
 Készen állsz mélyebbre merülni? Próbáld ki ezeket a technikákat még ma!
 
 ## GYIK szekció
-1. **Konvertálhatok képeket JPEG-től eltérő formátumba az Aspose.Imaging segítségével?**
-   Igen, az Aspose.Imaging különféle képformátumokat támogat, beleértve a PNG-t, BMP-t, TIFF-et stb.
 
-2. **Hogyan kezeljem a kivételeket a képkonverzió során?**
-   Használj try-catch blokkokat a képfeldolgozó kódod körül a szabályos hibakezelés érdekében.
+**Konvertálhatok képeket JPEG-től eltérő formátumba az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging különféle képformátumokat támogat, beleértve a PNG-t, BMP-t, TIFF-et stb.
 
-3. **Milyen rendszerkövetelmények vannak az Aspose.Imaging futtatásához?**
-   Győződjön meg arról, hogy telepítve van a .NET Framework vagy a .NET Core, és elegendő memória-erőforrással rendelkezik.
+**Hogyan kezeljem a kivételeket a képkonverzió során?**  
+Használj try-catch blokkokat a képfeldolgozó kódod körül a szabályos hibakezelés érdekében.
 
-4. **Használható az Aspose.Imaging kereskedelmi környezetben?**
-   Igen, licenc megvásárlása után bármilyen termelési környezetben használható.
+**Milyen rendszerkövetelmények vannak az Aspose.Imaging futtatásához?**  
+Győződjön meg arról, hogy telepítve van a .NET Framework vagy a .NET Core, és elegendő memória-erőforrással rendelkezik.
 
-5. **Van elérhető támogatás az Aspose.Imaginggel kapcsolatos problémák elhárításához?**
-   Igen, kérhetsz segítséget a [Aspose fórumok](https://forum.aspose.com/c/imaging/14).
+**Használható az Aspose.Imaging kereskedelmi környezetben?**  
+Igen, licenc megvásárlása után bármilyen termelési környezetben használható.
+
+**Van elérhető támogatás az Aspose.Imaginggel kapcsolatos problémák elhárításához?**  
+Igen, kérhetsz segítséget a [Aspose fórumok](https://forum.aspose.com/c/imaging/14).
 
 ## Erőforrás
 - **Dokumentáció:** https://reference.aspose.com/imaging/net/

@@ -198,20 +198,20 @@ Agora você tem um método completo e pronto para produção para **combinar vá
 
 ## Seção de Perguntas Frequentes
 
-1. **Quais são os pré‑requisitos para usar Aspose.Imaging Java?**  
-   Você precisa do JDK 8+ e conhecimento básico de Java; uma IDE compatível com Maven é recomendada.
+**Quais são os pré‑requisitos para usar Aspose.Imaging Java?**  
+Você precisa do JDK 8+ e conhecimento básico de Java; uma IDE compatível com Maven é recomendada.
 
-2. **Posso usar Aspose.Imaging sem licença?**  
-   Sim, há um teste gratuito disponível, mas ele impõe limites de avaliação como marcas d'água e contagem restrita de páginas.
+**Posso usar Aspose.Imaging sem licença?**  
+Sim, há um teste gratuito disponível, mas ele impõe limites de avaliação como marcas d'água e contagem restrita de páginas.
 
-3. **Como lidar eficientemente com arquivos TIFF grandes?**  
-   Use a API de streaming da biblioteca, aumente o heap da JVM se necessário e processe os arquivos em lotes.
+**Como lidar eficientemente com arquivos TIFF grandes?**  
+Use a API de streaming da biblioteca, aumente o heap da JVM se necessário e processe os arquivos em lotes.
 
-4. **É possível personalizar o tipo de compressão em imagens TIFF?**  
-   Absolutamente — defina `TiffOptions.setCompression` para `LZW`, `CCITT4`, `Deflate` ou `None` conforme necessário.
+**É possível personalizar o tipo de compressão em imagens TIFF?**  
+Absolutamente — defina `TiffOptions.setCompression` para `LZW`, `CCITT4`, `Deflate` ou `None` conforme necessário.
 
-5. **Quais problemas comuns surgem ao concatenar quadros TIFF?**  
-   Caminhos de arquivo incorretos, dimensões de imagem incompatíveis ou espaços de cor não suportados podem causar falhas; sempre valide os arquivos de origem antes de mesclar.
+**Quais problemas comuns surgem ao concatenar quadros TIFF?**  
+Caminhos de arquivo incorretos, dimensões de imagem incompatíveis ou espaços de cor não suportados podem causar falhas; sempre valide os arquivos de origem antes de mesclar.
 
 **Q&A adicional**
 

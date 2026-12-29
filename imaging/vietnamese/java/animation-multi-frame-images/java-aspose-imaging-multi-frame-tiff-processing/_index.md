@@ -166,18 +166,6 @@ Bạn đã học cách **chuyển đổi TIFF sang JPEG** trong Java, trích xu�
 ### Các bước tiếp theo
 Khám phá thêm các khả năng — như thay đổi kích thước, cắt ảnh, hoặc áp dụng bộ lọc — bằng cách truy cập [tài liệu chính thức](https://reference.aspose.com/imaging/java/). Thử nghiệm các định dạng đầu ra khác (PNG, BMP) để mở rộng bộ công cụ của bạn.
 
-## Phần câu hỏi thường gặp
-- **TIFF đa khung là gì?**  
-  Một TIFF đa khung chứa nhiều hình ảnh trong một tệp duy nhất, thường được dùng để lưu trữ các chuỗi như quét hoặc hoạt hình.  
-- **Tôi có thể chuyển đổi các định dạng ảnh khác bằng Aspose.Imaging không?**  
-  Có, Aspose.Imaging hỗ trợ PNG, BMP, GIF và nhiều định dạng khác.  
-- **Yêu cầu hệ thống để chạy Aspose.Imaging là gì?**  
-  Đảm bảo bạn đã cài đặt Java và IDE của bạn được cấu hình để sử dụng Maven hoặc Gradle khi cần.  
-- **Làm sao để xử lý các tệp TIFF lớn?**  
-  Sử dụng try‑with‑resources để quản lý bộ nhớ và xử lý ảnh theo các phần nếu cần.  
-- **Có hỗ trợ các thao tác xử lý ảnh bổ sung với Aspose.Imaging không?**  
-  Chắc chắn — bạn có thể thay đổi kích thước, cắt, lọc và nhiều hơn nữa.
-
 ## Câu hỏi thường gặp
 **H: Phụ thuộc Maven có bao gồm các thư viện gốc không?**  
 Đ: Có, gói Maven của Aspose.Imaging bao gồm tất cả các binary gốc cần thiết cho các nền tảng được hỗ trợ.  
@@ -193,6 +181,17 @@ Khám phá thêm các khả năng — như thay đổi kích thước, cắt ả
 
 **H: Nếu TIFF sử dụng nén (LZW, CCITT) thì sao?**  
 Đ: Aspose.Imaging tự động giải nén các scheme nén TIFF được hỗ trợ khi tải.  
+
+- **TIFF đa khung là gì?**  
+  Một TIFF đa khung chứa nhiều hình ảnh trong một tệp duy nhất, thường được dùng để lưu trữ các chuỗi như quét hoặc hoạt hình.  
+- **Tôi có thể chuyển đổi các định dạng ảnh khác bằng Aspose.Imaging không?**  
+  Có, Aspose.Imaging hỗ trợ PNG, BMP, GIF và nhiều định dạng khác.  
+- **Yêu cầu hệ thống để chạy Aspose.Imaging là gì?**  
+  Đảm bảo bạn đã cài đặt Java và IDE của bạn được cấu hình để sử dụng Maven hoặc Gradle khi cần.  
+- **Làm sao để xử lý các tệp TIFF lớn?**  
+  Sử dụng try‑with‑resources để quản lý bộ nhớ và xử lý ảnh theo các phần nếu cần.  
+- **Có hỗ trợ các thao tác xử lý ảnh bổ sung với Aspose.Imaging không?**  
+  Chắc chắn — bạn có thể thay đổi kích thước, cắt, lọc và nhiều hơn nữa.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/)  

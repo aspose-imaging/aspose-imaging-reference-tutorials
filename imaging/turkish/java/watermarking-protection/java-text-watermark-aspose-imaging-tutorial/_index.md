@@ -218,20 +218,20 @@ Bu kılavuz boyunca, bir resmin nasıl etkili bir şekilde yükleneceğini, üze
 
 ## SSS Bölümü
 
-1. **Metin filigranı nedir?**
-   - Metin filigranı, markalama veya yetkisiz kullanıma karşı koruma amacıyla bir görüntü üzerine yerleştirilen metin katmanıdır.
-   
-2. **Filigranımın yazı tipi boyutunu nasıl değiştirebilirim?**
-   - Ayarla `Font` nesnenin boyutunu artırmak veya azaltmak için kullanılan yapıcı parametre.
+**Metin filigranı nedir?**  
+Metin filigranı, markalama veya yetkisiz kullanıma karşı koruma amacıyla bir görüntü üzerine yerleştirilen metin katmanıdır.
 
-3. **Bir görsele birden fazla filigran ekleyebilir miyim?**
-   - Evet, her filigran için farklı konum ve stillerde çizim işlemlerini tekrarlayarak.
+**Filigranımın yazı tipi boyutunu nasıl değiştirebilirim?**  
+Ayarla `Font` nesnenin boyutunu artırmak veya azaltmak için kullanılan yapıcı parametre.
 
-4. **Bir filigranın en iyi opaklık seviyesi nedir?**
-   - Opaklık seviyeleri tercihinize bağlıdır; ancak, ana içeriği gölgelemeden görünürlük için genellikle 50-100 yeterlidir.
+**Bir görsele birden fazla filigran ekleyebilir miyim?**  
+Evet, her filigran için farklı konum ve stillerde çizim işlemlerini tekrarlayarak.
 
-5. **Aspose.Imaging özellikleri hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Ziyaret etmek [Aspose.Görüntüleme belgeleri](https://reference.aspose.com/imaging/java/) Ayrıntılı kılavuzlar ve API referansları için.
+**Bir filigranın en iyi opaklık seviyesi nedir?**  
+Opaklık seviyeleri tercihinize bağlıdır; ancak, ana içeriği gölgelemeden görünürlük için genellikle 50-100 yeterlidir.
+
+**Aspose.Imaging özellikleri hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Ziyaret etmek [Aspose.Görüntüleme belgeleri](https://reference.aspose.com/imaging/java/) Ayrıntılı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 

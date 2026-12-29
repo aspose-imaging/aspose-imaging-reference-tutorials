@@ -177,20 +177,20 @@ Bu kılavuzda, Aspose.Imaging for Java kullanarak DICOM görüntülerini orantı
 
 ## SSS Bölümü
 
-1. **Yüksek kalitede görüntü yeniden boyutlandırmayı sağlamanın en iyi yolu nedir?**
-   - Şu yöntemleri kullanın: `AdaptiveResample` Daha kaliteli bir saklama için.
-   
-2. **Büyük DICOM dosyalarını verimli bir şekilde nasıl işlerim?**
-   - Belleği dikkatli yönetin, verimli yükleme/kaydetme tekniklerini kullanın ve toplu işlemeyi göz önünde bulundurun.
+**Yüksek kalitede görüntü yeniden boyutlandırmayı sağlamanın en iyi yolu nedir?**  
+Şu yöntemleri kullanın: `AdaptiveResample` Daha kaliteli bir saklama için.
 
-3. **Aspose.Imaging DICOM dışındaki görüntülerin boyutunu değiştirebilir mi?**
-   - Evet, JPEG, PNG, TIFF gibi çeşitli formatları destekler.
+**Büyük DICOM dosyalarını verimli bir şekilde nasıl işlerim?**  
+Belleği dikkatli yönetin, verimli yükleme/kaydetme tekniklerini kullanın ve toplu işlemeyi göz önünde bulundurun.
 
-4. **Aspose.Imaging için lisanslama seçenekleri nelerdir?**
-   - Seçenekler arasında ücretsiz deneme, değerlendirme için geçici lisanslar ve tam satın alma lisansları yer alıyor.
+**Aspose.Imaging DICOM dışındaki görüntülerin boyutunu değiştirebilir mi?**  
+Evet, JPEG, PNG, TIFF gibi çeşitli formatları destekler.
 
-5. **Aspose.Imaging fonksiyonları hakkında detaylı dokümantasyonu nerede bulabilirim?**
-   - Ziyaret etmek [Aspose.Imaging Java Belgeleri](https://reference.aspose.com/imaging/java/).
+**Aspose.Imaging için lisanslama seçenekleri nelerdir?**  
+Seçenekler arasında ücretsiz deneme, değerlendirme için geçici lisanslar ve tam satın alma lisansları yer alıyor.
+
+**Aspose.Imaging fonksiyonları hakkında detaylı dokümantasyonu nerede bulabilirim?**  
+Ziyaret etmek [Aspose.Imaging Java Belgeleri](https://reference.aspose.com/imaging/java/).
 
 ## Kaynaklar
 

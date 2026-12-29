@@ -148,16 +148,21 @@ Vous savez maintenant comment extraire des images d'une image TIFF et les enregi
 **Prochaines étapes**: Essayez d'intégrer cette fonctionnalité dans un projet existant ou explorez des fonctionnalités Aspose.Imaging supplémentaires pour des tâches de traitement d'image plus avancées.
 
 ## Section FAQ
-1. **Quelle est la meilleure façon de gérer les fichiers TIFF volumineux ?**
-   - Décomposez le fichier à l'aide de l'extraction de trames et traitez les trames individuellement pour gérer efficacement l'utilisation de la mémoire.
-2. **Puis-je extraire des formats TIFF non standard ?**
-   - Oui, Aspose.Imaging prend en charge une large gamme de formats TIFF ; consultez la documentation pour les cas spécifiques.
-3. **Comment obtenir un permis temporaire ?**
-   - Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un.
-4. **Quelle est la configuration système requise pour utiliser Aspose.Imaging ?**
-   - Assurez-vous que .NET Framework ou .NET Core/5+ est installé sur votre système.
-5. **Y a-t-il une limite au nombre d'images que je peux extraire ?**
-   - Aucune limite inhérente, mais les performances peuvent varier en fonction de la taille de l'image et des ressources système.
+
+**Quelle est la meilleure façon de gérer les fichiers TIFF volumineux ?**  
+Décomposez le fichier à l'aide de l'extraction de trames et traitez les trames individuellement pour gérer efficacement l'utilisation de la mémoire.
+
+**Puis-je extraire des formats TIFF non standard ?**  
+Oui, Aspose.Imaging prend en charge une large gamme de formats TIFF ; consultez la documentation pour les cas spécifiques.
+
+**Comment obtenir un permis temporaire ?**  
+Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un.
+
+**Quelle est la configuration système requise pour utiliser Aspose.Imaging ?**  
+Assurez-vous que .NET Framework ou .NET Core/5+ est installé sur votre système.
+
+**Y a-t-il une limite au nombre d'images que je peux extraire ?**  
+Aucune limite inhérente, mais les performances peuvent varier en fonction de la taille de l'image et des ressources système.
 
 ## Ressources
 - [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/)

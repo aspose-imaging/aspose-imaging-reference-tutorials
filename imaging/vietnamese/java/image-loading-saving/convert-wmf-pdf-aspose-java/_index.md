@@ -176,20 +176,20 @@ Trong hướng dẫn này, bạn đã học cách chuyển đổi tệp WMF sang
 
 ## Phần Câu hỏi thường gặp
 
-1. **Nếu đầu ra PDF bị méo thì sao?**
-   - Đảm bảo rằng kích thước rasterization khớp với tỷ lệ khung hình của tệp WMF.
-   
-2. **Tôi có thể chuyển đổi các định dạng vector khác bằng Aspose.Imaging không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh và vector.
+**Nếu đầu ra PDF bị méo thì sao?**  
+Đảm bảo rằng kích thước rasterization khớp với tỷ lệ khung hình của tệp WMF.
 
-3. **Làm thế nào để thay đổi màu nền trong đầu ra PDF?**
-   - Sử dụng `wmfRasterizationOptions.setBackgroundColor(Color.YOUR_CHOICE)` để tùy chỉnh.
+**Tôi có thể chuyển đổi các định dạng vector khác bằng Aspose.Imaging không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh và vector.
 
-4. **Có thể chuyển đổi hàng loạt nhiều tệp WMF không?**
-   - Có, bạn có thể lặp qua một thư mục các tệp WMF và áp dụng cùng một quy trình chuyển đổi.
+**Làm thế nào để thay đổi màu nền trong đầu ra PDF?**  
+Sử dụng `wmfRasterizationOptions.setBackgroundColor(Color.YOUR_CHOICE)` để tùy chỉnh.
 
-5. **Tôi phải xử lý lỗi trong quá trình tải hoặc lưu hình ảnh như thế nào?**
-   - Triển khai các khối try-catch xung quanh các hoạt động tệp của bạn để quản lý các ngoại lệ một cách hợp lý.
+**Có thể chuyển đổi hàng loạt nhiều tệp WMF không?**  
+Có, bạn có thể lặp qua một thư mục các tệp WMF và áp dụng cùng một quy trình chuyển đổi.
+
+**Tôi phải xử lý lỗi trong quá trình tải hoặc lưu hình ảnh như thế nào?**  
+Triển khai các khối try-catch xung quanh các hoạt động tệp của bạn để quản lý các ngoại lệ một cách hợp lý.
 
 ## Tài nguyên
 

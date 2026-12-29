@@ -151,20 +151,20 @@ Bu bilgiyi uygulamaya koymaya hazır mısınız? Çözümü bir sonraki projeniz
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for .NET nedir?**  
-   SVG ve HTML5 Canvas gibi çeşitli formatlardaki görüntüleri yükleme ve kaydetme gibi görüntü işleme görevlerini basitleştiren bir kütüphane.
+**Aspose.Imaging for .NET nedir?**  
+SVG ve HTML5 Canvas gibi çeşitli formatlardaki görüntüleri yükleme ve kaydetme gibi görüntü işleme görevlerini basitleştiren bir kütüphane.
 
-2. **Aspose.Imaging'i farklı platformlarda kullanabilir miyim?**  
-   Evet, .NET Framework ve .NET Core gibi birden fazla .NET ortamını destekler.
+**Aspose.Imaging'i farklı platformlarda kullanabilir miyim?**  
+Evet, .NET Framework ve .NET Core gibi birden fazla .NET ortamını destekler.
 
-3. **Aspose.Imaging için lisanslama işlemini nasıl yaparım?**  
-   Tam lisansı satın almadan önce web sitelerinden ücretsiz deneme veya geçici lisansla başlayın.
+**Aspose.Imaging için lisanslama işlemini nasıl yaparım?**  
+Tam lisansı satın almadan önce web sitelerinden ücretsiz deneme veya geçici lisansla başlayın.
 
-4. **Görseller için HTML5 Canvas kullanmanın başlıca faydaları nelerdir?**  
-   Modern web tarayıcıları arasında ölçeklenebilirlik, etkileşim ve uyumluluk sunar.
+**Görseller için HTML5 Canvas kullanmanın başlıca faydaları nelerdir?**  
+Modern web tarayıcıları arasında ölçeklenebilirlik, etkileşim ve uyumluluk sunar.
 
-5. **Aspose.Imaging'de SVG dönüşümünde sınırlamalar var mı?**  
-   Güçlü olmasına rağmen, SVG dosyalarınızın iyi biçimlendirilmiş ve standart özelliklerle uyumlu olduğundan emin olmanız önemlidir.
+**Aspose.Imaging'de SVG dönüşümünde sınırlamalar var mı?**  
+Güçlü olmasına rağmen, SVG dosyalarınızın iyi biçimlendirilmiş ve standart özelliklerle uyumlu olduğundan emin olmanız önemlidir.
 
 ## Kaynaklar
 

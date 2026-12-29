@@ -160,20 +160,20 @@ if (File.Exists(Path.Combine(dataDir, "output.dcm")))
 
 ## 常见问题解答部分
 
-1. **什么是 DICOM？**
-   - DICOM 代表医学数字成像和通信，是处理、存储、打印和传输医学成像信息的标准。
+**什么是 DICOM？**  
+DICOM 代表医学数字成像和通信，是处理、存储、打印和传输医学成像信息的标准。
 
-2. **我可以使用 Aspose.Imaging 同时修改多个 DICOM 文件吗？**
-   - 是的，批处理功能允许您有效地处理多个文件。
+**我可以使用 Aspose.Imaging 同时修改多个 DICOM 文件吗？**  
+是的，批处理功能允许您有效地处理多个文件。
 
-3. **如何获得 Aspose.Imaging 的许可证？**
-   - 访问 [Aspose 许可页面](https://purchase.aspose.com/buy) 购买或申请临时许可证。
+**如何获得 Aspose.Imaging 的许可证？**  
+访问 [Aspose 许可页面](https://purchase.aspose.com/buy) 购买或申请临时许可证。
 
-4. **使用 DICOM 元数据时有哪些常见问题？**
-   - 常见问题包括文件路径不正确、数据格式不匹配以及权限不足。
+**使用 DICOM 元数据时有哪些常见问题？**  
+常见问题包括文件路径不正确、数据格式不匹配以及权限不足。
 
-5. **在哪里可以找到有关 Aspose.Imaging 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/imaging/net/) 以获取详细指南和 API 参考。
+**在哪里可以找到有关 Aspose.Imaging 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/imaging/net/) 以获取详细指南和 API 参考。
 
 ## 资源
 - **文档**： [Aspose.Imaging for .NET 文档](https://reference.aspose.com/imaging/net/)

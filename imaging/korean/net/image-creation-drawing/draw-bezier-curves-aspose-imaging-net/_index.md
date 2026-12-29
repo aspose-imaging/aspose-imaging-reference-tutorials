@@ -153,20 +153,21 @@ Aspose.Imaging을 사용할 때 성능을 최적화하는 방법:
 이 기술을 적용할 준비가 되셨나요? 지금 바로 맞춤 그래픽 요소를 만들어 보세요!
 
 ## FAQ 섹션
-**질문 1: Aspose.Imaging for .NET을 어떻게 설치하나요?**
-- NuGet 패키지 관리자 또는 CLI를 통해 설치 `dotnet add package Aspose.Imaging`.
 
-**Q2: 베지어 곡선이란 무엇이고, 왜 사용하나요?**
-- 베지어 곡선은 점 사이의 부드러운 전환을 가능하게 합니다. 그래픽 디자인에서 정밀도를 위해 널리 사용됩니다.
+**Aspose.Imaging for .NET을 어떻게 설치하나요?**  
+NuGet 패키지 관리자 또는 CLI를 통해 설치 `dotnet add package Aspose.Imaging`.
 
-**Q3: 베지어 곡선의 색상을 변경할 수 있나요?**
-- 네, 수정하여 `Pen` 다양한 색상의 물체.
+**베지어 곡선이란 무엇이고, 왜 사용하나요?**  
+베지어 곡선은 점 사이의 부드러운 전환을 가능하게 합니다. 그래픽 디자인에서 정밀도를 위해 널리 사용됩니다.
 
-**Q4: 곡선을 그릴 때 흔히 저지르는 실수는 무엇인가요?**
-- 일반적인 문제로는 잘못된 파일 경로와 잘못 구성된 이미지 옵션 등이 있습니다.
+**베지어 곡선의 색상을 변경할 수 있나요?**  
+네, 수정하여 `Pen` 다양한 색상의 물체.
 
-**질문 5: Aspose.Imaging 기능에 대해 자세히 알아보려면 어떻게 해야 하나요?**
-- 탐색하다 [Aspose.Imaging 문서](https://reference.aspose.com/imaging/net/) 자세한 내용을 알아보려면.
+**곡선을 그릴 때 흔히 저지르는 실수는 무엇인가요?**  
+일반적인 문제로는 잘못된 파일 경로와 잘못 구성된 이미지 옵션 등이 있습니다.
+
+**Aspose.Imaging 기능에 대해 자세히 알아보려면 어떻게 해야 하나요?**  
+탐색하다 [Aspose.Imaging 문서](https://reference.aspose.com/imaging/net/) 자세한 내용을 알아보려면.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Imaging .NET 참조](https://reference.aspose.com/imaging/net/)

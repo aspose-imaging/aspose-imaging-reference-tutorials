@@ -169,20 +169,20 @@ Come passaggi successivi, prova a integrare questa funzionalità in un progetto 
 
 ## Sezione FAQ
 
-1. **Posso elaborare file TIFF più grandi di 4 GB con Aspose.Imaging?**
-   - Sì, Aspose.Imaging è progettato per gestire in modo efficiente file di grandi dimensioni.
+**Posso elaborare file TIFF più grandi di 4 GB con Aspose.Imaging?**  
+Sì, Aspose.Imaging è progettato per gestire in modo efficiente file di grandi dimensioni.
 
-2. **L'utilizzo di Aspose.Imaging ha un costo?**
-   - Sebbene la libreria offra una prova gratuita, per continuare a utilizzarla oltre il periodo di prova è necessario acquistare una licenza.
+**L'utilizzo di Aspose.Imaging ha un costo?**  
+Sebbene la libreria offra una prova gratuita, per continuare a utilizzarla oltre il periodo di prova è necessario acquistare una licenza.
 
-3. **Come posso risolvere gli errori durante il caricamento delle immagini TIFF?**
-   - Assicurati che il percorso del file sia corretto e che tutte le dipendenze siano state installate correttamente. Controlla eventuali eccezioni generate durante l'esecuzione.
+**Come posso risolvere gli errori durante il caricamento delle immagini TIFF?**  
+Assicurati che il percorso del file sia corretto e che tutte le dipendenze siano state installate correttamente. Controlla eventuali eccezioni generate durante l'esecuzione.
 
-4. **Aspose.Imaging può gestire altri formati di immagine oltre a TIFF?**
-   - Assolutamente sì! Aspose.Imaging supporta un'ampia gamma di formati immagine, tra cui JPEG, PNG, BMP e altri.
+**Aspose.Imaging può gestire altri formati di immagine oltre a TIFF?**  
+Assolutamente sì! Aspose.Imaging supporta un'ampia gamma di formati immagine, tra cui JPEG, PNG, BMP e altri.
 
-5. **Quali sono i requisiti di sistema per utilizzare Aspose.Imaging in Java?**
-   - Per eseguire le applicazioni Java è necessario un JDK compatibile, insieme a un IDE o strumenti da riga di comando.
+**Quali sono i requisiti di sistema per utilizzare Aspose.Imaging in Java?**  
+Per eseguire le applicazioni Java è necessario un JDK compatibile, insieme a un IDE o strumenti da riga di comando.
 
 ## Risorse
 

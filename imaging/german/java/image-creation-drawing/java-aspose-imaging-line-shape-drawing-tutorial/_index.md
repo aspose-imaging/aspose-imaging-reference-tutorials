@@ -214,20 +214,20 @@ Sie haben gelernt, wie Sie die Aspose.Imaging-Bibliothek nutzen, um Linien, Form
 
 ## FAQ-Bereich
 
-1. **Wie beginne ich mit Aspose.Imaging für Java?**
-   - Beginnen Sie damit, Ihre Umgebung mit den erforderlichen Bibliotheken einzurichten und eine Lizenz für die volle Funktionalität zu erwerben.
+**Wie beginne ich mit Aspose.Imaging für Java?**  
+Beginnen Sie damit, Ihre Umgebung mit den erforderlichen Bibliotheken einzurichten und eine Lizenz für die volle Funktionalität zu erwerben.
 
-2. **Kann ich mit Aspose.Imaging komplexe Formen zeichnen?**
-   - Ja, Sie können `EmfRecorderGraphics2D` um komplizierte Designs mit verschiedenen Stilen und Mustern zu erstellen.
+**Kann ich mit Aspose.Imaging komplexe Formen zeichnen?**  
+Ja, Sie können `EmfRecorderGraphics2D` um komplizierte Designs mit verschiedenen Stilen und Mustern zu erstellen.
 
-3. **Welche Probleme treten beim Zeichnen von Grafiken häufig auf?**
-   - Häufige Probleme sind falsche Stifteinstellungen oder falsch konfigurierte Leinwandabmessungen. Stellen Sie sicher, dass alle Parameter Ihren Designvorgaben entsprechen.
+**Welche Probleme treten beim Zeichnen von Grafiken häufig auf?**  
+Häufige Probleme sind falsche Stifteinstellungen oder falsch konfigurierte Leinwandabmessungen. Stellen Sie sicher, dass alle Parameter Ihren Designvorgaben entsprechen.
 
-4. **Wie speichere ich meine Grafiken als PDF?**
-   - Verwenden Sie die `EmfImage.save()` Methode mit entsprechenden Optionen zum Exportieren Ihrer Grafiken in verschiedene Formate.
+**Wie speichere ich meine Grafiken als PDF?**  
+Verwenden Sie die `EmfImage.save()` Methode mit entsprechenden Optionen zum Exportieren Ihrer Grafiken in verschiedene Formate.
 
-5. **Ist Aspose.Imaging für Hochleistungsanwendungen geeignet?**
-   - Ja, es ist auf Leistung optimiert. Stellen Sie jedoch sicher, dass Sie die Best Practices für Speicher- und Ressourcenverwaltung befolgen.
+**Ist Aspose.Imaging für Hochleistungsanwendungen geeignet?**  
+Ja, es ist auf Leistung optimiert. Stellen Sie jedoch sicher, dass Sie die Best Practices für Speicher- und Ressourcenverwaltung befolgen.
 
 ## Ressourcen
 

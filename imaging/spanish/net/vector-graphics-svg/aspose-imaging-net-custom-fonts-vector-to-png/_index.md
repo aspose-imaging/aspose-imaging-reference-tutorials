@@ -194,17 +194,17 @@ Ya domina la configuración de fuentes personalizadas y la exportación de gráf
 
 ## Sección de preguntas frecuentes
 
-**1. ¿Cómo puedo gestionar las fuentes faltantes en directorios personalizados?**
-- Asegúrese de que todas las fuentes necesarias estén presentes en la carpeta especificada; de lo contrario, la representación del texto puede no ocurrir como se espera.
+**1. ¿Cómo puedo gestionar las fuentes faltantes en directorios personalizados?**  
+Asegúrese de que todas las fuentes necesarias estén presentes en la carpeta especificada; de lo contrario, la representación del texto puede no ocurrir como se espera.
 
-**2. ¿Puedo exportar archivos SVG directamente usando Aspose.Imaging?**
-- Sí, Aspose.Imaging admite la conversión directa de SVG a PNG y otros formatos.
+**2. ¿Puedo exportar archivos SVG directamente usando Aspose.Imaging?**  
+Sí, Aspose.Imaging admite la conversión directa de SVG a PNG y otros formatos.
 
-**3. ¿Qué pasa si mi salida PNG aparece distorsionada después de la conversión?**
-- Verifique la configuración de rasterización vectorial, como las dimensiones de la página y la resolución; ajústelas para que coincidan con la escala del archivo original.
+**3. ¿Qué pasa si mi salida PNG aparece distorsionada después de la conversión?**  
+Verifique la configuración de rasterización vectorial, como las dimensiones de la página y la resolución; ajústelas para que coincidan con la escala del archivo original.
 
-**4. ¿Es posible utilizar varias fuentes personalizadas en un solo proyecto?**
-- Sí, Aspose.Imaging permite especificar diferentes carpetas de fuentes para diversas necesidades dentro de su aplicación.
+**4. ¿Es posible utilizar varias fuentes personalizadas en un solo proyecto?**  
+Sí, Aspose.Imaging permite especificar diferentes carpetas de fuentes para diversas necesidades dentro de su aplicación.
 
-**5. ¿Qué debo hacer si mis archivos PNG exportados aparecen borrosos o pixelados?**
-- Aumente la configuración de resolución en `PngOptions` para mejorar la claridad de la imagen.
+**5. ¿Qué debo hacer si mis archivos PNG exportados aparecen borrosos o pixelados?**  
+Aumente la configuración de resolución en `PngOptions` para mejorar la claridad de la imagen.

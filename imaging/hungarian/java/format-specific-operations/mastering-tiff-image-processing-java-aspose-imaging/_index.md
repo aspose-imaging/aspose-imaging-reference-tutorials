@@ -218,20 +218,20 @@ Megtanultad, hogyan használd ki az Aspose.Imaging for Java erejét a TIFF képe
 
 ## GYIK szekció
 
-1. **Mi az a TIFF fájl?**
-   - A TIFF (Tagged Image File Format) egy rugalmas, adaptálható formátum képek tárolására, amelyek több oldalt és információréteget is tartalmazhatnak.
+**Mi az a TIFF fájl?**  
+A TIFF (Tagged Image File Format) egy rugalmas, adaptálható formátum képek tárolására, amelyek több oldalt és információréteget is tartalmazhatnak.
 
-2. **Hogyan kezelhetem hatékonyan a nagy TIFF fájlokat?**
-   - Használd az Aspose.Imaging memóriakezelési funkcióit, és optimalizáld a kódodat, hogy nagy fájlokat kezeljen anélkül, hogy kifogynál az erőforrásokból.
+**Hogyan kezelhetem hatékonyan a nagy TIFF fájlokat?**  
+Használd az Aspose.Imaging memóriakezelési funkcióit, és optimalizáld a kódodat, hogy nagy fájlokat kezeljen anélkül, hogy kifogynál az erőforrásokból.
 
-3. **Feldolgozhatok TIFF fájlokat valós idejű alkalmazásokban?**
-   - Igen, megfelelő optimalizálással és erőforrás-gazdálkodással a TIFF-feldolgozás beépíthető a valós idejű alkalmazásokba.
+**Feldolgozhatok TIFF fájlokat valós idejű alkalmazásokban?**  
+Igen, megfelelő optimalizálással és erőforrás-gazdálkodással a TIFF-feldolgozás beépíthető a valós idejű alkalmazásokba.
 
-4. **Milyen korlátai vannak az Aspose.Imaging Java-ban való használatának?**
-   - Bár nagy teljesítményű, győződjön meg róla, hogy a rendszer megfelel a szükséges követelményeknek, hogy elkerülje a teljesítménybeli szűk keresztmetszeteket, különösen nagy fájlok esetén.
+**Milyen korlátai vannak az Aspose.Imaging Java-ban való használatának?**  
+Bár nagy teljesítményű, győződjön meg róla, hogy a rendszer megfelel a szükséges követelményeknek, hogy elkerülje a teljesítménybeli szűk keresztmetszeteket, különösen nagy fájlok esetén.
 
-5. **Hol találok további forrásokat az Aspose.Imaging-ről?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/imaging/java/) és keressen közösségi fórumokat támogatásért és további információkért.
+**Hol találok további forrásokat az Aspose.Imaging-ről?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/imaging/java/) és keressen közösségi fórumokat támogatásért és további információkért.
 
 ## Erőforrás
 

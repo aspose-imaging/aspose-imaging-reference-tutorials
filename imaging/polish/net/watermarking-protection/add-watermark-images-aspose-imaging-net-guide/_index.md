@@ -136,16 +136,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak dodawać znaki w
 - Zintegruj znakowanie wodne ze zautomatyzowanym przepływem pracy.
 
 ## Sekcja FAQ (H2)
-1. **Czy mogę użyć własnej czcionki dla znaków wodnych?**
-   - Tak, upewnij się, że czcionka niestandardowa jest zainstalowana na Twoim komputerze, aby uniknąć błędów podczas renderowania.
-2. **Jak zmienić krycie znaku wodnego?**
-   - Dostosuj `Opacity` własność `SolidBrush` obiekt używany do rysowania tekstu.
-3. **Czy można dodać logo jako znak wodny zamiast tekstu?**
-   - Oczywiście, możesz użyć obrazu jako znaku wodnego, ładując go i używając operacji graficznych, umieszczając go na obrazie głównym.
-4. **Czy mogę zastosować znaki wodne do wielu obrazów jednocześnie?**
-   - Tak, przejrzyj katalog obrazów i zastosuj tę samą logikę w każdej iteracji.
-5. **Co zrobić, jeśli znak wodny jest zniekształcony?**
-   - Sprawdź ustawienia DPI lub użyj czcionek wektorowych, aby uzyskać wyraźniejszy obraz przy różnych rozmiarach obrazów.
+
+**Czy mogę użyć własnej czcionki dla znaków wodnych?**  
+Tak, upewnij się, że czcionka niestandardowa jest zainstalowana na Twoim komputerze, aby uniknąć błędów podczas renderowania.
+
+**Jak zmienić krycie znaku wodnego?**  
+Dostosuj `Opacity` własność `SolidBrush` obiekt używany do rysowania tekstu.
+
+**Czy można dodać logo jako znak wodny zamiast tekstu?**  
+Oczywiście, możesz użyć obrazu jako znaku wodnego, ładując go i używając operacji graficznych, umieszczając go na obrazie głównym.
+
+**Czy mogę zastosować znaki wodne do wielu obrazów jednocześnie?**  
+Tak, przejrzyj katalog obrazów i zastosuj tę samą logikę w każdej iteracji.
+
+**Co zrobić, jeśli znak wodny jest zniekształcony?**  
+Sprawdź ustawienia DPI lub użyj czcionek wektorowych, aby uzyskać wyraźniejszy obraz przy różnych rozmiarach obrazów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/)

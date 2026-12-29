@@ -155,20 +155,20 @@ Az Aspose.Imaging for Java segítségével a DICOM metaadatok kezelése egy hat�
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Imaging-et Java-hoz?**
-   - Használj Maven vagy Gradle függőségeket, vagy töltsd le közvetlenül a kiadások oldaláról.
+**Hogyan telepíthetem az Aspose.Imaging-et Java-hoz?**  
+Használj Maven vagy Gradle függőségeket, vagy töltsd le közvetlenül a kiadások oldaláról.
 
-2. **Használhatok egy ingyenes próbaverziót az Aspose.Imaging teszteléséhez?**
-   - Igen, kezdj egy ingyenes próbaverzióval, és fontold meg egy ideiglenes licenc beszerzését a hosszabb teszteléshez.
+**Használhatok egy ingyenes próbaverziót az Aspose.Imaging teszteléséhez?**  
+Igen, kezdj egy ingyenes próbaverzióval, és fontold meg egy ideiglenes licenc beszerzését a hosszabb teszteléshez.
 
-3. **A JDK mely verziói kompatibilisek?**
-   - JDK 8 vagy újabb verzió ajánlott.
+**A JDK mely verziói kompatibilisek?**  
+JDK 8 vagy újabb verzió ajánlott.
 
-4. **Hogyan lehet a metaadatokat módosítani a képminőség befolyásolása nélkül?**
-   - A metaadatok manipulálása nem változtatja meg a pixeladatokat, így a képminőség változatlan marad.
+**Hogyan lehet a metaadatokat módosítani a képminőség befolyásolása nélkül?**  
+A metaadatok manipulálása nem változtatja meg a pixeladatokat, így a képminőség változatlan marad.
 
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose.Imaging fórum](https://forum.aspose.com/c/imaging/14) közösségi szakértők és az Aspose munkatársainak segítségét kérem.
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose.Imaging fórum](https://forum.aspose.com/c/imaging/14) közösségi szakértők és az Aspose munkatársainak segítségét kérem.
 
 ## Erőforrás
 

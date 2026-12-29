@@ -191,20 +191,20 @@ Siguiendo este tutorial, ha aprendido a dibujar en imágenes DICOM, manipular da
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo obtener una licencia de prueba gratuita para Aspose.Imaging?**
-   - Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia de evaluación gratuita.
+**¿Cómo puedo obtener una licencia de prueba gratuita para Aspose.Imaging?**  
+Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia de evaluación gratuita.
 
-2. **¿Puedo dibujar formas personalizadas en imágenes DICOM con Aspose.Imaging?**
-   - Sí, puedes crear objetos gráficos personalizados y definir tu propia lógica de dibujo.
+**¿Puedo dibujar formas personalizadas en imágenes DICOM con Aspose.Imaging?**  
+Sí, puedes crear objetos gráficos personalizados y definir tu propia lógica de dibujo.
 
-3. **¿Cuáles son los requisitos del sistema para utilizar Aspose.Imaging?**
-   - Se necesita un entorno .NET compatible (versión 3.1 o superior) para utilizar Aspose.Imaging de manera efectiva.
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.Imaging?**  
+Se necesita un entorno .NET compatible (versión 3.1 o superior) para utilizar Aspose.Imaging de manera efectiva.
 
-4. **¿Cómo puedo manejar archivos DICOM grandes de manera eficiente con Aspose.Imaging?**
-   - Utilice métodos de procesamiento asincrónico y de transmisión para administrar mejor el uso de la memoria.
+**¿Cómo puedo manejar archivos DICOM grandes de manera eficiente con Aspose.Imaging?**  
+Utilice métodos de procesamiento asincrónico y de transmisión para administrar mejor el uso de la memoria.
 
-5. **¿Es posible integrar Aspose.Imaging con otras bibliotecas de imágenes?**
-   - Sí, Aspose.Imaging se puede combinar con otras herramientas de imágenes compatibles con .NET para mejorar la funcionalidad.
+**¿Es posible integrar Aspose.Imaging con otras bibliotecas de imágenes?**  
+Sí, Aspose.Imaging se puede combinar con otras herramientas de imágenes compatibles con .NET para mejorar la funcionalidad.
 
 ## Recursos
 

@@ -110,16 +110,21 @@ Udało Ci się nauczyć, jak konwertować plik WMF do PNG za pomocą Aspose.Imag
 **Wezwanie do działania:** Spróbuj wdrożyć to rozwiązanie w swoim kolejnym projekcie! Podziel się swoimi wynikami i pytaniami na [Forum Aspose](https://forum.aspose.com/c/imaging/14).
 
 ## Sekcja FAQ
-1. **Czym jest plik WMF?**
-   - Windows Metafile (WMF) to format graficzny służący do przechowywania danych wektorowych, często używany w starszych aplikacjach.
-2. **Czy mogę konwertować inne formaty obrazów za pomocą Aspose.Imaging?**
-   - Tak, Aspose.Imaging obsługuje wiele formatów, w tym JPEG, TIFF i BMP.
-3. **Czy istnieje ograniczenie rozmiaru obrazów, które mogę przetwarzać?**
-   - Choć nie ma ścisłych ograniczeń, duże obrazy mogą wymagać ostrożnego zarządzania pamięcią.
-4. **Co zrobić, jeśli przekonwertowany plik PNG wygląda inaczej niż oryginalny plik WMF?**
-   - Sprawdź ustawienia rasteryzacji; upewnij się, że kolor tła i wymiary są poprawnie skonfigurowane.
-5. **Jak postępować w przypadku licencjonowania do użytku komercyjnego?**
-   - Kup licencję za pośrednictwem [Strona zakupu Aspose](https://purchase.aspose.com/buy) aby uzyskać pełny dostęp i wsparcie.
+
+**Czym jest plik WMF?**  
+Windows Metafile (WMF) to format graficzny służący do przechowywania danych wektorowych, często używany w starszych aplikacjach.
+
+**Czy mogę konwertować inne formaty obrazów za pomocą Aspose.Imaging?**  
+Tak, Aspose.Imaging obsługuje wiele formatów, w tym JPEG, TIFF i BMP.
+
+**Czy istnieje ograniczenie rozmiaru obrazów, które mogę przetwarzać?**  
+Choć nie ma ścisłych ograniczeń, duże obrazy mogą wymagać ostrożnego zarządzania pamięcią.
+
+**Co zrobić, jeśli przekonwertowany plik PNG wygląda inaczej niż oryginalny plik WMF?**  
+Sprawdź ustawienia rasteryzacji; upewnij się, że kolor tła i wymiary są poprawnie skonfigurowane.
+
+**Jak postępować w przypadku licencjonowania do użytku komercyjnego?**  
+Kup licencję za pośrednictwem [Strona zakupu Aspose](https://purchase.aspose.com/buy) aby uzyskać pełny dostęp i wsparcie.
 
 ## Zasoby
 - **Dokumentacja:** Zapoznaj się z kompleksowym przewodnikiem na stronie [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/).

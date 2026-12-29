@@ -148,20 +148,20 @@ Gotowy, żeby spróbować? Zanurz się głębiej [Dokumentacja Aspose.Imaging](h
 
 ## Sekcja FAQ
 
-1. **Jaka jest zaleta używania formatu SVG zamiast WMF?**
-   - Format SVG zapewnia lepszą skalowalność i mniejszy rozmiar plików, co jest idealne dla aplikacji internetowych.
+**Jaka jest zaleta używania formatu SVG zamiast WMF?**  
+Format SVG zapewnia lepszą skalowalność i mniejszy rozmiar plików, co jest idealne dla aplikacji internetowych.
 
-2. **Czy Aspose.Imaging obsługuje konwersje wsadowe?**
-   - Tak, można zautomatyzować wiele konwersji obrazów w ramach jednego procesu aplikacji.
+**Czy Aspose.Imaging obsługuje konwersje wsadowe?**  
+Tak, można zautomatyzować wiele konwersji obrazów w ramach jednego procesu aplikacji.
 
-3. **Jak rozwiązać problem, jeśli plik SVG jest pikselowaty?**
-   - Dostosuj opcje rasteryzacji, aby zapewnić prawidłowe wymiary i ustawienia jakości.
+**Jak rozwiązać problem, jeśli plik SVG jest pikselowaty?**  
+Dostosuj opcje rasteryzacji, aby zapewnić prawidłowe wymiary i ustawienia jakości.
 
-4. **Czy można konwertować pliki WMF bezpośrednio, bez konieczności ich wcześniejszego ładowania?**
-   - Załadowanie jest konieczne w celu skonfigurowania parametrów konwersji przed zapisaniem w formacie SVG.
+**Czy można konwertować pliki WMF bezpośrednio, bez konieczności ich wcześniejszego ładowania?**  
+Załadowanie jest konieczne w celu skonfigurowania parametrów konwersji przed zapisaniem w formacie SVG.
 
-5. **Jakie są długie słowa kluczowe związane z tym procesem?**
-   - „Konwersja Aspose.Imaging .NET WMF do SVG” i „konfigurowanie opcji rasteryzacji w Aspose.Imaging”.
+**Jakie są długie słowa kluczowe związane z tym procesem?**  
+„Konwersja Aspose.Imaging .NET WMF do SVG” i „konfigurowanie opcji rasteryzacji w Aspose.Imaging”.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/)

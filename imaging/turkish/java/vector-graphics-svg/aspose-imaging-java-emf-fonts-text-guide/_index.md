@@ -217,20 +217,20 @@ Bu eğitim, EMF yazı tipleri ve metinleri oluşturmak için Java için Aspose.I
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Imaging nedir?**
-   - Aspose.Imaging for Java, geliştiricilerin görüntüleri programlı olarak oluşturmasına, değiştirmesine ve işlemesine olanak tanıyan gelişmiş görüntüleme işlevleri sağlayan bir kütüphanedir.
+**Java için Aspose.Imaging nedir?**  
+Aspose.Imaging for Java, geliştiricilerin görüntüleri programlı olarak oluşturmasına, değiştirmesine ve işlemesine olanak tanıyan gelişmiş görüntüleme işlevleri sağlayan bir kütüphanedir.
 
-2. **Aspose.Imaging yazı tipleriyle ilgili hataları nasıl halledebilirim?**
-   - Font dizin yolunun doğru ve erişilebilir olduğundan emin olun. Fontların sisteminizin kodlama ayarlarıyla uyumlu olup olmadığını kontrol edin.
+**Aspose.Imaging yazı tipleriyle ilgili hataları nasıl halledebilirim?**  
+Font dizin yolunun doğru ve erişilebilir olduğundan emin olun. Fontların sisteminizin kodlama ayarlarıyla uyumlu olup olmadığını kontrol edin.
 
-3. **Aspose.Imaging ticari uygulamalarda kullanılabilir mi?**
-   - Evet, satın aldığınız lisans veya deneme lisansı ile geliştirme ve test amaçlı kullanabilirsiniz.
+**Aspose.Imaging ticari uygulamalarda kullanılabilir mi?**  
+Evet, satın aldığınız lisans veya deneme lisansı ile geliştirme ve test amaçlı kullanabilirsiniz.
 
-4. **Aspose.Imaging'de EMU birimleri nelerdir?**
-   - EMU'lar (İngiliz Metrik Birimleri), Windows grafik programlamada kullanılan ölçüm birimleridir; 1 EMU, 0,25 mikrometreye eşittir.
+**Aspose.Imaging'de EMU birimleri nelerdir?**  
+EMU'lar (İngiliz Metrik Birimleri), Windows grafik programlamada kullanılan ölçüm birimleridir; 1 EMU, 0,25 mikrometreye eşittir.
 
-5. **Bu çözümü diğer Java kütüphaneleriyle nasıl entegre edebilirim?**
-   - Aspose.Imaging ve diğer kütüphaneler arasındaki bağımlılıkları yönetmek ve çözmek için Maven veya Gradle gibi bağımlılık yönetimi araçlarını kullanın.
+**Bu çözümü diğer Java kütüphaneleriyle nasıl entegre edebilirim?**  
+Aspose.Imaging ve diğer kütüphaneler arasındaki bağımlılıkları yönetmek ve çözmek için Maven veya Gradle gibi bağımlılık yönetimi araçlarını kullanın.
 
 ## Kaynaklar
 

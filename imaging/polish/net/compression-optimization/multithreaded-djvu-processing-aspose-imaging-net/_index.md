@@ -163,20 +163,20 @@ Dzięki wdrożeniu wielowątkowego przetwarzania DJVU z Aspose.Imaging .NET moż
 
 ## Sekcja FAQ
 
-1. **Czym jest wielowątkowość i dlaczego warto jej używać w przypadku plików DJVU?**
-   - Wielowątkowość pozwala na jednoczesne wykonywanie zadań, znacznie przyspieszając przetwarzanie obrazu poprzez wykorzystanie wielu rdzeni procesora.
+**Czym jest wielowątkowość i dlaczego warto jej używać w przypadku plików DJVU?**  
+Wielowątkowość pozwala na jednoczesne wykonywanie zadań, znacznie przyspieszając przetwarzanie obrazu poprzez wykorzystanie wielu rdzeni procesora.
 
-2. **Jak obsługiwać wyjątki podczas przetwarzania wielowątkowego?**
-   - Użyj bloków try-catch w każdym zadaniu, aby sprawnie obsłużyć wszelkie błędy, nie wpływając na inne wątki.
+**Jak obsługiwać wyjątki podczas przetwarzania wielowątkowego?**  
+Użyj bloków try-catch w każdym zadaniu, aby sprawnie obsłużyć wszelkie błędy, nie wpływając na inne wątki.
 
-3. **Czy mogę przetwarzać obrazy w formacie innym niż DJVU za pomocą tej metody?**
-   - Tak, Aspose.Imaging obsługuje różne formaty. W razie potrzeby dostosuj kod do różnych typów danych wejściowych.
+**Czy mogę przetwarzać obrazy w formacie innym niż DJVU za pomocą tej metody?**  
+Tak, Aspose.Imaging obsługuje różne formaty. W razie potrzeby dostosuj kod do różnych typów danych wejściowych.
 
-4. **Jakie są wymagania systemowe dla optymalnej wydajności?**
-   - Zalecany jest procesor wielordzeniowy i wystarczająca ilość pamięci RAM do jednoczesnego wykonywania wielu zadań.
+**Jakie są wymagania systemowe dla optymalnej wydajności?**  
+Zalecany jest procesor wielordzeniowy i wystarczająca ilość pamięci RAM do jednoczesnego wykonywania wielu zadań.
 
-5. **Jak mogę rozwiązać problem, jeśli moja aplikacja ulegnie awarii w trakcie przetwarzania?**
-   - Sprawdź liczbę wątków, zapewnij odpowiednie zarządzanie zasobami i wprowadź szczegółowe rejestrowanie dla każdego zadania w celu debugowania.
+**Jak mogę rozwiązać problem, jeśli moja aplikacja ulegnie awarii w trakcie przetwarzania?**  
+Sprawdź liczbę wątków, zapewnij odpowiednie zarządzanie zasobami i wprowadź szczegółowe rejestrowanie dla każdego zadania w celu debugowania.
 
 ## Zasoby
 - [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/)

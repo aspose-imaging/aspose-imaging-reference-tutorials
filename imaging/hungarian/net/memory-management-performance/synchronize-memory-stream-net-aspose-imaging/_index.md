@@ -139,16 +139,21 @@ A készségeid további fejlesztéséhez:
 **Következő lépések:** Próbálja meg integrálni ezt a megoldást a projektjeibe, hogy első kézből tapasztalja meg a jobb teljesítményt és megbízhatóságot.
 
 ## GYIK szekció
-1. **Hogyan oldhatom meg a szálak versengésével kapcsolatos problémákat?**
-   - Minimalizálja a zárak hatókörét, és gondoskodjon arról, hogy a zárak a lehető legrövidebb ideig legyenek nyitva.
-2. **Használható az Aspose.Imaging más .NET keretrendszerekkel?**
-   - Igen, a .NET verziók széles skáláját támogatja.
-3. **Mit tegyek, ha a MemoryStream nincs megfelelően szinkronizálva?**
-   - Ellenőrizze a szinkronizációs mechanizmusok használatát, és győződjön meg arról, hogy minden hozzáférés a zár hatókörén belül van.
-4. **A zárak használata teljesítménynövekedéssel jár?**
-   - Bár a szinkronizálás némi többletterhelést okoz, elengedhetetlen az adatok konzisztenciájához többszálú környezetekben.
-5. **Hogyan terjeszthetem ki ezt a megvalósítást más típusú streamekre?**
-   - Alkalmazzon hasonló zárolási mechanizmusokat minden olyan adatfolyamra, amely szinkronizált hozzáférést igényel.
+
+**Hogyan oldhatom meg a szálak versengésével kapcsolatos problémákat?**  
+Minimalizálja a zárak hatókörét, és gondoskodjon arról, hogy a zárak a lehető legrövidebb ideig legyenek nyitva.
+
+**Használható az Aspose.Imaging más .NET keretrendszerekkel?**  
+Igen, a .NET verziók széles skáláját támogatja.
+
+**Mit tegyek, ha a MemoryStream nincs megfelelően szinkronizálva?**  
+Ellenőrizze a szinkronizációs mechanizmusok használatát, és győződjön meg arról, hogy minden hozzáférés a zár hatókörén belül van.
+
+**A zárak használata teljesítménynövekedéssel jár?**  
+Bár a szinkronizálás némi többletterhelést okoz, elengedhetetlen az adatok konzisztenciájához többszálú környezetekben.
+
+**Hogyan terjeszthetem ki ezt a megvalósítást más típusú streamekre?**  
+Alkalmazzon hasonló zárolási mechanizmusokat minden olyan adatfolyamra, amely szinkronizált hozzáférést igényel.
 
 ## Erőforrás
 További információért és segítségért:

@@ -130,16 +130,21 @@ Dalam tutorial ini, Anda telah mempelajari cara memanfaatkan kekuatan Aspose.Ima
 
 ## Bagian FAQ
 ### Pertanyaan Umum
-1. **Apa itu ambang batas biner?**
-   - Ambang batas biner mengubah gambar menjadi hitam dan putih berdasarkan nilai intensitas piksel.
-2. **Bagaimana cara menyesuaikan ambang batas untuk gambar saya?**
-   - Bereksperimen dengan nilai ambang batas rendah dan tinggi yang berbeda menggunakan `BinarizeBradley` sampai Anda mencapai hasil yang diinginkan.
-3. **Bisakah Aspose.Imaging menangani format gambar lain?**
-   - Ya, ia mendukung berbagai format gambar termasuk JPEG, BMP, GIF, dll.
-4. **Bagaimana jika saya mengalami masalah memori selama pemrosesan?**
-   - Pastikan pembuangan objek gambar dengan benar dan pertimbangkan pemrosesan gambar dalam kelompok yang lebih kecil.
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.Imaging?**
-   - Kunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/) untuk panduan dan contoh yang lengkap.
+
+**Apa itu ambang batas biner?**  
+Ambang batas biner mengubah gambar menjadi hitam dan putih berdasarkan nilai intensitas piksel.
+
+**Bagaimana cara menyesuaikan ambang batas untuk gambar saya?**  
+Bereksperimen dengan nilai ambang batas rendah dan tinggi yang berbeda menggunakan `BinarizeBradley` sampai Anda mencapai hasil yang diinginkan.
+
+**Bisakah Aspose.Imaging menangani format gambar lain?**  
+Ya, ia mendukung berbagai format gambar termasuk JPEG, BMP, GIF, dll.
+
+**Bagaimana jika saya mengalami masalah memori selama pemrosesan?**  
+Pastikan pembuangan objek gambar dengan benar dan pertimbangkan pemrosesan gambar dalam kelompok yang lebih kecil.
+
+**Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.Imaging?**  
+Kunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/) untuk panduan dan contoh yang lengkap.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

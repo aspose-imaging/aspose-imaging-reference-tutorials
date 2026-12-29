@@ -126,20 +126,20 @@ Escalar imágenes DICOM en escala de grises con Aspose.Imaging Java es un proces
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Cuáles son los requisitos del sistema para utilizar Aspose.Imaging Java?**
-- Requiere JDK 8 o superior y puede ejecutarse en cualquier plataforma compatible con Java.
+**P1: ¿Cuáles son los requisitos del sistema para utilizar Aspose.Imaging Java?**  
+Requiere JDK 8 o superior y puede ejecutarse en cualquier plataforma compatible con Java.
 
-**P2: ¿Puedo procesar imágenes que no sean DICOM con esta configuración?**
-- Sí, Aspose.Imaging admite varios formatos de imagen más allá de DICOM.
+**P2: ¿Puedo procesar imágenes que no sean DICOM con esta configuración?**  
+Sí, Aspose.Imaging admite varios formatos de imagen más allá de DICOM.
 
-**P3: ¿Cómo puedo manejar archivos de imágenes grandes de manera eficiente?**
-- Utilice el procesamiento por lotes y optimice el uso de la memoria como se explica en la sección de rendimiento.
+**P3: ¿Cómo puedo manejar archivos de imágenes grandes de manera eficiente?**  
+Utilice el procesamiento por lotes y optimice el uso de la memoria como se explica en la sección de rendimiento.
 
-**P4: ¿Qué opciones de licencia están disponibles para Aspose.Imaging Java?**
-- Las opciones incluyen una prueba gratuita, una licencia temporal para evaluación o la compra de una licencia completa.
+**P4: ¿Qué opciones de licencia están disponibles para Aspose.Imaging Java?**  
+Las opciones incluyen una prueba gratuita, una licencia temporal para evaluación o la compra de una licencia completa.
 
-**P5: ¿Existe alguna limitación para la función de escala de grises?**
-- La función es generalmente sólida, pero pruébela siempre con tipos de imágenes y datos específicos.
+**P5: ¿Existe alguna limitación para la función de escala de grises?**  
+La función es generalmente sólida, pero pruébela siempre con tipos de imágenes y datos específicos.
 
 ## Recursos
 

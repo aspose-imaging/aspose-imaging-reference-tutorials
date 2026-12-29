@@ -141,20 +141,20 @@ Aspose.Imaging for .NET 在各种实际场景中表现出色：
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Imaging for .NET？**
-   - 一个用于在 .NET 应用程序中处理图像的强大的库，支持多种格式和操作。
+**什么是 Aspose.Imaging for .NET？**  
+一个用于在 .NET 应用程序中处理图像的强大的库，支持多种格式和操作。
 
-2. **如何安装 Aspose.Imaging？**
-   - 使用 .NET CLI 或包管理器将其添加到您的项目中，如上所述。
+**如何安装 Aspose.Imaging？**  
+使用 .NET CLI 或包管理器将其添加到您的项目中，如上所述。
 
-3. **我可以在不购买许可证的情况下使用 Aspose.Imaging 吗？**
-   - 是的，但在评估过程中存在局限性。
+**我可以在不购买许可证的情况下使用 Aspose.Imaging 吗？**  
+是的，但在评估过程中存在局限性。
 
-4. **Aspose.Imaging 支持哪些图像格式？**
-   - 它支持多种格式，包括 JPEG、PNG、BMP 等。
+**Aspose.Imaging 支持哪些图像格式？**  
+它支持多种格式，包括 JPEG、PNG、BMP 等。
 
-5. **如何有效地处理大图像？**
-   - 使用内存管理最佳实践，例如 `using` 资源处置报表。
+**如何有效地处理大图像？**  
+使用内存管理最佳实践，例如 `using` 资源处置报表。
 
 ## 资源
 - **文档：** [Aspose.Imaging 文档](https://reference.aspose.com/imaging/net/)

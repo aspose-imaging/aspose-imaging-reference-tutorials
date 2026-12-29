@@ -208,20 +208,20 @@ Bir sonraki adımı atmaya hazır mısınız? Bu becerileri kendi projelerinizde
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for Java ne için kullanılır?**
-   - Görüntü düzenleme için güçlü bir kütüphanedir, çeşitli formatları destekler ve kapsamlı çizim araçları sunar.
-   
-2. **Aspose.Imaging ile renk derinliğini özelleştirebilir miyim?**
-   - Evet! Piksel başına bitleri kullanarak ayarlayarak `setBitsPerPixel()`, görsellerinizin renk kalitesini tanımlayabilirsiniz.
+**Aspose.Imaging for Java ne için kullanılır?**  
+Görüntü düzenleme için güçlü bir kütüphanedir, çeşitli formatları destekler ve kapsamlı çizim araçları sunar.
 
-3. **Tek bir görselde birden fazla şekli nasıl işlerim?**
-   - Kullanmak `GraphicsPath` Ve `Figure` birden fazla şekli etkin bir şekilde organize etmek ve yönetmek.
+**Aspose.Imaging ile renk derinliğini özelleştirebilir miyim?**  
+Evet! Piksel başına bitleri kullanarak ayarlayarak `setBitsPerPixel()`, görsellerinizin renk kalitesini tanımlayabilirsiniz.
 
-4. **Yolları farklı desenlerle doldurmak mümkün müdür?**
-   - Kesinlikle! `HatchBrush` çeşitli arka plan, ön plan renkleri ve tarama stilleri sağlar.
+**Tek bir görselde birden fazla şekli nasıl işlerim?**  
+Kullanmak `GraphicsPath` Ve `Figure` birden fazla şekli etkin bir şekilde organize etmek ve yönetmek.
 
-5. **Aspose.Imaging'de görüntü kaydetmenin en iyi uygulamaları nelerdir?**
-   - Try-with-resources'ı kullanarak doğru dosya yolu belirtimini sağlayın ve kaynakları etkili bir şekilde yönetin.
+**Yolları farklı desenlerle doldurmak mümkün müdür?**  
+Kesinlikle! `HatchBrush` çeşitli arka plan, ön plan renkleri ve tarama stilleri sağlar.
+
+**Aspose.Imaging'de görüntü kaydetmenin en iyi uygulamaları nelerdir?**  
+Try-with-resources'ı kullanarak doğru dosya yolu belirtimini sağlayın ve kaynakları etkili bir şekilde yönetin.
 
 ## Kaynaklar
 

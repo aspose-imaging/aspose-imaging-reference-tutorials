@@ -141,16 +141,20 @@ Langkah selanjutnya termasuk menjelajahi fitur Aspose.Imaging yang lebih canggih
 
 ## Bagian FAQ
 
-1. **Apa itu DICOM, dan mengapa penting untuk konversi gambar?**
-   - DICOM adalah singkatan dari Digital Imaging and Communications in Medicine. Ini adalah format standar yang digunakan secara global dalam pencitraan medis.
-2. **Bisakah Aspose.Imaging menangani format lain selain JPEG dan TIFF?**
-   - Ya, Aspose.Imaging mendukung banyak format, termasuk PNG, BMP, dan GIF.
-3. **Bagaimana cara memecahkan masalah konversi gambar menggunakan Aspose.Imaging?**
-   - Periksa kesalahan umum seperti jalur file yang salah atau format yang tidak didukung. Lihat dokumentasi Aspose untuk panduan.
-4. **Apakah ada batasan ukuran gambar yang dapat saya konversi?**
-   - Meskipun Aspose.Imaging menangani file besar dengan baik, pastikan sistem Anda memiliki sumber daya yang memadai untuk memprosesnya.
-5. **Apa sajakah alternatif untuk Aspose.Imaging untuk .NET?**
-   - Pustaka lainnya termasuk ImageMagick dan Magick.NET, tetapi Aspose.Imaging menawarkan dukungan komprehensif khusus untuk format pencitraan medis seperti DICOM.
+**Apa itu DICOM, dan mengapa penting untuk konversi gambar?**  
+DICOM adalah singkatan dari Digital Imaging and Communications in Medicine. Ini adalah format standar yang digunakan secara global dalam pencitraan medis.
+
+**Bisakah Aspose.Imaging menangani format lain selain JPEG dan TIFF?**  
+Ya, Aspose.Imaging mendukung banyak format, termasuk PNG, BMP, dan GIF.
+
+**Bagaimana cara memecahkan masalah konversi gambar menggunakan Aspose.Imaging?**  
+Periksa kesalahan umum seperti jalur file yang salah atau format yang tidak didukung. Lihat dokumentasi Aspose untuk panduan.
+
+**Apakah ada batasan ukuran gambar yang dapat saya konversi?**  
+Meskipun Aspose.Imaging menangani file besar dengan baik, pastikan sistem Anda memiliki sumber daya yang memadai untuk memprosesnya.
+
+**Apa sajakah alternatif untuk Aspose.Imaging untuk .NET?**  
+Pustaka lainnya termasuk ImageMagick dan Magick.NET, tetapi Aspose.Imaging menawarkan dukungan komprehensif khusus untuk format pencitraan medis seperti DICOM.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/imaging/net/)

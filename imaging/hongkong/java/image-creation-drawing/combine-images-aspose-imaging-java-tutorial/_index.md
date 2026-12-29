@@ -150,20 +150,20 @@ image.save();
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Imaging for Java？**  
-   Java 應用程式中用於影像處理的強大函式庫。
+**什麼是 Aspose.Imaging for Java？**  
+Java 應用程式中用於影像處理的強大函式庫。
 
-2. **如何合併兩張以上的影像？**  
-   根據需要載入和定位附加圖像來擴展繪圖邏輯。
+**如何合併兩張以上的影像？**  
+根據需要載入和定位附加圖像來擴展繪圖邏輯。
 
-3. **我可以將其與其他圖像格式一起使用嗎？**  
-   是的，Aspose.Imaging 支援除 JPEG 之外的各種格式。
+**我可以將其與其他圖像格式一起使用嗎？**  
+是的，Aspose.Imaging 支援除 JPEG 之外的各種格式。
 
-4. **如果我的應用程式因為記憶體問題崩潰，我該怎麼辦？**  
-   關閉所有資源以確保高效率的資源管理 `Image` 處理後的實例。
+**如果我的應用程式因為記憶體問題崩潰，我該怎麼辦？**  
+關閉所有資源以確保高效率的資源管理 `Image` 處理後的實例。
 
-5. **在哪裡可以找到更多文件？**  
-   訪問 [Aspose.Imaging for Java 文檔](https://reference.aspose.com/imaging/java/) 了解詳細資訊和範例。
+**在哪裡可以找到更多文件？**  
+訪問 [Aspose.Imaging for Java 文檔](https://reference.aspose.com/imaging/java/) 了解詳細資訊和範例。
 
 ## 資源
 

@@ -144,20 +144,20 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tải và lưu ản
 
 ## Phần Câu hỏi thường gặp
 
-1. **Công dụng chính của Aspose.Imaging Java là gì?**
-   - Nó được sử dụng để xử lý hình ảnh nâng cao, bao gồm tải, chỉnh sửa và lưu hình ảnh ở nhiều định dạng khác nhau.
+**Công dụng chính của Aspose.Imaging Java là gì?**  
+Nó được sử dụng để xử lý hình ảnh nâng cao, bao gồm tải, chỉnh sửa và lưu hình ảnh ở nhiều định dạng khác nhau.
 
-2. **Làm thế nào để xử lý các tệp TIFF lớn một cách hiệu quả?**
-   - Sử dụng các phương pháp tiết kiệm bộ nhớ như xử lý theo luồng và xử lý hàng loạt.
+**Làm thế nào để xử lý các tệp TIFF lớn một cách hiệu quả?**  
+Sử dụng các phương pháp tiết kiệm bộ nhớ như xử lý theo luồng và xử lý hàng loạt.
 
-3. **Tôi có thể sử dụng Aspose.Imaging Java mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời hoặc giấy phép đầy đủ để mở rộng khả năng.
+**Tôi có thể sử dụng Aspose.Imaging Java mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời hoặc giấy phép đầy đủ để mở rộng khả năng.
 
-4. **Aspose.Imaging còn hỗ trợ những định dạng nào khác?**
-   - Nó hỗ trợ nhiều định dạng hình ảnh bao gồm PNG, JPEG, BMP, v.v.
+**Aspose.Imaging còn hỗ trợ những định dạng nào khác?**  
+Nó hỗ trợ nhiều định dạng hình ảnh bao gồm PNG, JPEG, BMP, v.v.
 
-5. **Tôi có thể tìm thêm tài liệu về cấu hình TiffOptions ở đâu?**
-   - Ghé thăm [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
+**Tôi có thể tìm thêm tài liệu về cấu hình TiffOptions ở đâu?**  
+Ghé thăm [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
 
 ## Tài nguyên
 

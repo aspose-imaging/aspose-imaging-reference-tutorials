@@ -189,19 +189,19 @@ Anda kini telah menguasai cara mengubah ukuran gambar JPG dan membuat file TIFF 
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging?**  
-   Pustaka yang canggih untuk menangani berbagai tugas pemrosesan gambar dalam aplikasi Java.
+**Apa itu Aspose.Imaging?**  
+Pustaka yang canggih untuk menangani berbagai tugas pemrosesan gambar dalam aplikasi Java.
 
-2. **Bagaimana cara menginstal Aspose.Imaging untuk Java menggunakan Maven?**  
-   Tambahkan cuplikan dependensi yang disediakan di atas ke `pom.xml`.
+**Bagaimana cara menginstal Aspose.Imaging untuk Java menggunakan Maven?**  
+Tambahkan cuplikan dependensi yang disediakan di atas ke `pom.xml`.
 
-3. **Bisakah saya mengubah ukuran gambar selain JPG?**  
-   Ya, Aspose.Imaging mendukung berbagai format termasuk PNG dan BMP.
+**Bisakah saya mengubah ukuran gambar selain JPG?**  
+Ya, Aspose.Imaging mendukung berbagai format termasuk PNG dan BMP.
 
-4. **Apa itu resampling tetangga terdekat?**  
-   Suatu metode yang mempertahankan tepi tajam dengan memilih nilai piksel terdekat selama pengubahan ukuran.
+**Apa itu resampling tetangga terdekat?**  
+Suatu metode yang mempertahankan tepi tajam dengan memilih nilai piksel terdekat selama pengubahan ukuran.
 
-5. **Bagaimana bingkai TIFF meningkatkan manajemen gambar?**  
-   Dengan menggabungkan beberapa gambar menjadi satu berkas, membuatnya lebih mudah untuk menangani dan mendistribusikan koleksi besar gambar terkait.
+**Bagaimana bingkai TIFF meningkatkan manajemen gambar?**  
+Dengan menggabungkan beberapa gambar menjadi satu berkas, membuatnya lebih mudah untuk menangani dan mendistribusikan koleksi besar gambar terkait.
 
 Untuk sumber daya lebih lanjut, lihat Aspose.Imaging [dokumentasi](https://reference.aspose.com/imaging/java/) dan jelajahi mereka [halaman unduhan](https://releases.aspose.com/imaging/java/) untuk pembaruan terkini. Untuk pertanyaan dukungan apa pun, kunjungi [Forum Aspose](https://forum.aspose.com/c/imaging/14).

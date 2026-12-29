@@ -179,20 +179,20 @@ Ezzel az útmutatóval megtanultad, hogyan rajzolhatsz pontozott és folytonos k
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging Java-hoz?**
-   - Egy hatékony könyvtár képfeldolgozáshoz Java alkalmazásokban.
-   
-2. **Hogyan kezdjem el az Aspose.Imaging használatát?**
-   - Telepítsd a könyvtárat Maven, Gradle használatával, vagy közvetlenül a weboldalukról.
+**Mi az Aspose.Imaging Java-hoz?**  
+Egy hatékony könyvtár képfeldolgozáshoz Java alkalmazásokban.
 
-3. **Rajzolhatok más alakzatokat hasonló technikákkal?**
-   - Igen, az Aspose.Imaging különféle alakzatokat és vonalakat támogat.
+**Hogyan kezdjem el az Aspose.Imaging használatát?**  
+Telepítsd a könyvtárat Maven, Gradle használatával, vagy közvetlenül a weboldalukról.
 
-4. **Milyen gyakori problémák merülhetnek fel ellipszisek rajzolásakor?**
-   - Győződjön meg a toll megfelelő konfigurációjáról és a kép méreteiről.
+**Rajzolhatok más alakzatokat hasonló technikákkal?**  
+Igen, az Aspose.Imaging különféle alakzatokat és vonalakat támogat.
 
-5. **Hol találok további forrásokat az Aspose.Imaging-ről?**
-   - Látogatás [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/) átfogó útmutatókért.
+**Milyen gyakori problémák merülhetnek fel ellipszisek rajzolásakor?**  
+Győződjön meg a toll megfelelő konfigurációjáról és a kép méreteiről.
+
+**Hol találok további forrásokat az Aspose.Imaging-ről?**  
+Látogatás [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/) átfogó útmutatókért.
 
 ## Erőforrás
 

@@ -137,22 +137,25 @@ A4: Ja, Sie können Aspose.Imaging für Java mit einer kostenlosen Testversion *
 
 A5: Für Fragen, Probleme oder Support zu Aspose.Imaging für Java können Sie das Support‑Forum **[hier](https://forum.aspose.com/)** besuchen.
 
-## Häufig gestellte Fragen
+### Q6: Kann ich ein mehrseitiges TIFF mit demselben Ansatz in andere Formate (z. B. PNG) konvertieren?
 
-**Q: Kann ich ein mehrseitiges TIFF mit demselben Ansatz in andere Formate (z. B. PNG) konvertieren?**  
-A: Absolut. Ersetzen Sie `BmpOptions` durch die passende Options‑Klasse (z. B. `PngOptions`) und passen Sie die Dateierweiterung im Pfad von `FileCreateSource` an.
+A6: Absolut. Ersetzen Sie `BmpOptions` durch die passende Options‑Klasse (z. B. `PngOptions`) und passen Sie die Dateierweiterung im Pfad von `FileCreateSource` an.
 
-**Q: Unterstützt Aspose.Imaging komprimierte TIFFs (LZW, CCITT)?**  
-A: Ja, die Bibliothek dekomprimiert unterstützte TIFF‑Kompressionsschemata während der Frame‑Extraktion transparent.
+### Q7: Unterstützt Aspose.Imaging komprimierte TIFFs (LZW, CCITT)?
 
-**Q: Ist es möglich, EXIF‑Metadaten beim Konvertieren zu BMP zu erhalten?**  
-A: BMP unterstützt keine EXIF‑Metadaten. Wenn Sie Metadaten behalten müssen, sollten Sie in ein Format konvertieren, das dies unterstützt (z. B. PNG) oder die Metadaten nach der Konvertierung manuell kopieren.
+A7: Ja, die Bibliothek dekomprimiert unterstützte TIFF‑Kompressionsschemata während der Frame‑Extraktion transparent.
 
-**Q: Wie kann ich mehrere TIFF‑Dateien in einem Ordner stapelweise verarbeiten?**  
-A: Umwickeln Sie den obigen Code mit einer Schleife, die über `File`‑Objekte in einem Verzeichnis iteriert und für jede Datei `dataDir` sowie den Quelldateinamen aktualisiert.
+### Q8: Ist es möglich, EXIF‑Metadaten beim Konvertieren zu BMP zu erhalten?
 
-**Q: Welche Lizenz benötige ich für den kommerziellen Einsatz?**  
-A: Für den Produktionseinsatz ist eine kostenpflichtige Aspose.Imaging‑Lizenz für Java erforderlich. Eine temporäre Testlizenz kann während der Entwicklung verwendet werden.
+A8: BMP unterstützt keine EXIF‑Metadaten. Wenn Sie Metadaten behalten müssen, sollten Sie in ein Format konvertieren, das dies unterstützt (z. B. PNG) oder die Metadaten nach der Konvertierung manuell kopieren.
+
+### Q9: Wie kann ich mehrere TIFF‑Dateien in einem Ordner stapelweise verarbeiten?
+
+A9: Umwickeln Sie den obigen Code mit einer Schleife, die über `File`‑Objekte in einem Verzeichnis iteriert und für jede Datei `dataDir` sowie den Quelldateinamen aktualisiert.
+
+### Q10: Welche Lizenz benötige ich für den kommerziellen Einsatz?
+
+A10: Für den Produktionseinsatz ist eine kostenpflichtige Aspose.Imaging‑Lizenz für Java erforderlich. Eine temporäre Testlizenz kann während der Entwicklung verwendet werden.
 
 ---
 

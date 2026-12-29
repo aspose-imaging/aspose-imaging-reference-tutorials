@@ -150,20 +150,20 @@ Siap untuk menerapkan? Cobalah potongan kode yang disediakan dan jelajahi kemung
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging untuk .NET?**
-   - Pustaka yang memungkinkan pengembang untuk memanipulasi gambar dalam berbagai format dalam aplikasi .NET.
+**Apa itu Aspose.Imaging untuk .NET?**  
+Pustaka yang memungkinkan pengembang untuk memanipulasi gambar dalam berbagai format dalam aplikasi .NET.
 
-2. **Bisakah saya menggunakan Aspose.Imaging tanpa lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis dan mengajukan lisensi sementara jika diperlukan.
+**Bisakah saya menggunakan Aspose.Imaging tanpa lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis dan mengajukan lisensi sementara jika diperlukan.
 
-3. **Bagaimana cara mengoptimalkan kinerja saat memproses berkas gambar berukuran besar?**
-   - Gunakan manajemen sumber daya yang efisien dan pertimbangkan pemrosesan paralel untuk operasi batch.
+**Bagaimana cara mengoptimalkan kinerja saat memproses berkas gambar berukuran besar?**  
+Gunakan manajemen sumber daya yang efisien dan pertimbangkan pemrosesan paralel untuk operasi batch.
 
-4. **Apakah mungkin untuk mengonversi format lain selain CDR ke PNG menggunakan Aspose.Imaging?**
-   - Tentu saja, Aspose.Imaging mendukung banyak format seperti JPEG, BMP, TIFF, dll.
+**Apakah mungkin untuk mengonversi format lain selain CDR ke PNG menggunakan Aspose.Imaging?**  
+Tentu saja, Aspose.Imaging mendukung banyak format seperti JPEG, BMP, TIFF, dll.
 
-5. **Apa saja masalah umum yang mungkin saya temui?**
-   - Pastikan Anda memiliki jalur file yang benar dan menangani pengecualian yang terkait dengan izin akses file.
+**Apa saja masalah umum yang mungkin saya temui?**  
+Pastikan Anda memiliki jalur file yang benar dan menangani pengecualian yang terkait dengan izin akses file.
 
 ## Sumber daya
 

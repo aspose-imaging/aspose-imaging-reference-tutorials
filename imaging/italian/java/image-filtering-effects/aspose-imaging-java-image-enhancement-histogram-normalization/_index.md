@@ -152,25 +152,20 @@ Passa all'azione oggi stesso, provando queste tecniche nei tuoi progetti di imma
 
 ## Sezione FAQ
 
-1. **Che cos'è la normalizzazione dell'istogramma?**
+**Che cos'è la normalizzazione dell'istogramma?**  
+La normalizzazione dell'istogramma ridistribuisce i valori di intensità dei pixel sull'intero intervallo, migliorando il contrasto e la luminosità di un'immagine.
 
-   La normalizzazione dell'istogramma ridistribuisce i valori di intensità dei pixel sull'intero intervallo, migliorando il contrasto e la luminosità di un'immagine.
+**Aspose.Imaging Java può essere utilizzato per l'elaborazione batch di immagini?**  
+Sì, può gestire più immagini in modo efficiente utilizzando strutture di loop o metodi di elaborazione parallela.
 
-2. **Aspose.Imaging Java può essere utilizzato per l'elaborazione batch di immagini?**
+**Esiste un limite alla dimensione delle immagini quando si utilizza Aspose.Imaging Java?**  
+La libreria supporta immagini di grandi dimensioni; tuttavia, le prestazioni possono variare in base alle risorse di sistema disponibili.
 
-   Sì, può gestire più immagini in modo efficiente utilizzando strutture di loop o metodi di elaborazione parallela.
+**Come posso ottenere una licenza temporanea per la valutazione completa delle funzionalità?**  
+Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per richiederne uno.
 
-3. **Esiste un limite alla dimensione delle immagini quando si utilizza Aspose.Imaging Java?**
-
-   La libreria supporta immagini di grandi dimensioni; tuttavia, le prestazioni possono variare in base alle risorse di sistema disponibili.
-
-4. **Come posso ottenere una licenza temporanea per la valutazione completa delle funzionalità?**
-
-   Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per richiederne uno.
-
-5. **Quali sono alcuni problemi comuni con l'elaborazione delle immagini in Java?**
-
-   Tra i problemi più comuni rientrano perdite di memoria dovute a una gestione impropria delle risorse e a configurazioni di percorsi errate, che causano errori di accesso ai file.
+**Quali sono alcuni problemi comuni con l'elaborazione delle immagini in Java?**  
+Tra i problemi più comuni rientrano perdite di memoria dovute a una gestione impropria delle risorse e a configurazioni di percorsi errate, che causano errori di accesso ai file.
 
 ## Risorse
 

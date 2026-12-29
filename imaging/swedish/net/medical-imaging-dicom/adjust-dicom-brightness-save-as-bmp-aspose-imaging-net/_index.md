@@ -156,20 +156,20 @@ Som nästa steg, överväg att utforska ytterligare bildmanipuleringsfunktioner 
 
 ## FAQ-sektion
 
-**F1: Kan jag justera andra bildegenskaper förutom ljusstyrka?**
-- Ja, Aspose.Imaging för .NET stöder en rad bildmanipulationer, inklusive kontrastjusteringar och storleksändring.
+**F1: Kan jag justera andra bildegenskaper förutom ljusstyrka?**  
+Ja, Aspose.Imaging för .NET stöder en rad bildmanipulationer, inklusive kontrastjusteringar och storleksändring.
 
-**F2: Hur hanterar jag stora DICOM-filer effektivt?**
-- Använd effektiva minneshanteringsmetoder, som att kassera objekt och strömmar efter användning, och överväg att bearbeta bilder i bitar om tillämpligt.
+**F2: Hur hanterar jag stora DICOM-filer effektivt?**  
+Använd effektiva minneshanteringsmetoder, som att kassera objekt och strömmar efter användning, och överväg att bearbeta bilder i bitar om tillämpligt.
 
-**F3: Vilka är licenskonsekvenserna för kommersiella projekt som använder Aspose.Imaging?**
-- För kommersiellt bruk måste du köpa en licens. Testlicenser tillåter utvärdering men har begränsningar.
+**F3: Vilka är licenskonsekvenserna för kommersiella projekt som använder Aspose.Imaging?**  
+För kommersiellt bruk måste du köpa en licens. Testlicenser tillåter utvärdering men har begränsningar.
 
-**F4: Finns det support tillgänglig om jag stöter på problem?**
-- Ja, Aspose erbjuder communityforum och professionella supportalternativ. Besök deras [supportsida](https://forum.aspose.com/c/imaging/14) för mer information.
+**F4: Finns det support tillgänglig om jag stöter på problem?**  
+Ja, Aspose erbjuder communityforum och professionella supportalternativ. Besök deras [supportsida](https://forum.aspose.com/c/imaging/14) för mer information.
 
-**F5: Kan jag integrera den här funktionen i en webbapplikation?**
-- Absolut! Biblioteket är kompatibelt med .NET-ramverk som används i webbapplikationer, vilket möjliggör sömlös integration.
+**F5: Kan jag integrera den här funktionen i en webbapplikation?**  
+Absolut! Biblioteket är kompatibelt med .NET-ramverk som används i webbapplikationer, vilket möjliggör sömlös integration.
 
 ## Resurser
 

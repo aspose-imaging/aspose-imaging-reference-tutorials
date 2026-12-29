@@ -138,20 +138,20 @@ Je zou nu een gedegen begrip moeten hebben van hoe je TIFF-afbeeldingen laadt en
 
 ## FAQ-sectie
 
-1. **Wat is het belangrijkste gebruiksscenario voor het opslaan van TIFF-frames als PNG's?**
-   - Ideaal voor scenario's waarbij afzonderlijke frame-analyse of -weergave vereist is, zoals medische beeldvorming en documentbeheer.
+**Wat is het belangrijkste gebruiksscenario voor het opslaan van TIFF-frames als PNG's?**  
+Ideaal voor scenario's waarbij afzonderlijke frame-analyse of -weergave vereist is, zoals medische beeldvorming en documentbeheer.
 
-2. **Hoe beheer ik grote TIFF-bestanden efficiënt met Aspose.Imaging?**
-   - Gebruik batchverwerking en optimaliseer het geheugengebruik door try-with-resources te benutten.
+**Hoe beheer ik grote TIFF-bestanden efficiënt met Aspose.Imaging?**  
+Gebruik batchverwerking en optimaliseer het geheugengebruik door try-with-resources te benutten.
 
-3. **Kan ik de kwaliteit van de PNG-uitvoer aanpassen bij het opslaan van frames?**
-   - Ja, aanpassen `PngOptions` instellingen om compressie en beeldkwaliteit nauwkeurig af te stemmen.
+**Kan ik de kwaliteit van de PNG-uitvoer aanpassen bij het opslaan van frames?**  
+Ja, aanpassen `PngOptions` instellingen om compressie en beeldkwaliteit nauwkeurig af te stemmen.
 
-4. **Is het mogelijk om de TIFF-frame-extractie voor bulkbestanden te automatiseren?**
-   - Jazeker, u kunt batchverwerking scripten met behulp van de robuuste API's van Aspose.Imaging.
+**Is het mogelijk om de TIFF-frame-extractie voor bulkbestanden te automatiseren?**  
+Jazeker, u kunt batchverwerking scripten met behulp van de robuuste API's van Aspose.Imaging.
 
-5. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Imaging?**
-   - Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om snel te solliciteren en aan de slag te gaan.
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Imaging?**  
+Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om snel te solliciteren en aan de slag te gaan.
 
 ## Bronnen
 

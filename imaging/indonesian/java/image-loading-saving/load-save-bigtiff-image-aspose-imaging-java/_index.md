@@ -164,20 +164,20 @@ Untuk lebih meningkatkan kemampuan Anda, jelajahi fitur tambahan Aspose.Imaging,
 
 ## Bagian FAQ
 
-1. **Apa itu berkas BigTIFF?**
-   - File BigTIFF adalah ekstensi format TIFF yang memungkinkan ukuran file lebih besar dengan mendukung offset 64-bit.
+**Apa itu berkas BigTIFF?**  
+File BigTIFF adalah ekstensi format TIFF yang memungkinkan ukuran file lebih besar dengan mendukung offset 64-bit.
 
-2. **Bagaimana cara menginstal Aspose.Imaging untuk Java menggunakan Maven atau Gradle?**
-   - Tambahkan ketergantungan ke `pom.xml` atau `build.gradle` seperti yang ditunjukkan di bagian pengaturan.
+**Bagaimana cara menginstal Aspose.Imaging untuk Java menggunakan Maven atau Gradle?**  
+Tambahkan ketergantungan ke `pom.xml` atau `build.gradle` seperti yang ditunjukkan di bagian pengaturan.
 
-3. **Bisakah saya menggunakan Aspose.Imaging tanpa lisensi?**
-   - Anda dapat memulai dengan uji coba gratis, tetapi beberapa fitur mungkin dibatasi hingga Anda memperoleh lisensi penuh.
+**Bisakah saya menggunakan Aspose.Imaging tanpa lisensi?**  
+Anda dapat memulai dengan uji coba gratis, tetapi beberapa fitur mungkin dibatasi hingga Anda memperoleh lisensi penuh.
 
-4. **Format apa yang dapat saya gunakan untuk menyimpan gambar BigTIFF menggunakan Aspose.Imaging?**
-   - Anda dapat mengonversi dan menyimpan gambar BigTIFF ke berbagai subformat TIFF seperti TiffLzwRgba, serta format gambar lain yang didukung oleh Aspose.Imaging.
+**Format apa yang dapat saya gunakan untuk menyimpan gambar BigTIFF menggunakan Aspose.Imaging?**  
+Anda dapat mengonversi dan menyimpan gambar BigTIFF ke berbagai subformat TIFF seperti TiffLzwRgba, serta format gambar lain yang didukung oleh Aspose.Imaging.
 
-5. **Bagaimana cara menangani kesalahan saat memuat atau menyimpan gambar dengan Aspose.Imaging?**
-   - Gunakan blok try-catch untuk mengelola pengecualian secara efektif, memastikan aplikasi Anda menangani masalah terkait file dengan baik.
+**Bagaimana cara menangani kesalahan saat memuat atau menyimpan gambar dengan Aspose.Imaging?**  
+Gunakan blok try-catch untuk mengelola pengecualian secara efektif, memastikan aplikasi Anda menangani masalah terkait file dengan baik.
 
 ## Sumber daya
 

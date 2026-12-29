@@ -160,20 +160,20 @@ Denemeye hazır mısınız? Çözümü bugün projenize uygulayın!
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for .NET'i nasıl yüklerim?**
-   Daha önce gösterildiği gibi NuGet Paket Yöneticisi'ni veya .NET CLI komutlarını kullanabilirsiniz.
+**Aspose.Imaging for .NET'i nasıl yüklerim?**  
+Daha önce gösterildiği gibi NuGet Paket Yöneticisi'ni veya .NET CLI komutlarını kullanabilirsiniz.
 
-2. **Aspose.Imaging hangi dosya formatlarını destekliyor?**
-   PNG, JPEG, SVG gibi popüler olanlar da dahil olmak üzere 100'den fazla dosya formatını destekler.
+**Aspose.Imaging hangi dosya formatlarını destekliyor?**  
+PNG, JPEG, SVG gibi popüler olanlar da dahil olmak üzere 100'den fazla dosya formatını destekler.
 
-3. **Bu yöntemi kullanarak raster görüntüler içeren mevcut SVG dosyalarında değişiklik yapabilir miyim?**
-   Evet, mevcut bir SVG dosyasını yükleyip üzerine gösterildiği gibi raster resimler çizebilirsiniz.
+**Bu yöntemi kullanarak raster görüntüler içeren mevcut SVG dosyalarında değişiklik yapabilir miyim?**  
+Evet, mevcut bir SVG dosyasını yükleyip üzerine gösterildiği gibi raster resimler çizebilirsiniz.
 
-4. **İşleyebileceğim görsellerin boyutunda bir sınır var mı?**
-   Aspose.Imaging büyük dosyaları etkili bir şekilde işlerken, çok yüksek çözünürlüklü görüntülerle çalışırken her zaman sistem bellek sınırlarını göz önünde bulundurun.
+**İşleyebileceğim görsellerin boyutunda bir sınır var mı?**  
+Aspose.Imaging büyük dosyaları etkili bir şekilde işlerken, çok yüksek çözünürlüklü görüntülerle çalışırken her zaman sistem bellek sınırlarını göz önünde bulundurun.
 
-5. **Görüntü işleme sırasında oluşan hataları nasıl düzeltebilirim?**
-   İstisnaları yönetmek ve kaynakların uygun şekilde bertaraf edilmesini sağlamak için kodunuzun etrafında try-catch bloklarını kullanın.
+**Görüntü işleme sırasında oluşan hataları nasıl düzeltebilirim?**  
+İstisnaları yönetmek ve kaynakların uygun şekilde bertaraf edilmesini sağlamak için kodunuzun etrafında try-catch bloklarını kullanın.
 
 ## Kaynaklar
 

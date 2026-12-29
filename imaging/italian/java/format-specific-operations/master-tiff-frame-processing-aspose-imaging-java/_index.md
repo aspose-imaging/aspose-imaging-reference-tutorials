@@ -138,20 +138,20 @@ A questo punto, dovresti avere una solida conoscenza di come caricare immagini T
 
 ## Sezione FAQ
 
-1. **Qual è il caso d'uso principale per salvare i fotogrammi TIFF come PNG?**
-   - Ideale per scenari che richiedono l'analisi o la visualizzazione di singoli fotogrammi, come l'imaging medico e la gestione dei documenti.
+**Qual è il caso d'uso principale per salvare i fotogrammi TIFF come PNG?**  
+Ideale per scenari che richiedono l'analisi o la visualizzazione di singoli fotogrammi, come l'imaging medico e la gestione dei documenti.
 
-2. **Come posso gestire in modo efficiente i file TIFF di grandi dimensioni con Aspose.Imaging?**
-   - Utilizza l'elaborazione batch e ottimizza l'utilizzo della memoria sfruttando la tecnica try-with-resources.
+**Come posso gestire in modo efficiente i file TIFF di grandi dimensioni con Aspose.Imaging?**  
+Utilizza l'elaborazione batch e ottimizza l'utilizzo della memoria sfruttando la tecnica try-with-resources.
 
-3. **Posso personalizzare la qualità PNG di output quando salvo i frame?**
-   - Sì, regolare `PngOptions` impostazioni per ottimizzare la compressione e la qualità dell'immagine.
+**Posso personalizzare la qualità PNG di output quando salvo i frame?**  
+Sì, regolare `PngOptions` impostazioni per ottimizzare la compressione e la qualità dell'immagine.
 
-4. **È possibile automatizzare l'estrazione dei fotogrammi TIFF per file di grandi dimensioni?**
-   - Certamente, puoi creare script per l'elaborazione in batch utilizzando le solide API di Aspose.Imaging.
+**È possibile automatizzare l'estrazione dei fotogrammi TIFF per file di grandi dimensioni?**  
+Certamente, puoi creare script per l'elaborazione in batch utilizzando le solide API di Aspose.Imaging.
 
-5. **Come posso ottenere una licenza temporanea per Aspose.Imaging?**
-   - Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per candidarti e iniziare subito.
+**Come posso ottenere una licenza temporanea per Aspose.Imaging?**  
+Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per candidarti e iniziare subito.
 
 ## Risorse
 

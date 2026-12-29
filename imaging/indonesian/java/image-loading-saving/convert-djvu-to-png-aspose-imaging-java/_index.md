@@ -186,20 +186,20 @@ Siap untuk menyelami lebih dalam? Cobalah menerapkan solusi ini dalam proyek And
 
 ## Bagian FAQ
 
-1. **Apa cara terbaik untuk menangani file DJVU besar dengan Aspose.Imaging Java?**
-   - Optimalkan penggunaan memori dengan menyesuaikan petunjuk ukuran buffer dan memastikan ruang heap JVM yang memadai.
+**Apa cara terbaik untuk menangani file DJVU besar dengan Aspose.Imaging Java?**  
+Optimalkan penggunaan memori dengan menyesuaikan petunjuk ukuran buffer dan memastikan ruang heap JVM yang memadai.
 
-2. **Dapatkah saya menggunakan Aspose.Imaging Java pada platform cloud?**
-   - Ya, Anda dapat menyebarkan aplikasi Java yang memanfaatkan Aspose.Imaging pada layanan cloud mana pun yang mendukung JVM.
+**Dapatkah saya menggunakan Aspose.Imaging Java pada platform cloud?**  
+Ya, Anda dapat menyebarkan aplikasi Java yang memanfaatkan Aspose.Imaging pada layanan cloud mana pun yang mendukung JVM.
 
-3. **Bagaimana cara memecahkan masalah kesalahan pemuatan gambar di Aspose.Imaging?**
-   - Verifikasi jalur file dan izin, dan pastikan pustaka dikonfigurasi dengan benar dalam dependensi proyek Anda.
+**Bagaimana cara memecahkan masalah kesalahan pemuatan gambar di Aspose.Imaging?**  
+Verifikasi jalur file dan izin, dan pastikan pustaka dikonfigurasi dengan benar dalam dependensi proyek Anda.
 
-4. **Apakah mungkin untuk mengonversi format lain menggunakan Aspose.Imaging Java?**
-   - Tentu saja! Aspose.Imaging mendukung berbagai format gambar selain DJVU dan PNG.
+**Apakah mungkin untuk mengonversi format lain menggunakan Aspose.Imaging Java?**  
+Tentu saja! Aspose.Imaging mendukung berbagai format gambar selain DJVU dan PNG.
 
-5. **Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.Imaging?**
-   - Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta lisensi sementara.
+**Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.Imaging?**  
+Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta lisensi sementara.
 
 ## Sumber daya
 

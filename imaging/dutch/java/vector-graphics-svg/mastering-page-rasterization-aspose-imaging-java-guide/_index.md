@@ -183,20 +183,20 @@ Klaar om uw beeldvormingsprojecten naar een hoger niveau te tillen? Probeer deze
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Imaging voor Java?**  
-   Het is een robuuste bibliotheek voor het verwerken en manipuleren van afbeeldingen in Java-toepassingen, die diverse formaten en bewerkingen ondersteunt.
+**Wat is Aspose.Imaging voor Java?**  
+Het is een robuuste bibliotheek voor het verwerken en manipuleren van afbeeldingen in Java-toepassingen, die diverse formaten en bewerkingen ondersteunt.
 
-2. **Hoe stel ik Aspose.Imaging in mijn project in?**  
-   Gebruik Maven- of Gradle-afhankelijkheden zoals eerder getoond om het naadloos in uw bouwproces te integreren.
+**Hoe stel ik Aspose.Imaging in mijn project in?**  
+Gebruik Maven- of Gradle-afhankelijkheden zoals eerder getoond om het naadloos in uw bouwproces te integreren.
 
-3. **Kan ik Aspose.Imaging gebruiken zonder licentie?**  
-   Ja, u kunt beginnen met een gratis proefperiode, maar voor volledige functionaliteit kunt u overwegen een tijdelijke of permanente licentie aan te schaffen.
+**Kan ik Aspose.Imaging gebruiken zonder licentie?**  
+Ja, u kunt beginnen met een gratis proefperiode, maar voor volledige functionaliteit kunt u overwegen een tijdelijke of permanente licentie aan te schaffen.
 
-4. **Wat zijn vectorafbeeldingen met meerdere pagina's?**  
-   Dit zijn afbeeldingsbestanden met meerdere pagina's met vectorafbeeldingen. Deze worden vaak gebruikt in documenten en illustraties waarbij schaalbaarheid vereist is.
+**Wat zijn vectorafbeeldingen met meerdere pagina's?**  
+Dit zijn afbeeldingsbestanden met meerdere pagina's met vectorafbeeldingen. Deze worden vaak gebruikt in documenten en illustraties waarbij schaalbaarheid vereist is.
 
-5. **Hoe ga ik om met uitzonderingen bij het maken van rasteropties?**  
-   Gebruik try-catch-blokken om te beheren `InstantiationException` En `IllegalAccessException`, zodat uw applicatie robuust blijft.
+**Hoe ga ik om met uitzonderingen bij het maken van rasteropties?**  
+Gebruik try-catch-blokken om te beheren `InstantiationException` En `IllegalAccessException`, zodat uw applicatie robuust blijft.
 
 ## Bronnen
 

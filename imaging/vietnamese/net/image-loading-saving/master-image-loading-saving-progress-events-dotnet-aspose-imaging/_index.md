@@ -201,11 +201,14 @@ Hướng dẫn này đã hướng dẫn bạn cách triển khai tải và lưu 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Sự khác biệt giữa sự kiện tải và lưu hình ảnh là gì?**
-   - Sự kiện tiến trình tải hình ảnh theo dõi việc đọc hình ảnh từ đĩa, trong khi lưu sự kiện tiến trình theo dõi việc ghi vào tệp.
-2. **Làm thế nào tôi có thể tùy chỉnh chất lượng JPEG trong quá trình lưu?**
-   - Sửa đổi `Quality` tài sản trong `JpegOptions` khi gọi `Save` phương pháp.
-3. **Aspose.Imaging for .NET được sử dụng để làm gì?**
-   - Đây là một thư viện mạnh mẽ cho nhiều tác vụ xử lý hình ảnh, bao gồm chuyển đổi định dạng, chỉnh sửa và xử lý siêu dữ liệu.
-4. **Tôi có thể sử dụng Aspose.Imaging trong dự án thương mại không?**
-   - Có, sau khi mua giấy phép. Bạn có thể yêu cầu giấy phép tạm thời để đánh giá.
+**Sự khác biệt giữa sự kiện tải và lưu hình ảnh là gì?**  
+Sự kiện tiến trình tải hình ảnh theo dõi việc đọc hình ảnh từ đĩa, trong khi lưu sự kiện tiến trình theo dõi việc ghi vào tệp.
+
+**Làm thế nào tôi có thể tùy chỉnh chất lượng JPEG trong quá trình lưu?**  
+Sửa đổi `Quality` tài sản trong `JpegOptions` khi gọi `Save` phương pháp.
+
+**Aspose.Imaging for .NET được sử dụng để làm gì?**  
+Đây là một thư viện mạnh mẽ cho nhiều tác vụ xử lý hình ảnh, bao gồm chuyển đổi định dạng, chỉnh sửa và xử lý siêu dữ liệu.
+
+**Tôi có thể sử dụng Aspose.Imaging trong dự án thương mại không?**  
+Có, sau khi mua giấy phép. Bạn có thể yêu cầu giấy phép tạm thời để đánh giá.

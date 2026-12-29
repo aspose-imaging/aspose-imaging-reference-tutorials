@@ -127,16 +127,21 @@ Tutorial ini membahas cara menggambar dan menyimpan teks pada grafik EMF menggun
 Siap untuk memulai? Coba terapkan solusi ini di proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Imaging untuk .NET?**
-   - Instal menggunakan .NET CLI, Package Manager, atau NuGet UI seperti yang dijelaskan di atas.
-2. **Bisakah saya menggunakan Aspose.Imaging tanpa lisensi?**
-   - Ya, dengan batasan. Pertimbangkan lisensi sementara atau penuh untuk fitur yang diperluas.
-3. **Untuk apa file EMF digunakan?**
-   - File EMF adalah format grafik vektor yang banyak digunakan di lingkungan Windows untuk gambar berkualitas tinggi dan pencetakan dokumen.
-4. **Bagaimana cara mengubah warna teks saat menggambar pada grafik EMF?**
-   - Gunakan `Color` parameter dalam `DrawString()` metode untuk menentukan warna yang Anda inginkan.
-5. **Apa sajakah tips kinerja untuk menggunakan Aspose.Imaging?**
-   - Optimalkan pengaturan resolusi, kelola memori dengan membuang objek dengan benar, dan pertimbangkan pemrosesan batch untuk tugas besar.
+
+**Bagaimana cara menginstal Aspose.Imaging untuk .NET?**  
+Instal menggunakan .NET CLI, Package Manager, atau NuGet UI seperti yang dijelaskan di atas.
+
+**Bisakah saya menggunakan Aspose.Imaging tanpa lisensi?**  
+Ya, dengan batasan. Pertimbangkan lisensi sementara atau penuh untuk fitur yang diperluas.
+
+**Untuk apa file EMF digunakan?**  
+File EMF adalah format grafik vektor yang banyak digunakan di lingkungan Windows untuk gambar berkualitas tinggi dan pencetakan dokumen.
+
+**Bagaimana cara mengubah warna teks saat menggambar pada grafik EMF?**  
+Gunakan `Color` parameter dalam `DrawString()` metode untuk menentukan warna yang Anda inginkan.
+
+**Apa sajakah tips kinerja untuk menggunakan Aspose.Imaging?**  
+Optimalkan pengaturan resolusi, kelola memori dengan membuang objek dengan benar, dan pertimbangkan pemrosesan batch untuk tugas besar.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/imaging/net/)

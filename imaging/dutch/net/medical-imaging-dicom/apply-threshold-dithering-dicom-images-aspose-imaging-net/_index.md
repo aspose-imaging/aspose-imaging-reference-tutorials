@@ -127,20 +127,20 @@ Klaar om je DICOM-beeldverwerkingsvaardigheden naar een hoger niveau te tillen? 
 
 ## FAQ-sectie
 
-1. **Wat is drempeldithering in beeldverwerking?**
-   - Het is een techniek om meerdere grijstinten te simuleren door de pixelverdeling te variëren.
+**Wat is drempeldithering in beeldverwerking?**  
+Het is een techniek om meerdere grijstinten te simuleren door de pixelverdeling te variëren.
 
-2. **Hoe installeer ik Aspose.Imaging voor .NET?**
-   - Gebruik NuGet Package Manager of .NET CLI zoals hierboven beschreven.
+**Hoe installeer ik Aspose.Imaging voor .NET?**  
+Gebruik NuGet Package Manager of .NET CLI zoals hierboven beschreven.
 
-3. **Kan ik dit toepassen op andere afbeeldingformaten?**
-   - Ja, Aspose.Imaging ondersteunt een groot aantal andere afbeeldingsformaten dan DICOM.
+**Kan ik dit toepassen op andere afbeeldingformaten?**  
+Ja, Aspose.Imaging ondersteunt een groot aantal andere afbeeldingsformaten dan DICOM.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het verwerken van grote afbeeldingen?**
-   - Geheugenbeheer is van cruciaal belang. Zorg ervoor dat u streams op de juiste manier verwijdert.
+**Wat zijn enkele veelvoorkomende problemen bij het verwerken van grote afbeeldingen?**  
+Geheugenbeheer is van cruciaal belang. Zorg ervoor dat u streams op de juiste manier verwijdert.
 
-5. **Waar kan ik ondersteuning krijgen als ik problemen ondervind?**
-   - Bezoek de Aspose-forums of raadpleeg hun documentatie voor tips voor probleemoplossing.
+**Waar kan ik ondersteuning krijgen als ik problemen ondervind?**  
+Bezoek de Aspose-forums of raadpleeg hun documentatie voor tips voor probleemoplossing.
 
 ## Bronnen
 

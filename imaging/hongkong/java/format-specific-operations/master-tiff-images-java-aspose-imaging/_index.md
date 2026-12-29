@@ -139,20 +139,20 @@ outputSettings.setPalette(ColorPaletteHelper.create4BitGrayscale(false));
 
 ## 常見問題部分
 
-1. **使用 AdobeDeflate 壓縮 TIFF 影像有什麼好處？**  
-   - 它在壓縮效率和影像品質之間實現了平衡，使其成為各種應用的理想選擇。
+**使用 AdobeDeflate 壓縮 TIFF 影像有什麼好處？**  
+它在壓縮效率和影像品質之間實現了平衡，使其成為各種應用的理想選擇。
 
-2. **如何處理大型 TIFF 檔案以防止記憶體問題？**  
-   - 分塊處理影像或使用 Aspose.Imaging 提供的串流技術。
+**如何處理大型 TIFF 檔案以防止記憶體問題？**  
+分塊處理影像或使用 Aspose.Imaging 提供的串流技術。
 
-3. **除了調色盤之外，我還可以配置其他光度設定嗎？**  
-   - 是的，探索 `TiffPhotometrics` 提供 MinIsBlack 和 RGB 等可滿足不同需求的選項。
+**除了調色盤之外，我還可以配置其他光度設定嗎？**  
+是的，探索 `TiffPhotometrics` 提供 MinIsBlack 和 RGB 等可滿足不同需求的選項。
 
-4. **如果我的 TIFF 檔案無法正確載入怎麼辦？**  
-   - 確保路徑正確並檢查圖像格式是否受 Aspose.Imaging 支援。
+**如果我的 TIFF 檔案無法正確載入怎麼辦？**  
+確保路徑正確並檢查圖像格式是否受 Aspose.Imaging 支援。
 
-5. **如何將這些方法整合到 Web 應用程式中？**  
-   - 使用 servlet 或 Spring Boot 等框架來處理基於 Java 的 Web 應用程式中的影像處理。
+**如何將這些方法整合到 Web 應用程式中？**  
+使用 servlet 或 Spring Boot 等框架來處理基於 Java 的 Web 應用程式中的影像處理。
 
 ## 資源
 

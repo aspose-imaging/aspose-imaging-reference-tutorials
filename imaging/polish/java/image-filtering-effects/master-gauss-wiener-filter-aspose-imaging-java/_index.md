@@ -185,20 +185,20 @@ Teraz wiesz, jak wykorzystać Aspose.Imaging for Java do ładowania obrazów, rz
 
 ## Sekcja FAQ
 
-1. **Jakie jest główne zastosowanie Aspose.Imaging w Javie?**
-   - Służy do kompleksowej obróbki obrazów, obejmującej ładowanie, edycję, filtrowanie i zapisywanie obrazów w różnych formatach.
+**Jakie jest główne zastosowanie Aspose.Imaging w Javie?**  
+Służy do kompleksowej obróbki obrazów, obejmującej ładowanie, edycję, filtrowanie i zapisywanie obrazów w różnych formatach.
 
-2. **Czy używając Aspose.Imaging mogę zastosować wiele filtrów do obrazu?**
-   - Tak, można łączyć wiele operacji filtrowania na jednym `RasterImage`.
+**Czy używając Aspose.Imaging mogę zastosować wiele filtrów do obrazu?**  
+Tak, można łączyć wiele operacji filtrowania na jednym `RasterImage`.
 
-3. **Jak obsługiwać nieobsługiwane formaty obrazów w Aspose.Imaging?**
-   - Sprawdź dokumentację biblioteki, aby dowiedzieć się, jakie formaty są obsługiwane, i zastosuj odpowiednią obsługę błędów w kodzie.
+**Jak obsługiwać nieobsługiwane formaty obrazów w Aspose.Imaging?**  
+Sprawdź dokumentację biblioteki, aby dowiedzieć się, jakie formaty są obsługiwane, i zastosuj odpowiednią obsługę błędów w kodzie.
 
-4. **Czy korzystanie z Aspose.Imaging dla Java wiąże się z kosztami?**
-   - Choć dostępna jest wersja komercyjna, możesz zacząć od bezpłatnego okresu próbnego lub licencji tymczasowej.
+**Czy korzystanie z Aspose.Imaging dla Java wiąże się z kosztami?**  
+Choć dostępna jest wersja komercyjna, możesz zacząć od bezpłatnego okresu próbnego lub licencji tymczasowej.
 
-5. **Co zrobić, jeśli przesyłanie obrazu się nie powiedzie?**
-   - Upewnij się, że format wejściowy obsługuje rzutowanie do `RasterImage` i sprawdź, czy nie wystąpiły błędy podczas ładowania pliku obrazu.
+**Co zrobić, jeśli przesyłanie obrazu się nie powiedzie?**  
+Upewnij się, że format wejściowy obsługuje rzutowanie do `RasterImage` i sprawdź, czy nie wystąpiły błędy podczas ładowania pliku obrazu.
 
 ## Zasoby
 

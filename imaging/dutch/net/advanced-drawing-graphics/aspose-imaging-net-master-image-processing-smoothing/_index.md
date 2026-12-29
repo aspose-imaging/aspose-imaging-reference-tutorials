@@ -147,16 +147,21 @@ Door deze technieken onder de knie te krijgen, kunt u uw beeldverwerkingsworkflo
 **Volgende stappen**: Implementeer deze oplossing in een voorbeeldproject of verken extra functies, zoals geavanceerde beeldtransformaties.
 
 ## FAQ-sectie
-1. **Hoe ga ik om met niet-ondersteunde afbeeldingsformaten?**
-   - Gebruik de `else` blok om uitzonderingen voor niet-ondersteunde typen te genereren.
-2. **Kan ik aangepaste rasterinstellingen toepassen?**
-   - Ja, configureer eigenschappen binnen elke specifieke `RasterizationOptions`.
-3. **Wat is het verschil tussen SmoothingMode.AntiAlias en SmoothingMode.None?**
-   - AntiAlias maakt randen gladder en verbetert de visuele kwaliteit, terwijl None de oorspronkelijke scherpte behoudt.
-4. **Hoe werk ik Aspose.Imaging bij in mijn project?**
-   - Gebruik pakketbeheeropdrachten om naar de nieuwste versie te upgraden.
-5. **Is er een manier om meerdere mappen batchgewijs te verwerken?**
-   - Ja, u kunt door de mappen heen itereren en dezelfde logica recursief toepassen.
+
+**Hoe ga ik om met niet-ondersteunde afbeeldingsformaten?**  
+Gebruik de `else` blok om uitzonderingen voor niet-ondersteunde typen te genereren.
+
+**Kan ik aangepaste rasterinstellingen toepassen?**  
+Ja, configureer eigenschappen binnen elke specifieke `RasterizationOptions`.
+
+**Wat is het verschil tussen SmoothingMode.AntiAlias en SmoothingMode.None?**  
+AntiAlias maakt randen gladder en verbetert de visuele kwaliteit, terwijl None de oorspronkelijke scherpte behoudt.
+
+**Hoe werk ik Aspose.Imaging bij in mijn project?**  
+Gebruik pakketbeheeropdrachten om naar de nieuwste versie te upgraden.
+
+**Is er een manier om meerdere mappen batchgewijs te verwerken?**  
+Ja, u kunt door de mappen heen itereren en dezelfde logica recursief toepassen.
 
 ## Bronnen
 - [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/)

@@ -218,7 +218,8 @@ Most már megtanultad, hogyan konvertálhatsz hatékonyan TIFF képkockákat JPE
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging .NET-hez?**
-   - Ez egy hatékony könyvtár, amely leegyszerűsíti a képszerkesztést, beleértve a konverziós és szerkesztési feladatokat.
-2. **Konvertálhatok TIFF képeket JPEG-től eltérő formátumba az Aspose.Imaging segítségével?**
-   - Igen, az Aspose.Imaging számos képformátumot támogat a konvertáláshoz.
+**Mi az Aspose.Imaging .NET-hez?**  
+Ez egy hatékony könyvtár, amely leegyszerűsíti a képszerkesztést, beleértve a konverziós és szerkesztési feladatokat.
+
+**Konvertálhatok TIFF képeket JPEG-től eltérő formátumba az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging számos képformátumot támogat a konvertáláshoz.

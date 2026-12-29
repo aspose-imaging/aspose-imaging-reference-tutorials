@@ -144,16 +144,21 @@ Most már átfogó útmutatót kaptál az EMF-fájlok PDF-be konvertálásához 
 További kutatás céljából érdemes lehet az Aspose.Imaging egyéb funkcióit is megvizsgálni, vagy integrálni ezt a funkciót szélesebb rendszerarchitektúrákba.
 
 ## GYIK szekció
-1. **Mi az Aspose.Imaging .NET-hez?**
-   - Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára a képformátumok manipulálását .NET alkalmazásokban.
-2. **Használhatom az Aspose.Imaging programot licenc vásárlása nélkül?**
-   - Igen, elkezdheti egy ingyenes próbaverzióval, majd később szükség szerint ideiglenes vagy állandó licencet szerezhet.
-3. **Milyen fájlformátumokat támogat az Aspose.Imaging a konverzióhoz?**
-   - Különböző formátumokat támogat, beleértve a JPEG, PNG, TIFF, BMP és EMF fájlokat.
-4. **Hogyan kezeljem a nagy EMF fájlokat konvertálás közben?**
-   - Használjon hatékony memóriakezelési gyakorlatokat a zökkenőmentes feldolgozás biztosítása érdekében.
-5. **Vannak-e korlátozások az EMF PDF-be konvertálásakor?**
-   - Győződjön meg róla, hogy a forrás EMF érvényes; ellenkező esetben a függvénykönyvtár kivételeket dobhat.
+
+**Mi az Aspose.Imaging .NET-hez?**  
+Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára a képformátumok manipulálását .NET alkalmazásokban.
+
+**Használhatom az Aspose.Imaging programot licenc vásárlása nélkül?**  
+Igen, elkezdheti egy ingyenes próbaverzióval, majd később szükség szerint ideiglenes vagy állandó licencet szerezhet.
+
+**Milyen fájlformátumokat támogat az Aspose.Imaging a konverzióhoz?**  
+Különböző formátumokat támogat, beleértve a JPEG, PNG, TIFF, BMP és EMF fájlokat.
+
+**Hogyan kezeljem a nagy EMF fájlokat konvertálás közben?**  
+Használjon hatékony memóriakezelési gyakorlatokat a zökkenőmentes feldolgozás biztosítása érdekében.
+
+**Vannak-e korlátozások az EMF PDF-be konvertálásakor?**  
+Győződjön meg róla, hogy a forrás EMF érvényes; ellenkező esetben a függvénykönyvtár kivételeket dobhat.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/imaging/net/)

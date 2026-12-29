@@ -142,20 +142,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie SVG-Dateien mit Aspose.Imaging f�
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Imaging für Java?**
-   - Eine umfassende Bibliothek zur Bildverarbeitung in Java, die Unterstützung für eine Vielzahl von Bildformaten bietet.
-   
-2. **Wie erhalte ich eine Lizenz für Aspose.Imaging?**
-   - Beginnen Sie mit einer kostenlosen Testversion oder fordern Sie eine temporäre Lizenz an. Kaufoptionen sind auf der Website verfügbar.
+**Was ist Aspose.Imaging für Java?**  
+Eine umfassende Bibliothek zur Bildverarbeitung in Java, die Unterstützung für eine Vielzahl von Bildformaten bietet.
 
-3. **Kann ich mit Aspose.Imaging andere Dateitypen konvertieren?**
-   - Ja, es unterstützt zahlreiche Formate über SVG und HTML5 Canvas hinaus.
+**Wie erhalte ich eine Lizenz für Aspose.Imaging?**  
+Beginnen Sie mit einer kostenlosen Testversion oder fordern Sie eine temporäre Lizenz an. Kaufoptionen sind auf der Website verfügbar.
 
-4. **Was sind die Systemanforderungen für die Verwendung von Aspose.Imaging?**
-   - Eine kompatible Version von Java (JDK) und eine Entwicklungsumgebung, die Ihren Code ausführen kann.
+**Kann ich mit Aspose.Imaging andere Dateitypen konvertieren?**  
+Ja, es unterstützt zahlreiche Formate über SVG und HTML5 Canvas hinaus.
 
-5. **Wie kann ich häufige Probleme bei der Bildkonvertierung beheben?**
-   - Überprüfen Sie die Fehlermeldungen, stellen Sie die korrekten Dateipfade sicher und konsultieren Sie die Dokumentation oder Foren von Aspose.Imaging.
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Imaging?**  
+Eine kompatible Version von Java (JDK) und eine Entwicklungsumgebung, die Ihren Code ausführen kann.
+
+**Wie kann ich häufige Probleme bei der Bildkonvertierung beheben?**  
+Überprüfen Sie die Fehlermeldungen, stellen Sie die korrekten Dateipfade sicher und konsultieren Sie die Dokumentation oder Foren von Aspose.Imaging.
 
 ## Ressourcen
 

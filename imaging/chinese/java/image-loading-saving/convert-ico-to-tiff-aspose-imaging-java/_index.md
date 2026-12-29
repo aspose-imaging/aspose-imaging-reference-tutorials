@@ -154,20 +154,20 @@ license.setLicense("path/to/your/license/file.lic");
 
 ## 常见问题解答部分
 
-1. **Aspose.Imaging for Java 用于什么？**
-   - Aspose.Imaging for Java 是一个多功能库，用于处理各种格式的图像，非常适合需要强大图像处理功能的开发人员。
+**Aspose.Imaging for Java 用于什么？**  
+Aspose.Imaging for Java 是一个多功能库，用于处理各种格式的图像，非常适合需要强大图像处理功能的开发人员。
 
-2. **我可以使用 Aspose.Imaging 转换其他图像格式吗？**
-   - 是的，Aspose.Imaging 支持除 ICO 和 TIFF 之外的多种图像格式。
+**我可以使用 Aspose.Imaging 转换其他图像格式吗？**  
+是的，Aspose.Imaging 支持除 ICO 和 TIFF 之外的多种图像格式。
 
-3. **是否支持批量处理图像？**
-   - Aspose.Imaging 提供通过批处理功能有效处理多个文件的工具。
+**是否支持批量处理图像？**  
+Aspose.Imaging 提供通过批处理功能有效处理多个文件的工具。
 
-4. **如何使用 Aspose.Imaging 处理大图像？**
-   - 利用高效的内存管理技术，例如流数据或使用优化的图像大小。
+**如何使用 Aspose.Imaging 处理大图像？**  
+利用高效的内存管理技术，例如流数据或使用优化的图像大小。
 
-5. **免费试用版有哪些限制？**
-   - 免费试用可能会对某些功能施加使用限制；获得临时许可证可以在测试期间提供完全访问权限。
+**免费试用版有哪些限制？**  
+免费试用可能会对某些功能施加使用限制；获得临时许可证可以在测试期间提供完全访问权限。
 
 ## 资源
 

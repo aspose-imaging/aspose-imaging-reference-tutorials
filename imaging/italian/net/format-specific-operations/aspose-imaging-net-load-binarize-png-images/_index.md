@@ -130,16 +130,21 @@ In questo tutorial, hai imparato come sfruttare la potenza di Aspose.Imaging per
 
 ## Sezione FAQ
 ### Domande frequenti
-1. **Che cosa sono le soglie binarie?**
-   - La sogliatura binaria converte un'immagine in bianco e nero in base ai valori di intensità dei pixel.
-2. **Come faccio a regolare la soglia per le mie immagini?**
-   - Sperimenta con diversi valori di soglia bassi e alti utilizzando `BinarizeBradley` fino a raggiungere i risultati desiderati.
-3. **Aspose.Imaging può gestire altri formati di immagine?**
-   - Sì, supporta un'ampia gamma di formati immagine, tra cui JPEG, BMP, GIF, ecc.
-4. **Cosa succede se riscontro problemi di memoria durante l'elaborazione?**
-   - Assicurare il corretto smaltimento degli oggetti immagine e valutare l'elaborazione delle immagini in lotti più piccoli.
-5. **Dove posso trovare maggiori informazioni sulle funzionalità di Aspose.Imaging?**
-   - Visita il [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/net/) per guide ed esempi completi.
+
+**Che cosa sono le soglie binarie?**  
+La sogliatura binaria converte un'immagine in bianco e nero in base ai valori di intensità dei pixel.
+
+**Come faccio a regolare la soglia per le mie immagini?**  
+Sperimenta con diversi valori di soglia bassi e alti utilizzando `BinarizeBradley` fino a raggiungere i risultati desiderati.
+
+**Aspose.Imaging può gestire altri formati di immagine?**  
+Sì, supporta un'ampia gamma di formati immagine, tra cui JPEG, BMP, GIF, ecc.
+
+**Cosa succede se riscontro problemi di memoria durante l'elaborazione?**  
+Assicurare il corretto smaltimento degli oggetti immagine e valutare l'elaborazione delle immagini in lotti più piccoli.
+
+**Dove posso trovare maggiori informazioni sulle funzionalità di Aspose.Imaging?**  
+Visita il [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/net/) per guide ed esempi completi.
 
 ## Risorse
 - **Documentazione:** [Riferimento Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

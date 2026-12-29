@@ -196,20 +196,20 @@ Ready to take your skills further? Try implementing these techniques in your pro
 
 ## FAQ Section
 
-1. **How do I obtain a free trial license for Aspose.Imaging?**
-   - Visit [Aspose's temporary license page](https://purchase.aspose.com/temporary-license/) to request a free evaluation license.
+**How do I obtain a free trial license for Aspose.Imaging?**  
+Visit [Aspose's temporary license page](https://purchase.aspose.com/temporary-license/) to request a free evaluation license.
 
-2. **Can I draw custom shapes on DICOM images with Aspose.Imaging?**
-   - Yes, you can create custom graphics objects and define your own drawing logic.
+**Can I draw custom shapes on DICOM images with Aspose.Imaging?**  
+Yes, you can create custom graphics objects and define your own drawing logic.
 
-3. **What are the system requirements for using Aspose.Imaging?**
-   - A compatible .NET environment (version 3.1 or higher) is needed to use Aspose.Imaging effectively.
+**What are the system requirements for using Aspose.Imaging?**  
+A compatible .NET environment (version 3.1 or higher) is needed to use Aspose.Imaging effectively.
 
-4. **How do I handle large DICOM files efficiently with Aspose.Imaging?**
-   - Utilize streaming and asynchronous processing methods to manage memory usage better.
+**How do I handle large DICOM files efficiently with Aspose.Imaging?**  
+Utilize streaming and asynchronous processing methods to manage memory usage better.
 
-5. **Is it possible to integrate Aspose.Imaging with other imaging libraries?**
-   - Yes, Aspose.Imaging can be combined with other .NET-compatible imaging tools for enhanced functionality.
+**Is it possible to integrate Aspose.Imaging with other imaging libraries?**  
+Yes, Aspose.Imaging can be combined with other .NET-compatible imaging tools for enhanced functionality.
 
 ## Resources
 

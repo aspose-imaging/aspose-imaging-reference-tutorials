@@ -169,20 +169,20 @@ Prêt à aller plus loin ? Essayez d'appliquer ces techniques à vos projets d�
 
 ## Section FAQ
 
-1. **Que sont les données EXIF ?**
-   - Les métadonnées du format de fichier image échangeable (EXIF) incluent les paramètres de l'appareil photo, les informations d'orientation et bien plus encore, essentielles pour la rotation automatique des images.
+**Que sont les données EXIF ?**  
+Les métadonnées du format de fichier image échangeable (EXIF) incluent les paramètres de l'appareil photo, les informations d'orientation et bien plus encore, essentielles pour la rotation automatique des images.
 
-2. **Puis-je utiliser Aspose.Imaging avec .NET Core ?**
-   - Oui, Aspose.Imaging prend en charge les applications .NET Core de manière transparente.
+**Puis-je utiliser Aspose.Imaging avec .NET Core ?**  
+Oui, Aspose.Imaging prend en charge les applications .NET Core de manière transparente.
 
-3. **Comment gérer les données EXIF manquantes ?**
-   - Implémentez la logique d’orientation par défaut ou invitez les utilisateurs à corriger l’image manuellement.
+**Comment gérer les données EXIF manquantes ?**  
+Implémentez la logique d’orientation par défaut ou invitez les utilisateurs à corriger l’image manuellement.
 
-4. **a-t-il un impact sur les performances lors de l’utilisation de la rotation automatique sur des images volumineuses ?**
-   - Envisagez de traiter par lots et d’utiliser des méthodes asynchrones pour des performances optimales.
+**a-t-il un impact sur les performances lors de l’utilisation de la rotation automatique sur des images volumineuses ?**  
+Envisagez de traiter par lots et d’utiliser des méthodes asynchrones pour des performances optimales.
 
-5. **Aspose.Imaging peut-il être utilisé dans des applications commerciales ?**
-   - Oui, mais assurez-vous de disposer d’une licence appropriée en fonction de vos besoins d’utilisation.
+**Aspose.Imaging peut-il être utilisé dans des applications commerciales ?**  
+Oui, mais assurez-vous de disposer d’une licence appropriée en fonction de vos besoins d’utilisation.
 
 ## Ressources
 

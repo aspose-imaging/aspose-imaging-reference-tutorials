@@ -127,20 +127,20 @@ rasterImage.Save(outputDir + "/BlurAnImage_out.gif");
 
 ## 常見問題部分
 
-1. **如何解決圖像載入錯誤？**
-   - 確保檔案路徑正確且可訪問，並驗證檔案未損壞。
+**如何解決圖像載入錯誤？**  
+確保檔案路徑正確且可訪問，並驗證檔案未損壞。
 
-2. **我可以動態調整模糊強度嗎？**
-   - 是的，修改 `GaussianBlurFilterOptions` 半徑值來實現不同的效果。
+**我可以動態調整模糊強度嗎？**  
+是的，修改 `GaussianBlurFilterOptions` 半徑值來實現不同的效果。
 
-3. **Aspose.Imaging 適合大規模影像處理嗎？**
-   - 當然！它專為專業環境中的性能和效率而設計。
+**Aspose.Imaging 適合大規模影像處理嗎？**  
+當然！它專為專業環境中的性能和效率而設計。
 
-4. **如果我的應用程式在應用過濾器後崩潰了怎麼辦？**
-   - 檢查記憶體使用情況並確保操作後所有資源都得到妥善處理。
+**如果我的應用程式在應用過濾器後崩潰了怎麼辦？**  
+檢查記憶體使用情況並確保操作後所有資源都得到妥善處理。
 
-5. **如何了解有關 Aspose.Imaging 的其他功能的更多資訊？**
-   - 探索 [官方文檔](https://reference.aspose.com/imaging/net/) 了解有關附加功能的全面指南。
+**如何了解有關 Aspose.Imaging 的其他功能的更多資訊？**  
+探索 [官方文檔](https://reference.aspose.com/imaging/net/) 了解有關附加功能的全面指南。
 
 ## 資源
 - **文件**： [Aspose.Imaging .NET參考](https://reference.aspose.com/imaging/net/)

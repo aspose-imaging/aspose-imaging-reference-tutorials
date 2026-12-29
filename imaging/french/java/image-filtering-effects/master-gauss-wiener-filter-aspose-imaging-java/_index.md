@@ -185,20 +185,20 @@ Vous savez maintenant comment utiliser Aspose.Imaging pour Java pour charger des
 
 ## Section FAQ
 
-1. **Quelle est l’utilisation principale d’Aspose.Imaging pour Java ?**
-   - Il est utilisé pour la manipulation complète d'images, y compris le chargement, l'édition, le filtrage et l'enregistrement d'images dans divers formats.
+**Quelle est l’utilisation principale d’Aspose.Imaging pour Java ?**  
+Il est utilisé pour la manipulation complète d'images, y compris le chargement, l'édition, le filtrage et l'enregistrement d'images dans divers formats.
 
-2. **Puis-je appliquer plusieurs filtres à une image à l’aide d’Aspose.Imaging ?**
-   - Oui, vous pouvez enchaîner plusieurs opérations de filtrage sur un `RasterImage`.
+**Puis-je appliquer plusieurs filtres à une image à l’aide d’Aspose.Imaging ?**  
+Oui, vous pouvez enchaîner plusieurs opérations de filtrage sur un `RasterImage`.
 
-3. **Comment gérer les formats d’image non pris en charge avec Aspose.Imaging ?**
-   - Consultez la documentation de la bibliothèque pour connaître les formats pris en charge et utilisez une gestion des erreurs appropriée dans votre code.
+**Comment gérer les formats d’image non pris en charge avec Aspose.Imaging ?**  
+Consultez la documentation de la bibliothèque pour connaître les formats pris en charge et utilisez une gestion des erreurs appropriée dans votre code.
 
-4. **L’utilisation d’Aspose.Imaging pour Java a-t-elle un coût ?**
-   - Bien qu'il existe une version commerciale, vous pouvez commencer avec un essai gratuit ou une licence temporaire.
+**L’utilisation d’Aspose.Imaging pour Java a-t-elle un coût ?**  
+Bien qu'il existe une version commerciale, vous pouvez commencer avec un essai gratuit ou une licence temporaire.
 
-5. **Que dois-je faire si la diffusion d’images échoue ?**
-   - Assurez-vous que le format d'entrée prend en charge la conversion vers `RasterImage` et vérifiez les éventuelles erreurs lors du chargement du fichier image.
+**Que dois-je faire si la diffusion d’images échoue ?**  
+Assurez-vous que le format d'entrée prend en charge la conversion vers `RasterImage` et vérifiez les éventuelles erreurs lors du chargement du fichier image.
 
 ## Ressources
 

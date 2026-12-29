@@ -128,20 +128,20 @@ try-with-resources 문은 리소스가 효율적으로 관리되도록 보장합
 
 ## FAQ 섹션
 
-1. **데이터 복구 모드란 무엇인가요?**
-   - Aspose.Imaging이 손상된 이미지 데이터를 복구하는 방법을 지정하는 옵션입니다.
+**데이터 복구 모드란 무엇인가요?**  
+Aspose.Imaging이 손상된 이미지 데이터를 복구하는 방법을 지정하는 옵션입니다.
 
-2. **다른 배경색을 사용할 수 있나요?**
-   - 네, 모든 색상이 가능합니다. `Color` 클래스는 다음과 같이 사용될 수 있습니다 `DataBackgroundColor`.
+**다른 배경색을 사용할 수 있나요?**  
+네, 모든 색상이 가능합니다. `Color` 클래스는 다음과 같이 사용될 수 있습니다 `DataBackgroundColor`.
 
-3. **Aspose.Imaging은 복구 불가능하게 손상된 파일을 어떻게 처리하나요?**
-   - 최선을 다하지만 손상이 심각한 경우 모든 세부 정보를 복구하지 못할 수도 있습니다.
+**Aspose.Imaging은 복구 불가능하게 손상된 파일을 어떻게 처리하나요?**  
+최선을 다하지만 손상이 심각한 경우 모든 세부 정보를 복구하지 못할 수도 있습니다.
 
-4. **다른 이미지 형식도 지원되나요?**
-   - 네, Aspose.Imaging은 JPEG, PNG 등 다양한 형식을 지원합니다.
+**다른 이미지 형식도 지원되나요?**  
+네, Aspose.Imaging은 JPEG, PNG 등 다양한 형식을 지원합니다.
 
-5. **Aspose.Imaging에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose 문서](https://reference.aspose.com/imaging/java/) 또는 다운로드 섹션을 탐색하세요 [Aspose 릴리스 페이지](https://releases.aspose.com/imaging/java/).
+**Aspose.Imaging에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose 문서](https://reference.aspose.com/imaging/java/) 또는 다운로드 섹션을 탐색하세요 [Aspose 릴리스 페이지](https://releases.aspose.com/imaging/java/).
 
 ## 자원
 

@@ -163,20 +163,20 @@ Bu kılavuzu tamamladığınız için tebrikler! Artık Aspose.Imaging for Java 
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging'i kurmadan WMF'yi SVG'ye dönüştürebilir miyim?**
-   - Hayır, görüntü formatlarını özel olarak işlemesi nedeniyle dönüştürme işlemi için Aspose.Imaging gereklidir.
-   
-2. **Çıktı SVG dosyamda kalite sorunları varsa ne yapmalıyım?**
-   - Belirli görüntüleriniz için en iyi ayarları sağlamak amacıyla rasterleştirme seçeneklerinizi kontrol edin ve ayarlayın.
+**Aspose.Imaging'i kurmadan WMF'yi SVG'ye dönüştürebilir miyim?**  
+Hayır, görüntü formatlarını özel olarak işlemesi nedeniyle dönüştürme işlemi için Aspose.Imaging gereklidir.
 
-3. **Büyük WMF dosyaları gruplarını nasıl verimli bir şekilde yönetebilirim?**
-   - Daha büyük iş yüklerini yönetmek için çoklu iş parçacığı veya eşzamansız işleme tekniklerini uygulamayı düşünün.
+**Çıktı SVG dosyamda kalite sorunları varsa ne yapmalıyım?**  
+Belirli görüntüleriniz için en iyi ayarları sağlamak amacıyla rasterleştirme seçeneklerinizi kontrol edin ve ayarlayın.
 
-4. **Aspose.Imaging Java'yı kullanmak ücretsiz mi?**
-   - Kısıtlamalarla deneme sürümü sunuluyor; tüm özellikler için satın alınabilen bir lisansa ihtiyacınız var.
+**Büyük WMF dosyaları gruplarını nasıl verimli bir şekilde yönetebilirim?**  
+Daha büyük iş yüklerini yönetmek için çoklu iş parçacığı veya eşzamansız işleme tekniklerini uygulamayı düşünün.
 
-5. **Aspose.Imaging başka hangi görüntü formatlarını destekliyor?**
-   - WMF ve SVG'nin yanı sıra PNG, JPEG, TIFF, BMP ve daha fazlası dahil olmak üzere çok sayıda formatı destekler.
+**Aspose.Imaging Java'yı kullanmak ücretsiz mi?**  
+Kısıtlamalarla deneme sürümü sunuluyor; tüm özellikler için satın alınabilen bir lisansa ihtiyacınız var.
+
+**Aspose.Imaging başka hangi görüntü formatlarını destekliyor?**  
+WMF ve SVG'nin yanı sıra PNG, JPEG, TIFF, BMP ve daha fazlası dahil olmak üzere çok sayıda formatı destekler.
 
 ## Kaynaklar
 

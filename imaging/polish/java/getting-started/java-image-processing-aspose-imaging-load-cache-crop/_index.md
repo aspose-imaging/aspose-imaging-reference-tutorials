@@ -163,20 +163,20 @@ W kolejnych krokach rozważ zbadanie dodatkowych funkcji, takich jak zmiana rozm
 
 ## Sekcja FAQ
 
-**P1: Jak rozpocząć pracę z Aspose.Imaging dla Java?**
-- Zacznij od dodania go jako zależności za pomocą Maven lub Gradle i pobierz niezbędny plik licencji z oficjalnej strony.
+**P1: Jak rozpocząć pracę z Aspose.Imaging dla Java?**  
+Zacznij od dodania go jako zależności za pomocą Maven lub Gradle i pobierz niezbędny plik licencji z oficjalnej strony.
 
-**P2: Jakie są najczęstsze problemy występujące podczas buforowania obrazów?**
-- Upewnij się, że masz wystarczająco dużo dostępnej pamięci, zwłaszcza w przypadku obrazów o wysokiej rozdzielczości. Buforowanie może znacznie zwiększyć wykorzystanie pamięci.
+**P2: Jakie są najczęstsze problemy występujące podczas buforowania obrazów?**  
+Upewnij się, że masz wystarczająco dużo dostępnej pamięci, zwłaszcza w przypadku obrazów o wysokiej rozdzielczości. Buforowanie może znacznie zwiększyć wykorzystanie pamięci.
 
-**P3: Czy mogę używać Aspose.Imaging do przetwarzania wsadowego wielu obrazów?**
-- Tak, biblioteka obsługuje operacje wsadowe poprzez iterowanie po zbiorach obrazów i stosowanie pożądanych transformacji lub strategii buforowania.
+**P3: Czy mogę używać Aspose.Imaging do przetwarzania wsadowego wielu obrazów?**  
+Tak, biblioteka obsługuje operacje wsadowe poprzez iterowanie po zbiorach obrazów i stosowanie pożądanych transformacji lub strategii buforowania.
 
-**P4: Czy korzystanie z Aspose.Imaging jest bezpłatne?**
-- Możesz pobrać wersję próbną o ograniczonych możliwościach. Aby uzyskać pełną funkcjonalność, musisz nabyć licencję.
+**P4: Czy korzystanie z Aspose.Imaging jest bezpłatne?**  
+Możesz pobrać wersję próbną o ograniczonych możliwościach. Aby uzyskać pełną funkcjonalność, musisz nabyć licencję.
 
-**P5: Jak obsługiwać obrazy w różnych formatach za pomocą Aspose.Imaging?**
-- Biblioteka obsługuje wiele formatów od razu po instalacji, co pozwala na bezproblemową konwersję i manipulację niezależnie od formatu źródłowego.
+**P5: Jak obsługiwać obrazy w różnych formatach za pomocą Aspose.Imaging?**  
+Biblioteka obsługuje wiele formatów od razu po instalacji, co pozwala na bezproblemową konwersję i manipulację niezależnie od formatu źródłowego.
 
 ## Zasoby
 

@@ -181,20 +181,20 @@ Gratulálunk! Megtanultad, hogyan kell képeket betölteni, manipulálni és men
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Imaging-et Java-hoz?**
-   - Adja hozzá a Maven/Gradle függőséget, vagy töltse le közvetlenül a következő helyről: [kiadások oldala](https://releases.aspose.com/imaging/java/).
+**Hogyan telepíthetem az Aspose.Imaging-et Java-hoz?**  
+Adja hozzá a Maven/Gradle függőséget, vagy töltse le közvetlenül a következő helyről: [kiadások oldala](https://releases.aspose.com/imaging/java/).
 
-2. **Használhatom az Aspose.Imaging-et egy kereskedelmi projektben?**
-   - Igen, de ehhez licencet kell vásárolni.
+**Használhatom az Aspose.Imaging-et egy kereskedelmi projektben?**  
+Igen, de ehhez licencet kell vásárolni.
 
-3. **Az Aspose.Imaging kompatibilis az összes Java verzióval?**
-   - Általában kompatibilis a modern JDK-kkal; a konkrét követelményekért tekintse meg a dokumentációt.
+**Az Aspose.Imaging kompatibilis az összes Java verzióval?**  
+Általában kompatibilis a modern JDK-kkal; a konkrét követelményekért tekintse meg a dokumentációt.
 
-4. **Milyen fájlformátumokat támogat az Aspose.Imaging?**
-   - Több mint 50 képformátumot támogat, beleértve a JPEG, PNG, TIFF és egyebeket.
+**Milyen fájlformátumokat támogat az Aspose.Imaging?**  
+Több mint 50 képformátumot támogat, beleértve a JPEG, PNG, TIFF és egyebeket.
 
-5. **Hogyan kaphatok segítséget, ha problémákba ütközöm?**
-   - Látogatás [Aspose fóruma](https://forum.aspose.com/c/imaging/14) támogatásért és közösségi tanácsért.
+**Hogyan kaphatok segítséget, ha problémákba ütközöm?**  
+Látogatás [Aspose fóruma](https://forum.aspose.com/c/imaging/14) támogatásért és közösségi tanácsért.
 
 ## Erőforrás
 

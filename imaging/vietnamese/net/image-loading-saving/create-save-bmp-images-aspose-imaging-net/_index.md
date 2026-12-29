@@ -126,16 +126,21 @@ Hướng dẫn này hướng dẫn bạn cách thiết lập tùy chọn BMP và
 Tiếp theo, hãy cân nhắc khám phá thêm các tính năng của Aspose.Imaging hoặc tìm hiểu sâu hơn về các định dạng hình ảnh khác được thư viện hỗ trợ. Nếu bạn có thêm câu hỏi hoặc cần trợ giúp, hãy tham khảo [diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14).
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Imaging dành cho .NET là gì?**
-   - Đây là thư viện mạnh mẽ được thiết kế cho các tác vụ xử lý hình ảnh trong các ứng dụng .NET.
-2. **Tôi có thể sử dụng Aspose.Imaging với .NET Core không?**
-   - Có, nó hỗ trợ .NET Core và các phiên bản mới hơn.
-3. **Làm thế nào để quản lý việc sử dụng bộ nhớ hiệu quả?**
-   - Vứt bỏ các vật dụng sau khi sử dụng và tận dụng `using` các câu lệnh để tự động xử lý việc dọn dẹp tài nguyên.
-4. **Có giới hạn về kích thước hình ảnh có thể xử lý không?**
-   - Aspose.Imaging được tối ưu hóa để xử lý hình ảnh lớn, nhưng bạn hãy luôn cân nhắc đến tài nguyên hệ thống của mình.
-5. **Aspose.Imaging còn hỗ trợ những định dạng nào khác?**
-   - Nó hỗ trợ nhiều định dạng khác nhau bao gồm JPEG, PNG, GIF, v.v.
+
+**Aspose.Imaging dành cho .NET là gì?**  
+Đây là thư viện mạnh mẽ được thiết kế cho các tác vụ xử lý hình ảnh trong các ứng dụng .NET.
+
+**Tôi có thể sử dụng Aspose.Imaging với .NET Core không?**  
+Có, nó hỗ trợ .NET Core và các phiên bản mới hơn.
+
+**Làm thế nào để quản lý việc sử dụng bộ nhớ hiệu quả?**  
+Vứt bỏ các vật dụng sau khi sử dụng và tận dụng `using` các câu lệnh để tự động xử lý việc dọn dẹp tài nguyên.
+
+**Có giới hạn về kích thước hình ảnh có thể xử lý không?**  
+Aspose.Imaging được tối ưu hóa để xử lý hình ảnh lớn, nhưng bạn hãy luôn cân nhắc đến tài nguyên hệ thống của mình.
+
+**Aspose.Imaging còn hỗ trợ những định dạng nào khác?**  
+Nó hỗ trợ nhiều định dạng khác nhau bao gồm JPEG, PNG, GIF, v.v.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

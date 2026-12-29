@@ -118,21 +118,19 @@ A4: Bạn có thể tùy chỉnh đầu ra PDF bằng cách thiết lập các t
 ### Q5. Hỗ trợ kỹ thuật có sẵn cho người dùng Aspose.Imaging cho Java không?
 A5: Có, Aspose cung cấp hỗ trợ kỹ thuật cho các sản phẩm của mình, bao gồm Aspose.Imaging cho Java. Bạn có thể liên hệ với đội ngũ hỗ trợ của họ trên [diễn đàn](https://forum.aspose.com/) để được trợ giúp.
 
-## Các câu hỏi thường gặp
-
-**Q: Làm sao tôi chuyển đổi GIF sang PDF mà không mất hoạt ảnh?**  
+### Làm sao tôi chuyển đổi GIF sang PDF mà không mất hoạt ảnh?
 A: Aspose.Imaging chỉ chuyển đổi khung đầu tiên của GIF động. Để giữ lại mỗi khung, hãy trích xuất chúng thành các ảnh riêng biệt và sau đó kết hợp các PDF kết quả.
 
-**Q: Tôi có thể đặt kích thước trang tùy chỉnh khi chuyển đổi không?**  
+### Tôi có thể đặt kích thước trang tùy chỉnh khi chuyển đổi không?
 A: Có. Sử dụng `PdfOptions.setPageSize()` để chỉ định kích thước như A4, Letter, hoặc kích thước tùy chỉnh.
 
-**Q: Có cách nào để xử lý hàng loạt một thư mục ảnh không?**  
+### Có cách nào để xử lý hàng loạt một thư mục ảnh không?
 A: Chắc chắn. Lặp qua các tệp trong một thư mục, áp dụng cùng logic chuyển đổi, và tùy chọn hợp nhất các PDF sau đó.
 
-**Q: Nếu tôi cần nhúng siêu dữ liệu vào PDF thì sao?**  
+### Nếu tôi cần nhúng siêu dữ liệu vào PDF thì sao?
 A: Sau khi lưu, bạn có thể sử dụng Aspose.PDF để mở PDF đã tạo và thêm siêu dữ liệu như tiêu đề, tác giả và từ khóa.
 
-**Q: Thư viện có hỗ trợ tệp TIFF độ phân giải cao không?**  
+### Thư viện có hỗ trợ tệp TIFF độ phân giải cao không?
 A: Có, Aspose.Imaging xử lý TIFF đa trang và có thể chuyển đổi mỗi trang thành một trang PDF riêng.
 
 ---

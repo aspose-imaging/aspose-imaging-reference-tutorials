@@ -108,22 +108,25 @@ A4: Aspose.Imaging for .NET supports a wide range of image formats, including BM
 
 A5: Certainly! You can get a free trial of Aspose.Imaging for .NET from the [Aspose.Imaging free trial download page](https://releases.aspose.com/). Try it out to see if it meets your needs.
 
-## Frequently asked questions
+### Q6: Does the library support reading encrypted or password‑protected CDR files?
 
-**Q: Does the library support reading encrypted or password‑protected CDR files?**  
-A: Currently Aspose.Imaging does not handle encrypted CorelDRAW files; you must decrypt them before loading.
+A6: Currently Aspose.Imaging does not handle encrypted CorelDRAW files; you must decrypt them before loading.
 
-**Q: Can I convert a loaded CDR image directly to PNG?**  
-A: Yes—once the CDR is loaded, you can call `image.Save("output.png", new PngOptions());`.
+### Q7: Can I convert a loaded CDR image directly to PNG?
 
-**Q: Is there a way to list all layers inside a CDR file?**  
-A: Aspose.Imaging exposes vector data through the `VectorImage` class, allowing you to enumerate layers and shapes.
+A7: Yes—once the CDR is loaded, you can call `image.Save("output.png", new PngOptions());`.
 
-**Q: How does memory usage scale with large CDR files?**  
-A: The library loads only necessary raster data; however, very large files may require increased heap size. Use `using` statements to ensure proper disposal.
+### Q8: Is there a way to list all layers inside a CDR file?
 
-**Q: Are there any performance benchmarks for loading CDR files?**  
-A: Loading times are typically under 200 ms for files up to 10 MB on modern hardware. Performance can vary based on file complexity.
+A8: Aspose.Imaging exposes vector data through the `VectorImage` class, allowing you to enumerate layers and shapes.
+
+### Q9: How does memory usage scale with large CDR files?
+
+A9: The library loads only necessary raster data; however, very large files may require increased heap size. Use `using` statements to ensure proper disposal.
+
+### Q10: Are there any performance benchmarks for loading CDR files?
+
+A10: Loading times are typically under 200 ms for files up to 10 MB on modern hardware. Performance can vary based on file complexity.
 
 ---
 

@@ -134,16 +134,21 @@ Ebben az oktatóanyagban megtanultad, hogyan valósíthatsz meg fájlolvasási �
 Fedezze fel a lehetőségeket ezen technikák projektjeibe integrálásával, vagy kísérletezzen más Aspose termékekkel, például az Aspose.Cells-szel a bonyolultabb adatkezelési feladatokhoz.
 
 ## GYIK szekció
-1. **Hogyan kezeljem a kivételeket a fájl I/O műveletekben?**
-   - Használj try-catch blokkokat a kecses kezeléshez `IOExceptions`.
-2. **Használhatom az Aspose könyvtárakat nagyméretű alkalmazásokhoz?**
-   - Igen, az Aspose könyvtárakat vállalati szintű alkalmazásokhoz tervezték, és robusztus teljesítményt nyújtanak.
-3. **Milyen kódolást használjak fájlok olvasásához?**
-   - Az UTF-8 egy széles körben támogatott és ajánlott választás.
-4. **Hogyan biztosíthatom, hogy a fájljaim elérési útja helyes legyen a különböző operációs rendszereken?**
-   - Használat `Paths.get()` az operációs rendszerek közötti fájlelérési útvonal-különbségek kezelésére.
-5. **Hol találok további forrásokat az Aspose könyvtárakkal kapcsolatban?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/imaging/net/) átfogó útmutatókért és példákért.
+
+**Hogyan kezeljem a kivételeket a fájl I/O műveletekben?**  
+Használj try-catch blokkokat a kecses kezeléshez `IOExceptions`.
+
+**Használhatom az Aspose könyvtárakat nagyméretű alkalmazásokhoz?**  
+Igen, az Aspose könyvtárakat vállalati szintű alkalmazásokhoz tervezték, és robusztus teljesítményt nyújtanak.
+
+**Milyen kódolást használjak fájlok olvasásához?**  
+Az UTF-8 egy széles körben támogatott és ajánlott választás.
+
+**Hogyan biztosíthatom, hogy a fájljaim elérési útja helyes legyen a különböző operációs rendszereken?**  
+Használat `Paths.get()` az operációs rendszerek közötti fájlelérési útvonal-különbségek kezelésére.
+
+**Hol találok további forrásokat az Aspose könyvtárakkal kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/imaging/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/imaging/net/)

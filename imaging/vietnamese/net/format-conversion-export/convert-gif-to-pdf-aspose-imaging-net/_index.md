@@ -122,20 +122,21 @@ Khám phá các tính năng bổ sung của thư viện Aspose.Imaging hoặc m�
 Sẵn sàng để bắt đầu chuyển đổi? Hãy đến [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/) để biết thêm thông tin chi tiết!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể chuyển đổi các định dạng hình ảnh khác bằng Aspose.Imaging không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng raster và vector ngoài GIF.
 
-2. **Có giới hạn số lượng hình ảnh tôi có thể chuyển đổi cùng một lúc không?**
-   - Không có giới hạn cụ thể nào, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
+**Tôi có thể chuyển đổi các định dạng hình ảnh khác bằng Aspose.Imaging không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng raster và vector ngoài GIF.
 
-3. **Tôi phải xử lý việc cấp phép cho các dự án thương mại như thế nào?**
-   - Nhận giấy phép thương mại từ trang mua hàng của Aspose để loại bỏ mọi hạn chế đánh giá.
+**Có giới hạn số lượng hình ảnh tôi có thể chuyển đổi cùng một lúc không?**  
+Không có giới hạn cụ thể nào, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
 
-4. **Nếu đầu ra PDF của tôi không như mong đợi thì sao?**
-   - Kiểm tra lại của bạn `PdfOptions` cài đặt và đảm bảo chất lượng hình ảnh đầu vào đáp ứng được yêu cầu của bạn.
+**Tôi phải xử lý việc cấp phép cho các dự án thương mại như thế nào?**  
+Nhận giấy phép thương mại từ trang mua hàng của Aspose để loại bỏ mọi hạn chế đánh giá.
 
-5. **Tôi có thể tự động hóa quy trình này khi chuyển đổi hàng loạt không?**
-   - Hoàn toàn có thể, bạn có thể lặp qua nhiều hình ảnh trong một thư mục để thực hiện xử lý hàng loạt.
+**Nếu đầu ra PDF của tôi không như mong đợi thì sao?**  
+Kiểm tra lại của bạn `PdfOptions` cài đặt và đảm bảo chất lượng hình ảnh đầu vào đáp ứng được yêu cầu của bạn.
+
+**Tôi có thể tự động hóa quy trình này khi chuyển đổi hàng loạt không?**  
+Hoàn toàn có thể, bạn có thể lặp qua nhiều hình ảnh trong một thư mục để thực hiện xử lý hàng loạt.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)

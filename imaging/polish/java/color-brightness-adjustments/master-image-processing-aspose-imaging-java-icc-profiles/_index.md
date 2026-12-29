@@ -166,23 +166,6 @@ Teraz wiesz **jak używać Aspose.Imaging dla Javy** do ładowania plików JPEG 
 
 Miłego kodowania!
 
-## Sekcja FAQ
-
-1. **Czym jest profil ICC?**  
-   - Profil ICC to zestaw danych charakteryzujący urządzenie wejścia lub wyjścia koloru, zapewniający spójną reprodukcję kolorów na różnych urządzeniach.
-
-2. **Czy mogę używać Aspose.Imaging do przetwarzania wsadowego obrazów?**  
-   - Tak, Aspose.Imaging obsługuje operacje wsadowe, umożliwiając jednoczesne przetwarzanie wielu obrazów.
-
-3. **Jak obsługiwać wyjątki przy ładowaniu obrazów?**  
-   - Używaj bloków try‑catch, aby zarządzać konkretnymi wyjątkami, takimi jak `FileNotFoundException`, i zapewnić łagodne zakończenie działania kodu.
-
-4. **Czy istnieje różnica wydajnościowa między profilami RGB a CMYK?**  
-   - Różnica jest minimalna; oba są zoptymalizowane pod kątem swoich zastosowań (wyświetlanie vs. druk).
-
-5. **Czy mogę połączyć wiele profili ICC w jednym obrazie?**  
-   - Zazwyczaj obraz zawiera albo profil RGB **albo** CMYK, aby zachować dokładność kolorów.
-
 ## Frequently Asked Questions
 
 **Q: Czy potrzebna jest płatna licencja do użytku produkcyjnego?**  
@@ -196,6 +179,21 @@ A: Używaj `ImageOptions`, aby ładować tylko potrzebne warstwy, i zawsze zwaln
 
 **Q: Czy mogę osadzić jednocześnie profile RGB i CMYK w tym samym pliku?**  
 A: Nie — obraz powinien zawierać pojedynczy profil dopasowany do docelowego medium wyjściowego.
+
+**Q: Czym jest profil ICC?**  
+A: Profil ICC to zestaw danych charakteryzujący urządzenie wejścia lub wyjścia koloru, zapewniający spójną reprodukcję kolorów na różnych urządzeniach.
+
+**Q: Czy mogę używać Aspose.Imaging do przetwarzania wsadowego obrazów?**  
+A: Tak, Aspose.Imaging obsługuje operacje wsadowe, umożliwiając jednoczesne przetwarzanie wielu obrazów.
+
+**Q: Jak obsługiwać wyjątki przy ładowaniu obrazów?**  
+A: Używaj bloków try‑catch, aby zarządzać konkretnymi wyjątkami, takimi jak `FileNotFoundException`, i zapewnić łagodne zakończenie działania kodu.
+
+**Q: Czy istnieje różnica wydajnościowa między profilami RGB a CMYK?**  
+A: Różnica jest minimalna; oba są zoptymalizowane pod kątem swoich zastosowań (wyświetlanie vs. druk).
+
+**Q: Czy mogę połączyć wiele profili ICC w jednym obrazie?**  
+A: Zazwyczaj obraz zawiera albo profil RGB **albo** CMYK, aby zachować dokładność kolorów.
 
 ## Zasoby
 

@@ -164,20 +164,20 @@ Pour améliorer encore vos capacités, explorez les fonctionnalités supplément
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un fichier BigTIFF ?**
-   - Un fichier BigTIFF est une extension du format TIFF, permettant des tailles de fichier plus grandes en prenant en charge les décalages 64 bits.
+**Qu'est-ce qu'un fichier BigTIFF ?**  
+Un fichier BigTIFF est une extension du format TIFF, permettant des tailles de fichier plus grandes en prenant en charge les décalages 64 bits.
 
-2. **Comment installer Aspose.Imaging pour Java à l'aide de Maven ou Gradle ?**
-   - Ajoutez la dépendance à votre `pom.xml` ou `build.gradle` comme indiqué dans la section de configuration.
+**Comment installer Aspose.Imaging pour Java à l'aide de Maven ou Gradle ?**  
+Ajoutez la dépendance à votre `pom.xml` ou `build.gradle` comme indiqué dans la section de configuration.
 
-3. **Puis-je utiliser Aspose.Imaging sans licence ?**
-   - Vous pouvez commencer avec un essai gratuit, mais certaines fonctionnalités peuvent être restreintes jusqu'à ce que vous obteniez une licence complète.
+**Puis-je utiliser Aspose.Imaging sans licence ?**  
+Vous pouvez commencer avec un essai gratuit, mais certaines fonctionnalités peuvent être restreintes jusqu'à ce que vous obteniez une licence complète.
 
-4. **Dans quels formats puis-je enregistrer des images BigTIFF à l'aide d'Aspose.Imaging ?**
-   - Vous pouvez convertir et enregistrer des images BigTIFF dans divers sous-formats TIFF tels que TiffLzwRgba, ainsi que d'autres formats d'image pris en charge par Aspose.Imaging.
+**Dans quels formats puis-je enregistrer des images BigTIFF à l'aide d'Aspose.Imaging ?**  
+Vous pouvez convertir et enregistrer des images BigTIFF dans divers sous-formats TIFF tels que TiffLzwRgba, ainsi que d'autres formats d'image pris en charge par Aspose.Imaging.
 
-5. **Comment gérer les erreurs lors du chargement ou de l'enregistrement d'images avec Aspose.Imaging ?**
-   - Utilisez les blocs try-catch pour gérer efficacement les exceptions, en vous assurant que votre application gère les problèmes liés aux fichiers avec élégance.
+**Comment gérer les erreurs lors du chargement ou de l'enregistrement d'images avec Aspose.Imaging ?**  
+Utilisez les blocs try-catch pour gérer efficacement les exceptions, en vous assurant que votre application gère les problèmes liés aux fichiers avec élégance.
 
 ## Ressources
 

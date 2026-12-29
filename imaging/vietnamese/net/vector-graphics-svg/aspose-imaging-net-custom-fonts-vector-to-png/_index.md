@@ -194,17 +194,17 @@ Bước tiếp theo? Hãy thử tích hợp các tính năng này vào một d�
 
 ## Phần Câu hỏi thường gặp
 
-**1. Tôi phải xử lý thế nào khi thiếu phông chữ trong thư mục tùy chỉnh?**
-- Đảm bảo tất cả phông chữ cần thiết đều có trong thư mục được chỉ định; nếu không, việc hiển thị văn bản có thể không diễn ra như mong đợi.
+**1. Tôi phải xử lý thế nào khi thiếu phông chữ trong thư mục tùy chỉnh?**  
+Đảm bảo tất cả phông chữ cần thiết đều có trong thư mục được chỉ định; nếu không, việc hiển thị văn bản có thể không diễn ra như mong đợi.
 
-**2. Tôi có thể xuất tệp SVG trực tiếp bằng Aspose.Imaging không?**
-- Có, Aspose.Imaging hỗ trợ chuyển đổi trực tiếp từ SVG sang PNG và các định dạng khác.
+**2. Tôi có thể xuất tệp SVG trực tiếp bằng Aspose.Imaging không?**  
+Có, Aspose.Imaging hỗ trợ chuyển đổi trực tiếp từ SVG sang PNG và các định dạng khác.
 
-**3. Nếu đầu ra PNG của tôi bị méo sau khi chuyển đổi thì sao?**
-- Kiểm tra các thiết lập rasterization vector như kích thước trang và độ phân giải; điều chỉnh chúng cho phù hợp với tỷ lệ của tệp gốc.
+**3. Nếu đầu ra PNG của tôi bị méo sau khi chuyển đổi thì sao?**  
+Kiểm tra các thiết lập rasterization vector như kích thước trang và độ phân giải; điều chỉnh chúng cho phù hợp với tỷ lệ của tệp gốc.
 
-**4. Có thể sử dụng nhiều phông chữ tùy chỉnh trong cùng một dự án không?**
-- Có, Aspose.Imaging cho phép chỉ định các thư mục phông chữ khác nhau cho nhiều nhu cầu khác nhau trong ứng dụng của bạn.
+**4. Có thể sử dụng nhiều phông chữ tùy chỉnh trong cùng một dự án không?**  
+Có, Aspose.Imaging cho phép chỉ định các thư mục phông chữ khác nhau cho nhiều nhu cầu khác nhau trong ứng dụng của bạn.
 
-**5. Tôi phải làm gì nếu tệp PNG xuất ra của tôi bị mờ hoặc vỡ hình?**
-- Tăng cài đặt độ phân giải trong `PngOptions` để tăng cường độ rõ nét của hình ảnh.
+**5. Tôi phải làm gì nếu tệp PNG xuất ra của tôi bị mờ hoặc vỡ hình?**  
+Tăng cài đặt độ phân giải trong `PngOptions` để tăng cường độ rõ nét của hình ảnh.

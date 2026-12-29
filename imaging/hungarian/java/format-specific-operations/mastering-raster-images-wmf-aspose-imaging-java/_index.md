@@ -132,20 +132,20 @@ Ezzel az oktatóanyaggal megtanultad, hogyan tölthetsz be és rajzolhatsz raszt
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging Java-hoz?**
-   - Egy robusztus, képfeldolgozásra tervezett könyvtár, amely széleskörű támogatást nyújt különféle formátumokhoz, beleértve a WMF-et is.
+**Mi az Aspose.Imaging Java-hoz?**  
+Egy robusztus, képfeldolgozásra tervezett könyvtár, amely széleskörű támogatást nyújt különféle formátumokhoz, beleértve a WMF-et is.
 
-2. **Hogyan kezeljem hatékonyan a nagyméretű képeket?**
-   - Optimalizálja a képméreteket betöltés előtt, és kezelje gondosan az erőforrásokat a memóriavesztés megelőzése érdekében.
+**Hogyan kezeljem hatékonyan a nagyméretű képeket?**  
+Optimalizálja a képméreteket betöltés előtt, és kezelje gondosan az erőforrásokat a memóriavesztés megelőzése érdekében.
 
-3. **Integrálhatom az Aspose.Imaging-et más könyvtárakkal?**
-   - Igen, zökkenőmentesen integrálható más Java könyvtárakkal a funkcionalitás javítása érdekében.
+**Integrálhatom az Aspose.Imaging-et más könyvtárakkal?**  
+Igen, zökkenőmentesen integrálható más Java könyvtárakkal a funkcionalitás javítása érdekében.
 
-4. **Milyen gyakori problémák merülnek fel WMF-en való rajzoláskor?**
-   - Győződjön meg arról, hogy az elérési utak helyesek, és ellenőrizze, hogy minden függőség megfelelően van-e konfigurálva.
+**Milyen gyakori problémák merülnek fel WMF-en való rajzoláskor?**  
+Győződjön meg arról, hogy az elérési utak helyesek, és ellenőrizze, hogy minden függőség megfelelően van-e konfigurálva.
 
-5. **Hol találok további forrásokat vagy támogatást?**
-   - Látogassa meg a [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/) részletes útmutatókért és közösségi fórumokért támogatásért.
+**Hol találok további forrásokat vagy támogatást?**  
+Látogassa meg a [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/) részletes útmutatókért és közösségi fórumokért támogatásért.
 
 ## Erőforrás
 

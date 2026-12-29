@@ -217,20 +217,20 @@ Hướng dẫn này đề cập đến cách thiết lập và sử dụng Aspos
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging cho Java là gì?**
-   - Aspose.Imaging for Java là một thư viện cung cấp các chức năng hình ảnh tiên tiến, cho phép các nhà phát triển tạo, chỉnh sửa và xử lý hình ảnh theo chương trình.
+**Aspose.Imaging cho Java là gì?**  
+Aspose.Imaging for Java là một thư viện cung cấp các chức năng hình ảnh tiên tiến, cho phép các nhà phát triển tạo, chỉnh sửa và xử lý hình ảnh theo chương trình.
 
-2. **Tôi phải xử lý lỗi với phông chữ Aspose.Imaging như thế nào?**
-   - Đảm bảo đường dẫn thư mục phông chữ là chính xác và có thể truy cập được. Kiểm tra xem phông chữ có tương thích với cài đặt mã hóa của hệ thống không.
+**Tôi phải xử lý lỗi với phông chữ Aspose.Imaging như thế nào?**  
+Đảm bảo đường dẫn thư mục phông chữ là chính xác và có thể truy cập được. Kiểm tra xem phông chữ có tương thích với cài đặt mã hóa của hệ thống không.
 
-3. **Aspose.Imaging có thể được sử dụng trong các ứng dụng thương mại không?**
-   - Có, bạn có thể sử dụng nó theo giấy phép đã mua hoặc giấy phép dùng thử cho mục đích phát triển và thử nghiệm.
+**Aspose.Imaging có thể được sử dụng trong các ứng dụng thương mại không?**  
+Có, bạn có thể sử dụng nó theo giấy phép đã mua hoặc giấy phép dùng thử cho mục đích phát triển và thử nghiệm.
 
-4. **Đơn vị EMU trong Aspose.Imaging là gì?**
-   - EMU (Đơn vị hệ mét Anh) là đơn vị đo lường được sử dụng trong lập trình đồ họa Windows, trong đó 1 EMU bằng 0,25 micromet.
+**Đơn vị EMU trong Aspose.Imaging là gì?**  
+EMU (Đơn vị hệ mét Anh) là đơn vị đo lường được sử dụng trong lập trình đồ họa Windows, trong đó 1 EMU bằng 0,25 micromet.
 
-5. **Làm thế nào để tích hợp giải pháp này với các thư viện Java khác?**
-   - Sử dụng các công cụ quản lý phụ thuộc như Maven hoặc Gradle để quản lý và giải quyết các phụ thuộc giữa Aspose.Imaging và các thư viện khác.
+**Làm thế nào để tích hợp giải pháp này với các thư viện Java khác?**  
+Sử dụng các công cụ quản lý phụ thuộc như Maven hoặc Gradle để quản lý và giải quyết các phụ thuộc giữa Aspose.Imaging và các thư viện khác.
 
 ## Tài nguyên
 

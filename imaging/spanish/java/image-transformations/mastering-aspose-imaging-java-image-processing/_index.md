@@ -159,22 +159,20 @@ for (int hint : textRenderingHints) {
 **5. ¿Dónde puedo encontrar ejemplos más detallados de las funciones de Aspose.Imaging?**  
    - Visite el [repositorio de Aspose.Imaging en GitHub](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) para obtener muestras de código completas y casos de uso.
 
-## Preguntas frecuentes
+**¿Cómo puedo convertir SVG a raster en Java?**  
+Use la clase `SvgRasterizationOptions` adecuada, establezca las dimensiones deseadas y guarde el resultado con `PngOptions`.
 
-**P: ¿Cómo puedo convertir SVG a raster en Java?**  
-R: Use la clase `SvgRasterizationOptions` adecuada, establezca las dimensiones deseadas y guarde el resultado con `PngOptions`.
+**¿Cuál es la mejor manera de guardar una imagen como PNG en Java?**  
+Configure una instancia de `PngOptions`, asigne cualquier opción de rasterización vectorial y llame a `image.save("output.png", pngOptions)`.
 
-**P: ¿Cuál es la mejor manera de guardar una imagen como PNG en Java?**  
-R: Configure una instancia de `PngOptions`, asigne cualquier opción de rasterización vectorial y llame a `image.save("output.png", pngOptions)`.
+**¿Aspose.Imaging soporta PDFs multipágina?**  
+Sí, puede cargar documentos multipágina y procesar cada página individualmente usando las opciones de rasterización proporcionadas.
 
-**P: ¿Aspose.Imaging soporta PDFs multipágina?**  
-R: Sí, puede cargar documentos multipágina y procesar cada página individualmente usando las opciones de rasterización proporcionadas.
+**¿Puedo ajustar la configuración DPI durante la rasterización?**  
+Por supuesto—establezca las propiedades `ResolutionX` y `ResolutionY` en las opciones de rasterización para controlar el DPI.
 
-**P: ¿Puedo ajustar la configuración DPI durante la rasterización?**  
-R: Por supuesto—establezca las propiedades `ResolutionX` y `ResolutionY` en las opciones de rasterización para controlar el DPI.
-
-**P: ¿Hay una prueba gratuita disponible?**  
-R: Sí, Aspose ofrece una licencia temporal gratuita para propósitos de evaluación.
+**¿Hay una prueba gratuita disponible?**  
+Sí, Aspose ofrece una licencia temporal gratuita para propósitos de evaluación.
 
 ---
 

@@ -128,20 +128,20 @@ Versuchen Sie, diese Lösung noch heute in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
 
-1. **Was ist der Datenwiederherstellungsmodus?**
-   - Mit dieser Option können Sie angeben, wie Aspose.Imaging versucht, beschädigte Bilddaten wiederherzustellen.
+**Was ist der Datenwiederherstellungsmodus?**  
+Mit dieser Option können Sie angeben, wie Aspose.Imaging versucht, beschädigte Bilddaten wiederherzustellen.
 
-2. **Kann ich andere Hintergrundfarben verwenden?**
-   - Ja, jede Farbe aus dem `Color` Klasse kann verwendet werden als `DataBackgroundColor`.
+**Kann ich andere Hintergrundfarben verwenden?**  
+Ja, jede Farbe aus dem `Color` Klasse kann verwendet werden als `DataBackgroundColor`.
 
-3. **Wie geht Aspose.Imaging mit irreparabel beschädigten Dateien um?**
-   - Es versucht sein Bestes, kann aber bei schwerwiegenden Beschädigungen möglicherweise nicht alle Details wiederherstellen.
+**Wie geht Aspose.Imaging mit irreparabel beschädigten Dateien um?**  
+Es versucht sein Bestes, kann aber bei schwerwiegenden Beschädigungen möglicherweise nicht alle Details wiederherstellen.
 
-4. **Gibt es Unterstützung für andere Bildformate?**
-   - Ja, Aspose.Imaging unterstützt mehrere Formate wie JPEG, PNG und mehr.
+**Gibt es Unterstützung für andere Bildformate?**  
+Ja, Aspose.Imaging unterstützt mehrere Formate wie JPEG, PNG und mehr.
 
-5. **Wo finde ich zusätzliche Ressourcen zu Aspose.Imaging?**
-   - Besuchen [Aspose-Dokumentation](https://reference.aspose.com/imaging/java/) oder erkunden Sie den Download-Bereich unter [Aspose-Freigabeseite](https://releases.aspose.com/imaging/java/).
+**Wo finde ich zusätzliche Ressourcen zu Aspose.Imaging?**  
+Besuchen [Aspose-Dokumentation](https://reference.aspose.com/imaging/java/) oder erkunden Sie den Download-Bereich unter [Aspose-Freigabeseite](https://releases.aspose.com/imaging/java/).
 
 ## Ressourcen
 

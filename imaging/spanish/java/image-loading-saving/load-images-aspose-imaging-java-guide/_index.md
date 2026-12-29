@@ -150,20 +150,20 @@ Siguiendo esta guía, ya sabe cómo cargar imágenes con Aspose.Imaging para Jav
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la principal ventaja de utilizar Aspose.Imaging para Java?**
-   - Ofrece una amplia gama de capacidades de procesamiento de imágenes con facilidad.
+**¿Cuál es la principal ventaja de utilizar Aspose.Imaging para Java?**  
+Ofrece una amplia gama de capacidades de procesamiento de imágenes con facilidad.
 
-2. **¿Puedo cargar imágenes desde URL directamente?**
-   - Sí, pero asegúrese de gestionar adecuadamente las excepciones relacionadas con la red.
+**¿Puedo cargar imágenes desde URL directamente?**  
+Sí, pero asegúrese de gestionar adecuadamente las excepciones relacionadas con la red.
 
-3. **¿Cómo manejo diferentes formatos de imagen?**
-   - Aspose.Imaging admite numerosos formatos; consulte la documentación para obtener información específica.
+**¿Cómo manejo diferentes formatos de imagen?**  
+Aspose.Imaging admite numerosos formatos; consulte la documentación para obtener información específica.
 
-4. **¿Qué debo hacer si mi aplicación se queda sin memoria mientras procesa imágenes grandes?**
-   - Considere optimizar su código y utilizar técnicas de gestión de memoria eficientes.
+**¿Qué debo hacer si mi aplicación se queda sin memoria mientras procesa imágenes grandes?**  
+Considere optimizar su código y utilizar técnicas de gestión de memoria eficientes.
 
-5. **¿Hay alguna forma de aplicar filtros o transformaciones a las imágenes después de cargarlas?**
-   - Por supuesto, Aspose.Imaging proporciona métodos para diversas manipulaciones de imágenes.
+**¿Hay alguna forma de aplicar filtros o transformaciones a las imágenes después de cargarlas?**  
+Por supuesto, Aspose.Imaging proporciona métodos para diversas manipulaciones de imágenes.
 
 ## Recursos
 

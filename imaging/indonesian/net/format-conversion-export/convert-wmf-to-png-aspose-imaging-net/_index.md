@@ -110,16 +110,21 @@ Anda telah berhasil mempelajari cara mengonversi file WMF ke PNG menggunakan Asp
 **Ajakan Bertindak:** Coba terapkan solusi ini di proyek Anda berikutnya! Bagikan hasil dan pertanyaan Anda di [Forum Aspose](https://forum.aspose.com/c/imaging/14).
 
 ## Bagian FAQ
-1. **Apa itu berkas WMF?**
-   - Windows Metafile (WMF) adalah format grafik untuk menyimpan data vektor, yang sering digunakan dalam aplikasi lama.
-2. **Bisakah saya mengonversi format gambar lain dengan Aspose.Imaging?**
-   - Ya, Aspose.Imaging mendukung banyak format termasuk JPEG, TIFF, dan BMP.
-3. **Apakah ada batasan ukuran gambar yang dapat saya proses?**
-   - Meskipun tidak ada batasan yang ketat, gambar besar mungkin memerlukan manajemen memori yang cermat.
-4. **Bagaimana jika PNG saya yang dikonversi terlihat berbeda dari WMF asli?**
-   - Periksa pengaturan rasterisasi; pastikan warna latar belakang dan dimensi dikonfigurasi dengan benar.
-5. **Bagaimana cara saya menangani perizinan untuk penggunaan komersial?**
-   - Beli lisensi melalui [Halaman pembelian Aspose](https://purchase.aspose.com/buy) untuk akses dan dukungan penuh.
+
+**Apa itu berkas WMF?**  
+Windows Metafile (WMF) adalah format grafik untuk menyimpan data vektor, yang sering digunakan dalam aplikasi lama.
+
+**Bisakah saya mengonversi format gambar lain dengan Aspose.Imaging?**  
+Ya, Aspose.Imaging mendukung banyak format termasuk JPEG, TIFF, dan BMP.
+
+**Apakah ada batasan ukuran gambar yang dapat saya proses?**  
+Meskipun tidak ada batasan yang ketat, gambar besar mungkin memerlukan manajemen memori yang cermat.
+
+**Bagaimana jika PNG saya yang dikonversi terlihat berbeda dari WMF asli?**  
+Periksa pengaturan rasterisasi; pastikan warna latar belakang dan dimensi dikonfigurasi dengan benar.
+
+**Bagaimana cara saya menangani perizinan untuk penggunaan komersial?**  
+Beli lisensi melalui [Halaman pembelian Aspose](https://purchase.aspose.com/buy) untuk akses dan dukungan penuh.
 
 ## Sumber daya
 - **Dokumentasi:** Jelajahi panduan lengkap di [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/).

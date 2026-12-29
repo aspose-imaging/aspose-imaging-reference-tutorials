@@ -142,16 +142,21 @@ Bây giờ bạn đã thành thạo việc áp dụng ngưỡng nhị phân Otsu
 Khám phá các tính năng bổ sung của Aspose.Imaging để nâng cao hơn nữa các dự án của bạn hoặc tích hợp giải pháp này vào quy trình làm việc lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Imaging miễn phí không?**
-   - Có, có bản dùng thử miễn phí. Tuy nhiên, để sử dụng cho mục đích thương mại, bạn sẽ cần phải mua giấy phép.
-2. **Aspose.Imaging hỗ trợ những định dạng hình ảnh nào?**
-   - Nó hỗ trợ hơn 20 định dạng hình ảnh bao gồm DICOM, BMP, PNG và nhiều định dạng khác.
-3. **.NET Core có được hỗ trợ không?**
-   - Có, Aspose.Imaging tương thích với cả .NET Framework và .NET Core.
-4. **Làm thế nào để xử lý hình ảnh lớn mà không hết bộ nhớ?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ tích hợp của Aspose để tối ưu hóa hiệu suất.
-5. **Liệu nó có thể tích hợp vào các hệ thống hiện có không?**
-   - Chắc chắn rồi! Aspose.Imaging có thể dễ dàng được tích hợp vào nhiều ứng dụng khác nhau, nâng cao khả năng xử lý hình ảnh hiện tại của bạn.
+
+**Tôi có thể sử dụng Aspose.Imaging miễn phí không?**  
+Có, có bản dùng thử miễn phí. Tuy nhiên, để sử dụng cho mục đích thương mại, bạn sẽ cần phải mua giấy phép.
+
+**Aspose.Imaging hỗ trợ những định dạng hình ảnh nào?**  
+Nó hỗ trợ hơn 20 định dạng hình ảnh bao gồm DICOM, BMP, PNG và nhiều định dạng khác.
+
+**.NET Core có được hỗ trợ không?**  
+Có, Aspose.Imaging tương thích với cả .NET Framework và .NET Core.
+
+**Làm thế nào để xử lý hình ảnh lớn mà không hết bộ nhớ?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ tích hợp của Aspose để tối ưu hóa hiệu suất.
+
+**Liệu nó có thể tích hợp vào các hệ thống hiện có không?**  
+Chắc chắn rồi! Aspose.Imaging có thể dễ dàng được tích hợp vào nhiều ứng dụng khác nhau, nâng cao khả năng xử lý hình ảnh hiện tại của bạn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/imaging/net/)

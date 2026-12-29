@@ -217,20 +217,20 @@ Den här handledningen behandlade hur man konfigurerar och använder Aspose.Imag
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Imaging för Java?**
-   - Aspose.Imaging för Java är ett bibliotek som tillhandahåller avancerade avbildningsfunktioner, vilket gör det möjligt för utvecklare att skapa, modifiera och bearbeta bilder programmatiskt.
+**Vad är Aspose.Imaging för Java?**  
+Aspose.Imaging för Java är ett bibliotek som tillhandahåller avancerade avbildningsfunktioner, vilket gör det möjligt för utvecklare att skapa, modifiera och bearbeta bilder programmatiskt.
 
-2. **Hur hanterar jag fel med Aspose.Imaging-teckensnitt?**
-   - Se till att sökvägen till teckensnittskatalogen är korrekt och tillgänglig. Kontrollera om teckensnitten är kompatibla med systemets kodningsinställningar.
+**Hur hanterar jag fel med Aspose.Imaging-teckensnitt?**  
+Se till att sökvägen till teckensnittskatalogen är korrekt och tillgänglig. Kontrollera om teckensnitten är kompatibla med systemets kodningsinställningar.
 
-3. **Kan Aspose.Imaging användas i kommersiella tillämpningar?**
-   - Ja, du kan använda den under en köpt licens eller testlicens för utvecklings- och teständamål.
+**Kan Aspose.Imaging användas i kommersiella tillämpningar?**  
+Ja, du kan använda den under en köpt licens eller testlicens för utvecklings- och teständamål.
 
-4. **Vad är EMU-enheter i Aspose.Imaging?**
-   - EMU (engelska metriska enheter) är måttenheter som används i Windows-grafikprogrammering, där 1 EMU motsvarar 0,25 mikrometer.
+**Vad är EMU-enheter i Aspose.Imaging?**  
+EMU (engelska metriska enheter) är måttenheter som används i Windows-grafikprogrammering, där 1 EMU motsvarar 0,25 mikrometer.
 
-5. **Hur integrerar jag den här lösningen med andra Java-bibliotek?**
-   - Använd verktyg för beroendehantering som Maven eller Gradle för att hantera och lösa beroenden mellan Aspose.Imaging och andra bibliotek.
+**Hur integrerar jag den här lösningen med andra Java-bibliotek?**  
+Använd verktyg för beroendehantering som Maven eller Gradle för att hantera och lösa beroenden mellan Aspose.Imaging och andra bibliotek.
 
 ## Resurser
 

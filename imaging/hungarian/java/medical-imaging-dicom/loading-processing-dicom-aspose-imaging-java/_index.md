@@ -155,20 +155,20 @@ Az Aspose.Imaging további funkcióinak felfedezéséhez érdemes lehet kiprób�
 
 ## GYIK szekció
 
-1. **Mi az a DICOM fájl?**
-   - A DICOM (Digital Imaging and Communications in Medicine) fájl az orvosi képalkotási információkat a betegadatokkal együtt tárolja.
+**Mi az a DICOM fájl?**  
+A DICOM (Digital Imaging and Communications in Medicine) fájl az orvosi képalkotási információkat a betegadatokkal együtt tárolja.
 
-2. **Miért érdemes Otsu módszerét használni a binarizáláshoz?**
-   - Az Otsu küszöbérték-kezelése automatikusan kiszámítja az optimális globális küszöbértéket, amely ideális az előtér és a háttér elválasztásához.
+**Miért érdemes Otsu módszerét használni a binarizáláshoz?**  
+Az Otsu küszöbérték-kezelése automatikusan kiszámítja az optimális globális küszöbértéket, amely ideális az előtér és a háttér elválasztásához.
 
-3. **Feldolgozhatok több képet egyszerre?**
-   - Igen, végigmehetsz a könyvtárakon, és ezeket a metódusokat alkalmazhatod kötegelt képfeldolgozásra.
+**Feldolgozhatok több képet egyszerre?**  
+Igen, végigmehetsz a könyvtárakon, és ezeket a metódusokat alkalmazhatod kötegelt képfeldolgozásra.
 
-4. **Hogyan kezeljem a képfeldolgozás során fellépő hibákat?**
-   - Implementálj try-catch blokkokat a kódod köré a kivételek szabályos kezelése érdekében.
+**Hogyan kezeljem a képfeldolgozás során fellépő hibákat?**  
+Implementálj try-catch blokkokat a kódod köré a kivételek szabályos kezelése érdekében.
 
-5. **Alkalmas-e az Aspose.Imaging for Java nagy volumenű orvosi képalkotó alkalmazásokhoz?**
-   - Abszolút! Teljesítményre optimalizált, így ideális nagy mennyiségű kép hatékony kezelésére.
+**Alkalmas-e az Aspose.Imaging for Java nagy volumenű orvosi képalkotó alkalmazásokhoz?**  
+Abszolút! Teljesítményre optimalizált, így ideális nagy mennyiségű kép hatékony kezelésére.
 
 ## Erőforrás
 

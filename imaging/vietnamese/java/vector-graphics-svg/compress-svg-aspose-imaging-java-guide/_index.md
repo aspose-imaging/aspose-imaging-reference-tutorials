@@ -184,20 +184,20 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tải, cấu hình 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Imaging cho Java?**
-   - Cài đặt bằng cách sử dụng Maven hoặc Gradle hoặc tải xuống trực tiếp từ trang phát hành của chúng.
+**Làm thế nào để cài đặt Aspose.Imaging cho Java?**  
+Cài đặt bằng cách sử dụng Maven hoặc Gradle hoặc tải xuống trực tiếp từ trang phát hành của chúng.
 
-2. **Tôi có thể nén các định dạng hình ảnh khác bằng Aspose.Imaging không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh khác nhau ngoài SVG.
+**Tôi có thể nén các định dạng hình ảnh khác bằng Aspose.Imaging không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh khác nhau ngoài SVG.
 
-3. **Lợi ích của việc nén tệp SVG là gì?**
-   - Nén SVG làm giảm kích thước tệp mà không làm giảm chất lượng, cải thiện thời gian tải và tiết kiệm dung lượng lưu trữ.
+**Lợi ích của việc nén tệp SVG là gì?**  
+Nén SVG làm giảm kích thước tệp mà không làm giảm chất lượng, cải thiện thời gian tải và tiết kiệm dung lượng lưu trữ.
 
-4. **Có giới hạn nào về dung lượng tôi có thể nén một tệp SVG không?**
-   - Hiệu suất nén thay đổi; tuy nhiên, Aspose.Imaging đảm bảo đầu ra chất lượng cao với mức tổn thất tối thiểu.
+**Có giới hạn nào về dung lượng tôi có thể nén một tệp SVG không?**  
+Hiệu suất nén thay đổi; tuy nhiên, Aspose.Imaging đảm bảo đầu ra chất lượng cao với mức tổn thất tối thiểu.
 
-5. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Imaging?**
-   - Bạn có thể đăng ký dùng thử miễn phí hoặc mua giấy phép thông qua trang web chính thức của họ.
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Imaging?**  
+Bạn có thể đăng ký dùng thử miễn phí hoặc mua giấy phép thông qua trang web chính thức của họ.
 
 ## Tài nguyên
 

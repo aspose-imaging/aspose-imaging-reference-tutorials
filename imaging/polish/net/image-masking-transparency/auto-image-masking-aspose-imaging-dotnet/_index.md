@@ -150,7 +150,9 @@ Opanowałeś już implementację automatycznego maskowania obrazu za pomocą Asp
 Poznaj więcej funkcji Aspose.Imaging, takich jak konwersja i manipulacja obrazami. Rozważ integrację z większymi systemami, aby odblokować jego pełny potencjał.
 Gotowy, aby to wypróbować? Wdróż te kroki w swoich projektach i zobacz moc automatycznego maskowania obrazu z Aspose.Imaging dla .NET!
 ## Sekcja FAQ
-1. **Jakie jest główne zastosowanie automatycznego maskowania obrazów w aplikacjach .NET?**
-   Automatyczne maskowanie obrazu pomaga oddzielić pierwszy plan od tła, co jest przydatne w przypadku zdjęć produktów przeznaczonych do handlu internetowego.
-2. **Jak zoptymalizować wydajność podczas korzystania z Aspose.Imaging dla .NET?**
-   Zarządzaj zasobami w sposób efektywny i rozważ przetwarzanie równoległe, aby móc wykonywać wiele zadań jednocześnie.
+
+**Jakie jest główne zastosowanie automatycznego maskowania obrazów w aplikacjach .NET?**  
+Automatyczne maskowanie obrazu pomaga oddzielić pierwszy plan od tła, co jest przydatne w przypadku zdjęć produktów przeznaczonych do handlu internetowego.
+
+**Jak zoptymalizować wydajność podczas korzystania z Aspose.Imaging dla .NET?**  
+Zarządzaj zasobami w sposób efektywny i rozważ przetwarzanie równoległe, aby móc wykonywać wiele zadań jednocześnie.

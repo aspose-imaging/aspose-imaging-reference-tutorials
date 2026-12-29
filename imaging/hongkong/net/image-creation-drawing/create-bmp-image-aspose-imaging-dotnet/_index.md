@@ -120,16 +120,21 @@ Aspose.Imaging 提供多種應用程式：
 **行動呼籲：** 嘗試在您的下一個專案中實施此解決方案以簡化影像處理任務！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Imaging for .NET？**
-   - 提供高級影像處理功能的庫。
-2. **如何安裝 Aspose.Imaging？**
-   - 透過 NuGet 套件管理器或使用 .NET CLI 安裝，如上所示。
-3. **我可以在商業項目中使用 Aspose.Imaging 嗎？**
-   - 是的，在獲得適當的許可證後。
-4. **建立 BMP 檔案時常見問題有哪些？**
-   - 常見問題包括目錄路徑不正確和權限不足。
-5. **如何使用 Aspose.Imaging 優化效能？**
-   - 利用記憶體管理實踐並考慮非同步處理。
+
+**什麼是 Aspose.Imaging for .NET？**  
+提供高級影像處理功能的庫。
+
+**如何安裝 Aspose.Imaging？**  
+透過 NuGet 套件管理器或使用 .NET CLI 安裝，如上所示。
+
+**我可以在商業項目中使用 Aspose.Imaging 嗎？**  
+是的，在獲得適當的許可證後。
+
+**建立 BMP 檔案時常見問題有哪些？**  
+常見問題包括目錄路徑不正確和權限不足。
+
+**如何使用 Aspose.Imaging 優化效能？**  
+利用記憶體管理實踐並考慮非同步處理。
 
 ## 資源
 - [文件](https://reference.aspose.com/imaging/net/)

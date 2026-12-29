@@ -112,16 +112,22 @@ Bằng cách tuân thủ các biện pháp thực hành tốt nhất này, bạn
 Trong hướng dẫn này, chúng tôi đã đề cập đến cách đọc giá trị pixel từ hình ảnh TIFF 16 bit bằng Aspose.Imaging cho .NET. Bạn đã tìm hiểu về cách thiết lập thư viện, đọc và xử lý dữ liệu pixel và áp dụng nó vào các tình huống thực tế. 
 Bước tiếp theo, hãy cân nhắc khám phá các tính năng bổ sung của Aspose.Imaging hoặc tích hợp với các định dạng hình ảnh khác được thư viện hỗ trợ.
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý các độ sâu bit TIFF khác nhau như thế nào?**
-   - Cấu hình `LoadOptions` để phù hợp với nhu cầu cụ thể của từng loại hình ảnh.
-2. **Tôi có thể xử lý tệp TIFF nhiều trang không?**
-   - Có, lặp lại các trang bằng phương pháp xử lý trang của Aspose.Imaging.
-3. **Nếu ứng dụng của tôi cần xử lý theo thời gian thực thì sao?**
-   - Tối ưu hóa bằng cách sử dụng các hoạt động không đồng bộ và chiến lược quản lý bộ nhớ hiệu quả.
-4. **Có mất phí cấp phép cho mục đích thương mại không?**
-   - Có bản dùng thử miễn phí; hãy mua giấy phép cho các ứng dụng thương mại để mở khóa đầy đủ tính năng.
-5. **Làm thế nào để giải quyết lỗi tải hình ảnh?**
-   - Đảm bảo đường dẫn tệp đúng, định dạng tương thích và quyền đầy đủ.
+
+**Tôi phải xử lý các độ sâu bit TIFF khác nhau như thế nào?**  
+Cấu hình `LoadOptions` để phù hợp với nhu cầu cụ thể của từng loại hình ảnh.
+
+**Tôi có thể xử lý tệp TIFF nhiều trang không?**  
+Có, lặp lại các trang bằng phương pháp xử lý trang của Aspose.Imaging.
+
+**Nếu ứng dụng của tôi cần xử lý theo thời gian thực thì sao?**  
+Tối ưu hóa bằng cách sử dụng các hoạt động không đồng bộ và chiến lược quản lý bộ nhớ hiệu quả.
+
+**Có mất phí cấp phép cho mục đích thương mại không?**  
+Có bản dùng thử miễn phí; hãy mua giấy phép cho các ứng dụng thương mại để mở khóa đầy đủ tính năng.
+
+**Làm thế nào để giải quyết lỗi tải hình ảnh?**  
+Đảm bảo đường dẫn tệp đúng, định dạng tương thích và quyền đầy đủ.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - [Tải xuống Aspose.Imaging cho .NET](https://releases.aspose.com/imaging/net/)

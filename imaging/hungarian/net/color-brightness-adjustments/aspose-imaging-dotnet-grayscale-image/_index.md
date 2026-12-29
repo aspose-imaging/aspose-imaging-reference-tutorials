@@ -132,20 +132,20 @@ Készen állsz arra, hogy ezeket a megoldásokat a saját projektedben is megval
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan állíthatom be az Aspose.Imaging programot Mac gépen?**
-- V: Használhatod a .NET Core-t, amely több platformon is elérhető, így az Aspose.Imaging macOS rendszeren is futtatható.
+**1. kérdés: Hogyan állíthatom be az Aspose.Imaging programot Mac gépen?**  
+Használhatod a .NET Core-t, amely több platformon is elérhető, így az Aspose.Imaging macOS rendszeren is futtatható.
 
-**2. kérdés: Az Aspose.Imaging hatékonyan tudja kezelni a nagyméretű képeket?**
-- V: Igen, megfelelő gyorsítótárazással és memóriakezeléssel hatékonyan kezeli a nagy képeket.
+**2. kérdés: Az Aspose.Imaging hatékonyan tudja kezelni a nagyméretű képeket?**  
+Igen, megfelelő gyorsítótárazással és memóriakezeléssel hatékonyan kezeli a nagy képeket.
 
-**3. kérdés: Van-e korlátja a végrehajtható képtranszformációk számának?**
-- V: Nincs meghatározott korlát; a teljesítmény azonban a rendszer erőforrásaitól függően változhat.
+**3. kérdés: Van-e korlátja a végrehajtható képtranszformációk számának?**  
+Nincs meghatározott korlát; a teljesítmény azonban a rendszer erőforrásaitól függően változhat.
 
-**4. kérdés: Hogyan kaphatok támogatást, ha problémákba ütközöm az Aspose.Imaging használatával?**
-- V: Segítségért a hivatalos támogatási fórumukon keresztül fordulhatsz hozzájuk.
+**4. kérdés: Hogyan kaphatok támogatást, ha problémákba ütközöm az Aspose.Imaging használatával?**  
+Segítségért a hivatalos támogatási fórumukon keresztül fordulhatsz hozzájuk.
 
-**5. kérdés: Milyen gyakori buktatók vannak az Aspose.Imaging .NET-hez való használatakor?**
-- V: A gyakran használt képek gyorsítótárazásának elmulasztása vagy a memória nem megfelelő kezelése teljesítményproblémákhoz vezethet.
+**5. kérdés: Milyen gyakori buktatók vannak az Aspose.Imaging .NET-hez való használatakor?**  
+A gyakran használt képek gyorsítótárazásának elmulasztása vagy a memória nem megfelelő kezelése teljesítményproblémákhoz vezethet.
 
 ## Erőforrás
 Részletesebb információkért és forrásokért tekintse meg az alábbiakat:

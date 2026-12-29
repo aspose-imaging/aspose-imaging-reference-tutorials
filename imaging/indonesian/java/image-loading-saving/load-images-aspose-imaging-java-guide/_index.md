@@ -150,20 +150,20 @@ Cobalah menerapkan teknik ini dalam proyek Anda berikutnya untuk melihat bagaima
 
 ## Bagian FAQ
 
-1. **Apa keuntungan utama menggunakan Aspose.Imaging untuk Java?**
-   - Ia menawarkan berbagai kemampuan pemrosesan gambar dengan mudah.
+**Apa keuntungan utama menggunakan Aspose.Imaging untuk Java?**  
+Ia menawarkan berbagai kemampuan pemrosesan gambar dengan mudah.
 
-2. **Bisakah saya memuat gambar langsung dari URL?**
-   - Ya, tetapi pastikan Anda menangani pengecualian terkait jaringan dengan tepat.
+**Bisakah saya memuat gambar langsung dari URL?**  
+Ya, tetapi pastikan Anda menangani pengecualian terkait jaringan dengan tepat.
 
-3. **Bagaimana cara menangani format gambar yang berbeda?**
-   - Aspose.Imaging mendukung banyak format; lihat dokumentasi untuk spesifikasinya.
+**Bagaimana cara menangani format gambar yang berbeda?**  
+Aspose.Imaging mendukung banyak format; lihat dokumentasi untuk spesifikasinya.
 
-4. **Apa yang harus saya lakukan jika aplikasi saya kehabisan memori saat memproses gambar berukuran besar?**
-   - Pertimbangkan untuk mengoptimalkan kode Anda dan menggunakan teknik manajemen memori yang efisien.
+**Apa yang harus saya lakukan jika aplikasi saya kehabisan memori saat memproses gambar berukuran besar?**  
+Pertimbangkan untuk mengoptimalkan kode Anda dan menggunakan teknik manajemen memori yang efisien.
 
-5. **Apakah ada cara untuk menerapkan filter atau transformasi ke gambar setelah memuatnya?**
-   - Tentu saja, Aspose.Imaging menyediakan metode untuk berbagai manipulasi gambar.
+**Apakah ada cara untuk menerapkan filter atau transformasi ke gambar setelah memuatnya?**  
+Tentu saja, Aspose.Imaging menyediakan metode untuk berbagai manipulasi gambar.
 
 ## Sumber daya
 

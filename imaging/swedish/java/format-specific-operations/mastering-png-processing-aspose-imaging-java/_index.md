@@ -175,20 +175,20 @@ Redo att ta dina kunskaper vidare? Försök att implementera dessa lösningar i 
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Imaging för Java till?**
-   - Den erbjuder en omfattande uppsättning bildbehandlingsverktyg, inklusive formatkonvertering, redigering och vattenstämpel.
+**Vad används Aspose.Imaging för Java till?**  
+Den erbjuder en omfattande uppsättning bildbehandlingsverktyg, inklusive formatkonvertering, redigering och vattenstämpel.
 
-2. **Hur får jag en gratis provlicens för Aspose.Imaging?**
-   - Besök [Aspose-platsen](https://purchase.aspose.com/temporary-license/) att begära en tillfällig licens för utvärderingsändamål.
+**Hur får jag en gratis provlicens för Aspose.Imaging?**  
+Besök [Aspose-platsen](https://purchase.aspose.com/temporary-license/) att begära en tillfällig licens för utvärderingsändamål.
 
-3. **Kan Aspose.Imaging hantera andra format än PNG?**
-   - Ja, den stöder ett brett utbud av bildformat, inklusive JPEG, TIFF, GIF och BMP.
+**Kan Aspose.Imaging hantera andra format än PNG?**  
+Ja, den stöder ett brett utbud av bildformat, inklusive JPEG, TIFF, GIF och BMP.
 
-4. **Vilka är några vanliga problem när man laddar bilder med Aspose.Imaging?**
-   - Se till att filsökvägen är korrekt och att du har nödvändig läsbehörighet för katalogen.
+**Vilka är några vanliga problem när man laddar bilder med Aspose.Imaging?**  
+Se till att filsökvägen är korrekt och att du har nödvändig läsbehörighet för katalogen.
 
-5. **Hur kan jag optimera prestandan vid bearbetning av stora bilder?**
-   - Överväg att använda effektiva minneshanteringsmetoder och utnyttja multitrådning där det är möjligt.
+**Hur kan jag optimera prestandan vid bearbetning av stora bilder?**  
+Överväg att använda effektiva minneshanteringsmetoder och utnyttja multitrådning där det är möjligt.
 
 ## Resurser
 

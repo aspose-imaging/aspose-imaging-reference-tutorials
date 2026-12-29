@@ -150,16 +150,21 @@ Du har nu lärt dig hur man skapar en APNG från en enda bild med hjälp av Aspo
 **Nästa steg**Experimentera med olika animationseffekter eller utforska ytterligare funktioner i Aspose.Imaging-biblioteket.
 
 ## FAQ-sektion
-1. **Vad är en APNG?**
-   - En animerad PNG som stöder transparens och jämna animationer utan att behöva videofiler.
-2. **Hur justerar jag bildtimingen i APNG:er?**
-   - Ändra `DefaultFrameTime` och hantera varje bildrutas längd för exakt kontroll över animationshastigheten.
-3. **Kan Aspose.Imaging hantera stora bilder?**
-   - Ja, men se till att ditt system har tillräckliga resurser för att förhindra prestandaproblem.
-4. **Är det möjligt att animera flera bilder?**
-   - Även om den här handledningen fokuserar på en enda bild kan du utöka logiken till att inkludera flera bildrutor från olika källor.
-5. **Hur får jag en licens för Aspose.Imaging?**
-   - Besök [Asposes köpsida](https://purchase.aspose.com/buy) för licensalternativ och support.
+
+**Vad är en APNG?**  
+En animerad PNG som stöder transparens och jämna animationer utan att behöva videofiler.
+
+**Hur justerar jag bildtimingen i APNG:er?**  
+Ändra `DefaultFrameTime` och hantera varje bildrutas längd för exakt kontroll över animationshastigheten.
+
+**Kan Aspose.Imaging hantera stora bilder?**  
+Ja, men se till att ditt system har tillräckliga resurser för att förhindra prestandaproblem.
+
+**Är det möjligt att animera flera bilder?**  
+Även om den här handledningen fokuserar på en enda bild kan du utöka logiken till att inkludera flera bildrutor från olika källor.
+
+**Hur får jag en licens för Aspose.Imaging?**  
+Besök [Asposes köpsida](https://purchase.aspose.com/buy) för licensalternativ och support.
 
 ## Resurser
 - **Dokumentation**Utforska mer på [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/net/).

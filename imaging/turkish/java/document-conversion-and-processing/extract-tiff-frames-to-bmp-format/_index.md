@@ -133,22 +133,20 @@ A4: Evet, Aspose.Imaging for Java'ı **[buradan](https://releases.aspose.com/)**
 ### Q5: Aspose.Imaging for Java için desteği nasıl alabilirim?
 A5: Aspose.Imaging for Java ile ilgili herhangi bir soru, sorun veya destek için **[buradaki](https://forum.aspose.com/)** destek forumunu ziyaret edebilirsiniz.
 
-## Sıkça Sorulan Sorular
+### Q6: Aynı yaklaşımı kullanarak çok sayfalı bir TIFF'i diğer formatlara (ör. PNG) dönüştürebilir miyim?
+A6: Kesinlikle. `BmpOptions` yerine uygun seçenek sınıfını (ör. `PngOptions`) kullanın ve `FileCreateSource` yolundaki dosya uzantısını ayarlayın.
 
-**Q: Aynı yaklaşımı kullanarak çok sayfalı bir TIFF'i diğer formatlara (ör. PNG) dönüştürebilir miyim?**  
-A: Kesinlikle. `BmpOptions` yerine uygun seçenek sınıfını (ör. `PngOptions`) kullanın ve `FileCreateSource` yolundaki dosya uzantısını ayarlayın.
+### Q7: Aspose.Imaging sıkıştırılmış TIFF'leri (LZW, CCITT) işleyebiliyor mu?
+A7: Evet, kütüphane çerçeve çıkarma sırasında desteklenen TIFF sıkıştırma şemalarını şeffaf bir şekilde açar.
 
-**Q: Aspose.Imaging sıkıştırılmış TIFF'leri (LZW, CCITT) işleyebiliyor mu?**  
-A: Evet, kütüphane çerçeve çıkarma sırasında desteklenen TIFF sıkıştırma şemalarını şeffaf bir şekilde açar.
+### Q8: BMP'ye dönüştürürken EXIF meta verilerini korumak mümkün mü?
+A8: BMP EXIF meta verilerini desteklemez. Meta verileri tutmanız gerekiyorsa, bunu destekleyen bir formata (ör. PNG) dönüştürmeyi düşünün veya dönüşüm sonrası meta verileri manuel olarak kopyalayın.
 
-**Q: BMP'ye dönüştürürken EXIF meta verilerini korumak mümkün mü?**  
-A: BMP EXIF meta verilerini desteklemez. Meta verileri tutmanız gerekiyorsa, bunu destekleyen bir formata (ör. PNG) dönüştürmeyi düşünün veya dönüşüm sonrası meta verileri manuel olarak kopyalayın.
+### Q9: Bir klasördeki birden fazla TIFF dosyasını toplu olarak nasıl işleyebilirim?
+A9: Yukarıdaki kodu, bir dizindeki `File` nesneleri üzerinde dönen bir döngüye sarın, `dataDir` ve kaynak dosya adını her dosya için güncelleyin.
 
-**Q: Bir klasördeki birden fazla TIFF dosyasını toplu olarak nasıl işleyebilirim?**  
-A: Yukarıdaki kodu, bir dizindeki `File` nesneleri üzerinde dönen bir döngüye sarın, `dataDir` ve kaynak dosya adını her dosya için güncelleyin.
-
-**Q: Ticari dağıtım için hangi lisansa ihtiyacım var?**  
-A: Üretim kullanımı için ücretli bir Aspose.Imaging for Java lisansı gereklidir. Geliştirme sırasında geçici bir deneme lisansı kullanılabilir.
+### Q10: Ticari dağıtım için hangi lisansa ihtiyacım var?
+A10: Üretim kullanımı için ücretli bir Aspose.Imaging for Java lisansı gereklidir. Geliştirme sırasında geçici bir deneme lisansı kullanılabilir.
 
 **Last Updated:** 2026-05-03  
 **Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  

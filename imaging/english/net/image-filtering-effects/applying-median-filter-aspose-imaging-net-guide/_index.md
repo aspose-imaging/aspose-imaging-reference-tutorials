@@ -152,11 +152,21 @@ In this tutorial, we explored how to apply a median filter to denoise images usi
 Ready to get started? Implement these steps and experience enhanced image quality today!
 
 ## FAQ Section
-1. **What is a median filter, and why use it?** A median filter reduces noise while preserving edges by replacing each pixel's value with the median of neighboring pixels' values.
-2. **How do I set up Aspose.Imaging for .NET on my machine?** Install via NuGet using the .NET CLI or Package Manager Console as outlined in the setup section.
-3. **Can I apply a median filter to color images?** Yes, although it's applied separately to each channel (RGB).
-4. **What are some alternative filters available in Aspose.Imaging for .NET?** Other filters include Gaussian blur, bilateral filter, and sharpening filters, among others.
-5. **How do I optimize performance when processing large images?** Resize images before filtering, process files in batches, and manage memory effectively by disposing of objects after use.
+
+**What is a median filter, and why use it?**  
+A median filter reduces noise while preserving edges by replacing each pixel's value with the median of neighboring pixels' values.
+
+**How do I set up Aspose.Imaging for .NET on my machine?**  
+Install via NuGet using the .NET CLI or Package Manager Console as outlined in the setup section.
+
+**Can I apply a median filter to color images?**  
+Yes, although it's applied separately to each channel (RGB).
+
+**What are some alternative filters available in Aspose.Imaging for .NET?**  
+Other filters include Gaussian blur, bilateral filter, and sharpening filters, among others.
+
+**How do I optimize performance when processing large images?**  
+Resize images before filtering, process files in batches, and manage memory effectively by disposing of objects after use.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/imaging/net/)

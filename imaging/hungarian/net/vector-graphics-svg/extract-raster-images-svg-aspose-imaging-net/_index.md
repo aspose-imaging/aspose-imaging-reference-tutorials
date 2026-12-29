@@ -124,11 +124,21 @@ Ebben az oktatóanyagban megtanultad, hogyan lehet raszteres képeket kinyerni S
 Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő projektedben, és nézd meg, hogyan javítja a munkafolyamatodat!
 
 ## GYIK szekció
-1. **Mi az Aspose.Imaging .NET-hez?** Ez egy olyan könyvtár, amely fejlett képfeldolgozási képességeket biztosít, beleértve az SVG fájlokkal való munkát is.
-2. **Használhatom az Aspose.Imaging-et anélkül, hogy azonnal licencet vásárolnék?** Igen, ingyenes próbaverzióval is elkezdheted a funkcióinak kiértékelését.
-3. **Lehetséges nem raszteres képeket kinyerni SVG-ből ezzel a módszerrel?** Ez a konkrét megvalósítás raszteres képekre összpontosít; más típusok eltérő megközelítést igényelhetnek.
-4. **Hogyan kezelhetem hatékonyan a nagy SVG fájlokat?** Dolgozd fel őket kötegekben, és gondoskodj a hatékony memóriakezelési gyakorlatok betartásáról.
-5. **Az Aspose.Imaging zökkenőmentesen integrálható a meglévő .NET projektekkel?** Igen, hozzáadható NuGet vagy más csomagkezelőkön keresztül, és jól működik a .NET ökoszisztémán belül.
+
+**Mi az Aspose.Imaging .NET-hez?**  
+Ez egy olyan könyvtár, amely fejlett képfeldolgozási képességeket biztosít, beleértve az SVG fájlokkal való munkát is.
+
+**Használhatom az Aspose.Imaging-et anélkül, hogy azonnal licencet vásárolnék?**  
+Igen, ingyenes próbaverzióval is elkezdheted a funkcióinak kiértékelését.
+
+**Lehetséges nem raszteres képeket kinyerni SVG-ből ezzel a módszerrel?**  
+Ez a konkrét megvalósítás raszteres képekre összpontosít; más típusok eltérő megközelítést igényelhetnek.
+
+**Hogyan kezelhetem hatékonyan a nagy SVG fájlokat?**  
+Dolgozd fel őket kötegekben, és gondoskodj a hatékony memóriakezelési gyakorlatok betartásáról.
+
+**Az Aspose.Imaging zökkenőmentesen integrálható a meglévő .NET projektekkel?**  
+Igen, hozzáadható NuGet vagy más csomagkezelőkön keresztül, és jól működik a .NET ökoszisztémán belül.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose képalkotási dokumentáció](https://reference.aspose.com/imaging/net/)

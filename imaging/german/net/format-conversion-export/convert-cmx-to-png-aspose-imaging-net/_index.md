@@ -129,16 +129,21 @@ Sie haben gelernt, wie Sie CMX-Bilder mit Aspose.Imaging für .NET in PNG konver
 Bereit, es selbst auszuprobieren? Implementieren Sie diese Schritte in Ihrem Projekt und sehen Sie die Ergebnisse!
 
 ## FAQ-Bereich
-1. **Kann ich mit Aspose.Imaging andere Bildformate konvertieren?**
-   - Ja, Aspose.Imaging unterstützt eine Vielzahl von Bildformaten für die Konvertierung.
-2. **Wie kann ich große Bilder verarbeiten, ohne dass mir der Speicher ausgeht?**
-   - Nutzen Sie effiziente Speicherverwaltungstechniken und verarbeiten Sie Bilder in überschaubaren Stapeln.
-3. **Welche Vorteile bietet die Konvertierung von CMX in PNG?**
-   - PNG bietet eine bessere Komprimierung und Transparenzunterstützung und ist daher ideal für die Verwendung im Internet.
-4. **Kann ich Bildverarbeitungsaufgaben mit Aspose.Imaging automatisieren?**
-   - Absolut! Aspose.Imaging wurde für die Automatisierung komplexer Bildverarbeitungs-Workflows entwickelt.
-5. **Wo finde ich weitere Ressourcen zu Aspose.Imaging?**
-   - Besuchen Sie die offizielle Dokumentation und die Supportforen für umfassende Anleitungen und Community-Unterstützung.
+
+**Kann ich mit Aspose.Imaging andere Bildformate konvertieren?**  
+Ja, Aspose.Imaging unterstützt eine Vielzahl von Bildformaten für die Konvertierung.
+
+**Wie kann ich große Bilder verarbeiten, ohne dass mir der Speicher ausgeht?**  
+Nutzen Sie effiziente Speicherverwaltungstechniken und verarbeiten Sie Bilder in überschaubaren Stapeln.
+
+**Welche Vorteile bietet die Konvertierung von CMX in PNG?**  
+PNG bietet eine bessere Komprimierung und Transparenzunterstützung und ist daher ideal für die Verwendung im Internet.
+
+**Kann ich Bildverarbeitungsaufgaben mit Aspose.Imaging automatisieren?**  
+Absolut! Aspose.Imaging wurde für die Automatisierung komplexer Bildverarbeitungs-Workflows entwickelt.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Imaging?**  
+Besuchen Sie die offizielle Dokumentation und die Supportforen für umfassende Anleitungen und Community-Unterstützung.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Imaging .NET-Referenz](https://reference.aspose.com/imaging/net/)

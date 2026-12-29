@@ -179,20 +179,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Imaging für Java Elli
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Imaging für Java?**
-   - Eine leistungsstarke Bibliothek zur Bildverarbeitung in Java-Anwendungen.
-   
-2. **Wie fange ich mit Aspose.Imaging an?**
-   - Installieren Sie die Bibliothek mit Maven, Gradle oder direkt von ihrer Website.
+**Was ist Aspose.Imaging für Java?**  
+Eine leistungsstarke Bibliothek zur Bildverarbeitung in Java-Anwendungen.
 
-3. **Kann ich mit ähnlichen Techniken andere Formen zeichnen?**
-   - Ja, Aspose.Imaging unterstützt verschiedene Formen und Linien.
+**Wie fange ich mit Aspose.Imaging an?**  
+Installieren Sie die Bibliothek mit Maven, Gradle oder direkt von ihrer Website.
 
-4. **Welche Probleme treten häufig beim Zeichnen von Ellipsen auf?**
-   - Stellen Sie die korrekte Stiftkonfiguration und Bildabmessungen sicher.
+**Kann ich mit ähnlichen Techniken andere Formen zeichnen?**  
+Ja, Aspose.Imaging unterstützt verschiedene Formen und Linien.
 
-5. **Wo finde ich weitere Ressourcen zu Aspose.Imaging?**
-   - Besuchen [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/java/) für umfassende Anleitungen.
+**Welche Probleme treten häufig beim Zeichnen von Ellipsen auf?**  
+Stellen Sie die korrekte Stiftkonfiguration und Bildabmessungen sicher.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Imaging?**  
+Besuchen [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/java/) für umfassende Anleitungen.
 
 ## Ressourcen
 

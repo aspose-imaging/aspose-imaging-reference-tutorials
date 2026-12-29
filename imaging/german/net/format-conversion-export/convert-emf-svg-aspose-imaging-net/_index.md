@@ -167,16 +167,20 @@ Sind Sie bereit, Ihre neuen Fähigkeiten in die Tat umzusetzen? Versuchen Sie no
 
 ## FAQ-Bereich
 
-1. **Wie verarbeitet Aspose.Imaging große Bilder während der Konvertierung?** 
-   Der Speicher wird effizient verwaltet. Sie sollten jedoch vor der Verarbeitung eine Optimierung der Bildgrößen in Betracht ziehen.
-2. **Kann ich mit Aspose.Imaging andere Formate konvertieren?**
-   Ja, es unterstützt eine breite Palette von Formaten über EMF und SVG hinaus.
-3. **Was passiert, wenn das SVG-Ausgabeformat nicht meinen Erwartungen entspricht?**
-   Passen Sie die Rasterungseinstellungen an, wie `PageWidth` Und `PageHeight` für bessere Ergebnisse.
-4. **Ist Aspose.Imaging für kommerzielle Projekte geeignet?**
-   Absolut, es ist darauf ausgelegt, sowohl die Anforderungen von Unternehmen als auch von Einzelpersonen zu erfüllen.
-5. **Wie behebe ich häufige Probleme während der Konvertierung?**
-   Suchen Sie in der offiziellen Dokumentation oder in den Community-Foren nach Lösungen für häufige Probleme.
+**Wie verarbeitet Aspose.Imaging große Bilder während der Konvertierung?**  
+Der Speicher wird effizient verwaltet. Sie sollten jedoch vor der Verarbeitung eine Optimierung der Bildgrößen in Betracht ziehen.
+
+**Kann ich mit Aspose.Imaging andere Formate konvertieren?**  
+Ja, es unterstützt eine breite Palette von Formaten über EMF und SVG hinaus.
+
+**Was passiert, wenn das SVG-Ausgabeformat nicht meinen Erwartungen entspricht?**  
+Passen Sie die Rasterungseinstellungen an, wie `PageWidth` Und `PageHeight` für bessere Ergebnisse.
+
+**Ist Aspose.Imaging für kommerzielle Projekte geeignet?**  
+Absolut, es ist darauf ausgelegt, sowohl die Anforderungen von Unternehmen als auch von Einzelpersonen zu erfüllen.
+
+**Wie behebe ich häufige Probleme während der Konvertierung?**  
+Suchen Sie in der offiziellen Dokumentation oder in den Community-Foren nach Lösungen für häufige Probleme.
 
 ## Ressourcen
 - [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/net/)

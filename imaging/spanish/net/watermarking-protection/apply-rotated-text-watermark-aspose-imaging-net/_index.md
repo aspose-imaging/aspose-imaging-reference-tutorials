@@ -137,16 +137,21 @@ Has aprendido a aplicar una marca de agua de texto rotado a una imagen con Aspos
 **Próximos pasos**Experimente con diferentes fuentes, colores o ángulos de rotación para ver cómo afectan el resultado final. Explore más funciones de Aspose.Imaging para enriquecer aún más sus aplicaciones.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es una marca de agua de texto rotado?**
-   - Una marca de agua que aparece en un ángulo en una imagen, a menudo utilizada con fines de marca o protección.
-2. **¿Puedo aplicar este método a otros tipos de imágenes?**
-   - Sí, funciona con varios formatos compatibles con Aspose.Imaging.
-3. **¿Cómo cambio el color de fuente en mi marca de agua?**
-   - Modificar el `Color` propiedad de su `SolidBrush`.
-4. **¿Qué pasa si la ruta de mi imagen es incorrecta?**
-   - Asegúrese de que las rutas de sus archivos sean correctas y accesibles desde su aplicación.
-5. **¿Puedo utilizar este método para procesar imágenes por lotes?**
-   - Sí, puedes recorrer varios archivos y aplicar la marca de agua a cada uno.
+
+**¿Qué es una marca de agua de texto rotado?**  
+Una marca de agua que aparece en un ángulo en una imagen, a menudo utilizada con fines de marca o protección.
+
+**¿Puedo aplicar este método a otros tipos de imágenes?**  
+Sí, funciona con varios formatos compatibles con Aspose.Imaging.
+
+**¿Cómo cambio el color de fuente en mi marca de agua?**  
+Modificar el `Color` propiedad de su `SolidBrush`.
+
+**¿Qué pasa si la ruta de mi imagen es incorrecta?**  
+Asegúrese de que las rutas de sus archivos sean correctas y accesibles desde su aplicación.
+
+**¿Puedo utilizar este método para procesar imágenes por lotes?**  
+Sí, puedes recorrer varios archivos y aplicar la marca de agua a cada uno.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/imaging/net/)

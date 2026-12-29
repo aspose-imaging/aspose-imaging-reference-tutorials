@@ -167,20 +167,20 @@ Most már megtanultad, hogyan tömörítheted a képeket JPEG-LS formátumban, �
 
 ## GYIK szekció
 
-1. **Mi a JPEG-LS tömörítés?**
-   - A JPEG-LS egy veszteségmentes és közel veszteségmentes tömörítési szabvány, amelyet kiváló minőségű képtárolásra használnak.
+**Mi a JPEG-LS tömörítés?**  
+A JPEG-LS egy veszteségmentes és közel veszteségmentes tömörítési szabvány, amelyet kiváló minőségű képtárolásra használnak.
 
-2. **Hogyan befolyásolja a csatornánkénti bitszám csökkentése a képminőséget?**
-   - A csatornánkénti bitek számának csökkentése csökkenti a fájlméretet, de a kép részleteinek romlásához vezethet, a csökkentés mértékétől függően.
+**Hogyan befolyásolja a csatornánkénti bitszám csökkentése a képminőséget?**  
+A csatornánkénti bitek számának csökkentése csökkenti a fájlméretet, de a kép részleteinek romlásához vezethet, a csökkentés mértékétől függően.
 
-3. **Használhatom az Aspose.Imaging .NET-et a .NET-keretrendszer bármely verziójával?**
-   - Igen, amennyiben a .NET Core-t vagy a .NET Framework 4.6-os vagy újabb verzióját használod.
+**Használhatom az Aspose.Imaging .NET-et a .NET-keretrendszer bármely verziójával?**  
+Igen, amennyiben a .NET Core-t vagy a .NET Framework 4.6-os vagy újabb verzióját használod.
 
-4. **Mi van, ha a képeim nem megfelelően tömörülnek?**
-   - Ellenőrizd a képelérési utakat, gondoskodj a helyes könyvtárhivatkozásokról, és ellenőrizd a JPEG-LS tömörítés konfigurációs beállításait.
+**Mi van, ha a képeim nem megfelelően tömörülnek?**  
+Ellenőrizd a képelérési utakat, gondoskodj a helyes könyvtárhivatkozásokról, és ellenőrizd a JPEG-LS tömörítés konfigurációs beállításait.
 
-5. **Hol találok további forrásokat az Aspose.Imaging-ről?**
-   - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/imaging/net/) vagy fórumokon további útmutatásért.
+**Hol találok további forrásokat az Aspose.Imaging-ről?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/imaging/net/) vagy fórumokon további útmutatásért.
 
 ## Erőforrás
 

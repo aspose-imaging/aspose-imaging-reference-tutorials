@@ -183,20 +183,20 @@ class SinglePageRasterizationOptionsCreator {
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Imaging for Java？**  
-   它是一个用于在 Java 应用程序中处理和操作图像的强大库，支持各种格式和操作。
+**什么是 Aspose.Imaging for Java？**  
+它是一个用于在 Java 应用程序中处理和操作图像的强大库，支持各种格式和操作。
 
-2. **如何在我的项目中设置 Aspose.Imaging？**  
-   使用前面所示的 Maven 或 Gradle 依赖项将其无缝集成到您的构建过程中。
+**如何在我的项目中设置 Aspose.Imaging？**  
+使用前面所示的 Maven 或 Gradle 依赖项将其无缝集成到您的构建过程中。
 
-3. **我可以在没有许可证的情况下使用 Aspose.Imaging 吗？**  
-   是的，您可以从免费试用开始，但要获得完整功能，请考虑获取临时或永久许可证。
+**我可以在没有许可证的情况下使用 Aspose.Imaging 吗？**  
+是的，您可以从免费试用开始，但要获得完整功能，请考虑获取临时或永久许可证。
 
-4. **什么是矢量多页图像？**  
-   这些是包含多页矢量图形的图像文件，通常用于需要可扩展性的文档和插图。
+**什么是矢量多页图像？**  
+这些是包含多页矢量图形的图像文件，通常用于需要可扩展性的文档和插图。
 
-5. **创建光栅化选项时如何处理异常？**  
-   使用 try-catch 块来管理 `InstantiationException` 和 `IllegalAccessException`，确保您的应用程序保持稳健。
+**创建光栅化选项时如何处理异常？**  
+使用 try-catch 块来管理 `InstantiationException` 和 `IllegalAccessException`，确保您的应用程序保持稳健。
 
 ## 资源
 

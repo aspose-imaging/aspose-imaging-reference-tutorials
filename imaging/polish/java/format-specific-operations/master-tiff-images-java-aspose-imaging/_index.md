@@ -139,20 +139,20 @@ Gotowy do wdrożenia tego rozwiązania? Zanurz się głębiej, eksperymentując 
 
 ## Sekcja FAQ
 
-1. **Jaka jest zaleta stosowania kompresji AdobeDeflate w przypadku obrazów TIFF?**  
-   - Zapewnia równowagę między wydajnością kompresji i jakością obrazu, dzięki czemu idealnie nadaje się do różnych zastosowań.
+**Jaka jest zaleta stosowania kompresji AdobeDeflate w przypadku obrazów TIFF?**  
+Zapewnia równowagę między wydajnością kompresji i jakością obrazu, dzięki czemu idealnie nadaje się do różnych zastosowań.
 
-2. **Jak radzić sobie z dużymi plikami TIFF, aby uniknąć problemów z pamięcią?**  
-   - Przetwarzaj obraz partiami lub użyj technik przesyłania strumieniowego udostępnianych przez Aspose.Imaging.
+**Jak radzić sobie z dużymi plikami TIFF, aby uniknąć problemów z pamięcią?**  
+Przetwarzaj obraz partiami lub użyj technik przesyłania strumieniowego udostępnianych przez Aspose.Imaging.
 
-3. **Czy mogę skonfigurować inne ustawienia fotometryczne oprócz palety?**  
-   - Tak, eksploruj `TiffPhotometrics` dla opcji takich jak MinIsBlack i RGB, które spełniają różne potrzeby.
+**Czy mogę skonfigurować inne ustawienia fotometryczne oprócz palety?**  
+Tak, eksploruj `TiffPhotometrics` dla opcji takich jak MinIsBlack i RGB, które spełniają różne potrzeby.
 
-4. **Co zrobić, jeśli mój plik TIFF nie załaduje się prawidłowo?**  
-   - Sprawdź, czy ścieżka jest prawidłowa i czy format obrazu jest obsługiwany przez Aspose.Imaging.
+**Co zrobić, jeśli mój plik TIFF nie załaduje się prawidłowo?**  
+Sprawdź, czy ścieżka jest prawidłowa i czy format obrazu jest obsługiwany przez Aspose.Imaging.
 
-5. **Jak zintegrować te metody z aplikacją internetową?**  
-   - Użyj serwletów lub struktur, takich jak Spring Boot, do obsługi przetwarzania obrazów w aplikacjach internetowych opartych na Javie.
+**Jak zintegrować te metody z aplikacją internetową?**  
+Użyj serwletów lub struktur, takich jak Spring Boot, do obsługi przetwarzania obrazów w aplikacjach internetowych opartych na Javie.
 
 ## Zasoby
 

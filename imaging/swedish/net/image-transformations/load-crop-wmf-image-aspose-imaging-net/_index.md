@@ -164,16 +164,21 @@ Genom att följa den här handledningen har du lärt dig hur du laddar, beskär 
 Nästa steg kan inkludera att experimentera med olika bildformat som stöds av Aspose.Imaging eller att optimera arbetsflöden för specifika användningsfall som automatiserad rapportgenerering.
 
 ## FAQ-sektion
-1. **Vad är en WMF-fil?**
-   - En Windows Metafile (WMF) är ett vektorgrafikformat som främst används i Microsoft Windows-program.
-2. **Kan jag beskära icke-rektangulära former med Aspose.Imaging?**
-   - Aspose.Imaging stöder rektangulär beskärning för enkelhetens skull, men du kan maskera eller omvandla bilder efter beskärning.
-3. **Hur hanterar jag stora bilder utan att minnet tar slut?**
-   - Bryt ner verksamheten i mindre uppgifter och kassera föremål snabbt för att hantera resurser effektivt.
-4. **Är Aspose.Imaging kompatibelt med alla .NET-versioner?**
-   - Ja, det stöds på de flesta moderna .NET-plattformar, inklusive .NET Core och .NET 5/6.
-5. **Vilka rasteriseringsalternativ finns det vid bildkonvertering?**
-   - Dessa inställningar styr hur vektorbilder återges i rasterformat som PNG eller JPEG.
+
+**Vad är en WMF-fil?**  
+En Windows Metafile (WMF) är ett vektorgrafikformat som främst används i Microsoft Windows-program.
+
+**Kan jag beskära icke-rektangulära former med Aspose.Imaging?**  
+Aspose.Imaging stöder rektangulär beskärning för enkelhetens skull, men du kan maskera eller omvandla bilder efter beskärning.
+
+**Hur hanterar jag stora bilder utan att minnet tar slut?**  
+Bryt ner verksamheten i mindre uppgifter och kassera föremål snabbt för att hantera resurser effektivt.
+
+**Är Aspose.Imaging kompatibelt med alla .NET-versioner?**  
+Ja, det stöds på de flesta moderna .NET-plattformar, inklusive .NET Core och .NET 5/6.
+
+**Vilka rasteriseringsalternativ finns det vid bildkonvertering?**  
+Dessa inställningar styr hur vektorbilder återges i rasterformat som PNG eller JPEG.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Imaging för .NET-dokumentation](https://reference.aspose.com/imaging/net/)

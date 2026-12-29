@@ -161,11 +161,15 @@ File.Delete(outFilePath);
 - 探索 Aspose.Imaging 的附加功能，以获得更高级的用例。
 准备好进一步提升你的技能了吗？深入了解 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/net/) 获得更多见解和示例。
 ## 常见问题解答部分
-1. **什么是 Aspose.Imaging，为什么要使用它？**
-   - Aspose.Imaging 为 .NET 应用程序中的图像处理提供了一个强大的库，提供格式转换、操作和优化等功能。
-2. **如何使用 Aspose.Imaging 处理不同的文件格式？**
-   - 使用特定的类（例如， `OdImage`) 来适当地检查和处理各种文件类型。
-3. **我可以使用 Aspose.Imaging 批量处理图像吗？**
-   - 是的，您可以自动循环或使用并行任务加载、处理和保存多幅图像。
-4. **使用 Aspose.Imaging 进行内存管理的最佳实践是什么？**
-   - 使用后及时处理图像对象以释放资源。
+
+**什么是 Aspose.Imaging，为什么要使用它？**  
+Aspose.Imaging 为 .NET 应用程序中的图像处理提供了一个强大的库，提供格式转换、操作和优化等功能。
+
+**如何使用 Aspose.Imaging 处理不同的文件格式？**  
+使用特定的类（例如， `OdImage`) 来适当地检查和处理各种文件类型。
+
+**我可以使用 Aspose.Imaging 批量处理图像吗？**  
+是的，您可以自动循环或使用并行任务加载、处理和保存多幅图像。
+
+**使用 Aspose.Imaging 进行内存管理的最佳实践是什么？**  
+使用后及时处理图像对象以释放资源。

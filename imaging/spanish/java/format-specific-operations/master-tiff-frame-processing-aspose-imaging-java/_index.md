@@ -138,20 +138,20 @@ A estas alturas, ya deberías tener una sólida comprensión de cómo cargar im�
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el caso de uso principal para guardar fotogramas TIFF como PNG?**
-   - Ideal para escenarios que requieren análisis o visualización de cuadros individuales, como imágenes médicas y gestión de documentos.
+**¿Cuál es el caso de uso principal para guardar fotogramas TIFF como PNG?**  
+Ideal para escenarios que requieren análisis o visualización de cuadros individuales, como imágenes médicas y gestión de documentos.
 
-2. **¿Cómo puedo gestionar archivos TIFF grandes de manera eficiente con Aspose.Imaging?**
-   - Utilice el procesamiento por lotes y optimice el uso de la memoria aprovechando la técnica try-with-resources.
+**¿Cómo puedo gestionar archivos TIFF grandes de manera eficiente con Aspose.Imaging?**  
+Utilice el procesamiento por lotes y optimice el uso de la memoria aprovechando la técnica try-with-resources.
 
-3. **¿Puedo personalizar la calidad de salida PNG al guardar fotogramas?**
-   - Sí, ajustar `PngOptions` configuraciones para ajustar la compresión y la calidad de la imagen.
+**¿Puedo personalizar la calidad de salida PNG al guardar fotogramas?**  
+Sí, ajustar `PngOptions` configuraciones para ajustar la compresión y la calidad de la imagen.
 
-4. **¿Es posible automatizar la extracción de fotogramas TIFF para archivos en masa?**
-   - Por supuesto, puedes crear scripts de procesamiento por lotes utilizando las sólidas API de Aspose.Imaging.
+**¿Es posible automatizar la extracción de fotogramas TIFF para archivos en masa?**  
+Por supuesto, puedes crear scripts de procesamiento por lotes utilizando las sólidas API de Aspose.Imaging.
 
-5. **¿Cómo obtengo una licencia temporal para Aspose.Imaging?**
-   - Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para aplicar y comenzar rápidamente.
+**¿Cómo obtengo una licencia temporal para Aspose.Imaging?**  
+Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para aplicar y comenzar rápidamente.
 
 ## Recursos
 

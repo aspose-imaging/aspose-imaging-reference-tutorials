@@ -105,16 +105,22 @@ Ces fonctionnalités peuvent s’intégrer de manière transparente dans divers 
 Dans ce tutoriel, vous avez appris à exploiter Aspose.Imaging pour .NET pour charger et mettre en cache efficacement des images tout en appliquant la binarisation par seuil Otsu. Ces techniques améliorent les performances et la clarté des images dans vos applications.
 Pour explorer davantage, plongez dans la documentation complète d'Aspose.Imaging ou expérimentez d'autres fonctionnalités de traitement d'image disponibles dans la bibliothèque.
 ## Section FAQ
-**1. Qu'est-ce qu'Aspose.Imaging pour .NET ?**
+
+**1. Qu'est-ce qu'Aspose.Imaging pour .NET ?**  
 Aspose.Imaging pour .NET est une bibliothèque robuste conçue pour gérer efficacement diverses tâches de traitement d'images dans les applications .NET.
-**2. Comment mettre en cache une image à l'aide d'Aspose.Imaging ?**
+
+**2. Comment mettre en cache une image à l'aide d'Aspose.Imaging ?**  
 Vérifiez si une image est mise en cache avec `IsCached` et utiliser `CacheData()` pour le stocker temporairement.
-**3. À quoi sert le seuillage Otsu ?**
+
+**3. À quoi sert le seuillage Otsu ?**  
 Le seuillage Otsu convertit les images en niveaux de gris au format binaire, améliorant le contraste pour une meilleure analyse.
-**4. Puis-je appliquer la binarisation à des images non en niveaux de gris ?**
+
+**4. Puis-je appliquer la binarisation à des images non en niveaux de gris ?**  
 Oui, mais ils doivent d'abord être convertis en niveaux de gris à l'aide des fonctionnalités de conversion d'Aspose.Imaging.
-**5. Quels sont les avantages de l’utilisation d’images mises en cache dans les applications .NET ?**
+
+**5. Quels sont les avantages de l’utilisation d’images mises en cache dans les applications .NET ?**  
 La mise en cache réduit les temps de chargement et l’utilisation des ressources, améliorant considérablement les performances des applications.
+
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Imaging pour .NET](https://reference.aspose.com/imaging/net/)
 - **Télécharger**: [Lancement d'Aspose.Imaging pour .NET](https://releases.aspose.com/imaging/net/)

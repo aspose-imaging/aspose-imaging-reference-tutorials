@@ -151,20 +151,20 @@ Sind Sie bereit, dieses Wissen in die Praxis umzusetzen? Versuchen Sie, die Lös
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Imaging für .NET?**  
-   Eine Bibliothek, die Bildverarbeitungsaufgaben vereinfacht, einschließlich des Ladens und Speicherns von Bildern in verschiedenen Formaten wie SVG und HTML5 Canvas.
+**Was ist Aspose.Imaging für .NET?**  
+Eine Bibliothek, die Bildverarbeitungsaufgaben vereinfacht, einschließlich des Ladens und Speicherns von Bildern in verschiedenen Formaten wie SVG und HTML5 Canvas.
 
-2. **Kann ich Aspose.Imaging auf verschiedenen Plattformen verwenden?**  
-   Ja, es unterstützt mehrere .NET-Umgebungen wie .NET Framework und .NET Core.
+**Kann ich Aspose.Imaging auf verschiedenen Plattformen verwenden?**  
+Ja, es unterstützt mehrere .NET-Umgebungen wie .NET Framework und .NET Core.
 
-3. **Wie handhabe ich die Lizenzierung für Aspose.Imaging?**  
-   Beginnen Sie mit einer kostenlosen Testversion oder einer temporären Lizenz von deren Website, bevor Sie eine Volllizenz erwerben.
+**Wie handhabe ich die Lizenzierung für Aspose.Imaging?**  
+Beginnen Sie mit einer kostenlosen Testversion oder einer temporären Lizenz von deren Website, bevor Sie eine Volllizenz erwerben.
 
-4. **Was sind die Hauptvorteile der Verwendung von HTML5-Canvas für Bilder?**  
-   Es bietet Skalierbarkeit, Interaktivität und Kompatibilität mit modernen Webbrowsern.
+**Was sind die Hauptvorteile der Verwendung von HTML5-Canvas für Bilder?**  
+Es bietet Skalierbarkeit, Interaktivität und Kompatibilität mit modernen Webbrowsern.
 
-5. **Gibt es Einschränkungen bei der SVG-Konvertierung in Aspose.Imaging?**  
-   Obwohl sie leistungsstark sind, müssen Sie unbedingt sicherstellen, dass Ihre SVG-Dateien wohlgeformt und mit den Standardspezifikationen kompatibel sind.
+**Gibt es Einschränkungen bei der SVG-Konvertierung in Aspose.Imaging?**  
+Obwohl sie leistungsstark sind, müssen Sie unbedingt sicherstellen, dass Ihre SVG-Dateien wohlgeformt und mit den Standardspezifikationen kompatibel sind.
 
 ## Ressourcen
 

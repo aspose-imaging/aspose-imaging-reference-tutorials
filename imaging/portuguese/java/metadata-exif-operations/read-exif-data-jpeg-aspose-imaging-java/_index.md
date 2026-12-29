@@ -117,20 +117,20 @@ Neste tutorial, você aprendeu a utilizar o Aspose.Imaging para Java para extrai
 
 ## Seção de perguntas frequentes (H2)
 
-1. **O que são dados EXIF?**
-   - Os dados EXIF contêm metadados sobre uma fotografia, incluindo configurações da câmera e registros de data e hora.
+**O que são dados EXIF?**  
+Os dados EXIF contêm metadados sobre uma fotografia, incluindo configurações da câmera e registros de data e hora.
 
-2. **Como começo a usar o Aspose.Imaging para Java?**
-   - Instale a biblioteca via Maven ou Gradle, ou baixe-a diretamente do site da Aspose.
+**Como começo a usar o Aspose.Imaging para Java?**  
+Instale a biblioteca via Maven ou Gradle, ou baixe-a diretamente do site da Aspose.
 
-3. **Posso extrair dados EXIF de formatos diferentes de JPEG?**
-   - Sim, mas recursos específicos podem variar dependendo dos recursos do formato de arquivo.
+**Posso extrair dados EXIF de formatos diferentes de JPEG?**  
+Sim, mas recursos específicos podem variar dependendo dos recursos do formato de arquivo.
 
-4. **Existe algum custo para usar o Aspose.Imaging para Java?**
-   - Um teste gratuito está disponível e você pode comprar licenças conforme necessário.
+**Existe algum custo para usar o Aspose.Imaging para Java?**  
+Um teste gratuito está disponível e você pode comprar licenças conforme necessário.
 
-5. **Onde posso encontrar mais informações ou suporte?**
-   - Visite o [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/java/) ou junte-se aos fóruns da comunidade para obter suporte.
+**Onde posso encontrar mais informações ou suporte?**  
+Visite o [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/java/) ou junte-se aos fóruns da comunidade para obter suporte.
 
 ## Recursos
 

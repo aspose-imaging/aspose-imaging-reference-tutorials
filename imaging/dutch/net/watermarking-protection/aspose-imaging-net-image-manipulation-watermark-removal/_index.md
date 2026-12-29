@@ -141,20 +141,21 @@ In deze tutorial hebben we onderzocht hoe je Aspose.Imaging voor .NET kunt gebru
 Overweeg als volgende stap om te experimenteren met andere geavanceerde functies van Aspose.Imaging of deze mogelijkheden te integreren in grotere toepassingen.
 
 ## FAQ-sectie
-**1. Wat is Aspose.Imaging voor .NET?**
-- Het is een bibliotheek die uitgebreide functies voor beeldmanipulatie biedt in de .NET-omgeving.
 
-**2. Hoe installeer ik Aspose.Imaging?**
-- Installeer het via .NET CLI, Package Manager of NuGet UI zoals hierboven gedemonstreerd.
+**1. Wat is Aspose.Imaging voor .NET?**  
+Het is een bibliotheek die uitgebreide functies voor beeldmanipulatie biedt in de .NET-omgeving.
 
-**3. Kan ik Aspose.Imaging gebruiken voor commerciële projecten?**
-- Ja, maar u moet na de gratis proefperiode een licentie aanschaffen.
+**2. Hoe installeer ik Aspose.Imaging?**  
+Installeer het via .NET CLI, Package Manager of NuGet UI zoals hierboven gedemonstreerd.
 
-**4. Welke afbeeldingformaten ondersteunt Aspose.Imaging?**
-- Het ondersteunt verschillende formaten, waaronder PNG, JPEG, BMP en meer.
+**3. Kan ik Aspose.Imaging gebruiken voor commerciële projecten?**  
+Ja, maar u moet na de gratis proefperiode een licentie aanschaffen.
 
-**5. Hoe verwijder ik watermerken uit afbeeldingen met Aspose.Imaging?**
-- Gebruik de `ContentAwareFillWatermarkOptions` met een grafisch masker om ongewenste watermerken te verwijderen.
+**4. Welke afbeeldingformaten ondersteunt Aspose.Imaging?**  
+Het ondersteunt verschillende formaten, waaronder PNG, JPEG, BMP en meer.
+
+**5. Hoe verwijder ik watermerken uit afbeeldingen met Aspose.Imaging?**  
+Gebruik de `ContentAwareFillWatermarkOptions` met een grafisch masker om ongewenste watermerken te verwijderen.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Imaging .NET-referentie](https://reference.aspose.com/imaging/net/)

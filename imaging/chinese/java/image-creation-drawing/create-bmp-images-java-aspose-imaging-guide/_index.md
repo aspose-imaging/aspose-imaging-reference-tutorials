@@ -212,20 +212,20 @@ Aspose.Imaging 可以集成到各种系统中，例如：
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Imaging？**
-   - 一个强大的库，可用于处理各种格式的图像，包括 BMP、PNG 和 JPEG。
+**什么是 Aspose.Imaging？**  
+一个强大的库，可用于处理各种格式的图像，包括 BMP、PNG 和 JPEG。
 
-2. **如何使用 Aspose.Imaging 管理 Java 中的临时文件？**
-   - 使用 `File.createTempFile` 创造和 `deleteOnExit()` 安排删除。
+**如何使用 Aspose.Imaging 管理 Java 中的临时文件？**  
+使用 `File.createTempFile` 创造和 `deleteOnExit()` 安排删除。
 
-3. **Aspose.Imaging 能有效处理大图像吗？**
-   - 是的，通过优化内存管理和流处理。
+**Aspose.Imaging 能有效处理大图像吗？**  
+是的，通过优化内存管理和流处理。
 
-4. **与其他库相比，使用 Aspose.Imaging 有哪些好处？**
-   - 全面的格式支持、高质量的输出以及与 Java 应用程序的轻松集成。
+**与其他库相比，使用 Aspose.Imaging 有哪些好处？**  
+全面的格式支持、高质量的输出以及与 Java 应用程序的轻松集成。
 
-5. **在哪里可以找到有关 Aspose.Imaging for Java 的更多资源？**
-   - 访问 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/java/) 以获得详细的指南和示例。
+**在哪里可以找到有关 Aspose.Imaging for Java 的更多资源？**  
+访问 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/java/) 以获得详细的指南和示例。
 
 ## 资源
 

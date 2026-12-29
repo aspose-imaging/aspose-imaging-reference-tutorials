@@ -191,20 +191,20 @@ Készen állsz arra, hogy továbbfejlesszd a képességeidet? Próbáld ki ezeke
 
 ## GYIK szekció
 
-1. **Hogyan szerezhetek ingyenes próbalicencet az Aspose.Imaginghez?**
-   - Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) ingyenes értékelési licenc igényléséhez.
+**Hogyan szerezhetek ingyenes próbalicencet az Aspose.Imaginghez?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) ingyenes értékelési licenc igényléséhez.
 
-2. **Rajzolhatok egyéni alakzatokat DICOM képekre az Aspose.Imaging segítségével?**
-   - Igen, létrehozhat egyéni grafikus objektumokat és meghatározhatja a saját rajzolási logikáját.
+**Rajzolhatok egyéni alakzatokat DICOM képekre az Aspose.Imaging segítségével?**  
+Igen, létrehozhat egyéni grafikus objektumokat és meghatározhatja a saját rajzolási logikáját.
 
-3. **Milyen rendszerkövetelmények szükségesek az Aspose.Imaging használatához?**
-   - Az Aspose.Imaging hatékony használatához kompatibilis .NET környezet (3.1-es vagy újabb verzió) szükséges.
+**Milyen rendszerkövetelmények szükségesek az Aspose.Imaging használatához?**  
+Az Aspose.Imaging hatékony használatához kompatibilis .NET környezet (3.1-es vagy újabb verzió) szükséges.
 
-4. **Hogyan kezelhetem hatékonyan a nagy DICOM fájlokat az Aspose.Imaging segítségével?**
-   - Használjon streamelési és aszinkron feldolgozási módszereket a memóriahasználat jobb kezeléséhez.
+**Hogyan kezelhetem hatékonyan a nagy DICOM fájlokat az Aspose.Imaging segítségével?**  
+Használjon streamelési és aszinkron feldolgozási módszereket a memóriahasználat jobb kezeléséhez.
 
-5. **Lehetséges az Aspose.Imaging integrálása más képalkotó könyvtárakkal?**
-   - Igen, az Aspose.Imaging kombinálható más .NET-kompatibilis képalkotó eszközökkel a funkciók bővítése érdekében.
+**Lehetséges az Aspose.Imaging integrálása más képalkotó könyvtárakkal?**  
+Igen, az Aspose.Imaging kombinálható más .NET-kompatibilis képalkotó eszközökkel a funkciók bővítése érdekében.
 
 ## Erőforrás
 

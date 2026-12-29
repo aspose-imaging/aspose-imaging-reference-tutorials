@@ -185,20 +185,20 @@ Du har nu lärt dig hur du använder Aspose.Imaging för Java för att ladda bil
 
 ## FAQ-sektion
 
-1. **Vad är den primära användningen av Aspose.Imaging för Java?**
-   - Den används för omfattande bildmanipulation, inklusive att ladda, redigera, filtrera och spara bilder i olika format.
+**Vad är den primära användningen av Aspose.Imaging för Java?**  
+Den används för omfattande bildmanipulation, inklusive att ladda, redigera, filtrera och spara bilder i olika format.
 
-2. **Kan jag använda flera filter på en bild med Aspose.Imaging?**
-   - Ja, du kan kedja flera filteråtgärder samtidigt `RasterImage`.
+**Kan jag använda flera filter på en bild med Aspose.Imaging?**  
+Ja, du kan kedja flera filteråtgärder samtidigt `RasterImage`.
 
-3. **Hur hanterar jag bildformat som inte stöds med Aspose.Imaging?**
-   - Kontrollera bibliotekets dokumentation för vilka format som stöds och använd korrekt felhantering i din kod.
+**Hur hanterar jag bildformat som inte stöds med Aspose.Imaging?**  
+Kontrollera bibliotekets dokumentation för vilka format som stöds och använd korrekt felhantering i din kod.
 
-4. **Kostar det något att använda Aspose.Imaging för Java?**
-   - Även om det finns en kommersiell version kan du börja med en gratis provperiod eller en tillfällig licens.
+**Kostar det något att använda Aspose.Imaging för Java?**  
+Även om det finns en kommersiell version kan du börja med en gratis provperiod eller en tillfällig licens.
 
-5. **Vad ska jag göra om bildcastning misslyckas?**
-   - Se till att inmatningsformatet stöder casta till `RasterImage` och kontrollera om det finns några fel vid laddning av bildfilen.
+**Vad ska jag göra om bildcastning misslyckas?**  
+Se till att inmatningsformatet stöder casta till `RasterImage` och kontrollera om det finns några fel vid laddning av bildfilen.
 
 ## Resurser
 

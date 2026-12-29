@@ -159,20 +159,20 @@ Entdecken Sie weitere Funktionen von Aspose.Imaging oder versuchen Sie, andere B
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Imaging?**
-   - Eine umfassende Bibliothek zur Bildverarbeitung, die mehrere Dateiformate unterstützt.
+**Was ist Aspose.Imaging?**  
+Eine umfassende Bibliothek zur Bildverarbeitung, die mehrere Dateiformate unterstützt.
 
-2. **Wie verwalte ich die Speichernutzung bei großen Bildern in Java?**
-   - Verwenden Sie gepufferte Streams und optimieren Sie die JVM-Einstellungen, um größere Arbeitslasten effektiv zu bewältigen.
+**Wie verwalte ich die Speichernutzung bei großen Bildern in Java?**  
+Verwenden Sie gepufferte Streams und optimieren Sie die JVM-Einstellungen, um größere Arbeitslasten effektiv zu bewältigen.
 
-3. **Kann ich mit Aspose.Imaging andere Dateiformate konvertieren?**
-   - Ja, es unterstützt eine breite Palette von Bildformaten über EMF und PNG hinaus.
+**Kann ich mit Aspose.Imaging andere Dateiformate konvertieren?**  
+Ja, es unterstützt eine breite Palette von Bildformaten über EMF und PNG hinaus.
 
-4. **Gibt es Unterstützung für die Stapelverarbeitung mit Aspose.Imaging?**
-   - Absolut! Es bietet Methoden für die effiziente Handhabung mehrerer Dateien.
+**Gibt es Unterstützung für die Stapelverarbeitung mit Aspose.Imaging?**  
+Absolut! Es bietet Methoden für die effiziente Handhabung mehrerer Dateien.
 
-5. **Wo finde ich erweiterte Funktionen in Aspose.Imaging?**
-   - Besuchen Sie die offizielle [Aspose.Imaging-Dokumentation](https://reference.aspose.com/imaging/java/) für ausführliche Anleitungen und API-Referenzen.
+**Wo finde ich erweiterte Funktionen in Aspose.Imaging?**  
+Besuchen Sie die offizielle [Aspose.Imaging-Dokumentation](https://reference.aspose.com/imaging/java/) für ausführliche Anleitungen und API-Referenzen.
 
 ## Ressourcen
 

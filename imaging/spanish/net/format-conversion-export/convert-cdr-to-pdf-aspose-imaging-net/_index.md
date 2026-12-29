@@ -155,16 +155,21 @@ En este tutorial, exploramos cómo convertir archivos CDR a PDF con Aspose.Imagi
 **Próximos pasos**Considere explorar otras funciones de Aspose.Imaging, como la manipulación de imágenes o la conversión de formatos, para optimizar aún más sus aplicaciones. Para obtener documentación completa, visite [Documentación de Aspose](https://reference.aspose.com/imaging/net/).
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo solucionar problemas con las rutas de archivos?**
-   - Asegúrese de que las rutas sean correctas y accesibles verificando los permisos.
-2. **¿Puede Aspose.Imaging manejar archivos CDR grandes de manera eficiente?**
-   - Sí, con técnicas adecuadas de gestión de memoria, puede procesar archivos grandes de manera eficaz.
-3. **¿Existe un límite en la cantidad de páginas que puedo convertir a la vez?**
-   - La biblioteca admite la conversión de varias páginas, pero el rendimiento puede variar según los recursos del sistema.
-4. **¿Qué pasa si mi PDF convertido se ve diferente del CDR original?**
-   - Verifique la configuración de rasterización y asegúrese de que coincida con sus requisitos de perfiles de color y dimensiones.
-5. **¿Puedo utilizar Aspose.Imaging en una aplicación comercial?**
-   - ¡Por supuesto! Obtenga una licencia para usarlo completamente sin restricciones.
+
+**¿Cómo puedo solucionar problemas con las rutas de archivos?**  
+Asegúrese de que las rutas sean correctas y accesibles verificando los permisos.
+
+**¿Puede Aspose.Imaging manejar archivos CDR grandes de manera eficiente?**  
+Sí, con técnicas adecuadas de gestión de memoria, puede procesar archivos grandes de manera eficaz.
+
+**¿Existe un límite en la cantidad de páginas que puedo convertir a la vez?**  
+La biblioteca admite la conversión de varias páginas, pero el rendimiento puede variar según los recursos del sistema.
+
+**¿Qué pasa si mi PDF convertido se ve diferente del CDR original?**  
+Verifique la configuración de rasterización y asegúrese de que coincida con sus requisitos de perfiles de color y dimensiones.
+
+**¿Puedo utilizar Aspose.Imaging en una aplicación comercial?**  
+¡Por supuesto! Obtenga una licencia para usarlo completamente sin restricciones.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose Imaging .NET](https://reference.aspose.com/imaging/net/)

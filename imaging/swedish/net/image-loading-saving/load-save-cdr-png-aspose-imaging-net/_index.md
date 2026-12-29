@@ -150,20 +150,20 @@ Redo att implementera? Testa de medföljande kodavsnitten och utforska ytterliga
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Imaging för .NET?**
-   - Ett bibliotek som gör det möjligt för utvecklare att manipulera bilder i olika format inom .NET-applikationer.
+**Vad är Aspose.Imaging för .NET?**  
+Ett bibliotek som gör det möjligt för utvecklare att manipulera bilder i olika format inom .NET-applikationer.
 
-2. **Kan jag använda Aspose.Imaging utan licens?**
-   - Ja, du kan börja med den kostnadsfria provperioden och ansöka om en tillfällig licens om det behövs.
+**Kan jag använda Aspose.Imaging utan licens?**  
+Ja, du kan börja med den kostnadsfria provperioden och ansöka om en tillfällig licens om det behövs.
 
-3. **Hur optimerar jag prestandan vid bearbetning av stora bildfiler?**
-   - Använd effektiv resurshantering och överväg parallell bearbetning för batchoperationer.
+**Hur optimerar jag prestandan vid bearbetning av stora bildfiler?**  
+Använd effektiv resurshantering och överväg parallell bearbetning för batchoperationer.
 
-4. **Är det möjligt att konvertera andra format förutom CDR till PNG med hjälp av Aspose.Imaging?**
-   - Absolut, Aspose.Imaging stöder många format som JPEG, BMP, TIFF, etc.
+**Är det möjligt att konvertera andra format förutom CDR till PNG med hjälp av Aspose.Imaging?**  
+Absolut, Aspose.Imaging stöder många format som JPEG, BMP, TIFF, etc.
 
-5. **Vilka är några vanliga problem jag kan stöta på?**
-   - Se till att du har rätt sökvägar till filer och hanterar undantag relaterade till filåtkomstbehörigheter.
+**Vilka är några vanliga problem jag kan stöta på?**  
+Se till att du har rätt sökvägar till filer och hanterar undantag relaterade till filåtkomstbehörigheter.
 
 ## Resurser
 

@@ -157,16 +157,20 @@ Ora hai acquisito le nozioni fondamentali per caricare, convertire e allineare i
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Imaging per .NET?**
-   - Si tratta di una libreria per l'elaborazione completa delle immagini, che comprende la conversione e la manipolazione del formato.
-2. **Posso utilizzare Aspose.Imaging per scopi commerciali?**
-   - Sì, acquista una licenza per utilizzarlo a fini commerciali senza restrizioni.
-3. **Come posso gestire immagini di grandi dimensioni con Aspose.Imaging?**
-   - Ottimizzare l'utilizzo della memoria eliminando gli oggetti e prendere in considerazione l'elaborazione in batch.
-4. **Sono supportati altri formati immagine oltre a TIFF?**
-   - Assolutamente sì! Aspose.Imaging supporta vari formati, tra cui JPEG, PNG, BMP, ecc.
-5. **Cosa succede se le risoluzioni non si allineano perfettamente dopo la chiamata? `AlignResolutions()`?**
-   - Controlla le proprietà del file di input e assicurati che soddisfi i requisiti di base; per problemi più complessi, consulta il forum di supporto.
+**Che cos'è Aspose.Imaging per .NET?**  
+Si tratta di una libreria per l'elaborazione completa delle immagini, che comprende la conversione e la manipolazione del formato.
+
+**Posso utilizzare Aspose.Imaging per scopi commerciali?**  
+Sì, acquista una licenza per utilizzarlo a fini commerciali senza restrizioni.
+
+**Come posso gestire immagini di grandi dimensioni con Aspose.Imaging?**  
+Ottimizzare l'utilizzo della memoria eliminando gli oggetti e prendere in considerazione l'elaborazione in batch.
+
+**Sono supportati altri formati immagine oltre a TIFF?**  
+Assolutamente sì! Aspose.Imaging supporta vari formati, tra cui JPEG, PNG, BMP, ecc.
+
+**Cosa succede se le risoluzioni non si allineano perfettamente dopo la chiamata? `AlignResolutions()`?**  
+Controlla le proprietà del file di input e assicurati che soddisfi i requisiti di base; per problemi più complessi, consulta il forum di supporto.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/imaging/net/)

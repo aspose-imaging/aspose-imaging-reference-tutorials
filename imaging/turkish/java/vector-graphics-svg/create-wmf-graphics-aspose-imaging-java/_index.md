@@ -268,20 +268,20 @@ Bu yöntemleri denemekten ve gelecekteki projelerinizde uygulamaktan çekinmeyin
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for Java'yı nasıl kurabilirim?**
-   - Yukarıda belirtildiği gibi Maven, Gradle kullanın veya doğrudan indirin.
+**Aspose.Imaging for Java'yı nasıl kurabilirim?**  
+Yukarıda belirtildiği gibi Maven, Gradle kullanın veya doğrudan indirin.
 
-2. **Aspose.Imaging hangi dosya formatlarını destekliyor?**
-   - Aspose.Imaging, BMP, GIF, JPEG, PNG ve WMF dahil olmak üzere çok çeşitli formatları destekler.
+**Aspose.Imaging hangi dosya formatlarını destekliyor?**  
+Aspose.Imaging, BMP, GIF, JPEG, PNG ve WMF dahil olmak üzere çok çeşitli formatları destekler.
 
-3. **Aspose.Imaging'i ticari projelerde kullanabilir miyim?**
-   - Evet, ancak uygun bir lisansa sahip olduğunuzdan emin olun.
+**Aspose.Imaging'i ticari projelerde kullanabilir miyim?**  
+Evet, ancak uygun bir lisansa sahip olduğunuzdan emin olun.
 
-4. **Aspose.Imaging ile lisanslama sorunlarını nasıl çözebilirim?**
-   - Ücretsiz denemeyle başlayın veya satın almadan önce özellikleri değerlendirmek için geçici lisans başvurusunda bulunun.
+**Aspose.Imaging ile lisanslama sorunlarını nasıl çözebilirim?**  
+Ücretsiz denemeyle başlayın veya satın almadan önce özellikleri değerlendirmek için geçici lisans başvurusunda bulunun.
 
-5. **Grafik oluşturma işlemim yavaşsa ne yapmalıyım?**
-   - Nesneleri yeniden kullanarak ve belleği verimli bir şekilde yöneterek kaynak kullanımını optimize edin.
+**Grafik oluşturma işlemim yavaşsa ne yapmalıyım?**  
+Nesneleri yeniden kullanarak ve belleği verimli bir şekilde yöneterek kaynak kullanımını optimize edin.
 
 ## Kaynaklar
 

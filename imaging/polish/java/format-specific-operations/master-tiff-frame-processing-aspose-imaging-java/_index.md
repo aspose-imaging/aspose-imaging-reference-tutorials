@@ -138,20 +138,20 @@ Teraz powinieneś mieć solidne zrozumienie, jak ładować obrazy TIFF i zapisyw
 
 ## Sekcja FAQ
 
-1. **Jaki jest główny powód zapisywania klatek TIFF jako plików PNG?**
-   - Idealne w sytuacjach wymagających analizy lub wyświetlania poszczególnych klatek, np. w obrazowaniu medycznym i zarządzaniu dokumentacją.
+**Jaki jest główny powód zapisywania klatek TIFF jako plików PNG?**  
+Idealne w sytuacjach wymagających analizy lub wyświetlania poszczególnych klatek, np. w obrazowaniu medycznym i zarządzaniu dokumentacją.
 
-2. **Jak efektywnie zarządzać dużymi plikami TIFF za pomocą Aspose.Imaging?**
-   - Użyj przetwarzania wsadowego i zoptymalizuj wykorzystanie pamięci, stosując metodę try-with-sources.
+**Jak efektywnie zarządzać dużymi plikami TIFF za pomocą Aspose.Imaging?**  
+Użyj przetwarzania wsadowego i zoptymalizuj wykorzystanie pamięci, stosując metodę try-with-sources.
 
-3. **Czy mogę dostosować jakość wyjściowego pliku PNG podczas zapisywania klatek?**
-   - Tak, dostosuj `PngOptions` ustawienia umożliwiające dokładne dostrojenie kompresji i jakości obrazu.
+**Czy mogę dostosować jakość wyjściowego pliku PNG podczas zapisywania klatek?**  
+Tak, dostosuj `PngOptions` ustawienia umożliwiające dokładne dostrojenie kompresji i jakości obrazu.
 
-4. **Czy można zautomatyzować wyodrębnianie klatek TIFF w przypadku dużej liczby plików?**
-   - Oczywiście, możesz utworzyć skrypt przetwarzania wsadowego, korzystając z rozbudowanych interfejsów API pakietu Aspose.Imaging.
+**Czy można zautomatyzować wyodrębnianie klatek TIFF w przypadku dużej liczby plików?**  
+Oczywiście, możesz utworzyć skrypt przetwarzania wsadowego, korzystając z rozbudowanych interfejsów API pakietu Aspose.Imaging.
 
-5. **Jak uzyskać tymczasową licencję na Aspose.Imaging?**
-   - Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) aby złożyć wniosek i szybko rozpocząć pracę.
+**Jak uzyskać tymczasową licencję na Aspose.Imaging?**  
+Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) aby złożyć wniosek i szybko rozpocząć pracę.
 
 ## Zasoby
 

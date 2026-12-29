@@ -155,20 +155,20 @@ image.save(outputPath, exportOptions);
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Imaging for Java？**
-   - 使用 Maven 或 Gradle 依賴項，或直接從發佈頁面下載。
+**如何安裝 Aspose.Imaging for Java？**  
+使用 Maven 或 Gradle 依賴項，或直接從發佈頁面下載。
 
-2. **我可以使用免費試用版來測試 Aspose.Imaging 嗎？**
-   - 是的，從免費試用開始，並考慮獲取臨時許可證以進行延長測試。
+**我可以使用免費試用版來測試 Aspose.Imaging 嗎？**  
+是的，從免費試用開始，並考慮獲取臨時許可證以進行延長測試。
 
-3. **相容於哪些版本的 JDK？**
-   - 建議使用 JDK 8 或更高版本。
+**相容於哪些版本的 JDK？**  
+建議使用 JDK 8 或更高版本。
 
-4. **如何在不影響影像品質的情況下修改元資料？**
-   - 元數據操作不會改變像素數據，確保影像品質保持不變。
+**如何在不影響影像品質的情況下修改元資料？**  
+元數據操作不會改變像素數據，確保影像品質保持不變。
 
-5. **如果遇到問題，我可以在哪裡找到支援？**
-   - 訪問 [Aspose.Imaging 論壇](https://forum.aspose.com/c/imaging/14) 尋求社區專家和 Aspose 員工的協助。
+**如果遇到問題，我可以在哪裡找到支援？**  
+訪問 [Aspose.Imaging 論壇](https://forum.aspose.com/c/imaging/14) 尋求社區專家和 Aspose 員工的協助。
 
 ## 資源
 

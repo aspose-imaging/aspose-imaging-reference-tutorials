@@ -109,22 +109,25 @@ A4: Aspose.Imaging for .NET 支持广泛的图像格式，包括 BMP、JPEG、PN
 
 A5: 当然！您可以从[此链接](https://releases.aspose.com/)免费获取 Aspose.Imaging for .NET 的试用版，看看是否满足您的需求。
 
-## 常见问答
+### Q6: 该库是否支持读取加密或受密码保护的 CDR 文件？
 
-**Q: 该库是否支持读取加密或受密码保护的 CDR 文件？**  
-A: 目前 Aspose.Imaging 不处理加密的 CorelDRAW 文件；您必须在加载前先解密。
+A6: 目前 Aspose.Imaging 不处理加密的 CorelDRAW 文件；您必须在加载前先解密。
 
-**Q: 我可以直接将加载的 CDR 图像转换为 PNG 吗？**  
-A: 可以——加载 CDR 后，调用 `image.Save("output.png", new PngOptions());` 即可。
+### Q7: 我可以直接将加载的 CDR 图像转换为 PNG 吗？
 
-**Q: 是否有办法列出 CDR 文件中的所有图层？**  
-A: Aspose.Imaging 通过 `VectorImage` 类公开矢量数据，您可以枚举图层和形状。
+A7: 可以——加载 CDR 后，调用 `image.Save("output.png", new PngOptions());` 即可。
 
-**Q: 大型 CDR 文件的内存使用情况如何？**  
-A: 库仅加载必要的栅格数据；但非常大的文件可能需要更大的堆内存。使用 `using` 语句确保正确释放。
+### Q8: 是否有办法列出 CDR 文件中的所有图层？
 
-**Q: 是否有加载 CDR 文件的性能基准？**  
-A: 在现代硬件上，文件大小至 10 MB 时的加载时间通常低于 200 ms。性能会随文件复杂度而变化。
+A8: Aspose.Imaging 通过 `VectorImage` 类公开矢量数据，您可以枚举图层和形状。
+
+### Q9: 大型 CDR 文件的内存使用情况如何？
+
+A9: 库仅加载必要的栅格数据；但非常大的文件可能需要更大的堆内存。使用 `using` 语句确保正确释放。
+
+### Q10: 是否有加载 CDR 文件的性能基准？
+
+A10: 在现代硬件上，文件大小至 10 MB 时的加载时间通常低于 200 ms。性能会随文件复杂度而变化。
 
 **最后更新：** 2026-02-12  
 **已测试版本：** Aspose.Imaging 24.12 for .NET  

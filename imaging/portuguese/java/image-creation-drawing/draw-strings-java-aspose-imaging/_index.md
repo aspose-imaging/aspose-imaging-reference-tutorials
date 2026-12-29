@@ -177,20 +177,20 @@ Agora você já sabe como desenhar strings com diferentes alinhamentos em imagen
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Imaging para Java?**
-   - Uma biblioteca para tarefas avançadas de processamento e manipulação de imagens em aplicativos Java.
+**O que é Aspose.Imaging para Java?**  
+Uma biblioteca para tarefas avançadas de processamento e manipulação de imagens em aplicativos Java.
 
-2. **Como altero o tamanho da fonte dinamicamente?**
-   - Use valores diferentes no `fontSizes` matriz para ajustar as dimensões do texto conforme necessário.
+**Como altero o tamanho da fonte dinamicamente?**  
+Use valores diferentes no `fontSizes` matriz para ajustar as dimensões do texto conforme necessário.
 
-3. **Posso usar fontes personalizadas com este código?**
-   - Sim, certifique-se de que suas fontes personalizadas estejam instaladas no sistema ou inclua-as nos recursos do seu projeto.
+**Posso usar fontes personalizadas com este código?**  
+Sim, certifique-se de que suas fontes personalizadas estejam instaladas no sistema ou inclua-as nos recursos do seu projeto.
 
-4. **E se a saída da minha imagem estiver desfocada?**
-   - Verifique as configurações de resolução da imagem e certifique-se de que as opções de renderização de alta qualidade estejam habilitadas.
+**E se a saída da minha imagem estiver desfocada?**  
+Verifique as configurações de resolução da imagem e certifique-se de que as opções de renderização de alta qualidade estejam habilitadas.
 
-5. **É possível alinhar o texto verticalmente também?**
-   - Embora este tutorial se concentre no alinhamento horizontal, explore `StringFormatFlags` para recursos adicionais de formatação.
+**É possível alinhar o texto verticalmente também?**  
+Embora este tutorial se concentre no alinhamento horizontal, explore `StringFormatFlags` para recursos adicionais de formatação.
 
 ## Recursos
 

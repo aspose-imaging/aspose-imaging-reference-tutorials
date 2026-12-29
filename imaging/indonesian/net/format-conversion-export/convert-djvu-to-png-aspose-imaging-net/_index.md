@@ -131,16 +131,21 @@ Anda telah menguasai pemuatan gambar DJVU dan mengonversi halamannya ke dalam fo
 **Panggilan untuk bertindak**Terapkan solusi ini dalam proyek Anda dan bagikan pengalaman atau pertanyaan Anda di forum komunitas!
 
 ## Bagian FAQ
-1. **Apa itu berkas DJVU?**
-   - Format untuk menyimpan dokumen yang dipindai dengan kompresi yang efisien dan penyimpanan multi-halaman.
-2. **Bisakah saya mengonversi seluruh dokumen DJVU ke PNG sekaligus?**
-   - Ya, dengan mengulangi semua halaman seperti yang ditunjukkan di atas.
-3. **Bagaimana saya dapat menyesuaikan kualitas keluaran file PNG?**
-   - Memodifikasi `PngOptions` properti seperti `CompressionLevel` Dan `ColorType`.
-4. **Bagaimana jika aplikasi saya perlu menangani format lain seperti PDF atau TIFF?**
-   - Aspose.Imaging mendukung berbagai format, termasuk PDF dan TIFF.
-5. **Di mana saya dapat menemukan dokumentasi yang lebih rinci tentang Aspose.Imaging untuk .NET?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/imaging/net/) untuk panduan lengkap dan referensi API.
+
+**Apa itu berkas DJVU?**  
+Format untuk menyimpan dokumen yang dipindai dengan kompresi yang efisien dan penyimpanan multi-halaman.
+
+**Bisakah saya mengonversi seluruh dokumen DJVU ke PNG sekaligus?**  
+Ya, dengan mengulangi semua halaman seperti yang ditunjukkan di atas.
+
+**Bagaimana saya dapat menyesuaikan kualitas keluaran file PNG?**  
+Memodifikasi `PngOptions` properti seperti `CompressionLevel` Dan `ColorType`.
+
+**Bagaimana jika aplikasi saya perlu menangani format lain seperti PDF atau TIFF?**  
+Aspose.Imaging mendukung berbagai format, termasuk PDF dan TIFF.
+
+**Di mana saya dapat menemukan dokumentasi yang lebih rinci tentang Aspose.Imaging untuk .NET?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/imaging/net/) untuk panduan lengkap dan referensi API.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi di [Dokumen Pencitraan Aspose](https://reference.aspose.com/imaging/net/).

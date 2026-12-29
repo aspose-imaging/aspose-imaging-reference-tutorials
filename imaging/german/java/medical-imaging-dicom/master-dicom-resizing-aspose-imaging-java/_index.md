@@ -153,20 +153,20 @@ Möchten Sie Ihre Fähigkeiten erweitern? Probieren Sie diese Techniken aus und 
 
 ## FAQ-Bereich
 
-1. **Was ist DICOM und warum sollte die Größe proportional geändert werden?**
-   - DICOM steht für Digital Imaging and Communications in Medicine und ist ein Standard für die Verarbeitung medizinischer Bilddaten. Durch die proportionale Größenanpassung bleibt das Bildformat erhalten, was für die diagnostische Genauigkeit entscheidend ist.
+**Was ist DICOM und warum sollte die Größe proportional geändert werden?**  
+DICOM steht für Digital Imaging and Communications in Medicine und ist ein Standard für die Verarbeitung medizinischer Bilddaten. Durch die proportionale Größenanpassung bleibt das Bildformat erhalten, was für die diagnostische Genauigkeit entscheidend ist.
 
-2. **Kann ich Aspose.Imaging mit anderen Java-Frameworks verwenden?**
-   - Ja, es kann in verschiedene Java-Projekte integriert werden, einschließlich Web- und Desktop-Anwendungen.
+**Kann ich Aspose.Imaging mit anderen Java-Frameworks verwenden?**  
+Ja, es kann in verschiedene Java-Projekte integriert werden, einschließlich Web- und Desktop-Anwendungen.
 
-3. **Welche Probleme treten häufig beim Laden von DICOM-Dateien auf?**
-   - Häufige Probleme sind falsche Dateipfade oder nicht unterstützte Formate. Stellen Sie sicher, dass Ihre Umgebung für die DICOM-Verarbeitung korrekt konfiguriert ist.
+**Welche Probleme treten häufig beim Laden von DICOM-Dateien auf?**  
+Häufige Probleme sind falsche Dateipfade oder nicht unterstützte Formate. Stellen Sie sicher, dass Ihre Umgebung für die DICOM-Verarbeitung korrekt konfiguriert ist.
 
-4. **Wie verarbeite ich große Bilder effizient in Java mit Aspose.Imaging?**
-   - Nutzen Sie effiziente Speicherverwaltungsverfahren und erwägen Sie, große Aufgaben in kleinere, überschaubare Teile aufzuteilen.
+**Wie verarbeite ich große Bilder effizient in Java mit Aspose.Imaging?**  
+Nutzen Sie effiziente Speicherverwaltungsverfahren und erwägen Sie, große Aufgaben in kleinere, überschaubare Teile aufzuteilen.
 
-5. **Fallen Lizenzgebühren für die Nutzung von Aspose.Imaging an?**
-   - Eine kostenlose Testversion ist verfügbar. Für die weitere Nutzung ist jedoch der Kauf einer Lizenz oder der Erwerb einer temporären Lizenz erforderlich.
+**Fallen Lizenzgebühren für die Nutzung von Aspose.Imaging an?**  
+Eine kostenlose Testversion ist verfügbar. Für die weitere Nutzung ist jedoch der Kauf einer Lizenz oder der Erwerb einer temporären Lizenz erforderlich.
 
 ## Ressourcen
 

@@ -137,20 +137,21 @@ Aspose.Imaging for .NET kullanarak görüntüleri gri tonlamalı JPEG'lere nası
 Daha derinlere dalmaya hazır mısınız? Bu teknikleri bugün uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Imaging kullanarak görüntüleri JPEG dışındaki formatlara dönüştürebilir miyim?**
-   Evet, Aspose.Imaging PNG, BMP, TIFF vb. gibi çeşitli resim formatlarını destekler.
 
-2. **Görüntü dönüştürme sırasında istisnaları nasıl ele alırım?**
-   Görüntü işleme kodunuzun etrafında try-catch bloklarını kullanarak daha iyi hata yönetimi sağlayın.
+**Aspose.Imaging kullanarak görüntüleri JPEG dışındaki formatlara dönüştürebilir miyim?**  
+Evet, Aspose.Imaging PNG, BMP, TIFF vb. gibi çeşitli resim formatlarını destekler.
 
-3. **Aspose.Imaging'i çalıştırmak için sistem gereksinimleri nelerdir?**
-   Yeterli bellek kaynağına sahip .NET Framework veya .NET Core'un yüklü olduğundan emin olun.
+**Görüntü dönüştürme sırasında istisnaları nasıl ele alırım?**  
+Görüntü işleme kodunuzun etrafında try-catch bloklarını kullanarak daha iyi hata yönetimi sağlayın.
 
-4. **Aspose.Imaging ticari bir ortamda kullanılabilir mi?**
-   Evet, lisans satın aldıktan sonra her türlü üretim ortamında kullanılabilir.
+**Aspose.Imaging'i çalıştırmak için sistem gereksinimleri nelerdir?**  
+Yeterli bellek kaynağına sahip .NET Framework veya .NET Core'un yüklü olduğundan emin olun.
 
-5. **Aspose.Imaging ile ilgili sorunların giderilmesine yönelik destek mevcut mu?**
-   Evet, yardım isteyebilirsiniz [Aspose forumları](https://forum.aspose.com/c/imaging/14).
+**Aspose.Imaging ticari bir ortamda kullanılabilir mi?**  
+Evet, lisans satın aldıktan sonra her türlü üretim ortamında kullanılabilir.
+
+**Aspose.Imaging ile ilgili sorunların giderilmesine yönelik destek mevcut mu?**  
+Evet, yardım isteyebilirsiniz [Aspose forumları](https://forum.aspose.com/c/imaging/14).
 
 ## Kaynaklar
 - **Belgeler:** https://reference.aspose.com/imaging/net/

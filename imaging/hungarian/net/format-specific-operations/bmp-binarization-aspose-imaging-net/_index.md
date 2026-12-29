@@ -149,16 +149,20 @@ Mostanra már alaposan ismernie kell a BMP képek binárissá tételének módj�
 
 ## GYIK szekció
 
-1. **Mi a Bradley-küszöb algoritmus?**
-   - Ez egy lokális binarizációs technika, amely a pixelek szomszédságán alapuló küszöbértékeket alkalmaz a jobb eredmények érdekében.
-2. **Használhatom az Aspose.Imaging-et más .NET verziókkal?**
-   - Igen, több .NET Framework és .NET Core verziót is támogat.
-3. **Hogyan kezeljem hatékonyan a nagy képfájlokat?**
-   - Fontolja meg a képek kisebb részletekben történő feldolgozását, vagy a hardveres erőforrások optimalizálását.
-4. **Milyen licencelési lehetőségek vannak az Aspose.Imaginghez?**
-   - A lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licenc, vagy a teljes licenc megvásárlása.
-5. **Hol találok dokumentációt a speciális funkciókról?**
-   - Látogatás [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/) átfogó útmutatókért és API-referenciákért.
+**Mi a Bradley-küszöb algoritmus?**  
+Ez egy lokális binarizációs technika, amely a pixelek szomszédságán alapuló küszöbértékeket alkalmaz a jobb eredmények érdekében.
+
+**Használhatom az Aspose.Imaging-et más .NET verziókkal?**  
+Igen, több .NET Framework és .NET Core verziót is támogat.
+
+**Hogyan kezeljem hatékonyan a nagy képfájlokat?**  
+Fontolja meg a képek kisebb részletekben történő feldolgozását, vagy a hardveres erőforrások optimalizálását.
+
+**Milyen licencelési lehetőségek vannak az Aspose.Imaginghez?**  
+A lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licenc, vagy a teljes licenc megvásárlása.
+
+**Hol találok dokumentációt a speciális funkciókról?**  
+Látogatás [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Imaging .NET dokumentáció](https://reference.aspose.com/imaging/net/)

@@ -164,16 +164,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara memuat, memotong, dan
 Langkah selanjutnya dapat mencakup bereksperimen dengan format gambar berbeda yang didukung oleh Aspose.Imaging atau mengoptimalkan alur kerja untuk kasus penggunaan tertentu seperti pembuatan laporan otomatis.
 
 ## Bagian FAQ
-1. **Apa itu berkas WMF?**
-   - Windows Metafile (WMF) adalah format grafik vektor yang digunakan terutama dalam aplikasi Microsoft Windows.
-2. **Bisakah saya memotong bentuk non-persegi panjang dengan Aspose.Imaging?**
-   - Aspose.Imaging mendukung pemotongan persegi panjang demi kesederhanaan, tetapi Anda dapat menutupi atau mengubah gambar setelah pemotongan.
-3. **Bagaimana cara menangani gambar besar tanpa kehabisan memori?**
-   - Memecah operasi menjadi tugas-tugas yang lebih kecil dan membuang objek dengan segera untuk mengelola sumber daya secara efektif.
-4. **Apakah Aspose.Imaging kompatibel dengan semua versi .NET?**
-   - Ya, ini didukung pada sebagian besar platform .NET modern, termasuk .NET Core dan .NET 5/6.
-5. **Apa saja pilihan rasterisasi dalam konversi gambar?**
-   - Pengaturan ini mengontrol bagaimana gambar vektor dirender ke format raster seperti PNG atau JPEG.
+
+**Apa itu berkas WMF?**  
+Windows Metafile (WMF) adalah format grafik vektor yang digunakan terutama dalam aplikasi Microsoft Windows.
+
+**Bisakah saya memotong bentuk non-persegi panjang dengan Aspose.Imaging?**  
+Aspose.Imaging mendukung pemotongan persegi panjang demi kesederhanaan, tetapi Anda dapat menutupi atau mengubah gambar setelah pemotongan.
+
+**Bagaimana cara menangani gambar besar tanpa kehabisan memori?**  
+Memecah operasi menjadi tugas-tugas yang lebih kecil dan membuang objek dengan segera untuk mengelola sumber daya secara efektif.
+
+**Apakah Aspose.Imaging kompatibel dengan semua versi .NET?**  
+Ya, ini didukung pada sebagian besar platform .NET modern, termasuk .NET Core dan .NET 5/6.
+
+**Apa saja pilihan rasterisasi dalam konversi gambar?**  
+Pengaturan ini mengontrol bagaimana gambar vektor dirender ke format raster seperti PNG atau JPEG.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Imaging untuk .NET](https://reference.aspose.com/imaging/net/)

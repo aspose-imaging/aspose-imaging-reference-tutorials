@@ -107,16 +107,22 @@ Vous savez maintenant comment redimensionner des images proportionnellement avec
 - Explorez l’intégration de ces techniques dans des projets plus vastes.
 Prêt à l'essayer ? Implémentez cette solution dans votre prochain projet !
 ## Section FAQ
-1. **Quel est le meilleur format d’image pour le redimensionnement proportionnel ?**
-   - JPEG et PNG sont des formats couramment utilisés en raison de leur équilibre entre qualité et taille de fichier.
-2. **Comment puis-je optimiser les performances lors du redimensionnement de plusieurs images ?**
-   - Envisagez d’utiliser des techniques de traitement par lots et des stratégies de mise en cache.
-3. **Aspose.Imaging prend-il en charge toutes les versions de .NET ?**
-   - Oui, il prend en charge une large gamme de frameworks .NET, garantissant la compatibilité avec la plupart des projets.
-4. **Aspose.Imaging peut-il gérer efficacement les fichiers image volumineux ?**
-   - Oui, sa gestion efficace de la mémoire permet de traiter les images volumineuses en douceur.
-5. **Quelles sont les erreurs courantes dans le redimensionnement proportionnel et comment puis-je les corriger ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects ou des formats non pris en charge ; assurez-vous que votre configuration est correcte pour un fonctionnement fluide.
+
+**Quel est le meilleur format d’image pour le redimensionnement proportionnel ?**  
+JPEG et PNG sont des formats couramment utilisés en raison de leur équilibre entre qualité et taille de fichier.
+
+**Comment puis-je optimiser les performances lors du redimensionnement de plusieurs images ?**  
+Envisagez d’utiliser des techniques de traitement par lots et des stratégies de mise en cache.
+
+**Aspose.Imaging prend-il en charge toutes les versions de .NET ?**  
+Oui, il prend en charge une large gamme de frameworks .NET, garantissant la compatibilité avec la plupart des projets.
+
+**Aspose.Imaging peut-il gérer efficacement les fichiers image volumineux ?**  
+Oui, sa gestion efficace de la mémoire permet de traiter les images volumineuses en douceur.
+
+**Quelles sont les erreurs courantes dans le redimensionnement proportionnel et comment puis-je les corriger ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects ou des formats non pris en charge ; assurez-vous que votre configuration est correcte pour un fonctionnement fluide.
+
 ## Ressources
 - [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - [Télécharger Aspose.Imaging](https://releases.aspose.com/imaging/net/)

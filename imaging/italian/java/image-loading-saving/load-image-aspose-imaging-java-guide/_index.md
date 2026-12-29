@@ -152,20 +152,20 @@ Vi invitiamo a provare a implementare questa soluzione ed esplorare le funzional
 
 ## Sezione FAQ (H2)
 
-**1. Qual è la versione minima di Java richiesta per Aspose.Imaging?**
-- Per utilizzare Aspose.Imaging per Java in modo efficace è necessario almeno Java 8.
+**1. Qual è la versione minima di Java richiesta per Aspose.Imaging?**  
+Per utilizzare Aspose.Imaging per Java in modo efficace è necessario almeno Java 8.
 
-**2. Come posso gestire le eccezioni quando il caricamento di un'immagine fallisce?**
-- Utilizza blocchi try-catch attorno al codice di caricamento delle immagini per catturare e rispondere a eventuali eccezioni.
+**2. Come posso gestire le eccezioni quando il caricamento di un'immagine fallisce?**  
+Utilizza blocchi try-catch attorno al codice di caricamento delle immagini per catturare e rispondere a eventuali eccezioni.
 
-**3. Posso caricare immagini da un URL utilizzando Aspose.Imaging?**
-- Sì, ma è necessario prima scaricare l'immagine poiché Aspose.Imaging opera sui percorsi dei file.
+**3. Posso caricare immagini da un URL utilizzando Aspose.Imaging?**  
+Sì, ma è necessario prima scaricare l'immagine poiché Aspose.Imaging opera sui percorsi dei file.
 
-**4. È supportato l'elaborazione batch di più immagini contemporaneamente?**
-- Sebbene il caricamento individuale sia semplice, si possono prendere in considerazione script o cicli personalizzati per gestire più file in modo efficiente.
+**4. È supportato l'elaborazione batch di più immagini contemporaneamente?**  
+Sebbene il caricamento individuale sia semplice, si possono prendere in considerazione script o cicli personalizzati per gestire più file in modo efficiente.
 
-**5. Dove posso trovare tutorial più avanzati su Aspose.Imaging?**
-- Visita [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/java/) per guide ed esempi completi.
+**5. Dove posso trovare tutorial più avanzati su Aspose.Imaging?**  
+Visita [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/java/) per guide ed esempi completi.
 
 ## Risorse
 

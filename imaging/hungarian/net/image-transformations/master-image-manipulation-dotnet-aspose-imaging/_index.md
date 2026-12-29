@@ -217,11 +217,14 @@ Fedezze fel az Aspose.Imaging további funkcióit, vagy integrálja más könyvt
 
 ## GYIK szekció
 
-1. **Mi az RLE4 tömörítés?**  
-   - Az RLE4 (Run-Length Encoding) a képeket a fájlméret csökkentésével tömöríti a minőség feláldozása nélkül, ami ideális 16 színű palettákhoz.
-2. **Ingyenesen használhatom az Aspose.Imaging-et?**  
-   - Igen, ingyenes próbaverzióval vagy ideiglenes licenccel kezdheti az összes funkció felfedezését.
-3. **Hogyan kezelhetem a BMP-től eltérő képformátumokat?**  
-   - Az Aspose.Imaging számos formátumot támogat; lásd: [Az Aspose dokumentációja](https://reference.aspose.com/imaging/net/) konkrét módszerekhez.
-4. **Alkalmas az RLE4 tömörítés nagy felbontású képekhez?**  
-   - Leginkább korlátozott színpalettájú képekhez, például ikonokhoz vagy diagramokhoz ajánlott.
+**Mi az RLE4 tömörítés?**  
+Az RLE4 (Run-Length Encoding) a képeket a fájlméret csökkentésével tömöríti a minőség feláldozása nélkül, ami ideális 16 színű palettákhoz.
+
+**Ingyenesen használhatom az Aspose.Imaging-et?**  
+Igen, ingyenes próbaverzióval vagy ideiglenes licenccel kezdheti az összes funkció felfedezését.
+
+**Hogyan kezelhetem a BMP-től eltérő képformátumokat?**  
+Az Aspose.Imaging számos formátumot támogat; lásd: [Az Aspose dokumentációja](https://reference.aspose.com/imaging/net/) konkrét módszerekhez.
+
+**Alkalmas az RLE4 tömörítés nagy felbontású képekhez?**  
+Leginkább korlátozott színpalettájú képekhez, például ikonokhoz vagy diagramokhoz ajánlott.

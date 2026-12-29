@@ -181,20 +181,20 @@ Aspose.Imaging for Java가 매우 유용하게 활용될 수 있는 몇 가지 �
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Imaging을 어떻게 설치하나요?**
-   - Maven/Gradle 종속성을 추가하거나 다음에서 직접 다운로드하세요. [릴리스 페이지](https://releases.aspose.com/imaging/java/).
+**Java용 Aspose.Imaging을 어떻게 설치하나요?**  
+Maven/Gradle 종속성을 추가하거나 다음에서 직접 다운로드하세요. [릴리스 페이지](https://releases.aspose.com/imaging/java/).
 
-2. **Aspose.Imaging을 상업용 프로젝트에 사용할 수 있나요?**
-   - 네, 하지만 라이센스를 구매해야 합니다.
+**Aspose.Imaging을 상업용 프로젝트에 사용할 수 있나요?**  
+네, 하지만 라이센스를 구매해야 합니다.
 
-3. **Aspose.Imaging은 모든 Java 버전과 호환됩니까?**
-   - 일반적으로 최신 JDK와 호환됩니다. 특정 요구 사항에 대한 내용은 설명서를 확인하세요.
+**Aspose.Imaging은 모든 Java 버전과 호환됩니까?**  
+일반적으로 최신 JDK와 호환됩니다. 특정 요구 사항에 대한 내용은 설명서를 확인하세요.
 
-4. **Aspose.Imaging은 어떤 파일 형식을 지원하나요?**
-   - JPEG, PNG, TIFF 등 50개 이상의 이미지 형식을 지원합니다.
+**Aspose.Imaging은 어떤 파일 형식을 지원하나요?**  
+JPEG, PNG, TIFF 등 50개 이상의 이미지 형식을 지원합니다.
 
-5. **문제가 발생하면 어떻게 도움을 받을 수 있나요?**
-   - 방문하다 [Aspose 포럼](https://forum.aspose.com/c/imaging/14) 지원과 지역 사회 조언을 받으세요.
+**문제가 발생하면 어떻게 도움을 받을 수 있나요?**  
+방문하다 [Aspose 포럼](https://forum.aspose.com/c/imaging/14) 지원과 지역 사회 조언을 받으세요.
 
 ## 자원
 

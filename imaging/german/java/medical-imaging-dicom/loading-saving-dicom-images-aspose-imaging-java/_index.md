@@ -181,20 +181,20 @@ Experimentieren Sie mit verschiedenen Bildformaten und erkunden Sie zusätzliche
 
 ## FAQ-Bereich
 
-**F1: Kann ich Aspose.Imaging für andere Bildformate verwenden?**
-- Ja, Aspose.Imaging unterstützt eine breite Palette von Bildformaten über DICOM und PNG hinaus.
+**F1: Kann ich Aspose.Imaging für andere Bildformate verwenden?**  
+Ja, Aspose.Imaging unterstützt eine breite Palette von Bildformaten über DICOM und PNG hinaus.
 
-**F2: Wie gehe ich mit Fehlern beim Laden von Bildern um?**
-- Verwenden Sie Try-Catch-Blöcke, um Ausnahmen während des Bildladevorgangs effektiv zu verwalten.
+**F2: Wie gehe ich mit Fehlern beim Laden von Bildern um?**  
+Verwenden Sie Try-Catch-Blöcke, um Ausnahmen während des Bildladevorgangs effektiv zu verwalten.
 
-**F3: Gibt es Unterstützung für die Stapelverarbeitung von DICOM-Dateien?**
-- Die Stapelverarbeitung kann durch Iteration über ein Verzeichnis mit DICOM-Dateien mithilfe standardmäßiger Java-Dateiverwaltungstechniken implementiert werden.
+**F3: Gibt es Unterstützung für die Stapelverarbeitung von DICOM-Dateien?**  
+Die Stapelverarbeitung kann durch Iteration über ein Verzeichnis mit DICOM-Dateien mithilfe standardmäßiger Java-Dateiverwaltungstechniken implementiert werden.
 
-**F4: Wie hoch sind die Lizenzkosten für Aspose.Imaging?**
-- Lizenzdetails und Preisinformationen finden Sie auf der [Aspose-Kaufseite](https://purchase.aspose.com/buy).
+**F4: Wie hoch sind die Lizenzkosten für Aspose.Imaging?**  
+Lizenzdetails und Preisinformationen finden Sie auf der [Aspose-Kaufseite](https://purchase.aspose.com/buy).
 
-**F5: Gibt es Systemanforderungen für die Ausführung von Aspose.Imaging?**
-- Stellen Sie sicher, dass Sie ein kompatibles JDK installiert haben. Es gibt keine spezifischen Betriebssystembeschränkungen, sodass es plattformübergreifend einsetzbar ist.
+**F5: Gibt es Systemanforderungen für die Ausführung von Aspose.Imaging?**  
+Stellen Sie sicher, dass Sie ein kompatibles JDK installiert haben. Es gibt keine spezifischen Betriebssystembeschränkungen, sodass es plattformübergreifend einsetzbar ist.
 
 ## Ressourcen
 

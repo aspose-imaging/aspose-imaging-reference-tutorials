@@ -105,16 +105,22 @@ File.Delete(Path.Combine(dataDir, "output.png"));
 通过本教程，您学习了如何使用 Aspose.Imaging for .NET 加载和保存 DICOM 图像。这些功能在医疗保健应用中尤其有用，可以实现更灵活的图像处理。
 为了进一步探索，请考虑深入了解 Aspose.Imaging 库提供的其他功能，例如图像处理或压缩技术。
 ## 常见问题解答部分
-**问题1：如何有效地处理大型DICOM文件？**  
-A1：使用内存高效的方法和流处理来有效地管理资源。
-**问题2：我可以使用 Aspose.Imaging 转换其他医学图像格式吗？**  
-A2：是的，该库支持除 DICOM 之外的多种图像格式。
-**Q3：加载图片时常见的错误有哪些？**  
-A3：典型问题包括文件路径错误和缺少依赖项。请确保您的设置正确。
-**Q4：如何进一步优化大规模应用的性能？**  
-A4：考虑使用异步处理并优化.NET垃圾收集器设置。
-**问题5：Aspose.Imaging 是否支持基于云的环境？**  
-A5：是的，Aspose.Imaging 支持云环境，允许集成到各种 SaaS 平台。
+
+**如何有效地处理大型DICOM文件？**  
+A: 使用内存高效的方法和流处理来有效地管理资源。
+
+**我可以使用 Aspose.Imaging 转换其他医学图像格式吗？**  
+A: 是的，该库支持除 DICOM 之外的多种图像格式。
+
+**加载图片时常见的错误有哪些？**  
+A: 典型问题包括文件路径错误和缺少依赖项。请确保您的设置正确。
+
+**如何进一步优化大规模应用的性能？**  
+A: 考虑使用异步处理并优化.NET垃圾收集器设置。
+
+**Aspose.Imaging 是否支持基于云的环境？**  
+A: 是的，Aspose.Imaging 支持云环境，允许集成到各种 SaaS 平台。
+
 ## 资源
 - [Aspose.Imaging 文档](https://reference.aspose.com/imaging/net/)
 - [下载 Aspose.Imaging](https://releases.aspose.com/imaging/net/)

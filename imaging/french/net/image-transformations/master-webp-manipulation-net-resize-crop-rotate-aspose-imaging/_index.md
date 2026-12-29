@@ -194,16 +194,20 @@ Implémentez ces solutions dans vos projets dès aujourd’hui !
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Imaging pour .NET ?**
-   - Utilisez l’interface de ligne de commande .NET, la console du gestionnaire de packages ou l’interface utilisateur du gestionnaire de packages NuGet comme indiqué ci-dessus.
-2. **Puis-je redimensionner les images sans perdre en qualité ?**
-   - Oui, l’utilisation de méthodes de rééchantillonnage de haute qualité garantit une perte minimale de qualité d’image.
-3. **Quels formats de fichiers Aspose.Imaging prend-il en charge ?**
-   - Il prend en charge une large gamme de formats, notamment WebP, JPEG, PNG, etc.
-4. **Comment obtenir une licence d'essai gratuite pour Aspose.Imaging ?**
-   - Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) demander un permis temporaire.
-5. **Est-il possible d'automatiser le traitement d'images en mode batch ?**
-   - Oui, vous pouvez traiter plusieurs images par programmation en parcourant les fichiers et en appliquant des transformations.
+**Comment installer Aspose.Imaging pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET, la console du gestionnaire de packages ou l’interface utilisateur du gestionnaire de packages NuGet comme indiqué ci-dessus.
+
+**Puis-je redimensionner les images sans perdre en qualité ?**  
+Oui, l’utilisation de méthodes de rééchantillonnage de haute qualité garantit une perte minimale de qualité d’image.
+
+**Quels formats de fichiers Aspose.Imaging prend-il en charge ?**  
+Il prend en charge une large gamme de formats, notamment WebP, JPEG, PNG, etc.
+
+**Comment obtenir une licence d'essai gratuite pour Aspose.Imaging ?**  
+Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) demander un permis temporaire.
+
+**Est-il possible d'automatiser le traitement d'images en mode batch ?**  
+Oui, vous pouvez traiter plusieurs images par programmation en parcourant les fichiers et en appliquant des transformations.
 
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/)

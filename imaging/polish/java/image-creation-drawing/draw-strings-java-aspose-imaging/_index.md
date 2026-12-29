@@ -177,20 +177,20 @@ Teraz masz wiedzę, jak rysować ciągi znaków z różnymi wyrównaniami na obr
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Imaging dla Java?**
-   - Biblioteka do zaawansowanych zadań przetwarzania i manipulacji obrazami w aplikacjach Java.
+**Czym jest Aspose.Imaging dla Java?**  
+Biblioteka do zaawansowanych zadań przetwarzania i manipulacji obrazami w aplikacjach Java.
 
-2. **Jak dynamicznie zmienić rozmiar czcionki?**
-   - Użyj różnych wartości w `fontSizes` tablica umożliwiająca dostosowanie wymiarów tekstu według potrzeb.
+**Jak dynamicznie zmienić rozmiar czcionki?**  
+Użyj różnych wartości w `fontSizes` tablica umożliwiająca dostosowanie wymiarów tekstu według potrzeb.
 
-3. **Czy mogę używać niestandardowych czcionek z tym kodem?**
-   - Tak, upewnij się, że Twoje niestandardowe czcionki są zainstalowane w systemie lub uwzględnij je w zasobach projektu.
+**Czy mogę używać niestandardowych czcionek z tym kodem?**  
+Tak, upewnij się, że Twoje niestandardowe czcionki są zainstalowane w systemie lub uwzględnij je w zasobach projektu.
 
-4. **Co zrobić, jeśli uzyskany obraz jest rozmazany?**
-   - Sprawdź ustawienia rozdzielczości obrazu i upewnij się, że włączone są opcje renderowania wysokiej jakości.
+**Co zrobić, jeśli uzyskany obraz jest rozmazany?**  
+Sprawdź ustawienia rozdzielczości obrazu i upewnij się, że włączone są opcje renderowania wysokiej jakości.
 
-5. **Czy można wyrównać tekst również w pionie?**
-   - Chociaż ten samouczek koncentruje się na wyrównaniu poziomym, zapoznaj się z `StringFormatFlags` aby uzyskać dodatkowe możliwości formatowania.
+**Czy można wyrównać tekst również w pionie?**  
+Chociaż ten samouczek koncentruje się na wyrównaniu poziomym, zapoznaj się z `StringFormatFlags` aby uzyskać dodatkowe możliwości formatowania.
 
 ## Zasoby
 

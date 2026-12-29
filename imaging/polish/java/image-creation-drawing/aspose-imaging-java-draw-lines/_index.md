@@ -207,20 +207,20 @@ W tym samouczku przyjrzeliśmy się, jak skonfigurować opcje bitmapy i rysować
 
 ## Sekcja FAQ
 
-1. **Jaki jest cel ustawiania liczby bitów na piksel w opcjach mapy bitowej?**
-   - Definiuje głębię i jakość kolorów, umożliwiając uzyskanie bogatszych obrazów z przezroczystością alfa po ustawieniu na 32.
+**Jaki jest cel ustawiania liczby bitów na piksel w opcjach mapy bitowej?**  
+Definiuje głębię i jakość kolorów, umożliwiając uzyskanie bogatszych obrazów z przezroczystością alfa po ustawieniu na 32.
 
-2. **Jak mogę zoptymalizować wydajność rysując wiele linii?**
-   - Używać `beginUpdate()` przed rozpoczęciem i `endUpdate()` po zakończeniu operacji rysowania.
+**Jak mogę zoptymalizować wydajność rysując wiele linii?**  
+Używać `beginUpdate()` przed rozpoczęciem i `endUpdate()` po zakończeniu operacji rysowania.
 
-3. **Jakie znaczenie ma używanie różnych pędzli w rysunkach liniowych?**
-   - Pędzle umożliwiają dostosowanie stylu, np. jednolite lub wzorzyste wypełnienie linii.
+**Jakie znaczenie ma używanie różnych pędzli w rysunkach liniowych?**  
+Pędzle umożliwiają dostosowanie stylu, np. jednolite lub wzorzyste wypełnienie linii.
 
-4. **Czy mogę zintegrować Aspose.Imaging z innymi bibliotekami Java?**
-   - Tak, można go bezproblemowo zintegrować z projektami wykorzystującymi popularne frameworki i biblioteki Java.
+**Czy mogę zintegrować Aspose.Imaging z innymi bibliotekami Java?**  
+Tak, można go bezproblemowo zintegrować z projektami wykorzystującymi popularne frameworki i biblioteki Java.
 
-5. **Jak rozwiązywać problemy występujące podczas zapisywania obrazu?**
-   - Upewnij się, że katalog wyjściowy jest poprawnie określony i zapisywalny. Sprawdź, czy nie ma żadnych wyjątków podczas operacji zapisywania.
+**Jak rozwiązywać problemy występujące podczas zapisywania obrazu?**  
+Upewnij się, że katalog wyjściowy jest poprawnie określony i zapisywalny. Sprawdź, czy nie ma żadnych wyjątków podczas operacji zapisywania.
 
 ## Zasoby
 

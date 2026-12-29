@@ -165,20 +165,20 @@ Ahora dispones de un flujo de trabajo completo y listo para producción para **c
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la mejor manera de manejar archivos PNG grandes en Java?**  
-   Utiliza opciones de streaming y procesa las imágenes en segmentos más pequeños si es necesario.  
+**¿Cuál es la mejor manera de manejar archivos PNG grandes en Java?**  
+Utiliza opciones de streaming y procesa las imágenes en segmentos más pequeños si es necesario.  
 
-2. **¿Puedo modificar otras propiedades además de la profundidad de bits con Aspose.Imaging?**  
-   Sí, puedes ajustar la resolución, perfiles de color, metadatos y más.  
+**¿Puedo modificar otras propiedades además de la profundidad de bits con Aspose.Imaging?**  
+Sí, puedes ajustar la resolución, perfiles de color, metadatos y más.  
 
-3. **¿Cómo soluciono problemas comunes al procesar imágenes en Java?**  
-   Verifica las rutas de los archivos, asegura que la versión de la biblioteca coincida con tu entorno de ejecución y consulta la documentación oficial para códigos de error.  
+**¿Cómo soluciono problemas comunes al procesar imágenes en Java?**  
+Verifica las rutas de los archivos, asegura que la versión de la biblioteca coincida con tu entorno de ejecución y consulta la documentación oficial para códigos de error.  
 
-4. **¿Hay algún costo al usar Aspose.Imaging para Java?**  
-   Hay una prueba gratuita disponible; las opciones de compra se detallan en el [sitio web de Aspose](https://purchase.aspose.com/buy).  
+**¿Hay algún costo al usar Aspose.Imaging para Java?**  
+Hay una prueba gratuita disponible; las opciones de compra se detallan en el [sitio web de Aspose](https://purchase.aspose.com/buy).  
 
-5. **¿Qué hago si mis modificaciones de imagen no son visibles?**  
-   Confirma que la imagen se está guardando en la ubicación esperada y que estás abriendo el archivo recién guardado.  
+**¿Qué hago si mis modificaciones de imagen no son visibles?**  
+Confirma que la imagen se está guardando en la ubicación esperada y que estás abriendo el archivo recién guardado.  
 
 ## Recursos
 

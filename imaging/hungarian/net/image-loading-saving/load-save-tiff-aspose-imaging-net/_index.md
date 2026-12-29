@@ -135,16 +135,21 @@ Most már megtanultad, hogyan használd ki a **Aspose.Imaging .NET-hez** TIFF k�
 Kísérletezz az Aspose.Imaging által támogatott különböző képformátumokkal, vagy merülj el mélyebben a fejlett funkcióiban, mint például a képtranszformáció és a metaadatok kezelése.
 
 ## GYIK szekció
-1. **Mi az Aspose.Imaging .NET-hez?**
-   - Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára a képek hatékony kezelését a .NET alkalmazásokban.
-2. **Hogyan kezelhetek nagy TIFF fájlokat ezzel a könyvtárral?**
-   - Használja a könyvtár által biztosított streamelési módszereket a nagy képek hatékony feldolgozásához.
-3. **Módosíthatom a kép metaadatait az Aspose.Imaging segítségével?**
-   - Igen, átfogó lehetőségeket kínál a metaadatok olvasására és szerkesztésére.
-4. **A TIFF-en kívül más képformátumokat is támogatnak?**
-   - Abszolút! Az Aspose.Imaging számos formátumot támogat, beleértve a JPEG, PNG, BMP és egyebeket.
-5. **Milyen licenckövetelmények vonatkoznak az Aspose.Imaging használatára?**
-   - Ideiglenes licenc áll rendelkezésre kiértékelési célokra, a teljes használathoz pedig licenc vásárlása szükséges.
+
+**Mi az Aspose.Imaging .NET-hez?**  
+Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára a képek hatékony kezelését a .NET alkalmazásokban.
+
+**Hogyan kezelhetek nagy TIFF fájlokat ezzel a könyvtárral?**  
+Használja a könyvtár által biztosított streamelési módszereket a nagy képek hatékony feldolgozásához.
+
+**Módosíthatom a kép metaadatait az Aspose.Imaging segítségével?**  
+Igen, átfogó lehetőségeket kínál a metaadatok olvasására és szerkesztésére.
+
+**A TIFF-en kívül más képformátumokat is támogatnak?**  
+Abszolút! Az Aspose.Imaging számos formátumot támogat, beleértve a JPEG, PNG, BMP és egyebeket.
+
+**Milyen licenckövetelmények vonatkoznak az Aspose.Imaging használatára?**  
+Ideiglenes licenc áll rendelkezésre kiértékelési célokra, a teljes használathoz pedig licenc vásárlása szükséges.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Imaging .NET dokumentáció](https://reference.aspose.com/imaging/net/)

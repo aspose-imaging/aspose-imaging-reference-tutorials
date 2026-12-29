@@ -110,16 +110,21 @@ Sikeresen megtanultad, hogyan konvertálhatsz egy WMF fájlt PNG formátumba az 
 **Cselekvésre ösztönzés:** Próbáld meg megvalósítani ezt a megoldást a következő projektedben! Oszd meg az eredményeidet és kérdéseidet a [Aspose fórum](https://forum.aspose.com/c/imaging/14).
 
 ## GYIK szekció
-1. **Mi az a WMF fájl?**
-   - A Windows Metafile (WMF) egy grafikus formátum vektoros adatok tárolására, amelyet gyakran használnak régi alkalmazásokban.
-2. **Konvertálhatok más képformátumokat az Aspose.Imaging segítségével?**
-   - Igen, az Aspose.Imaging számos formátumot támogat, beleértve a JPEG, TIFF és BMP fájlokat.
-3. **Van-e korlátozás a feldolgozható képek méretére vonatkozóan?**
-   - Bár nincsenek szigorú korlátok, a nagy képek gondos memóriakezelést igényelhetnek.
-4. **Mi van, ha a konvertált PNG fájlom másképp néz ki, mint az eredeti WMF fájl?**
-   - Ellenőrizze a raszterizálási beállításokat; győződjön meg arról, hogy a háttérszín és a méretek megfelelően vannak konfigurálva.
-5. **Hogyan kezeljem a kereskedelmi célú felhasználás licencelését?**
-   - Vásároljon licencet a következőn keresztül: [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) teljes hozzáférésért és támogatásért.
+
+**Mi az a WMF fájl?**  
+A Windows Metafile (WMF) egy grafikus formátum vektoros adatok tárolására, amelyet gyakran használnak régi alkalmazásokban.
+
+**Konvertálhatok más képformátumokat az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging számos formátumot támogat, beleértve a JPEG, TIFF és BMP fájlokat.
+
+**Van-e korlátozás a feldolgozható képek méretére vonatkozóan?**  
+Bár nincsenek szigorú korlátok, a nagy képek gondos memóriakezelést igényelhetnek.
+
+**Mi van, ha a konvertált PNG fájlom másképp néz ki, mint az eredeti WMF fájl?**  
+Ellenőrizze a raszterizálási beállításokat; győződjön meg arról, hogy a háttérszín és a méretek megfelelően vannak konfigurálva.
+
+**Hogyan kezeljem a kereskedelmi célú felhasználás licencelését?**  
+Vásároljon licencet a következőn keresztül: [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) teljes hozzáférésért és támogatásért.
 
 ## Erőforrás
 - **Dokumentáció:** Fedezze fel az átfogó útmutatót a következő címen: [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/).

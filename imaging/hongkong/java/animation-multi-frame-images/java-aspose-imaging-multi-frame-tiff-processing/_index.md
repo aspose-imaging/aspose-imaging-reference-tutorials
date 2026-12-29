@@ -168,22 +168,6 @@ You’ve now learned how to **convert TIFF to JPEG** in Java, extract each frame
 ### 後續步驟
 Explore more capabilities—such as resizing, cropping, or applying filters—by visiting the [official documentation](https://reference.aspose.com/imaging/java/). Experiment with other output formats (PNG, BMP) to broaden your toolkit.
 
-## 常見問答
-- **What is a multi‑frame TIFF?**  
-  A multi‑frame TIFF contains multiple images within a single file, often used for storing sequences like scans or animations.  
-
-- **Can I convert other image formats using Aspose.Imaging?**  
-  Yes, Aspose.Imaging supports PNG, BMP, GIF, and many more formats.  
-
-- **What are the system requirements for running Aspose.Imaging?**  
-  Ensure you have Java installed and your IDE is configured to use Maven or Gradle as needed.  
-
-- **How do I handle large TIFF files?**  
-  Utilize try‑with‑resources for memory management and process images in chunks if necessary.  
-
-- **Is there support for additional image manipulations with Aspose.Imaging?**  
-  Absolutely—you can resize, crop, filter, and more.
-
 ## 常見問題
 
 **Q: Does the Maven dependency include native libraries?**  
@@ -200,6 +184,21 @@ A: Each `TiffFrame` exposes a `getMetadata()` method that returns EXIF and other
 
 **Q: What if the TIFF uses compression (LZW, CCITT)?**  
 A: Aspose.Imaging automatically decompresses supported TIFF compression schemes during load.
+
+- **What is a multi‑frame TIFF?**  
+  A multi‑frame TIFF contains multiple images within a single file, often used for storing sequences like scans or animations.  
+
+- **Can I convert other image formats using Aspose.Imaging?**  
+  Yes, Aspose.Imaging supports PNG, BMP, GIF, and many more formats.  
+
+- **What are the system requirements for running Aspose.Imaging?**  
+  Ensure you have Java installed and your IDE is configured to use Maven or Gradle as needed.  
+
+- **How do I handle large TIFF files?**  
+  Utilize try‑with‑resources for memory management and process images in chunks if necessary.  
+
+- **Is there support for additional image manipulations with Aspose.Imaging?**  
+  Absolutely—you can resize, crop, filter, and more.
 
 ## 資源
 - [Aspose.Imaging 文件說明](https://reference.aspose.com/imaging/java/)  

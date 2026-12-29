@@ -128,16 +128,21 @@ Neste tutorial, você aprendeu a configurar e usar o Aspose.Imaging para convert
 Explore recursos adicionais do Aspose.Imaging ou integre outras técnicas de processamento de imagem para ampliar os recursos do seu aplicativo.
 
 ## Seção de perguntas frequentes
-1. **Qual é a melhor maneira de lidar com arquivos DICOM grandes com o Aspose.Imaging?**
-   - Utilize técnicas de streaming e processamento em lote com eficiência de memória.
-2. **Posso converter imagens para outros formatos além de BMP?**
-   - Sim, o Aspose.Imaging suporta vários formatos de saída, como JPEG e PNG.
-3. **Como soluciono problemas durante a conversão de imagens?**
-   - Verifique os caminhos dos arquivos, certifique-se de que a versão correta da biblioteca esteja sendo usada e consulte [Fórum de suporte da Aspose](https://forum.aspose.com/c/imaging/14).
-4. **O Aspose.Imaging é adequado para aplicações em tempo real?**
-   - Embora robusto, considere otimizações de desempenho para necessidades de processamento em tempo real.
-5. **Quais são alguns casos de uso comuns para conversão de escala de cinza DICOM?**
-   - Pesquisa médica, gerenciamento de dados de pacientes e plataformas de telemedicina se beneficiam do processamento simplificado de imagens.
+
+**Qual é a melhor maneira de lidar com arquivos DICOM grandes com o Aspose.Imaging?**  
+Utilize técnicas de streaming e processamento em lote com eficiência de memória.
+
+**Posso converter imagens para outros formatos além de BMP?**  
+Sim, o Aspose.Imaging suporta vários formatos de saída, como JPEG e PNG.
+
+**Como soluciono problemas durante a conversão de imagens?**  
+Verifique os caminhos dos arquivos, certifique-se de que a versão correta da biblioteca esteja sendo usada e consulte [Fórum de suporte da Aspose](https://forum.aspose.com/c/imaging/14).
+
+**O Aspose.Imaging é adequado para aplicações em tempo real?**  
+Embora robusto, considere otimizações de desempenho para necessidades de processamento em tempo real.
+
+**Quais são alguns casos de uso comuns para conversão de escala de cinza DICOM?**  
+Pesquisa médica, gerenciamento de dados de pacientes e plataformas de telemedicina se beneficiam do processamento simplificado de imagens.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/imaging/net/)

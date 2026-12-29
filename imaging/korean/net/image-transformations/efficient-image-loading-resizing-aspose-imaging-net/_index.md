@@ -188,9 +188,12 @@ imageHeight.Save(outputDirHeight + "/ResizeHeight_out.png");
 사용해 볼 준비가 되셨나요? 지금 바로 프로젝트에 이 솔루션을 구현해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Imaging for .NET은 무엇에 사용되나요?**
-   - .NET 애플리케이션 내에서 다양한 형식의 이미지를 로드, 처리, 저장하기 위한 라이브러리입니다.
-2. **Aspose.Imaging을 사용하면 품질을 손상시키지 않고 이미지 크기를 조정할 수 있나요?**
-   - 네, 필요에 따라 Lanczos나 Nearest Neighbor와 같은 적절한 리샘플링 방법을 선택하면 됩니다.
-3. **.NET에 Aspose.Imaging을 사용하는 데 비용이 발생합니까?**
-   - 무료 체험판을 제공하지만, 장기간 사용하려면 해당 웹사이트에서 라이선스를 구매해야 합니다.
+
+**Aspose.Imaging for .NET은 무엇에 사용되나요?**  
+.NET 애플리케이션 내에서 다양한 형식의 이미지를 로드, 처리, 저장하기 위한 라이브러리입니다.
+
+**Aspose.Imaging을 사용하면 품질을 손상시키지 않고 이미지 크기를 조정할 수 있나요?**  
+네, 필요에 따라 Lanczos나 Nearest Neighbor와 같은 적절한 리샘플링 방법을 선택하면 됩니다.
+
+**.NET에 Aspose.Imaging을 사용하는 데 비용이 발생합니까?**  
+무료 체험판을 제공하지만, 장기간 사용하려면 해당 웹사이트에서 라이선스를 구매해야 합니다.

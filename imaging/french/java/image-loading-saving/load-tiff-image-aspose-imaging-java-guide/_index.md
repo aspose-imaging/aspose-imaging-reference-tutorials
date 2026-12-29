@@ -169,20 +169,20 @@ Dans les prochaines étapes, essayez d’intégrer cette fonctionnalité dans un
 
 ## Section FAQ
 
-1. **Puis-je traiter des fichiers TIFF de plus de 4 Go avec Aspose.Imaging ?**
-   - Oui, Aspose.Imaging est conçu pour gérer efficacement les fichiers volumineux.
+**Puis-je traiter des fichiers TIFF de plus de 4 Go avec Aspose.Imaging ?**  
+Oui, Aspose.Imaging est conçu pour gérer efficacement les fichiers volumineux.
 
-2. **Y a-t-il un coût associé à l’utilisation d’Aspose.Imaging ?**
-   - Bien que la bibliothèque propose un essai gratuit, l'utilisation continue au-delà de la période d'essai nécessite l'achat d'une licence.
+**Y a-t-il un coût associé à l’utilisation d’Aspose.Imaging ?**  
+Bien que la bibliothèque propose un essai gratuit, l'utilisation continue au-delà de la période d'essai nécessite l'achat d'une licence.
 
-3. **Comment résoudre les erreurs lors du chargement d’images TIFF ?**
-   - Assurez-vous que le chemin d'accès à votre fichier est correct et que toutes les dépendances sont correctement installées. Vérifiez les éventuelles exceptions générées lors de l'exécution.
+**Comment résoudre les erreurs lors du chargement d’images TIFF ?**  
+Assurez-vous que le chemin d'accès à votre fichier est correct et que toutes les dépendances sont correctement installées. Vérifiez les éventuelles exceptions générées lors de l'exécution.
 
-4. **Aspose.Imaging peut-il gérer d’autres formats d’image en plus du TIFF ?**
-   - Absolument ! Aspose.Imaging prend en charge une large gamme de formats d'image, notamment JPEG, PNG, BMP, etc.
+**Aspose.Imaging peut-il gérer d’autres formats d’image en plus du TIFF ?**  
+Absolument ! Aspose.Imaging prend en charge une large gamme de formats d'image, notamment JPEG, PNG, BMP, etc.
 
-5. **Quelle est la configuration système requise pour utiliser Aspose.Imaging en Java ?**
-   - Un JDK compatible est requis, ainsi qu'un IDE ou des outils de ligne de commande pour exécuter vos applications Java.
+**Quelle est la configuration système requise pour utiliser Aspose.Imaging en Java ?**  
+Un JDK compatible est requis, ainsi qu'un IDE ou des outils de ligne de commande pour exécuter vos applications Java.
 
 ## Ressources
 

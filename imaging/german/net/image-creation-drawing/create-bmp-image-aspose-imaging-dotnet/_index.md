@@ -120,16 +120,21 @@ Entdecken Sie zusätzliche Funktionen von Aspose.Imaging, indem Sie die [Dokumen
 **Aufruf zum Handeln:** Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren, um Bildverarbeitungsaufgaben zu optimieren!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Imaging für .NET?**
-   - Eine Bibliothek, die erweiterte Bildverarbeitungsfunktionen bietet.
-2. **Wie installiere ich Aspose.Imaging?**
-   - Installieren Sie über den NuGet-Paket-Manager oder mithilfe der .NET-CLI, wie oben gezeigt.
-3. **Kann ich Aspose.Imaging in kommerziellen Projekten verwenden?**
-   - Ja, nach Erwerb einer entsprechenden Lizenz.
-4. **Welche häufigen Probleme treten bei der Erstellung von BMP-Dateien auf?**
-   - Zu den häufigsten Problemen zählen falsche Verzeichnispfade und unzureichende Berechtigungen.
-5. **Wie optimiere ich die Leistung mit Aspose.Imaging?**
-   - Nutzen Sie Speicherverwaltungspraktiken und ziehen Sie asynchrone Verarbeitung in Betracht.
+
+**Was ist Aspose.Imaging für .NET?**  
+Eine Bibliothek, die erweiterte Bildverarbeitungsfunktionen bietet.
+
+**Wie installiere ich Aspose.Imaging?**  
+Installieren Sie über den NuGet-Paket-Manager oder mithilfe der .NET-CLI, wie oben gezeigt.
+
+**Kann ich Aspose.Imaging in kommerziellen Projekten verwenden?**  
+Ja, nach Erwerb einer entsprechenden Lizenz.
+
+**Welche häufigen Probleme treten bei der Erstellung von BMP-Dateien auf?**  
+Zu den häufigsten Problemen zählen falsche Verzeichnispfade und unzureichende Berechtigungen.
+
+**Wie optimiere ich die Leistung mit Aspose.Imaging?**  
+Nutzen Sie Speicherverwaltungspraktiken und ziehen Sie asynchrone Verarbeitung in Betracht.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

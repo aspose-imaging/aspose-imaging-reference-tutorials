@@ -185,20 +185,20 @@ Becerilerinizi daha da geliştirmek için Aspose.Imaging'in görüntü dönüş�
 
 ## SSS Bölümü
 
-1. **Manuel ve otomatik maskeleme arasındaki fark nedir?**
-   - Otomatik maskeleme, Graph Cut gibi algoritmalar kullanarak arka planın kaldırılmasını otomatikleştirir, böylece zamandan tasarruf sağlar ve görüntüler arasında tutarlılık sağlar.
+**Manuel ve otomatik maskeleme arasındaki fark nedir?**  
+Otomatik maskeleme, Graph Cut gibi algoritmalar kullanarak arka planın kaldırılmasını otomatikleştirir, böylece zamandan tasarruf sağlar ve görüntüler arasında tutarlılık sağlar.
 
-2. **Aspose.Imaging RGB olmayan görüntü formatlarını işleyebilir mi?**
-   - Evet, PNG, JPEG, BMP, TIFF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
+**Aspose.Imaging RGB olmayan görüntü formatlarını işleyebilir mi?**  
+Evet, PNG, JPEG, BMP, TIFF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
 
-3. **Resim yüklemeyle ilgili yaygın sorunları nasıl giderebilirim?**
-   - Dosya yollarınızın doğru olduğundan emin olun, dosya izinlerini kontrol edin ve görüntülerin Aspose.Imaging tarafından desteklendiğini doğrulayın.
+**Resim yüklemeyle ilgili yaygın sorunları nasıl giderebilirim?**  
+Dosya yollarınızın doğru olduğundan emin olun, dosya izinlerini kontrol edin ve görüntülerin Aspose.Imaging tarafından desteklendiğini doğrulayın.
 
-4. **Aspose.Imaging ticari kullanım için hangi lisanslama seçeneklerini sunuyor?**
-   - Satın almadan önce yeteneklerini değerlendirmek için bir lisans satın alabilir veya ücretsiz denemeye başlayabilirsiniz.
+**Aspose.Imaging ticari kullanım için hangi lisanslama seçeneklerini sunuyor?**  
+Satın almadan önce yeteneklerini değerlendirmek için bir lisans satın alabilir veya ücretsiz denemeye başlayabilirsiniz.
 
-5. **Aspose.Imaging'i diğer Java çerçeveleriyle nasıl entegre edebilirim?**
-   - Spring Boot, Apache Maven ve Gradle projeleriyle kusursuz bir şekilde entegre olur.
+**Aspose.Imaging'i diğer Java çerçeveleriyle nasıl entegre edebilirim?**  
+Spring Boot, Apache Maven ve Gradle projeleriyle kusursuz bir şekilde entegre olur.
 
 ## Kaynaklar
 

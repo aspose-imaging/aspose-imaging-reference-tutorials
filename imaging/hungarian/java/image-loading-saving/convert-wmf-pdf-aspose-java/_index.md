@@ -176,20 +176,20 @@ Ebben az oktatóanyagban megtanultad, hogyan konvertálhatsz WMF fájlokat PDF f
 
 ## GYIK szekció
 
-1. **Mi van, ha a PDF kimenet torznak tűnik?**
-   - Győződjön meg arról, hogy a raszterezési méretek megegyeznek a WMF-fájl képarányával.
-   
-2. **Konvertálhatok más vektoros formátumokat az Aspose.Imaging segítségével?**
-   - Igen, az Aspose.Imaging számos kép- és vektorformátumot támogat.
+**Mi van, ha a PDF kimenet torznak tűnik?**  
+Győződjön meg arról, hogy a raszterezési méretek megegyeznek a WMF-fájl képarányával.
 
-3. **Hogyan tudom megváltoztatni a háttérszínt a PDF kimenetben?**
-   - Használat `wmfRasterizationOptions.setBackgroundColor(Color.YOUR_CHOICE)` testreszabni.
+**Konvertálhatok más vektoros formátumokat az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging számos kép- és vektorformátumot támogat.
 
-4. **Lehetséges több WMF fájlt kötegelt konvertálás?**
-   - Igen, végigmehetsz egy WMF fájlokból álló könyvtáron, és alkalmazhatod ugyanazt az átalakítási folyamatot.
+**Hogyan tudom megváltoztatni a háttérszínt a PDF kimenetben?**  
+Használat `wmfRasterizationOptions.setBackgroundColor(Color.YOUR_CHOICE)` testreszabni.
 
-5. **Hogyan kezeljem a képek betöltése vagy mentése során fellépő hibákat?**
-   - Implementálj try-catch blokkokat a fájlműveletek köré a kivételek szabályos kezelése érdekében.
+**Lehetséges több WMF fájlt kötegelt konvertálás?**  
+Igen, végigmehetsz egy WMF fájlokból álló könyvtáron, és alkalmazhatod ugyanazt az átalakítási folyamatot.
+
+**Hogyan kezeljem a képek betöltése vagy mentése során fellépő hibákat?**  
+Implementálj try-catch blokkokat a fájlműveletek köré a kivételek szabályos kezelése érdekében.
 
 ## Erőforrás
 

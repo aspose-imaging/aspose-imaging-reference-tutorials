@@ -214,20 +214,20 @@ Throughout this tutorial, we explored how to configure bitmap options and draw l
 
 ## FAQ Section
 
-1. **What is the purpose of setting bits per pixel in bitmap options?**
-   - It defines color depth and quality, allowing for richer images with alpha transparency when set to 32.
+**What is the purpose of setting bits per pixel in bitmap options?**  
+It defines color depth and quality, allowing for richer images with alpha transparency when set to 32.
 
-2. **How can I optimize performance while drawing multiple lines?**
-   - Use `beginUpdate()` before starting and `endUpdate()` after completing your drawing operations.
+**How can I optimize performance while drawing multiple lines?**  
+Use `beginUpdate()` before starting and `endUpdate()` after completing your drawing operations.
 
-3. **What is the significance of using different brushes in line drawings?**
-   - Brushes allow you to customize the style, such as solid or patterned fills for lines.
+**What is the significance of using different brushes in line drawings?**  
+Brushes allow you to customize the style, such as solid or patterned fills for lines.
 
-4. **Can I integrate Aspose.Imaging with other Java libraries?**
-   - Yes, it can be seamlessly integrated into projects that use popular Java frameworks and libraries.
+**Can I integrate Aspose.Imaging with other Java libraries?**  
+Yes, it can be seamlessly integrated into projects that use popular Java frameworks and libraries.
 
-5. **How do I troubleshoot errors when saving an image?**
-   - Ensure the output directory is correctly specified and writable. Check for any exceptions during the save operation.
+**How do I troubleshoot errors when saving an image?**  
+Ensure the output directory is correctly specified and writable. Check for any exceptions during the save operation.
 
 ## Resources
 

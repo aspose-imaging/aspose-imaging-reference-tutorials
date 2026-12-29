@@ -184,20 +184,20 @@ Siguiendo esta guía, ha aprendido a cargar y convertir archivos WMF a PNG con A
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un archivo WMF y por qué convertirlo a PNG?**
-   - Un metarchivo de Windows (WMF) almacena gráficos vectoriales para aplicaciones de Windows. La conversión de WMF a PNG garantiza la compatibilidad entre plataformas.
+**¿Qué es un archivo WMF y por qué convertirlo a PNG?**  
+Un metarchivo de Windows (WMF) almacena gráficos vectoriales para aplicaciones de Windows. La conversión de WMF a PNG garantiza la compatibilidad entre plataformas.
 
-2. **¿Cómo puedo solucionar errores de carga en Aspose.Imaging?**
-   - Asegúrese de que las rutas de sus archivos sean correctas y que la biblioteca esté inicializada correctamente con una licencia válida.
+**¿Cómo puedo solucionar errores de carga en Aspose.Imaging?**  
+Asegúrese de que las rutas de sus archivos sean correctas y que la biblioteca esté inicializada correctamente con una licencia válida.
 
-3. **¿Puedo convertir otros formatos de imagen usando Aspose.Imaging?**
-   - Sí, Aspose.Imaging admite una amplia gama de formatos, incluidos JPEG, TIFF, BMP y más.
+**¿Puedo convertir otros formatos de imagen usando Aspose.Imaging?**  
+Sí, Aspose.Imaging admite una amplia gama de formatos, incluidos JPEG, TIFF, BMP y más.
 
-4. **¿Cuáles son las mejores prácticas para optimizar el rendimiento de conversión?**
-   - Utilice la configuración de rasterización adecuada y supervise los recursos del sistema durante el procesamiento por lotes.
+**¿Cuáles son las mejores prácticas para optimizar el rendimiento de conversión?**  
+Utilice la configuración de rasterización adecuada y supervise los recursos del sistema durante el procesamiento por lotes.
 
-5. **¿Cómo puedo obtener ayuda si encuentro problemas?**
-   - Visita el [Foro de Aspose.Imaging](https://forum.aspose.com/c/imaging/14) para obtener apoyo de la comunidad o comuníquese con su equipo de soporte profesional.
+**¿Cómo puedo obtener ayuda si encuentro problemas?**  
+Visita el [Foro de Aspose.Imaging](https://forum.aspose.com/c/imaging/14) para obtener apoyo de la comunidad o comuníquese con su equipo de soporte profesional.
 
 ## Recursos
 

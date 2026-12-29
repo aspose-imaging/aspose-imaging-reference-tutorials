@@ -185,20 +185,20 @@ Készségeid további fejlesztéséhez érdemes lehet az Aspose.Imaging egyéb f
 
 ## GYIK szekció
 
-1. **Mi a különbség a manuális és az automatikus maszkolás között?**
-   - Az automatikus maszkolás olyan algoritmusok segítségével automatizálja a háttér eltávolítását, mint a Graph Cut, így időt takarít meg és biztosítja a képek egységességét.
+**Mi a különbség a manuális és az automatikus maszkolás között?**  
+Az automatikus maszkolás olyan algoritmusok segítségével automatizálja a háttér eltávolítását, mint a Graph Cut, így időt takarít meg és biztosítja a képek egységességét.
 
-2. **Az Aspose.Imaging képes kezelni a nem RGB képformátumokat?**
-   - Igen, számos formátumot támogat, beleértve a PNG, JPEG, BMP, TIFF és egyebeket.
+**Az Aspose.Imaging képes kezelni a nem RGB képformátumokat?**  
+Igen, számos formátumot támogat, beleértve a PNG, JPEG, BMP, TIFF és egyebeket.
 
-3. **Hogyan oldhatom meg a képbetöltéssel kapcsolatos gyakori problémákat?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek, ellenőrizze a fájlengedélyeket, és ellenőrizze, hogy az Aspose.Imaging támogatja-e a képeket.
+**Hogyan oldhatom meg a képbetöltéssel kapcsolatos gyakori problémákat?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, ellenőrizze a fájlengedélyeket, és ellenőrizze, hogy az Aspose.Imaging támogatja-e a képeket.
 
-4. **Milyen licencelési lehetőségeket kínál az Aspose.Imaging kereskedelmi felhasználásra?**
-   - Vásárolhatsz licencet, vagy kipróbálhatod egy ingyenes próbaverzióval, hogy felmérd a funkcióit, mielőtt elköteleznéd magad.
+**Milyen licencelési lehetőségeket kínál az Aspose.Imaging kereskedelmi felhasználásra?**  
+Vásárolhatsz licencet, vagy kipróbálhatod egy ingyenes próbaverzióval, hogy felmérd a funkcióit, mielőtt elköteleznéd magad.
 
-5. **Hogyan integrálhatom az Aspose.Imaging-et más Java keretrendszerekkel?**
-   - Zökkenőmentesen integrálható többek között a Spring Boot, az Apache Maven és a Gradle projektekkel.
+**Hogyan integrálhatom az Aspose.Imaging-et más Java keretrendszerekkel?**  
+Zökkenőmentesen integrálható többek között a Spring Boot, az Apache Maven és a Gradle projektekkel.
 
 ## Erőforrás
 

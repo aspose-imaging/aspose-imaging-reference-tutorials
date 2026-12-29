@@ -131,16 +131,21 @@ Aspose.Imaging for .NET kullanarak DJVU görsellerini yükleme ve sayfalarını 
 **Harekete geçirici mesaj**: Bu çözümü projenize uygulayın ve deneyimlerinizi veya sorularınızı topluluk forumlarında paylaşın!
 
 ## SSS Bölümü
-1. **DJVU dosyası nedir?**
-   - Taranan belgeleri etkili sıkıştırma ve çok sayfalı depolama ile saklamak için bir format.
-2. **DJVU dokümanının tamamını tek seferde PNG'ye dönüştürebilir miyim?**
-   - Evet, yukarıda gösterildiği gibi tüm sayfaları dolaşarak.
-3. **Çıktı PNG dosyalarının kalitesini nasıl ayarlayabilirim?**
-   - Değiştir `PngOptions` gibi özellikler `CompressionLevel` Ve `ColorType`.
-4. **Uygulamamın PDF veya TIFF gibi diğer formatları da işlemesi gerekirse ne olur?**
-   - Aspose.Imaging, PDF ve TIFF dahil olmak üzere çok çeşitli formatları destekler.
-5. **Aspose.Imaging for .NET hakkında daha detaylı dokümanları nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/imaging/net/) kapsamlı kılavuzlar ve API referansları için.
+
+**DJVU dosyası nedir?**  
+Taranan belgeleri etkili sıkıştırma ve çok sayfalı depolama ile saklamak için bir format.
+
+**DJVU dokümanının tamamını tek seferde PNG'ye dönüştürebilir miyim?**  
+Evet, yukarıda gösterildiği gibi tüm sayfaları dolaşarak.
+
+**Çıktı PNG dosyalarının kalitesini nasıl ayarlayabilirim?**  
+Değiştir `PngOptions` gibi özellikler `CompressionLevel` Ve `ColorType`.
+
+**Uygulamamın PDF veya TIFF gibi diğer formatları da işlemesi gerekirse ne olur?**  
+Aspose.Imaging, PDF ve TIFF dahil olmak üzere çok çeşitli formatları destekler.
+
+**Aspose.Imaging for .NET hakkında daha detaylı dokümanları nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/imaging/net/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - **Belgeleme**: Keşfedin [Aspose Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/).

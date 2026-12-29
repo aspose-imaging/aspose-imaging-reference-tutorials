@@ -164,16 +164,21 @@ Dzięki temu samouczkowi nauczyłeś się, jak ładować, przycinać i konwertow
 Kolejne kroki mogą obejmować eksperymentowanie z różnymi formatami obrazów obsługiwanymi przez Aspose.Imaging lub optymalizację przepływów pracy pod kątem konkretnych przypadków użycia, np. automatycznego generowania raportów.
 
 ## Sekcja FAQ
-1. **Czym jest plik WMF?**
-   - Windows Metafile (WMF) to format grafiki wektorowej używany głównie w aplikacjach systemu Microsoft Windows.
-2. **Czy mogę przycinać kształty nieprostokątne za pomocą Aspose.Imaging?**
-   - Aspose.Imaging dla uproszczenia obsługuje prostokątne przycinanie, ale po przycięciu można maskować lub przekształcać obrazy.
-3. **Jak radzić sobie z dużymi obrazami, nie wyczerpując przy tym pamięci?**
-   - Podziel operacje na mniejsze zadania i pozbywaj się przedmiotów bezzwłocznie, aby efektywnie zarządzać zasobami.
-4. **Czy Aspose.Imaging jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Tak, jest ona obsługiwana na większości nowoczesnych platform .NET, w tym .NET Core i .NET 5/6.
-5. **Jakie są opcje rasteryzacji przy konwersji obrazu?**
-   - Ustawienia te kontrolują sposób przekształcania obrazów wektorowych w formaty rastrowe, takie jak PNG lub JPEG.
+
+**Czym jest plik WMF?**  
+Windows Metafile (WMF) to format grafiki wektorowej używany głównie w aplikacjach systemu Microsoft Windows.
+
+**Czy mogę przycinać kształty nieprostokątne za pomocą Aspose.Imaging?**  
+Aspose.Imaging dla uproszczenia obsługuje prostokątne przycinanie, ale po przycięciu można maskować lub przekształcać obrazy.
+
+**Jak radzić sobie z dużymi obrazami, nie wyczerpując przy tym pamięci?**  
+Podziel operacje na mniejsze zadania i pozbywaj się przedmiotów bezzwłocznie, aby efektywnie zarządzać zasobami.
+
+**Czy Aspose.Imaging jest kompatybilny ze wszystkimi wersjami .NET?**  
+Tak, jest ona obsługiwana na większości nowoczesnych platform .NET, w tym .NET Core i .NET 5/6.
+
+**Jakie są opcje rasteryzacji przy konwersji obrazu?**  
+Ustawienia te kontrolują sposób przekształcania obrazów wektorowych w formaty rastrowe, takie jak PNG lub JPEG.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Imaging dla .NET](https://reference.aspose.com/imaging/net/)

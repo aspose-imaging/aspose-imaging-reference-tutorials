@@ -189,20 +189,20 @@ Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren, um zu
 
 ## FAQ-Bereich
 
-1. **Was ist ein Beschneidungspfad und warum ist er wichtig?**
-   - Ein Beschneidungspfad definiert die Form eines Objekts in einem Bild für präzises Bearbeiten oder Zuschneiden. Er ist entscheidend für die nahtlose Integration in Grafikdesign-Software.
+**Was ist ein Beschneidungspfad und warum ist er wichtig?**  
+Ein Beschneidungspfad definiert die Form eines Objekts in einem Bild für präzises Bearbeiten oder Zuschneiden. Er ist entscheidend für die nahtlose Integration in Grafikdesign-Software.
 
-2. **Wie installiere ich Aspose.Imaging für .NET?**
-   - Sie können die .NET-CLI, die Package Manager-Konsole oder die NuGet-Benutzeroberfläche verwenden, um Aspose.Imaging als Abhängigkeit hinzuzufügen.
+**Wie installiere ich Aspose.Imaging für .NET?**  
+Sie können die .NET-CLI, die Package Manager-Konsole oder die NuGet-Benutzeroberfläche verwenden, um Aspose.Imaging als Abhängigkeit hinzuzufügen.
 
-3. **Kann ich Pfade aus jedem TIFF-Bild extrahieren?**
-   - Pfade können extrahiert werden, wenn sie in den Pfadressourcen der TIFF-Datei vorhanden sind. Nicht alle Bilder enthalten diese Ressourcen standardmäßig.
+**Kann ich Pfade aus jedem TIFF-Bild extrahieren?**  
+Pfade können extrahiert werden, wenn sie in den Pfadressourcen der TIFF-Datei vorhanden sind. Nicht alle Bilder enthalten diese Ressourcen standardmäßig.
 
-4. **Welche Probleme treten häufig beim Erstellen von Beschneidungspfaden auf?**
-   - Falsche Koordinatenwerte oder falsch konfigurierte Pfaddatensätze können zu Fehlern führen. Stellen Sie sicher, dass Ihre Koordinaten einen gültigen Pfad bilden.
+**Welche Probleme treten häufig beim Erstellen von Beschneidungspfaden auf?**  
+Falsche Koordinatenwerte oder falsch konfigurierte Pfaddatensätze können zu Fehlern führen. Stellen Sie sicher, dass Ihre Koordinaten einen gültigen Pfad bilden.
 
-5. **Wie optimiere ich die Leistung mit Aspose.Imaging?**
-   - Verwalten Sie den Speicher effektiv, verwenden Sie nach Möglichkeit asynchrone Verarbeitung und ziehen Sie Stapelverarbeitungen für große Datensätze in Betracht.
+**Wie optimiere ich die Leistung mit Aspose.Imaging?**  
+Verwalten Sie den Speicher effektiv, verwenden Sie nach Möglichkeit asynchrone Verarbeitung und ziehen Sie Stapelverarbeitungen für große Datensätze in Betracht.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Imaging .NET-Referenz](https://reference.aspose.com/imaging/net/)

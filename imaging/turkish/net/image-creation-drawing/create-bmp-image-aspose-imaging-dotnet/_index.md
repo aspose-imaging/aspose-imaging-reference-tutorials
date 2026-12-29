@@ -120,16 +120,21 @@ Aspose.Imaging'in ek işlevlerini keşfetmek için şu adresi ziyaret edin: [bel
 **Harekete Geçme Çağrısı:** Görüntü işleme görevlerinizi kolaylaştırmak için bir sonraki projenizde bu çözümü uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Imaging for .NET nedir?**
-   - Gelişmiş görüntü işleme yetenekleri sağlayan bir kütüphane.
-2. **Aspose.Imaging'i nasıl kurarım?**
-   - Yukarıda gösterildiği gibi NuGet Paket Yöneticisi veya .NET CLI kullanarak kurulum yapın.
-3. **Aspose.Imaging'i ticari projelerde kullanabilir miyim?**
-   - Evet, uygun lisansı aldıktan sonra.
-4. **BMP dosyası oluşturmada karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış dizin yolları ve yetersiz izinler yer alır.
-5. **Aspose.Imaging kullanarak performansı nasıl optimize edebilirim?**
-   - Bellek yönetimi uygulamalarını kullanın ve asenkron işlemeyi göz önünde bulundurun.
+
+**Aspose.Imaging for .NET nedir?**  
+Gelişmiş görüntü işleme yetenekleri sağlayan bir kütüphane.
+
+**Aspose.Imaging'i nasıl kurarım?**  
+Yukarıda gösterildiği gibi NuGet Paket Yöneticisi veya .NET CLI kullanarak kurulum yapın.
+
+**Aspose.Imaging'i ticari projelerde kullanabilir miyim?**  
+Evet, uygun lisansı aldıktan sonra.
+
+**BMP dosyası oluşturmada karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış dizin yolları ve yetersiz izinler yer alır.
+
+**Aspose.Imaging kullanarak performansı nasıl optimize edebilirim?**  
+Bellek yönetimi uygulamalarını kullanın ve asenkron işlemeyi göz önünde bulundurun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/imaging/net/)

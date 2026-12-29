@@ -174,20 +174,20 @@ finally {
 
 ## 常见问题解答部分
 
-1. **什么是 SVG，为什么我应该将图像转换为 SVG？**
-   - SVG 代表可缩放矢量图形。它非常适合需要调整大小且不损失清晰度的高质量视觉效果。
+**什么是 SVG，为什么我应该将图像转换为 SVG？**  
+SVG 代表可缩放矢量图形。它非常适合需要调整大小且不损失清晰度的高质量视觉效果。
 
-2. **Aspose.Imaging 可以处理所有图像格式吗？**
-   - 是的，Aspose.Imaging 支持多种光栅和矢量格式。请查看 [文档](https://reference.aspose.com/imaging/java/) 了解详情。
+**Aspose.Imaging 可以处理所有图像格式吗？**  
+是的，Aspose.Imaging 支持多种光栅和矢量格式。请查看 [文档](https://reference.aspose.com/imaging/java/) 了解详情。
 
-3. **如何获得 Aspose.Imaging 的免费试用许可证？**
-   - 访问 [Aspose 的发布页面](https://releases.aspose.com/imaging/java/) 下载试用版。
+**如何获得 Aspose.Imaging 的免费试用许可证？**  
+访问 [Aspose 的发布页面](https://releases.aspose.com/imaging/java/) 下载试用版。
 
-4. **如果我的 SVG 输出不符合预期，我该怎么办？**
-   - 验证光栅化设置并确保它们与您的图像尺寸相匹配。
+**如果我的 SVG 输出不符合预期，我该怎么办？**  
+验证光栅化设置并确保它们与您的图像尺寸相匹配。
 
-5. **Aspose.Imaging 适合批量处理图像吗？**
-   - 当然！Aspose.Imaging 已针对高效处理多幅图像进行了优化。
+**Aspose.Imaging 适合批量处理图像吗？**  
+当然！Aspose.Imaging 已针对高效处理多幅图像进行了优化。
 
 ## 资源
 

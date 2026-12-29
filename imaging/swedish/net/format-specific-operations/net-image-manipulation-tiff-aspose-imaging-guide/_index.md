@@ -157,16 +157,20 @@ Du har nu bemästrat grunderna i att ladda, konvertera och justera TIFF-bilder m
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Imaging för .NET?**
-   - Det är ett bibliotek för omfattande bildbehandling, inklusive formatkonvertering och manipulation.
-2. **Kan jag använda Aspose.Imaging för kommersiella ändamål?**
-   - Ja, köp en licens för att använda den kommersiellt utan begränsningar.
-3. **Hur hanterar jag stora bilder med Aspose.Imaging?**
-   - Optimera minnesanvändningen genom att kassera objekt och överväg batchbearbetning.
-4. **Finns det stöd för andra bildformat förutom TIFF?**
-   - Absolut! Aspose.Imaging stöder olika format inklusive JPEG, PNG, BMP, etc.
-5. **Vad händer om upplösningarna inte stämmer överens perfekt efter samtalet? `AlignResolutions()`?**
-   - Kontrollera egenskaperna för din inmatningsfil och se till att den uppfyller grundläggande krav; kontakta supportforumet för komplexa problem.
+**Vad är Aspose.Imaging för .NET?**  
+Det är ett bibliotek för omfattande bildbehandling, inklusive formatkonvertering och manipulation.
+
+**Kan jag använda Aspose.Imaging för kommersiella ändamål?**  
+Ja, köp en licens för att använda den kommersiellt utan begränsningar.
+
+**Hur hanterar jag stora bilder med Aspose.Imaging?**  
+Optimera minnesanvändningen genom att kassera objekt och överväg batchbearbetning.
+
+**Finns det stöd för andra bildformat förutom TIFF?**  
+Absolut! Aspose.Imaging stöder olika format inklusive JPEG, PNG, BMP, etc.
+
+**Vad händer om upplösningarna inte stämmer överens perfekt efter samtalet? `AlignResolutions()`?**  
+Kontrollera egenskaperna för din inmatningsfil och se till att den uppfyller grundläggande krav; kontakta supportforumet för komplexa problem.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

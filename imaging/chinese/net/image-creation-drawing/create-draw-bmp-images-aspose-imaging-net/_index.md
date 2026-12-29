@@ -134,16 +134,21 @@ using (Image image = Image.Create(saveOptions, 100, 100))
 准备好开始创建令人惊叹的 BMP 图像了吗？立即执行这些步骤，在您的 .NET 应用程序中充分发挥 Aspose.Imaging 的潜力！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Imaging for .NET？**
-   - 提供广泛图像处理功能的库，包括格式转换、操作和创建。
-2. **我可以使用 Aspose.Imaging 创建其他类型的图像吗？**
-   - 是的，除了 BMP 之外，它还支持 PNG、JPEG、TIFF 等各种格式。
-3. **我如何处理商业用途的许可？**
-   - 通过官方购买渠道获取许可证，确保合规性和不间断的服务。
-4. **如果我的图像输出不符合预期怎么办？**
-   - 仔细检查配置设置，例如 `BitsPerPixel` 或绘图命令中的颜色规范。
-5. **Aspose.Imaging 适合大容量图像处理吗？**
-   - 是的，但要优化资源使用并考虑并行处理以有效处理大批量。
+
+**什么是 Aspose.Imaging for .NET？**  
+提供广泛图像处理功能的库，包括格式转换、操作和创建。
+
+**我可以使用 Aspose.Imaging 创建其他类型的图像吗？**  
+是的，除了 BMP 之外，它还支持 PNG、JPEG、TIFF 等各种格式。
+
+**我如何处理商业用途的许可？**  
+通过官方购买渠道获取许可证，确保合规性和不间断的服务。
+
+**如果我的图像输出不符合预期怎么办？**  
+仔细检查配置设置，例如 `BitsPerPixel` 或绘图命令中的颜色规范。
+
+**Aspose.Imaging 适合大容量图像处理吗？**  
+是的，但要优化资源使用并考虑并行处理以有效处理大批量。
 
 ## 资源
 - **文档：** [Aspose.Imaging .NET文档](https://reference.aspose.com/imaging/net/)

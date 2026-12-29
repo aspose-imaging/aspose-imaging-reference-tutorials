@@ -184,20 +184,20 @@ Bu eğitimde, Aspose.Imaging for Java kullanarak TIFF karelerini yükleme, kopya
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Imaging'i nasıl yüklerim?**
-   - Maven, Gradle veya doğrudan indirmeyi kullanarak kurulum kılavuzunu takip edin.
+**Java için Aspose.Imaging'i nasıl yüklerim?**  
+Maven, Gradle veya doğrudan indirmeyi kullanarak kurulum kılavuzunu takip edin.
 
-2. **TIFF resimlerini yüklerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Akışla ilgili hataları yönetmek için dosya yollarının doğru olduğundan ve istisnaları düzgün bir şekilde işlediğinizden emin olun.
+**TIFF resimlerini yüklerken karşılaşılan yaygın sorunlar nelerdir?**  
+Akışla ilgili hataları yönetmek için dosya yollarının doğru olduğundan ve istisnaları düzgün bir şekilde işlediğinizden emin olun.
 
-3. **Birden fazla kareyi aynı anda düzenleyebilir miyim?**
-   - Evet, Aspose.Imaging verimli kullanım için karelerin toplu işlenmesini destekler.
+**Birden fazla kareyi aynı anda düzenleyebilir miyim?**  
+Evet, Aspose.Imaging verimli kullanım için karelerin toplu işlenmesini destekler.
 
-4. **Büyük resimlerle performansı nasıl optimize edebilirim?**
-   - Kütüphanenin sunduğu akış seçeneklerini ve bellek tasarruflu yöntemleri kullanın.
+**Büyük resimlerle performansı nasıl optimize edebilirim?**  
+Kütüphanenin sunduğu akış seçeneklerini ve bellek tasarruflu yöntemleri kullanın.
 
-5. **TIFF kare düzenlemesi hakkında daha fazla dokümanı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose.Imaging Java Belgeleri](https://reference.aspose.com/imaging/java/) Ayrıntılı kılavuzlar ve API referansları için.
+**TIFF kare düzenlemesi hakkında daha fazla dokümanı nerede bulabilirim?**  
+Ziyaret etmek [Aspose.Imaging Java Belgeleri](https://reference.aspose.com/imaging/java/) Ayrıntılı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 

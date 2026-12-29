@@ -176,7 +176,9 @@ In diesem Tutorial haben wir untersucht, wie Sie mit Aspose.Imaging für .NET Ze
 Bereit zum Ausprobieren? Implementieren Sie diese Lösung in Ihrem nächsten Projekt und erleben Sie den Unterschied!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Imaging für .NET?**
-   - Eine leistungsstarke Bibliothek zur Bildverarbeitung, einschließlich der Erstellung von Text mit verschiedenen Ausrichtungen.
-2. **Wie richte ich Aspose.Imaging für .NET ein?**
-   - Installieren Sie es über den NuGet-Paketmanager oder die CLI, wie im Abschnitt „Setup“ beschrieben.
+
+**Was ist Aspose.Imaging für .NET?**  
+Eine leistungsstarke Bibliothek zur Bildverarbeitung, einschließlich der Erstellung von Text mit verschiedenen Ausrichtungen.
+
+**Wie richte ich Aspose.Imaging für .NET ein?**  
+Installieren Sie es über den NuGet-Paketmanager oder die CLI, wie im Abschnitt „Setup“ beschrieben.

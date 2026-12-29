@@ -167,20 +167,20 @@ Du har nu lärt dig hur man komprimerar bilder med JPEG-LS och konverterar dem t
 
 ## FAQ-sektion
 
-1. **Vad är JPEG-LS-komprimering?**
-   - JPEG-LS är en förlustfri och nästan förlustfri komprimeringsstandard som används för högkvalitativ bildlagring.
+**Vad är JPEG-LS-komprimering?**  
+JPEG-LS är en förlustfri och nästan förlustfri komprimeringsstandard som används för högkvalitativ bildlagring.
 
-2. **Hur påverkar det bildkvaliteten att minska bitar per kanal?**
-   - Att minska bitar per kanal minskar filstorleken men kan leda till viss försämring av bilddetaljer, beroende på graden av minskning.
+**Hur påverkar det bildkvaliteten att minska bitar per kanal?**  
+Att minska bitar per kanal minskar filstorleken men kan leda till viss försämring av bilddetaljer, beroende på graden av minskning.
 
-3. **Kan jag använda Aspose.Imaging .NET med vilken version som helst av .NET Framework?**
-   - Ja, så länge du använder .NET Core eller .NET Framework 4.6 eller senare.
+**Kan jag använda Aspose.Imaging .NET med vilken version som helst av .NET Framework?**  
+Ja, så länge du använder .NET Core eller .NET Framework 4.6 eller senare.
 
-4. **Vad händer om mina bilder inte komprimeras korrekt?**
-   - Kontrollera bildsökvägarna, se till att biblioteksreferenserna är korrekta och verifiera dina konfigurationsinställningar för JPEG-LS-komprimering.
+**Vad händer om mina bilder inte komprimeras korrekt?**  
+Kontrollera bildsökvägarna, se till att biblioteksreferenserna är korrekta och verifiera dina konfigurationsinställningar för JPEG-LS-komprimering.
 
-5. **Var kan jag hitta fler resurser om Aspose.Imaging?**
-   - Besök [officiell dokumentation](https://reference.aspose.com/imaging/net/) eller forum för ytterligare vägledning.
+**Var kan jag hitta fler resurser om Aspose.Imaging?**  
+Besök [officiell dokumentation](https://reference.aspose.com/imaging/net/) eller forum för ytterligare vägledning.
 
 ## Resurser
 

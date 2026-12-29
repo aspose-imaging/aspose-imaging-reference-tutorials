@@ -154,20 +154,20 @@ Prêt à essayer ? Mettez en pratique ce que vous avez appris aujourd'hui et co
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Imaging pour Java ?**
-   - Aspose.Imaging pour Java est une bibliothèque polyvalente pour le traitement d'images dans divers formats, idéale pour les développeurs ayant besoin de fonctionnalités de manipulation d'images robustes.
+**À quoi sert Aspose.Imaging pour Java ?**  
+Aspose.Imaging pour Java est une bibliothèque polyvalente pour le traitement d'images dans divers formats, idéale pour les développeurs ayant besoin de fonctionnalités de manipulation d'images robustes.
 
-2. **Puis-je convertir d’autres formats d’image à l’aide d’Aspose.Imaging ?**
-   - Oui, Aspose.Imaging prend en charge une large gamme de formats d'image au-delà de ICO et TIFF.
+**Puis-je convertir d’autres formats d’image à l’aide d’Aspose.Imaging ?**  
+Oui, Aspose.Imaging prend en charge une large gamme de formats d'image au-delà de ICO et TIFF.
 
-3. **Existe-t-il un support pour le traitement par lots des images ?**
-   - Aspose.Imaging fournit des outils permettant de gérer efficacement plusieurs fichiers grâce à des capacités de traitement par lots.
+**Existe-t-il un support pour le traitement par lots des images ?**  
+Aspose.Imaging fournit des outils permettant de gérer efficacement plusieurs fichiers grâce à des capacités de traitement par lots.
 
-4. **Comment gérer les images volumineuses avec Aspose.Imaging ?**
-   - Utilisez des techniques efficaces de gestion de la mémoire, telles que la diffusion de données en continu ou l’utilisation de tailles d’image optimisées.
+**Comment gérer les images volumineuses avec Aspose.Imaging ?**  
+Utilisez des techniques efficaces de gestion de la mémoire, telles que la diffusion de données en continu ou l’utilisation de tailles d’image optimisées.
 
-5. **Quelles sont les limites de la version d’essai gratuite ?**
-   - L'essai gratuit peut imposer des limites d'utilisation sur certaines fonctionnalités ; l'obtention d'une licence temporaire peut fournir un accès complet pendant les tests.
+**Quelles sont les limites de la version d’essai gratuite ?**  
+L'essai gratuit peut imposer des limites d'utilisation sur certaines fonctionnalités ; l'obtention d'une licence temporaire peut fournir un accès complet pendant les tests.
 
 ## Ressources
 

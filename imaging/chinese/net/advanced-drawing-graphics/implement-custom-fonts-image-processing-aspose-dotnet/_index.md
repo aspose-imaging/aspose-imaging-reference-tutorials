@@ -138,16 +138,20 @@ image.Save(outputFileName);
 
 ## 常见问题解答部分
 
-1. **如何开始使用 Aspose.Imaging？**
-   - 通过 NuGet 安装并按照本指南中的说明设置许可证。
-2. **我可以使用 Aspose.Imaging 批量处理图像吗？**
-   - 是的，它高效地支持批量操作。
-3. **支持哪些图像格式？**
-   - 范围广泛，包括 JPEG、PNG、GIF、TIFF 等。
-4. **Aspose.Imaging 有免费版本吗？**
-   - 您可以先进行 30 天免费试用来测试其功能。
-5. **如何处理大型图像文件而不遇到内存问题？**
-   - 利用 `using` 语句进行适当的处置并考虑分块处理。
+**如何开始使用 Aspose.Imaging？**  
+通过 NuGet 安装并按照本指南中的说明设置许可证。
+
+**我可以使用 Aspose.Imaging 批量处理图像吗？**  
+是的，它高效地支持批量操作。
+
+**支持哪些图像格式？**  
+范围广泛，包括 JPEG、PNG、GIF、TIFF 等。
+
+**Aspose.Imaging 有免费版本吗？**  
+您可以先进行 30 天免费试用来测试其功能。
+
+**如何处理大型图像文件而不遇到内存问题？**  
+利用 `using` 语句进行适当的处置并考虑分块处理。
 
 ## 资源
 - [Aspose.Imaging 文档](https://reference.aspose.com/imaging/net/)

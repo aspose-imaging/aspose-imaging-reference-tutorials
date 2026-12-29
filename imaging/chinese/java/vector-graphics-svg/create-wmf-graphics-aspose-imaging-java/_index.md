@@ -268,20 +268,20 @@ try (WmfImage image = graphics.endRecording()) {
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Imaging for Java？**
-   - 使用 Maven、Gradle 或如上所述直接下载。
+**如何安装 Aspose.Imaging for Java？**  
+使用 Maven、Gradle 或如上所述直接下载。
 
-2. **Aspose.Imaging 支持哪些文件格式？**
-   - Aspose.Imaging 支持多种格式，包括 BMP、GIF、JPEG、PNG 和 WMF。
+**Aspose.Imaging 支持哪些文件格式？**  
+Aspose.Imaging 支持多种格式，包括 BMP、GIF、JPEG、PNG 和 WMF。
 
-3. **我可以将 Aspose.Imaging 用于商业项目吗？**
-   - 是的，但请确保您拥有适当的许可证。
+**我可以将 Aspose.Imaging 用于商业项目吗？**  
+是的，但请确保您拥有适当的许可证。
 
-4. **如何处理 Aspose.Imaging 的许可问题？**
-   - 从免费试用开始或申请临时许可证以在购买前评估功能。
+**如何处理 Aspose.Imaging 的许可问题？**  
+从免费试用开始或申请临时许可证以在购买前评估功能。
 
-5. **如果我的图形渲染很慢，我该怎么办？**
-   - 通过重用对象和有效管理内存来优化资源使用。
+**如果我的图形渲染很慢，我该怎么办？**  
+通过重用对象和有效管理内存来优化资源使用。
 
 ## 资源
 

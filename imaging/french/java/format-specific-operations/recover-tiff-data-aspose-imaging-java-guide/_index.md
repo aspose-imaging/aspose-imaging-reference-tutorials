@@ -209,20 +209,20 @@ Ensuite, envisagez d'explorer les fonctionnalités plus avancées d'Aspose.Imagi
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging pour Java ?**
-   - Une bibliothèque puissante pour gérer et manipuler des images dans les applications Java.
+**Qu'est-ce qu'Aspose.Imaging pour Java ?**  
+Une bibliothèque puissante pour gérer et manipuler des images dans les applications Java.
 
-2. **Comment gérer efficacement les fichiers TIFF volumineux ?**
-   - Traitez-les en morceaux plus petits et gérez les ressources avec diligence pour éviter les problèmes de mémoire.
+**Comment gérer efficacement les fichiers TIFF volumineux ?**  
+Traitez-les en morceaux plus petits et gérez les ressources avec diligence pour éviter les problèmes de mémoire.
 
-3. **Puis-je récupérer toutes les données d’une image TIFF corrompue ?**
-   - Bien qu'Aspose.Imaging maximise la récupération, l'étendue dépend du niveau de corruption.
+**Puis-je récupérer toutes les données d’une image TIFF corrompue ?**  
+Bien qu'Aspose.Imaging maximise la récupération, l'étendue dépend du niveau de corruption.
 
-4. **Aspose.Imaging est-il adapté à un usage commercial ?**
-   - Oui, avec une licence appropriée, il est idéal pour les applications professionnelles et d'entreprise.
+**Aspose.Imaging est-il adapté à un usage commercial ?**  
+Oui, avec une licence appropriée, il est idéal pour les applications professionnelles et d'entreprise.
 
-5. **Où puis-je trouver plus de ressources sur Aspose.Imaging ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/imaging/java/) et le [forum d'assistance](https://forum.aspose.com/c/imaging/14) pour des guides détaillés et une aide communautaire.
+**Où puis-je trouver plus de ressources sur Aspose.Imaging ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/imaging/java/) et le [forum d'assistance](https://forum.aspose.com/c/imaging/14) pour des guides détaillés et une aide communautaire.
 
 ## Ressources
 

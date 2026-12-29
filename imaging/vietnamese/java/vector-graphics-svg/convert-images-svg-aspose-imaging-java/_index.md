@@ -174,20 +174,20 @@ Hướng dẫn này cung cấp cho bạn kiến thức để tải nhiều đị
 
 ## Phần Câu hỏi thường gặp
 
-1. **SVG là gì và tại sao tôi nên chuyển đổi hình ảnh của mình sang định dạng này?**
-   - SVG là viết tắt của Scalable Vector Graphics. Định dạng này lý tưởng cho hình ảnh chất lượng cao cần thay đổi kích thước mà không làm mất đi độ rõ nét.
+**SVG là gì và tại sao tôi nên chuyển đổi hình ảnh của mình sang định dạng này?**  
+SVG là viết tắt của Scalable Vector Graphics. Định dạng này lý tưởng cho hình ảnh chất lượng cao cần thay đổi kích thước mà không làm mất đi độ rõ nét.
 
-2. **Aspose.Imaging có thể xử lý được mọi định dạng hình ảnh không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng raster và vector. Kiểm tra [tài liệu](https://reference.aspose.com/imaging/java/) để biết thông tin cụ thể.
+**Aspose.Imaging có thể xử lý được mọi định dạng hình ảnh không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng raster và vector. Kiểm tra [tài liệu](https://reference.aspose.com/imaging/java/) để biết thông tin cụ thể.
 
-3. **Làm thế nào để tôi có được giấy phép dùng thử miễn phí cho Aspose.Imaging?**
-   - Thăm nom [Trang phát hành của Aspose](https://releases.aspose.com/imaging/java/) để tải xuống phiên bản dùng thử.
+**Làm thế nào để tôi có được giấy phép dùng thử miễn phí cho Aspose.Imaging?**  
+Thăm nom [Trang phát hành của Aspose](https://releases.aspose.com/imaging/java/) để tải xuống phiên bản dùng thử.
 
-4. **Tôi phải làm gì nếu đầu ra SVG của tôi không như mong đợi?**
-   - Kiểm tra các thiết lập rasterization và đảm bảo chúng phù hợp với kích thước hình ảnh của bạn.
+**Tôi phải làm gì nếu đầu ra SVG của tôi không như mong đợi?**  
+Kiểm tra các thiết lập rasterization và đảm bảo chúng phù hợp với kích thước hình ảnh của bạn.
 
-5. **Aspose.Imaging có phù hợp để xử lý hàng loạt hình ảnh không?**
-   - Chắc chắn rồi! Aspose.Imaging được tối ưu hóa để xử lý nhiều hình ảnh một cách hiệu quả.
+**Aspose.Imaging có phù hợp để xử lý hàng loạt hình ảnh không?**  
+Chắc chắn rồi! Aspose.Imaging được tối ưu hóa để xử lý nhiều hình ảnh một cách hiệu quả.
 
 ## Tài nguyên
 

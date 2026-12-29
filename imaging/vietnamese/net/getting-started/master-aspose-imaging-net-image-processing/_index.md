@@ -145,16 +145,21 @@ Bây giờ bạn đã học cách tải, lọc và lưu hình ảnh bằng Aspos
 **Kêu gọi hành động**: Áp dụng những tính năng này vào dự án tiếp theo của bạn và xem sự khác biệt mà chúng tạo ra!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Imaging .NET là gì?**
-   - Một thư viện mạnh mẽ để xử lý nhiều tác vụ xử lý hình ảnh khác nhau trong các ứng dụng .NET.
-2. **Làm thế nào để cài đặt Aspose.Imaging?**
-   - Sử dụng CLI được cung cấp, lệnh Package Manager hoặc thông qua NuGet UI như đã mô tả trước đó.
-3. **Tôi có thể sử dụng Aspose.Imaging trong dự án thương mại không?**
-   - Có, nhưng hãy đảm bảo bạn có giấy phép phù hợp để sử dụng cho mục đích thương mại.
-4. **Aspose.Imaging hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ hơn 100 định dạng hình ảnh bao gồm JPEG, PNG, GIF và nhiều định dạng khác.
-5. **Làm thế nào để tôi có thể khắc phục những sự cố thường gặp với Aspose.Imaging?**
-   - Tham khảo [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/imaging/14) để tìm giải pháp hoặc kiểm tra tài liệu chi tiết của họ.
+
+**Aspose.Imaging .NET là gì?**  
+Một thư viện mạnh mẽ để xử lý nhiều tác vụ xử lý hình ảnh khác nhau trong các ứng dụng .NET.
+
+**Làm thế nào để cài đặt Aspose.Imaging?**  
+Sử dụng CLI được cung cấp, lệnh Package Manager hoặc thông qua NuGet UI như đã mô tả trước đó.
+
+**Tôi có thể sử dụng Aspose.Imaging trong dự án thương mại không?**  
+Có, nhưng hãy đảm bảo bạn có giấy phép phù hợp để sử dụng cho mục đích thương mại.
+
+**Aspose.Imaging hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ hơn 100 định dạng hình ảnh bao gồm JPEG, PNG, GIF và nhiều định dạng khác.
+
+**Làm thế nào để tôi có thể khắc phục những sự cố thường gặp với Aspose.Imaging?**  
+Tham khảo [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/imaging/14) để tìm giải pháp hoặc kiểm tra tài liệu chi tiết của họ.
 
 ## Tài nguyên
 - **Tài liệu**: Hướng dẫn toàn diện tại [Tài liệu Aspose](https://reference.aspose.com/imaging/net/)

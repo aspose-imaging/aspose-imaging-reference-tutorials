@@ -166,23 +166,6 @@ Anda kini mengetahui **cara menggunakan Aspose.Imaging untuk Java** untuk memuat
 
 Selamat coding!
 
-## Bagian FAQ
-
-1. **Apa itu profil ICC?**  
-   - Profil ICC adalah sekumpulan data yang menggambarkan karakteristik perangkat input atau output warna, memastikan reproduksi warna yang konsisten di berbagai perangkat.
-
-2. **Bisakah saya menggunakan Aspose.Imaging untuk pemrosesan batch gambar?**  
-   - Ya, Aspose.Imaging mendukung operasi batch, memungkinkan Anda memproses banyak gambar secara bersamaan.
-
-3. **Bagaimana cara menangani pengecualian saat memuat gambar?**  
-   - Gunakan blok try‑catch untuk mengelola pengecualian spesifik seperti `FileNotFoundException` dan pastikan kode Anda gagal dengan elegan.
-
-4. **Apakah ada perbedaan performa antara profil RGB dan CMYK?**  
-   - Perbedaannya minimal; keduanya dioptimalkan untuk kasus penggunaan masing‑masing (tampilan vs. cetak).
-
-5. **Bisakah saya menggabungkan beberapa profil ICC dalam satu gambar?**  
-   - Biasanya, sebuah gambar hanya menyimpan profil RGB **atau** CMYK pada satu waktu untuk menjaga akurasi warna.
-
 ## Pertanyaan yang Sering Diajukan
 
 **Q: Apakah saya memerlukan lisensi berbayar untuk penggunaan produksi?**  
@@ -196,6 +179,21 @@ A: Gunakan `ImageOptions` untuk memuat hanya lapisan yang diperlukan, dan selalu
 
 **Q: Bisakah saya menyematkan profil RGB dan CMYK dalam file yang sama?**  
 A: Tidak—sebuah gambar harus berisi satu profil yang sesuai dengan media output yang dimaksud.
+
+**Q: Apa itu profil ICC?**  
+A: Profil ICC adalah sekumpulan data yang menggambarkan karakteristik perangkat input atau output warna, memastikan reproduksi warna yang konsisten di berbagai perangkat.
+
+**Q: Bisakah saya menggunakan Aspose.Imaging untuk pemrosesan batch gambar?**  
+A: Ya, Aspose.Imaging mendukung operasi batch, memungkinkan Anda memproses banyak gambar secara bersamaan.
+
+**Q: Bagaimana cara menangani pengecualian saat memuat gambar?**  
+A: Gunakan blok try‑catch untuk mengelola pengecualian spesifik seperti `FileNotFoundException` dan pastikan kode Anda gagal dengan elegan.
+
+**Q: Apakah ada perbedaan performa antara profil RGB dan CMYK?**  
+A: Perbedaannya minimal; keduanya dioptimalkan untuk kasus penggunaan masing‑masing (tampilan vs. cetak).
+
+**Q: Bisakah saya menggabungkan beberapa profil ICC dalam satu gambar?**  
+A: Biasanya, sebuah gambar hanya menyimpan profil RGB **atau** CMYK pada satu waktu untuk menjaga akurasi warna.
 
 ## Sumber Daya
 

@@ -127,20 +127,20 @@ Siap untuk mengembangkan keterampilan pemrosesan gambar DICOM Anda lebih jauh? T
 
 ## Bagian FAQ
 
-1. **Apa yang dimaksud dengan threshold dithering pada pengolahan gambar?**
-   - Ini adalah teknik yang digunakan untuk mensimulasikan beberapa corak abu-abu dengan memvariasikan distribusi piksel.
+**Apa yang dimaksud dengan threshold dithering pada pengolahan gambar?**  
+Ini adalah teknik yang digunakan untuk mensimulasikan beberapa corak abu-abu dengan memvariasikan distribusi piksel.
 
-2. **Bagaimana cara menginstal Aspose.Imaging untuk .NET?**
-   - Gunakan NuGet Package Manager atau .NET CLI seperti yang diuraikan di atas.
+**Bagaimana cara menginstal Aspose.Imaging untuk .NET?**  
+Gunakan NuGet Package Manager atau .NET CLI seperti yang diuraikan di atas.
 
-3. **Bisakah saya menerapkan ini ke format gambar lain?**
-   - Ya, Aspose.Imaging mendukung berbagai format gambar selain DICOM.
+**Bisakah saya menerapkan ini ke format gambar lain?**  
+Ya, Aspose.Imaging mendukung berbagai format gambar selain DICOM.
 
-4. **Apa saja masalah umum saat memproses gambar berukuran besar?**
-   - Manajemen memori sangat penting; pastikan Anda membuang aliran dengan benar.
+**Apa saja masalah umum saat memproses gambar berukuran besar?**  
+Manajemen memori sangat penting; pastikan Anda membuang aliran dengan benar.
 
-5. **Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?**
-   - Kunjungi forum Aspose atau periksa dokumentasi mereka untuk kiat pemecahan masalah.
+**Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?**  
+Kunjungi forum Aspose atau periksa dokumentasi mereka untuk kiat pemecahan masalah.
 
 ## Sumber daya
 

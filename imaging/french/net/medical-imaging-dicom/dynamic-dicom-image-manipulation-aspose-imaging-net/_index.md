@@ -191,20 +191,20 @@ Prêt à développer vos compétences ? Essayez d'appliquer ces techniques à v
 
 ## Section FAQ
 
-1. **Comment obtenir une licence d'essai gratuite pour Aspose.Imaging ?**
-   - Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour demander une licence d'évaluation gratuite.
+**Comment obtenir une licence d'essai gratuite pour Aspose.Imaging ?**  
+Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour demander une licence d'évaluation gratuite.
 
-2. **Puis-je dessiner des formes personnalisées sur des images DICOM avec Aspose.Imaging ?**
-   - Oui, vous pouvez créer des objets graphiques personnalisés et définir votre propre logique de dessin.
+**Puis-je dessiner des formes personnalisées sur des images DICOM avec Aspose.Imaging ?**  
+Oui, vous pouvez créer des objets graphiques personnalisés et définir votre propre logique de dessin.
 
-3. **Quelle est la configuration système requise pour utiliser Aspose.Imaging ?**
-   - Un environnement .NET compatible (version 3.1 ou supérieure) est nécessaire pour utiliser Aspose.Imaging efficacement.
+**Quelle est la configuration système requise pour utiliser Aspose.Imaging ?**  
+Un environnement .NET compatible (version 3.1 ou supérieure) est nécessaire pour utiliser Aspose.Imaging efficacement.
 
-4. **Comment gérer efficacement les fichiers DICOM volumineux avec Aspose.Imaging ?**
-   - Utilisez des méthodes de traitement en continu et asynchrone pour mieux gérer l’utilisation de la mémoire.
+**Comment gérer efficacement les fichiers DICOM volumineux avec Aspose.Imaging ?**  
+Utilisez des méthodes de traitement en continu et asynchrone pour mieux gérer l’utilisation de la mémoire.
 
-5. **Est-il possible d'intégrer Aspose.Imaging avec d'autres bibliothèques d'imagerie ?**
-   - Oui, Aspose.Imaging peut être combiné avec d’autres outils d’imagerie compatibles .NET pour des fonctionnalités améliorées.
+**Est-il possible d'intégrer Aspose.Imaging avec d'autres bibliothèques d'imagerie ?**  
+Oui, Aspose.Imaging peut être combiné avec d’autres outils d’imagerie compatibles .NET pour des fonctionnalités améliorées.
 
 ## Ressources
 

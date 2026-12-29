@@ -105,16 +105,22 @@ File.Delete(Path.Combine(dataDir, "output.png"));
 Bằng cách làm theo hướng dẫn này, bạn đã học cách tải và lưu hình ảnh DICOM bằng Aspose.Imaging cho .NET. Các khả năng này đặc biệt hữu ích trong các ứng dụng chăm sóc sức khỏe, cho phép xử lý hình ảnh linh hoạt hơn.
 Để khám phá sâu hơn, hãy cân nhắc tìm hiểu sâu hơn về các tính năng bổ sung do thư viện Aspose.Imaging cung cấp, chẳng hạn như kỹ thuật chỉnh sửa hoặc nén hình ảnh.
 ## Phần Câu hỏi thường gặp
+
 **Câu hỏi 1: Làm thế nào để xử lý các tệp DICOM lớn một cách hiệu quả?**  
-A1: Sử dụng các phương pháp tiết kiệm bộ nhớ và xử lý luồng để quản lý tài nguyên hiệu quả.
+A: Sử dụng các phương pháp tiết kiệm bộ nhớ và xử lý luồng để quản lý tài nguyên hiệu quả.
+
 **Câu hỏi 2: Tôi có thể chuyển đổi các định dạng hình ảnh y tế khác bằng Aspose.Imaging không?**  
-A2: Có, thư viện hỗ trợ nhiều định dạng hình ảnh ngoài DICOM.
-**Câu 3: Một số lỗi thường gặp khi tải hình ảnh là gì?**  
-A3: Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng và thiếu phụ thuộc. Đảm bảo thiết lập của bạn là chính xác.
+A: Có, thư viện hỗ trợ nhiều định dạng hình ảnh ngoài DICOM.
+
+**Một số lỗi thường gặp khi tải hình ảnh là gì?**  
+A: Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng và thiếu phụ thuộc. Đảm bảo thiết lập của bạn là chính xác.
+
 **Câu hỏi 4: Làm thế nào tôi có thể tối ưu hóa hiệu suất hơn nữa cho các ứng dụng quy mô lớn?**  
-A4: Cân nhắc sử dụng xử lý không đồng bộ và tối ưu hóa cài đặt trình thu gom rác .NET.
+A: Cân nhắc sử dụng xử lý không đồng bộ và tối ưu hóa cài đặt trình thu gom rác .NET.
+
 **Câu hỏi 5: Aspose.Imaging có hỗ trợ môi trường đám mây không?**  
-A5: Có, Aspose.Imaging hỗ trợ môi trường đám mây, cho phép tích hợp vào nhiều nền tảng SaaS khác nhau.
+A: Có, Aspose.Imaging hỗ trợ môi trường đám mây, cho phép tích hợp vào nhiều nền tảng SaaS khác nhau.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - [Tải xuống Aspose.Imaging](https://releases.aspose.com/imaging/net/)

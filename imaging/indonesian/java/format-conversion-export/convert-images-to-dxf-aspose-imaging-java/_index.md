@@ -164,23 +164,6 @@ Utils.deleteFile(outDir + "output.dxf");
 | **Teks muncul sebagai blok** | Setel `options.setTextAsLines(true)` dan `options.setConvertTextBeziers(true)` untuk meningkatkan rendering teks. |
 | **Kesalahan Out‑of‑Memory** | Tingkatkan ukuran heap JVM atau proses gambar dalam potongan yang lebih kecil. |
 
-## Bagian FAQ
-
-1. **Bisakah saya menggunakan Aspose.Imaging dengan format file lain?**  
-   - Ya! Aspose.Imaging mendukung puluhan format raster dan vektor selain DXF.
-
-2. **Bagaimana jika gambar saya tidak terkonversi dengan benar?**  
-   - Periksa kembali opsi DXF dan pastikan tipe gambar sumber didukung.
-
-3. **Bagaimana cara menangani batch gambar yang besar?**  
-   - Bungkus kode contoh dalam loop dan gunakan kembali satu instance `DxfOptions` untuk meningkatkan kinerja.
-
-4. **Apakah ada batas ukuran gambar yang dapat saya konversi?**  
-   - Batasannya tergantung pada memori JVM yang tersedia; alokasikan lebih banyak heap untuk file yang lebih besar.
-
-5. **Bisakah saya menyesuaikan output DXF lebih lanjut?**  
-   - Tentu. Jelajahi properti tambahan `DxfOptions` seperti `setExportLayers` dan `setExportText`.
-
 ## Pertanyaan yang Sering Diajukan
 
 **T: Apakah metode ini bekerja untuk file PNG atau JPEG?**  
@@ -194,6 +177,21 @@ A: Buat daftar jalur file dan iterasi melalui langkah pemuatan, konfigurasi opsi
 
 **T: Apakah saya memerlukan lisensi terpisah untuk setiap lingkungan penyebaran?**  
 A: Satu lisensi mencakup semua lingkungan tempat aplikasi dijalankan, selama Anda mematuhi ketentuan lisensi.
+
+**T: Bisakah saya menggunakan Aspose.Imaging dengan format file lain?**  
+A: Ya! Aspose.Imaging mendukung puluhan format raster dan vektor selain DXF.
+
+**T: Bagaimana jika gambar saya tidak terkonversi dengan benar?**  
+A: Periksa kembali opsi DXF dan pastikan tipe gambar sumber didukung.
+
+**T: Bagaimana cara menangani batch gambar yang besar?**  
+A: Bungkus kode contoh dalam loop dan gunakan kembali satu instance `DxfOptions` untuk meningkatkan kinerja.
+
+**T: Apakah ada batas ukuran gambar yang dapat saya konversi?**  
+A: Batasannya tergantung pada memori JVM yang tersedia; alokasikan lebih banyak heap untuk file yang lebih besar.
+
+**T: Bisakah saya menyesuaikan output DXF lebih lanjut?**  
+A: Tentu. Jelajahi properti tambahan `DxfOptions` seperti `setExportLayers` dan `setExportText`.
 
 ## Sumber Daya
 

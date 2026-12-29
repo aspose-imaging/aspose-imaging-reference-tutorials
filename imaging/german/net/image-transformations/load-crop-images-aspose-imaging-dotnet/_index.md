@@ -158,16 +158,20 @@ Um Ihre Fähigkeiten weiter zu erweitern, erkunden Sie zusätzliche Funktionen w
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit Aspose.Imaging mit verschiedenen Bildformaten um?**
-   - Verwenden `Image.Load` für verschiedene Formate wie PNG oder BMP durch einfache Angabe des Dateipfades.
-2. **Kann ich Aspose.Imaging in einer Webanwendung verwenden?**
-   - Ja, es lässt sich nahtlos in ASP.NET-Anwendungen zur serverseitigen Bildverarbeitung integrieren.
-3. **Welche Leistungstipps gibt es beim Arbeiten mit großen Bildern?**
-   - Zwischenspeichern Sie Bilder und verarbeiten Sie sie bei Bedarf in Blöcken, um den Speicher effektiv zu verwalten.
-4. **Fallen für die Nutzung von Aspose.Imaging Kosten an?**
-   - Eine kostenlose Testversion ist verfügbar, für die langfristige Nutzung kann jedoch der Kauf einer Lizenz erforderlich sein.
-5. **Wo finde ich weitere Ressourcen zu Aspose.Imaging?**
-   - Entdecken Sie die [Aspose-Dokumentation](https://reference.aspose.com/imaging/net/) und Foren für zusätzliche Einblicke und Community-Unterstützung.
+**Wie gehe ich mit Aspose.Imaging mit verschiedenen Bildformaten um?**  
+Verwenden `Image.Load` für verschiedene Formate wie PNG oder BMP durch einfache Angabe des Dateipfades.
+
+**Kann ich Aspose.Imaging in einer Webanwendung verwenden?**  
+Ja, es lässt sich nahtlos in ASP.NET-Anwendungen zur serverseitigen Bildverarbeitung integrieren.
+
+**Welche Leistungstipps gibt es beim Arbeiten mit großen Bildern?**  
+Zwischenspeichern Sie Bilder und verarbeiten Sie sie bei Bedarf in Blöcken, um den Speicher effektiv zu verwalten.
+
+**Fallen für die Nutzung von Aspose.Imaging Kosten an?**  
+Eine kostenlose Testversion ist verfügbar, für die langfristige Nutzung kann jedoch der Kauf einer Lizenz erforderlich sein.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Imaging?**  
+Entdecken Sie die [Aspose-Dokumentation](https://reference.aspose.com/imaging/net/) und Foren für zusätzliche Einblicke und Community-Unterstützung.
 
 ## Ressourcen
 - **Dokumentation:** https://reference.aspose.com/imaging/net/

@@ -194,17 +194,17 @@ Prossimi passi? Prova a integrare queste funzionalità in un progetto di esempio
 
 ## Sezione FAQ
 
-**1. Come faccio a gestire i font mancanti nelle directory personalizzate?**
-- Assicurarsi che tutti i font richiesti siano presenti nella cartella specificata; in caso contrario, il rendering del testo potrebbe non avvenire come previsto.
+**1. Come faccio a gestire i font mancanti nelle directory personalizzate?**  
+Assicurarsi che tutti i font richiesti siano presenti nella cartella specificata; in caso contrario, il rendering del testo potrebbe non avvenire come previsto.
 
-**2. Posso esportare file SVG direttamente utilizzando Aspose.Imaging?**
-- Sì, Aspose.Imaging supporta la conversione diretta da SVG a PNG e altri formati.
+**2. Posso esportare file SVG direttamente utilizzando Aspose.Imaging?**  
+Sì, Aspose.Imaging supporta la conversione diretta da SVG a PNG e altri formati.
 
-**3. Cosa succede se l'output PNG appare distorto dopo la conversione?**
-- Controllare le impostazioni di rasterizzazione vettoriale, come le dimensioni della pagina e la risoluzione; regolarle in modo che corrispondano alla scala del file originale.
+**3. Cosa succede se l'output PNG appare distorto dopo la conversione?**  
+Controllare le impostazioni di rasterizzazione vettoriale, come le dimensioni della pagina e la risoluzione; regolarle in modo che corrispondano alla scala del file originale.
 
-**4. È possibile utilizzare più font personalizzati in un singolo progetto?**
-- Sì, Aspose.Imaging consente di specificare cartelle di font diverse per varie esigenze all'interno dell'applicazione.
+**4. È possibile utilizzare più font personalizzati in un singolo progetto?**  
+Sì, Aspose.Imaging consente di specificare cartelle di font diverse per varie esigenze all'interno dell'applicazione.
 
-**5. Cosa devo fare se i file PNG esportati appaiono sfocati o pixelati?**
-- Aumentare le impostazioni di risoluzione in `PngOptions` per migliorare la nitidezza dell'immagine.
+**5. Cosa devo fare se i file PNG esportati appaiono sfocati o pixelati?**  
+Aumentare le impostazioni di risoluzione in `PngOptions` per migliorare la nitidezza dell'immagine.

@@ -201,5 +201,6 @@ Ya aprendió a convertir imágenes al formato DICOM con Aspose.Imaging .NET y di
 Los próximos pasos podrían incluir la exploración de las características avanzadas de Aspose.Imaging o la integración de estas conversiones en soluciones sanitarias más amplias.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar Aspose.Imaging gratis?**
-   - Sí, puedes empezar con un [prueba gratuita](https://purchase.aspose.com/temporary-license/), que le permite evaluar las características antes de comprar.
+
+**¿Puedo utilizar Aspose.Imaging gratis?**  
+Sí, puedes empezar con un [prueba gratuita](https://purchase.aspose.com/temporary-license/), que le permite evaluar las características antes de comprar.

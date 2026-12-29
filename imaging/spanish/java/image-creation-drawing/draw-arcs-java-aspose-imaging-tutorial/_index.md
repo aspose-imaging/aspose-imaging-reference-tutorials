@@ -155,20 +155,20 @@ En este tutorial, explicamos cómo dibujar arcos en imágenes con Aspose.Imaging
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Imaging?**
-   - Aspose.Imaging es una biblioteca completa para el procesamiento de imágenes en Java y otros lenguajes.
-   
-2. **¿Puedo utilizar Aspose.Imaging sin comprar una licencia?**
-   - Sí, puedes comenzar con una prueba gratuita para explorar sus funciones.
+**¿Qué es Aspose.Imaging?**  
+Aspose.Imaging es una biblioteca completa para el procesamiento de imágenes en Java y otros lenguajes.
 
-3. **¿Cómo guardo la imagen de salida?**
-   - Utilice el `save` método en su objeto Imagen, especificando la ruta del archivo y el formato.
+**¿Puedo utilizar Aspose.Imaging sin comprar una licencia?**  
+Sí, puedes comenzar con una prueba gratuita para explorar sus funciones.
 
-4. **¿Cuáles son los principales casos de uso para dibujar arcos en imágenes?**
-   - Las aplicaciones incluyen mejoras en el diseño gráfico, visualización de datos y creación de componentes de interfaz de usuario.
+**¿Cómo guardo la imagen de salida?**  
+Utilice el `save` método en su objeto Imagen, especificando la ruta del archivo y el formato.
 
-5. **¿Es Aspose.Imaging adecuado para tareas de procesamiento de imágenes a gran escala?**
-   - Sí, está diseñado para manejar eficientemente una amplia manipulación de imágenes.
+**¿Cuáles son los principales casos de uso para dibujar arcos en imágenes?**  
+Las aplicaciones incluyen mejoras en el diseño gráfico, visualización de datos y creación de componentes de interfaz de usuario.
+
+**¿Es Aspose.Imaging adecuado para tareas de procesamiento de imágenes a gran escala?**  
+Sí, está diseñado para manejar eficientemente una amplia manipulación de imágenes.
 
 ## Recursos
 

@@ -189,19 +189,19 @@ Opanowałeś już, jak zmieniać rozmiar obrazów JPG i tworzyć wieloklatkowe p
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Imaging?**  
-   Potężna biblioteka do obsługi różnych zadań przetwarzania obrazu w aplikacjach Java.
+**Czym jest Aspose.Imaging?**  
+Potężna biblioteka do obsługi różnych zadań przetwarzania obrazu w aplikacjach Java.
 
-2. **Jak zainstalować Aspose.Imaging dla Java za pomocą Maven?**  
-   Dodaj podany powyżej fragment kodu zależności do swojego `pom.xml`.
+**Jak zainstalować Aspose.Imaging dla Java za pomocą Maven?**  
+Dodaj podany powyżej fragment kodu zależności do swojego `pom.xml`.
 
-3. **Czy mogę zmieniać rozmiary obrazów innych niż JPG?**  
-   Tak, Aspose.Imaging obsługuje wiele formatów, w tym PNG i BMP.
+**Czy mogę zmieniać rozmiary obrazów innych niż JPG?**  
+Tak, Aspose.Imaging obsługuje wiele formatów, w tym PNG i BMP.
 
-4. **Czym jest ponowne próbkowanie najbliższego sąsiada?**  
-   Metoda zachowująca ostre krawędzie poprzez wybór najbliższej wartości piksela podczas zmiany rozmiaru.
+**Czym jest ponowne próbkowanie najbliższego sąsiada?**  
+Metoda zachowująca ostre krawędzie poprzez wybór najbliższej wartości piksela podczas zmiany rozmiaru.
 
-5. **W jaki sposób ramki TIFF usprawniają zarządzanie obrazami?**  
-   Konsolidacja wielu obrazów w jednym pliku ułatwia obsługę i dystrybucję dużych kolekcji powiązanych obrazów.
+**W jaki sposób ramki TIFF usprawniają zarządzanie obrazami?**  
+Konsolidacja wielu obrazów w jednym pliku ułatwia obsługę i dystrybucję dużych kolekcji powiązanych obrazów.
 
 Więcej zasobów znajdziesz w Aspose.Imaging [dokumentacja](https://reference.aspose.com/imaging/java/) i je zbadać [strona do pobrania](https://releases.aspose.com/imaging/java/) aby uzyskać najnowsze aktualizacje. W przypadku pytań dotyczących pomocy technicznej odwiedź [Forum Aspose](https://forum.aspose.com/c/imaging/14).

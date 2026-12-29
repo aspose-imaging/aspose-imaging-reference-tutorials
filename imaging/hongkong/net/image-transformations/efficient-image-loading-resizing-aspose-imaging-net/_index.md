@@ -188,9 +188,12 @@ imageHeight.Save(outputDirHeight + "/ResizeHeight_out.png");
 準備好嘗試了嗎？立即在您的專案中實施這些解決方案！
 
 ## 常見問題部分
-1. **Aspose.Imaging for .NET 用於什麼？**
-   - 它是一個用於在 .NET 應用程式中載入、處理和保存各種格式的圖像的庫。
-2. **我可以使用 Aspose.Imaging 在不損失品質的情況下調整圖片大小嗎？**
-   - 是的，根據您的需求選擇適當的重採樣方法，例如 Lanczos 或 Nearest Neighbor。
-3. **使用 Aspose.Imaging for .NET 是否需要付費？**
-   - 雖然它提供免費試用，但長期使用需要從其網站購買許可證。
+
+**Aspose.Imaging for .NET 用於什麼？**  
+它是一個用於在 .NET 應用程式中載入、處理和保存各種格式的圖像的庫。
+
+**我可以使用 Aspose.Imaging 在不損失品質的情況下調整圖片大小嗎？**  
+是的，根據您的需求選擇適當的重採樣方法，例如 Lanczos 或 Nearest Neighbor。
+
+**使用 Aspose.Imaging for .NET 是否需要付費？**  
+雖然它提供免費試用，但長期使用需要從其網站購買許可證。

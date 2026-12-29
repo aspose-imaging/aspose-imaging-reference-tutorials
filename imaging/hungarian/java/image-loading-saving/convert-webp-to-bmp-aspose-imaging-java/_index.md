@@ -146,20 +146,20 @@ Nyugodtan próbáld meg megvalósítani ezeket a lépéseket a saját fejlesztő
 
 ## GYIK szekció
 
-1. **Konvertálhatok más képformátumokat az Aspose.Imaging segítségével?**
-   - Igen, az Aspose.Imaging számos formátumot támogat, beleértve a PNG-t, JPEG-et, TIFF-et és egyebeket.
+**Konvertálhatok más képformátumokat az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging számos formátumot támogat, beleértve a PNG-t, JPEG-et, TIFF-et és egyebeket.
 
-2. **Mi van, ha a WebP fájlom sérült vagy olvashatatlan?**
-   - Az Aspose.Imaging segítségével történő feldolgozás előtt győződjön meg a forrásfájlok integritásáról.
+**Mi van, ha a WebP fájlom sérült vagy olvashatatlan?**  
+Az Aspose.Imaging segítségével történő feldolgozás előtt győződjön meg a forrásfájlok integritásáról.
 
-3. **Hogyan kezelhetem hatékonyan a nagyméretű képkonverziókat?**
-   - Fontolja meg a kötegelt feldolgozási technikák használatát a rendszer erőforrásainak hatékony kezelése érdekében.
+**Hogyan kezelhetem hatékonyan a nagyméretű képkonverziókat?**  
+Fontolja meg a kötegelt feldolgozási technikák használatát a rendszer erőforrásainak hatékony kezelése érdekében.
 
-4. **Lehetséges képeket konvertálni minőségromlás nélkül?**
-   - Igen, az Aspose.Imaging magas minőségű konverziós szabványokat tart fenn a különféle formátumokban.
+**Lehetséges képeket konvertálni minőségromlás nélkül?**  
+Igen, az Aspose.Imaging magas minőségű konverziós szabványokat tart fenn a különféle formátumokban.
 
-5. **Hol találom a könyvtár további, haladóbb funkcióit?**
-   - Látogatás [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/) a további funkciókkal kapcsolatos részletes információkért.
+**Hol találom a könyvtár további, haladóbb funkcióit?**  
+Látogatás [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/) a további funkciókkal kapcsolatos részletes információkért.
 
 ## Erőforrás
 

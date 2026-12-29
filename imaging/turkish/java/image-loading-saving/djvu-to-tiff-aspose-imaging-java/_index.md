@@ -270,20 +270,20 @@ Tebrikler! Aspose.Imaging for Java kullanarak DjVu görüntülerini TIFF'e dön�
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging'i kullanarak diğer görüntü formatlarını dönüştürebilir miyim?**
-   - Evet, Aspose.Imaging JPEG, PNG, BMP, GIF ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
+**Aspose.Imaging'i kullanarak diğer görüntü formatlarını dönüştürebilir miyim?**  
+Evet, Aspose.Imaging JPEG, PNG, BMP, GIF ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
 
-2. **Resimleri dönüştürürken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış dosya yolları, desteklenmeyen biçim ön ayarları ve uygunsuz kaynak yönetimi nedeniyle oluşan bellek sızıntıları yer alır.
+**Resimleri dönüştürürken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları, desteklenmeyen biçim ön ayarları ve uygunsuz kaynak yönetimi nedeniyle oluşan bellek sızıntıları yer alır.
 
-3. **Büyük DjVu dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Büyük dosyaları aşırı kaynak tüketmeden etkili bir şekilde yönetmek için toplu işlemeyi kullanın ve dışa aktarma ayarlarınızı optimize edin.
+**Büyük DjVu dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Büyük dosyaları aşırı kaynak tüketmeden etkili bir şekilde yönetmek için toplu işlemeyi kullanın ve dışa aktarma ayarlarınızı optimize edin.
 
-4. **Aspose.Imaging yüksek hacimli görüntü dönüştürme görevleri için uygun mudur?**
-   - Kesinlikle! Sağlam performansı onu yüksek hacimli ve karmaşık görüntü işleme senaryoları için ideal hale getirir.
+**Aspose.Imaging yüksek hacimli görüntü dönüştürme görevleri için uygun mudur?**  
+Kesinlikle! Sağlam performansı onu yüksek hacimli ve karmaşık görüntü işleme senaryoları için ideal hale getirir.
 
-5. **TIFF formatındaki dosyaların renk derinliğini değiştirebilir miyim?**
-   - Evet, renk derinliği ayarlarını yapılandırabilirsiniz `TiffOptions` İhtiyaçlarınıza uygun.
+**TIFF formatındaki dosyaların renk derinliğini değiştirebilir miyim?**  
+Evet, renk derinliği ayarlarını yapılandırabilirsiniz `TiffOptions` İhtiyaçlarınıza uygun.
 
 ## Kaynaklar
 

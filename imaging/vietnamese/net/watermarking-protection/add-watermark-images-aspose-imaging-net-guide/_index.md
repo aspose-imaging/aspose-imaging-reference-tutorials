@@ -136,16 +136,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thêm hình m
 - Tích hợp hình mờ vào quy trình làm việc tự động.
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Tôi có thể sử dụng phông chữ tùy chỉnh cho hình mờ không?**
-   - Có, hãy đảm bảo phông chữ tùy chỉnh được cài đặt trên máy của bạn để tránh lỗi trong quá trình kết xuất.
-2. **Làm thế nào để thay đổi độ mờ của hình mờ?**
-   - Điều chỉnh `Opacity` tài sản của `SolidBrush` đối tượng được sử dụng trong văn bản vẽ.
-3. **Có thể thêm logo làm hình mờ thay vì văn bản không?**
-   - Hoàn toàn có thể sử dụng hình ảnh làm hình mờ bằng cách tải hình ảnh đó lên và sử dụng thao tác đồ họa để đặt vào hình ảnh chính.
-4. **Tôi có thể áp dụng hình mờ cho nhiều hình ảnh cùng lúc không?**
-   - Có, lặp qua một thư mục hình ảnh và áp dụng cùng một logic trong mỗi lần lặp.
-5. **Tôi phải làm gì nếu hình mờ của tôi bị méo?**
-   - Kiểm tra cài đặt DPI hoặc sử dụng phông chữ dạng vector để hiển thị rõ nét hơn trên các kích thước hình ảnh khác nhau.
+
+**Tôi có thể sử dụng phông chữ tùy chỉnh cho hình mờ không?**  
+Có, hãy đảm bảo phông chữ tùy chỉnh được cài đặt trên máy của bạn để tránh lỗi trong quá trình kết xuất.
+
+**Làm thế nào để thay đổi độ mờ của hình mờ?**  
+Điều chỉnh `Opacity` tài sản của `SolidBrush` đối tượng được sử dụng trong văn bản vẽ.
+
+**Có thể thêm logo làm hình mờ thay vì văn bản không?**  
+Hoàn toàn có thể sử dụng hình ảnh làm hình mờ bằng cách tải hình ảnh đó lên và sử dụng thao tác đồ họa để đặt vào hình ảnh chính.
+
+**Tôi có thể áp dụng hình mờ cho nhiều hình ảnh cùng lúc không?**  
+Có, lặp qua một thư mục hình ảnh và áp dụng cùng một logic trong mỗi lần lặp.
+
+**Tôi phải làm gì nếu hình mờ của tôi bị méo?**  
+Kiểm tra cài đặt DPI hoặc sử dụng phông chữ dạng vector để hiển thị rõ nét hơn trên các kích thước hình ảnh khác nhau.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)

@@ -150,20 +150,20 @@ Készen áll a további felfedezésre? Próbálja ki ezt a megoldást, és nézz
 
 ## GYIK szekció
 
-1. **Mi a PNG átlátszósága, és miért fontos a Java fejlesztésben?**
-   - A PNG átlátszóságával kezelheted a képek átlátszósági szintjeit, ami elengedhetetlen a vizuálisan vonzó grafikák létrehozásához, amelyek zökkenőmentesen integrálódnak a különböző hátterekbe.
+**Mi a PNG átlátszósága, és miért fontos a Java fejlesztésben?**  
+A PNG átlátszóságával kezelheted a képek átlátszósági szintjeit, ami elengedhetetlen a vizuálisan vonzó grafikák létrehozásához, amelyek zökkenőmentesen integrálódnak a különböző hátterekbe.
 
-2. **Hogyan kezeljem a hibákat képek Aspose.Imaging segítségével történő betöltésekor?**
-   - Használj try-catch blokkokat a kivételek elkapására, mint például `FileNotFoundException` vagy `IOException`biztosítva az alkalmazás robusztus hibakezelését.
+**Hogyan kezeljem a hibákat képek Aspose.Imaging segítségével történő betöltésekor?**  
+Használj try-catch blokkokat a kivételek elkapására, mint például `FileNotFoundException` vagy `IOException`biztosítva az alkalmazás robusztus hibakezelését.
 
-3. **Használhatom ezt a funkciót nem PNG képformátumokkal?**
-   - Bár a PNG ideális az átlátszósághoz, érdemes lehet más, az Aspose.Imaging által támogatott formátumokat is felfedezni, amelyek eltérő igényeket elégíthetnek ki.
+**Használhatom ezt a funkciót nem PNG képformátumokkal?**  
+Bár a PNG ideális az átlátszósághoz, érdemes lehet más, az Aspose.Imaging által támogatott formátumokat is felfedezni, amelyek eltérő igényeket elégíthetnek ki.
 
-4. **Van-e teljesítménybeli hatása a nagy képek feldolgozásának?**
-   - Igen, a nagyobb képek több memóriát és feldolgozási teljesítményt igényelnek; optimalizálásuk érdekében használjuk a megfelelő felbontást és formátumbeállításokat.
+**Van-e teljesítménybeli hatása a nagy képek feldolgozásának?**  
+Igen, a nagyobb képek több memóriát és feldolgozási teljesítményt igényelnek; optimalizálásuk érdekében használjuk a megfelelő felbontást és formátumbeállításokat.
 
-5. **Hogyan frissíthetek az Aspose.Imaging legújabb verziójára Java-ban?**
-   - Frissítsd a Maven vagy Gradle konfigurációdat a legújabb verziószámmal a következő helyről: [Aspose kiadási oldal](https://releases.aspose.com/imaging/java/).
+**Hogyan frissíthetek az Aspose.Imaging legújabb verziójára Java-ban?**  
+Frissítsd a Maven vagy Gradle konfigurációdat a legújabb verziószámmal a következő helyről: [Aspose kiadási oldal](https://releases.aspose.com/imaging/java/).
 
 ## Erőforrás
 

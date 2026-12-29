@@ -175,20 +175,20 @@ Sẵn sàng để thử nó? Hãy đến [Tài liệu Aspose.Imaging](https://re
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging cho Java là gì?**
-   - Đây là thư viện xử lý hình ảnh mạnh mẽ hỗ trợ nhiều định dạng và thao tác khác nhau.
-   
-2. **Làm thế nào để tôi có thể xin được giấy phép tạm thời?**
-   - Thăm nom [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
+**Aspose.Imaging cho Java là gì?**  
+Đây là thư viện xử lý hình ảnh mạnh mẽ hỗ trợ nhiều định dạng và thao tác khác nhau.
 
-3. **Tôi có thể thay đổi kích thước hàng loạt hình ảnh bằng Aspose.Imaging không?**
-   - Có, bạn có thể xử lý nhiều hình ảnh một cách hiệu quả bằng các kỹ thuật xử lý hàng loạt.
+**Làm thế nào để tôi có thể xin được giấy phép tạm thời?**  
+Thăm nom [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
 
-4. **Yêu cầu hệ thống để sử dụng Aspose.Imaging là gì?**
-   - JDK 8 trở lên và Java IDE tương thích.
+**Tôi có thể thay đổi kích thước hàng loạt hình ảnh bằng Aspose.Imaging không?**  
+Có, bạn có thể xử lý nhiều hình ảnh một cách hiệu quả bằng các kỹ thuật xử lý hàng loạt.
 
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Tham gia [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14) để được cộng đồng và chính quyền hỗ trợ.
+**Yêu cầu hệ thống để sử dụng Aspose.Imaging là gì?**  
+JDK 8 trở lên và Java IDE tương thích.
+
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Tham gia [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14) để được cộng đồng và chính quyền hỗ trợ.
 
 ## Tài nguyên
 

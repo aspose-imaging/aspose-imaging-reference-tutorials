@@ -182,20 +182,20 @@ Vous maîtrisez désormais le chargement, le recadrage et la conversion de fichi
 
 ## Section FAQ
 
-1. **Quelle est la meilleure façon de gérer les images volumineuses ?**
-   - Utilisez des techniques de gestion de la mémoire efficaces et optimisez les paramètres de rastérisation.
-   
-2. **Comment obtenir une licence temporaire pour Aspose.Imaging Java ?**
-   - Postulez via leur site Web [ici](https://purchase.aspose.com/temporary-license/).
+**Quelle est la meilleure façon de gérer les images volumineuses ?**  
+Utilisez des techniques de gestion de la mémoire efficaces et optimisez les paramètres de rastérisation.
 
-3. **Aspose.Imaging peut-il gérer des formats autres que EMF et PNG ?**
-   - Oui, il prend en charge une large gamme de formats d’image, notamment JPEG, TIFF, BMP, etc.
+**Comment obtenir une licence temporaire pour Aspose.Imaging Java ?**  
+Postulez via leur site Web [ici](https://purchase.aspose.com/temporary-license/).
 
-4. **Quels sont les problèmes courants liés au recadrage d’images à l’aide d’Aspose.Imaging ?**
-   - Assurez-vous que les valeurs de décalage ne dépassent pas les dimensions de l'image pour éviter les erreurs.
+**Aspose.Imaging peut-il gérer des formats autres que EMF et PNG ?**  
+Oui, il prend en charge une large gamme de formats d’image, notamment JPEG, TIFF, BMP, etc.
 
-5. **Comment intégrer Aspose.Imaging dans un projet Java existant ?**
-   - Incluez-le en tant que dépendance dans votre système de build (Maven ou Gradle) et initialisez-le avec une licence valide.
+**Quels sont les problèmes courants liés au recadrage d’images à l’aide d’Aspose.Imaging ?**  
+Assurez-vous que les valeurs de décalage ne dépassent pas les dimensions de l'image pour éviter les erreurs.
+
+**Comment intégrer Aspose.Imaging dans un projet Java existant ?**  
+Incluez-le en tant que dépendance dans votre système de build (Maven ou Gradle) et initialisez-le avec une licence valide.
 
 ## Ressources
 

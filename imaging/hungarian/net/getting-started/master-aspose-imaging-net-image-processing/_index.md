@@ -145,16 +145,21 @@ Most már megtanultad, hogyan tölthetsz be, szűrhetsz és menthetsz képeket a
 **Cselekvésre ösztönzés**: Implementáld ezeket a funkciókat a következő projektedbe, és nézd meg, milyen különbséget jelentenek!
 
 ## GYIK szekció
-1. **Mi az Aspose.Imaging .NET?**
-   - Egy robusztus függvénytár különféle képfeldolgozási feladatok kezeléséhez .NET alkalmazásokon belül.
-2. **Hogyan telepíthetem az Aspose.Imaging-et?**
-   - Használja a megadott parancssori felületet, a csomagkezelő parancsait, vagy a NuGet felhasználói felületét a korábban leírtak szerint.
-3. **Használhatom az Aspose.Imaging-et egy kereskedelmi projektben?**
-   - Igen, de győződjön meg arról, hogy rendelkezik a megfelelő engedéllyel a kereskedelmi célú felhasználáshoz.
-4. **Milyen fájlformátumokat támogat az Aspose.Imaging?**
-   - Több mint 100 képformátumot támogat, beleértve a JPEG, PNG, GIF és egyebeket.
-5. **Hogyan tudom elhárítani az Aspose.Imaging gyakori problémáit?**
-   - Lásd a következőt: [Aspose támogatói fóruma](https://forum.aspose.com/c/imaging/14) megoldásokért, vagy tekintse meg a részletes dokumentációjukat.
+
+**Mi az Aspose.Imaging .NET?**  
+Egy robusztus függvénytár különféle képfeldolgozási feladatok kezeléséhez .NET alkalmazásokon belül.
+
+**Hogyan telepíthetem az Aspose.Imaging-et?**  
+Használja a megadott parancssori felületet, a csomagkezelő parancsait, vagy a NuGet felhasználói felületét a korábban leírtak szerint.
+
+**Használhatom az Aspose.Imaging-et egy kereskedelmi projektben?**  
+Igen, de győződjön meg arról, hogy rendelkezik a megfelelő engedéllyel a kereskedelmi célú felhasználáshoz.
+
+**Milyen fájlformátumokat támogat az Aspose.Imaging?**  
+Több mint 100 képformátumot támogat, beleértve a JPEG, PNG, GIF és egyebeket.
+
+**Hogyan tudom elhárítani az Aspose.Imaging gyakori problémáit?**  
+Lásd a következőt: [Aspose támogatói fóruma](https://forum.aspose.com/c/imaging/14) megoldásokért, vagy tekintse meg a részletes dokumentációjukat.
 
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutatók a következő címen: [Aspose dokumentáció](https://reference.aspose.com/imaging/net/)

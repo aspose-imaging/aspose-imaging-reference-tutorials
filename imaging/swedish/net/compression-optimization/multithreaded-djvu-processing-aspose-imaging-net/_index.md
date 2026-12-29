@@ -163,20 +163,20 @@ Genom att implementera flertrådad DJVU-bearbetning med Aspose.Imaging .NET kan 
 
 ## FAQ-sektion
 
-1. **Vad är multithreading, och varför ska man använda det med DJVU-filer?**
-   - Multitrådning möjliggör samtidig körning av uppgifter, vilket avsevärt snabbar upp bildbehandlingen genom att använda flera CPU-kärnor.
+**Vad är multithreading, och varför ska man använda det med DJVU-filer?**  
+Multitrådning möjliggör samtidig körning av uppgifter, vilket avsevärt snabbar upp bildbehandlingen genom att använda flera CPU-kärnor.
 
-2. **Hur hanterar jag undantag under flertrådad bearbetning?**
-   - Använd try-catch-block inom varje uppgift för att hantera eventuella fel på ett smidigt sätt utan att påverka andra trådar.
+**Hur hanterar jag undantag under flertrådad bearbetning?**  
+Använd try-catch-block inom varje uppgift för att hantera eventuella fel på ett smidigt sätt utan att påverka andra trådar.
 
-3. **Kan jag bearbeta bilder som inte är i DJVU med den här metoden?**
-   - Ja, Aspose.Imaging stöder olika format; justera koden för olika inmatningstyper efter behov.
+**Kan jag bearbeta bilder som inte är i DJVU med den här metoden?**  
+Ja, Aspose.Imaging stöder olika format; justera koden för olika inmatningstyper efter behov.
 
-4. **Vilka är systemkraven för optimal prestanda?**
-   - En flerkärnig processor och tillräckligt med RAM för att hantera flera uppgifter samtidigt rekommenderas.
+**Vilka är systemkraven för optimal prestanda?**  
+En flerkärnig processor och tillräckligt med RAM för att hantera flera uppgifter samtidigt rekommenderas.
 
-5. **Hur kan jag felsöka om mitt program kraschar under bearbetning?**
-   - Kontrollera trådantal, säkerställ korrekt resurshantering och implementera detaljerad loggning inom varje uppgift för felsökning.
+**Hur kan jag felsöka om mitt program kraschar under bearbetning?**  
+Kontrollera trådantal, säkerställ korrekt resurshantering och implementera detaljerad loggning inom varje uppgift för felsökning.
 
 ## Resurser
 - [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/net/)

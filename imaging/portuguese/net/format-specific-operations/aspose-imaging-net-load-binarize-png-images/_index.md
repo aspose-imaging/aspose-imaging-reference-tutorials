@@ -130,16 +130,21 @@ Neste tutorial, você aprendeu a aproveitar o poder do Aspose.Imaging for .NET p
 
 ## Seção de perguntas frequentes
 ### Perguntas frequentes
-1. **O que é limiar binário?**
-   - O limiar binário converte uma imagem em preto e branco com base nos valores de intensidade de pixels.
-2. **Como ajusto o limite para minhas imagens?**
-   - Experimente com diferentes valores de limite baixo e alto usando `BinarizeBradley` até atingir os resultados desejados.
-3. **Aspose.Imaging pode lidar com outros formatos de imagem?**
-   - Sim, ele suporta uma ampla variedade de formatos de imagem, incluindo JPEG, BMP, GIF, etc.
-4. **E se eu tiver problemas de memória durante o processamento?**
-   - Garanta o descarte adequado de objetos de imagem e considere processar imagens em lotes menores.
-5. **Onde posso encontrar mais informações sobre os recursos do Aspose.Imaging?**
-   - Visite o [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/net/) para guias e exemplos abrangentes.
+
+**O que é limiar binário?**  
+O limiar binário converte uma imagem em preto e branco com base nos valores de intensidade de pixels.
+
+**Como ajusto o limite para minhas imagens?**  
+Experimente com diferentes valores de limite baixo e alto usando `BinarizeBradley` até atingir os resultados desejados.
+
+**Aspose.Imaging pode lidar com outros formatos de imagem?**  
+Sim, ele suporta uma ampla variedade de formatos de imagem, incluindo JPEG, BMP, GIF, etc.
+
+**E se eu tiver problemas de memória durante o processamento?**  
+Garanta o descarte adequado de objetos de imagem e considere processar imagens em lotes menores.
+
+**Onde posso encontrar mais informações sobre os recursos do Aspose.Imaging?**  
+Visite o [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/net/) para guias e exemplos abrangentes.
 
 ## Recursos
 - **Documentação:** [Referência do Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

@@ -167,20 +167,20 @@ Poznaj więcej funkcji oferowanych przez Aspose.Imaging w ich [oficjalna dokumen
 
 ## Sekcja FAQ
 
-1. **Jaka jest zaleta stosowania optymalizacji pamięci podręcznej?**
-   - Optymalizacja pamięci podręcznej zmniejsza użycie dysku i pamięci, co poprawia wydajność podczas zadań przetwarzania obrazu.
-   
-2. **Czy mogę tworzyć pliki GIF zawierające więcej niż 256 kolorów?**
-   - Chociaż w programie Aspose.Imaging for .NET można zdefiniować niestandardową paletę składającą się nawet z 256 kolorów, kluczowe znaczenie ma zachowanie równowagi między jakością i rozmiarem pliku.
+**Jaka jest zaleta stosowania optymalizacji pamięci podręcznej?**  
+Optymalizacja pamięci podręcznej zmniejsza użycie dysku i pamięci, co poprawia wydajność podczas zadań przetwarzania obrazu.
 
-3. **Jak wydajnie obsługiwać przetwarzanie obrazów na dużą skalę?**
-   - Użyj ustawień pamięci podręcznej, aby skutecznie zarządzać alokacją zasobów i rozważ zastosowanie technik przetwarzania wsadowego.
+**Czy mogę tworzyć pliki GIF zawierające więcej niż 256 kolorów?**  
+Chociaż w programie Aspose.Imaging for .NET można zdefiniować niestandardową paletę składającą się nawet z 256 kolorów, kluczowe znaczenie ma zachowanie równowagi między jakością i rozmiarem pliku.
 
-4. **Czy istnieje jakaś pomoc dostępna w przypadku problemów z Aspose.Imaging?**
-   - Tak, pomoc można znaleźć na stronie [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14).
+**Jak wydajnie obsługiwać przetwarzanie obrazów na dużą skalę?**  
+Użyj ustawień pamięci podręcznej, aby skutecznie zarządzać alokacją zasobów i rozważ zastosowanie technik przetwarzania wsadowego.
 
-5. **Jakie są najlepsze praktyki korzystania z niestandardowych palet w plikach GIF?**
-   - Wybierz kolory, które najlepiej wpisują się w cele Twojego projektu i przetestuj różne połączenia, aby uzyskać optymalne rezultaty.
+**Czy istnieje jakaś pomoc dostępna w przypadku problemów z Aspose.Imaging?**  
+Tak, pomoc można znaleźć na stronie [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14).
+
+**Jakie są najlepsze praktyki korzystania z niestandardowych palet w plikach GIF?**  
+Wybierz kolory, które najlepiej wpisują się w cele Twojego projektu i przetestuj różne połączenia, aby uzyskać optymalne rezultaty.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

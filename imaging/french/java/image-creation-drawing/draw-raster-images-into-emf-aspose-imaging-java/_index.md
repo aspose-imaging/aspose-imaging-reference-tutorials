@@ -187,20 +187,20 @@ Prêt à appliquer ce que vous avez appris ? Essayez d'appliquer ces techniques
 
 ## Section FAQ
 
-1. **Comment gérer efficacement les images volumineuses ?**
-   - Prétraitez les images pour réduire leur taille avant de les charger dans le `RasterImage` objet.
+**Comment gérer efficacement les images volumineuses ?**  
+Prétraitez les images pour réduire leur taille avant de les charger dans le `RasterImage` objet.
 
-2. **Puis-je dessiner plusieurs images sur un seul fichier EMF ?**
-   - Oui, utilisez plusieurs `drawImage` appels dans votre contexte graphique pour superposer des images.
+**Puis-je dessiner plusieurs images sur un seul fichier EMF ?**  
+Oui, utilisez plusieurs `drawImage` appels dans votre contexte graphique pour superposer des images.
 
-3. **Que faire si mon image raster ne se charge pas correctement ?**
-   - Assurez-vous que le chemin est correct et que le format de fichier est pris en charge par Aspose.Imaging.
+**Que faire si mon image raster ne se charge pas correctement ?**  
+Assurez-vous que le chemin est correct et que le format de fichier est pris en charge par Aspose.Imaging.
 
-4. **Comment mettre à jour un EMF existant avec de nouvelles images ?**
-   - Chargez l'EMF existant, dessinez de nouvelles images en utilisant `EmfRecorderGraphics2D`, puis enregistrez-le à nouveau.
+**Comment mettre à jour un EMF existant avec de nouvelles images ?**  
+Chargez l'EMF existant, dessinez de nouvelles images en utilisant `EmfRecorderGraphics2D`, puis enregistrez-le à nouveau.
 
-5. **Quels sont les cas d’utilisation courants de cette fonctionnalité ?**
-   - Intégration d'éléments raster dans des diagrammes vectoriels, création de modèles prêts à imprimer et automatisation des superpositions graphiques dans les systèmes de traitement de documents.
+**Quels sont les cas d’utilisation courants de cette fonctionnalité ?**  
+Intégration d'éléments raster dans des diagrammes vectoriels, création de modèles prêts à imprimer et automatisation des superpositions graphiques dans les systèmes de traitement de documents.
 
 ## Ressources
 

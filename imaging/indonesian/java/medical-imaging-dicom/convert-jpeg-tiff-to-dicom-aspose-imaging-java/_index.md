@@ -144,20 +144,20 @@ Kini Anda memiliki alat untuk mengonversi gambar JPEG dan TIFF ke dalam format D
 
 ## Bagian FAQ
 
-1. **Apa kegunaan utama DICOM?**
-   - DICOM digunakan dalam pencitraan medis untuk menyimpan, bertukar, dan mengirimkan informasi secara efisien.
-   
-2. **Bisakah saya mengonversi gambar tanpa membeli lisensi?**
-   - Ya, Anda dapat memanfaatkan uji coba gratis Aspose.Imaging untuk tujuan pengujian.
+**Apa kegunaan utama DICOM?**  
+DICOM digunakan dalam pencitraan medis untuk menyimpan, bertukar, dan mengirimkan informasi secara efisien.
 
-3. **Bagaimana cara menangani kesalahan selama konversi?**
-   - Terapkan blok try-catch di sekitar kode Anda untuk mengelola pengecualian secara efektif.
+**Bisakah saya mengonversi gambar tanpa membeli lisensi?**  
+Ya, Anda dapat memanfaatkan uji coba gratis Aspose.Imaging untuk tujuan pengujian.
 
-4. **Format apa yang dapat dikonversi Aspose.Imaging ke DICOM selain JPEG dan TIFF?**
-   - Mendukung berbagai format gambar termasuk BMP, PNG, GIF, dll.
+**Bagaimana cara menangani kesalahan selama konversi?**  
+Terapkan blok try-catch di sekitar kode Anda untuk mengelola pengecualian secara efektif.
 
-5. **Apakah ada dukungan untuk integrasi penyimpanan cloud dengan Aspose.Imaging?**
-   - Ya, Anda dapat berintegrasi dengan berbagai layanan cloud menggunakan kemampuan perpustakaan.
+**Format apa yang dapat dikonversi Aspose.Imaging ke DICOM selain JPEG dan TIFF?**  
+Mendukung berbagai format gambar termasuk BMP, PNG, GIF, dll.
+
+**Apakah ada dukungan untuk integrasi penyimpanan cloud dengan Aspose.Imaging?**  
+Ya, Anda dapat berintegrasi dengan berbagai layanan cloud menggunakan kemampuan perpustakaan.
 
 ## Sumber daya
 

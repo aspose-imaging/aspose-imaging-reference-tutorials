@@ -182,20 +182,20 @@ Aspose.Imaging의 계량형 라이선스는 다재다능합니다. 실제 적용
 
 ## FAQ 섹션
 
-1. **임시면허는 어떻게 받을 수 있나요?**
-   - 방문하다 [임시 면허](https://purchase.aspose.com/temporary-license/) 요청하려면.
-   
-2. **미터링 라이선싱은 무엇을 관리하는 데 도움이 되나요?**
-   - API 사용을 추적하고 제어하여 비용 효율적인 운영을 보장합니다.
+**임시면허는 어떻게 받을 수 있나요?**  
+방문하다 [임시 면허](https://purchase.aspose.com/temporary-license/) 요청하려면.
 
-3. **Aspose.Imaging을 다른 Java 프레임워크와 통합할 수 있나요?**
-   - 네, Spring Boot나 Jakarta EE와 같은 인기 있는 프레임워크와 완벽하게 통합됩니다.
+**미터링 라이선싱은 무엇을 관리하는 데 도움이 되나요?**  
+API 사용을 추적하고 제어하여 비용 효율적인 운영을 보장합니다.
 
-4. **API 소비를 효과적으로 모니터링하려면 어떻게 해야 하나요?**
-   - 사용하세요 `Metered.getConsumptionQuantity()` 이미지 처리 전후에 사용량을 추적하는 방법입니다.
+**Aspose.Imaging을 다른 Java 프레임워크와 통합할 수 있나요?**  
+네, Spring Boot나 Jakarta EE와 같은 인기 있는 프레임워크와 완벽하게 통합됩니다.
 
-5. **문제가 발생하면 지원을 받을 수 있나요?**
-   - 방문하다 [Aspose 포럼](https://forum.aspose.com/c/imaging/14) 지역사회 전문가의 도움을 받으세요.
+**API 소비를 효과적으로 모니터링하려면 어떻게 해야 하나요?**  
+사용하세요 `Metered.getConsumptionQuantity()` 이미지 처리 전후에 사용량을 추적하는 방법입니다.
+
+**문제가 발생하면 지원을 받을 수 있나요?**  
+방문하다 [Aspose 포럼](https://forum.aspose.com/c/imaging/14) 지역사회 전문가의 도움을 받으세요.
 
 ## 자원
 

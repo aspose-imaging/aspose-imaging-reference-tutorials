@@ -144,16 +144,21 @@ using (FileStream outputStream = new FileStream(outputPath, FileMode.Create))
 為了進一步探索，請考慮深入研究 Aspose.Imaging 的其他功能或將此功能與更廣泛的系統架構整合。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Imaging for .NET？**
-   - 一個強大的庫，允許開發人員在 .NET 應用程式中操作圖像格式。
-2. **我可以在不購買許可證的情況下使用 Aspose.Imaging 嗎？**
-   - 是的，您可以先免費試用，然後根據需要獲得臨時或永久許可證。
-3. **Aspose.Imaging 支援轉換哪些文件格式？**
-   - 它支援各種格式，包括 JPEG、PNG、TIFF、BMP 和 EMF。
-4. **轉換過程中如何處理大型 EMF 檔案？**
-   - 使用高效的記憶體管理實踐來確保順利處理。
-5. **將 EMF 轉換為 PDF 有什麼限制嗎？**
-   - 確保來源 EMF 有效；否則，庫可能會拋出異常。
+
+**什麼是 Aspose.Imaging for .NET？**  
+一個強大的庫，允許開發人員在 .NET 應用程式中操作圖像格式。
+
+**我可以在不購買許可證的情況下使用 Aspose.Imaging 嗎？**  
+是的，您可以先免費試用，然後根據需要獲得臨時或永久許可證。
+
+**Aspose.Imaging 支援轉換哪些文件格式？**  
+它支援各種格式，包括 JPEG、PNG、TIFF、BMP 和 EMF。
+
+**轉換過程中如何處理大型 EMF 檔案？**  
+使用高效的記憶體管理實踐來確保順利處理。
+
+**將 EMF 轉換為 PDF 有什麼限制嗎？**  
+確保來源 EMF 有效；否則，庫可能會拋出異常。
 
 ## 資源
 - [文件](https://reference.aspose.com/imaging/net/)

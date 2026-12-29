@@ -200,20 +200,20 @@ Ora hai acquisito le tecniche essenziali di Aspose.Imaging per Java, dal caricam
 
 ## Sezione FAQ
 
-1. **Qual è la versione minima di Java richiesta per Aspose.Imaging?**
-   - Si consiglia JDK 8 o versione successiva per garantire la compatibilità e l'accesso a tutte le funzionalità della libreria.
+**Qual è la versione minima di Java richiesta per Aspose.Imaging?**  
+Si consiglia JDK 8 o versione successiva per garantire la compatibilità e l'accesso a tutte le funzionalità della libreria.
 
-2. **Come posso applicare una licenza alla mia applicazione?**
-   - Imposta la tua licenza utilizzando `License.setLicense("path/to/license")` prima di elaborare qualsiasi immagine.
+**Come posso applicare una licenza alla mia applicazione?**  
+Imposta la tua licenza utilizzando `License.setLicense("path/to/license")` prima di elaborare qualsiasi immagine.
 
-3. **Posso elaborare contemporaneamente i formati PNG e JPEG?**
-   - Sì, Aspose.Imaging supporta senza problemi vari formati, tra cui PNG e JPEG.
+**Posso elaborare contemporaneamente i formati PNG e JPEG?**  
+Sì, Aspose.Imaging supporta senza problemi vari formati, tra cui PNG e JPEG.
 
-4. **Quali sono i problemi più comuni durante il caricamento delle immagini?**
-   - Assicurati che il percorso dell'immagine sia corretto e di avere i permessi di lettura per la directory.
+**Quali sono i problemi più comuni durante il caricamento delle immagini?**  
+Assicurati che il percorso dell'immagine sia corretto e di avere i permessi di lettura per la directory.
 
-5. **Come posso ottimizzare le prestazioni per le immagini di grandi dimensioni?**
-   - Si consiglia di ridimensionare le immagini prima di elaborarle o di utilizzare tecniche efficienti di gestione della memoria.
+**Come posso ottimizzare le prestazioni per le immagini di grandi dimensioni?**  
+Si consiglia di ridimensionare le immagini prima di elaborarle o di utilizzare tecniche efficienti di gestione della memoria.
 
 ## Risorse
 

@@ -161,16 +161,20 @@ Sie beherrschen nun das Laden von JPEG-Bildern und das Extrahieren ihrer EXIF-Ta
 
 ## FAQ-Bereich
 
-1. **Wie kann ich mit Bildern ohne EXIF-Daten umgehen?**
-   - Stellen Sie sicher, dass Sie überprüfen, ob `exif` ist null, bevor auf seine Eigenschaften zugegriffen wird, um Ausnahmen zu vermeiden.
-2. **Kann ich mit Aspose.Imaging andere Arten von Metadaten extrahieren?**
-   - Ja, Aspose.Imaging unterstützt neben EXIF verschiedene Metadatenformate.
-3. **Ist es möglich, EXIF-Daten in JPEG-Bildern zu ändern?**
-   - Absolut! Sie können die Änderungen bearbeiten und in der Bilddatei speichern.
-4. **Welche Fehler treten häufig bei der Arbeit mit Aspose.Imaging für .NET auf?**
-   - Zu den häufigsten Problemen zählen fehlende Lizenzen, falsche Pfade oder die Verwendung veralteter Bibliotheksversionen.
-5. **Wie stelle ich die Kompatibilität zwischen verschiedenen Bildformaten sicher?**
-   - Nutzen Sie bestimmte Klassen wie `JpegImage` für JPEG-spezifische Vorgänge und erkunden Sie ähnliche Klassen für andere von Aspose.Imaging unterstützte Formate.
+**Wie kann ich mit Bildern ohne EXIF-Daten umgehen?**  
+Stellen Sie sicher, dass Sie überprüfen, ob `exif` ist null, bevor auf seine Eigenschaften zugegriffen wird, um Ausnahmen zu vermeiden.
+
+**Kann ich mit Aspose.Imaging andere Arten von Metadaten extrahieren?**  
+Ja, Aspose.Imaging unterstützt neben EXIF verschiedene Metadatenformate.
+
+**Ist es möglich, EXIF-Daten in JPEG-Bildern zu ändern?**  
+Absolut! Sie können die Änderungen bearbeiten und in der Bilddatei speichern.
+
+**Welche Fehler treten häufig bei der Arbeit mit Aspose.Imaging für .NET auf?**  
+Zu den häufigsten Problemen zählen fehlende Lizenzen, falsche Pfade oder die Verwendung veralteter Bibliotheksversionen.
+
+**Wie stelle ich die Kompatibilität zwischen verschiedenen Bildformaten sicher?**  
+Nutzen Sie bestimmte Klassen wie `JpegImage` für JPEG-spezifische Vorgänge und erkunden Sie ähnliche Klassen für andere von Aspose.Imaging unterstützte Formate.
 
 ## Ressourcen
 - [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/net/)

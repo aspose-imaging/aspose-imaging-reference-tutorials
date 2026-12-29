@@ -157,16 +157,20 @@ File.Delete(Path.Combine("YOUR_OUTPUT_DIRECTORY", "output.png"));
 
 ## 常见问题解答部分
 
-1. **Aspose.Imaging 中的 Graph Cut 分割是什么？**
-   - 它是一种基于图论的图像分割技术，可以有效地分离出特定的图像部分。
-2. **如何使用 Aspose.Imaging 处理大文件？**
-   - 考虑分解任务并优化设置，例如 `FeatheringRadius` 以获得更好的性能。
-3. **Aspose.Imaging 可以用于商业项目吗？**
-   - 是的，但请确保试用期结束后您拥有适当的许可证。
-4. **是否可以动态改变分割参数？**
-   - 当然！调整选项，例如 `CalculateDefaultStrokes` 和 `FeatheringRadius` 根据您的需要。
-5. **在哪里可以找到更多 Aspose.Imaging 使用示例？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/imaging/net/) 以获得详细的指南和代码示例。
+**Aspose.Imaging 中的 Graph Cut 分割是什么？**  
+它是一种基于图论的图像分割技术，可以有效地分离出特定的图像部分。
+
+**如何使用 Aspose.Imaging 处理大文件？**  
+考虑分解任务并优化设置，例如 `FeatheringRadius` 以获得更好的性能。
+
+**Aspose.Imaging 可以用于商业项目吗？**  
+是的，但请确保试用期结束后您拥有适当的许可证。
+
+**是否可以动态改变分割参数？**  
+当然！调整选项，例如 `CalculateDefaultStrokes` 和 `FeatheringRadius` 根据您的需要。
+
+**在哪里可以找到更多 Aspose.Imaging 使用示例？**  
+访问 [Aspose 文档](https://reference.aspose.com/imaging/net/) 以获得详细的指南和代码示例。
 
 ## 资源
 

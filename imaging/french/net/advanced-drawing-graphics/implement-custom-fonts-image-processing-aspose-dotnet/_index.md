@@ -138,16 +138,20 @@ Vous avez maintenant découvert comment exploiter Aspose.Imaging pour .NET pour 
 
 ## Section FAQ
 
-1. **Comment démarrer avec Aspose.Imaging ?**
-   - Installez via NuGet et configurez une licence comme décrit dans ce guide.
-2. **Puis-je utiliser Aspose.Imaging pour le traitement par lots d'images ?**
-   - Oui, il prend en charge efficacement les opérations par lots.
-3. **Quels sont les formats d’image pris en charge ?**
-   - Une large gamme comprenant JPEG, PNG, GIF, TIFF et plus encore.
-4. **Existe-t-il une version gratuite d'Aspose.Imaging ?**
-   - Vous pouvez commencer par un essai gratuit de 30 jours pour tester les fonctionnalités.
-5. **Comment gérer des fichiers image volumineux sans rencontrer de problèmes de mémoire ?**
-   - Utiliser `using` instructions pour une élimination appropriée et envisagez un traitement par morceaux.
+**Comment démarrer avec Aspose.Imaging ?**  
+Installez via NuGet et configurez une licence comme décrit dans ce guide.
+
+**Puis-je utiliser Aspose.Imaging pour le traitement par lots d'images ?**  
+Oui, il prend en charge efficacement les opérations par lots.
+
+**Quels sont les formats d’image pris en charge ?**  
+Une large gamme comprenant JPEG, PNG, GIF, TIFF et plus encore.
+
+**Existe-t-il une version gratuite d'Aspose.Imaging ?**  
+Vous pouvez commencer par un essai gratuit de 30 jours pour tester les fonctionnalités.
+
+**Comment gérer des fichiers image volumineux sans rencontrer de problèmes de mémoire ?**  
+Utiliser `using` instructions pour une élimination appropriée et envisagez un traitement par morceaux.
 
 ## Ressources
 - [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/)

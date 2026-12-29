@@ -156,16 +156,20 @@ Gotowy, aby wypróbować te techniki? Wdróż je w swoim kolejnym projekcie i po
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Imaging for .NET?**
-   - Służy do tworzenia, edytowania i konwertowania obrazów programowo w aplikacjach .NET.
-2. **Jak zainstalować Aspose.Imaging w moim projekcie .NET?**
-   - Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów z `dotnet add package Aspose.Imaging` Lub `Install-Package Aspose.Imaging`.
-3. **Czy mogę tworzyć niestandardowe kształty na obrazach za pomocą Aspose.Imaging?**
-   - Tak, możesz rysować różne kształty, takie jak elipsy i wielokąty, używając obiektu Grafika.
-4. **Jakie są korzyści ze stosowania pędzla gradientowego podczas przetwarzania obrazu?**
-   - Pędzle gradientowe dodają grafice głębi i atrakcyjności wizualnej poprzez płynne mieszanie kolorów.
-5. **Jak zarządzać licencjami Aspose.Imaging?**
-   - Uzyskaj bezpłatną wersję próbną, licencję tymczasową lub kup pełną licencję, zależnie od swoich potrzeb.
+**Do czego służy Aspose.Imaging for .NET?**  
+Służy do tworzenia, edytowania i konwertowania obrazów programowo w aplikacjach .NET.
+
+**Jak zainstalować Aspose.Imaging w moim projekcie .NET?**  
+Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów z `dotnet add package Aspose.Imaging` Lub `Install-Package Aspose.Imaging`.
+
+**Czy mogę tworzyć niestandardowe kształty na obrazach za pomocą Aspose.Imaging?**  
+Tak, możesz rysować różne kształty, takie jak elipsy i wielokąty, używając obiektu Grafika.
+
+**Jakie są korzyści ze stosowania pędzla gradientowego podczas przetwarzania obrazu?**  
+Pędzle gradientowe dodają grafice głębi i atrakcyjności wizualnej poprzez płynne mieszanie kolorów.
+
+**Jak zarządzać licencjami Aspose.Imaging?**  
+Uzyskaj bezpłatną wersję próbną, licencję tymczasową lub kup pełną licencję, zależnie od swoich potrzeb.
 
 ## Zasoby
 

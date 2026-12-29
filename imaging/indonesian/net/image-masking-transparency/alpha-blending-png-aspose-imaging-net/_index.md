@@ -130,16 +130,21 @@ Anda kini telah menguasai penggabungan alfa menggunakan Aspose.Imaging untuk .NE
 - Jelajahi fungsi Aspose.Imaging lainnya seperti memotong atau mengubah ukuran gambar.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Imaging?** 
-   Pustaka .NET yang komprehensif untuk pemrosesan gambar, termasuk konversi dan manipulasi format.
-2. **Dapatkah saya menggunakan kode ini dalam proyek komersial?**
-   Ya, tetapi pastikan Anda memiliki lisensi yang sesuai dari Aspose.
-3. **Bagaimana cara menangani gambar dengan ukuran berbeda selama pencampuran?**
-   Ubah ukuran hamparan atau latar belakang agar sesuai dengan dimensi sebelum memadukannya.
-4. **Format file apa yang didukung Aspose.Imaging?**
-   Mendukung berbagai macam format, termasuk JPEG, PNG, BMP, dan masih banyak lagi.
-5. **Apakah pencampuran alfa membutuhkan banyak sumber daya?**
-   Tergantung pada ukuran gambar; optimalkan dengan mengubah ukuran gambar jika memungkinkan.
+
+**Apa itu Aspose.Imaging?**  
+Pustaka .NET yang komprehensif untuk pemrosesan gambar, termasuk konversi dan manipulasi format.
+
+**Dapatkah saya menggunakan kode ini dalam proyek komersial?**  
+Ya, tetapi pastikan Anda memiliki lisensi yang sesuai dari Aspose.
+
+**Bagaimana cara menangani gambar dengan ukuran berbeda selama pencampuran?**  
+Ubah ukuran hamparan atau latar belakang agar sesuai dengan dimensi sebelum memadukannya.
+
+**Format file apa yang didukung Aspose.Imaging?**  
+Mendukung berbagai macam format, termasuk JPEG, PNG, BMP, dan masih banyak lagi.
+
+**Apakah pencampuran alfa membutuhkan banyak sumber daya?**  
+Tergantung pada ukuran gambar; optimalkan dengan mengubah ukuran gambar jika memungkinkan.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/imaging/net/)

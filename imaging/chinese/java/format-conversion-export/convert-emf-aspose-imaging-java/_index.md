@@ -83,7 +83,23 @@ weight: 1
 
 在开始之前，请确保您熟悉 Java 基础，并且已安装 Maven 或 Gradle 用于依赖管理。让我们开始吧！
 
-## 常见问题快速解答
+## 常见问答
+
+**问：使用 Aspose.Imaging for Java 我可以将 EMF 文件转换为哪些图像格式？**  
+答：完全支持 BMP、GIF、JPEG、JPEG 2000、PNG、PSD、TIFF 和 WebP。
+
+**问：批量转换是否需要许可证？**  
+答：试用版每个文件支持最高 10 MB；购买许可证后取消所有限制。
+
+**问：如何提升数千个 EMF 文件的转换速度？**  
+答：使用固定线程池，启用嵌入式光栅化，并在调用之间复用单个 `EmfRasterizationOptions` 实例。
+
+**问：转换为光栅时是否有办法保留矢量元数据？**  
+答：光栅格式本质上会丢弃矢量数据；不过，您可以使用 `tiffOptions.setCompression(TiffCompression.NONE)` 将原始 EMF 嵌入为 TIFF 的元数据流。
+
+**问：在哪里可以找到更详细的 API 文档？**  
+答：访问官方 [documentation](https://reference.aspose.com/imaging/java/) 获取完整的类参考和示例。[Reference Guide](https://reference.aspose.com/imaging/java/) 提供更深入的见解。
+
 - **如何将 Aspose.Imaging 添加到 Gradle 项目中？** 在 `build.gradle` 文件中添加 `aspose-imaging` 依赖。  
 - **哪个方法执行转换？** 在使用 `EmfRasterizationOptions` 光栅化后，使用 `Image.save(outputPath, ImageFormat)`。  
 - **我可以直接将 EMF 转换为 BMP 吗？** 可以——配置 `BmpOptions` 并调用 `save`。  
@@ -235,23 +251,6 @@ try (EmfImage image = (EmfImage) Image.load("YOUR_DOCUMENT_DIRECTORY" + filePath
 | **背景为空白** | 光栅化选项缺少背景颜色 | 在 `EmfRasterizationOptions` 中将 `backgroundColor` 设置为 `Color.WHITE`。 |
 | **尺寸不正确** | 未指定宽度/高度 | 使用 `setPageWidth` 和 `setPageHeight` 以匹配所需的输出尺寸。 |
 | **内存不足错误** | 在单线程中处理大型 EMF | 启用流模式并增加 JVM 堆大小（`-Xmx2g`）。 |
-
-## 常见问答
-
-**问：使用 Aspose.Imaging for Java 我可以将 EMF 文件转换为哪些图像格式？**  
-答：完全支持 BMP、GIF、JPEG、JPEG 2000、PNG、PSD、TIFF 和 WebP。
-
-**问：批量转换是否需要许可证？**  
-答：试用版每个文件支持最高 10 MB；购买许可证后取消所有限制。
-
-**问：如何提升数千个 EMF 文件的转换速度？**  
-答：使用固定线程池，启用嵌入式光栅化，并在调用之间复用单个 `EmfRasterizationOptions` 实例。
-
-**问：转换为光栅时是否有办法保留矢量元数据？**  
-答：光栅格式本质上会丢弃矢量数据；不过，您可以使用 `tiffOptions.setCompression(TiffCompression.NONE)` 将原始 EMF 嵌入为 TIFF 的元数据流。
-
-**问：在哪里可以找到更详细的 API 文档？**  
-答：访问官方 [documentation](https://reference.aspose.com/imaging/java/) 获取完整的类参考和示例。[Reference Guide](https://reference.aspose.com/imaging/java/) 提供更深入的见解。
 
 ---
 

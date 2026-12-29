@@ -185,20 +185,20 @@ public class RemoveBackgroundGraphCut {
 
 ## 常見問題部分
 
-1. **手動遮罩和自動遮罩有什麼區別？**
-   - 自動遮罩使用 Graph Cut 等演算法自動去除背景，節省時間並確保影像之間的一致性。
+**手動遮罩和自動遮罩有什麼區別？**  
+自動遮罩使用 Graph Cut 等演算法自動去除背景，節省時間並確保影像之間的一致性。
 
-2. **Aspose.Imaging 可以處理非 RGB 影像格式嗎？**
-   - 是的，它支援多種格式，包括 PNG、JPEG、BMP、TIFF 等。
+**Aspose.Imaging 可以處理非 RGB 影像格式嗎？**  
+是的，它支援多種格式，包括 PNG、JPEG、BMP、TIFF 等。
 
-3. **如何解決圖像載入的常見問題？**
-   - 確保檔案路徑正確，檢查檔案權限，並驗證映像是否受 Aspose.Imaging 支援。
+**如何解決圖像載入的常見問題？**  
+確保檔案路徑正確，檢查檔案權限，並驗證映像是否受 Aspose.Imaging 支援。
 
-4. **Aspose.Imaging 為商業用途提供哪些許可選項？**
-   - 您可以購買許可證或先免費試用，以在提交之前評估其功能。
+**Aspose.Imaging 為商業用途提供哪些許可選項？**  
+您可以購買許可證或先免費試用，以在提交之前評估其功能。
 
-5. **如何將 Aspose.Imaging 與其他 Java 框架整合？**
-   - 它與 Spring Boot、Apache Maven 和 Gradle 專案等無縫整合。
+**如何將 Aspose.Imaging 與其他 Java 框架整合？**  
+它與 Spring Boot、Apache Maven 和 Gradle 專案等無縫整合。
 
 ## 資源
 

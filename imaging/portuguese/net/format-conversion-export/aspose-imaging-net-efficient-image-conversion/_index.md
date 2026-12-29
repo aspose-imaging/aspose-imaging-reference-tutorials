@@ -116,16 +116,21 @@ Agora você domina a exportação de imagens em vários formatos usando **Aspose
 Explore recursos mais avançados do Aspose.Imaging, como processamento em lote ou integração com soluções de armazenamento em nuvem.
 
 ## Seção de perguntas frequentes
-1. **Posso converter imagens sem perder qualidade?**
-   - Sim, configurando profundidades de bits e configurações de compactação apropriadas.
-2. **Como lidar com arquivos de imagem grandes de forma eficiente?**
-   - Use o cache e otimize os tamanhos dos buffers.
-3. **O Aspose.Imaging é gratuito?**
-   - Uma versão de teste está disponível; é necessária uma licença para recursos estendidos.
-4. **Para quais formatos posso exportar imagens?**
-   - JPEG, PNG, TIFF e muito mais com diferentes profundidades de bits.
-5. **Como defino diferentes níveis de compactação em exportações TIFF?**
-   - Ajuste o `Compression` propriedade dentro do TiffOptions com base em suas necessidades.
+
+**Posso converter imagens sem perder qualidade?**  
+Sim, configurando profundidades de bits e configurações de compactação apropriadas.
+
+**Como lidar com arquivos de imagem grandes de forma eficiente?**  
+Use o cache e otimize os tamanhos dos buffers.
+
+**O Aspose.Imaging é gratuito?**  
+Uma versão de teste está disponível; é necessária uma licença para recursos estendidos.
+
+**Para quais formatos posso exportar imagens?**  
+JPEG, PNG, TIFF e muito mais com diferentes profundidades de bits.
+
+**Como defino diferentes níveis de compactação em exportações TIFF?**  
+Ajuste o `Compression` propriedade dentro do TiffOptions com base em suas necessidades.
 
 ## Recursos
 - [Documentação do Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

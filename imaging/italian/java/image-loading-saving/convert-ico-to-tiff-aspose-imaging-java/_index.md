@@ -154,20 +154,20 @@ Pronti a provarlo? Mettete in pratica ciò che avete imparato oggi e vedete i ri
 
 ## Sezione FAQ
 
-1. **A cosa serve Aspose.Imaging per Java?**
-   - Aspose.Imaging per Java è una libreria versatile per l'elaborazione di immagini in vari formati, ideale per gli sviluppatori che necessitano di funzionalità robuste per la manipolazione delle immagini.
+**A cosa serve Aspose.Imaging per Java?**  
+Aspose.Imaging per Java è una libreria versatile per l'elaborazione di immagini in vari formati, ideale per gli sviluppatori che necessitano di funzionalità robuste per la manipolazione delle immagini.
 
-2. **Posso convertire altri formati di immagine utilizzando Aspose.Imaging?**
-   - Sì, Aspose.Imaging supporta un'ampia gamma di formati immagine oltre a ICO e TIFF.
+**Posso convertire altri formati di immagine utilizzando Aspose.Imaging?**  
+Sì, Aspose.Imaging supporta un'ampia gamma di formati immagine oltre a ICO e TIFF.
 
-3. **È supportato l'elaborazione batch delle immagini?**
-   - Aspose.Imaging fornisce strumenti per gestire in modo efficiente più file tramite funzionalità di elaborazione batch.
+**È supportato l'elaborazione batch delle immagini?**  
+Aspose.Imaging fornisce strumenti per gestire in modo efficiente più file tramite funzionalità di elaborazione batch.
 
-4. **Come posso gestire immagini di grandi dimensioni con Aspose.Imaging?**
-   - Utilizzare tecniche di gestione efficiente della memoria, come lo streaming di dati o l'utilizzo di dimensioni delle immagini ottimizzate.
+**Come posso gestire immagini di grandi dimensioni con Aspose.Imaging?**  
+Utilizzare tecniche di gestione efficiente della memoria, come lo streaming di dati o l'utilizzo di dimensioni delle immagini ottimizzate.
 
-5. **Quali sono alcune limitazioni della versione di prova gratuita?**
-   - La prova gratuita potrebbe imporre limiti di utilizzo per alcune funzionalità; l'ottenimento di una licenza temporanea può garantire l'accesso completo durante la fase di test.
+**Quali sono alcune limitazioni della versione di prova gratuita?**  
+La prova gratuita potrebbe imporre limiti di utilizzo per alcune funzionalità; l'ottenimento di una licenza temporanea può garantire l'accesso completo durante la fase di test.
 
 ## Risorse
 

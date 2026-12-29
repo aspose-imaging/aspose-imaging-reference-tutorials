@@ -148,20 +148,20 @@ Esplora altre funzionalità di Aspose.Imaging o integralo nei tuoi progetti esis
 
 ## Sezione FAQ (H2)
 
-1. **Come posso ottenere una licenza temporanea per Aspose.Imaging?**
-   - Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per richiederne uno.
+**Come posso ottenere una licenza temporanea per Aspose.Imaging?**  
+Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per richiederne uno.
 
-2. **Posso usare questa libreria con altri formati di immagine oltre al TIFF?**
-   - Sì, Aspose.Imaging supporta un'ampia gamma di formati immagine, tra cui JPEG, PNG e BMP.
+**Posso usare questa libreria con altri formati di immagine oltre al TIFF?**  
+Sì, Aspose.Imaging supporta un'ampia gamma di formati immagine, tra cui JPEG, PNG e BMP.
 
-3. **Cosa devo fare se la mia applicazione esaurisce la memoria durante l'elaborazione delle immagini?**
-   - Aumenta la dimensione heap della tua JVM oppure ottimizza il codice per gestire file di grandi dimensioni in modo più efficiente.
+**Cosa devo fare se la mia applicazione esaurisce la memoria durante l'elaborazione delle immagini?**  
+Aumenta la dimensione heap della tua JVM oppure ottimizza il codice per gestire file di grandi dimensioni in modo più efficiente.
 
-4. **È supportato l'elaborazione simultanea delle immagini?**
-   - Aspose.Imaging è thread-safe, consentendo di elaborare più immagini contemporaneamente.
+**È supportato l'elaborazione simultanea delle immagini?**  
+Aspose.Imaging è thread-safe, consentendo di elaborare più immagini contemporaneamente.
 
-5. **Come posso contribuire al progetto Aspose.Imaging?**
-   - Esplora il [Repository GitHub di Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) per opportunità di contributo.
+**Come posso contribuire al progetto Aspose.Imaging?**  
+Esplora il [Repository GitHub di Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) per opportunità di contributo.
 
 ## Risorse
 

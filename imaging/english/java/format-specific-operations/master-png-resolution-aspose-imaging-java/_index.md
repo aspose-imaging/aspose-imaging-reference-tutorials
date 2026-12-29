@@ -253,23 +253,6 @@ By mastering the steps to **how to set png** resolution, extract pixel data, and
 
 **Next steps** – experiment with different DPI values, combine this approach with colour‑space conversions, or integrate it into a microservice that processes user‑uploaded images on the fly.
 
-## FAQ Section
-
-1. **How do I handle different image formats with Aspose.Imaging?**  
-   Use the format‑specific classes such as `PngImage`, `JpegImage`, or the generic `RasterImage` for most raster formats.
-
-2. **What if my image resolution isn’t set correctly after saving?**  
-   Verify that `setResolutionSettings()` received the intended DPI values and that you saved the image with the same `PngOptions` instance.
-
-3. **Can I manipulate images without loading them entirely into memory?**  
-   Yes – Aspose.Imaging provides streaming options via `ImageLoadOptions` to work with large files efficiently.
-
-4. **Is there support for other programming languages besides Java?**  
-   Aspose.Imaging also offers libraries for .NET, C++, and other platforms.
-
-5. **How do I integrate Aspose.Imaging with cloud services?**  
-   Explore the [Aspose Cloud APIs](https://products.aspose.cloud/imaging/family/) for RESTful image processing in the cloud.
-
 ## Frequently asked questions
 
 **Q: Does setting DPI affect image dimensions?**  
@@ -286,6 +269,21 @@ A: Absolutely – Aspose.Imaging is pure Java and does not depend on a graphical
 
 **Q: How many PNG files can I process in parallel?**  
 A: The library is thread‑safe; you can process dozens concurrently, limited only by your server’s CPU and memory.
+
+**Q: How do I handle different image formats with Aspose.Imaging?**  
+A: Use the format‑specific classes such as `PngImage`, `JpegImage`, or the generic `RasterImage` for most raster formats.
+
+**Q: What if my image resolution isn’t set correctly after saving?**  
+A: Verify that `setResolutionSettings()` received the intended DPI values and that you saved the image with the same `PngOptions` instance.
+
+**Q: Can I manipulate images without loading them entirely into memory?**  
+A: Yes – Aspose.Imaging provides streaming options via `ImageLoadOptions` to work with large files efficiently.
+
+**Q: Is there support for other programming languages besides Java?**  
+A: Aspose.Imaging also offers libraries for .NET, C++, and other platforms.
+
+**Q: How do I integrate Aspose.Imaging with cloud services?**  
+A: Explore the [Aspose Cloud APIs](https://products.aspose.cloud/imaging/family/) for RESTful image processing in the cloud.
 
 ## Resources
 

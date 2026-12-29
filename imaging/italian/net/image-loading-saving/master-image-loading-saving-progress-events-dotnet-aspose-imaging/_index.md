@@ -201,11 +201,14 @@ Questo tutorial ti ha guidato nell'implementazione del caricamento e del salvata
 
 ## Sezione FAQ
 
-1. **Qual è la differenza tra il caricamento e il salvataggio degli eventi di avanzamento delle immagini?**
-   - Gli eventi di avanzamento del caricamento delle immagini monitorano la lettura di un'immagine dal disco, mentre gli eventi di avanzamento del salvataggio monitorano la scrittura su un file.
-2. **Come posso personalizzare la qualità JPEG durante le operazioni di salvataggio?**
-   - Modificare il `Quality` proprietà in `JpegOptions` quando si chiama il `Save` metodo.
-3. **A cosa serve Aspose.Imaging per .NET?**
-   - Si tratta di una potente libreria per varie attività di elaborazione delle immagini, tra cui la conversione del formato, la modifica e la manipolazione dei metadati.
-4. **Posso utilizzare Aspose.Imaging in un progetto commerciale?**
-   - Sì, dopo aver acquistato una licenza. Puoi richiedere una licenza temporanea per la valutazione.
+**Qual è la differenza tra il caricamento e il salvataggio degli eventi di avanzamento delle immagini?**  
+Gli eventi di avanzamento del caricamento delle immagini monitorano la lettura di un'immagine dal disco, mentre gli eventi di avanzamento del salvataggio monitorano la scrittura su un file.
+
+**Come posso personalizzare la qualità JPEG durante le operazioni di salvataggio?**  
+Modificare il `Quality` proprietà in `JpegOptions` quando si chiama il `Save` metodo.
+
+**A cosa serve Aspose.Imaging per .NET?**  
+Si tratta di una potente libreria per varie attività di elaborazione delle immagini, tra cui la conversione del formato, la modifica e la manipolazione dei metadati.
+
+**Posso utilizzare Aspose.Imaging in un progetto commerciale?**  
+Sì, dopo aver acquistato una licenza. Puoi richiedere una licenza temporanea per la valutazione.

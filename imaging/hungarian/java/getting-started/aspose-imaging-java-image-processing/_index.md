@@ -167,20 +167,20 @@ Készen állsz arra, hogy képfeldolgozási készségeidet a következő szintre
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek nagy képeket anélkül, hogy elfogyna a memória?**
-   - Használat `setBufferSizeHint()` a memóriahasználat hatékony kezeléséhez.
+**Hogyan kezelhetek nagy képeket anélkül, hogy elfogyna a memória?**  
+Használat `setBufferSizeHint()` a memóriahasználat hatékony kezeléséhez.
 
-2. **Használható az Aspose.Imaging kötegelt feldolgozásra?**
-   - Igen, több fájlon keresztül is végigmehetsz, és ugyanazokat a feldolgozási lépéseket alkalmazhatod.
+**Használható az Aspose.Imaging kötegelt feldolgozásra?**  
+Igen, több fájlon keresztül is végigmehetsz, és ugyanazokat a feldolgozási lépéseket alkalmazhatod.
 
-3. **Milyen előnyei vannak a FloydSteinberg dithering használatának?**
-   - Csökkenti a színsávosodást és simább színátmeneteket hoz létre a képeken.
+**Milyen előnyei vannak a FloydSteinberg dithering használatának?**  
+Csökkenti a színsávosodást és simább színátmeneteket hoz létre a képeken.
 
-4. **Alkalmas az Aspose.Imaging valós idejű alkalmazásokhoz?**
-   - Bár a teljesítményre van optimalizálva, valós idejű forgatókönyvekben való használat esetén vegye figyelembe az erőforrás-korlátokat.
+**Alkalmas az Aspose.Imaging valós idejű alkalmazásokhoz?**  
+Bár a teljesítményre van optimalizálva, valós idejű forgatókönyvekben való használat esetén vegye figyelembe az erőforrás-korlátokat.
 
-5. **Hogyan szerezhetek ideiglenes engedélyt tesztelésre?**
-   - Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
+**Hogyan szerezhetek ideiglenes engedélyt tesztelésre?**  
+Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
 
 ## Erőforrás
 

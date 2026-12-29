@@ -126,20 +126,20 @@ La mise en niveaux de gris d'images DICOM avec Aspose.Imaging Java est un proces
 
 ## Section FAQ
 
-**Q1 : Quelle est la configuration système requise pour utiliser Aspose.Imaging Java ?**
-- Nécessite JDK 8 ou supérieur et peut s'exécuter sur n'importe quelle plate-forme prise en charge par Java.
+**Q1: Quelle est la configuration système requise pour utiliser Aspose.Imaging Java ?**  
+Nécessite JDK 8 ou supérieur et peut s'exécuter sur n'importe quelle plate-forme prise en charge par Java.
 
-**Q2 : Puis-je traiter des images non DICOM avec cette configuration ?**
-- Oui, Aspose.Imaging prend en charge divers formats d'image au-delà de DICOM.
+**Q2: Puis-je traiter des images non DICOM avec cette configuration ?**  
+Oui, Aspose.Imaging prend en charge divers formats d'image au-delà de DICOM.
 
-**Q3 : Comment gérer efficacement les fichiers image volumineux ?**
-- Utilisez le traitement par lots et optimisez l’utilisation de la mémoire comme indiqué dans la section sur les performances.
+**Q3: Comment gérer efficacement les fichiers image volumineux ?**  
+Utilisez le traitement par lots et optimisez l’utilisation de la mémoire comme indiqué dans la section sur les performances.
 
-**Q4 : Quelles options de licence sont disponibles pour Aspose.Imaging Java ?**
-- Les options incluent un essai gratuit, une licence temporaire pour évaluation ou l'achat d'une licence complète.
+**Q4: Quelles options de licence sont disponibles pour Aspose.Imaging Java ?**  
+Les options incluent un essai gratuit, une licence temporaire pour évaluation ou l'achat d'une licence complète.
 
-**Q5 : Existe-t-il des limitations à la fonction de mise à l’échelle des gris ?**
-- La fonctionnalité est généralement robuste, mais testez toujours avec vos types d'images et données spécifiques.
+**Q5: Existe-t-il des limitations à la fonction de mise à l’échelle des gris ?**  
+La fonctionnalité est généralement robuste, mais testez toujours avec vos types d'images et données spécifiques.
 
 ## Ressources
 

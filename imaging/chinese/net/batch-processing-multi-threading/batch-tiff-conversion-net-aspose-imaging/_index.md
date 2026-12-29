@@ -127,16 +127,21 @@ tiffImage.Save(outputFileNameTif);
 准备好测试你的新技能了吗？在你的下一个项目中实施此解决方案，亲身体验它的不同之处！
 
 ## 常见问题解答部分
-1. **Aspose.Imaging for .NET 用于什么？**
-   - 它是一个专为图像处理任务而设计的库，包括 TIFF 图像的批量转换。
-2. **我可以将 TIFF 页面旋转 90 度以外的角度吗？**
-   - 是的，您可以根据需要修改代码中的旋转角度。
-3. **可以使用 Aspose.Imaging 处理非 TIFF 格式吗？**
-   - 当然！Aspose.Imaging 支持除 TIFF 之外的多种图像格式。
-4. **如何有效地处理大型 TIFF 文件？**
-   - 实施批处理并确保适当的内存管理技术到位。
-5. **在哪里可以找到有关使用 Aspose.Imaging for .NET 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/imaging/net/) 以及其他提供的链接以获取全面的指南和支持。
+
+**Aspose.Imaging for .NET 用于什么？**  
+它是一个专为图像处理任务而设计的库，包括 TIFF 图像的批量转换。
+
+**我可以将 TIFF 页面旋转 90 度以外的角度吗？**  
+是的，您可以根据需要修改代码中的旋转角度。
+
+**可以使用 Aspose.Imaging 处理非 TIFF 格式吗？**  
+当然！Aspose.Imaging 支持除 TIFF 之外的多种图像格式。
+
+**如何有效地处理大型 TIFF 文件？**  
+实施批处理并确保适当的内存管理技术到位。
+
+**在哪里可以找到有关使用 Aspose.Imaging for .NET 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/imaging/net/) 以及其他提供的链接以获取全面的指南和支持。
 
 ## 资源
 - 文档： [Aspose.Imaging .NET参考](https://reference.aspose.com/imaging/net/)

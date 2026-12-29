@@ -149,16 +149,20 @@ objImage.Save(outputDir);
 
 ## 常見問題部分
 
-1. **什麼是 Bradley 閾值演算法？**
-   - 它是一種局部二值化技術，可根據像素鄰域調整閾值以獲得更好的結果。
-2. **我可以將 Aspose.Imaging 與其他 .NET 版本一起使用嗎？**
-   - 是的，它支援多個 .NET Framework 和 .NET Core 版本。
-3. **如何有效處理大型影像檔案？**
-   - 考慮以較小的區塊處理影像或優化硬體資源。
-4. **Aspose.Imaging 有哪些授權選項？**
-   - 選項包括免費試用、臨時許可證或購買完整許可證。
-5. **在哪裡可以找到高級功能的文檔？**
-   - 訪問 [Aspose.Imaging 文檔](https://reference.aspose.com/imaging/net/) 以獲得全面的指南和 API 參考。
+**什麼是 Bradley 閾值演算法？**  
+它是一種局部二值化技術，可根據像素鄰域調整閾值以獲得更好的結果。
+
+**我可以將 Aspose.Imaging 與其他 .NET 版本一起使用嗎？**  
+是的，它支援多個 .NET Framework 和 .NET Core 版本。
+
+**如何有效處理大型影像檔案？**  
+考慮以較小的區塊處理影像或優化硬體資源。
+
+**Aspose.Imaging 有哪些授權選項？**  
+選項包括免費試用、臨時許可證或購買完整許可證。
+
+**在哪裡可以找到高級功能的文檔？**  
+訪問 [Aspose.Imaging 文檔](https://reference.aspose.com/imaging/net/) 以獲得全面的指南和 API 參考。
 
 ## 資源
 - **文件:** [Aspose.Imaging .NET文檔](https://reference.aspose.com/imaging/net/)

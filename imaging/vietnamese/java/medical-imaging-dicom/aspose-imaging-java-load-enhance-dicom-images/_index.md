@@ -176,20 +176,20 @@ Bạn đã sẵn sàng triển khai giải pháp này chưa? Hãy thử và xem 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý các tệp DICOM lớn như thế nào?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và cân nhắc việc chia nhỏ quá trình xử lý thành các tác vụ nhỏ hơn.
+**Tôi phải xử lý các tệp DICOM lớn như thế nào?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và cân nhắc việc chia nhỏ quá trình xử lý thành các tác vụ nhỏ hơn.
 
-2. **Tôi có thể điều chỉnh các thuộc tính hình ảnh khác bằng Aspose.Imaging không?**
-   - Có, bạn có thể điều chỉnh độ sáng, độ tương phản và áp dụng bộ lọc.
+**Tôi có thể điều chỉnh các thuộc tính hình ảnh khác bằng Aspose.Imaging không?**  
+Có, bạn có thể điều chỉnh độ sáng, độ tương phản và áp dụng bộ lọc.
 
-3. **Những biện pháp tốt nhất để tích hợp Aspose.Imaging vào hệ thống doanh nghiệp là gì?**
-   - Đảm bảo xử lý lỗi hiệu quả, tối ưu hóa hiệu suất và thường xuyên cập nhật lên phiên bản thư viện mới nhất.
+**Những biện pháp tốt nhất để tích hợp Aspose.Imaging vào hệ thống doanh nghiệp là gì?**  
+Đảm bảo xử lý lỗi hiệu quả, tối ưu hóa hiệu suất và thường xuyên cập nhật lên phiên bản thư viện mới nhất.
 
-4. **Có chi phí cấp phép liên quan đến Aspose.Imaging không?**
-   - Mặc dù có bản dùng thử miễn phí, hãy cân nhắc mua giấy phép để sử dụng rộng rãi.
+**Có chi phí cấp phép liên quan đến Aspose.Imaging không?**  
+Mặc dù có bản dùng thử miễn phí, hãy cân nhắc mua giấy phép để sử dụng rộng rãi.
 
-5. **Làm thế nào để khắc phục sự cố thường gặp khi tải hình ảnh?**
-   - Xác minh đường dẫn tệp, đảm bảo định dạng tệp chính xác và kiểm tra mọi ngoại lệ trong quá trình tải.
+**Làm thế nào để khắc phục sự cố thường gặp khi tải hình ảnh?**  
+Xác minh đường dẫn tệp, đảm bảo định dạng tệp chính xác và kiểm tra mọi ngoại lệ trong quá trình tải.
 
 ## Tài nguyên
 

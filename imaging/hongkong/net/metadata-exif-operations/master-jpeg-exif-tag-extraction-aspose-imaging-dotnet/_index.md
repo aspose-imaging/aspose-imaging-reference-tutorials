@@ -161,16 +161,20 @@ if (exif != null)
 
 ## 常見問題部分
 
-1. **如何處理沒有 EXIF 資料的影像？**
-   - 確保檢查 `exif` 為空，才能存取其屬性，以避免異常。
-2. **我可以使用 Aspose.Imaging 提取其他類型的元資料嗎？**
-   - 是的，Aspose.Imaging 支援 EXIF 以外的各種元資料格式。
-3. **是否可以修改 JPEG 影像中的 EXIF 資料？**
-   - 當然！您可以編輯並將變更儲存回圖像檔案。
-4. **使用 Aspose.Imaging for .NET 時常見錯誤有哪些？**
-   - 常見問題包括缺少許可證、路徑不正確或使用過時的庫版本。
-5. **如何確保不同影像格式之間的相容性？**
-   - 利用特定的類，例如 `JpegImage` 用於 JPEG 特定的操作並探索 Aspose.Imaging 支援的其他格式的類似類別。
+**如何處理沒有 EXIF 資料的影像？**  
+確保檢查 `exif` 為空，才能存取其屬性，以避免異常。
+
+**我可以使用 Aspose.Imaging 提取其他類型的元資料嗎？**  
+是的，Aspose.Imaging 支援 EXIF 以外的各種元資料格式。
+
+**是否可以修改 JPEG 影像中的 EXIF 資料？**  
+當然！您可以編輯並將變更儲存回圖像檔案。
+
+**使用 Aspose.Imaging for .NET 時常見錯誤有哪些？**  
+常見問題包括缺少許可證、路徑不正確或使用過時的庫版本。
+
+**如何確保不同影像格式之間的相容性？**  
+利用特定的類，例如 `JpegImage` 用於 JPEG 特定的操作並探索 Aspose.Imaging 支援的其他格式的類似類別。
 
 ## 資源
 - [Aspose.Imaging 文檔](https://reference.aspose.com/imaging/net/)

@@ -177,20 +177,20 @@ Java 메모리 관리 및 Aspose.Imaging 구성의 모범 사례를 따르면 �
 
 ## FAQ 섹션
 
-1. **고품질 이미지 크기 조정을 보장하는 가장 좋은 방법은 무엇입니까?**
-   - 다음과 같은 방법을 사용하세요 `AdaptiveResample` 더 나은 품질 유지를 위해.
-   
-2. **대용량 DICOM 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 메모리를 신중하게 관리하고, 효율적인 로딩/저장 기술을 사용하고, 일괄 처리를 고려하세요.
+**고품질 이미지 크기 조정을 보장하는 가장 좋은 방법은 무엇입니까?**  
+다음과 같은 방법을 사용하세요 `AdaptiveResample` 더 나은 품질 유지를 위해.
 
-3. **Aspose.Imaging은 DICOM 이외의 이미지 크기를 조정할 수 있나요?**
-   - 네, JPEG, PNG, TIFF 등 다양한 형식을 지원합니다.
+**대용량 DICOM 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+메모리를 신중하게 관리하고, 효율적인 로딩/저장 기술을 사용하고, 일괄 처리를 고려하세요.
 
-4. **Aspose.Imaging의 라이선싱 옵션은 무엇입니까?**
-   - 옵션으로는 무료 체험판, 평가를 위한 임시 라이선스, 전체 구매 라이선스가 있습니다.
+**Aspose.Imaging은 DICOM 이외의 이미지 크기를 조정할 수 있나요?**  
+네, JPEG, PNG, TIFF 등 다양한 형식을 지원합니다.
 
-5. **Aspose.Imaging 함수에 대한 자세한 문서는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose.Imaging Java 문서](https://reference.aspose.com/imaging/java/).
+**Aspose.Imaging의 라이선싱 옵션은 무엇입니까?**  
+옵션으로는 무료 체험판, 평가를 위한 임시 라이선스, 전체 구매 라이선스가 있습니다.
+
+**Aspose.Imaging 함수에 대한 자세한 문서는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose.Imaging Java 문서](https://reference.aspose.com/imaging/java/).
 
 ## 자원
 

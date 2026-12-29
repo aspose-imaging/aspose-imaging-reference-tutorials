@@ -176,7 +176,9 @@ tym samouczku przyjrzeliśmy się, jak używać Aspose.Imaging dla .NET do rysow
 Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoim kolejnym projekcie i zobacz, jaką różnicę to robi!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Imaging dla .NET?**
-   - Potężna biblioteka do przetwarzania obrazów, w tym rysowania tekstu z różnymi wyrównaniami.
-2. **Jak skonfigurować Aspose.Imaging dla platformy .NET?**
-   - Zainstaluj za pomocą Menedżera pakietów NuGet lub interfejsu CLI, zgodnie z opisem w sekcji dotyczącej instalacji.
+
+**Czym jest Aspose.Imaging dla .NET?**  
+Potężna biblioteka do przetwarzania obrazów, w tym rysowania tekstu z różnymi wyrównaniami.
+
+**Jak skonfigurować Aspose.Imaging dla platformy .NET?**  
+Zainstaluj za pomocą Menedżera pakietów NuGet lub interfejsu CLI, zgodnie z opisem w sekcji dotyczącej instalacji.

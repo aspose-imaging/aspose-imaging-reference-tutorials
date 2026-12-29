@@ -103,37 +103,35 @@ finally
 
 ## 常见问答
 
-### Q1：Aspose.Imaging for Java 免费使用吗？
-A1：Aspose.Imaging for Java 是商业库。您可以获取[免费试用](https://releases.aspose.com/)来评估其功能，但若要持续使用，则需要有效许可证。
+### Q1: Aspose.Imaging for Java 免费使用吗？
+A1: Aspose.Imaging for Java 是商业库。您可以获取[免费试用](https://releases.aspose.com/)来评估其功能，但若要持续使用，则需要有效许可证。
 
-### Q2：我可以使用 Aspose.Imaging for Java 将多张图像转换为单个 PDF 文档吗？
-A2：是的，您可以通过对每张图像重复转换过程，然后合并生成的 PDF，轻松将多张图像转换为单个 PDF 文档。
+### Q2: 我可以使用 Aspose.Imaging for Java 将多张图像转换为单个 PDF 文档吗？
+A2: 是的，您可以通过对每张图像重复转换过程，然后合并生成的 PDF，轻松将多张图像转换为单个 PDF 文档。
 
-### Q3：支持哪些图像格式转换为 PDF？
-A3：Aspose.Imaging for Java 支持多种图像格式，包括 PNG、JPEG、GIF、BMP、TIFF 等，可用于转换为 PDF。
+### Q3: 支持哪些图像格式转换为 PDF？
+A3: Aspose.Imaging for Java 支持多种图像格式，包括 PNG、JPEG、GIF、BMP、TIFF 等，可用于转换为 PDF。
 
-### Q4：如何使用 Aspose.Imaging for Java 自定义 PDF 输出？
-A4：您可以通过 `PdfOptions` 类设置图像质量、页面大小等各种选项来自定义 PDF 输出。
+### Q4: 如何使用 Aspose.Imaging for Java 自定义 PDF 输出？
+A4: 您可以通过 `PdfOptions` 类设置图像质量、页面大小等各种选项来自定义 PDF 输出。
 
-### Q5：Aspose.Imaging for Java 用户是否提供技术支持？
-A5：是的，Aspose 为其产品（包括 Aspose.Imaging for Java）提供技术支持。您可以在其[论坛](https://forum.aspose.com/)上联系支持团队寻求帮助。
+### Q5: Aspose.Imaging for Java 用户是否提供技术支持？
+A5: 是的，Aspose 为其产品（包括 Aspose.Imaging for Java）提供技术支持。您可以在其[论坛](https://forum.aspose.com/)上联系支持团队寻求帮助。
 
-## 常见问题
+### Q6: 如何在不丢失动画的情况下将 GIF 转换为 PDF？
+A6: Aspose.Imaging 仅转换动画 GIF 的第一帧。若要保留每一帧，请将其提取为单独的图像，然后合并生成的 PDF。
 
-**Q: 如何在不丢失动画的情况下将 GIF 转换为 PDF？**  
-A: Aspose.Imaging 仅转换动画 GIF 的第一帧。若要保留每一帧，请将其提取为单独的图像，然后合并生成的 PDF。
+### Q7: 转换时可以设置自定义页面大小吗？
+A7: 可以。使用 `PdfOptions.setPageSize()` 指定如 A4、Letter 或自定义尺寸。
 
-**Q: 转换时可以设置自定义页面大小吗？**  
-A: 可以。使用 `PdfOptions.setPageSize()` 指定如 A4、Letter 或自定义尺寸。
+### Q8: 是否有办法批量处理文件夹中的图像？
+A8: 当然。遍历目录中的文件，应用相同的转换逻辑，随后可选择合并 PDF。
 
-**Q: 是否有办法批量处理文件夹中的图像？**  
-A: 当然。遍历目录中的文件，应用相同的转换逻辑，随后可选择合并 PDF。
+### Q9: 如果需要在 PDF 中嵌入元数据怎么办？
+A9: 保存后，您可以使用 Aspose.PDF 打开生成的 PDF，并添加标题、作者、关键字等元数据。
 
-**Q: 如果需要在 PDF 中嵌入元数据怎么办？**  
-A: 保存后，您可以使用 Aspose.PDF 打开生成的 PDF，并添加标题、作者、关键字等元数据。
-
-**Q: 该库是否支持高分辨率 TIFF 文件？**  
-A: 是的，Aspose.Imaging 能处理多页 TIFF，并可将每页转换为单独的 PDF 页面。
+### Q10: 该库是否支持高分辨率 TIFF 文件？
+A10: 是的，Aspose.Imaging 能处理多页 TIFF，并可将每页转换为单独的 PDF 页面。
 
 **最后更新：** 2026-05-03  
 **测试版本：** Aspose.Imaging for Java 24.12  

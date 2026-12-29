@@ -136,16 +136,21 @@ Genom att följa den här guiden har du lärt dig hur du lägger till vattenstä
 - Integrera vattenstämpel i ett automatiserat arbetsflöde.
 
 ## Vanliga frågor (H2)
-1. **Kan jag använda ett anpassat teckensnitt för vattenstämplar?**
-   - Ja, se till att det anpassade teckensnittet är installerat på din dator för att undvika fel under rendering.
-2. **Hur ändrar jag opaciteten på mitt vattenmärke?**
-   - Justera `Opacity` egendomen tillhörande `SolidBrush` objekt som används vid textritning.
-3. **Är det möjligt att lägga till en logotyp som vattenstämpel istället för text?**
-   - Använd absolut en bild som vattenstämpel genom att ladda den och använda grafikoperationer för att placera den på huvudbilden.
-4. **Kan jag använda vattenstämplar på flera bilder samtidigt?**
-   - Ja, loopa igenom en katalog med bilder och tillämpa samma logik inom varje iteration.
-5. **Vad ska jag göra om mitt vattenmärke ser förvrängt ut?**
-   - Kontrollera DPI-inställningarna eller använd vektorbaserade teckensnitt för tydligare återgivning på olika bildstorlekar.
+
+**Kan jag använda ett anpassat teckensnitt för vattenstämplar?**  
+Ja, se till att det anpassade teckensnittet är installerat på din dator för att undvika fel under rendering.
+
+**Hur ändrar jag opaciteten på mitt vattenmärke?**  
+Justera `Opacity` egendomen tillhörande `SolidBrush` objekt som används vid textritning.
+
+**Är det möjligt att lägga till en logotyp som vattenstämpel istället för text?**  
+Använd absolut en bild som vattenstämpel genom att ladda den och använda grafikoperationer för att placera den på huvudbilden.
+
+**Kan jag använda vattenstämplar på flera bilder samtidigt?**  
+Ja, loopa igenom en katalog med bilder och tillämpa samma logik inom varje iteration.
+
+**Vad ska jag göra om mitt vattenmärke ser förvrängt ut?**  
+Kontrollera DPI-inställningarna eller använd vektorbaserade teckensnitt för tydligare återgivning på olika bildstorlekar.
 
 ## Resurser
 - [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/net/)

@@ -127,16 +127,20 @@ Aspose.Imaging 提供了多種實用應用程序，例如：
 
 ## 常見問題部分
 
-1. **Aspose.Imaging for .NET 用於什麼？**
-   - 它是一個強大的圖像處理庫，允許以各種格式載入、編輯和保存。
-2. **我可以在不購買許可證的情況下使用 Aspose.Imaging 嗎？**
-   - 是的，您可以先免費試用一下，測試其功能。
-3. **Aspose.Imaging 是否支援所有圖像格式？**
-   - 它支援大多數常見格式，如 JPEG、PNG、GIF、BMP 等。
-4. **如何有效處理大圖像？**
-   - 以較小的批次進行處理並確保適當的資源管理。
-5. **在哪裡可以找到更多關於 Aspose.Imaging for .NET 的資源？**
-   - 查看 [Aspose 文檔](https://reference.aspose.com/imaging/net/) 及其社群論壇。
+**Aspose.Imaging for .NET 用於什麼？**  
+它是一個強大的圖像處理庫，允許以各種格式載入、編輯和保存。
+
+**我可以在不購買許可證的情況下使用 Aspose.Imaging 嗎？**  
+是的，您可以先免費試用一下，測試其功能。
+
+**Aspose.Imaging 是否支援所有圖像格式？**  
+它支援大多數常見格式，如 JPEG、PNG、GIF、BMP 等。
+
+**如何有效處理大圖像？**  
+以較小的批次進行處理並確保適當的資源管理。
+
+**在哪裡可以找到更多關於 Aspose.Imaging for .NET 的資源？**  
+查看 [Aspose 文檔](https://reference.aspose.com/imaging/net/) 及其社群論壇。
 
 ## 資源
 - [文件](https://reference.aspose.com/imaging/net/)

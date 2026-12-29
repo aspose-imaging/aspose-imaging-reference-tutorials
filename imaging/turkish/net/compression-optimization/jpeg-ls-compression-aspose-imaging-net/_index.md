@@ -167,20 +167,20 @@ Artık JPEG-LS ile görüntüleri nasıl sıkıştıracağınızı ve Aspose.Ima
 
 ## SSS Bölümü
 
-1. **JPEG-LS sıkıştırması nedir?**
-   - JPEG-LS, yüksek kaliteli görüntü depolama için kullanılan kayıpsız ve neredeyse kayıpsız bir sıkıştırma standardıdır.
+**JPEG-LS sıkıştırması nedir?**  
+JPEG-LS, yüksek kaliteli görüntü depolama için kullanılan kayıpsız ve neredeyse kayıpsız bir sıkıştırma standardıdır.
 
-2. **Kanal başına bit sayısını azaltmak görüntü kalitesini nasıl etkiler?**
-   - Kanal başına bit sayısının azaltılması dosya boyutunu azaltır ancak azaltma derecesine bağlı olarak görüntü ayrıntılarında bir miktar bozulmaya yol açabilir.
+**Kanal başına bit sayısını azaltmak görüntü kalitesini nasıl etkiler?**  
+Kanal başına bit sayısının azaltılması dosya boyutunu azaltır ancak azaltma derecesine bağlı olarak görüntü ayrıntılarında bir miktar bozulmaya yol açabilir.
 
-3. **Aspose.Imaging .NET'i herhangi bir .NET Framework sürümüyle kullanabilir miyim?**
-   - Evet, .NET Core veya .NET Framework 4.6 ve üzerini kullandığınız sürece.
+**Aspose.Imaging .NET'i herhangi bir .NET Framework sürümüyle kullanabilir miyim?**  
+Evet, .NET Core veya .NET Framework 4.6 ve üzerini kullandığınız sürece.
 
-4. **Resimlerim düzgün sıkıştırılmıyorsa ne yapmalıyım?**
-   - Görüntü yollarını kontrol edin, doğru kütüphane referanslarını sağlayın ve JPEG-LS sıkıştırması için yapılandırma ayarlarınızı doğrulayın.
+**Resimlerim düzgün sıkıştırılmıyorsa ne yapmalıyım?**  
+Görüntü yollarını kontrol edin, doğru kütüphane referanslarını sağlayın ve JPEG-LS sıkıştırması için yapılandırma ayarlarınızı doğrulayın.
 
-5. **Aspose.Imaging hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [resmi belgeler](https://reference.aspose.com/imaging/net/) veya daha fazla rehberlik için forumlara bakın.
+**Aspose.Imaging hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [resmi belgeler](https://reference.aspose.com/imaging/net/) veya daha fazla rehberlik için forumlara bakın.
 
 ## Kaynaklar
 

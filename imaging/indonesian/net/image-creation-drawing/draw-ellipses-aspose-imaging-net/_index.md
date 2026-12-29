@@ -139,16 +139,20 @@ Langkah selanjutnya dapat mencakup mengintegrasikan fitur ini ke dalam aplikasi 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Imaging untuk .NET?**
-   - Gunakan .NET CLI, Konsol Manajer Paket, atau NuGet UI untuk menambahkannya ke proyek Anda.
-2. **Bisakah saya menggambar bentuk lain dengan Aspose.Imaging?**
-   - Ya, Anda dapat menggambar persegi panjang, garis, dan lainnya menggunakan objek Grafik.
-3. **Apa saja masalah umum saat menggambar?**
-   - Masalah umum meliputi jalur berkas yang salah dan penggunaan objek grafis yang tidak tepat.
-4. **Apakah mungkin untuk menyesuaikan gaya elips lebih lanjut?**
-   - Tentu saja! Sesuaikan pengaturan pena untuk berbagai gaya atau ketebalan garis.
-5. **Bagaimana cara menangani berkas gambar besar secara efisien?**
-   - Gunakan teknik manajemen memori yang efisien, seperti membuang sumber daya yang tidak terpakai dengan segera.
+**Bagaimana cara menginstal Aspose.Imaging untuk .NET?**  
+Gunakan .NET CLI, Konsol Manajer Paket, atau NuGet UI untuk menambahkannya ke proyek Anda.
+
+**Bisakah saya menggambar bentuk lain dengan Aspose.Imaging?**  
+Ya, Anda dapat menggambar persegi panjang, garis, dan lainnya menggunakan objek Grafik.
+
+**Apa saja masalah umum saat menggambar?**  
+Masalah umum meliputi jalur berkas yang salah dan penggunaan objek grafis yang tidak tepat.
+
+**Apakah mungkin untuk menyesuaikan gaya elips lebih lanjut?**  
+Tentu saja! Sesuaikan pengaturan pena untuk berbagai gaya atau ketebalan garis.
+
+**Bagaimana cara menangani berkas gambar besar secara efisien?**  
+Gunakan teknik manajemen memori yang efisien, seperti membuang sumber daya yang tidak terpakai dengan segera.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/imaging/net/)

@@ -132,16 +132,20 @@ Bu kılavuzda, Aspose.Imaging for .NET kullanarak JPEG EXIF verilerini nasıl de
 
 ## SSS Bölümü
 
-1. **EXIF verisi nedir?**
-   - Değiştirilebilir Görüntü Dosyası Biçimi (EXIF), görüntü dosyalarındaki meta verileri depolamak için kullanılan bir standarttır.
-2. **Bu yöntemi kullanarak herhangi bir JPEG görüntüsünü düzenleyebilir miyim?**
-   - Evet, fotoğrafta EXIF bilgisi olduğu ve fotoğrafı düzenlemek için gerekli izinlere sahip olduğunuz sürece.
-3. **EXIF verilerini değiştirmek görüntü kalitesini etkiler mi?**
-   - Hayır, meta verileri değiştirmek bir görüntünün görsel içeriğini değiştirmez.
-4. **Aspose.Imaging'i diğer dosya formatları için kullanabilir miyim?**
-   - Evet, Aspose.Imaging JPEG'in ötesinde çeşitli görüntü ve belge formatlarını destekler.
-5. **Değişikliklerim düzgün şekilde kaydedilmiyorsa ne yapmalıyım?**
-   - Çıktı dizininizin yazılabilir olduğundan emin olun ve şunu doğrulayın: `Save()` yöntem yolu istediğiniz konuma uyuyor.
+**EXIF verisi nedir?**  
+Değiştirilebilir Görüntü Dosyası Biçimi (EXIF), görüntü dosyalarındaki meta verileri depolamak için kullanılan bir standarttır.
+
+**Bu yöntemi kullanarak herhangi bir JPEG görüntüsünü düzenleyebilir miyim?**  
+Evet, fotoğrafta EXIF bilgisi olduğu ve fotoğrafı düzenlemek için gerekli izinlere sahip olduğunuz sürece.
+
+**EXIF verilerini değiştirmek görüntü kalitesini etkiler mi?**  
+Hayır, meta verileri değiştirmek bir görüntünün görsel içeriğini değiştirmez.
+
+**Aspose.Imaging'i diğer dosya formatları için kullanabilir miyim?**  
+Evet, Aspose.Imaging JPEG'in ötesinde çeşitli görüntü ve belge formatlarını destekler.
+
+**Değişikliklerim düzgün şekilde kaydedilmiyorsa ne yapmalıyım?**  
+Çıktı dizininizin yazılabilir olduğundan emin olun ve şunu doğrulayın: `Save()` yöntem yolu istediğiniz konuma uyuyor.
 
 ## Kaynaklar
 

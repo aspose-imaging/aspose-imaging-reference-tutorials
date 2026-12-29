@@ -146,20 +146,20 @@ try {
 
 ## 常见问题解答部分
 
-1. **我可以使用 Aspose.Imaging 转换其他图像格式吗？**
-   - 是的，Aspose.Imaging 支持多种格式，包括 PNG、JPEG、TIFF 等。
+**我可以使用 Aspose.Imaging 转换其他图像格式吗？**  
+是的，Aspose.Imaging 支持多种格式，包括 PNG、JPEG、TIFF 等。
 
-2. **如果我的 WebP 文件损坏或无法读取怎么办？**
-   - 在使用 Aspose.Imaging 处理源文件之前，请确保其完整性。
+**如果我的 WebP 文件损坏或无法读取怎么办？**  
+在使用 Aspose.Imaging 处理源文件之前，请确保其完整性。
 
-3. **如何有效地处理大型图像转换？**
-   - 考虑使用批处理技术来有效地管理系统资源。
+**如何有效地处理大型图像转换？**  
+考虑使用批处理技术来有效地管理系统资源。
 
-4. **是否有可能在不损失质量的情况下转换图像？**
-   - 是的，Aspose.Imaging 在各种格式中保持高质量的转换标准。
+**是否有可能在不损失质量的情况下转换图像？**  
+是的，Aspose.Imaging 在各种格式中保持高质量的转换标准。
 
-5. **在哪里可以找到该库的更多高级功能？**
-   - 访问 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/java/) 了解有关附加功能的详细信息。
+**在哪里可以找到该库的更多高级功能？**  
+访问 [Aspose.Imaging 文档](https://reference.aspose.com/imaging/java/) 了解有关附加功能的详细信息。
 
 ## 资源
 

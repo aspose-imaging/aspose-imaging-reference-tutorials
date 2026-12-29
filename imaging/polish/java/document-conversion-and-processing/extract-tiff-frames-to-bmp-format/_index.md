@@ -133,22 +133,20 @@ A4: Tak, możesz wypróbować Aspose.Imaging for Java korzystając z darmowej we
 ### Q5: Jak uzyskać wsparcie dla Aspose.Imaging dla Javy?
 A5: W przypadku pytań, problemów lub wsparcia związanego z Aspose.Imaging for Java, możesz odwiedzić forum wsparcia **[tutaj](https://forum.aspose.com/)**.
 
-## Najczęściej zadawane pytania
+### Q6: Czy mogę konwertować wielostronicowy TIFF na inne formaty (np. PNG) używając tego samego podejścia?
+A6: Oczywiście. Zastąp `BmpOptions` odpowiednią klasą opcji (np. `PngOptions`) i dostosuj rozszerzenie pliku w ścieżce `FileCreateSource`.
 
-**Q: Czy mogę konwertować wielostronicowy TIFF na inne formaty (np. PNG) używając tego samego podejścia?**  
-A: Oczywiście. Zastąp `BmpOptions` odpowiednią klasą opcji (np. `PngOptions`) i dostosuj rozszerzenie pliku w ścieżce `FileCreateSource`.
+### Q7: Czy Aspose.Imaging obsługuje skompresowane TIFFy (LZW, CCITT)?
+A7: Tak, biblioteka transparentnie dekompresuje obsługiwane schematy kompresji TIFF podczas wyodrębniania ramek.
 
-**Q: Czy Aspose.Imaging obsługuje skompresowane TIFFy (LZW, CCITT)?**  
-A: Tak, biblioteka transparentnie dekompresuje obsługiwane schematy kompresji TIFF podczas wyodrębniania ramek.
+### Q8: Czy można zachować metadane EXIF przy konwersji do BMP?
+A8: BMP nie obsługuje metadanych EXIF. Jeśli potrzebujesz zachować metadane, rozważ konwersję do formatu, który je obsługuje (np. PNG) lub ręcznie skopiuj metadane po konwersji.
 
-**Q: Czy można zachować metadane EXIF przy konwersji do BMP?**  
-A: BMP nie obsługuje metadanych EXIF. Jeśli potrzebujesz zachować metadane, rozważ konwersję do formatu, który je obsługuje (np. PNG) lub ręcznie skopiuj metadane po konwersji.
+### Q9: Jak przetworzyć wsadowo wiele plików TIFF w folderze?
+A9: Umieść powyższy kod w pętli, która iteruje po obiektach `File` w katalogu, aktualizując `dataDir` i nazwę pliku źródłowego dla każdego pliku.
 
-**Q: Jak przetworzyć wsadowo wiele plików TIFF w folderze?**  
-A: Umieść powyższy kod w pętli, która iteruje po obiektach `File` w katalogu, aktualizując `dataDir` i nazwę pliku źródłowego dla każdego pliku.
-
-**Q: Jaką licencję potrzebuję do komercyjnego wdrożenia?**  
-A: Wymagana jest płatna licencja Aspose.Imaging for Java do użytku produkcyjnego. Tymczasowa licencja próbna może być użyta podczas rozwoju.
+### Q10: Jaką licencję potrzebuję do komercyjnego wdrożenia?
+A10: Wymagana jest płatna licencja Aspose.Imaging for Java do użytku produkcyjnego. Tymczasowa licencja próbna może być użyta podczas rozwoju.
 
 ---
 

@@ -111,20 +111,20 @@ För att ytterligare utöka dina kunskaper, utforska andra funktioner som erbjud
 
 ## FAQ-sektion
 
-1. **Vad är gammakorrigering?**
-   - Gammakorrigering justerar bildernas ljusstyrka och kontrast för bättre visuell skärpa.
+**Vad är gammakorrigering?**  
+Gammakorrigering justerar bildernas ljusstyrka och kontrast för bättre visuell skärpa.
 
-2. **Hur installerar jag Aspose.Imaging?**
-   - Använd .NET CLI, pakethanteraren eller NuGet-gränssnittet enligt beskrivningen i den här guiden.
+**Hur installerar jag Aspose.Imaging?**  
+Använd .NET CLI, pakethanteraren eller NuGet-gränssnittet enligt beskrivningen i den här guiden.
 
-3. **Kan jag justera andra bildegenskaper förutom gamma?**
-   - Ja, Aspose.Imaging erbjuder olika metoder för att manipulera bildattribut.
+**Kan jag justera andra bildegenskaper förutom gamma?**  
+Ja, Aspose.Imaging erbjuder olika metoder för att manipulera bildattribut.
 
-4. **Vilka licensalternativ finns det för Aspose.Imaging?**
-   - Alternativen inkluderar en gratis provperiod, tillfälliga licenser och fullständigt köp.
+**Vilka licensalternativ finns det för Aspose.Imaging?**  
+Alternativen inkluderar en gratis provperiod, tillfälliga licenser och fullständigt köp.
 
-5. **Hur kan jag optimera prestandan när jag bearbetar flera bilder?**
-   - Överväg att använda parallella uppgifter och effektiva filhanteringsmetoder.
+**Hur kan jag optimera prestandan när jag bearbetar flera bilder?**  
+Överväg att använda parallella uppgifter och effektiva filhanteringsmetoder.
 
 ## Resurser
 

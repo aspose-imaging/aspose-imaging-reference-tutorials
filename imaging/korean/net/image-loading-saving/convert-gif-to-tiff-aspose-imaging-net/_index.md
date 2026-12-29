@@ -128,20 +128,20 @@ frame.Save(tiffOutputPath, new TiffOptions(TiffExpectedFormat.Default));
 
 ## FAQ 섹션
 
-1. **Aspose.Imaging for .NET이란 무엇인가요?**
-   - 다양한 포맷을 지원하고 고급 조작 기능을 제공하는 강력한 이미지 처리 라이브러리입니다.
-   
-2. **구매하기 전에 Aspose.Imaging을 어떻게 테스트할 수 있나요?**
-   - 무료 평가판을 다운로드할 수 있습니다. [Aspose 웹사이트](https://releases.aspose.com/imaging/net/).
+**Aspose.Imaging for .NET이란 무엇인가요?**  
+다양한 포맷을 지원하고 고급 조작 기능을 제공하는 강력한 이미지 처리 라이브러리입니다.
 
-3. **이 라이브러리를 사용하면 여러 개의 GIF를 동시에 처리할 수 있나요?**
-   - 네, 이미지 디렉토리를 반복하면 일괄 처리가 가능합니다.
+**구매하기 전에 Aspose.Imaging을 어떻게 테스트할 수 있나요?**  
+무료 평가판을 다운로드할 수 있습니다. [Aspose 웹사이트](https://releases.aspose.com/imaging/net/).
 
-4. **Aspose.Imaging은 GIF와 TIFF 외에 어떤 형식을 지원합니까?**
-   - JPEG, PNG, BMP 등 다양한 형식을 지원합니다.
+**이 라이브러리를 사용하면 여러 개의 GIF를 동시에 처리할 수 있나요?**  
+네, 이미지 디렉토리를 반복하면 일괄 처리가 가능합니다.
 
-5. **Aspose.Imaging을 사용할 때 오류를 어떻게 처리하나요?**
-   - try-catch 블록을 사용하여 예외를 관리하고 버그 수정을 위해 최신 라이브러리 버전을 사용하세요.
+**Aspose.Imaging은 GIF와 TIFF 외에 어떤 형식을 지원합니까?**  
+JPEG, PNG, BMP 등 다양한 형식을 지원합니다.
+
+**Aspose.Imaging을 사용할 때 오류를 어떻게 처리하나요?**  
+try-catch 블록을 사용하여 예외를 관리하고 버그 수정을 위해 최신 라이브러리 버전을 사용하세요.
 
 ## 자원
 

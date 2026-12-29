@@ -265,8 +265,6 @@ A: Use the library’s color conversion utilities—refer to the official docume
 **Q: 투명 PNG를 저장할 때 주의할 점이 있나요?**  
 A: Ensure you use `PngOptions` and that the target file extension is `.png`. Saving to JPEG will discard the alpha channel.
 
-## FAQ
-
 **Q: 이 코드를 Spring Boot 마이크로서비스에서 사용할 수 있나요?**  
 A: Yes, Aspose.Imaging is pure Java and works seamlessly inside Spring Boot, provided you include the Maven/Gradle dependency and a valid license.
 

@@ -126,20 +126,21 @@ Aby rozwinąć swoje umiejętności, zapoznaj się z [Dokumentacja Aspose.Imagin
 Gotowy, aby zacząć wdrażać to rozwiązanie w swoich projektach? Zanurz się w Aspose.Imaging już dziś!
 
 ## Sekcja FAQ
-**P1: Czy mogę używać Aspose.Imaging za darmo?**
-- Tak, możesz użyć wersji próbnej. Aby uzyskać rozszerzone możliwości, rozważ zakup licencji.
 
-**P2: Jakie formaty oprócz EMF obsługuje Aspose.Imaging?**
-- Aspose.Imaging obsługuje ponad 50 formatów obrazów, w tym PNG, JPEG, TIFF i inne.
+**P1: Czy mogę używać Aspose.Imaging za darmo?**  
+Tak, możesz użyć wersji próbnej. Aby uzyskać rozszerzone możliwości, rozważ zakup licencji.
 
-**P3: Jak wydajnie obsługiwać duże pliki EMF w środowisku .NET?**
-- Aby zoptymalizować wydajność, stosuj efektywne metody zarządzania pamięcią i techniki przetwarzania wsadowego.
+**P2: Jakie formaty oprócz EMF obsługuje Aspose.Imaging?**  
+Aspose.Imaging obsługuje ponad 50 formatów obrazów, w tym PNG, JPEG, TIFF i inne.
 
-**P4: Czy istnieje limit liczby obrazów, które mogę przetworzyć za pomocą Aspose.Imaging?**
-- Aspose.Imaging nie narzuca żadnych konkretnych ograniczeń, ale wydajność przetwarzania zależy od zasobów systemu.
+**P3: Jak wydajnie obsługiwać duże pliki EMF w środowisku .NET?**  
+Aby zoptymalizować wydajność, stosuj efektywne metody zarządzania pamięcią i techniki przetwarzania wsadowego.
 
-**P5: Jak rozwiązywać problemy z ładowaniem plików EMF?**
-- Sprawdź ścieżki i uprawnienia plików. Upewnij się, że plik nie jest uszkodzony i jest zgodny z formatami Aspose.Imaging.
+**P4: Czy istnieje limit liczby obrazów, które mogę przetworzyć za pomocą Aspose.Imaging?**  
+Aspose.Imaging nie narzuca żadnych konkretnych ograniczeń, ale wydajność przetwarzania zależy od zasobów systemu.
+
+**P5: Jak rozwiązywać problemy z ładowaniem plików EMF?**  
+Sprawdź ścieżki i uprawnienia plików. Upewnij się, że plik nie jest uszkodzony i jest zgodny z formatami Aspose.Imaging.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Imaging dla .NET](https://reference.aspose.com/imaging/net/)

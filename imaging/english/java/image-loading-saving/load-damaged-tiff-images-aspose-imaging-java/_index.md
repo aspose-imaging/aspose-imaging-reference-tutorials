@@ -135,20 +135,20 @@ Try implementing this solution in your projects today!
 
 ## FAQ Section
 
-1. **What is Data Recovery Mode?**
-   - It's an option to specify how Aspose.Imaging attempts to recover damaged image data.
+**What is Data Recovery Mode?**  
+It's an option to specify how Aspose.Imaging attempts to recover damaged image data.
 
-2. **Can I use other background colors?**
-   - Yes, any color from the `Color` class can be used as a `DataBackgroundColor`.
+**Can I use other background colors?**  
+Yes, any color from the `Color` class can be used as a `DataBackgroundColor`.
 
-3. **How does Aspose.Imaging handle irreparably corrupted files?**
-   - It tries its best but may not recover all details if the corruption is severe.
+**How does Aspose.Imaging handle irreparably corrupted files?**  
+It tries its best but may not recover all details if the corruption is severe.
 
-4. **Is there support for other image formats?**
-   - Yes, Aspose.Imaging supports multiple formats like JPEG, PNG, and more.
+**Is there support for other image formats?**  
+Yes, Aspose.Imaging supports multiple formats like JPEG, PNG, and more.
 
-5. **Where can I find additional resources on Aspose.Imaging?**
-   - Visit [Aspose Documentation](https://reference.aspose.com/imaging/java/) or explore the download section at [Aspose Releasing Page](https://releases.aspose.com/imaging/java/).
+**Where can I find additional resources on Aspose.Imaging?**  
+Visit [Aspose Documentation](https://reference.aspose.com/imaging/java/) or explore the download section at [Aspose Releasing Page](https://releases.aspose.com/imaging/java/).
 
 ## Resources
 

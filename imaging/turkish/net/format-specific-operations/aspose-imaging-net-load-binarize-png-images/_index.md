@@ -130,16 +130,21 @@ Bu eğitimde, PNG resimlerini yüklemek ve ikili hale getirmek için Aspose.Imag
 
 ## SSS Bölümü
 ### Sık Sorulan Sorular
-1. **İkili eşikleme nedir?**
-   - İkili eşikleme, piksel yoğunluk değerlerine göre bir görüntüyü siyah beyaza dönüştürür.
-2. **Görüntülerim için eşik değerini nasıl ayarlarım?**
-   - Farklı düşük ve yüksek eşik değerleriyle deneyler yapın `BinarizeBradley` İstediğiniz sonuca ulaşana kadar.
-3. **Aspose.Imaging diğer görüntü formatlarını da işleyebilir mi?**
-   - Evet, JPEG, BMP, GIF gibi pek çok resim formatını destekler.
-4. **İşlem sırasında bellek sorunlarıyla karşılaşırsam ne olur?**
-   - Görüntü nesnelerinin uygun şekilde elden çıkarılmasını sağlayın ve görüntüleri daha küçük gruplar halinde işlemeyi göz önünde bulundurun.
-5. **Aspose.Imaging özellikleri hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Ziyaret edin [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/) Kapsamlı kılavuzlar ve örnekler için.
+
+**İkili eşikleme nedir?**  
+İkili eşikleme, piksel yoğunluk değerlerine göre bir görüntüyü siyah beyaza dönüştürür.
+
+**Görüntülerim için eşik değerini nasıl ayarlarım?**  
+Farklı düşük ve yüksek eşik değerleriyle deneyler yapın `BinarizeBradley` İstediğiniz sonuca ulaşana kadar.
+
+**Aspose.Imaging diğer görüntü formatlarını da işleyebilir mi?**  
+Evet, JPEG, BMP, GIF gibi pek çok resim formatını destekler.
+
+**İşlem sırasında bellek sorunlarıyla karşılaşırsam ne olur?**  
+Görüntü nesnelerinin uygun şekilde elden çıkarılmasını sağlayın ve görüntüleri daha küçük gruplar halinde işlemeyi göz önünde bulundurun.
+
+**Aspose.Imaging özellikleri hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Ziyaret edin [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Imaging .NET Referansı](https://reference.aspose.com/imaging/net/)

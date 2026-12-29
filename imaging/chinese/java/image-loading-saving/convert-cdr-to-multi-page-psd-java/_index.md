@@ -179,20 +179,20 @@ image.save(outFile, psdOptions); // 将图像保存为应用多页和光栅化�
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Imaging for Java？**
-   - 强大的图像处理库，支持多种文件格式，可在Java应用程序中实现高级操作。
+**什么是 Aspose.Imaging for Java？**  
+强大的图像处理库，支持多种文件格式，可在Java应用程序中实现高级操作。
 
-2. **如何处理 Aspose.Imaging 的许可问题？**
-   - 您可以通过申请临时许可证开始免费试用 [Aspose 网站](https://purchase。aspose.com/temporary-license/).
+**如何处理 Aspose.Imaging 的许可问题？**  
+您可以通过申请临时许可证开始免费试用 [Aspose 网站](https://purchase。aspose.com/temporary-license/).
 
-3. **Aspose.Imaging 可以处理非常大的图像吗？**
-   - 是的，但请考虑优化您的工作流程以有效地管理内存使用情况。
+**Aspose.Imaging 可以处理非常大的图像吗？**  
+是的，但请考虑优化您的工作流程以有效地管理内存使用情况。
 
-4. **Aspose.Imaging 是否支持其他文件格式的转换？**
-   - 当然！它支持除 CDR 和 PSD 之外的多种图像格式。
+**Aspose.Imaging 是否支持其他文件格式的转换？**  
+当然！它支持除 CDR 和 PSD 之外的多种图像格式。
 
-5. **如何解决加载或保存图像时出现的问题？**
-   - 检查 [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14) 寻找常见的解决方案，并确保您的库版本是最新的。
+**如何解决加载或保存图像时出现的问题？**  
+检查 [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14) 寻找常见的解决方案，并确保您的库版本是最新的。
 
 ## 资源
 

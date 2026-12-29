@@ -127,20 +127,20 @@ Redo att ta dina kunskaper om DICOM-bildbehandling vidare? Implementera lösning
 
 ## FAQ-sektion
 
-1. **Vad är tröskeldithering i bildbehandling?**
-   - Det är en teknik som används för att simulera flera grånyanser genom att variera pixelfördelningen.
+**Vad är tröskeldithering i bildbehandling?**  
+Det är en teknik som används för att simulera flera grånyanser genom att variera pixelfördelningen.
 
-2. **Hur installerar jag Aspose.Imaging för .NET?**
-   - Använd NuGet Package Manager eller .NET CLI enligt beskrivningen ovan.
+**Hur installerar jag Aspose.Imaging för .NET?**  
+Använd NuGet Package Manager eller .NET CLI enligt beskrivningen ovan.
 
-3. **Kan jag tillämpa detta på andra bildformat?**
-   - Ja, Aspose.Imaging stöder en mängd olika bildformat utöver DICOM.
+**Kan jag tillämpa detta på andra bildformat?**  
+Ja, Aspose.Imaging stöder en mängd olika bildformat utöver DICOM.
 
-4. **Vilka är några vanliga problem vid bearbetning av stora bilder?**
-   - Minneshantering är avgörande; se till att du kasserar strömmar på rätt sätt.
+**Vilka är några vanliga problem vid bearbetning av stora bilder?**  
+Minneshantering är avgörande; se till att du kasserar strömmar på rätt sätt.
 
-5. **Var kan jag få stöd om jag stöter på problem?**
-   - Besök Aspose-forumen eller kolla in deras dokumentation för felsökningstips.
+**Var kan jag få stöd om jag stöter på problem?**  
+Besök Aspose-forumen eller kolla in deras dokumentation för felsökningstips.
 
 ## Resurser
 

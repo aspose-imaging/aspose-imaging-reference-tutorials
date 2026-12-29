@@ -148,16 +148,21 @@ Agora você aprendeu a extrair quadros de uma imagem TIFF e salvá-los como arqu
 **Próximos passos**: Tente integrar esse recurso a um projeto existente ou explore recursos adicionais do Aspose.Imaging para tarefas de processamento de imagem mais avançadas.
 
 ## Seção de perguntas frequentes
-1. **Qual é a melhor maneira de lidar com arquivos TIFF grandes?**
-   - Divida o arquivo usando extração de quadros e processe os quadros individualmente para gerenciar o uso de memória de forma eficaz.
-2. **Posso extrair formatos TIFF não padrão?**
-   - Sim, o Aspose.Imaging suporta uma ampla variedade de formatos TIFF; consulte a documentação para casos específicos.
-3. **Como obtenho uma licença temporária?**
-   - Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar um.
-4. **Quais são os requisitos de sistema para usar o Aspose.Imaging?**
-   - Certifique-se de ter o .NET Framework ou .NET Core/5+ instalado no seu sistema.
-5. **Existe um limite para o número de quadros que posso extrair?**
-   - Não há limite inerente, mas o desempenho pode variar dependendo do tamanho da imagem e dos recursos do sistema.
+
+**Qual é a melhor maneira de lidar com arquivos TIFF grandes?**  
+Divida o arquivo usando extração de quadros e processe os quadros individualmente para gerenciar o uso de memória de forma eficaz.
+
+**Posso extrair formatos TIFF não padrão?**  
+Sim, o Aspose.Imaging suporta uma ampla variedade de formatos TIFF; consulte a documentação para casos específicos.
+
+**Como obtenho uma licença temporária?**  
+Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar um.
+
+**Quais são os requisitos de sistema para usar o Aspose.Imaging?**  
+Certifique-se de ter o .NET Framework ou .NET Core/5+ instalado no seu sistema.
+
+**Existe um limite para o número de quadros que posso extrair?**  
+Não há limite inerente, mas o desempenho pode variar dependendo do tamanho da imagem e dos recursos do sistema.
 
 ## Recursos
 - [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/net/)

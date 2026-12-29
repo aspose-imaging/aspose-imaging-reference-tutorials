@@ -169,20 +169,20 @@ Versuchen Sie als nächsten Schritt, diese Funktion in ein bestehendes Projekt z
 
 ## FAQ-Bereich
 
-1. **Kann ich mit Aspose.Imaging TIFF-Dateien verarbeiten, die größer als 4 GB sind?**
-   - Ja, Aspose.Imaging ist für die effiziente Verarbeitung großer Dateien konzipiert.
+**Kann ich mit Aspose.Imaging TIFF-Dateien verarbeiten, die größer als 4 GB sind?**  
+Ja, Aspose.Imaging ist für die effiziente Verarbeitung großer Dateien konzipiert.
 
-2. **Fallen für die Nutzung von Aspose.Imaging Kosten an?**
-   - Die Bibliothek bietet zwar eine kostenlose Testversion an, für die weitere Nutzung nach Ablauf der Testphase ist jedoch der Kauf einer Lizenz erforderlich.
+**Fallen für die Nutzung von Aspose.Imaging Kosten an?**  
+Die Bibliothek bietet zwar eine kostenlose Testversion an, für die weitere Nutzung nach Ablauf der Testphase ist jedoch der Kauf einer Lizenz erforderlich.
 
-3. **Wie behebe ich Fehler beim Laden von TIFF-Bildern?**
-   - Stellen Sie sicher, dass Ihr Dateipfad korrekt ist und alle Abhängigkeiten ordnungsgemäß installiert sind. Überprüfen Sie, ob während der Ausführung Ausnahmen auftreten.
+**Wie behebe ich Fehler beim Laden von TIFF-Bildern?**  
+Stellen Sie sicher, dass Ihr Dateipfad korrekt ist und alle Abhängigkeiten ordnungsgemäß installiert sind. Überprüfen Sie, ob während der Ausführung Ausnahmen auftreten.
 
-4. **Kann Aspose.Imaging neben TIFF auch andere Bildformate verarbeiten?**
-   - Absolut! Aspose.Imaging unterstützt eine Vielzahl von Bildformaten, darunter JPEG, PNG, BMP und mehr.
+**Kann Aspose.Imaging neben TIFF auch andere Bildformate verarbeiten?**  
+Absolut! Aspose.Imaging unterstützt eine Vielzahl von Bildformaten, darunter JPEG, PNG, BMP und mehr.
 
-5. **Was sind die Systemanforderungen für die Verwendung von Aspose.Imaging in Java?**
-   - Zum Ausführen Ihrer Java-Anwendungen sind ein kompatibles JDK sowie eine IDE oder Befehlszeilentools erforderlich.
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Imaging in Java?**  
+Zum Ausführen Ihrer Java-Anwendungen sind ein kompatibles JDK sowie eine IDE oder Befehlszeilentools erforderlich.
 
 ## Ressourcen
 

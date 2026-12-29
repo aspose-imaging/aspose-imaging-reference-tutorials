@@ -130,16 +130,21 @@ Agora você domina a mesclagem alfa com o Aspose.Imaging para .NET! Este poderos
 - Explore outras funcionalidades do Aspose.Imaging, como cortar ou redimensionar imagens.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Imaging?** 
-   Uma biblioteca .NET abrangente para processamento de imagens, incluindo conversão e manipulação de formatos.
-2. **Posso usar este código em um projeto comercial?**
-   Sim, mas certifique-se de ter uma licença apropriada da Aspose.
-3. **Como lidar com imagens de tamanhos diferentes durante a mesclagem?**
-   Redimensione a sobreposição ou o fundo para corresponder às dimensões antes de mesclar.
-4. **Quais formatos de arquivo o Aspose.Imaging suporta?**
-   Ele suporta uma ampla variedade de formatos, incluindo JPEG, PNG, BMP e muitos outros.
-5. **A mistura alfa exige muitos recursos?**
-   Depende do tamanho da imagem; otimize redimensionando as imagens quando possível.
+
+**O que é Aspose.Imaging?**  
+Uma biblioteca .NET abrangente para processamento de imagens, incluindo conversão e manipulação de formatos.
+
+**Posso usar este código em um projeto comercial?**  
+Sim, mas certifique-se de ter uma licença apropriada da Aspose.
+
+**Como lidar com imagens de tamanhos diferentes durante a mesclagem?**  
+Redimensione a sobreposição ou o fundo para corresponder às dimensões antes de mesclar.
+
+**Quais formatos de arquivo o Aspose.Imaging suporta?**  
+Ele suporta uma ampla variedade de formatos, incluindo JPEG, PNG, BMP e muitos outros.
+
+**A mistura alfa exige muitos recursos?**  
+Depende do tamanho da imagem; otimize redimensionando as imagens quando possível.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/imaging/net/)

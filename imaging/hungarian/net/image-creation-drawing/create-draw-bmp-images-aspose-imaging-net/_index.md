@@ -134,16 +134,21 @@ Ez az oktatóanyag végigvezetett a BMP képek Aspose.Imaging for .NET használa
 Készen állsz lenyűgöző BMP képek készítésére? Hajtsd végre ezeket a lépéseket még ma, és aknázd ki az Aspose.Imaging teljes potenciálját .NET alkalmazásaidban!
 
 ## GYIK szekció
-1. **Mi az Aspose.Imaging .NET-hez?**
-   - Egy olyan könyvtár, amely kiterjedt képfeldolgozási képességeket biztosít, beleértve a formátumkonvertálást, -manipulációt és -létrehozást.
-2. **Létrehozhatok más típusú képeket az Aspose.Imaging segítségével?**
-   - Igen, a BMP-n kívül számos más formátumot is támogat, például PNG, JPEG, TIFF stb.
-3. **Hogyan kezeljem a kereskedelmi célú felhasználás licencelését?**
-   - Szerezze be a licencet a hivatalos vásárlási csatornán keresztül a megfelelőség és a zavartalan szolgáltatás biztosítása érdekében.
-4. **Mi van, ha a képkimenet nem a vártnak megfelelő?**
-   - Ellenőrizze a konfigurációs beállításokat, például a `BitsPerPixel` vagy a rajzparancsokban szereplő színspecifikációkat.
-5. **Alkalmas az Aspose.Imaging nagy volumenű képfeldolgozásra?**
-   - Igen, de optimalizálja az erőforrás-felhasználást, és vegye figyelembe a párhuzamos feldolgozást a nagy kötegek hatékony kezelése érdekében.
+
+**Mi az Aspose.Imaging .NET-hez?**  
+Egy olyan könyvtár, amely kiterjedt képfeldolgozási képességeket biztosít, beleértve a formátumkonvertálást, -manipulációt és -létrehozást.
+
+**Létrehozhatok más típusú képeket az Aspose.Imaging segítségével?**  
+Igen, a BMP-n kívül számos más formátumot is támogat, például PNG, JPEG, TIFF stb.
+
+**Hogyan kezeljem a kereskedelmi célú felhasználás licencelését?**  
+Szerezze be a licencet a hivatalos vásárlási csatornán keresztül a megfelelőség és a zavartalan szolgáltatás biztosítása érdekében.
+
+**Mi van, ha a képkimenet nem a vártnak megfelelő?**  
+Ellenőrizze a konfigurációs beállításokat, például a `BitsPerPixel` vagy a rajzparancsokban szereplő színspecifikációkat.
+
+**Alkalmas az Aspose.Imaging nagy volumenű képfeldolgozásra?**  
+Igen, de optimalizálja az erőforrás-felhasználást, és vegye figyelembe a párhuzamos feldolgozást a nagy kötegek hatékony kezelése érdekében.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Imaging .NET dokumentáció](https://reference.aspose.com/imaging/net/)

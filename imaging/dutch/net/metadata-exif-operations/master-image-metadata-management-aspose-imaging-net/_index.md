@@ -173,16 +173,21 @@ Volgende stappen zijn het integreren van deze oplossingen in grotere projecten o
 
 ## FAQ-sectie
 ### Veelgestelde vragen
-1. **Hoe ga ik om met grote DICOM-bestanden?**
-   - Gebruik efficiënte geheugenbeheertechnieken om grote bestanden te verwerken zonder dat de bronnen uitgeput raken.
-2. **Kan ik andere soorten metadata dan Exif wijzigen?**
-   - Ja, verken de eigenschappen die beschikbaar zijn via de API van Aspose.Imaging voor verschillende typen metagegevens.
-3. **Wat als mijn afbeelding geen Exif-gegevens heeft?**
-   - De wijzigingscode slaat wijzigingen over als er geen Exif-gegevens aanwezig zijn, waardoor het proces soepel verloopt.
-4. **Is het mogelijk om taken voor metadatabeheer te automatiseren?**
-   - Absoluut! Automatiseer deze processen met scripts of integreer ze in grotere workflows.
-5. **Hoe kan ik problemen met Aspose.Imaging oplossen?**
-   - Raadpleeg de officiële documentatie en forums voor tips voor probleemoplossing en communityondersteuning.
+
+**Hoe ga ik om met grote DICOM-bestanden?**  
+Gebruik efficiënte geheugenbeheertechnieken om grote bestanden te verwerken zonder dat de bronnen uitgeput raken.
+
+**Kan ik andere soorten metadata dan Exif wijzigen?**  
+Ja, verken de eigenschappen die beschikbaar zijn via de API van Aspose.Imaging voor verschillende typen metagegevens.
+
+**Wat als mijn afbeelding geen Exif-gegevens heeft?**  
+De wijzigingscode slaat wijzigingen over als er geen Exif-gegevens aanwezig zijn, waardoor het proces soepel verloopt.
+
+**Is het mogelijk om taken voor metadatabeheer te automatiseren?**  
+Absoluut! Automatiseer deze processen met scripts of integreer ze in grotere workflows.
+
+**Hoe kan ik problemen met Aspose.Imaging oplossen?**  
+Raadpleeg de officiële documentatie en forums voor tips voor probleemoplossing en communityondersteuning.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Imaging .NET-documentatie](https://reference.aspose.com/imaging/net/)

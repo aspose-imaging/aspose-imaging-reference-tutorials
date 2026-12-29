@@ -189,19 +189,19 @@ Artık Aspose.Imaging for Java kullanarak JPG resimlerinin boyutunu nasıl yenid
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging nedir?**  
-   Java uygulamalarında çeşitli görüntü işleme görevlerini yönetmek için güçlü bir kütüphane.
+**Aspose.Imaging nedir?**  
+Java uygulamalarında çeşitli görüntü işleme görevlerini yönetmek için güçlü bir kütüphane.
 
-2. **Maven kullanarak Java için Aspose.Imaging'i nasıl yüklerim?**  
-   Yukarıda verilen bağımlılık kod parçacığını şuraya ekleyin: `pom.xml`.
+**Maven kullanarak Java için Aspose.Imaging'i nasıl yüklerim?**  
+Yukarıda verilen bağımlılık kod parçacığını şuraya ekleyin: `pom.xml`.
 
-3. **JPG dışındaki resimlerin boyutunu değiştirebilir miyim?**  
-   Evet, Aspose.Imaging PNG ve BMP dahil olmak üzere birden fazla formatı destekler.
+**JPG dışındaki resimlerin boyutunu değiştirebilir miyim?**  
+Evet, Aspose.Imaging PNG ve BMP dahil olmak üzere birden fazla formatı destekler.
 
-4. **En yakın komşu yeniden örneklemesi nedir?**  
-   Yeniden boyutlandırma sırasında en yakın piksel değerini seçerek sert kenarları koruyan bir yöntem.
+**En yakın komşu yeniden örneklemesi nedir?**  
+Yeniden boyutlandırma sırasında en yakın piksel değerini seçerek sert kenarları koruyan bir yöntem.
 
-5. **TIFF çerçeveleri görüntü yönetimini nasıl iyileştirir?**  
-   Birden fazla görseli tek bir dosyada birleştirerek, ilgili görsellerden oluşan büyük koleksiyonların işlenmesini ve dağıtılmasını kolaylaştırır.
+**TIFF çerçeveleri görüntü yönetimini nasıl iyileştirir?**  
+Birden fazla görseli tek bir dosyada birleştirerek, ilgili görsellerden oluşan büyük koleksiyonların işlenmesini ve dağıtılmasını kolaylaştırır.
 
 Daha fazla kaynak için Aspose.Imaging'e bakın [belgeleme](https://reference.aspose.com/imaging/java/) ve keşfetmek [indirme sayfası](https://releases.aspose.com/imaging/java/) en son güncellemeler için. Herhangi bir destek sorusu için şu adresi ziyaret edin: [Aspose forumu](https://forum.aspose.com/c/imaging/14).

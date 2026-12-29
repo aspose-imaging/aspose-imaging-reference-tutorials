@@ -168,20 +168,20 @@ következő lépések magukban foglalhatják az Aspose.Imaging fejlettebb funkci
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem a különböző képformátumokat az Aspose.Imaging segítségével?**
-   - Az Aspose.Imaging számos formátumot támogat, lehetővé téve a képek betöltését és mentését olyan formátumokban, mint a JPEG, PNG, BMP stb.
+**Hogyan kezelhetem a különböző képformátumokat az Aspose.Imaging segítségével?**  
+Az Aspose.Imaging számos formátumot támogat, lehetővé téve a képek betöltését és mentését olyan formátumokban, mint a JPEG, PNG, BMP stb.
 
-2. **Használhatom az Aspose.Imaging-et Java-ban egy webes alkalmazásban?**
-   - Abszolút! Zökkenőmentesen integrálható a szerveroldali Java alkalmazásokkal.
+**Használhatom az Aspose.Imaging-et Java-ban egy webes alkalmazásban?**  
+Abszolút! Zökkenőmentesen integrálható a szerveroldali Java alkalmazásokkal.
 
-3. **Mit tegyek, ha a képem betöltése sikertelen?**
-   - Ellenőrizd a fájl elérési útját, és győződj meg arról, hogy az alkalmazásod rendelkezik a szükséges engedélyekkel a hozzáféréshez.
+**Mit tegyek, ha a képem betöltése sikertelen?**  
+Ellenőrizd a fájl elérési útját, és győződj meg arról, hogy az alkalmazásod rendelkezik a szükséges engedélyekkel a hozzáféréshez.
 
-4. **Van támogatás a képek kötegelt feldolgozásához?**
-   - Igen, több fájlon keresztül is végigmehetsz, és tömegesen alkalmazhatsz műveleteket.
+**Van támogatás a képek kötegelt feldolgozásához?**  
+Igen, több fájlon keresztül is végigmehetsz, és tömegesen alkalmazhatsz műveleteket.
 
-5. **Hol találok további példákat az Aspose.Imaging használatára?**
-   - Látogassa meg a [Aspose.Imaging GitHub Repository](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) kódmintákért és oktatóanyagokért.
+**Hol találok további példákat az Aspose.Imaging használatára?**  
+Látogassa meg a [Aspose.Imaging GitHub Repository](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) kódmintákért és oktatóanyagokért.
 
 ## Erőforrás
 

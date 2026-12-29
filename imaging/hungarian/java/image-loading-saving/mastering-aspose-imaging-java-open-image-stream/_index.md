@@ -131,20 +131,20 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan lehet képeket megnyitni é
 
 ## GYIK szekció
 
-1. **Mi a képek streamelésének fő előnye?**
-   - A streamek lehetővé teszik a közvetlen feldolgozást köztes tárolás nélkül, így időt és erőforrásokat takarítanak meg.
-   
-2. **Használhatom az Aspose.Imaging-et más Java keretrendszerekkel, például a Spring Boot-tal?**
-   - Igen, az Aspose.Imaging Spring Boot alkalmazásba integrálása a szokásos függőségkezelési gyakorlatokat követi.
+**Mi a képek streamelésének fő előnye?**  
+A streamek lehetővé teszik a közvetlen feldolgozást köztes tárolás nélkül, így időt és erőforrásokat takarítanak meg.
 
-3. **Hogyan kezeljem a nagy képfájlokat memóriakorlátos környezetben?**
-   - Használjon pufferelt adatfolyamokat, és dolgozza fel a képeket darabokban a memóriahasználat optimalizálása érdekében.
+**Használhatom az Aspose.Imaging-et más Java keretrendszerekkel, például a Spring Boot-tal?**  
+Igen, az Aspose.Imaging Spring Boot alkalmazásba integrálása a szokásos függőségkezelési gyakorlatokat követi.
 
-4. **Milyen képformátumokat támogat az Aspose.Imaging for Java?**
-   - Az Aspose.Imaging számos formátumot támogat, beleértve a BMP, JPEG, PNG, GIF, TIFF és egyebeket.
+**Hogyan kezeljem a nagy képfájlokat memóriakorlátos környezetben?**  
+Használjon pufferelt adatfolyamokat, és dolgozza fel a képeket darabokban a memóriahasználat optimalizálása érdekében.
 
-5. **Lehetséges egy kép módosítása a lemezre mentés előtt?**
-   - Feltétlenül! Használd az Aspose.Imaging manipulációs metódusait a képek szerkesztéséhez a streamekből való betöltés után.
+**Milyen képformátumokat támogat az Aspose.Imaging for Java?**  
+Az Aspose.Imaging számos formátumot támogat, beleértve a BMP, JPEG, PNG, GIF, TIFF és egyebeket.
+
+**Lehetséges egy kép módosítása a lemezre mentés előtt?**  
+Feltétlenül! Használd az Aspose.Imaging manipulációs metódusait a képek szerkesztéséhez a streamekből való betöltés után.
 
 ## Erőforrás
 

@@ -157,16 +157,20 @@ Volgende stappen? Experimenteer met verschillende configuraties of integreer dez
 
 ## FAQ-sectie
 
-1. **Wat is Graph Cut-segmentatie in Aspose.Imaging?**
-   - Het is een techniek die wordt gebruikt om afbeeldingen te segmenteren op basis van de grafentheorie, waardoor specifieke delen van afbeeldingen efficiënt worden geïsoleerd.
-2. **Hoe werk ik met grote bestanden met Aspose.Imaging?**
-   - Overweeg taken op te splitsen en instellingen te optimaliseren, zoals `FeatheringRadius` voor betere prestaties.
-3. **Kan Aspose.Imaging gebruikt worden in commerciële projecten?**
-   - Ja, maar zorg ervoor dat u na de proefperiode over de juiste licentie beschikt.
-4. **Is het mogelijk om segmentatieparameters dynamisch te wijzigen?**
-   - Absoluut! Pas opties aan zoals `CalculateDefaultStrokes` En `FeatheringRadius` op basis van uw behoeften.
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Imaging?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/imaging/net/) voor gedetailleerde handleidingen en codevoorbeelden.
+**Wat is Graph Cut-segmentatie in Aspose.Imaging?**  
+Het is een techniek die wordt gebruikt om afbeeldingen te segmenteren op basis van de grafentheorie, waardoor specifieke delen van afbeeldingen efficiënt worden geïsoleerd.
+
+**Hoe werk ik met grote bestanden met Aspose.Imaging?**  
+Overweeg taken op te splitsen en instellingen te optimaliseren, zoals `FeatheringRadius` voor betere prestaties.
+
+**Kan Aspose.Imaging gebruikt worden in commerciële projecten?**  
+Ja, maar zorg ervoor dat u na de proefperiode over de juiste licentie beschikt.
+
+**Is het mogelijk om segmentatieparameters dynamisch te wijzigen?**  
+Absoluut! Pas opties aan zoals `CalculateDefaultStrokes` En `FeatheringRadius` op basis van uw behoeften.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Imaging?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/imaging/net/) voor gedetailleerde handleidingen en codevoorbeelden.
 
 ## Bronnen
 

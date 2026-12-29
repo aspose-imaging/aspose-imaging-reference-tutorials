@@ -256,20 +256,20 @@ Az Aspose.Imaging Java használatával könnyedén kezelhetsz SVG-ket. Ez az okt
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Imaging Java-t más képformátumokhoz?**
-- Igen, az Aspose.Imaging számos formátumot támogat, beleértve a PNG-t, JPEG-et, TIFF-et és egyebeket.
+**1. kérdés: Használhatom az Aspose.Imaging Java-t más képformátumokhoz?**  
+Igen, az Aspose.Imaging számos formátumot támogat, beleértve a PNG-t, JPEG-et, TIFF-et és egyebeket.
 
-**2. kérdés: Hogyan kezeljem az SVG exportálása során fellépő hibákat?**
-- A kritikus műveletek köré implementáljon try-catch blokkokat a kivételek hatékony kezelése érdekében.
+**2. kérdés: Hogyan kezeljem az SVG exportálása során fellépő hibákat?**  
+A kritikus műveletek köré implementáljon try-catch blokkokat a kivételek hatékony kezelése érdekében.
 
-**3. kérdés: Lehetséges SVG-ket más vektoros formátumokba konvertálni az Aspose.Imaging Java használatával?**
-- Bár a közvetlen konvertálás nem biztos, hogy támogatott, a képeket különböző raszteres formátumokban mentheti.
+**3. kérdés: Lehetséges SVG-ket más vektoros formátumokba konvertálni az Aspose.Imaging Java használatával?**  
+Bár a közvetlen konvertálás nem biztos, hogy támogatott, a képeket különböző raszteres formátumokban mentheti.
 
-**4. kérdés: Milyen előnyei vannak az erőforrások SVG-be ágyazásának?**
-- beágyazás biztosítja, hogy minden elem egyetlen fájlban legyen, leegyszerűsítve a terjesztést és a megjelenítést a különböző platformokon.
+**4. kérdés: Milyen előnyei vannak az erőforrások SVG-be ágyazásának?**  
+beágyazás biztosítja, hogy minden elem egyetlen fájlban legyen, leegyszerűsítve a terjesztést és a megjelenítést a különböző platformokon.
 
-**5. kérdés: Hogyan befolyásolja az erőforrások exportálása a teljesítményt?**
-- Az exportálás csökkentheti a kezdeti betöltési időket azáltal, hogy lehetővé teszi a képek aszinkron betöltését, javítva az alkalmazások válaszidejét.
+**5. kérdés: Hogyan befolyásolja az erőforrások exportálása a teljesítményt?**  
+Az exportálás csökkentheti a kezdeti betöltési időket azáltal, hogy lehetővé teszi a képek aszinkron betöltését, javítva az alkalmazások válaszidejét.
 
 ## Erőforrás
 

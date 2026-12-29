@@ -146,20 +146,20 @@ Klaar om het uit te proberen? Implementeer deze oplossing vandaag nog in uw proj
 
 ## FAQ-sectie
 
-1. **Wat is DICOM-binarisatie?**
-   - Binarisatie zet grijstintenbeelden om in een binair (zwart-wit) formaat. Dit formaat wordt vaak gebruikt in medische beeldvorming om de helderheid te verbeteren.
+**Wat is DICOM-binarisatie?**  
+Binarisatie zet grijstintenbeelden om in een binair (zwart-wit) formaat. Dit formaat wordt vaak gebruikt in medische beeldvorming om de helderheid te verbeteren.
 
-2. **Waarom Aspose.Imaging voor Java gebruiken?**
-   - Het biedt robuuste beeldverwerkingsmogelijkheden die geschikt zijn voor complexe taken zoals DICOM-manipulatie met minimale instellingen.
+**Waarom Aspose.Imaging voor Java gebruiken?**  
+Het biedt robuuste beeldverwerkingsmogelijkheden die geschikt zijn voor complexe taken zoals DICOM-manipulatie met minimale instellingen.
 
-3. **Kan ik het uitvoerformaat wijzigen naar JPEG of PNG?**
-   - Ja, u kunt de `image.save` methodeparameters om andere formaten te specificeren die door Aspose.Imaging worden ondersteund.
+**Kan ik het uitvoerformaat wijzigen naar JPEG of PNG?**  
+Ja, u kunt de `image.save` methodeparameters om andere formaten te specificeren die door Aspose.Imaging worden ondersteund.
 
-4. **Hoe verwerk ik zeer grote DICOM-bestanden efficiënt?**
-   - Optimaliseer uw omgeving en code voor geheugenbeheer door de garbage collection van Java effectief te gebruiken.
+**Hoe verwerk ik zeer grote DICOM-bestanden efficiënt?**  
+Optimaliseer uw omgeving en code voor geheugenbeheer door de garbage collection van Java effectief te gebruiken.
 
-5. **Is er ondersteuning beschikbaar als ik problemen ondervind?**
-   - U kunt hulp zoeken op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14).
+**Is er ondersteuning beschikbaar als ik problemen ondervind?**  
+U kunt hulp zoeken op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14).
 
 ## Bronnen
 

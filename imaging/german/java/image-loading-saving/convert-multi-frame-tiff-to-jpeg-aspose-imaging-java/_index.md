@@ -229,20 +229,20 @@ Bereit für die Implementierung dieser Lösung? Probieren Sie sie aus und überz
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Imaging für Java?**  
-   Es handelt sich um eine umfassende Bibliothek für die robuste Bildbearbeitung in Java-Anwendungen, die mehrere Formate unterstützt, darunter TIFF und JPEG.
+**Was ist Aspose.Imaging für Java?**  
+Es handelt sich um eine umfassende Bibliothek für die robuste Bildbearbeitung in Java-Anwendungen, die mehrere Formate unterstützt, darunter TIFF und JPEG.
 
-2. **Kann ich mit Aspose.Imaging andere Bildformate konvertieren?**  
-   Ja, Aspose.Imaging unterstützt neben TIFF und JPEG eine Vielzahl von Formaten, wie z. B. PNG, BMP, GIF und mehr.
+**Kann ich mit Aspose.Imaging andere Bildformate konvertieren?**  
+Ja, Aspose.Imaging unterstützt neben TIFF und JPEG eine Vielzahl von Formaten, wie z. B. PNG, BMP, GIF und mehr.
 
-3. **Was sind die Systemanforderungen für die Verwendung von Aspose.Imaging in Java?**  
-   Für eine effektive Ausführung der Bibliothek ist Java 8 oder höher erforderlich.
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Imaging in Java?**  
+Für eine effektive Ausführung der Bibliothek ist Java 8 oder höher erforderlich.
 
-4. **Wie verarbeite ich große TIFF-Dateien, ohne dass es zu Speicherproblemen kommt?**  
-   Verarbeiten Sie jeweils einen Frame und stellen Sie sicher, dass Ihre JVM über ausreichend Heap-Speicherplatz verfügt, um größere Bilder effizient zu verwalten.
+**Wie verarbeite ich große TIFF-Dateien, ohne dass es zu Speicherproblemen kommt?**  
+Verarbeiten Sie jeweils einen Frame und stellen Sie sicher, dass Ihre JVM über ausreichend Heap-Speicherplatz verfügt, um größere Bilder effizient zu verwalten.
 
-5. **Gibt es Unterstützung für die Stapelverarbeitung mehrerer TIFF-Dateien?**  
-   Absolut! Sie können Verzeichnisse mit mehreren TIFF-Dateien durchlaufen und die gleiche Konvertierungslogik nacheinander auf jede Datei anwenden.
+**Gibt es Unterstützung für die Stapelverarbeitung mehrerer TIFF-Dateien?**  
+Absolut! Sie können Verzeichnisse mit mehreren TIFF-Dateien durchlaufen und die gleiche Konvertierungslogik nacheinander auf jede Datei anwenden.
 
 ## Ressourcen
 

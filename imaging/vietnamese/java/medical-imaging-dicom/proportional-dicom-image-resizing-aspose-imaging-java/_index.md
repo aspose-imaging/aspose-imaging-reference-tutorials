@@ -177,20 +177,20 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tải và thay đ�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Cách tốt nhất để đảm bảo thay đổi kích thước hình ảnh có chất lượng cao là gì?**
-   - Sử dụng các phương pháp như `AdaptiveResample` để duy trì chất lượng tốt hơn.
-   
-2. **Làm thế nào để xử lý các tệp DICOM lớn một cách hiệu quả?**
-   - Quản lý bộ nhớ cẩn thận, sử dụng các kỹ thuật tải/lưu hiệu quả và cân nhắc xử lý hàng loạt.
+**Cách tốt nhất để đảm bảo thay đổi kích thước hình ảnh có chất lượng cao là gì?**  
+Sử dụng các phương pháp như `AdaptiveResample` để duy trì chất lượng tốt hơn.
 
-3. **Aspose.Imaging có thể thay đổi kích thước hình ảnh khác ngoài DICOM không?**
-   - Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm JPEG, PNG, TIFF, v.v.
+**Làm thế nào để xử lý các tệp DICOM lớn một cách hiệu quả?**  
+Quản lý bộ nhớ cẩn thận, sử dụng các kỹ thuật tải/lưu hiệu quả và cân nhắc xử lý hàng loạt.
 
-4. **Có những tùy chọn cấp phép nào cho Aspose.Imaging?**
-   - Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời để đánh giá và giấy phép mua đầy đủ.
+**Aspose.Imaging có thể thay đổi kích thước hình ảnh khác ngoài DICOM không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm JPEG, PNG, TIFF, v.v.
 
-5. **Tôi có thể tìm tài liệu chi tiết về các chức năng của Aspose.Imaging ở đâu?**
-   - Thăm nom [Tài liệu Java Aspose.Imaging](https://reference.aspose.com/imaging/java/).
+**Có những tùy chọn cấp phép nào cho Aspose.Imaging?**  
+Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời để đánh giá và giấy phép mua đầy đủ.
+
+**Tôi có thể tìm tài liệu chi tiết về các chức năng của Aspose.Imaging ở đâu?**  
+Thăm nom [Tài liệu Java Aspose.Imaging](https://reference.aspose.com/imaging/java/).
 
 ## Tài nguyên
 

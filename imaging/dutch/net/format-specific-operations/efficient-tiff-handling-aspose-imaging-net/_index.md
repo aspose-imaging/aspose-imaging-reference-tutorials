@@ -167,20 +167,20 @@ Probeer deze oplossingen vandaag nog in uw projecten te implementeren!
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Imaging voor .NET?**
-   - Het is een krachtige bibliotheek voor het verwerken van afbeeldingen in .NET-toepassingen, met ondersteuning voor meerdere formaten, waaronder TIFF.
+**Wat is Aspose.Imaging voor .NET?**  
+Het is een krachtige bibliotheek voor het verwerken van afbeeldingen in .NET-toepassingen, met ondersteuning voor meerdere formaten, waaronder TIFF.
 
-2. **Hoe stel ik de buffergrootte in bij het laden van een afbeelding?**
-   - Gebruik `LoadOptions { BufferSizeHint = <size> }` tijdens het bellen `Image.Load`.
+**Hoe stel ik de buffergrootte in bij het laden van een afbeelding?**  
+Gebruik `LoadOptions { BufferSizeHint = <size> }` tijdens het bellen `Image.Load`.
 
-3. **Kan Aspose.Imaging andere afbeeldingformaten dan TIFF verwerken?**
-   - Ja, het ondersteunt een breed scala aan afbeeldingsformaten, waaronder JPEG, PNG, BMP en meer.
+**Kan Aspose.Imaging andere afbeeldingformaten dan TIFF verwerken?**  
+Ja, het ondersteunt een breed scala aan afbeeldingsformaten, waaronder JPEG, PNG, BMP en meer.
 
-4. **Zijn er kosten verbonden aan het gebruik van Aspose.Imaging?**
-   - U kunt beginnen met een gratis proefperiode, maar voor alle functies moet u mogelijk een licentie aanschaffen.
+**Zijn er kosten verbonden aan het gebruik van Aspose.Imaging?**  
+U kunt beginnen met een gratis proefperiode, maar voor alle functies moet u mogelijk een licentie aanschaffen.
 
-5. **Wat zijn de voordelen van het opslaan van TIFF-afbeeldingen met standaardopties?**
-   - Hiermee wordt gegarandeerd dat uw afbeeldingen compatibel en van goede kwaliteit blijven, zonder dat er uitgebreide configuratie nodig is.
+**Wat zijn de voordelen van het opslaan van TIFF-afbeeldingen met standaardopties?**  
+Hiermee wordt gegarandeerd dat uw afbeeldingen compatibel en van goede kwaliteit blijven, zonder dat er uitgebreide configuratie nodig is.
 
 ## Bronnen
 - [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/)

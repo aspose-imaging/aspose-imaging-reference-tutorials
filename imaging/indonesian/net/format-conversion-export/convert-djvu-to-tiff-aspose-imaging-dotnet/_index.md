@@ -152,16 +152,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengonversi gambar DjV
 Kami mendorong Anda untuk menerapkan proses konversi ini dalam proyek Anda dan menjelajahi kemampuan Aspose.Imaging yang luas untuk .NET!
 
 ## Bagian FAQ
-1. **Apa itu berkas DjVu?**
-   - Format DjVu dioptimalkan untuk menyimpan dokumen yang dipindai, terutama yang berisi gambar seperti foto atau gambar.
-2. **Bisakah saya mengonversi berkas DjVu berwarna ke TIFF menggunakan metode ini?**
-   - Ya, sesuaikan `TiffExpectedFormat` opsi di TiffOptions untuk keluaran berwarna.
-3. **Bagaimana cara menangani berkas DjVu berukuran besar selama konversi?**
-   - Proseslah dalam bagian yang lebih kecil jika memungkinkan dan pastikan sistem Anda memiliki cukup memori yang tersedia.
-4. **Apa keuntungan mengonversi DjVu ke TIFF?**
-   - Kompatibilitas yang ditingkatkan dengan berbagai platform dan aplikasi yang mendukung format TIFF.
-5. **Apakah Aspose.Imaging gratis untuk digunakan?**
-   - Uji coba gratis tersedia, tetapi lisensi mungkin diperlukan untuk penggunaan komersial atau jangka panjang.
+
+**Apa itu berkas DjVu?**  
+Format DjVu dioptimalkan untuk menyimpan dokumen yang dipindai, terutama yang berisi gambar seperti foto atau gambar.
+
+**Bisakah saya mengonversi berkas DjVu berwarna ke TIFF menggunakan metode ini?**  
+Ya, sesuaikan `TiffExpectedFormat` opsi di TiffOptions untuk keluaran berwarna.
+
+**Bagaimana cara menangani berkas DjVu berukuran besar selama konversi?**  
+Proseslah dalam bagian yang lebih kecil jika memungkinkan dan pastikan sistem Anda memiliki cukup memori yang tersedia.
+
+**Apa keuntungan mengonversi DjVu ke TIFF?**  
+Kompatibilitas yang ditingkatkan dengan berbagai platform dan aplikasi yang mendukung format TIFF.
+
+**Apakah Aspose.Imaging gratis untuk digunakan?**  
+Uji coba gratis tersedia, tetapi lisensi mungkin diperlukan untuk penggunaan komersial atau jangka panjang.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/)

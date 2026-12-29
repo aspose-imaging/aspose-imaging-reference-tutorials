@@ -194,16 +194,20 @@ using (MemoryStream ms = new MemoryStream())
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Imaging for .NET？**
-   - 使用上面概述的 .NET CLI、包管理器控制台或 NuGet 包管理器 UI。
-2. **我可以调整图像大小而不损失质量吗？**
-   - 是的，使用高质量的重采样方法可确保图像质量的损失最小。
-3. **Aspose.Imaging 支持哪些文件格式？**
-   - 它支持多种格式，包括 WebP、JPEG、PNG 等。
-4. **如何获得 Aspose.Imaging 的免费试用许可证？**
-   - 访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 申请临时执照。
-5. **是否可以以批处理模式自动进行图像处理？**
-   - 是的，您可以通过迭代文件和应用转换以编程方式处理多幅图像。
+**如何安装 Aspose.Imaging for .NET？**  
+使用上面概述的 .NET CLI、包管理器控制台或 NuGet 包管理器 UI。
+
+**我可以调整图像大小而不损失质量吗？**  
+是的，使用高质量的重采样方法可确保图像质量的损失最小。
+
+**Aspose.Imaging 支持哪些文件格式？**  
+它支持多种格式，包括 WebP、JPEG、PNG 等。
+
+**如何获得 Aspose.Imaging 的免费试用许可证？**  
+访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 申请临时执照。
+
+**是否可以以批处理模式自动进行图像处理？**  
+是的，您可以通过迭代文件和应用转换以编程方式处理多幅图像。
 
 ## 资源
 - **文档**： [Aspose.Imaging 文档](https://reference.aspose.com/imaging/net/)

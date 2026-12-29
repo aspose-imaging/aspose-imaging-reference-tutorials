@@ -202,9 +202,11 @@ Denemeye hazır mısınız? Aspose.Imaging'i indirerek başlayın ve bu öğreti
 
 ## SSS Bölümü
 
-1. **ODG dosyası nedir?**
-   - OpenDocument Graphic (ODG) dosyası, SVG'ye benzer şekilde vektörel grafikler için kullanılan bir formattır.
-2. **Aspose.Imaging ile dönüştürürken büyük dosyaları nasıl verimli bir şekilde işleyebilirim?**
-   - Dosyaları toplu olarak işlemeyi ve nesneleri derhal elden çıkararak bellek kullanımını optimize etmeyi düşünün.
-3. **Birden fazla ODG dosyasını aynı anda dönüştürebilir miyim?**
-   - Evet, toplu işlem dönüştürmeleri için bir ODG dosyaları koleksiyonu üzerinde yineleme yapabilirsiniz.
+**ODG dosyası nedir?**  
+OpenDocument Graphic (ODG) dosyası, SVG'ye benzer şekilde vektörel grafikler için kullanılan bir formattır.
+
+**Aspose.Imaging ile dönüştürürken büyük dosyaları nasıl verimli bir şekilde işleyebilirim?**  
+Dosyaları toplu olarak işlemeyi ve nesneleri derhal elden çıkararak bellek kullanımını optimize etmeyi düşünün.
+
+**Birden fazla ODG dosyasını aynı anda dönüştürebilir miyim?**  
+Evet, toplu işlem dönüştürmeleri için bir ODG dosyaları koleksiyonu üzerinde yineleme yapabilirsiniz.

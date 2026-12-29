@@ -139,16 +139,20 @@ Die nächsten Schritte könnten die Integration dieser Funktion in eine größer
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Imaging für .NET?**
-   - Verwenden Sie .NET CLI, Package Manager Console oder NuGet UI, um es Ihrem Projekt hinzuzufügen.
-2. **Kann ich mit Aspose.Imaging andere Formen zeichnen?**
-   - Ja, Sie können mit dem Grafikobjekt Rechtecke, Linien und mehr zeichnen.
-3. **Welche Probleme treten beim Zeichnen von Bildern häufig auf?**
-   - Zu den häufigsten Problemen zählen falsche Dateipfade und die unsachgemäße Verwendung von Grafikobjekten.
-4. **Ist es möglich, Ellipsenstile weiter anzupassen?**
-   - Absolut! Passen Sie die Stifteinstellungen für verschiedene Stricharten oder Strichstärken an.
-5. **Wie gehe ich effizient mit großen Bilddateien um?**
-   - Verwenden Sie effiziente Speicherverwaltungstechniken, beispielsweise die umgehende Entsorgung nicht verwendeter Ressourcen.
+**Wie installiere ich Aspose.Imaging für .NET?**  
+Verwenden Sie .NET CLI, Package Manager Console oder NuGet UI, um es Ihrem Projekt hinzuzufügen.
+
+**Kann ich mit Aspose.Imaging andere Formen zeichnen?**  
+Ja, Sie können mit dem Grafikobjekt Rechtecke, Linien und mehr zeichnen.
+
+**Welche Probleme treten beim Zeichnen von Bildern häufig auf?**  
+Zu den häufigsten Problemen zählen falsche Dateipfade und die unsachgemäße Verwendung von Grafikobjekten.
+
+**Ist es möglich, Ellipsenstile weiter anzupassen?**  
+Absolut! Passen Sie die Stifteinstellungen für verschiedene Stricharten oder Strichstärken an.
+
+**Wie gehe ich effizient mit großen Bilddateien um?**  
+Verwenden Sie effiziente Speicherverwaltungstechniken, beispielsweise die umgehende Entsorgung nicht verwendeter Ressourcen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

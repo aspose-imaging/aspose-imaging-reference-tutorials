@@ -115,16 +115,22 @@ Ao usar Aspose.Imaging no .NET, considere estas dicas de desempenho:
 ## Conclusão
 Ao longo deste tutorial, você aprendeu a salvar imagens JPEG no formato CMYK sem perdas e convertê-las para PNG usando o Aspose.Imaging para .NET. Essas habilidades são inestimáveis para manter a qualidade da imagem em diferentes plataformas e aplicativos. Considere explorar outros recursos avançados do Aspose.Imaging ou integrá-lo a sistemas adicionais para aprimorar seus projetos.
 ## Seção de perguntas frequentes
-**1. Qual é o benefício de converter JPEG para CMYK?**
+
+**1. Qual é o benefício de converter JPEG para CMYK?**  
 Converter imagens JPEG para o formato CMYK é essencial para mídia impressa, garantindo precisão de cores e saída de alta qualidade.
-**2. Como a compressão sem perdas afeta a qualidade da imagem?**
+
+**2. Como a compressão sem perdas afeta a qualidade da imagem?**  
 compactação sem perdas retém todos os dados originais, evitando qualquer degradação na qualidade da imagem durante a redução do tamanho do arquivo.
-**3. O Aspose.Imaging pode lidar com outros formatos de imagem além de JPEG e PNG?**
+
+**3. O Aspose.Imaging pode lidar com outros formatos de imagem além de JPEG e PNG?**  
 Sim, o Aspose.Imaging suporta uma ampla variedade de formatos, incluindo TIFF, BMP, GIF e muito mais.
-**4. Existe algum custo associado ao uso do Aspose.Imaging para .NET?**
+
+**4. Existe algum custo associado ao uso do Aspose.Imaging para .NET?**  
 Embora um teste gratuito esteja disponível, o uso prolongado pode exigir a compra de uma licença ou a obtenção de uma temporária.
-**5. Onde posso encontrar mais recursos no Aspose.Imaging?**
+
+**5. Onde posso encontrar mais recursos no Aspose.Imaging?**  
 Confira a documentação oficial e os links para download na seção Recursos para obter orientações abrangentes.
+
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)
 - **Download**: [Downloads do Aspose.Imaging](https://releases.aspose.com/imaging/net/)

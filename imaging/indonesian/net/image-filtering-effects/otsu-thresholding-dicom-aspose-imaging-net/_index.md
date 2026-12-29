@@ -142,16 +142,21 @@ Anda kini telah menguasai penerapan binarisasi ambang batas Otsu pada gambar DIC
 Jelajahi fitur tambahan Aspose.Imaging untuk lebih menyempurnakan proyek Anda atau mengintegrasikan solusi ini ke dalam alur kerja yang lebih besar.
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.Imaging secara gratis?**
-   - Ya, uji coba gratis tersedia. Namun, untuk penggunaan komersial, Anda perlu membeli lisensi.
-2. **Format gambar apa yang didukung Aspose.Imaging?**
-   - Mendukung lebih dari 20 format gambar termasuk DICOM, BMP, PNG, dan banyak lagi.
-3. **Apakah .NET Core didukung?**
-   - Ya, Aspose.Imaging kompatibel dengan .NET Framework dan .NET Core.
-4. **Bagaimana cara menangani gambar besar tanpa kehabisan memori?**
-   - Gunakan teknik manajemen memori bawaan Aspose untuk mengoptimalkan kinerja.
-5. **Bisakah ini diintegrasikan ke sistem yang ada?**
-   - Tentu saja! Aspose.Imaging dapat digabungkan ke berbagai aplikasi dengan mudah, meningkatkan kemampuan pemrosesan gambar Anda saat ini.
+
+**Dapatkah saya menggunakan Aspose.Imaging secara gratis?**  
+Ya, uji coba gratis tersedia. Namun, untuk penggunaan komersial, Anda perlu membeli lisensi.
+
+**Format gambar apa yang didukung Aspose.Imaging?**  
+Mendukung lebih dari 20 format gambar termasuk DICOM, BMP, PNG, dan banyak lagi.
+
+**Apakah .NET Core didukung?**  
+Ya, Aspose.Imaging kompatibel dengan .NET Framework dan .NET Core.
+
+**Bagaimana cara menangani gambar besar tanpa kehabisan memori?**  
+Gunakan teknik manajemen memori bawaan Aspose untuk mengoptimalkan kinerja.
+
+**Bisakah ini diintegrasikan ke sistem yang ada?**  
+Tentu saja! Aspose.Imaging dapat digabungkan ke berbagai aplikasi dengan mudah, meningkatkan kemampuan pemrosesan gambar Anda saat ini.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/imaging/net/)

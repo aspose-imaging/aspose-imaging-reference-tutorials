@@ -188,9 +188,11 @@ Untuk lebih meningkatkan keterampilan Anda dengan Aspose.Imaging, pertimbangkan 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengatur Aspose.Imaging untuk .NET?**
-   - Instal melalui NuGet Package Manager atau gunakan .NET CLI dengan `dotnet add package Aspose.Imaging`.
-2. **Bisakah saya memulihkan semua jenis berkas TIFF yang rusak menggunakan Aspose.Imaging?**
-   - Meskipun Aspose.Imaging hebat, efektivitasnya dapat bervariasi bergantung pada tingkat dan sifat kerusakan.
-3. **Apakah lisensi diperlukan untuk menggunakan Aspose.Imaging?**
-   - Lisensi uji coba atau pembelian penuh diperlukan untuk fitur non-evaluasi.
+**Bagaimana cara mengatur Aspose.Imaging untuk .NET?**  
+Instal melalui NuGet Package Manager atau gunakan .NET CLI dengan `dotnet add package Aspose.Imaging`.
+
+**Bisakah saya memulihkan semua jenis berkas TIFF yang rusak menggunakan Aspose.Imaging?**  
+Meskipun Aspose.Imaging hebat, efektivitasnya dapat bervariasi bergantung pada tingkat dan sifat kerusakan.
+
+**Apakah lisensi diperlukan untuk menggunakan Aspose.Imaging?**  
+Lisensi uji coba atau pembelian penuh diperlukan untuk fitur non-evaluasi.

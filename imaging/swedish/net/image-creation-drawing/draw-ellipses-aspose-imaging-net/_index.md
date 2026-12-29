@@ -139,16 +139,20 @@ Nästa steg kan innefatta att integrera den här funktionen i en större applika
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Imaging för .NET?**
-   - Använd .NET CLI, Package Manager-konsolen eller NuGet-gränssnittet för att lägga till den i ditt projekt.
-2. **Kan jag rita andra former med Aspose.Imaging?**
-   - Ja, du kan rita rektanglar, linjer och mer med hjälp av grafikobjektet.
-3. **Vilka är vanliga problem när man ritar bilder?**
-   - Vanliga problem inkluderar felaktiga filsökvägar och felaktig användning av grafikobjekt.
-4. **Är det möjligt att anpassa ellipsstilar ytterligare?**
-   - Absolut! Anpassa penninställningarna för olika streckstilar eller tjocklekar.
-5. **Hur hanterar jag stora bildfiler effektivt?**
-   - Använd effektiva minneshanteringstekniker, som att omedelbart kassera oanvända resurser.
+**Hur installerar jag Aspose.Imaging för .NET?**  
+Använd .NET CLI, Package Manager-konsolen eller NuGet-gränssnittet för att lägga till den i ditt projekt.
+
+**Kan jag rita andra former med Aspose.Imaging?**  
+Ja, du kan rita rektanglar, linjer och mer med hjälp av grafikobjektet.
+
+**Vilka är vanliga problem när man ritar bilder?**  
+Vanliga problem inkluderar felaktiga filsökvägar och felaktig användning av grafikobjekt.
+
+**Är det möjligt att anpassa ellipsstilar ytterligare?**  
+Absolut! Anpassa penninställningarna för olika streckstilar eller tjocklekar.
+
+**Hur hanterar jag stora bildfiler effektivt?**  
+Använd effektiva minneshanteringstekniker, som att omedelbart kassera oanvända resurser.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

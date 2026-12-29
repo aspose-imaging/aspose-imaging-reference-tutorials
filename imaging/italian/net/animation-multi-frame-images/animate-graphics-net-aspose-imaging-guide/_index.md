@@ -175,11 +175,21 @@ Per ottimizzare le prestazioni:
 Hai imparato a creare grafiche animate utilizzando Aspose.Imaging per .NET. Impostando scene, definendo animazioni e renderizzando oggetti grafici, puoi dare vita a immagini dinamiche nelle tue applicazioni. Approfondisci l'argomento integrando queste tecniche in progetti più ampi o sperimentando diversi stili di animazione.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Imaging?** Una libreria per l'elaborazione delle immagini nelle applicazioni .NET.
-2. **Come faccio a installare Aspose.Imaging?** Utilizza il gestore pacchetti NuGet per aggiungere la libreria al tuo progetto.
-3. **Posso animare scene complesse?** Sì, combinando più animazioni e oggetti.
-4. **Quali sono i tipi di animazione più comuni?** Animazioni lineari, parallele e sequenziali.
-5. **Come posso ottimizzare le prestazioni delle animazioni?** Utilizzare pratiche di codifica efficienti e gestire con attenzione l'utilizzo delle risorse.
+
+**Che cos'è Aspose.Imaging?**  
+Una libreria per l'elaborazione delle immagini nelle applicazioni .NET.
+
+**Come faccio a installare Aspose.Imaging?**  
+Utilizza il gestore pacchetti NuGet per aggiungere la libreria al tuo progetto.
+
+**Posso animare scene complesse?**  
+Sì, combinando più animazioni e oggetti.
+
+**Quali sono i tipi di animazione più comuni?**  
+Animazioni lineari, parallele e sequenziali.
+
+**Come posso ottimizzare le prestazioni delle animazioni?**  
+Utilizzare pratiche di codifica efficienti e gestire con attenzione l'utilizzo delle risorse.
 
 ## Risorse
 - [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/net/)

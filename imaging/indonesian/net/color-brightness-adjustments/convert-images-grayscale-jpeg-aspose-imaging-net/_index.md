@@ -137,20 +137,21 @@ Anda telah mempelajari cara mengonversi gambar menjadi JPEG skala abu-abu menggu
 Siap untuk menyelami lebih dalam? Cobalah terapkan teknik-teknik ini hari ini!
 
 ## Bagian FAQ
-1. **Bisakah saya mengonversi gambar ke format selain JPEG menggunakan Aspose.Imaging?**
-   Ya, Aspose.Imaging mendukung berbagai format gambar termasuk PNG, BMP, TIFF, dll.
 
-2. **Bagaimana cara menangani pengecualian selama konversi gambar?**
-   Gunakan blok try-catch di sekitar kode pemrosesan gambar Anda untuk manajemen kesalahan yang baik.
+**Bisakah saya mengonversi gambar ke format selain JPEG menggunakan Aspose.Imaging?**  
+Ya, Aspose.Imaging mendukung berbagai format gambar termasuk PNG, BMP, TIFF, dll.
 
-3. **Apa persyaratan sistem untuk menjalankan Aspose.Imaging?**
-   Pastikan Anda telah menginstal .NET Framework atau .NET Core dengan sumber daya memori yang cukup.
+**Bagaimana cara menangani pengecualian selama konversi gambar?**  
+Gunakan blok try-catch di sekitar kode pemrosesan gambar Anda untuk manajemen kesalahan yang baik.
 
-4. **Bisakah Aspose.Imaging digunakan dalam lingkungan komersial?**
-   Ya, dapat digunakan dalam pengaturan produksi apa pun setelah membeli lisensi.
+**Apa persyaratan sistem untuk menjalankan Aspose.Imaging?**  
+Pastikan Anda telah menginstal .NET Framework atau .NET Core dengan sumber daya memori yang cukup.
 
-5. **Apakah ada dukungan yang tersedia untuk memecahkan masalah dengan Aspose.Imaging?**
-   Ya, Anda dapat mencari bantuan dari [Forum Aspose](https://forum.aspose.com/c/imaging/14).
+**Bisakah Aspose.Imaging digunakan dalam lingkungan komersial?**  
+Ya, dapat digunakan dalam pengaturan produksi apa pun setelah membeli lisensi.
+
+**Apakah ada dukungan yang tersedia untuk memecahkan masalah dengan Aspose.Imaging?**  
+Ya, Anda dapat mencari bantuan dari [Forum Aspose](https://forum.aspose.com/c/imaging/14).
 
 ## Sumber daya
 - **Dokumentasi:** https://reference.aspose.com/imaging/net/

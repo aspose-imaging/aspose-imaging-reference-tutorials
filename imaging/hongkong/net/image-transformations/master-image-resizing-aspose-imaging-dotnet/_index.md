@@ -126,16 +126,21 @@ image.Save(outputDir);
 接下來，您可以考慮探索 Aspose.Imaging 的其他功能，或深入研究影像處理技術。準備好嘗試了嗎？先在一個小專案中實現此解決方案，然後再逐步擴展！
 
 ## 常見問題部分
-1. **什麼是 Lanczos 重採樣？**
-   - 一種用於調整影像大小的複雜演算法，可最大限度地減少品質損失。
-2. **我可以使用 Aspose.Imaging 調整非 JPEG 格式的大小嗎？**
-   - 是的，Aspose.Imaging 支援各種格式，如 PNG、BMP 和 TIFF。
-3. **調整影像大小時影像尺寸是否有限制？**
-   - 沒有具體限制，但要注意非常大的圖像的記憶體使用情況。
-4. **如何處理程式碼中的異常？**
-   - 在影像處理邏輯周圍使用 try-catch 區塊來優雅地管理錯誤。
-5. **在哪裡可以找到有關 Aspose.Imaging 的更多資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/imaging/net/) 以獲得全面的指南和範例。
+
+**什麼是 Lanczos 重採樣？**  
+一種用於調整影像大小的複雜演算法，可最大限度地減少品質損失。
+
+**我可以使用 Aspose.Imaging 調整非 JPEG 格式的大小嗎？**  
+是的，Aspose.Imaging 支援各種格式，如 PNG、BMP 和 TIFF。
+
+**調整影像大小時影像尺寸是否有限制？**  
+沒有具體限制，但要注意非常大的圖像的記憶體使用情況。
+
+**如何處理程式碼中的異常？**  
+在影像處理邏輯周圍使用 try-catch 區塊來優雅地管理錯誤。
+
+**在哪裡可以找到有關 Aspose.Imaging 的更多資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/imaging/net/) 以獲得全面的指南和範例。
 
 ## 資源
 - **文件**：https://reference.aspose.com/imaging/net/

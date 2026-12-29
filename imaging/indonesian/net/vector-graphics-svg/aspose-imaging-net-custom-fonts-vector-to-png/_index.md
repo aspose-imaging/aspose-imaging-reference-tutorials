@@ -194,17 +194,17 @@ Langkah selanjutnya? Coba integrasikan fitur-fitur ini ke dalam proyek contoh at
 
 ## Bagian FAQ
 
-**1. Bagaimana cara menangani font yang hilang di direktori kustom?**
-- Pastikan semua font yang diperlukan ada dalam folder yang ditentukan; jika tidak, tampilan teks mungkin tidak terjadi seperti yang diharapkan.
+**1. Bagaimana cara menangani font yang hilang di direktori kustom?**  
+Pastikan semua font yang diperlukan ada dalam folder yang ditentukan; jika tidak, tampilan teks mungkin tidak terjadi seperti yang diharapkan.
 
-**2. Dapatkah saya mengekspor file SVG secara langsung menggunakan Aspose.Imaging?**
-- Ya, Aspose.Imaging mendukung konversi langsung dari SVG ke PNG dan format lainnya.
+**2. Dapatkah saya mengekspor file SVG secara langsung menggunakan Aspose.Imaging?**  
+Ya, Aspose.Imaging mendukung konversi langsung dari SVG ke PNG dan format lainnya.
 
-**3. Bagaimana jika hasil PNG saya tampak terdistorsi setelah konversi?**
-- Periksa pengaturan rasterisasi vektor seperti dimensi halaman dan resolusi; sesuaikan agar sesuai dengan skala file asli.
+**3. Bagaimana jika hasil PNG saya tampak terdistorsi setelah konversi?**  
+Periksa pengaturan rasterisasi vektor seperti dimensi halaman dan resolusi; sesuaikan agar sesuai dengan skala file asli.
 
-**4. Apakah mungkin untuk menggunakan beberapa font khusus dalam satu proyek?**
-- Ya, Aspose.Imaging memungkinkan penentuan folder font yang berbeda untuk berbagai kebutuhan dalam aplikasi Anda.
+**4. Apakah mungkin untuk menggunakan beberapa font khusus dalam satu proyek?**  
+Ya, Aspose.Imaging memungkinkan penentuan folder font yang berbeda untuk berbagai kebutuhan dalam aplikasi Anda.
 
-**5. Apa yang harus saya lakukan jika file PNG yang saya ekspor tampak buram atau berpiksel?**
-- Tingkatkan pengaturan resolusi di `PngOptions` untuk meningkatkan kejelasan gambar.
+**5. Apa yang harus saya lakukan jika file PNG yang saya ekspor tampak buram atau berpiksel?**  
+Tingkatkan pengaturan resolusi di `PngOptions` untuk meningkatkan kejelasan gambar.

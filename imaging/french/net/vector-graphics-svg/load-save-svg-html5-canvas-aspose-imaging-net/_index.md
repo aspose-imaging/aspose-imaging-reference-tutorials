@@ -151,20 +151,20 @@ Prêt à mettre ces connaissances en pratique ? Essayez d'intégrer la solution
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Imaging pour .NET ?**  
-   Une bibliothèque qui simplifie les tâches de traitement d'images, notamment le chargement et l'enregistrement d'images dans divers formats tels que SVG et HTML5 canvas.
+**Qu'est-ce qu'Aspose.Imaging pour .NET ?**  
+Une bibliothèque qui simplifie les tâches de traitement d'images, notamment le chargement et l'enregistrement d'images dans divers formats tels que SVG et HTML5 canvas.
 
-2. **Puis-je utiliser Aspose.Imaging sur différentes plateformes ?**  
-   Oui, il prend en charge plusieurs environnements .NET tels que .NET Framework et .NET Core.
+**Puis-je utiliser Aspose.Imaging sur différentes plateformes ?**  
+Oui, il prend en charge plusieurs environnements .NET tels que .NET Framework et .NET Core.
 
-3. **Comment gérer les licences pour Aspose.Imaging ?**  
-   Commencez par un essai gratuit ou une licence temporaire sur leur site Web avant d'acheter une licence complète.
+**Comment gérer les licences pour Aspose.Imaging ?**  
+Commencez par un essai gratuit ou une licence temporaire sur leur site Web avant d'acheter une licence complète.
 
-4. **Quels sont les principaux avantages de l’utilisation du canevas HTML5 pour les images ?**  
-   Il offre évolutivité, interactivité et compatibilité avec les navigateurs Web modernes.
+**Quels sont les principaux avantages de l’utilisation du canevas HTML5 pour les images ?**  
+Il offre évolutivité, interactivité et compatibilité avec les navigateurs Web modernes.
 
-5. **Existe-t-il des limitations à la conversion SVG dans Aspose.Imaging ?**  
-   Bien que puissant, il est essentiel de garantir que vos fichiers SVG sont bien formés et compatibles avec les spécifications standard.
+**Existe-t-il des limitations à la conversion SVG dans Aspose.Imaging ?**  
+Bien que puissant, il est essentiel de garantir que vos fichiers SVG sont bien formés et compatibles avec les spécifications standard.
 
 ## Ressources
 

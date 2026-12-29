@@ -128,20 +128,20 @@ Ebben az oktatóanyagban megtanultad, hogyan konvertálhatsz GIF-fájlok egyes k
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging .NET-hez?**
-   - Ez egy hatékony képfeldolgozó könyvtár, amely különféle formátumokat támogat és fejlett manipulációs lehetőségeket kínál.
-   
-2. **Hogyan tesztelhetem az Aspose.Imaging-et vásárlás előtt?**
-   - Ingyenes próbaverziót tölthet le a következő címről: [Aspose weboldal](https://releases.aspose.com/imaging/net/).
+**Mi az Aspose.Imaging .NET-hez?**  
+Ez egy hatékony képfeldolgozó könyvtár, amely különféle formátumokat támogat és fejlett manipulációs lehetőségeket kínál.
 
-3. **Feldolgozhatok egyszerre több GIF-et ezzel a könyvtárral?**
-   - Igen, a kötegelt feldolgozás lehetséges a képek könyvtárainak iterálásával.
+**Hogyan tesztelhetem az Aspose.Imaging-et vásárlás előtt?**  
+Ingyenes próbaverziót tölthet le a következő címről: [Aspose weboldal](https://releases.aspose.com/imaging/net/).
 
-4. **Milyen formátumokat támogat az Aspose.Imaging a GIF és a TIFF mellett?**
-   - Számos formátumot támogat, beleértve a JPEG, PNG, BMP és egyebeket.
+**Feldolgozhatok egyszerre több GIF-et ezzel a könyvtárral?**  
+Igen, a kötegelt feldolgozás lehetséges a képek könyvtárainak iterálásával.
 
-5. **Hogyan kezeljem a hibákat az Aspose.Imaging használatakor?**
-   - Használj try-catch blokkokat a kivételek kezelésére, és győződj meg róla, hogy a legújabb könyvtárverzióval rendelkezel a hibajavítások érdekében.
+**Milyen formátumokat támogat az Aspose.Imaging a GIF és a TIFF mellett?**  
+Számos formátumot támogat, beleértve a JPEG, PNG, BMP és egyebeket.
+
+**Hogyan kezeljem a hibákat az Aspose.Imaging használatakor?**  
+Használj try-catch blokkokat a kivételek kezelésére, és győződj meg róla, hogy a legújabb könyvtárverzióval rendelkezel a hibajavítások érdekében.
 
 ## Erőforrás
 

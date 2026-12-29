@@ -270,20 +270,20 @@ Al trabajar con Aspose.Imaging para Java, tenga en cuenta los siguientes consejo
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo convertir otros formatos de imagen usando Aspose.Imaging?**
-   - Sí, Aspose.Imaging admite una amplia gama de formatos, incluidos JPEG, PNG, BMP, GIF y más.
+**¿Puedo convertir otros formatos de imagen usando Aspose.Imaging?**  
+Sí, Aspose.Imaging admite una amplia gama de formatos, incluidos JPEG, PNG, BMP, GIF y más.
 
-2. **¿Cuáles son algunos problemas comunes al convertir imágenes?**
-   - Los problemas comunes incluyen rutas de archivos incorrectas, ajustes preestablecidos de formato no compatibles y pérdidas de memoria debido a una gestión inadecuada de recursos.
+**¿Cuáles son algunos problemas comunes al convertir imágenes?**  
+Los problemas comunes incluyen rutas de archivos incorrectas, ajustes preestablecidos de formato no compatibles y pérdidas de memoria debido a una gestión inadecuada de recursos.
 
-3. **¿Cómo puedo manejar archivos DjVu grandes de manera eficiente?**
-   - Utilice el procesamiento por lotes y optimice su configuración de exportación para administrar archivos grandes de manera efectiva sin consumir recursos excesivos.
+**¿Cómo puedo manejar archivos DjVu grandes de manera eficiente?**  
+Utilice el procesamiento por lotes y optimice su configuración de exportación para administrar archivos grandes de manera efectiva sin consumir recursos excesivos.
 
-4. **¿Es Aspose.Imaging adecuado para tareas de conversión de imágenes de gran volumen?**
-   - ¡Por supuesto! Su robusto rendimiento lo hace ideal para escenarios de procesamiento de imágenes complejos y de gran volumen.
+**¿Es Aspose.Imaging adecuado para tareas de conversión de imágenes de gran volumen?**  
+¡Por supuesto! Su robusto rendimiento lo hace ideal para escenarios de procesamiento de imágenes complejos y de gran volumen.
 
-5. **¿Puedo modificar la profundidad de color de las exportaciones TIFF?**
-   - Sí, puedes configurar los ajustes de profundidad de color en `TiffOptions` para adaptarse a sus necesidades.
+**¿Puedo modificar la profundidad de color de las exportaciones TIFF?**  
+Sí, puedes configurar los ajustes de profundidad de color en `TiffOptions` para adaptarse a sus necesidades.
 
 ## Recursos
 

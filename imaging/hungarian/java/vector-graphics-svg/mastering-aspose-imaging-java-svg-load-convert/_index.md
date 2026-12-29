@@ -133,20 +133,20 @@ Készen állsz mélyebbre merülni? Próbáld ki ezeket a megoldásokat a követ
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging Java-hoz?**
-   - Az Aspose.Imaging for Java egy hatékony könyvtár, amely átfogó képfeldolgozási képességeket biztosít, beleértve az SVG-kezelést is.
+**Mi az Aspose.Imaging Java-hoz?**  
+Az Aspose.Imaging for Java egy hatékony könyvtár, amely átfogó képfeldolgozási képességeket biztosít, beleértve az SVG-kezelést is.
 
-2. **Hogyan kezdhetem el használni az Aspose.Imaging-et?**
-   - Kezdd a környezeted beállításával és a szükséges függőségek hozzáadásával Maven vagy Gradle segítségével.
+**Hogyan kezdhetem el használni az Aspose.Imaging-et?**  
+Kezdd a környezeted beállításával és a szükséges függőségek hozzáadásával Maven vagy Gradle segítségével.
 
-3. **Konvertálhatok más képformátumokat az Aspose.Imaging segítségével?**
-   - Igen, az Aspose.Imaging az SVG-n és a PNG-n kívül számos más formátumot is támogat.
+**Konvertálhatok más képformátumokat az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging az SVG-n és a PNG-n kívül számos más formátumot is támogat.
 
-4. **Milyen gyakori problémák merülhetnek fel a képek feltöltésekor?**
-   - Gyakori problémák lehetnek a helytelen fájlelérési utak vagy a nem támogatott fájltípusok. Győződjön meg arról, hogy a fájlok léteznek a megadott könyvtárban.
+**Milyen gyakori problémák merülhetnek fel a képek feltöltésekor?**  
+Gyakori problémák lehetnek a helytelen fájlelérési utak vagy a nem támogatott fájltípusok. Győződjön meg arról, hogy a fájlok léteznek a megadott könyvtárban.
 
-5. **Hol találok további forrásokat az Aspose.Imaging for Java-hoz?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/imaging/java/) és keressen közösségi fórumokat támogatásért.
+**Hol találok további forrásokat az Aspose.Imaging for Java-hoz?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/imaging/java/) és keressen közösségi fórumokat támogatásért.
 
 ## Erőforrás
 

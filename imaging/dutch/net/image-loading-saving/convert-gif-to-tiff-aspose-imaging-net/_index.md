@@ -128,20 +128,20 @@ In deze tutorial heb je geleerd hoe je individuele frames van een GIF naar TIFF-
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Imaging voor .NET?**
-   - Het is een krachtige beeldverwerkingsbibliotheek die verschillende formaten ondersteunt en geavanceerde manipulatiemogelijkheden biedt.
-   
-2. **Hoe kan ik Aspose.Imaging testen voordat ik het koop?**
-   - U kunt een gratis proefversie downloaden van de [Aspose-website](https://releases.aspose.com/imaging/net/).
+**Wat is Aspose.Imaging voor .NET?**  
+Het is een krachtige beeldverwerkingsbibliotheek die verschillende formaten ondersteunt en geavanceerde manipulatiemogelijkheden biedt.
 
-3. **Kan ik met deze bibliotheek meerdere GIF's tegelijk verwerken?**
-   - Ja, batchverwerking is mogelijk door over mappen met afbeeldingen te itereren.
+**Hoe kan ik Aspose.Imaging testen voordat ik het koop?**  
+U kunt een gratis proefversie downloaden van de [Aspose-website](https://releases.aspose.com/imaging/net/).
 
-4. **Welke formaten ondersteunt Aspose.Imaging naast GIF en TIFF?**
-   - Het ondersteunt een breed scala aan formaten, waaronder JPEG, PNG, BMP en meer.
+**Kan ik met deze bibliotheek meerdere GIF's tegelijk verwerken?**  
+Ja, batchverwerking is mogelijk door over mappen met afbeeldingen te itereren.
 
-5. **Hoe ga ik om met fouten bij het gebruik van Aspose.Imaging?**
-   - Gebruik try-catch-blokken om uitzonderingen te beheren en ervoor te zorgen dat u over de nieuwste bibliotheekversie beschikt voor bugfixes.
+**Welke formaten ondersteunt Aspose.Imaging naast GIF en TIFF?**  
+Het ondersteunt een breed scala aan formaten, waaronder JPEG, PNG, BMP en meer.
+
+**Hoe ga ik om met fouten bij het gebruik van Aspose.Imaging?**  
+Gebruik try-catch-blokken om uitzonderingen te beheren en ervoor te zorgen dat u over de nieuwste bibliotheekversie beschikt voor bugfixes.
 
 ## Bronnen
 

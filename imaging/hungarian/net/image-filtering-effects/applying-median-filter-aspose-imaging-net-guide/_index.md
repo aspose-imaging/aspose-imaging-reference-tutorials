@@ -147,11 +147,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan alkalmazhatunk medián szű
 Készen állsz a kezdésre? Hajtsd végre ezeket a lépéseket, és tapasztald meg a még jobb képminőséget még ma!
 
 ## GYIK szekció
-1. **Mi az a mediánszűrő, és miért érdemes használni?** A mediánszűrő csökkenti a zajt, miközben megőrzi az éleket azáltal, hogy minden pixel értékét a szomszédos pixelek értékeinek mediánjával helyettesíti.
-2. **Hogyan tudom beállítani az Aspose.Imaging .NET-et a gépemen?** Telepítés NuGet-en keresztül a .NET CLI vagy a Package Manager Console használatával, a beállítási szakaszban leírtak szerint.
-3. **Alkalmazhatok medián szűrőt színes képekre?** Igen, bár minden csatornára (RGB) külön alkalmazza.
-4. **Milyen alternatív szűrők érhetők el az Aspose.Imaging for .NET-ben?** Egyéb szűrők közé tartozik a Gauss-elmosás, a kétoldali szűrő és az élesítési szűrők, többek között.
-5. **Hogyan optimalizálhatom a teljesítményt nagy képek feldolgozásakor?** Méretezd át a képeket szűrés előtt, dolgozd fel a fájlokat kötegekben, és hatékonyan kezeld a memóriát az objektumok használat utáni megsemmisítésével.
+
+**Mi az a mediánszűrő, és miért érdemes használni?**  
+A mediánszűrő csökkenti a zajt, miközben megőrzi az éleket azáltal, hogy minden pixel értékét a szomszédos pixelek értékeinek mediánjával helyettesíti.
+
+**Hogyan tudom beállítani az Aspose.Imaging .NET-et a gépemen?**  
+Telepítés NuGet-en keresztül a .NET CLI vagy a Package Manager Console használatával, a beállítási szakaszban leírtak szerint.
+
+**Alkalmazhatok medián szűrőt színes képekre?**  
+Igen, bár minden csatornára (RGB) külön alkalmazza.
+
+**Milyen alternatív szűrők érhetők el az Aspose.Imaging for .NET-ben?**  
+Egyéb szűrők közé tartozik a Gauss-elmosás, a kétoldali szűrő és az élesítési szűrők, többek között.
+
+**Hogyan optimalizálhatom a teljesítményt nagy képek feldolgozásakor?**  
+Méretezd át a képeket szűrés előtt, dolgozd fel a fájlokat kötegekben, és hatékonyan kezeld a memóriát az objektumok használat utáni megsemmisítésével.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/imaging/net/)

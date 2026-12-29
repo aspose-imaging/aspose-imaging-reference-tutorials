@@ -167,20 +167,20 @@ Jelajahi lebih banyak fitur yang ditawarkan oleh Aspose.Imaging, seperti konvers
 
 ## Bagian FAQ
 
-1. **Apa keuntungan mengonversi WMF ke PNG?**
-   - PNG menawarkan kompresi lossless dan didukung secara luas di berbagai platform, membuatnya ideal untuk penggunaan web.
-   
-2. **Bisakah saya menyesuaikan pengaturan rasterisasi lebih lanjut?**
-   - Ya, Aspose.Imaging menyediakan berbagai opsi untuk menyempurnakan parameter rasterisasi.
+**Apa keuntungan mengonversi WMF ke PNG?**  
+PNG menawarkan kompresi lossless dan didukung secara luas di berbagai platform, membuatnya ideal untuk penggunaan web.
 
-3. **Apakah ada batasan ukuran atau resolusi gambar selama konversi?**
-   - Sementara Aspose.Imaging menangani gambar besar secara efisien, pastikan sistem Anda memiliki sumber daya yang memadai untuk konversi resolusi tinggi.
-   
-4. **Bagaimana cara menangani pengecualian selama konversi?**
-   - Terapkan blok try-catch yang tepat untuk mengelola potensi IOException dan pengecualian lainnya.
+**Bisakah saya menyesuaikan pengaturan rasterisasi lebih lanjut?**  
+Ya, Aspose.Imaging menyediakan berbagai opsi untuk menyempurnakan parameter rasterisasi.
 
-5. **Bisakah proses ini diotomatisasi dalam mode batch?**
-   - Tentu saja! Anda dapat membuat skrip atau aplikasi yang melakukan pengulangan melalui direktori untuk mengotomatiskan proses konversi.
+**Apakah ada batasan ukuran atau resolusi gambar selama konversi?**  
+Sementara Aspose.Imaging menangani gambar besar secara efisien, pastikan sistem Anda memiliki sumber daya yang memadai untuk konversi resolusi tinggi.
+
+**Bagaimana cara menangani pengecualian selama konversi?**  
+Terapkan blok try-catch yang tepat untuk mengelola potensi IOException dan pengecualian lainnya.
+
+**Bisakah proses ini diotomatisasi dalam mode batch?**  
+Tentu saja! Anda dapat membuat skrip atau aplikasi yang melakukan pengulangan melalui direktori untuk mengotomatiskan proses konversi.
 
 ## Sumber daya
 

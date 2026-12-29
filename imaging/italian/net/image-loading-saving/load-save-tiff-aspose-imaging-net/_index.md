@@ -135,16 +135,21 @@ Ora hai imparato come sfruttare **Aspose.Imaging per .NET** Per caricare e salva
 Sperimenta i diversi formati di immagine supportati da Aspose.Imaging oppure approfondisci le sue funzionalità avanzate, come la trasformazione delle immagini e la manipolazione dei metadati.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Imaging per .NET?**
-   - Una libreria che consente agli sviluppatori di gestire in modo efficace le immagini nelle applicazioni .NET.
-2. **Come posso gestire file TIFF di grandi dimensioni con questa libreria?**
-   - Utilizzare i metodi di streaming forniti dalla libreria per elaborare in modo efficiente immagini di grandi dimensioni.
-3. **Posso modificare i metadati delle immagini utilizzando Aspose.Imaging?**
-   - Sì, offre opzioni complete per la lettura e la modifica dei metadati.
-4. **Sono supportati altri formati immagine oltre a TIFF?**
-   - Assolutamente sì! Aspose.Imaging supporta un'ampia gamma di formati, tra cui JPEG, PNG, BMP e altri.
-5. **Quali sono i requisiti di licenza per l'utilizzo di Aspose.Imaging?**
-   - È disponibile una licenza temporanea per scopi di valutazione; per utilizzare appieno il servizio è necessario acquistare una licenza.
+
+**Che cos'è Aspose.Imaging per .NET?**  
+Una libreria che consente agli sviluppatori di gestire in modo efficace le immagini nelle applicazioni .NET.
+
+**Come posso gestire file TIFF di grandi dimensioni con questa libreria?**  
+Utilizzare i metodi di streaming forniti dalla libreria per elaborare in modo efficiente immagini di grandi dimensioni.
+
+**Posso modificare i metadati delle immagini utilizzando Aspose.Imaging?**  
+Sì, offre opzioni complete per la lettura e la modifica dei metadati.
+
+**Sono supportati altri formati immagine oltre a TIFF?**  
+Assolutamente sì! Aspose.Imaging supporta un'ampia gamma di formati, tra cui JPEG, PNG, BMP e altri.
+
+**Quali sono i requisiti di licenza per l'utilizzo di Aspose.Imaging?**  
+È disponibile una licenza temporanea per scopi di valutazione; per utilizzare appieno il servizio è necessario acquistare una licenza.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

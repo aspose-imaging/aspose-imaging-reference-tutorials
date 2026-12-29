@@ -179,16 +179,21 @@ Bằng cách thành thạo các kỹ thuật này, bạn có thể tận dụng 
 - Tích hợp những kỹ thuật này vào các dự án lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Imaging dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để xử lý nhiều định dạng hình ảnh khác nhau, bao gồm PNG, JPEG và GIF.
-2. **Làm thế nào để thiết lập Aspose.Imaging trong dự án của tôi?**
-   - Cài đặt thông qua NuGet Package Manager hoặc .NET CLI như minh họa ở trên.
-3. **Tôi có thể sử dụng Aspose.Imaging miễn phí không?**
-   - Có, bạn có thể dùng thử miễn phí nhưng có giới hạn về cách sử dụng.
-4. **Màu được lập chỉ mục trong PNG là gì?**
-   - Bảng màu được lập chỉ mục sẽ giảm kích thước tệp bằng cách giới hạn số lượng màu duy nhất.
-5. **Mức độ nén ảnh hưởng đến chất lượng hình ảnh như thế nào?**
-   - Mức nén cao hơn sẽ làm giảm kích thước tệp nhưng có thể làm giảm độ rõ nét của hình ảnh.
+
+**Aspose.Imaging dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để xử lý nhiều định dạng hình ảnh khác nhau, bao gồm PNG, JPEG và GIF.
+
+**Làm thế nào để thiết lập Aspose.Imaging trong dự án của tôi?**  
+Cài đặt thông qua NuGet Package Manager hoặc .NET CLI như minh họa ở trên.
+
+**Tôi có thể sử dụng Aspose.Imaging miễn phí không?**  
+Có, bạn có thể dùng thử miễn phí nhưng có giới hạn về cách sử dụng.
+
+**Màu được lập chỉ mục trong PNG là gì?**  
+Bảng màu được lập chỉ mục sẽ giảm kích thước tệp bằng cách giới hạn số lượng màu duy nhất.
+
+**Mức độ nén ảnh hưởng đến chất lượng hình ảnh như thế nào?**  
+Mức nén cao hơn sẽ làm giảm kích thước tệp nhưng có thể làm giảm độ rõ nét của hình ảnh.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)

@@ -150,20 +150,20 @@ Sẵn sàng triển khai? Hãy thử các đoạn mã được cung cấp và kh
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging dành cho .NET là gì?**
-   - Một thư viện cho phép các nhà phát triển xử lý hình ảnh ở nhiều định dạng khác nhau trong các ứng dụng .NET.
+**Aspose.Imaging dành cho .NET là gì?**  
+Một thư viện cho phép các nhà phát triển xử lý hình ảnh ở nhiều định dạng khác nhau trong các ứng dụng .NET.
 
-2. **Tôi có thể sử dụng Aspose.Imaging mà không cần giấy phép không?**
-   - Có, bạn có thể bắt đầu dùng thử miễn phí và đăng ký giấy phép tạm thời nếu cần.
+**Tôi có thể sử dụng Aspose.Imaging mà không cần giấy phép không?**  
+Có, bạn có thể bắt đầu dùng thử miễn phí và đăng ký giấy phép tạm thời nếu cần.
 
-3. **Làm thế nào để tối ưu hóa hiệu suất khi xử lý các tệp hình ảnh lớn?**
-   - Sử dụng quản lý tài nguyên hiệu quả và cân nhắc xử lý song song cho các hoạt động hàng loạt.
+**Làm thế nào để tối ưu hóa hiệu suất khi xử lý các tệp hình ảnh lớn?**  
+Sử dụng quản lý tài nguyên hiệu quả và cân nhắc xử lý song song cho các hoạt động hàng loạt.
 
-4. **Có thể chuyển đổi các định dạng khác ngoài CDR sang PNG bằng Aspose.Imaging không?**
-   - Hoàn toàn có thể, Aspose.Imaging hỗ trợ nhiều định dạng như JPEG, BMP, TIFF, v.v.
+**Có thể chuyển đổi các định dạng khác ngoài CDR sang PNG bằng Aspose.Imaging không?**  
+Hoàn toàn có thể, Aspose.Imaging hỗ trợ nhiều định dạng như JPEG, BMP, TIFF, v.v.
 
-5. **Một số vấn đề phổ biến mà tôi có thể gặp phải là gì?**
-   - Đảm bảo bạn có đường dẫn tệp chính xác và xử lý các ngoại lệ liên quan đến quyền truy cập tệp.
+**Một số vấn đề phổ biến mà tôi có thể gặp phải là gì?**  
+Đảm bảo bạn có đường dẫn tệp chính xác và xử lý các ngoại lệ liên quan đến quyền truy cập tệp.
 
 ## Tài nguyên
 

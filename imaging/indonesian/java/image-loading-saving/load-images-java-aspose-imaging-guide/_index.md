@@ -136,20 +136,20 @@ Siap untuk membawa pengembangan Java Anda ke tingkat berikutnya? Cobalah menerap
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging untuk Java?**
-   - Pustaka komprehensif yang memungkinkan pemrosesan dan manipulasi gambar yang kuat dalam aplikasi Java.
+**Apa itu Aspose.Imaging untuk Java?**  
+Pustaka komprehensif yang memungkinkan pemrosesan dan manipulasi gambar yang kuat dalam aplikasi Java.
 
-2. **Bisakah saya menggunakan Aspose.Imaging dengan IDE apa pun?**
-   - Ya, ia bekerja lancar di berbagai IDE populer seperti IntelliJ IDEA dan Eclipse.
+**Bisakah saya menggunakan Aspose.Imaging dengan IDE apa pun?**  
+Ya, ia bekerja lancar di berbagai IDE populer seperti IntelliJ IDEA dan Eclipse.
 
-3. **Apakah ada versi gratis Aspose.Imaging?**
-   - Anda dapat memulai dengan uji coba gratis untuk menjelajahi fitur-fiturnya.
+**Apakah ada versi gratis Aspose.Imaging?**  
+Anda dapat memulai dengan uji coba gratis untuk menjelajahi fitur-fiturnya.
 
-4. **Bagaimana cara menangani format gambar yang tidak didukung?**
-   - Pastikan format Anda didukung dengan memeriksa dokumentasi resmi atau mengonversi gambar terlebih dahulu.
+**Bagaimana cara menangani format gambar yang tidak didukung?**  
+Pastikan format Anda didukung dengan memeriksa dokumentasi resmi atau mengonversi gambar terlebih dahulu.
 
-5. **Apa praktik terbaik untuk menangani gambar berukuran besar?**
-   - Ubah ukuran dan optimalkan gambar, gunakan teknik manajemen memori yang efisien, dan pertimbangkan pemrosesan batch.
+**Apa praktik terbaik untuk menangani gambar berukuran besar?**  
+Ubah ukuran dan optimalkan gambar, gunakan teknik manajemen memori yang efisien, dan pertimbangkan pemrosesan batch.
 
 ## Sumber daya
 

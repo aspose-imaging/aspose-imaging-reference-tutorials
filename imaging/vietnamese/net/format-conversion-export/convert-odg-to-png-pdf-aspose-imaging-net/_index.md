@@ -202,9 +202,11 @@ Bạn đã sẵn sàng dùng thử chưa? Hãy bắt đầu bằng cách tải x
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tệp ODG là gì?**
-   - Tệp OpenDocument Graphic (ODG) là định dạng được sử dụng cho đồ họa vector, tương tự như SVG.
-2. **Làm thế nào để xử lý các tệp lớn một cách hiệu quả khi chuyển đổi bằng Aspose.Imaging?**
-   - Hãy cân nhắc xử lý các tệp theo từng đợt và tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng kịp thời.
-3. **Tôi có thể chuyển đổi nhiều tệp ODG cùng lúc không?**
-   - Có, bạn có thể lặp lại một tập hợp các tệp ODG để xử lý hàng loạt các chuyển đổi.
+**Tệp ODG là gì?**  
+Tệp OpenDocument Graphic (ODG) là định dạng được sử dụng cho đồ họa vector, tương tự như SVG.
+
+**Làm thế nào để xử lý các tệp lớn một cách hiệu quả khi chuyển đổi bằng Aspose.Imaging?**  
+Hãy cân nhắc xử lý các tệp theo từng đợt và tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng kịp thời.
+
+**Tôi có thể chuyển đổi nhiều tệp ODG cùng lúc không?**  
+Có, bạn có thể lặp lại một tập hợp các tệp ODG để xử lý hàng loạt các chuyển đổi.

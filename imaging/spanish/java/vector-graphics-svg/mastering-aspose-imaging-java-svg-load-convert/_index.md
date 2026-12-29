@@ -133,20 +133,20 @@ En esta guía, aprendiste a configurar Aspose.Imaging para Java, cargar imágene
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Imaging para Java?**
-   - Aspose.Imaging para Java es una potente biblioteca que proporciona capacidades integrales de procesamiento de imágenes, incluido el manejo de SVG.
+**¿Qué es Aspose.Imaging para Java?**  
+Aspose.Imaging para Java es una potente biblioteca que proporciona capacidades integrales de procesamiento de imágenes, incluido el manejo de SVG.
 
-2. **¿Cómo puedo empezar a utilizar Aspose.Imaging?**
-   - Comience configurando su entorno y agregando las dependencias necesarias a través de Maven o Gradle.
+**¿Cómo puedo empezar a utilizar Aspose.Imaging?**  
+Comience configurando su entorno y agregando las dependencias necesarias a través de Maven o Gradle.
 
-3. **¿Puedo convertir otros formatos de imagen con Aspose.Imaging?**
-   - Sí, Aspose.Imaging admite una amplia gama de formatos más allá de SVG y PNG.
+**¿Puedo convertir otros formatos de imagen con Aspose.Imaging?**  
+Sí, Aspose.Imaging admite una amplia gama de formatos más allá de SVG y PNG.
 
-4. **¿Cuáles son algunos problemas comunes al cargar imágenes?**
-   - Los problemas comunes incluyen rutas de archivo incorrectas o tipos de archivo no compatibles. Asegúrese de que sus archivos se encuentren en el directorio especificado.
+**¿Cuáles son algunos problemas comunes al cargar imágenes?**  
+Los problemas comunes incluyen rutas de archivo incorrectas o tipos de archivo no compatibles. Asegúrese de que sus archivos se encuentren en el directorio especificado.
 
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Imaging para Java?**
-   - Visita [Documentación de Aspose](https://reference.aspose.com/imaging/java/) y explorar los foros de la comunidad para obtener ayuda.
+**¿Dónde puedo encontrar más recursos sobre Aspose.Imaging para Java?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/imaging/java/) y explorar los foros de la comunidad para obtener ayuda.
 
 ## Recursos
 

@@ -113,16 +113,22 @@ Nauczyłeś się, jak stosować filtr Paeth do obrazów PNG za pomocą Aspose.Im
 - Rozważ zintegrowanie tego rozwiązania z większymi aplikacjami lub przepływami pracy.
 Gotowy, aby wykorzystać te umiejętności w praktyce? Wdróż rozwiązanie teraz i poznaj zoptymalizowane obrazy PNG w swoich projektach!
 ## Sekcja FAQ
-1. **Czym jest filtr Paetha i dlaczego warto go używać w przypadku plików PNG?**
-   - Filtr Paeth to technika kompresji optymalizująca pliki PNG poprzez redukcję redundancji bez utraty jakości.
-2. **Czy mogę stosować inne filtry za pomocą Aspose.Imaging?**
-   - Tak, Aspose.Imaging obsługuje różne typy filtrów dla różnych potrzeb optymalizacyjnych.
-3. **Czy bezpłatna wersja próbna Aspose.Imaging jest wystarczająca w przypadku projektów na dużą skalę?**
-   - Bezpłatna wersja próbna oferuje ograniczoną funkcjonalność, warto więc rozważyć zakup licencji w celu zapewnienia szerszego zakresu użytkowania.
-4. **Jak radzić sobie z błędami podczas przetwarzania obrazu?**
-   - Wdrożenie niezawodnej obsługi błędów przy użyciu bloków try-catch i sprawdzenie poprawności ścieżek plików przed wykonaniem operacji.
-5. **Czy istnieją alternatywy dla Aspose.Imaging do optymalizacji PNG w środowisku .NET?**
-   - Chociaż istnieją inne biblioteki, Aspose.Imaging oferuje wszechstronne funkcje dostosowane do zaawansowanej obróbki obrazów.
+
+**Czym jest filtr Paetha i dlaczego warto go używać w przypadku plików PNG?**  
+Filtr Paeth to technika kompresji optymalizująca pliki PNG poprzez redukcję redundancji bez utraty jakości.
+
+**Czy mogę stosować inne filtry za pomocą Aspose.Imaging?**  
+Tak, Aspose.Imaging obsługuje różne typy filtrów dla różnych potrzeb optymalizacyjnych.
+
+**Czy bezpłatna wersja próbna Aspose.Imaging jest wystarczająca w przypadku projektów na dużą skalę?**  
+Bezpłatna wersja próbna oferuje ograniczoną funkcjonalność, warto więc rozważyć zakup licencji w celu zapewnienia szerszego zakresu użytkowania.
+
+**Jak radzić sobie z błędami podczas przetwarzania obrazu?**  
+Wdrożenie niezawodnej obsługi błędów przy użyciu bloków try-catch i sprawdzenie poprawności ścieżek plików przed wykonaniem operacji.
+
+**Czy istnieją alternatywy dla Aspose.Imaging do optymalizacji PNG w środowisku .NET?**  
+Chociaż istnieją inne biblioteki, Aspose.Imaging oferuje wszechstronne funkcje dostosowane do zaawansowanej obróbki obrazów.
+
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - **Pobierać**: [Najnowsze wydania Aspose.Imaging](https://releases.aspose.com/imaging/net/)

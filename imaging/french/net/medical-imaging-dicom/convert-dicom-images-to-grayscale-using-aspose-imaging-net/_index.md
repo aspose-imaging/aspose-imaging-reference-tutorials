@@ -128,16 +128,21 @@ Dans ce tutoriel, vous avez appris à configurer et à utiliser Aspose.Imaging p
 Explorez les fonctionnalités supplémentaires d'Aspose.Imaging ou intégrez d'autres techniques de traitement d'image pour étendre les capacités de votre application.
 
 ## Section FAQ
-1. **Quelle est la meilleure façon de gérer les fichiers DICOM volumineux avec Aspose.Imaging ?**
-   - Utilisez des techniques de streaming et de traitement par lots économes en mémoire.
-2. **Puis-je convertir des images dans des formats autres que BMP ?**
-   - Oui, Aspose.Imaging prend en charge divers formats de sortie tels que JPEG et PNG.
-3. **Comment résoudre les problèmes lors de la conversion d’image ?**
-   - Vérifiez les chemins d'accès aux fichiers, assurez-vous que la version correcte de la bibliothèque est utilisée et reportez-vous à [Forum d'assistance d'Aspose](https://forum.aspose.com/c/imaging/14).
-4. **Aspose.Imaging est-il adapté aux applications en temps réel ?**
-   - Bien que robuste, pensez aux optimisations de performances pour les besoins de traitement en temps réel.
-5. **Quels sont les cas d’utilisation courants de la conversion en niveaux de gris DICOM ?**
-   - La recherche médicale, la gestion des données des patients et les plateformes de télémédecine bénéficient d’un traitement d’image rationalisé.
+
+**Quelle est la meilleure façon de gérer les fichiers DICOM volumineux avec Aspose.Imaging ?**  
+Utilisez des techniques de streaming et de traitement par lots économes en mémoire.
+
+**Puis-je convertir des images dans des formats autres que BMP ?**  
+Oui, Aspose.Imaging prend en charge divers formats de sortie tels que JPEG et PNG.
+
+**Comment résoudre les problèmes lors de la conversion d’image ?**  
+Vérifiez les chemins d'accès aux fichiers, assurez-vous que la version correcte de la bibliothèque est utilisée et reportez-vous à [Forum d'assistance d'Aspose](https://forum.aspose.com/c/imaging/14).
+
+**Aspose.Imaging est-il adapté aux applications en temps réel ?**  
+Bien que robuste, pensez aux optimisations de performances pour les besoins de traitement en temps réel.
+
+**Quels sont les cas d’utilisation courants de la conversion en niveaux de gris DICOM ?**  
+La recherche médicale, la gestion des données des patients et les plateformes de télémédecine bénéficient d’un traitement d’image rationalisé.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/imaging/net/)

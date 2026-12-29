@@ -123,16 +123,21 @@ Ebben az oktatóanyagban megtanultad, hogyan alkalmazhatsz veszteséges GIF-töm
 **Cselekvésre ösztönzés**Próbáld ki ezt a megoldást a következő projektedben! Az optimalizált képek előnyei jelentősek, különösen webes alkalmazások esetén.
 
 ## GYIK szekció
-1. **Mi a veszteséges GIF tömörítés?**
-   - Ez egy módszer a GIF fájlok méretének csökkentésére azáltal, hogy a kontrollált pixelkülönbségek révén kisebb minőségromlást tesz lehetővé.
-2. **Hogyan kezeli hatékonyan az Aspose.Imaging a nagy képfájlokat?**
-   - A könyvtár memóriahatékony metódusokat kínál, és támogatja a kötegelt feldolgozást az optimális teljesítmény érdekében.
-3. **Be tudom állítani a veszteség mértékét a tömörítés során?**
-   - Igen, a módosítással `MaxDiff` paraméter a `GifOptions`.
-4. **Milyen előnyei vannak az Aspose.Imaging .NET használatának?**
-   - Robusztus képfeldolgozási képességeket kínál, és könnyen integrálható különféle fejlesztői környezetekbe.
-5. **Hol találok további forrásokat az Aspose.Imaging-ről?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/imaging/net/) részletes útmutatókért és API-referenciákért.
+
+**Mi a veszteséges GIF tömörítés?**  
+Ez egy módszer a GIF fájlok méretének csökkentésére azáltal, hogy a kontrollált pixelkülönbségek révén kisebb minőségromlást tesz lehetővé.
+
+**Hogyan kezeli hatékonyan az Aspose.Imaging a nagy képfájlokat?**  
+A könyvtár memóriahatékony metódusokat kínál, és támogatja a kötegelt feldolgozást az optimális teljesítmény érdekében.
+
+**Be tudom állítani a veszteség mértékét a tömörítés során?**  
+Igen, a módosítással `MaxDiff` paraméter a `GifOptions`.
+
+**Milyen előnyei vannak az Aspose.Imaging .NET használatának?**  
+Robusztus képfeldolgozási képességeket kínál, és könnyen integrálható különféle fejlesztői környezetekbe.
+
+**Hol találok további forrásokat az Aspose.Imaging-ről?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/imaging/net/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Tudj meg többet](https://reference.aspose.com/imaging/net/)

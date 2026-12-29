@@ -156,20 +156,20 @@ Como próximos pasos, considere explorar las funciones adicionales de manipulaci
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Puedo ajustar otras propiedades de la imagen además del brillo?**
-- Sí, Aspose.Imaging para .NET admite una variedad de manipulaciones de imágenes, incluidos ajustes de contraste y cambio de tamaño.
+**¿Puedo ajustar otras propiedades de la imagen además del brillo?**  
+Sí, Aspose.Imaging para .NET admite una variedad de manipulaciones de imágenes, incluidos ajustes de contraste y cambio de tamaño.
 
-**P2: ¿Cómo puedo manejar archivos DICOM grandes de manera eficiente?**
-- Utilice prácticas de gestión de memoria eficientes, como desechar objetos y secuencias después de su uso, y considere procesar imágenes en fragmentos si corresponde.
+**¿Cómo puedo manejar archivos DICOM grandes de manera eficiente?**  
+Utilice prácticas de gestión de memoria eficientes, como desechar objetos y secuencias después de su uso, y considere procesar imágenes en fragmentos si corresponde.
 
-**P3: ¿Cuáles son las implicaciones de licencia para proyectos comerciales que utilizan Aspose.Imaging?**
-- Para uso comercial, necesitará adquirir una licencia. Las licencias de prueba permiten la evaluación, pero tienen limitaciones.
+**¿Cuáles son las implicaciones de licencia para proyectos comerciales que utilizan Aspose.Imaging?**  
+Para uso comercial, necesitará adquirir una licencia. Las licencias de prueba permiten la evaluación, pero tienen limitaciones.
 
-**P4: ¿Hay soporte disponible si encuentro problemas?**
-- Sí, Aspose ofrece foros comunitarios y opciones de soporte profesional. Visite su [página de soporte](https://forum.aspose.com/c/imaging/14) Para más información.
+**¿Hay soporte disponible si encuentro problemas?**  
+Sí, Aspose ofrece foros comunitarios y opciones de soporte profesional. Visite su [página de soporte](https://forum.aspose.com/c/imaging/14) Para más información.
 
-**Q5: ¿Puedo integrar esta funcionalidad en una aplicación web?**
-- ¡Por supuesto! La biblioteca es compatible con los frameworks .NET utilizados en aplicaciones web, lo que permite una integración perfecta.
+**¿Puedo integrar esta funcionalidad en una aplicación web?**  
+¡Por supuesto! La biblioteca es compatible con los frameworks .NET utilizados en aplicaciones web, lo que permite una integración perfecta.
 
 ## Recursos
 

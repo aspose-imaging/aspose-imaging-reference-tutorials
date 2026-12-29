@@ -179,20 +179,20 @@ Sẵn sàng đưa kiến thức này vào thực tế? Hãy đi sâu hơn vào [
 
 ## Phần Câu hỏi thường gặp
 
-1. **Lợi thế của việc sử dụng Aspose.Imaging cho Java so với các thư viện khác là gì?**  
-   - Aspose.Imaging cung cấp hỗ trợ toàn diện cho nhiều định dạng hình ảnh, bao gồm cả DjVu, với các tùy chọn nâng cao để tùy chỉnh.
+**Lợi thế của việc sử dụng Aspose.Imaging cho Java so với các thư viện khác là gì?**  
+Aspose.Imaging cung cấp hỗ trợ toàn diện cho nhiều định dạng hình ảnh, bao gồm cả DjVu, với các tùy chọn nâng cao để tùy chỉnh.
 
-2. **Tôi có thể chuyển đổi hình ảnh ở chế độ hàng loạt không?**  
-   - Có, bạn có thể sử dụng vòng lặp hoặc đa luồng để xử lý nhiều tệp cùng lúc.
+**Tôi có thể chuyển đổi hình ảnh ở chế độ hàng loạt không?**  
+Có, bạn có thể sử dụng vòng lặp hoặc đa luồng để xử lý nhiều tệp cùng lúc.
 
-3. **Có giới hạn nào về kích thước tệp DjVu mà Aspose.Imaging có thể xử lý không?**  
-   - Mặc dù không có giới hạn kích thước tệp rõ ràng, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống của bạn.
+**Có giới hạn nào về kích thước tệp DjVu mà Aspose.Imaging có thể xử lý không?**  
+Mặc dù không có giới hạn kích thước tệp rõ ràng, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống của bạn.
 
-4. **Tôi phải xử lý sự cố thế nào nếu chuyển đổi của tôi không thành công?**  
-   - Kiểm tra các ngoại lệ và đảm bảo tất cả các cấu hình cần thiết được thiết lập đúng. Tham khảo tài liệu hoặc diễn đàn hỗ trợ để được trợ giúp.
+**Tôi phải xử lý sự cố thế nào nếu chuyển đổi của tôi không thành công?**  
+Kiểm tra các ngoại lệ và đảm bảo tất cả các cấu hình cần thiết được thiết lập đúng. Tham khảo tài liệu hoặc diễn đàn hỗ trợ để được trợ giúp.
 
-5. **Aspose.Imaging có thể được sử dụng trong ứng dụng thương mại không?**  
-   - Có, nhưng bạn sẽ cần mua giấy phép để sử dụng cho mục đích thương mại. Có bản dùng thử miễn phí để đánh giá.
+**Aspose.Imaging có thể được sử dụng trong ứng dụng thương mại không?**  
+Có, nhưng bạn sẽ cần mua giấy phép để sử dụng cho mục đích thương mại. Có bản dùng thử miễn phí để đánh giá.
 
 ## Tài nguyên
 

@@ -186,20 +186,20 @@ Pronto para se aprofundar? Experimente implementar essas soluções em seus proj
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a melhor maneira de lidar com arquivos DJVU grandes com o Aspose.Imaging Java?**
-   - Otimize o uso da memória ajustando dicas de tamanho de buffer e garantindo espaço de heap JVM adequado.
+**Qual é a melhor maneira de lidar com arquivos DJVU grandes com o Aspose.Imaging Java?**  
+Otimize o uso da memória ajustando dicas de tamanho de buffer e garantindo espaço de heap JVM adequado.
 
-2. **Posso usar o Aspose.Imaging Java em uma plataforma de nuvem?**
-   - Sim, você pode implantar seus aplicativos Java que utilizam Aspose.Imaging em qualquer serviço de nuvem compatível com JVM.
+**Posso usar o Aspose.Imaging Java em uma plataforma de nuvem?**  
+Sim, você pode implantar seus aplicativos Java que utilizam Aspose.Imaging em qualquer serviço de nuvem compatível com JVM.
 
-3. **Como soluciono erros de carregamento de imagens no Aspose.Imaging?**
-   - Verifique os caminhos e permissões dos arquivos e garanta que a biblioteca esteja configurada corretamente nas dependências do seu projeto.
+**Como soluciono erros de carregamento de imagens no Aspose.Imaging?**  
+Verifique os caminhos e permissões dos arquivos e garanta que a biblioteca esteja configurada corretamente nas dependências do seu projeto.
 
-4. **É possível converter outros formatos usando o Aspose.Imaging Java?**
-   - Com certeza! O Aspose.Imaging suporta uma ampla gama de formatos de imagem além de DJVU e PNG.
+**É possível converter outros formatos usando o Aspose.Imaging Java?**  
+Com certeza! O Aspose.Imaging suporta uma ampla gama de formatos de imagem além de DJVU e PNG.
 
-5. **Como obtenho uma licença de teste gratuita para o Aspose.Imaging?**
-   - Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária.
+**Como obtenho uma licença de teste gratuita para o Aspose.Imaging?**  
+Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária.
 
 ## Recursos
 

@@ -110,16 +110,22 @@ En suivant ce guide, vous avez appris à mesurer les dimensions des chaînes ave
 - Expérimentez avec différentes polices et tailles.
 - Intégrez la mesure de texte dans un projet plus vaste impliquant la manipulation d'images ou la génération de contenu dynamique.
 ## Section FAQ
-1. **Quelle est la meilleure façon de gérer les erreurs de chargement des polices ?**
-   - Assurez-vous que toutes les polices personnalisées sont correctement installées sur le système.
-2. **Comment puis-je mesurer avec précision des chaînes multilignes ?**
-   - Utiliser `StringFormat` paramètres tels que l'espacement des lignes et l'alignement pour une mesure précise.
-3. **Aspose.Imaging est-il adapté aux images haute résolution ?**
-   - Oui, il prend en charge efficacement divers formats d'image et résolutions.
-4. **Puis-je utiliser cette méthode dans une application Web ?**
-   - Absolument ! Assurez-vous que l'environnement serveur est correctement configuré pour gérer les bibliothèques .NET.
-5. **Quels sont les pièges courants lors de la mesure des dimensions d’un texte ?**
-   - Oublier de supprimer les objets graphiques peut entraîner des fuites de mémoire ; nettoyez toujours les ressources.
+
+**Quelle est la meilleure façon de gérer les erreurs de chargement des polices ?**  
+Assurez-vous que toutes les polices personnalisées sont correctement installées sur le système.
+
+**Comment puis-je mesurer avec précision des chaînes multilignes ?**  
+Utiliser `StringFormat` paramètres tels que l'espacement des lignes et l'alignement pour une mesure précise.
+
+**Aspose.Imaging est-il adapté aux images haute résolution ?**  
+Oui, il prend en charge efficacement divers formats d'image et résolutions.
+
+**Puis-je utiliser cette méthode dans une application Web ?**  
+Absolument ! Assurez-vous que l'environnement serveur est correctement configuré pour gérer les bibliothèques .NET.
+
+**Quels sont les pièges courants lors de la mesure des dimensions d’un texte ?**  
+Oublier de supprimer les objets graphiques peut entraîner des fuites de mémoire ; nettoyez toujours les ressources.
+
 ## Ressources
 - [Documentation](https://reference.aspose.com/imaging/net/)
 - [Télécharger Aspose.Imaging pour .NET](https://releases.aspose.com/imaging/net/)

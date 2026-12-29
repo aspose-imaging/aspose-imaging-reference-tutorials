@@ -131,20 +131,20 @@ W tym samouczku przyjrzeliśmy się, jak otwierać i przetwarzać obrazy za pomo
 
 ## Sekcja FAQ
 
-1. **Jaka jest główna korzyść z używania strumieni do otwierania obrazów?**
-   - Strumienie pozwalają na bezpośrednie przetwarzanie bez pośredniego przechowywania, co pozwala zaoszczędzić czas i zasoby.
-   
-2. **Czy mogę używać Aspose.Imaging z innymi frameworkami Java, np. Spring Boot?**
-   - Tak, integracja Aspose.Imaging z aplikacją Spring Boot odbywa się zgodnie ze standardowymi praktykami zarządzania zależnościami.
+**Jaka jest główna korzyść z używania strumieni do otwierania obrazów?**  
+Strumienie pozwalają na bezpośrednie przetwarzanie bez pośredniego przechowywania, co pozwala zaoszczędzić czas i zasoby.
 
-3. **Jak radzić sobie z dużymi plikami obrazów w środowiskach o ograniczonej ilości pamięci?**
-   - Aby zoptymalizować wykorzystanie pamięci, stosuj buforowane strumienie i przetwarzaj obrazy partiami.
+**Czy mogę używać Aspose.Imaging z innymi frameworkami Java, np. Spring Boot?**  
+Tak, integracja Aspose.Imaging z aplikacją Spring Boot odbywa się zgodnie ze standardowymi praktykami zarządzania zależnościami.
 
-4. **Jakie formaty obrazów są obsługiwane przez Aspose.Imaging dla Java?**
-   - Aspose.Imaging obsługuje szeroką gamę formatów, w tym BMP, JPEG, PNG, GIF, TIFF i inne.
+**Jak radzić sobie z dużymi plikami obrazów w środowiskach o ograniczonej ilości pamięci?**  
+Aby zoptymalizować wykorzystanie pamięci, stosuj buforowane strumienie i przetwarzaj obrazy partiami.
 
-5. **Czy można zmodyfikować obraz przed zapisaniem go na dysku?**
-   - Oczywiście! Użyj metod manipulacyjnych Aspose.Imaging, aby edytować obrazy po załadowaniu ich ze strumieni.
+**Jakie formaty obrazów są obsługiwane przez Aspose.Imaging dla Java?**  
+Aspose.Imaging obsługuje szeroką gamę formatów, w tym BMP, JPEG, PNG, GIF, TIFF i inne.
+
+**Czy można zmodyfikować obraz przed zapisaniem go na dysku?**  
+Oczywiście! Użyj metod manipulacyjnych Aspose.Imaging, aby edytować obrazy po załadowaniu ich ze strumieni.
 
 ## Zasoby
 

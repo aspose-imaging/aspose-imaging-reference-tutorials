@@ -184,20 +184,20 @@ Dalam tutorial ini, kami membahas cara memuat, mengonfigurasi, dan menyimpan fil
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Imaging untuk Java?**
-   - Instal menggunakan dependensi Maven atau Gradle, atau unduh langsung dari halaman rilis mereka.
+**Bagaimana cara menginstal Aspose.Imaging untuk Java?**  
+Instal menggunakan dependensi Maven atau Gradle, atau unduh langsung dari halaman rilis mereka.
 
-2. **Bisakah saya mengompres format gambar lain dengan Aspose.Imaging?**
-   - Ya, Aspose.Imaging mendukung berbagai format gambar selain SVG.
+**Bisakah saya mengompres format gambar lain dengan Aspose.Imaging?**  
+Ya, Aspose.Imaging mendukung berbagai format gambar selain SVG.
 
-3. **Apa manfaat mengompres file SVG?**
-   - Mengompresi SVG mengurangi ukuran file tanpa kehilangan kualitas, meningkatkan waktu muat dan menghemat ruang penyimpanan.
+**Apa manfaat mengompres file SVG?**  
+Mengompresi SVG mengurangi ukuran file tanpa kehilangan kualitas, meningkatkan waktu muat dan menghemat ruang penyimpanan.
 
-4. **Apakah ada batasan seberapa banyak saya dapat mengkompres berkas SVG?**
-   - Efisiensi kompresi bervariasi; namun, Aspose.Imaging memastikan keluaran berkualitas tinggi dengan kehilangan minimal.
+**Apakah ada batasan seberapa banyak saya dapat mengkompres berkas SVG?**  
+Efisiensi kompresi bervariasi; namun, Aspose.Imaging memastikan keluaran berkualitas tinggi dengan kehilangan minimal.
 
-5. **Bagaimana cara mendapatkan lisensi untuk Aspose.Imaging?**
-   - Anda dapat mengajukan uji coba gratis atau membeli lisensi melalui situs web resmi mereka.
+**Bagaimana cara mendapatkan lisensi untuk Aspose.Imaging?**  
+Anda dapat mengajukan uji coba gratis atau membeli lisensi melalui situs web resmi mereka.
 
 ## Sumber daya
 

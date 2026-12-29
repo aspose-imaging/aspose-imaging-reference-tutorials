@@ -155,20 +155,20 @@ In this tutorial, we covered how to implement DICOM binarization using a fixed t
 
 ## FAQ Section
 
-1. **What is a fixed threshold value?**
-   - A predefined level used to convert grayscale images into binary format, enhancing certain features or simplifying analysis.
+**What is a fixed threshold value?**  
+A predefined level used to convert grayscale images into binary format, enhancing certain features or simplifying analysis.
 
-2. **Can I use Aspose.Imaging for .NET in commercial applications?**
-   - Yes, but you'll need to purchase a license if your project goes beyond the free trial scope.
+**Can I use Aspose.Imaging for .NET in commercial applications?**  
+Yes, but you'll need to purchase a license if your project goes beyond the free trial scope.
 
-3. **What are common issues with DICOM image processing?**
-   - Incorrect file paths and threshold settings can lead to unexpected results; ensure these are configured correctly.
+**What are common issues with DICOM image processing?**  
+Incorrect file paths and threshold settings can lead to unexpected results; ensure these are configured correctly.
 
-4. **How do I troubleshoot licensing issues during development?**
-   - Double-check that you've applied your license correctly or consider acquiring a temporary one for extended testing.
+**How do I troubleshoot licensing issues during development?**  
+Double-check that you've applied your license correctly or consider acquiring a temporary one for extended testing.
 
-5. **Are there alternatives to Aspose.Imaging for .NET?**
-   - While many libraries can handle image processing, Aspose.Imaging is known for its comprehensive feature set and ease of use in the .NET environment.
+**Are there alternatives to Aspose.Imaging for .NET?**  
+While many libraries can handle image processing, Aspose.Imaging is known for its comprehensive feature set and ease of use in the .NET environment.
 
 ## Resources
 - [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/net/)

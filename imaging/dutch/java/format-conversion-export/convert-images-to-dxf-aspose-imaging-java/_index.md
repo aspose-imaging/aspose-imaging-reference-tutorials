@@ -165,23 +165,6 @@ Utils.deleteFile(outDir + "output.dxf");
 
 ## Veelgestelde vragen
 
-1. **Kan ik Aspose.Imaging met andere bestandsformaten gebruiken?**  
-   - Ja! Aspose.Imaging ondersteunt tientallen raster‑ en vectorformaten naast DXF.
-
-2. **Wat als mijn afbeelding niet goed converteert?**  
-   - Controleer de DXF‑opties en bevestig dat het type bronafbeelding wordt ondersteund.
-
-3. **Hoe ga ik om met grote batches afbeeldingen?**  
-   - Wikkel de voorbeeldcode in een lus en hergebruik één `DxfOptions`‑instantie om de prestaties te verbeteren.
-
-4. **Is er een limiet aan de grootte van afbeeldingen die ik kan converteren?**  
-   - De limiet wordt bepaald door beschikbaar JVM‑geheugen; wijs meer heap toe voor grotere bestanden.
-
-5. **Kan ik de DXF-uitvoer verder aanpassen?**  
-   - Zeker. Verken extra eigenschappen van `DxfOptions` zoals `setExportLayers` en `setExportText`.
-
-## Veelgestelde vragen
-
 **V: Werkt deze methode voor PNG- of JPEG‑bestanden?**  
 A: Ja, Aspose.Imaging kan PNG, JPEG, BMP en vele andere rasterformaten laden en vervolgens exporteren als DXF.
 
@@ -193,6 +176,21 @@ A: Maak een lijst van bestandspaden en itereer over de laad-, optie‑configurat
 
 **V: Heb ik een aparte licentie nodig voor elke implementatie‑omgeving?**  
 A: Eén licentie dekt alle omgevingen waarin de applicatie draait, zolang je je aan de licentievoorwaarden houdt.
+
+**V: Kan ik Aspose.Imaging met andere bestandsformaten gebruiken?**  
+A: Ja! Aspose.Imaging ondersteunt tientallen raster‑ en vectorformaten naast DXF.
+
+**V: Wat als mijn afbeelding niet goed converteert?**  
+A: Controleer de DXF‑opties en bevestig dat het type bronafbeelding wordt ondersteund.
+
+**V: Hoe ga ik om met grote batches afbeeldingen?**  
+A: Wikkel de voorbeeldcode in een lus en hergebruik één `DxfOptions`‑instantie om de prestaties te verbeteren.
+
+**V: Is er een limiet aan de grootte van afbeeldingen die ik kan converteren?**  
+A: De limiet wordt bepaald door beschikbaar JVM‑geheugen; wijs meer heap toe voor grotere bestanden.
+
+**V: Kan ik de DXF-uitvoer verder aanpassen?**  
+A: Zeker. Verken extra eigenschappen van `DxfOptions` zoals `setExportLayers` en `setExportText`.
 
 ## Bronnen
 

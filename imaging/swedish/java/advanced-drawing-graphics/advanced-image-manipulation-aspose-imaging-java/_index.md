@@ -266,8 +266,6 @@ A: Använd bibliotekets färgkonverteringsverktyg — se den officiella dokument
 **Q: Finns det fallgropar när man sparar PNG‑filer med transparens?**  
 A: Säkerställ att du använder `PngOptions` och att målfilens filändelse är `.png`. Att spara som JPEG tar bort alfakanalen.
 
-## FAQ
-
 **Q: Kan jag använda denna kod i en Spring Boot‑mikrotjänst?**  
 A: Ja, Aspose.Imaging är rent Java och fungerar sömlöst i Spring Boot, förutsatt att du inkluderar Maven/Gradle‑beroendet och en giltig licens.
 

@@ -126,20 +126,20 @@ DICOM képek szürkeárnyalatossá tétele az Aspose.Imaging Java segítségéve
 
 ## GYIK szekció
 
-**1. kérdés: Milyen rendszerkövetelmények vonatkoznak az Aspose.Imaging Java használatára?**
-- JDK 8-as vagy újabb verziót igényel, és bármely, Java által támogatott platformon futtatható.
+**1. kérdés: Milyen rendszerkövetelmények vonatkoznak az Aspose.Imaging Java használatára?**  
+JDK 8-as vagy újabb verziót igényel, és bármely, Java által támogatott platformon futtatható.
 
-**2. kérdés: Feldolgozhatok nem DICOM képeket ezzel a beállítással?**
-- Igen, az Aspose.Imaging a DICOM-on kívül számos más képformátumot is támogat.
+**2. kérdés: Feldolgozhatok nem DICOM képeket ezzel a beállítással?**  
+Igen, az Aspose.Imaging a DICOM-on kívül számos más képformátumot is támogat.
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagy képfájlokat?**
-- Használja a kötegelt feldolgozást és optimalizálja a memóriahasználatot a teljesítményről szóló részben leírtak szerint.
+**3. kérdés: Hogyan kezelhetem hatékonyan a nagy képfájlokat?**  
+Használja a kötegelt feldolgozást és optimalizálja a memóriahasználatot a teljesítményről szóló részben leírtak szerint.
 
-**4. kérdés: Milyen licencelési lehetőségek érhetők el az Aspose.Imaging Java-hoz?**
-- A lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licenc kiértékeléshez, vagy a teljes licenc megvásárlása.
+**4. kérdés: Milyen licencelési lehetőségek érhetők el az Aspose.Imaging Java-hoz?**  
+A lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licenc kiértékeléshez, vagy a teljes licenc megvásárlása.
 
-**5. kérdés: Vannak-e korlátozások a szürkeárnyalatos funkciónak?**
-- A funkció általában robusztus, de mindig tesztelje a konkrét képtípusokkal és adatokkal.
+**5. kérdés: Vannak-e korlátozások a szürkeárnyalatos funkciónak?**  
+A funkció általában robusztus, de mindig tesztelje a konkrét képtípusokkal és adatokkal.
 
 ## Erőforrás
 

@@ -179,20 +179,20 @@ Door deze handleiding te volgen, heb je geleerd hoe je ellipsen tekent met zowel
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Imaging voor Java?**
-   - Een krachtige bibliotheek voor beeldverwerking in Java-toepassingen.
-   
-2. **Hoe begin ik met Aspose.Imaging?**
-   - Installeer de bibliotheek via Maven, Gradle of rechtstreeks vanaf hun website.
+**Wat is Aspose.Imaging voor Java?**  
+Een krachtige bibliotheek voor beeldverwerking in Java-toepassingen.
 
-3. **Kan ik andere vormen tekenen met vergelijkbare technieken?**
-   - Ja, Aspose.Imaging ondersteunt verschillende vormen en lijnen.
+**Hoe begin ik met Aspose.Imaging?**  
+Installeer de bibliotheek via Maven, Gradle of rechtstreeks vanaf hun website.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het tekenen van ellipsen?**
-   - Zorg voor de juiste penconfiguratie en beeldafmetingen.
+**Kan ik andere vormen tekenen met vergelijkbare technieken?**  
+Ja, Aspose.Imaging ondersteunt verschillende vormen en lijnen.
 
-5. **Waar kan ik meer informatie over Aspose.Imaging vinden?**
-   - Bezoek [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/java/) voor uitgebreide gidsen.
+**Wat zijn enkele veelvoorkomende problemen bij het tekenen van ellipsen?**  
+Zorg voor de juiste penconfiguratie en beeldafmetingen.
+
+**Waar kan ik meer informatie over Aspose.Imaging vinden?**  
+Bezoek [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/java/) voor uitgebreide gidsen.
 
 ## Bronnen
 

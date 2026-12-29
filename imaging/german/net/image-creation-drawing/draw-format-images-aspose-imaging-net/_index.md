@@ -137,16 +137,20 @@ In diesem Handbuch haben Sie erfahren, wie Sie Rechtecke auf einem Bild zeichnen
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Imaging?**
-   - Eine leistungsstarke Bibliothek zur Bildverarbeitung in .NET-Anwendungen.
-2. **Wie installiere ich Aspose.Imaging für .NET?**
-   - Verwenden Sie den NuGet-Paket-Manager, die .NET-CLI oder die Paket-Manager-Konsole wie oben gezeigt.
-3. **Kann ich Aspose.Imaging kostenlos nutzen?**
-   - Ja, es ist eine Testversion mit eingeschränkten Funktionen verfügbar.
-4. **Welche Bildformate unterstützt Aspose.Imaging?**
-   - Es unterstützt eine Vielzahl von Formaten, darunter BMP, PNG, JPEG und mehr.
-5. **Wie kann ich die Leistung bei der Bildverarbeitung optimieren?**
-   - Befolgen Sie die Best Practices für die Speicherverwaltung und ziehen Sie den Einsatz paralleler Programmiertechniken in Betracht.
+**Was ist Aspose.Imaging?**  
+Eine leistungsstarke Bibliothek zur Bildverarbeitung in .NET-Anwendungen.
+
+**Wie installiere ich Aspose.Imaging für .NET?**  
+Verwenden Sie den NuGet-Paket-Manager, die .NET-CLI oder die Paket-Manager-Konsole wie oben gezeigt.
+
+**Kann ich Aspose.Imaging kostenlos nutzen?**  
+Ja, es ist eine Testversion mit eingeschränkten Funktionen verfügbar.
+
+**Welche Bildformate unterstützt Aspose.Imaging?**  
+Es unterstützt eine Vielzahl von Formaten, darunter BMP, PNG, JPEG und mehr.
+
+**Wie kann ich die Leistung bei der Bildverarbeitung optimieren?**  
+Befolgen Sie die Best Practices für die Speicherverwaltung und ziehen Sie den Einsatz paralleler Programmiertechniken in Betracht.
 
 ## Ressourcen
 - [Aspose.Imaging .NET Dokumentation](https://reference.aspose.com/imaging/net/)

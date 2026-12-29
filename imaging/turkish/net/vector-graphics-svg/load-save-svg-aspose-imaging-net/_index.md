@@ -163,20 +163,20 @@ Başlamaya hazır mısınız? Bu teknikleri bir sonraki projenizde uygulayın ve
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging'i ticari projelerde kullanabilir miyim?**
-   Evet, ticari kullanım için lisans satın alabilirsiniz.
+**Aspose.Imaging'i ticari projelerde kullanabilir miyim?**  
+Evet, ticari kullanım için lisans satın alabilirsiniz.
 
-2. **Aspose.Imaging'de görüntü boyutunda bir sınırlama var mı?**
-   Doğal bir sınır yoktur, ancak çok büyük dosyalardaki performans etkilerini göz önünde bulundurun.
+**Aspose.Imaging'de görüntü boyutunda bir sınırlama var mı?**  
+Doğal bir sınır yoktur, ancak çok büyük dosyalardaki performans etkilerini göz önünde bulundurun.
 
-3. **Aspose.Imaging'in en son sürümüne nasıl güncelleyebilirim?**
-   NuGet'i kullanın veya resmi web sitesinden manuel olarak indirin.
+**Aspose.Imaging'in en son sürümüne nasıl güncelleyebilirim?**  
+NuGet'i kullanın veya resmi web sitesinden manuel olarak indirin.
 
-4. **SVG'm düzgün yüklenmiyorsa ne yapmalıyım?**
-   Dosya yollarını kontrol edin ve SVG'nizin geçerli olduğundan emin olun.
+**SVG'm düzgün yüklenmiyorsa ne yapmalıyım?**  
+Dosya yollarını kontrol edin ve SVG'nizin geçerli olduğundan emin olun.
 
-5. **Resimleri kaydetmeden hafızada düzenleyebilir miyim?**
-   Evet, çeşitli işlemleri doğrudan görüntü nesneleri üzerinde gerçekleştirebilirsiniz.
+**Resimleri kaydetmeden hafızada düzenleyebilir miyim?**  
+Evet, çeşitli işlemleri doğrudan görüntü nesneleri üzerinde gerçekleştirebilirsiniz.
 
 ## Kaynaklar
 

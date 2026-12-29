@@ -184,20 +184,20 @@ In deze tutorial hebben we uitgelegd hoe je gecomprimeerde SVG-bestanden kunt la
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Imaging voor Java?**
-   - Installeer de software via Maven- of Gradle-afhankelijkheden of download direct vanaf hun releasepagina.
+**Hoe installeer ik Aspose.Imaging voor Java?**  
+Installeer de software via Maven- of Gradle-afhankelijkheden of download direct vanaf hun releasepagina.
 
-2. **Kan ik andere afbeeldingformaten comprimeren met Aspose.Imaging?**
-   - Ja, Aspose.Imaging ondersteunt verschillende afbeeldingformaten naast SVG.
+**Kan ik andere afbeeldingformaten comprimeren met Aspose.Imaging?**  
+Ja, Aspose.Imaging ondersteunt verschillende afbeeldingformaten naast SVG.
 
-3. **Wat zijn de voordelen van het comprimeren van SVG-bestanden?**
-   - Door SVG's te comprimeren wordt de bestandsgrootte verkleind zonder dat dit ten koste gaat van de kwaliteit. Hierdoor worden de laadtijden verkort en bespaart u opslagruimte.
+**Wat zijn de voordelen van het comprimeren van SVG-bestanden?**  
+Door SVG's te comprimeren wordt de bestandsgrootte verkleind zonder dat dit ten koste gaat van de kwaliteit. Hierdoor worden de laadtijden verkort en bespaart u opslagruimte.
 
-4. **Bestaat er een limiet aan hoe ver ik een SVG-bestand kan comprimeren?**
-   - De compressie-efficiëntie varieert, maar Aspose.Imaging garandeert een uitvoer van hoge kwaliteit met minimaal verlies.
+**Bestaat er een limiet aan hoe ver ik een SVG-bestand kan comprimeren?**  
+De compressie-efficiëntie varieert, maar Aspose.Imaging garandeert een uitvoer van hoge kwaliteit met minimaal verlies.
 
-5. **Hoe verkrijg ik een licentie voor Aspose.Imaging?**
-   - U kunt een gratis proefversie aanvragen of een licentie kopen via hun officiële website.
+**Hoe verkrijg ik een licentie voor Aspose.Imaging?**  
+U kunt een gratis proefversie aanvragen of een licentie kopen via hun officiële website.
 
 ## Bronnen
 

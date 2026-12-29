@@ -187,20 +187,20 @@ Pronto para aplicar o que aprendeu? Experimente implementar essas técnicas no s
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com imagens grandes de forma eficiente?**
-   - Pré-processe as imagens para redução de tamanho antes de carregá-las no `RasterImage` objeto.
+**Como lidar com imagens grandes de forma eficiente?**  
+Pré-processe as imagens para redução de tamanho antes de carregá-las no `RasterImage` objeto.
 
-2. **Posso desenhar várias imagens em um único arquivo EMF?**
-   - Sim, utilize múltiplos `drawImage` chamadas dentro do seu contexto gráfico para sobrepor imagens.
+**Posso desenhar várias imagens em um único arquivo EMF?**  
+Sim, utilize múltiplos `drawImage` chamadas dentro do seu contexto gráfico para sobrepor imagens.
 
-3. **E se minha imagem raster não estiver carregando corretamente?**
-   - Certifique-se de que o caminho esteja correto e que o formato do arquivo seja suportado pelo Aspose.Imaging.
+**E se minha imagem raster não estiver carregando corretamente?**  
+Certifique-se de que o caminho esteja correto e que o formato do arquivo seja suportado pelo Aspose.Imaging.
 
-4. **Como atualizo um EMF existente com novas imagens?**
-   - Carregue o EMF existente, desenhe novas imagens usando `EmfRecorderGraphics2D`, depois salve-o novamente.
+**Como atualizo um EMF existente com novas imagens?**  
+Carregue o EMF existente, desenhe novas imagens usando `EmfRecorderGraphics2D`, depois salve-o novamente.
 
-5. **Quais são alguns casos de uso comuns para esse recurso?**
-   - Integração de elementos raster em diagramas vetoriais, criação de modelos prontos para impressão e automação de sobreposições gráficas em sistemas de processamento de documentos.
+**Quais são alguns casos de uso comuns para esse recurso?**  
+Integração de elementos raster em diagramas vetoriais, criação de modelos prontos para impressão e automação de sobreposições gráficas em sistemas de processamento de documentos.
 
 ## Recursos
 

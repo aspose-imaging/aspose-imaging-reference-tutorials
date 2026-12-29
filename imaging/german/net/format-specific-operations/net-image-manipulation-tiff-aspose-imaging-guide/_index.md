@@ -157,16 +157,20 @@ Sie beherrschen nun die Grundlagen des Ladens, Konvertierens und Ausrichtens von
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Imaging für .NET?**
-   - Es handelt sich um eine Bibliothek für umfassende Bildverarbeitung, einschließlich Formatkonvertierung und -bearbeitung.
-2. **Kann ich Aspose.Imaging für kommerzielle Zwecke verwenden?**
-   - Ja, erwerben Sie eine Lizenz, um es ohne Einschränkungen kommerziell zu nutzen.
-3. **Wie verarbeite ich große Bilder mit Aspose.Imaging?**
-   - Optimieren Sie die Speichernutzung durch die Entsorgung von Objekten und ziehen Sie die Stapelverarbeitung in Betracht.
-4. **Gibt es Unterstützung für andere Bildformate außer TIFF?**
-   - Absolut! Aspose.Imaging unterstützt verschiedene Formate, darunter JPEG, PNG, BMP usw.
-5. **Was passiert, wenn die Auflösungen nach dem Anruf nicht perfekt übereinstimmen? `AlignResolutions()`?**
-   - Überprüfen Sie die Eigenschaften Ihrer Eingabedatei und stellen Sie sicher, dass sie die grundlegenden Anforderungen erfüllt. Bei komplexeren Problemen wenden Sie sich an das Support-Forum.
+**Was ist Aspose.Imaging für .NET?**  
+Es handelt sich um eine Bibliothek für umfassende Bildverarbeitung, einschließlich Formatkonvertierung und -bearbeitung.
+
+**Kann ich Aspose.Imaging für kommerzielle Zwecke verwenden?**  
+Ja, erwerben Sie eine Lizenz, um es ohne Einschränkungen kommerziell zu nutzen.
+
+**Wie verarbeite ich große Bilder mit Aspose.Imaging?**  
+Optimieren Sie die Speichernutzung durch die Entsorgung von Objekten und ziehen Sie die Stapelverarbeitung in Betracht.
+
+**Gibt es Unterstützung für andere Bildformate außer TIFF?**  
+Absolut! Aspose.Imaging unterstützt verschiedene Formate, darunter JPEG, PNG, BMP usw.
+
+**Was passiert, wenn die Auflösungen nach dem Anruf nicht perfekt übereinstimmen? `AlignResolutions()`?**  
+Überprüfen Sie die Eigenschaften Ihrer Eingabedatei und stellen Sie sicher, dass sie die grundlegenden Anforderungen erfüllt. Bei komplexeren Problemen wenden Sie sich an das Support-Forum.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

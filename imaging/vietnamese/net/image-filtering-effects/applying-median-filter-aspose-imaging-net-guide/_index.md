@@ -147,11 +147,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách áp dụng bộ l�
 Sẵn sàng bắt đầu chưa? Thực hiện các bước này và trải nghiệm chất lượng hình ảnh được cải thiện ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Bộ lọc trung vị là gì và tại sao lại sử dụng nó?** Bộ lọc trung vị làm giảm nhiễu trong khi vẫn giữ nguyên các cạnh bằng cách thay thế giá trị của mỗi pixel bằng giá trị trung vị của các pixel lân cận.
-2. **Làm thế nào để thiết lập Aspose.Imaging cho .NET trên máy của tôi?** Cài đặt thông qua NuGet bằng .NET CLI hoặc Package Manager Console như được nêu trong phần thiết lập.
-3. **Tôi có thể áp dụng bộ lọc trung vị cho hình ảnh màu không?** Có, mặc dù nó được áp dụng riêng cho từng kênh (RGB).
-4. **Một số bộ lọc thay thế có sẵn trong Aspose.Imaging cho .NET là gì?** Các bộ lọc khác bao gồm làm mờ theo chuẩn Gauss, bộ lọc song phương và bộ lọc làm sắc nét, cùng nhiều bộ lọc khác.
-5. **Làm thế nào để tối ưu hóa hiệu suất khi xử lý hình ảnh lớn?** Thay đổi kích thước hình ảnh trước khi lọc, xử lý tệp theo từng đợt và quản lý bộ nhớ hiệu quả bằng cách loại bỏ các đối tượng sau khi sử dụng.
+
+**Bộ lọc trung vị là gì và tại sao lại sử dụng nó?**  
+Bộ lọc trung vị làm giảm nhiễu trong khi vẫn giữ nguyên các cạnh bằng cách thay thế giá trị của mỗi pixel bằng giá trị trung vị của các pixel lân cận.
+
+**Làm thế nào để thiết lập Aspose.Imaging cho .NET trên máy của tôi?**  
+Cài đặt thông qua NuGet bằng .NET CLI hoặc Package Manager Console như được nêu trong phần thiết lập.
+
+**Tôi có thể áp dụng bộ lọc trung vị cho hình ảnh màu không?**  
+Có, mặc dù nó được áp dụng riêng cho từng kênh (RGB).
+
+**Một số bộ lọc thay thế có sẵn trong Aspose.Imaging cho .NET là gì?**  
+Các bộ lọc khác bao gồm làm mờ theo chuẩn Gauss, bộ lọc song phương và bộ lọc làm sắc nét, cùng nhiều bộ lọc khác.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi xử lý hình ảnh lớn?**  
+Thay đổi kích thước hình ảnh trước khi lọc, xử lý tệp theo từng đợt và quản lý bộ nhớ hiệu quả bằng cách loại bỏ các đối tượng sau khi sử dụng.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/imaging/net/)

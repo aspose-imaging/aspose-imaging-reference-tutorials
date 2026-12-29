@@ -165,20 +165,20 @@ This tutorial has guided you through loading, modifying, saving, and verifying D
 
 ## FAQ Section
 
-1. **What is DICOM?**
-   - DICOM stands for Digital Imaging and Communications in Medicine, a standard for handling, storing, printing, and transmitting information in medical imaging.
+**What is DICOM?**  
+DICOM stands for Digital Imaging and Communications in Medicine, a standard for handling, storing, printing, and transmitting information in medical imaging.
 
-2. **Can I modify multiple DICOM files simultaneously with Aspose.Imaging?**
-   - Yes, batch processing capabilities allow you to handle multiple files efficiently.
+**Can I modify multiple DICOM files simultaneously with Aspose.Imaging?**  
+Yes, batch processing capabilities allow you to handle multiple files efficiently.
 
-3. **How do I obtain a license for Aspose.Imaging?**
-   - Visit the [Aspose licensing page](https://purchase.aspose.com/buy) to purchase or request a temporary license.
+**How do I obtain a license for Aspose.Imaging?**  
+Visit the [Aspose licensing page](https://purchase.aspose.com/buy) to purchase or request a temporary license.
 
-4. **What are some common issues when working with DICOM metadata?**
-   - Common issues include incorrect file paths, mismatched data formats, and insufficient permissions.
+**What are some common issues when working with DICOM metadata?**  
+Common issues include incorrect file paths, mismatched data formats, and insufficient permissions.
 
-5. **Where can I find more resources on Aspose.Imaging?**
-   - Visit the [Aspose Documentation](https://reference.aspose.com/imaging/net/) for detailed guides and API references.
+**Where can I find more resources on Aspose.Imaging?**  
+Visit the [Aspose Documentation](https://reference.aspose.com/imaging/net/) for detailed guides and API references.
 
 ## Resources
 - **Documentation**: [Aspose.Imaging for .NET Documentation](https://reference.aspose.com/imaging/net/)

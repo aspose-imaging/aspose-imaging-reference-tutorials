@@ -152,25 +152,20 @@ Tome uma atitude hoje mesmo e experimente essas técnicas em seus próprios proj
 
 ## Seção de perguntas frequentes
 
-1. **O que é normalização de histograma?**
+**O que é normalização de histograma?**  
+A normalização do histograma redistribui os valores de intensidade de pixels por todo o intervalo, melhorando o contraste e o brilho em uma imagem.
 
-   A normalização do histograma redistribui os valores de intensidade de pixels por todo o intervalo, melhorando o contraste e o brilho em uma imagem.
+**O Aspose.Imaging Java pode ser usado para processamento de imagens em lote?**  
+Sim, ele pode manipular múltiplas imagens de forma eficiente usando estruturas de loop ou métodos de processamento paralelo.
 
-2. **O Aspose.Imaging Java pode ser usado para processamento de imagens em lote?**
+**Existe um limite para o tamanho da imagem ao usar o Aspose.Imaging Java?**  
+A biblioteca suporta imagens grandes; no entanto, o desempenho pode variar dependendo dos recursos do sistema disponíveis.
 
-   Sim, ele pode manipular múltiplas imagens de forma eficiente usando estruturas de loop ou métodos de processamento paralelo.
+**Como obtenho uma licença temporária para avaliação de recursos completos?**  
+Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar um.
 
-3. **Existe um limite para o tamanho da imagem ao usar o Aspose.Imaging Java?**
-
-   A biblioteca suporta imagens grandes; no entanto, o desempenho pode variar dependendo dos recursos do sistema disponíveis.
-
-4. **Como obtenho uma licença temporária para avaliação de recursos completos?**
-
-   Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar um.
-
-5. **Quais são alguns problemas comuns com processamento de imagens em Java?**
-
-   Problemas comuns incluem vazamentos de memória devido ao manuseio inadequado de recursos e configurações incorretas de caminho, levando a erros de acesso a arquivos.
+**Quais são alguns problemas comuns com processamento de imagens em Java?**  
+Problemas comuns incluem vazamentos de memória devido ao manuseio inadequado de recursos e configurações incorretas de caminho, levando a erros de acesso a arquivos.
 
 ## Recursos
 

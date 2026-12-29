@@ -155,20 +155,20 @@ Untuk terus menjelajahi apa yang ditawarkan Aspose.Imaging, pertimbangkan untuk 
 
 ## Bagian FAQ
 
-1. **Apa itu berkas DICOM?**
-   - Berkas Digital Imaging and Communications in Medicine (DICOM) menyimpan informasi pencitraan medis beserta data pasien.
+**Apa itu berkas DICOM?**  
+Berkas Digital Imaging and Communications in Medicine (DICOM) menyimpan informasi pencitraan medis beserta data pasien.
 
-2. **Mengapa menggunakan metode Otsu untuk binarisasi?**
-   - Ambang batas Otsu secara otomatis menghitung nilai ambang batas global yang optimal, ideal untuk memisahkan latar depan dari latar belakang.
+**Mengapa menggunakan metode Otsu untuk binarisasi?**  
+Ambang batas Otsu secara otomatis menghitung nilai ambang batas global yang optimal, ideal untuk memisahkan latar depan dari latar belakang.
 
-3. **Bisakah saya memproses beberapa gambar sekaligus?**
-   - Ya, Anda dapat melakukan pengulangan melalui direktori dan menerapkan metode ini untuk memproses gambar secara batch.
+**Bisakah saya memproses beberapa gambar sekaligus?**  
+Ya, Anda dapat melakukan pengulangan melalui direktori dan menerapkan metode ini untuk memproses gambar secara batch.
 
-4. **Bagaimana cara menangani kesalahan dalam pemrosesan gambar?**
-   - Terapkan blok try-catch di sekitar kode Anda untuk mengelola pengecualian dengan baik.
+**Bagaimana cara menangani kesalahan dalam pemrosesan gambar?**  
+Terapkan blok try-catch di sekitar kode Anda untuk mengelola pengecualian dengan baik.
 
-5. **Apakah Aspose.Imaging untuk Java cocok untuk aplikasi pencitraan medis bervolume tinggi?**
-   - Tentu saja! Perangkat ini dioptimalkan untuk kinerja, sehingga ideal untuk menangani gambar dalam jumlah besar secara efisien.
+**Apakah Aspose.Imaging untuk Java cocok untuk aplikasi pencitraan medis bervolume tinggi?**  
+Tentu saja! Perangkat ini dioptimalkan untuk kinerja, sehingga ideal untuk menangani gambar dalam jumlah besar secara efisien.
 
 ## Sumber daya
 

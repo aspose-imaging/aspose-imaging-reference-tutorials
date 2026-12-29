@@ -138,20 +138,20 @@ try (TiffImage multiImage = (TiffImage) Image.load(dataDir + "SampleTiff1.tiff")
 
 ## FAQセクション
 
-1. **TIFF フレームを PNG として保存する主な使用例は何ですか?**
-   - 医療用画像や文書管理など、個々のフレームの分析や表示を必要とするシナリオに最適です。
+**TIFF フレームを PNG として保存する主な使用例は何ですか?**  
+医療用画像や文書管理など、個々のフレームの分析や表示を必要とするシナリオに最適です。
 
-2. **Aspose.Imaging を使用して大きな TIFF ファイルを効率的に管理するにはどうすればよいですか?**
-   - バッチ処理を使用し、try-with-resources を活用してメモリ使用量を最適化します。
+**Aspose.Imaging を使用して大きな TIFF ファイルを効率的に管理するにはどうすればよいですか?**  
+バッチ処理を使用し、try-with-resources を活用してメモリ使用量を最適化します。
 
-3. **フレームを保存するときに出力 PNG 品質をカスタマイズできますか?**
-   - はい、調整します `PngOptions` 圧縮と画像品質を微調整するための設定。
+**フレームを保存するときに出力 PNG 品質をカスタマイズできますか?**  
+はい、調整します `PngOptions` 圧縮と画像品質を微調整するための設定。
 
-4. **バルク ファイルの TIFF フレーム抽出を自動化することは可能ですか?**
-   - はい、Aspose.Imaging の強力な API を使用してバッチ処理をスクリプト化できます。
+**バルク ファイルの TIFF フレーム抽出を自動化することは可能ですか?**  
+はい、Aspose.Imaging の強力な API を使用してバッチ処理をスクリプト化できます。
 
-5. **Aspose.Imaging の一時ライセンスを取得するにはどうすればよいですか?**
-   - 訪問 [Aspose の一時ライセンスページ](https://purchase.aspose.com/temporary-license/) すぐに申請して開始できます。
+**Aspose.Imaging の一時ライセンスを取得するにはどうすればよいですか?**  
+訪問 [Aspose の一時ライセンスページ](https://purchase.aspose.com/temporary-license/) すぐに申請して開始できます。
 
 ## リソース
 

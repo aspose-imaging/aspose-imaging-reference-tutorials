@@ -123,16 +123,21 @@ Dalam tutorial ini, Anda telah mempelajari cara menerapkan kompresi GIF yang los
 **Ajakan Bertindak**Cobalah menerapkan solusi ini di proyek Anda berikutnya! Manfaat gambar yang dioptimalkan sangat besar, terutama untuk aplikasi berbasis web.
 
 ## Bagian FAQ
-1. **Apa itu kompresi GIF yang lossy?**
-   - Ini adalah metode untuk mengurangi ukuran berkas GIF dengan mengizinkan penurunan kualitas minor melalui perbedaan piksel yang terkendali.
-2. **Bagaimana Aspose.Imaging menangani berkas gambar besar secara efisien?**
-   - Pustaka ini menyediakan metode yang hemat memori dan mendukung pemrosesan batch untuk kinerja optimal.
-3. **Bisakah saya menyesuaikan tingkat lossiness dalam kompresi?**
-   - Ya, dengan memodifikasi `MaxDiff` parameter dalam `GifOptions`.
-4. **Apa keuntungan menggunakan Aspose.Imaging untuk .NET?**
-   - Ia menawarkan kemampuan manipulasi gambar yang kuat dan terintegrasi dengan mudah ke dalam berbagai lingkungan pengembangan.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Imaging?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/imaging/net/) untuk panduan terperinci dan referensi API.
+
+**Apa itu kompresi GIF yang lossy?**  
+Ini adalah metode untuk mengurangi ukuran berkas GIF dengan mengizinkan penurunan kualitas minor melalui perbedaan piksel yang terkendali.
+
+**Bagaimana Aspose.Imaging menangani berkas gambar besar secara efisien?**  
+Pustaka ini menyediakan metode yang hemat memori dan mendukung pemrosesan batch untuk kinerja optimal.
+
+**Bisakah saya menyesuaikan tingkat lossiness dalam kompresi?**  
+Ya, dengan memodifikasi `MaxDiff` parameter dalam `GifOptions`.
+
+**Apa keuntungan menggunakan Aspose.Imaging untuk .NET?**  
+Ia menawarkan kemampuan manipulasi gambar yang kuat dan terintegrasi dengan mudah ke dalam berbagai lingkungan pengembangan.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Imaging?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/imaging/net/) untuk panduan terperinci dan referensi API.
 
 ## Sumber daya
 - **Dokumentasi**: [Pelajari lebih lanjut](https://reference.aspose.com/imaging/net/)

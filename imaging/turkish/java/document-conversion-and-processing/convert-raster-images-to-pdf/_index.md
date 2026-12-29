@@ -117,22 +117,20 @@ A4: `PdfOptions` sınıfı aracılığıyla görüntü kalitesi, sayfa boyutu ve
 ### Q5. Aspose.Imaging for Java kullanıcıları için teknik destek mevcut mu?
 A5: Evet, Aspose, Aspose.Imaging for Java dahil ürünleri için teknik destek sağlar. Yardım için destek ekiplerine [forum](https://forum.aspose.com/) üzerinden ulaşabilirsiniz.
 
-## Sık Sorulan Sorular
+### Animasyonlu bir GIF'i animasyonu kaybetmeden PDF'ye nasıl dönüştürürüm?
+A: Aspose.Imaging, animasyonlu bir GIF'in yalnızca ilk çerçevesini dönüştürür. Her çerçeveyi korumak için onları ayrı görüntüler olarak çıkarın ve ardından oluşan PDF'leri birleştirin.
 
-**S: Animasyonlu bir GIF'i animasyonu kaybetmeden PDF'ye nasıl dönüştürürüm?**  
-C: Aspose.Imaging, animasyonlu bir GIF'in yalnızca ilk çerçevesini dönüştürür. Her çerçeveyi korumak için onları ayrı görüntüler olarak çıkarın ve ardından oluşan PDF'leri birleştirin.
+### Dönüştürürken özel bir sayfa boyutu ayarlayabilir miyim?
+A: Evet. A4, Letter veya özel bir boyut gibi ölçüleri belirtmek için `PdfOptions.setPageSize()` kullanın.
 
-**S: Dönüştürürken özel bir sayfa boyutu ayarlayabilir miyim?**  
-C: Evet. A4, Letter veya özel bir boyut gibi ölçüleri belirtmek için `PdfOptions.setPageSize()` kullanın.
+### Görüntü klasörünü toplu işleme yapmanın bir yolu var mı?
+A: Kesinlikle. Bir dizindeki dosyalar üzerinde döngü kurarak aynı dönüşüm mantığını uygulayabilir ve isteğe bağlı olarak PDF'leri sonradan birleştirebilirsiniz.
 
-**S: Görüntü klasörünü toplu işleme yapmanın bir yolu var mı?**  
-C: Kesinlikle. Bir dizindeki dosyalar üzerinde döngü kurarak aynı dönüşüm mantığını uygulayabilir ve isteğe bağlı olarak PDF'leri sonradan birleştirebilirsiniz.
+### PDF'ye meta veri eklemem gerekirse ne yapmalıyım?
+A: Kaydettikten sonra, oluşturulan PDF'yi açmak ve başlık, yazar ve anahtar kelimeler gibi meta verileri eklemek için Aspose.PDF kullanabilirsiniz.
 
-**S: PDF'ye meta veri eklemem gerekirse ne yapmalıyım?**  
-C: Kaydettikten sonra, oluşturulan PDF'yi açmak ve başlık, yazar ve anahtar kelimeler gibi meta verileri eklemek için Aspose.PDF kullanabilirsiniz.
-
-**S: Kütüphane yüksek çözünürlüklü TIFF dosyalarını destekliyor mu?**  
-C: Evet, Aspose.Imaging çok sayfalı TIFF'leri işler ve her sayfayı ayrı bir PDF sayfasına dönüştürebilir.
+### Kütüphane yüksek çözünürlüklü TIFF dosyalarını destekliyor mu?
+A: Evet, Aspose.Imaging çok sayfalı TIFF'leri işler ve her sayfayı ayrı bir PDF sayfasına dönüştürebilir.
 
 **Son Güncelleme:** 2026-05-03  
 **Test Edilen:** Aspose.Imaging for Java 24.12  

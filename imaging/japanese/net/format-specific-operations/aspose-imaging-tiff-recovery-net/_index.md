@@ -188,9 +188,11 @@ Aspose.Imagingのスキルをさらに向上させるには、画像の変換、
 
 ## FAQセクション
 
-1. **Aspose.Imaging for .NET をセットアップするにはどうすればよいですか?**
-   - NuGetパッケージマネージャー経由でインストールするか、.NET CLIを使用して `dotnet add package Aspose。Imaging`.
-2. **Aspose.Imaging を使用して、あらゆる種類の破損した TIFF ファイルを回復できますか?**
-   - Aspose.Imaging は強力ですが、その有効性は破損の範囲と性質によって異なります。
-3. **Aspose.Imaging を使用するにはライセンスが必要ですか?**
-   - 評価以外の機能を使用するには、試用ライセンスまたは完全購入が必要です。
+**Aspose.Imaging for .NET をセットアップするにはどうすればよいですか?**  
+NuGetパッケージマネージャー経由でインストールするか、.NET CLIを使用して `dotnet add package Aspose。Imaging`.
+
+**Aspose.Imaging を使用して、あらゆる種類の破損した TIFF ファイルを回復できますか?**  
+Aspose.Imaging は強力ですが、その有効性は破損の範囲と性質によって異なります。
+
+**Aspose.Imaging を使用するにはライセンスが必要ですか?**  
+評価以外の機能を使用するには、試用ライセンスまたは完全購入が必要です。

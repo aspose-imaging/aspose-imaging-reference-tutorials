@@ -237,23 +237,6 @@ Genom hela den här handledningen har du utforskat hur man **convert png to tga*
 - Utforska ytterligare Aspose.Imaging‑funktioner såsom storleksändring, beskärning och filtrering.
 - Experimentera med olika bildformat som stöds av Aspose.Imaging för olika tillämpningar.
 
-## FAQ‑sektion
-
-1. **What is the best image format for lossless quality?**  
-   - TGA är ett utmärkt val för att behålla bildkvalitet utan komprimeringsartefakter.
-
-2. **How do I handle large images in Java?**  
-   - Använd effektiva minneshanteringstekniker och överväg att bearbeta bilder i mindre segment.
-
-3. **Can Aspose.Imaging convert other formats besides JPEG and PNG to TGA?**  
-   - Ja, det stödjer ett brett spektrum av format; se dokumentationen för mer information.
-
-4. **What are some common issues with image conversion?**  
-   - Säkerställ korrekta filsökvägar och hantera undantag under laddnings‑/sparprocesser.
-
-5. **How do I acquire a license for Aspose.Imaging Java?**  
-   - Besök [Aspose's Purchase Page](https://purchase.aspose.com/buy) för att utforska licensalternativ.
-
 ## Ytterligare vanliga frågor
 
 **Q: Does Aspose.Imaging support batch conversion of multiple PNG files to TGA?**  
@@ -264,6 +247,21 @@ A: Även om TGA använder egna headerfält, tillhandahåller Aspose.Imaging ett 
 
 **Q: Is there a limit to the image size I can process?**  
 A: Aspose.Imaging kan hantera bilder på flera hundra megabyte genom att strömma data, så du når sällan en hård gräns såvida du inte överskrider tillgängligt JVM‑heaputrymme.
+
+**Q: What is the best image format for lossless quality?**  
+A: TGA är ett utmärkt val för att behålla bildkvalitet utan komprimeringsartefakter.
+
+**Q: How do I handle large images in Java?**  
+A: Använd effektiva minneshanteringstekniker och överväg att bearbeta bilder i mindre segment.
+
+**Q: Can Aspose.Imaging convert other formats besides JPEG and PNG to TGA?**  
+A: Ja, det stödjer ett brett spektrum av format; se dokumentationen för mer information.
+
+**Q: What are some common issues with image conversion?**  
+A: Säkerställ korrekta filsökvägar och hantera undantag under laddnings‑/sparprocesser.
+
+**Q: How do I acquire a license for Aspose.Imaging Java?**  
+A: Besök [Aspose's Purchase Page](https://purchase.aspose.com/buy) för att utforska licensalternativ.
 
 ## Resurser
 

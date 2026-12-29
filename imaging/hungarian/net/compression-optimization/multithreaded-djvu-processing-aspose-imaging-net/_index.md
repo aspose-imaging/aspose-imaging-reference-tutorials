@@ -163,20 +163,20 @@ Az Aspose.Imaging .NET segítségével többszálú DJVU feldolgozás megvalós�
 
 ## GYIK szekció
 
-1. **Mi a többszálú feldolgozás, és miért érdemes használni DJVU fájlokkal?**
-   - többszálú feldolgozás lehetővé teszi a feladatok egyidejű végrehajtását, jelentősen felgyorsítva a képfeldolgozást több CPU-mag kihasználásával.
+**Mi a többszálú feldolgozás, és miért érdemes használni DJVU fájlokkal?**  
+többszálú feldolgozás lehetővé teszi a feladatok egyidejű végrehajtását, jelentősen felgyorsítva a képfeldolgozást több CPU-mag kihasználásával.
 
-2. **Hogyan kezeljem a kivételeket többszálú feldolgozás során?**
-   - Használj try-catch blokkokat minden egyes feladaton belül, hogy a hibákat szabályosan kezelhesd anélkül, hogy más szálakat érintenéd.
+**Hogyan kezeljem a kivételeket többszálú feldolgozás során?**  
+Használj try-catch blokkokat minden egyes feladaton belül, hogy a hibákat szabályosan kezelhesd anélkül, hogy más szálakat érintenéd.
 
-3. **Feldolgozhatok nem DJVU képeket ezzel a módszerrel?**
-   - Igen, az Aspose.Imaging különféle formátumokat támogat; szükség szerint igazítsa a kódot a különböző bemeneti típusokhoz.
+**Feldolgozhatok nem DJVU képeket ezzel a módszerrel?**  
+Igen, az Aspose.Imaging különféle formátumokat támogat; szükség szerint igazítsa a kódot a különböző bemeneti típusokhoz.
 
-4. **Milyen rendszerkövetelmények szükségesek az optimális teljesítményhez?**
-   - Többmagos processzor és elegendő RAM ajánlott több feladat egyidejű kezeléséhez.
+**Milyen rendszerkövetelmények szükségesek az optimális teljesítményhez?**  
+Többmagos processzor és elegendő RAM ajánlott több feladat egyidejű kezeléséhez.
 
-5. **Hogyan oldhatom meg a hibát, ha az alkalmazásom összeomlik feldolgozás közben?**
-   - Ellenőrizze a szálak számát, biztosítsa a megfelelő erőforrás-kezelést, és valósítson meg részletes naplózást minden egyes feladaton belül a hibakereséshez.
+**Hogyan oldhatom meg a hibát, ha az alkalmazásom összeomlik feldolgozás közben?**  
+Ellenőrizze a szálak számát, biztosítsa a megfelelő erőforrás-kezelést, és valósítson meg részletes naplózást minden egyes feladaton belül a hibakereséshez.
 
 ## Erőforrás
 - [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/)

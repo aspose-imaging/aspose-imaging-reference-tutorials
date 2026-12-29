@@ -136,16 +136,21 @@ En suivant ce guide, vous avez appris à ajouter des filigranes aux images avec 
 - Intégrez le filigrane dans un flux de travail automatisé.
 
 ## Section FAQ (H2)
-1. **Puis-je utiliser une police personnalisée pour les filigranes ?**
-   - Oui, assurez-vous que la police personnalisée est installée sur votre machine pour éviter les erreurs lors du rendu.
-2. **Comment modifier l'opacité de mon filigrane ?**
-   - Ajuster le `Opacity` propriété de la `SolidBrush` objet utilisé pour dessiner du texte.
-3. **Est-il possible d'ajouter un logo en filigrane au lieu d'un texte ?**
-   - Absolument, utilisez une image pour votre filigrane en la chargeant et en utilisant des opérations graphiques pour la placer sur votre image principale.
-4. **Puis-je appliquer des filigranes à plusieurs images à la fois ?**
-   - Oui, parcourez un répertoire d’images et appliquez la même logique à chaque itération.
-5. **Que dois-je faire si mon filigrane apparaît déformé ?**
-   - Vérifiez les paramètres DPI ou utilisez des polices vectorielles pour un rendu plus clair sur différentes tailles d'image.
+
+**Puis-je utiliser une police personnalisée pour les filigranes ?**  
+Oui, assurez-vous que la police personnalisée est installée sur votre machine pour éviter les erreurs lors du rendu.
+
+**Comment modifier l'opacité de mon filigrane ?**  
+Ajuster le `Opacity` propriété de la `SolidBrush` objet utilisé pour dessiner du texte.
+
+**Est-il possible d'ajouter un logo en filigrane au lieu d'un texte ?**  
+Absolument, utilisez une image pour votre filigrane en la chargeant et en utilisant des opérations graphiques pour la placer sur votre image principale.
+
+**Puis-je appliquer des filigranes à plusieurs images à la fois ?**  
+Oui, parcourez un répertoire d’images et appliquez la même logique à chaque itération.
+
+**Que dois-je faire si mon filigrane apparaît déformé ?**  
+Vérifiez les paramètres DPI ou utilisez des polices vectorielles pour un rendu plus clair sur différentes tailles d'image.
 
 ## Ressources
 - [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/)

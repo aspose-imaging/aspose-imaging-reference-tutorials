@@ -163,20 +163,20 @@ Következő lépésként érdemes lehet további funkciókat is kipróbálni, mi
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezdhetem el az Aspose.Imaging használatát Java-ban?**
-- Kezd azzal, hogy függőségként adjuk hozzá Maven vagy Gradle használatával, és töltsük le a szükséges licencfájlt a hivatalos weboldalukról.
+**1. kérdés: Hogyan kezdhetem el az Aspose.Imaging használatát Java-ban?**  
+Kezd azzal, hogy függőségként adjuk hozzá Maven vagy Gradle használatával, és töltsük le a szükséges licencfájlt a hivatalos weboldalukról.
 
-**2. kérdés: Milyen gyakori problémák merülnek fel a képek gyorsítótárazásakor?**
-- Győződjön meg róla, hogy elegendő memória áll rendelkezésre, különösen nagy felbontású képek kezelésekor. A gyorsítótárazás jelentősen növelheti a memóriahasználatot.
+**2. kérdés: Milyen gyakori problémák merülnek fel a képek gyorsítótárazásakor?**  
+Győződjön meg róla, hogy elegendő memória áll rendelkezésre, különösen nagy felbontású képek kezelésekor. A gyorsítótárazás jelentősen növelheti a memóriahasználatot.
 
-**3. kérdés: Használhatom az Aspose.Imaging programot több kép kötegelt feldolgozására?**
-- Igen, a függvénytár támogatja a kötegelt műveleteket a képgyűjteményeken való iterációval és a kívánt transzformációk vagy gyorsítótárazási stratégiák alkalmazásával.
+**3. kérdés: Használhatom az Aspose.Imaging programot több kép kötegelt feldolgozására?**  
+Igen, a függvénytár támogatja a kötegelt műveleteket a képgyűjteményeken való iterációval és a kívánt transzformációk vagy gyorsítótárazási stratégiák alkalmazásával.
 
-**4. kérdés: Ingyenesen használható az Aspose.Imaging?**
-- Letölthetsz egy korlátozott képességekkel rendelkező próbaverziót. A teljes funkcionalitás eléréséhez licencet kell vásárolnod.
+**4. kérdés: Ingyenesen használható az Aspose.Imaging?**  
+Letölthetsz egy korlátozott képességekkel rendelkező próbaverziót. A teljes funkcionalitás eléréséhez licencet kell vásárolnod.
 
-**5. kérdés: Hogyan kezelhetem a különböző formátumú képeket az Aspose.Imaging használatával?**
-- A könyvtár számos formátumot támogat alapból, lehetővé téve a zökkenőmentes konverziót és manipulációt a forrásformátumtól függetlenül.
+**5. kérdés: Hogyan kezelhetem a különböző formátumú képeket az Aspose.Imaging használatával?**  
+A könyvtár számos formátumot támogat alapból, lehetővé téve a zökkenőmentes konverziót és manipulációt a forrásformátumtól függetlenül.
 
 ## Erőforrás
 

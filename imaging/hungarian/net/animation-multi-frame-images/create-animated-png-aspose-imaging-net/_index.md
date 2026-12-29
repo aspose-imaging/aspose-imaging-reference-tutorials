@@ -150,16 +150,21 @@ Most már megtanultad, hogyan hozhatsz létre APNG-t egyetlen képből az Aspose
 **Következő lépések**Kísérletezzen különböző animációs effektusokkal, vagy fedezze fel az Aspose.Imaging könyvtár további funkcióit.
 
 ## GYIK szekció
-1. **Mi az az APNG?**
-   - Animált PNG, amely átlátszóságot és gördülékeny animációkat támogat videofájlok nélkül.
-2. **Hogyan tudom beállítani a képkocka időzítését az APNG-kben?**
-   - Módosítás `DefaultFrameTime` és kezelje az egyes képkockák időtartamát az animáció sebességének pontos szabályozásához.
-3. **Képes az Aspose.Imaging nagy képeket kezelni?**
-   - Igen, de győződjön meg arról, hogy a rendszer elegendő erőforrással rendelkezik a teljesítményproblémák megelőzése érdekében.
-4. **Lehetséges több képet animálni?**
-   - Bár ez az oktatóanyag egyetlen képre összpontosít, a logikát kiterjesztheted, hogy több, különböző forrásokból származó képkockát is tartalmazzon.
-5. **Hogyan szerezhetek licencet az Aspose.Imaginghez?**
-   - Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) licencelési lehetőségekért és támogatásért.
+
+**Mi az az APNG?**  
+Animált PNG, amely átlátszóságot és gördülékeny animációkat támogat videofájlok nélkül.
+
+**Hogyan tudom beállítani a képkocka időzítését az APNG-kben?**  
+Módosítás `DefaultFrameTime` és kezelje az egyes képkockák időtartamát az animáció sebességének pontos szabályozásához.
+
+**Képes az Aspose.Imaging nagy képeket kezelni?**  
+Igen, de győződjön meg arról, hogy a rendszer elegendő erőforrással rendelkezik a teljesítményproblémák megelőzése érdekében.
+
+**Lehetséges több képet animálni?**  
+Bár ez az oktatóanyag egyetlen képre összpontosít, a logikát kiterjesztheted, hogy több, különböző forrásokból származó képkockát is tartalmazzon.
+
+**Hogyan szerezhetek licencet az Aspose.Imaginghez?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) licencelési lehetőségekért és támogatásért.
 
 ## Erőforrás
 - **Dokumentáció**További információkért látogasson el a következő oldalra: [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/).

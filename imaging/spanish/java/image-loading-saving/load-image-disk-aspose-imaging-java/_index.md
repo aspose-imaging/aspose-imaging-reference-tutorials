@@ -150,25 +150,20 @@ Ya domina la carga de imágenes desde el disco con Aspose.Imaging para Java. Est
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuáles son los requisitos del sistema para utilizar Aspose.Imaging para Java?**
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.Imaging para Java?**  
+Asegúrese de tener JDK 8 o posterior y un IDE compatible configurado en su máquina.
 
-   Asegúrese de tener JDK 8 o posterior y un IDE compatible configurado en su máquina.
+**¿Puedo cargar imágenes de diferentes formatos con Aspose.Imaging?**  
+Sí, Aspose.Imaging admite varios formatos de imagen como BMP, JPEG, PNG, GIF, etc.
 
-2. **¿Puedo cargar imágenes de diferentes formatos con Aspose.Imaging?**
+**¿Cómo manejo las excepciones cuando falla la carga de una imagen?**  
+Utilice bloques try-catch para gestionar con elegancia errores de archivos no encontrados u otros problemas de E/S.
 
-   Sí, Aspose.Imaging admite varios formatos de imagen como BMP, JPEG, PNG, GIF, etc.
+**¿Es posible integrar Aspose.Imaging con servicios en la nube?**  
+Sí, puede utilizar las API de Aspose.Imaging junto con soluciones de almacenamiento en la nube para una mejor escalabilidad.
 
-3. **¿Cómo manejo las excepciones cuando falla la carga de una imagen?**
-
-   Utilice bloques try-catch para gestionar con elegancia errores de archivos no encontrados u otros problemas de E/S.
-
-4. **¿Es posible integrar Aspose.Imaging con servicios en la nube?**
-
-   Sí, puede utilizar las API de Aspose.Imaging junto con soluciones de almacenamiento en la nube para una mejor escalabilidad.
-
-5. **¿Cuáles son los beneficios de utilizar una licencia temporal para Aspose.Imaging?**
-
-   Una licencia temporal proporciona acceso a todas las funciones sin marcas de agua, lo que permite realizar pruebas exhaustivas antes de la compra.
+**¿Cuáles son los beneficios de utilizar una licencia temporal para Aspose.Imaging?**  
+Una licencia temporal proporciona acceso a todas las funciones sin marcas de agua, lo que permite realizar pruebas exhaustivas antes de la compra.
 
 ## Recursos
 

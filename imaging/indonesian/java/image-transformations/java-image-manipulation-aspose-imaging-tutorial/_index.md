@@ -186,20 +186,20 @@ Siap untuk mempraktikkan apa yang telah Anda pelajari? Cobalah mengintegrasikan 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Imaging untuk Java di IDE saya?**
-   - Gunakan dependensi Maven/Gradle, atau unduh file JAR secara langsung dan tambahkan ke jalur pustaka proyek Anda.
+**Bagaimana cara menginstal Aspose.Imaging untuk Java di IDE saya?**  
+Gunakan dependensi Maven/Gradle, atau unduh file JAR secara langsung dan tambahkan ke jalur pustaka proyek Anda.
 
-2. **Bisakah saya memuat gambar dari URL menggunakan Aspose.Imaging?**
-   - Ya, Anda dapat memuat gambar dari URL dengan menentukan string URL, bukan jalur file lokal.
+**Bisakah saya memuat gambar dari URL menggunakan Aspose.Imaging?**  
+Ya, Anda dapat memuat gambar dari URL dengan menentukan string URL, bukan jalur file lokal.
 
-3. **Format apa yang didukung Aspose.Imaging untuk menyimpan gambar?**
-   - Mendukung berbagai format termasuk PNG, JPEG, BMP, TIFF, dan banyak lagi.
+**Format apa yang didukung Aspose.Imaging untuk menyimpan gambar?**  
+Mendukung berbagai format termasuk PNG, JPEG, BMP, TIFF, dan banyak lagi.
 
-4. **Apakah ada batasan dalam menggunakan versi uji coba gratis Aspose.Imaging?**
-   - Uji coba gratis mencakup tanda air evaluasi pada gambar yang diproses tetapi menawarkan akses penuh ke berbagai fitur.
+**Apakah ada batasan dalam menggunakan versi uji coba gratis Aspose.Imaging?**  
+Uji coba gratis mencakup tanda air evaluasi pada gambar yang diproses tetapi menawarkan akses penuh ke berbagai fitur.
 
-5. **Bagaimana saya dapat mengoptimalkan kinerja pemrosesan gambar dengan Aspose.Imaging?**
-   - Gunakan praktik manajemen memori yang efisien seperti membuang objek dan pertimbangkan pemrosesan batch untuk kumpulan data besar.
+**Bagaimana saya dapat mengoptimalkan kinerja pemrosesan gambar dengan Aspose.Imaging?**  
+Gunakan praktik manajemen memori yang efisien seperti membuang objek dan pertimbangkan pemrosesan batch untuk kumpulan data besar.
 
 ## Sumber daya
 

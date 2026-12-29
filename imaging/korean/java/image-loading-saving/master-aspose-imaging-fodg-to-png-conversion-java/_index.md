@@ -186,20 +186,20 @@ Java로 이미지 처리를 할 때 다음 팁을 고려하세요.
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Imaging이란 무엇인가요?**
-   - 다양한 이미지 포맷을 지원하는 포괄적인 라이브러리로, 개발자가 Java 애플리케이션에서 이미지를 프로그래밍 방식으로 처리할 수 있도록 해줍니다.
+**Java용 Aspose.Imaging이란 무엇인가요?**  
+다양한 이미지 포맷을 지원하는 포괄적인 라이브러리로, 개발자가 Java 애플리케이션에서 이미지를 프로그래밍 방식으로 처리할 수 있도록 해줍니다.
 
-2. **Aspose.Imaging을 사용하여 다른 파일 형식을 변환할 수 있나요?**
-   - 네, Aspose.Imaging은 JPEG, TIFF, BMP 등 다양한 포맷을 지원합니다.
+**Aspose.Imaging을 사용하여 다른 파일 형식을 변환할 수 있나요?**  
+네, Aspose.Imaging은 JPEG, TIFF, BMP 등 다양한 포맷을 지원합니다.
 
-3. **Aspose.Imaging은 대규모 프로젝트에 적합합니까?**
-   - 물론입니다! 방대한 이미지 처리 작업을 효율적으로 처리하도록 설계되었습니다.
+**Aspose.Imaging은 대규모 프로젝트에 적합합니까?**  
+물론입니다! 방대한 이미지 처리 작업을 효율적으로 처리하도록 설계되었습니다.
 
-4. **Aspose.Imaging을 사용하여 이미지 처리 시 예외를 어떻게 처리합니까?**
-   - 예외를 우아하게 관리하려면 이미지 작업 주변에 try-catch 블록을 사용하세요.
+**Aspose.Imaging을 사용하여 이미지 처리 시 예외를 어떻게 처리합니까?**  
+예외를 우아하게 관리하려면 이미지 작업 주변에 try-catch 블록을 사용하세요.
 
-5. **Java용 Aspose.Imaging에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/imaging/java/) 그리고 포괄적인 가이드와 커뮤니티 지원을 위한 지원 포럼도 있습니다.
+**Java용 Aspose.Imaging에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/imaging/java/) 그리고 포괄적인 가이드와 커뮤니티 지원을 위한 지원 포럼도 있습니다.
 
 ## 자원
 

@@ -179,20 +179,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách vẽ hình el
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging cho Java là gì?**
-   - Một thư viện mạnh mẽ để xử lý hình ảnh trong các ứng dụng Java.
-   
-2. **Làm thế nào để bắt đầu sử dụng Aspose.Imaging?**
-   - Cài đặt thư viện bằng Maven, Gradle hoặc trực tiếp từ trang web của họ.
+**Aspose.Imaging cho Java là gì?**  
+Một thư viện mạnh mẽ để xử lý hình ảnh trong các ứng dụng Java.
 
-3. **Tôi có thể vẽ các hình dạng khác bằng kỹ thuật tương tự không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều hình dạng và đường nét khác nhau.
+**Làm thế nào để bắt đầu sử dụng Aspose.Imaging?**  
+Cài đặt thư viện bằng Maven, Gradle hoặc trực tiếp từ trang web của họ.
 
-4. **Một số vấn đề thường gặp khi vẽ hình elip là gì?**
-   - Đảm bảo cấu hình bút và kích thước hình ảnh chính xác.
+**Tôi có thể vẽ các hình dạng khác bằng kỹ thuật tương tự không?**  
+Có, Aspose.Imaging hỗ trợ nhiều hình dạng và đường nét khác nhau.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Imaging ở đâu?**
-   - Thăm nom [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/) để có hướng dẫn toàn diện.
+**Một số vấn đề thường gặp khi vẽ hình elip là gì?**  
+Đảm bảo cấu hình bút và kích thước hình ảnh chính xác.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Imaging ở đâu?**  
+Thăm nom [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/) để có hướng dẫn toàn diện.
 
 ## Tài nguyên
 

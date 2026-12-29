@@ -151,16 +151,20 @@ Trong hướng dẫn này, bạn đã học cách chuyển đổi tệp CDR sang
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging là gì?**
-   - Một thư viện toàn diện để xử lý hình ảnh trong .NET, hỗ trợ nhiều định dạng bao gồm CDR và PNG.
-2. **Có thể chuyển đổi các định dạng vector khác bằng phương pháp này không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng tệp vector ngoài CDR, chẳng hạn như AI và SVG.
-3. **Tôi có thể sử dụng Aspose.Imaging cho các dự án thương mại không?**
-   - Chắc chắn rồi! Sau khi có được giấy phép, bạn có thể tích hợp Aspose.Imaging vào cả ứng dụng mã nguồn mở và ứng dụng thương mại.
-4. **Làm thế nào để xử lý hiệu quả các chuyển đổi hàng loạt lớn?**
-   - Tận dụng phương pháp đa luồng hoặc bất đồng bộ để xử lý hình ảnh song song, giúp giảm tổng thời gian chuyển đổi.
-5. **Nếu đầu ra PNG của tôi thiếu độ trong suốt sau khi chuyển đổi thì sao?**
-   - Đảm bảo `PngOptions.ColorType` được thiết lập để `TruecolorWithAlpha` để duy trì tính minh bạch của tệp CDR.
+**Aspose.Imaging là gì?**  
+Một thư viện toàn diện để xử lý hình ảnh trong .NET, hỗ trợ nhiều định dạng bao gồm CDR và PNG.
+
+**Có thể chuyển đổi các định dạng vector khác bằng phương pháp này không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng tệp vector ngoài CDR, chẳng hạn như AI và SVG.
+
+**Tôi có thể sử dụng Aspose.Imaging cho các dự án thương mại không?**  
+Chắc chắn rồi! Sau khi có được giấy phép, bạn có thể tích hợp Aspose.Imaging vào cả ứng dụng mã nguồn mở và ứng dụng thương mại.
+
+**Làm thế nào để xử lý hiệu quả các chuyển đổi hàng loạt lớn?**  
+Tận dụng phương pháp đa luồng hoặc bất đồng bộ để xử lý hình ảnh song song, giúp giảm tổng thời gian chuyển đổi.
+
+**Nếu đầu ra PNG của tôi thiếu độ trong suốt sau khi chuyển đổi thì sao?**  
+Đảm bảo `PngOptions.ColorType` được thiết lập để `TruecolorWithAlpha` để duy trì tính minh bạch của tệp CDR.
 
 ## Tài nguyên
 

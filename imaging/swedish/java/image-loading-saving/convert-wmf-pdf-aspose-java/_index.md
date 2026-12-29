@@ -176,20 +176,20 @@ I den här handledningen har du lärt dig hur du konverterar WMF-filer till PDF 
 
 ## FAQ-sektion
 
-1. **Vad händer om PDF-utdata ser förvrängd ut?**
-   - Se till att rasteriseringsdimensionerna matchar WMF-filens bildförhållande.
-   
-2. **Kan jag konvertera andra vektorformat med Aspose.Imaging?**
-   - Ja, Aspose.Imaging stöder en mängd olika bild- och vektorformat.
+**Vad händer om PDF-utdata ser förvrängd ut?**  
+Se till att rasteriseringsdimensionerna matchar WMF-filens bildförhållande.
 
-3. **Hur kan jag ändra bakgrundsfärgen i PDF-utdata?**
-   - Använda `wmfRasterizationOptions.setBackgroundColor(Color.YOUR_CHOICE)` att anpassa.
+**Kan jag konvertera andra vektorformat med Aspose.Imaging?**  
+Ja, Aspose.Imaging stöder en mängd olika bild- och vektorformat.
 
-4. **Är det möjligt att batchkonvertera flera WMF-filer?**
-   - Ja, du kan loopa igenom en katalog med WMF-filer och tillämpa samma konverteringsprocess.
+**Hur kan jag ändra bakgrundsfärgen i PDF-utdata?**  
+Använda `wmfRasterizationOptions.setBackgroundColor(Color.YOUR_CHOICE)` att anpassa.
 
-5. **Hur hanterar jag fel vid inläsning eller sparning av bilder?**
-   - Implementera try-catch-block runt dina filoperationer för att hantera undantag på ett smidigt sätt.
+**Är det möjligt att batchkonvertera flera WMF-filer?**  
+Ja, du kan loopa igenom en katalog med WMF-filer och tillämpa samma konverteringsprocess.
+
+**Hur hanterar jag fel vid inläsning eller sparning av bilder?**  
+Implementera try-catch-block runt dina filoperationer för att hantera undantag på ett smidigt sätt.
 
 ## Resurser
 

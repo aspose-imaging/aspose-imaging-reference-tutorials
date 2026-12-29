@@ -179,20 +179,20 @@ Klaar om deze kennis in de praktijk te brengen? Duik dieper in de [Aspose.Imagin
 
 ## FAQ-sectie
 
-1. **Wat is het voordeel van het gebruik van Aspose.Imaging voor Java ten opzichte van andere bibliotheken?**  
-   - Aspose.Imaging biedt uitgebreide ondersteuning voor meerdere afbeeldingsformaten, waaronder DjVu, met geavanceerde opties voor aanpassing.
+**Wat is het voordeel van het gebruik van Aspose.Imaging voor Java ten opzichte van andere bibliotheken?**  
+Aspose.Imaging biedt uitgebreide ondersteuning voor meerdere afbeeldingsformaten, waaronder DjVu, met geavanceerde opties voor aanpassing.
 
-2. **Kan ik afbeeldingen in batchmodus converteren?**  
-   - Ja, u kunt lussen of multithreading gebruiken om meerdere bestanden tegelijkertijd te verwerken.
+**Kan ik afbeeldingen in batchmodus converteren?**  
+Ja, u kunt lussen of multithreading gebruiken om meerdere bestanden tegelijkertijd te verwerken.
 
-3. **Zit er een limiet aan de grootte van de DjVu-bestanden die Aspose.Imaging kan verwerken?**  
-   - Hoewel er geen expliciete limiet is voor de bestandsgrootte, kunnen de prestaties variëren afhankelijk van de bronnen van uw systeem.
+**Zit er een limiet aan de grootte van de DjVu-bestanden die Aspose.Imaging kan verwerken?**  
+Hoewel er geen expliciete limiet is voor de bestandsgrootte, kunnen de prestaties variëren afhankelijk van de bronnen van uw systeem.
 
-4. **Hoe los ik problemen op als mijn conversie mislukt?**  
-   - Controleer op uitzonderingen en zorg ervoor dat alle benodigde configuraties correct zijn ingesteld. Raadpleeg de documentatie of ondersteuningsforums voor hulp.
+**Hoe los ik problemen op als mijn conversie mislukt?**  
+Controleer op uitzonderingen en zorg ervoor dat alle benodigde configuraties correct zijn ingesteld. Raadpleeg de documentatie of ondersteuningsforums voor hulp.
 
-5. **Kan Aspose.Imaging gebruikt worden in een commerciële toepassing?**  
-   - Ja, maar voor commercieel gebruik moet je een licentie aanschaffen. Er is een gratis proefversie beschikbaar voor evaluatiedoeleinden.
+**Kan Aspose.Imaging gebruikt worden in een commerciële toepassing?**  
+Ja, maar voor commercieel gebruik moet je een licentie aanschaffen. Er is een gratis proefversie beschikbaar voor evaluatiedoeleinden.
 
 ## Bronnen
 

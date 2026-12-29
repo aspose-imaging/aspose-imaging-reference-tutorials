@@ -144,20 +144,20 @@ Bước tiếp theo, hãy cân nhắc khám phá thêm nhiều tính năng của
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi có thể sử dụng Aspose.Imaging với ASP.NET Core không?**
-- Có! Aspose.Imaging tương thích với nhiều nền tảng .NET khác nhau, bao gồm cả ASP.NET Core.
+**Câu hỏi 1: Tôi có thể sử dụng Aspose.Imaging với ASP.NET Core không?**  
+Có! Aspose.Imaging tương thích với nhiều nền tảng .NET khác nhau, bao gồm cả ASP.NET Core.
 
-**Câu hỏi 2: Tôi phải xử lý hình ảnh không có dữ liệu EXIF như thế nào?**
-- Kiểm tra cho `null` trên `exif` đối tượng để tránh ngoại lệ khi truy cập siêu dữ liệu không tồn tại.
+**Câu hỏi 2: Tôi phải xử lý hình ảnh không có dữ liệu EXIF như thế nào?**  
+Kiểm tra cho `null` trên `exif` đối tượng để tránh ngoại lệ khi truy cập siêu dữ liệu không tồn tại.
 
-**Câu hỏi 3: Có giới hạn về kích thước hình ảnh mà Aspose.Imaging có thể xử lý không?**
-- Mặc dù Aspose.Imaging xử lý các tệp lớn một cách hiệu quả, hãy cân nhắc đến giới hạn bộ nhớ của môi trường bạn trong quá trình xử lý.
+**Câu hỏi 3: Có giới hạn về kích thước hình ảnh mà Aspose.Imaging có thể xử lý không?**  
+Mặc dù Aspose.Imaging xử lý các tệp lớn một cách hiệu quả, hãy cân nhắc đến giới hạn bộ nhớ của môi trường bạn trong quá trình xử lý.
 
-**Câu hỏi 4: Tôi có thể sửa đổi dữ liệu EXIF bằng Aspose.Imaging không?**
-- Có, bạn có thể đọc và ghi dữ liệu EXIF bằng Aspose.Imaging cho .NET.
+**Câu hỏi 4: Tôi có thể sửa đổi dữ liệu EXIF bằng Aspose.Imaging không?**  
+Có, bạn có thể đọc và ghi dữ liệu EXIF bằng Aspose.Imaging cho .NET.
 
-**Câu hỏi 5: Làm thế nào để khắc phục sự cố cài đặt?**
-- Đảm bảo bạn đang sử dụng các phiên bản tương thích của Aspose.Imaging và môi trường .NET của bạn. Tham khảo tài liệu chính thức hoặc diễn đàn để biết thông báo lỗi cụ thể.
+**Câu hỏi 5: Làm thế nào để khắc phục sự cố cài đặt?**  
+Đảm bảo bạn đang sử dụng các phiên bản tương thích của Aspose.Imaging và môi trường .NET của bạn. Tham khảo tài liệu chính thức hoặc diễn đàn để biết thông báo lỗi cụ thể.
 
 ## Tài nguyên
 

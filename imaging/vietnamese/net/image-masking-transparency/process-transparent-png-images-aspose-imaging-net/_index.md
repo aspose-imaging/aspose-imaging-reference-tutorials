@@ -143,16 +143,21 @@ Trong hướng dẫn này, bạn đã học cách tải hình ảnh PNG, trích 
 Hãy thử triển khai các tính năng này trong dự án tiếp theo của bạn để xem Aspose.Imaging cho .NET có thể hợp lý hóa các tác vụ xử lý hình ảnh như thế nào. Chia sẻ kinh nghiệm của bạn hoặc đặt câu hỏi trong [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14) nếu bạn gặp bất kỳ thách thức nào.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Imaging dành cho .NET là gì?**
-   - Một thư viện toàn diện được thiết kế để xử lý nhiều tác vụ xử lý hình ảnh khác nhau, hỗ trợ nhiều định dạng bao gồm PNG có độ trong suốt.
-2. **Tôi có thể sử dụng Aspose.Imaging trong các dự án thương mại không?**
-   - Có, nhưng hãy đảm bảo bạn có giấy phép phù hợp để sử dụng cho mục đích sản xuất.
-3. **Làm thế nào để cài đặt Aspose.Imaging thông qua NuGet Package Manager UI?**
-   - Tìm kiếm "Aspose.Imaging" và nhấp vào nút Cài đặt để thêm vào dự án của bạn.
-4. **Yêu cầu hệ thống để sử dụng Aspose.Imaging là gì?**
-   - Yêu cầu phải có .NET Framework hoặc Core phiên bản 3.0 trở lên, tùy thuộc vào ghi chú về khả năng tương thích trong tài liệu của Aspose.
-5. **Làm thế nào để áp dụng cài đặt độ trong suốt cho hình ảnh PNG?**
-   - Sử dụng `PngImage` để thiết lập màu trong suốt và lưu lại theo các cài đặt đã điều chỉnh.
+
+**Aspose.Imaging dành cho .NET là gì?**  
+Một thư viện toàn diện được thiết kế để xử lý nhiều tác vụ xử lý hình ảnh khác nhau, hỗ trợ nhiều định dạng bao gồm PNG có độ trong suốt.
+
+**Tôi có thể sử dụng Aspose.Imaging trong các dự án thương mại không?**  
+Có, nhưng hãy đảm bảo bạn có giấy phép phù hợp để sử dụng cho mục đích sản xuất.
+
+**Làm thế nào để cài đặt Aspose.Imaging thông qua NuGet Package Manager UI?**  
+Tìm kiếm "Aspose.Imaging" và nhấp vào nút Cài đặt để thêm vào dự án của bạn.
+
+**Yêu cầu hệ thống để sử dụng Aspose.Imaging là gì?**  
+Yêu cầu phải có .NET Framework hoặc Core phiên bản 3.0 trở lên, tùy thuộc vào ghi chú về khả năng tương thích trong tài liệu của Aspose.
+
+**Làm thế nào để áp dụng cài đặt độ trong suốt cho hình ảnh PNG?**  
+Sử dụng `PngImage` để thiết lập màu trong suốt và lưu lại theo các cài đặt đã điều chỉnh.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/imaging/net/)

@@ -151,16 +151,20 @@ Dalam tutorial ini, Anda telah mempelajari cara mengonversi file CDR ke PNG meng
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging?**
-   - Pustaka lengkap untuk pemrosesan gambar dalam .NET, mendukung berbagai format termasuk CDR dan PNG.
-2. **Apakah mungkin untuk mengonversi format vektor lain menggunakan metode ini?**
-   - Ya, Aspose.Imaging mendukung berbagai format file vektor selain CDR, seperti AI dan SVG.
-3. **Dapatkah saya menggunakan Aspose.Imaging untuk proyek komersial?**
-   - Tentu saja! Setelah memperoleh lisensi, Anda dapat mengintegrasikan Aspose.Imaging ke dalam aplikasi sumber terbuka dan komersial.
-4. **Bagaimana cara menangani konversi batch besar secara efisien?**
-   - Memanfaatkan metode multithreading atau async untuk memproses gambar secara paralel, sehingga mengurangi waktu konversi keseluruhan.
-5. **Bagaimana jika hasil PNG saya tidak transparan setelah konversi?**
-   - Memastikan `PngOptions.ColorType` diatur untuk `TruecolorWithAlpha` untuk menjaga transparansi dari berkas CDR.
+**Apa itu Aspose.Imaging?**  
+Pustaka lengkap untuk pemrosesan gambar dalam .NET, mendukung berbagai format termasuk CDR dan PNG.
+
+**Apakah mungkin untuk mengonversi format vektor lain menggunakan metode ini?**  
+Ya, Aspose.Imaging mendukung berbagai format file vektor selain CDR, seperti AI dan SVG.
+
+**Dapatkah saya menggunakan Aspose.Imaging untuk proyek komersial?**  
+Tentu saja! Setelah memperoleh lisensi, Anda dapat mengintegrasikan Aspose.Imaging ke dalam aplikasi sumber terbuka dan komersial.
+
+**Bagaimana cara menangani konversi batch besar secara efisien?**  
+Memanfaatkan metode multithreading atau async untuk memproses gambar secara paralel, sehingga mengurangi waktu konversi keseluruhan.
+
+**Bagaimana jika hasil PNG saya tidak transparan setelah konversi?**  
+Memastikan `PngOptions.ColorType` diatur untuk `TruecolorWithAlpha` untuk menjaga transparansi dari berkas CDR.
 
 ## Sumber daya
 

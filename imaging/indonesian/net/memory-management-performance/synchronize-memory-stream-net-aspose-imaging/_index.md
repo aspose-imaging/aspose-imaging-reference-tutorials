@@ -139,16 +139,21 @@ Untuk lebih meningkatkan keterampilan Anda:
 **Langkah Berikutnya:** Cobalah integrasikan solusi ini ke dalam proyek Anda untuk merasakan peningkatan kinerja dan keandalan secara langsung.
 
 ## Bagian FAQ
-1. **Bagaimana cara mengatasi masalah pertentangan thread?**
-   - Minimalkan cakupan kunci dan pastikan kunci dipegang selama waktu sesingkat-singkatnya.
-2. **Bisakah Aspose.Imaging digunakan dengan framework .NET lainnya?**
-   - Ya, ini mendukung berbagai versi .NET.
-3. **Apa yang harus saya lakukan jika MemoryStream saya tidak disinkronkan dengan benar?**
-   - Periksa kembali penggunaan mekanisme sinkronisasi Anda dan pastikan semua akses berada dalam cakupan kunci.
-4. **Apakah ada peningkatan kinerja jika menggunakan kunci?**
-   - Walaupun sinkronisasi menimbulkan beberapa overhead, hal itu penting untuk konsistensi data dalam lingkungan multi-utas.
-5. **Bagaimana cara memperluas implementasi ini ke jenis aliran lainnya?**
-   - Terapkan mekanisme penguncian serupa ke aliran mana pun yang memerlukan akses tersinkronisasi.
+
+**Bagaimana cara mengatasi masalah pertentangan thread?**  
+Minimalkan cakupan kunci dan pastikan kunci dipegang selama waktu sesingkat-singkatnya.
+
+**Bisakah Aspose.Imaging digunakan dengan framework .NET lainnya?**  
+Ya, ini mendukung berbagai versi .NET.
+
+**Apa yang harus saya lakukan jika MemoryStream saya tidak disinkronkan dengan benar?**  
+Periksa kembali penggunaan mekanisme sinkronisasi Anda dan pastikan semua akses berada dalam cakupan kunci.
+
+**Apakah ada peningkatan kinerja jika menggunakan kunci?**  
+Walaupun sinkronisasi menimbulkan beberapa overhead, hal itu penting untuk konsistensi data dalam lingkungan multi-utas.
+
+**Bagaimana cara memperluas implementasi ini ke jenis aliran lainnya?**  
+Terapkan mekanisme penguncian serupa ke aliran mana pun yang memerlukan akses tersinkronisasi.
 
 ## Sumber daya
 Untuk informasi dan bantuan lebih lanjut:

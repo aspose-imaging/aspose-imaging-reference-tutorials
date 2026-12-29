@@ -147,20 +147,20 @@ En este tutorial, hemos explorado cómo usar Aspose.Imaging .NET para convertir 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Imaging .NET?**
-   - Es una potente biblioteca para gestionar y manipular imágenes en aplicaciones .NET, que ofrece soporte para una amplia gama de formatos, incluidas conversiones.
+**¿Para qué se utiliza Aspose.Imaging .NET?**  
+Es una potente biblioteca para gestionar y manipular imágenes en aplicaciones .NET, que ofrece soporte para una amplia gama de formatos, incluidas conversiones.
 
-2. **¿Puedo convertir grandes lotes de archivos WebP usando este método?**
-   - Sí, puedes automatizar el proceso dentro de bucles para manejar múltiples archivos de manera eficiente.
+**¿Puedo convertir grandes lotes de archivos WebP usando este método?**  
+Sí, puedes automatizar el proceso dentro de bucles para manejar múltiples archivos de manera eficiente.
 
-3. **¿Aspose.Imaging es compatible con todas las versiones .NET?**
-   - Es compatible con .NET Framework y .NET Core/5+, lo que lo hace versátil para diversos entornos de proyectos.
+**¿Aspose.Imaging es compatible con todas las versiones .NET?**  
+Es compatible con .NET Framework y .NET Core/5+, lo que lo hace versátil para diversos entornos de proyectos.
 
-4. **¿Cuáles son algunos de los beneficios de convertir WebP a JPEG o PNG?**
-   - Estos formatos ofrecen una compatibilidad más amplia entre plataformas y aplicaciones, lo que mejora la accesibilidad.
+**¿Cuáles son algunos de los beneficios de convertir WebP a JPEG o PNG?**  
+Estos formatos ofrecen una compatibilidad más amplia entre plataformas y aplicaciones, lo que mejora la accesibilidad.
 
-5. **¿Cómo puedo manejar errores durante la conversión de imágenes?**
-   - Implemente bloques try-catch alrededor de su código de conversión para administrar excepciones y solucionar problemas de manera efectiva.
+**¿Cómo puedo manejar errores durante la conversión de imágenes?**  
+Implemente bloques try-catch alrededor de su código de conversión para administrar excepciones y solucionar problemas de manera efectiva.
 
 ## Recursos
 - **Documentación**: [Referencia de Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

@@ -159,20 +159,20 @@ Bu teknikleri projelerinizde uygulamanızı ve deneyimlerinizi paylaşmanızı �
 
 ## SSS Bölümü
 
-1. **JPEG-LS nedir?**
-   - JPEG-LS, kayıpsız veya neredeyse kayıpsız sıkıştırma yetenekleriyle bilinen ve yüksek kaliteli görüntü depolama için ideal olan bir görüntü sıkıştırma standardıdır.
+**JPEG-LS nedir?**  
+JPEG-LS, kayıpsız veya neredeyse kayıpsız sıkıştırma yetenekleriyle bilinen ve yüksek kaliteli görüntü depolama için ideal olan bir görüntü sıkıştırma standardıdır.
 
-2. **Neden CMYK renk modu kullanılmalı?**
-   - CMYK, yazıcıların kullandığı mürekkep renkleriyle uyumlu olması ve doğru renk üretimi sağlaması nedeniyle baskı süreçlerinde olmazsa olmazdır.
+**Neden CMYK renk modu kullanılmalı?**  
+CMYK, yazıcıların kullandığı mürekkep renkleriyle uyumlu olması ve doğru renk üretimi sağlaması nedeniyle baskı süreçlerinde olmazsa olmazdır.
 
-3. **Aspose.Imaging diğer görüntü formatlarını da işleyebilir mi?**
-   - Evet, Aspose.Imaging PNG, TIFF, BMP ve daha fazlası dahil olmak üzere çok çeşitli görüntü formatlarını destekler.
+**Aspose.Imaging diğer görüntü formatlarını da işleyebilir mi?**  
+Evet, Aspose.Imaging PNG, TIFF, BMP ve daha fazlası dahil olmak üzere çok çeşitli görüntü formatlarını destekler.
 
-4. **Aspose.Imaging'de dönüştürme hatalarını nasıl giderebilirim?**
-   - Giriş dosya biçimi uyumluluğunu kontrol edin, uygun lisanslamayı sağlayın ve belirli sorunlar için Aspose'un destek forumlarına başvurun.
+**Aspose.Imaging'de dönüştürme hatalarını nasıl giderebilirim?**  
+Giriş dosya biçimi uyumluluğunu kontrol edin, uygun lisanslamayı sağlayın ve belirli sorunlar için Aspose'un destek forumlarına başvurun.
 
-5. **Aspose.Imaging'i yerel .NET kütüphanelerine göre kullanmanın avantajları nelerdir?**
-   - Aspose.Imaging, standart .NET görüntü işleme kitaplıklarına kıyasla daha kapsamlı bir özellik seti, büyük dosyalarla daha iyi performans ve platformlar arası destek sunar.
+**Aspose.Imaging'i yerel .NET kütüphanelerine göre kullanmanın avantajları nelerdir?**  
+Aspose.Imaging, standart .NET görüntü işleme kitaplıklarına kıyasla daha kapsamlı bir özellik seti, büyük dosyalarla daha iyi performans ve platformlar arası destek sunar.
 
 ## Kaynaklar
 

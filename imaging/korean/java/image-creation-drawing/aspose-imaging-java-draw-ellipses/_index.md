@@ -179,20 +179,20 @@ Aspose.Imaging을 사용할 때 다음 사항을 고려하세요.
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Imaging이란 무엇인가요?**
-   - Java 애플리케이션에서 이미지 처리를 위한 강력한 라이브러리입니다.
-   
-2. **Aspose.Imaging을 시작하려면 어떻게 해야 하나요?**
-   - Maven, Gradle을 사용하거나 해당 웹사이트에서 직접 라이브러리를 설치합니다.
+**Java용 Aspose.Imaging이란 무엇인가요?**  
+Java 애플리케이션에서 이미지 처리를 위한 강력한 라이브러리입니다.
 
-3. **비슷한 기법으로 다른 모양을 그릴 수 있나요?**
-   - 네, Aspose.Imaging은 다양한 모양과 선을 지원합니다.
+**Aspose.Imaging을 시작하려면 어떻게 해야 하나요?**  
+Maven, Gradle을 사용하거나 해당 웹사이트에서 직접 라이브러리를 설치합니다.
 
-4. **타원을 그릴 때 흔히 발생하는 문제는 무엇입니까?**
-   - 올바른 펜 구성과 이미지 크기를 확인하세요.
+**비슷한 기법으로 다른 모양을 그릴 수 있나요?**  
+네, Aspose.Imaging은 다양한 모양과 선을 지원합니다.
 
-5. **Aspose.Imaging에 대한 더 많은 자료는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose.Imaging 문서](https://reference.aspose.com/imaging/java/) 포괄적인 가이드를 보려면 클릭하세요.
+**타원을 그릴 때 흔히 발생하는 문제는 무엇입니까?**  
+올바른 펜 구성과 이미지 크기를 확인하세요.
+
+**Aspose.Imaging에 대한 더 많은 자료는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose.Imaging 문서](https://reference.aspose.com/imaging/java/) 포괄적인 가이드를 보려면 클릭하세요.
 
 ## 자원
 

@@ -130,16 +130,21 @@ Ora hai padroneggiato l'alpha blending con Aspose.Imaging per .NET! Questa poten
 - Esplora altre funzionalità di Aspose.Imaging, come il ritaglio o il ridimensionamento delle immagini.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Imaging?** 
-   Una libreria .NET completa per l'elaborazione delle immagini, inclusa la conversione e la manipolazione del formato.
-2. **Posso utilizzare questo codice in un progetto commerciale?**
-   Sì, ma assicurati di avere una licenza appropriata da Aspose.
-3. **Come posso gestire immagini di dimensioni diverse durante la fusione?**
-   Ridimensionare la sovrapposizione o lo sfondo in modo che corrispondano alle dimensioni prima della fusione.
-4. **Quali formati di file supporta Aspose.Imaging?**
-   Supporta un'ampia gamma di formati, tra cui JPEG, PNG, BMP e molti altri.
-5. **L'alpha blending richiede molte risorse?**
-   Dipende dalla dimensione dell'immagine; ottimizza ridimensionando le immagini quando possibile.
+
+**Che cos'è Aspose.Imaging?**  
+Una libreria .NET completa per l'elaborazione delle immagini, inclusa la conversione e la manipolazione del formato.
+
+**Posso utilizzare questo codice in un progetto commerciale?**  
+Sì, ma assicurati di avere una licenza appropriata da Aspose.
+
+**Come posso gestire immagini di dimensioni diverse durante la fusione?**  
+Ridimensionare la sovrapposizione o lo sfondo in modo che corrispondano alle dimensioni prima della fusione.
+
+**Quali formati di file supporta Aspose.Imaging?**  
+Supporta un'ampia gamma di formati, tra cui JPEG, PNG, BMP e molti altri.
+
+**L'alpha blending richiede molte risorse?**  
+Dipende dalla dimensione dell'immagine; ottimizza ridimensionando le immagini quando possibile.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/imaging/net/)

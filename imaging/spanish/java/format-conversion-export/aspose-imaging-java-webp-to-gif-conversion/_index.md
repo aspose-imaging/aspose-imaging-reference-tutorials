@@ -186,20 +186,20 @@ Ready to implement? Dive into Aspose.Imaging for Java and elevate your image han
 
 ## FAQ Section
 
-1. **What is Aspose.Imaging for Java?**  
-   - A powerful Java library for image processing, supporting formats like WebP, GIF, JPEG, and more.  
+**What is Aspose.Imaging for Java?**  
+A powerful Java library for image processing, supporting formats like WebP, GIF, JPEG, and more.  
 
-2. **How do I install Aspose.Imaging on a Mac?**  
-   - Use Homebrew or download the JAR directly from [Aspose releases](https://releases.aspose.com/imaging/java/).  
+**How do I install Aspose.Imaging on a Mac?**  
+Use Homebrew or download the JAR directly from [Aspose releases](https://releases.aspose.com/imaging/java/).  
 
-3. **Can I convert other image formats using Aspose.Imaging?**  
-   - Yes, it supports PNG, BMP, TIFF, and many others.  
+**Can I convert other image formats using Aspose.Imaging?**  
+Yes, it supports PNG, BMP, TIFF, and many others.  
 
-4. **What are the system requirements for running Aspose.Imaging?**  
-   - A compatible JDK version (8 or higher) and a modern Java IDE.  
+**What are the system requirements for running Aspose.Imaging?**  
+A compatible JDK version (8 or higher) and a modern Java IDE.  
 
-5. **How do I obtain a free trial of Aspose.Imaging?**  
-   - Visit [Aspose's free trial page](https://releases.aspose.com/imaging/java/) to download the trial package.  
+**How do I obtain a free trial of Aspose.Imaging?**  
+Visit [Aspose's free trial page](https://releases.aspose.com/imaging/java/) to download the trial package.  
 
 **Additional Questions**
 

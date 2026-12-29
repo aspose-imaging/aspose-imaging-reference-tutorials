@@ -150,20 +150,20 @@ image.save();
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Imaging for Java？**  
-   Java 应用程序中用于图像处理的强大库。
+**什么是 Aspose.Imaging for Java？**  
+Java 应用程序中用于图像处理的强大库。
 
-2. **如何合并两张以上的图像？**  
-   根据需要加载和定位附加图像来扩展绘图逻辑。
+**如何合并两张以上的图像？**  
+根据需要加载和定位附加图像来扩展绘图逻辑。
 
-3. **我可以将其与其他图像格式一起使用吗？**  
-   是的，Aspose.Imaging 支持除 JPEG 之外的各种格式。
+**我可以将其与其他图像格式一起使用吗？**  
+是的，Aspose.Imaging 支持除 JPEG 之外的各种格式。
 
-4. **如果我的应用程序由于内存问题崩溃，我该怎么办？**  
-   关闭所有资源以确保高效的资源管理 `Image` 处理后的实例。
+**如果我的应用程序由于内存问题崩溃，我该怎么办？**  
+关闭所有资源以确保高效的资源管理 `Image` 处理后的实例。
 
-5. **在哪里可以找到更多文档？**  
-   访问 [Aspose.Imaging for Java 文档](https://reference.aspose.com/imaging/java/) 了解详细信息和示例。
+**在哪里可以找到更多文档？**  
+访问 [Aspose.Imaging for Java 文档](https://reference.aspose.com/imaging/java/) 了解详细信息和示例。
 
 ## 资源
 

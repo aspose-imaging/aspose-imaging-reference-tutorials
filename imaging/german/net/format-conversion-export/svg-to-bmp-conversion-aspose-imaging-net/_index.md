@@ -120,16 +120,21 @@ Um Ihre Fähigkeiten mit Aspose.Imaging weiter zu verbessern, erkunden Sie zusä
 **Nächste Schritte:** Implementieren Sie diese Lösung in einem Beispielprojekt, um Ihr Verständnis zu vertiefen. Detailliertere Dokumentation und Supportoptionen finden Sie auch in unseren Ressourcen.
 
 ## FAQ-Bereich
-1. **Was ist der Unterschied zwischen den Formaten SVG und BMP?**
-   - SVG ist ein Vektorformat, das ohne Qualitätsverlust skalierbar ist, während BMP ein Rasterformat ist, das für Bilder mit fester Auflösung geeignet ist.
-2. **Kann ich mit Aspose.Imaging andere Bildtypen konvertieren?**
-   - Ja, Aspose.Imaging unterstützt verschiedene Formate wie JPEG, PNG, TIFF usw. mit ähnlichen Konvertierungstechniken.
-3. **Gibt es eine Möglichkeit, mehrere SVG-Dateien gleichzeitig im Stapel zu verarbeiten?**
-   - Absolut! Sie können den bereitgestellten Code erweitern, indem Sie über ein Verzeichnis mit SVG-Dateien iterieren und dieselbe Konvertierungslogik anwenden.
-4. **Was soll ich tun, wenn meine BMP-Ausgabedatei verzerrt ist?**
-   - Überprüfen Sie Ihre `SvgRasterizationOptions` Einstellungen, insbesondere `PageWidth` Und `PageHeight`, um sicherzustellen, dass sie Ihren Bildanforderungen entsprechen.
-5. **Wie kann ich die Leistung für hochauflösende Bilder verbessern?**
-   - Erwägen Sie eine Optimierung der Speichernutzung, indem Sie Bilder in kleineren Stapeln verarbeiten oder die Rasterparameter anpassen, um ein Gleichgewicht zwischen Qualität und Leistung herzustellen.
+
+**Was ist der Unterschied zwischen den Formaten SVG und BMP?**  
+SVG ist ein Vektorformat, das ohne Qualitätsverlust skalierbar ist, während BMP ein Rasterformat ist, das für Bilder mit fester Auflösung geeignet ist.
+
+**Kann ich mit Aspose.Imaging andere Bildtypen konvertieren?**  
+Ja, Aspose.Imaging unterstützt verschiedene Formate wie JPEG, PNG, TIFF usw. mit ähnlichen Konvertierungstechniken.
+
+**Gibt es eine Möglichkeit, mehrere SVG-Dateien gleichzeitig im Stapel zu verarbeiten?**  
+Absolut! Sie können den bereitgestellten Code erweitern, indem Sie über ein Verzeichnis mit SVG-Dateien iterieren und dieselbe Konvertierungslogik anwenden.
+
+**Was soll ich tun, wenn meine BMP-Ausgabedatei verzerrt ist?**  
+Überprüfen Sie Ihre `SvgRasterizationOptions` Einstellungen, insbesondere `PageWidth` Und `PageHeight`, um sicherzustellen, dass sie Ihren Bildanforderungen entsprechen.
+
+**Wie kann ich die Leistung für hochauflösende Bilder verbessern?**  
+Erwägen Sie eine Optimierung der Speichernutzung, indem Sie Bilder in kleineren Stapeln verarbeiten oder die Rasterparameter anpassen, um ein Gleichgewicht zwischen Qualität und Leistung herzustellen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

@@ -133,20 +133,20 @@ Siap untuk menyelami lebih dalam? Cobalah menerapkan solusi ini dalam proyek And
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging untuk Java?**
-   - Aspose.Imaging untuk Java adalah pustaka hebat yang menyediakan kemampuan pemrosesan gambar komprehensif, termasuk penanganan SVG.
+**Apa itu Aspose.Imaging untuk Java?**  
+Aspose.Imaging untuk Java adalah pustaka hebat yang menyediakan kemampuan pemrosesan gambar komprehensif, termasuk penanganan SVG.
 
-2. **Bagaimana cara memulai menggunakan Aspose.Imaging?**
-   - Mulailah dengan menyiapkan lingkungan Anda dan menambahkan dependensi yang diperlukan melalui Maven atau Gradle.
+**Bagaimana cara memulai menggunakan Aspose.Imaging?**  
+Mulailah dengan menyiapkan lingkungan Anda dan menambahkan dependensi yang diperlukan melalui Maven atau Gradle.
 
-3. **Bisakah saya mengonversi format gambar lain dengan Aspose.Imaging?**
-   - Ya, Aspose.Imaging mendukung berbagai format selain SVG dan PNG.
+**Bisakah saya mengonversi format gambar lain dengan Aspose.Imaging?**  
+Ya, Aspose.Imaging mendukung berbagai format selain SVG dan PNG.
 
-4. **Apa saja masalah umum saat memuat gambar?**
-   - Masalah umum meliputi jalur file yang salah atau jenis file yang tidak didukung. Pastikan file Anda ada di direktori yang ditentukan.
+**Apa saja masalah umum saat memuat gambar?**  
+Masalah umum meliputi jalur file yang salah atau jenis file yang tidak didukung. Pastikan file Anda ada di direktori yang ditentukan.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Imaging untuk Java?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/imaging/java/) dan menjelajahi forum komunitas untuk mendapatkan dukungan.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Imaging untuk Java?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/imaging/java/) dan menjelajahi forum komunitas untuk mendapatkan dukungan.
 
 ## Sumber daya
 

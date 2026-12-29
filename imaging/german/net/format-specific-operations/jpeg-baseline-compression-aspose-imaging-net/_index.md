@@ -125,16 +125,20 @@ Sind Sie bereit, Ihre Bildverarbeitungsfähigkeiten auf die nächste Stufe zu he
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Imaging für .NET?**
-   - Verwenden Sie NuGet oder die CLI, wie zuvor gezeigt.
-2. **Kann die Basislinienkomprimierung für alle JPEG-Bilder verwendet werden?**
-   - Ja, aber führen Sie immer Tests durch, um sicherzustellen, dass die Qualität Ihren Standards entspricht.
-3. **Welche Vorteile bietet die Verwendung von Puffergrößenhinweisen?**
-   - Sie helfen, die Speichernutzung während der Bildverarbeitung zu optimieren.
-4. **Wie verarbeite ich große Bildstapel effizient?**
-   - Erwägen Sie Techniken zur asynchronen Verarbeitung und Stapelverwaltung.
-5. **Ist es möglich, die JPEG-Komprimierung in einer CI/CD-Pipeline zu automatisieren?**
-   - Ja, integrieren Sie Aspose.Imaging in Ihre Build-Skripte für automatisierte Aufgaben.
+**Wie installiere ich Aspose.Imaging für .NET?**  
+Verwenden Sie NuGet oder die CLI, wie zuvor gezeigt.
+
+**Kann die Basislinienkomprimierung für alle JPEG-Bilder verwendet werden?**  
+Ja, aber führen Sie immer Tests durch, um sicherzustellen, dass die Qualität Ihren Standards entspricht.
+
+**Welche Vorteile bietet die Verwendung von Puffergrößenhinweisen?**  
+Sie helfen, die Speichernutzung während der Bildverarbeitung zu optimieren.
+
+**Wie verarbeite ich große Bildstapel effizient?**  
+Erwägen Sie Techniken zur asynchronen Verarbeitung und Stapelverwaltung.
+
+**Ist es möglich, die JPEG-Komprimierung in einer CI/CD-Pipeline zu automatisieren?**  
+Ja, integrieren Sie Aspose.Imaging in Ihre Build-Skripte für automatisierte Aufgaben.
 
 ## Ressourcen
 - [Aspose.Imaging .NET Dokumentation](https://reference.aspose.com/imaging/net/)

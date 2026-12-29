@@ -172,20 +172,20 @@ Pronti a portare i vostri progetti Java al livello successivo? Immergetevi nell'
 
 ## Sezione FAQ
 
-1. **Come posso risolvere gli errori "Immagine non trovata"?**
-   - Assicurarsi che i percorsi dei file siano specificati correttamente e siano accessibili.
-  
-2. **Aspose.Imaging può gestire altri formati di immagine oltre a SVG?**
-   - Sì, supporta un'ampia gamma di formati, tra cui JPEG, PNG, BMP e altri.
+**Come posso risolvere gli errori "Immagine non trovata"?**  
+Assicurarsi che i percorsi dei file siano specificati correttamente e siano accessibili.
 
-3. **Cosa devo fare se la libreria non viene caricata correttamente nel mio progetto?**
-   - Verifica che la configurazione dello strumento di build (Maven/Gradle) sia corretta e che le dipendenze siano risolte.
+**Aspose.Imaging può gestire altri formati di immagine oltre a SVG?**  
+Sì, supporta un'ampia gamma di formati, tra cui JPEG, PNG, BMP e altri.
 
-4. **Come posso ottimizzare le prestazioni durante l'elaborazione di immagini di grandi dimensioni?**
-   - Si può prendere in considerazione l'utilizzo della compressione delle immagini, dell'elaborazione di blocchi o delle funzionalità multithreading di Java.
+**Cosa devo fare se la libreria non viene caricata correttamente nel mio progetto?**  
+Verifica che la configurazione dello strumento di build (Maven/Gradle) sia corretta e che le dipendenze siano risolte.
 
-5. **L'utilizzo di Aspose.Imaging per Java ha un costo?**
-   - È disponibile una prova gratuita. Per un utilizzo prolungato, potrebbe essere necessario acquistare una licenza.
+**Come posso ottimizzare le prestazioni durante l'elaborazione di immagini di grandi dimensioni?**  
+Si può prendere in considerazione l'utilizzo della compressione delle immagini, dell'elaborazione di blocchi o delle funzionalità multithreading di Java.
+
+**L'utilizzo di Aspose.Imaging per Java ha un costo?**  
+È disponibile una prova gratuita. Per un utilizzo prolungato, potrebbe essere necessario acquistare una licenza.
 
 ## Risorse
 

@@ -185,20 +185,20 @@ Most már megtanultad, hogyan használhatod az Aspose.Imaging for Java programot
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging elsődleges felhasználása Java-ban?**
-   - Átfogó képfeldolgozásra használják, beleértve a képek betöltését, szerkesztését, szűrését és mentését különböző formátumokban.
+**Mi az Aspose.Imaging elsődleges felhasználása Java-ban?**  
+Átfogó képfeldolgozásra használják, beleértve a képek betöltését, szerkesztését, szűrését és mentését különböző formátumokban.
 
-2. **Alkalmazhatok több szűrőt egy képre az Aspose.Imaging segítségével?**
-   - Igen, több szűrőműveletet is láncba lehet fűzni egy `RasterImage`.
+**Alkalmazhatok több szűrőt egy képre az Aspose.Imaging segítségével?**  
+Igen, több szűrőműveletet is láncba lehet fűzni egy `RasterImage`.
 
-3. **Hogyan kezelhetem a nem támogatott képformátumokat az Aspose.Imaging segítségével?**
-   - Ellenőrizd a könyvtár dokumentációját a támogatott formátumokért, és használd a megfelelő hibakezelést a kódodban.
+**Hogyan kezelhetem a nem támogatott képformátumokat az Aspose.Imaging segítségével?**  
+Ellenőrizd a könyvtár dokumentációját a támogatott formátumokért, és használd a megfelelő hibakezelést a kódodban.
 
-4. **Van-e költsége az Aspose.Imaging Java-ban való használatának?**
-   - Bár létezik kereskedelmi verzió, ingyenes próbaverzióval vagy ideiglenes licenccel is elkezdheted.
+**Van-e költsége az Aspose.Imaging Java-ban való használatának?**  
+Bár létezik kereskedelmi verzió, ingyenes próbaverzióval vagy ideiglenes licenccel is elkezdheted.
 
-5. **Mit tegyek, ha a képátalakítás sikertelen?**
-   - Győződjön meg arról, hogy a bemeneti formátum támogatja az átküldést `RasterImage` és ellenőrizze, hogy nincsenek-e hibák a képfájl betöltése során.
+**Mit tegyek, ha a képátalakítás sikertelen?**  
+Győződjön meg arról, hogy a bemeneti formátum támogatja az átküldést `RasterImage` és ellenőrizze, hogy nincsenek-e hibák a képfájl betöltése során.
 
 ## Erőforrás
 

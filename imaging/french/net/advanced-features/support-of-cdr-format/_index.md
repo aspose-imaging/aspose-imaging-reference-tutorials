@@ -90,42 +90,45 @@ Si vous rencontrez des difficultés, la communauté est un excellent endroit pou
 
 ## FAQ
 
-### Q1 : Aspose.Imaging pour .NET est‑il compatible avec les dernières versions des fichiers CorelDRAW ?
+### Q1: Aspose.Imaging pour .NET est‑il compatible avec les dernières versions des fichiers CorelDRAW ?
 
-R1 : Oui, Aspose.Imaging pour .NET est conçu pour être compatible avec diverses versions de fichiers CorelDRAW, y compris les plus récentes.
+R1: Oui, Aspose.Imaging pour .NET est conçu pour être compatible avec diverses versions de fichiers CorelDRAW, y compris les plus récentes.
 
-### Q2 : Puis‑je utiliser Aspose.Imaging pour .NET à la fois sous Windows et dans des applications .NET Core ?
+### Q2: Puis‑je utiliser Aspose.Imaging pour .NET à la fois sous Windows et dans des applications .NET Core ?
 
-R2 : Absolument ! Aspose.Imaging pour .NET est polyvalent et peut être utilisé tant sous Windows que dans des applications .NET Core.
+R2: Absolument ! Aspose.Imaging pour .NET est polyvalent et peut être utilisé tant sous Windows que dans des applications .NET Core.
 
-### Q3 : Comment obtenir une licence temporaire pour Aspose.Imaging pour .NET ?
+### Q3: Comment obtenir une licence temporaire pour Aspose.Imaging pour .NET ?
 
-R3 : Vous pouvez obtenir une licence temporaire via [ce lien](https://purchase.aspose.com/temporary-license/).
+R3: Vous pouvez obtenir une licence temporaire via [ce lien](https://purchase.aspose.com/temporary-license/).
 
-### Q4 : Quels autres formats d’image Aspose.Imaging pour .NET prend‑il en charge ?
+### Q4: Quels autres formats d’image Aspose.Imaging pour .NET prend‑il en charge ?
 
-R4 : Aspose.Imaging pour .NET supporte un large éventail de formats d’image, notamment BMP, JPEG, PNG, TIFF, et bien d’autres.
+R4: Aspose.Imaging pour .NET supporte un large éventail de formats d’image, notamment BMP, JPEG, PNG, TIFF, et bien d’autres.
 
-### Q5 : Puis‑je essayer Aspose.Imaging pour .NET avant de l’acheter ?
+### Q5: Puis‑je essayer Aspose.Imaging pour .NET avant de l’acheter ?
 
-R5 : Bien sûr ! Vous pouvez obtenir un essai gratuit d’Aspose.Imaging pour .NET depuis [ce lien](https://releases.aspose.com/). Testez‑le pour vérifier s’il répond à vos besoins.
+R5: Bien sûr ! Vous pouvez obtenir un essai gratuit d’Aspose.Imaging pour .NET depuis [ce lien](https://releases.aspose.com/). Testez‑le pour vérifier s’il répond à vos besoins.
 
-## Questions fréquentes
+### Q6: La bibliothèque prend‑elle en charge la lecture de fichiers CDR chiffrés ou protégés par mot de passe ?
 
-**Q : La bibliothèque prend‑elle en charge la lecture de fichiers CDR chiffrés ou protégés par mot de passe ?**  
-R : Actuellement, Aspose.Imaging ne gère pas les fichiers CorelDRAW cryptés ; vous devez les déchiffrer avant le chargement.
+R6: Actuellement, Aspose.Imaging ne gère pas les fichiers CorelDRAW cryptés ; vous devez les déchiffrer avant le chargement.
 
-**Q : Puis‑je convertir directement une image CDR chargée en PNG ?**  
-R : Oui—une fois le CDR chargé, vous pouvez appeler `image.Save("output.png", new PngOptions());`.
+### Q7: Puis‑je convertir directement une image CDR chargée en PNG ?
 
-**Q : Existe‑t‑il un moyen d’énumérer toutes les calques d’un fichier CDR ?**  
-R : Aspose.Imaging expose les données vectorielles via la classe `VectorImage`, vous permettant d’énumérer les calques et les formes.
+R7: Oui—une fois le CDR chargé, vous pouvez appeler `image.Save("output.png", new PngOptions());`.
 
-**Q : Comment la consommation mémoire évolue‑t‑elle avec de gros fichiers CDR ?**  
-R : La bibliothèque ne charge que les données raster nécessaires ; toutefois, les fichiers très volumineux peuvent nécessiter une taille de tas accrue. Utilisez des instructions `using` pour garantir une libération correcte des ressources.
+### Q8: Existe‑t‑il un moyen d’énumérer toutes les calques d’un fichier CDR ?
 
-**Q : Existe‑t‑il des benchmarks de performance pour le chargement de fichiers CDR ?**  
-R : Les temps de chargement sont généralement inférieurs à 200 ms pour des fichiers jusqu’à 10 Mo sur du matériel moderne. Les performances varient selon la complexité du fichier.
+R8: Aspose.Imaging expose les données vectorielles via la classe `VectorImage`, vous permettant d’énumérer les calques et les formes.
+
+### Q9: Comment la consommation mémoire évolue‑t‑elle avec de gros fichiers CDR ?
+
+R9: La bibliothèque ne charge que les données raster nécessaires ; toutefois, les fichiers très volumineux peuvent nécessiter une taille de tas accrue. Utilisez des instructions `using` pour garantir une libération correcte des ressources.
+
+### Q10: Existe‑t‑il des benchmarks de performance pour le chargement de fichiers CDR ?
+
+R10: Les temps de chargement sont généralement inférieurs à 200 ms pour des fichiers jusqu’à 10 Mo sur du matériel moderne. Les performances varient selon la complexité du fichier.
 
 ---
 

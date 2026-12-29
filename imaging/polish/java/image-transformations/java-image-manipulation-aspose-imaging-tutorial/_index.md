@@ -186,20 +186,20 @@ Gotowy, aby wykorzystać zdobytą wiedzę w praktyce? Spróbuj zintegrować te f
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Imaging dla Java w moim środowisku IDE?**
-   - Użyj zależności Maven/Gradle lub pobierz plik JAR bezpośrednio i dodaj go do ścieżki bibliotek swojego projektu.
+**Jak zainstalować Aspose.Imaging dla Java w moim środowisku IDE?**  
+Użyj zależności Maven/Gradle lub pobierz plik JAR bezpośrednio i dodaj go do ścieżki bibliotek swojego projektu.
 
-2. **Czy mogę ładować obrazy z adresów URL za pomocą Aspose.Imaging?**
-   - Tak, możesz ładować obrazy z adresu URL, podając ciąg adresu URL zamiast lokalnej ścieżki do pliku.
+**Czy mogę ładować obrazy z adresów URL za pomocą Aspose.Imaging?**  
+Tak, możesz ładować obrazy z adresu URL, podając ciąg adresu URL zamiast lokalnej ścieżki do pliku.
 
-3. **Jakie formaty zapisywania obrazów obsługuje Aspose.Imaging?**
-   - Obsługuje różne formaty, w tym PNG, JPEG, BMP, TIFF i inne.
+**Jakie formaty zapisywania obrazów obsługuje Aspose.Imaging?**  
+Obsługuje różne formaty, w tym PNG, JPEG, BMP, TIFF i inne.
 
-4. **Czy istnieją jakieś ograniczenia w korzystaniu z bezpłatnej wersji próbnej Aspose.Imaging?**
-   - Bezpłatna wersja próbna obejmuje ocenę znaków wodnych na przetworzonych obrazach, ale oferuje pełny dostęp do funkcji.
+**Czy istnieją jakieś ograniczenia w korzystaniu z bezpłatnej wersji próbnej Aspose.Imaging?**  
+Bezpłatna wersja próbna obejmuje ocenę znaków wodnych na przetworzonych obrazach, ale oferuje pełny dostęp do funkcji.
 
-5. **Jak mogę zoptymalizować wydajność przetwarzania obrazu za pomocą Aspose.Imaging?**
-   - Stosuj efektywne praktyki zarządzania pamięcią, takie jak usuwanie obiektów, i rozważ przetwarzanie wsadowe w przypadku dużych zestawów danych.
+**Jak mogę zoptymalizować wydajność przetwarzania obrazu za pomocą Aspose.Imaging?**  
+Stosuj efektywne praktyki zarządzania pamięcią, takie jak usuwanie obiektów, i rozważ przetwarzanie wsadowe w przypadku dużych zestawów danych.
 
 ## Zasoby
 

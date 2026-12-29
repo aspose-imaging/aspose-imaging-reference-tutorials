@@ -117,20 +117,20 @@ Trong hướng dẫn này, bạn đã học cách tận dụng Aspose.Imaging fo
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Dữ liệu EXIF là gì?**
-   - Dữ liệu EXIF chứa siêu dữ liệu về ảnh, bao gồm cài đặt máy ảnh và dấu thời gian.
+**Dữ liệu EXIF là gì?**  
+Dữ liệu EXIF chứa siêu dữ liệu về ảnh, bao gồm cài đặt máy ảnh và dấu thời gian.
 
-2. **Làm thế nào để bắt đầu sử dụng Aspose.Imaging cho Java?**
-   - Cài đặt thư viện thông qua Maven hoặc Gradle hoặc tải trực tiếp từ trang web của Aspose.
+**Làm thế nào để bắt đầu sử dụng Aspose.Imaging cho Java?**  
+Cài đặt thư viện thông qua Maven hoặc Gradle hoặc tải trực tiếp từ trang web của Aspose.
 
-3. **Tôi có thể trích xuất dữ liệu EXIF từ các định dạng khác ngoài JPEG không?**
-   - Có, nhưng các tính năng cụ thể có thể thay đổi tùy theo khả năng định dạng tệp.
+**Tôi có thể trích xuất dữ liệu EXIF từ các định dạng khác ngoài JPEG không?**  
+Có, nhưng các tính năng cụ thể có thể thay đổi tùy theo khả năng định dạng tệp.
 
-4. **Sử dụng Aspose.Imaging cho Java có mất phí không?**
-   - Bạn có thể dùng thử miễn phí và mua giấy phép khi cần.
+**Sử dụng Aspose.Imaging cho Java có mất phí không?**  
+Bạn có thể dùng thử miễn phí và mua giấy phép khi cần.
 
-5. **Tôi có thể tìm thêm thông tin hoặc hỗ trợ ở đâu?**
-   - Ghé thăm [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/) hoặc tham gia diễn đàn cộng đồng của họ để được hỗ trợ.
+**Tôi có thể tìm thêm thông tin hoặc hỗ trợ ở đâu?**  
+Ghé thăm [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/) hoặc tham gia diễn đàn cộng đồng của họ để được hỗ trợ.
 
 ## Tài nguyên
 

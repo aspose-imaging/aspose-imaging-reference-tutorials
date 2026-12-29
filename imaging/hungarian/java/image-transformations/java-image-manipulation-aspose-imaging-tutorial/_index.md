@@ -186,20 +186,20 @@ Készen állsz arra, hogy a tanultakat a gyakorlatban is alkalmazd? Próbáld ki
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Imaging for Java-t az IDE-mbe?**
-   - Használj Maven/Gradle függőségeket, vagy töltsd le közvetlenül a JAR fájlt, és add hozzá a projekted könyvtári elérési útjához.
+**Hogyan telepíthetem az Aspose.Imaging for Java-t az IDE-mbe?**  
+Használj Maven/Gradle függőségeket, vagy töltsd le közvetlenül a JAR fájlt, és add hozzá a projekted könyvtári elérési útjához.
 
-2. **Betölthetek képeket URL-ekből az Aspose.Imaging használatával?**
-   - Igen, URL-címről is betölthet képeket az URL-karakterlánc megadásával a helyi fájl elérési útja helyett.
+**Betölthetek képeket URL-ekből az Aspose.Imaging használatával?**  
+Igen, URL-címről is betölthet képeket az URL-karakterlánc megadásával a helyi fájl elérési útja helyett.
 
-3. **Milyen formátumokat támogat az Aspose.Imaging a képek mentéséhez?**
-   - Különböző formátumokat támogat, beleértve a PNG, JPEG, BMP, TIFF és egyebeket.
+**Milyen formátumokat támogat az Aspose.Imaging a képek mentéséhez?**  
+Különböző formátumokat támogat, beleértve a PNG, JPEG, BMP, TIFF és egyebeket.
 
-4. **Vannak-e korlátozások az Aspose.Imaging ingyenes próbaverziójának használatában?**
-   - Az ingyenes próbaverzió értékelési vízjeleket tartalmaz a feldolgozott képeken, de teljes hozzáférést biztosít a funkciókhoz.
+**Vannak-e korlátozások az Aspose.Imaging ingyenes próbaverziójának használatában?**  
+Az ingyenes próbaverzió értékelési vízjeleket tartalmaz a feldolgozott képeken, de teljes hozzáférést biztosít a funkciókhoz.
 
-5. **Hogyan optimalizálhatom a képfeldolgozási teljesítményt az Aspose.Imaging segítségével?**
-   - Használjon hatékony memóriakezelési gyakorlatokat, például objektumok eltávolítását, és fontolja meg a kötegelt feldolgozást nagy adathalmazok esetén.
+**Hogyan optimalizálhatom a képfeldolgozási teljesítményt az Aspose.Imaging segítségével?**  
+Használjon hatékony memóriakezelési gyakorlatokat, például objektumok eltávolítását, és fontolja meg a kötegelt feldolgozást nagy adathalmazok esetén.
 
 ## Erőforrás
 

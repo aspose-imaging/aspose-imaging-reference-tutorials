@@ -171,20 +171,20 @@ Sẵn sàng chưa? Áp dụng những kỹ thuật này vào dự án tiếp the
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tệp JPEG lớn một cách hiệu quả?**
-   - Sử dụng xử lý hàng loạt và đảm bảo phân bổ bộ nhớ đầy đủ để quản lý việc sử dụng tài nguyên hiệu quả.
+**Làm thế nào để xử lý các tệp JPEG lớn một cách hiệu quả?**  
+Sử dụng xử lý hàng loạt và đảm bảo phân bổ bộ nhớ đầy đủ để quản lý việc sử dụng tài nguyên hiệu quả.
 
-2. **Aspose.Imaging có thể sử dụng cho hình ảnh PNG không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng khác nhau bao gồm PNG, cho phép chỉnh sửa hình ảnh linh hoạt.
+**Aspose.Imaging có thể sử dụng cho hình ảnh PNG không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng khác nhau bao gồm PNG, cho phép chỉnh sửa hình ảnh linh hoạt.
 
-3. **Những sai lầm thường gặp khi thao tác dữ liệu EXIF là gì?**
-   - Đảm bảo dữ liệu EXIF gốc được sao lưu trước khi ghi đè để tránh mất thông tin quan trọng.
+**Những sai lầm thường gặp khi thao tác dữ liệu EXIF là gì?**  
+Đảm bảo dữ liệu EXIF gốc được sao lưu trước khi ghi đè để tránh mất thông tin quan trọng.
 
-4. **Có thể thêm nhiều hình thu nhỏ cùng một lúc không?**
-   - Mặc dù Aspose.Imaging hỗ trợ thiết lập một hình thu nhỏ duy nhất, bạn vẫn có thể quản lý nhiều hình ảnh bằng cách lặp lại chúng và lưu theo trình tự.
+**Có thể thêm nhiều hình thu nhỏ cùng một lúc không?**  
+Mặc dù Aspose.Imaging hỗ trợ thiết lập một hình thu nhỏ duy nhất, bạn vẫn có thể quản lý nhiều hình ảnh bằng cách lặp lại chúng và lưu theo trình tự.
 
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Imaging Java ở đâu?**
-   - Khám phá [Ví dụ về Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) để có hướng dẫn toàn diện và đoạn mã.
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Imaging Java ở đâu?**  
+Khám phá [Ví dụ về Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) để có hướng dẫn toàn diện và đoạn mã.
 
 ## Tài nguyên
 

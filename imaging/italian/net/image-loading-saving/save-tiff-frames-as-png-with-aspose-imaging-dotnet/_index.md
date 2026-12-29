@@ -155,20 +155,20 @@ Fai il passo successivo e inizia a implementare questa soluzione nei tuoi proget
 
 ## Sezione FAQ
 
-1. **Posso salvare i frame in altri formati?**
-   - Sì, Aspose.Imaging supporta un'ampia gamma di formati come JPEG, BMP, GIF, ecc., utilizzando i rispettivi `ImageOptions`.
+**Posso salvare i frame in altri formati?**  
+Sì, Aspose.Imaging supporta un'ampia gamma di formati come JPEG, BMP, GIF, ecc., utilizzando i rispettivi `ImageOptions`.
 
-2. **Cosa succede se il mio file TIFF è troppo grande?**
-   - Si consiglia di elaborare l'immagine in blocchi più piccoli o di ottimizzare le impostazioni di memoria dell'ambiente.
+**Cosa succede se il mio file TIFF è troppo grande?**  
+Si consiglia di elaborare l'immagine in blocchi più piccoli o di ottimizzare le impostazioni di memoria dell'ambiente.
 
-3. **C'è una differenza di prestazioni tra le diverse versioni di .NET quando si utilizza Aspose.Imaging?**
-   - Le prestazioni possono variare; si consiglia di effettuare delle prove sulla propria configurazione specifica per determinare la configurazione migliore.
+**C'è una differenza di prestazioni tra le diverse versioni di .NET quando si utilizza Aspose.Imaging?**  
+Le prestazioni possono variare; si consiglia di effettuare delle prove sulla propria configurazione specifica per determinare la configurazione migliore.
 
-4. **Come gestire i file TIFF con profili colore incorporati?**
-   - Aspose.Imaging conserva i profili colore durante l'elaborazione, pertanto dovrebbero restare intatti nei file PNG salvati.
+**Come gestire i file TIFF con profili colore incorporati?**  
+Aspose.Imaging conserva i profili colore durante l'elaborazione, pertanto dovrebbero restare intatti nei file PNG salvati.
 
-5. **Posso usare questa libreria per le applicazioni web?**
-   - Sì, Aspose.Imaging può essere utilizzato nei progetti ASP.NET, garantendo la corretta gestione lato server dei dati delle immagini.
+**Posso usare questa libreria per le applicazioni web?**  
+Sì, Aspose.Imaging può essere utilizzato nei progetti ASP.NET, garantendo la corretta gestione lato server dei dati delle immagini.
 
 ## Risorse
 

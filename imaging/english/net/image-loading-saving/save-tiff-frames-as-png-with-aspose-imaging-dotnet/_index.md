@@ -160,20 +160,20 @@ Take the next step and start implementing this solution in your projects today!
 
 ## FAQ Section
 
-1. **Can I save frames to other formats?**
-   - Yes, Aspose.Imaging supports a wide range of formats like JPEG, BMP, GIF, etc., using their respective `ImageOptions`.
+**Can I save frames to other formats?**  
+Yes, Aspose.Imaging supports a wide range of formats like JPEG, BMP, GIF, etc., using their respective `ImageOptions`.
 
-2. **What if my TIFF file is too large?**
-   - Consider processing the image in smaller chunks or optimizing your environment's memory settings.
+**What if my TIFF file is too large?**  
+Consider processing the image in smaller chunks or optimizing your environment's memory settings.
 
-3. **Is there a performance difference between different .NET versions when using Aspose.Imaging?**
-   - Performance can vary; testing on your specific setup is recommended to determine the best configuration.
+**Is there a performance difference between different .NET versions when using Aspose.Imaging?**  
+Performance can vary; testing on your specific setup is recommended to determine the best configuration.
 
-4. **How do I handle TIFF files with embedded color profiles?**
-   - Aspose.Imaging retains color profiles during processing, so they should remain intact in saved PNGs.
+**How do I handle TIFF files with embedded color profiles?**  
+Aspose.Imaging retains color profiles during processing, so they should remain intact in saved PNGs.
 
-5. **Can I use this library for web applications?**
-   - Yes, Aspose.Imaging can be used in ASP.NET projects, ensuring proper server-side handling of image data.
+**Can I use this library for web applications?**  
+Yes, Aspose.Imaging can be used in ASP.NET projects, ensuring proper server-side handling of image data.
 
 ## Resources
 

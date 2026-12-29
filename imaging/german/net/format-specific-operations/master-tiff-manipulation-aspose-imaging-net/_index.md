@@ -142,20 +142,20 @@ Entdecken Sie weitere Funktionen von Aspose.Imaging oder integrieren Sie diese i
 
 ## FAQ-Bereich
 
-1. **Was ist der Unterschied zwischen dem Kopieren und dem Umbenennen einer TIFF-Datei?**  
-   Durch Kopieren wird ein exaktes Duplikat erstellt, während durch Umbenennen ein neuer Name für eine bessere Organisation bereitgestellt wird, ohne den Inhalt zu ändern.
+**Was ist der Unterschied zwischen dem Kopieren und dem Umbenennen einer TIFF-Datei?**  
+Durch Kopieren wird ein exaktes Duplikat erstellt, während durch Umbenennen ein neuer Name für eine bessere Organisation bereitgestellt wird, ohne den Inhalt zu ändern.
 
-2. **Kann ich mit Aspose.Imaging .NET andere Bildformate ändern?**  
-   Ja, es unterstützt verschiedene Formate, darunter JPEG, PNG, GIF, BMP und mehr.
+**Kann ich mit Aspose.Imaging .NET andere Bildformate ändern?**  
+Ja, es unterstützt verschiedene Formate, darunter JPEG, PNG, GIF, BMP und mehr.
 
-3. **Wie gehe ich effizient mit großen TIFF-Dateien um?**  
-   Nutzen Sie die Speicherverwaltungsfunktionen von Aspose.Imaging, um große Bilder zu verarbeiten, ohne übermäßige Ressourcen zu verbrauchen.
+**Wie gehe ich effizient mit großen TIFF-Dateien um?**  
+Nutzen Sie die Speicherverwaltungsfunktionen von Aspose.Imaging, um große Bilder zu verarbeiten, ohne übermäßige Ressourcen zu verbrauchen.
 
-4. **Gibt es eine Möglichkeit, mehrere TIFF-Bilder stapelweise zu verarbeiten?**  
-   Ja, implementieren Sie Schleifen oder parallele Verarbeitung zur Verarbeitung von Bildstapeln.
+**Gibt es eine Möglichkeit, mehrere TIFF-Bilder stapelweise zu verarbeiten?**  
+Ja, implementieren Sie Schleifen oder parallele Verarbeitung zur Verarbeitung von Bildstapeln.
 
-5. **Was passiert, wenn bei der Bildbearbeitung Fehler auftreten?**  
-   Überprüfen Sie die Dateiberechtigungen und stellen Sie sicher, dass alle Pfade korrekt sind. Tipps zur Fehlerbehebung finden Sie in der Aspose-Dokumentation.
+**Was passiert, wenn bei der Bildbearbeitung Fehler auftreten?**  
+Überprüfen Sie die Dateiberechtigungen und stellen Sie sicher, dass alle Pfade korrekt sind. Tipps zur Fehlerbehebung finden Sie in der Aspose-Dokumentation.
 
 ## Ressourcen
 - [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/net/)

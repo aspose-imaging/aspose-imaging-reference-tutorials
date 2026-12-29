@@ -208,20 +208,20 @@ Prêt à passer à l'étape suivante ? Essayez d'appliquer ces compétences dan
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Imaging pour Java ?**
-   - C'est une bibliothèque puissante pour la manipulation d'images, prenant en charge divers formats et offrant des outils de dessin étendus.
-   
-2. **Puis-je personnaliser la profondeur des couleurs avec Aspose.Imaging ?**
-   - Oui ! En définissant les bits par pixel à l'aide de `setBitsPerPixel()`, vous pouvez définir la qualité des couleurs de vos images.
+**À quoi sert Aspose.Imaging pour Java ?**  
+C'est une bibliothèque puissante pour la manipulation d'images, prenant en charge divers formats et offrant des outils de dessin étendus.
 
-3. **Comment gérer plusieurs formes dans une seule image ?**
-   - Utiliser `GraphicsPath` et `Figure` pour organiser et gérer efficacement plusieurs formes.
+**Puis-je personnaliser la profondeur des couleurs avec Aspose.Imaging ?**  
+Oui ! En définissant les bits par pixel à l'aide de `setBitsPerPixel()`, vous pouvez définir la qualité des couleurs de vos images.
 
-4. **Est-il possible de remplir des chemins avec des motifs différents ?**
-   - Absolument ! Le `HatchBrush` permet différentes couleurs d'arrière-plan, de premier plan et de styles de hachures.
+**Comment gérer plusieurs formes dans une seule image ?**  
+Utiliser `GraphicsPath` et `Figure` pour organiser et gérer efficacement plusieurs formes.
 
-5. **Quelles sont les meilleures pratiques pour la sauvegarde d’images dans Aspose.Imaging ?**
-   - Assurez-vous que le chemin d'accès au fichier est correctement spécifié et gérez efficacement les ressources à l'aide de try-with-resources.
+**Est-il possible de remplir des chemins avec des motifs différents ?**  
+Absolument ! Le `HatchBrush` permet différentes couleurs d'arrière-plan, de premier plan et de styles de hachures.
+
+**Quelles sont les meilleures pratiques pour la sauvegarde d’images dans Aspose.Imaging ?**  
+Assurez-vous que le chemin d'accès au fichier est correctement spécifié et gérez efficacement les ressources à l'aide de try-with-resources.
 
 ## Ressources
 

@@ -131,20 +131,20 @@ Pronti a iniziare a convertire le immagini nelle vostre applicazioni .NET? Prova
 
 ## Sezione FAQ
 
-**1. Che cos'è Aspose.Imaging per .NET?**
-- Una libreria che consente agli sviluppatori di gestire attività di elaborazione delle immagini, incluse le conversioni di formato, all'interno delle loro applicazioni .NET.
+**1. Che cos'è Aspose.Imaging per .NET?**  
+Una libreria che consente agli sviluppatori di gestire attività di elaborazione delle immagini, incluse le conversioni di formato, all'interno delle loro applicazioni .NET.
 
-**2. Come si installa Aspose.Imaging?**
-- Puoi installarlo tramite NuGet Package Manager o utilizzando la CLI .NET con `dotnet add package Aspose.Imaging`.
+**2. Come si installa Aspose.Imaging?**  
+Puoi installarlo tramite NuGet Package Manager o utilizzando la CLI .NET con `dotnet add package Aspose.Imaging`.
 
-**3. Posso convertire immagini diverse da BMP in PNG?**
-- Sì, Aspose.Imaging supporta un'ampia gamma di formati di immagine per la conversione.
+**3. Posso convertire immagini diverse da BMP in PNG?**  
+Sì, Aspose.Imaging supporta un'ampia gamma di formati di immagine per la conversione.
 
-**4. Ho bisogno di una licenza per utilizzare Aspose.Imaging in produzione?**
-- Per le applicazioni commerciali sarà necessaria una licenza acquistata o temporanea.
+**4. Ho bisogno di una licenza per utilizzare Aspose.Imaging in produzione?**  
+Per le applicazioni commerciali sarà necessaria una licenza acquistata o temporanea.
 
-**5. Quali sono alcuni problemi comuni nell'utilizzo di Aspose.Imaging?**
-- Tra i problemi più comuni rientrano percorsi di file errati ed errori di licenza; assicurarsi che entrambi siano configurati correttamente per un funzionamento senza intoppi.
+**5. Quali sono alcuni problemi comuni nell'utilizzo di Aspose.Imaging?**  
+Tra i problemi più comuni rientrano percorsi di file errati ed errori di licenza; assicurarsi che entrambi siano configurati correttamente per un funzionamento senza intoppi.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

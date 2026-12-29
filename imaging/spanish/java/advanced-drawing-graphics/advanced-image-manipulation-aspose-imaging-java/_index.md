@@ -267,8 +267,6 @@ R: Use las utilidades de conversión de color de la biblioteca—consulte la doc
 **P: ¿Existen trampas al guardar PNGs con transparencia?**  
 R: Asegúrese de usar `PngOptions` y que la extensión del archivo de destino sea `.png`. Guardar en JPEG descartará el canal alfa.
 
-## Preguntas frecuentes
-
 **P: ¿Puedo usar este código en un microservicio Spring Boot?**  
 R: Sí, Aspose.Imaging es puro Java y funciona sin problemas dentro de Spring Boot, siempre que incluya la dependencia Maven/Gradle y una licencia válida.
 

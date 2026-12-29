@@ -144,20 +144,20 @@ Bu eğitimde, Java için Aspose.Imaging kullanarak TIFF görüntülerini etkili 
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging Java'nın birincil kullanımı nedir?**
-   - Çeşitli formatlardaki görüntüleri yükleme, düzenleme ve kaydetme gibi gelişmiş görüntü işleme için kullanılır.
+**Aspose.Imaging Java'nın birincil kullanımı nedir?**  
+Çeşitli formatlardaki görüntüleri yükleme, düzenleme ve kaydetme gibi gelişmiş görüntü işleme için kullanılır.
 
-2. **Büyük TIFF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Akış ve toplu işlem gibi hafızayı verimli kullanan yöntemleri kullanın.
+**Büyük TIFF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Akış ve toplu işlem gibi hafızayı verimli kullanan yöntemleri kullanın.
 
-3. **Lisans olmadan Aspose.Imaging Java'yı kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Genişletilmiş yetenekler için geçici veya tam lisans başvurusunda bulunmayı düşünün.
+**Lisans olmadan Aspose.Imaging Java'yı kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Genişletilmiş yetenekler için geçici veya tam lisans başvurusunda bulunmayı düşünün.
 
-4. **Aspose.Imaging başka hangi formatları destekliyor?**
-   - PNG, JPEG, BMP ve daha fazlası dahil olmak üzere çok sayıda resim formatını destekler.
+**Aspose.Imaging başka hangi formatları destekliyor?**  
+PNG, JPEG, BMP ve daha fazlası dahil olmak üzere çok sayıda resim formatını destekler.
 
-5. **TiffOptions yapılandırmaları hakkında daha fazla dokümanı nerede bulabilirim?**
-   - Ziyaret edin [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/java/) Ayrıntılı kılavuzlar ve API referansları için.
+**TiffOptions yapılandırmaları hakkında daha fazla dokümanı nerede bulabilirim?**  
+Ziyaret edin [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/java/) Ayrıntılı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 

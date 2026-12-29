@@ -159,20 +159,20 @@ Becerilerinizi daha da ileri götürmek için Aspose.Imaging belgelerinde buluna
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging'i ücretsiz kullanabilir miyim?**
-   - Evet, ücretsiz deneme sürümü mevcut ve geçici olarak tüm özelliklere erişim sağlıyor.
+**Aspose.Imaging'i ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz deneme sürümü mevcut ve geçici olarak tüm özelliklere erişim sağlıyor.
 
-2. **Aspose.Imaging hangi dosya formatlarını destekliyor?**
-   - EMF, BMP, JPEG, PNG ve daha fazlası dahil olmak üzere çok sayıda formatı destekler.
+**Aspose.Imaging hangi dosya formatlarını destekliyor?**  
+EMF, BMP, JPEG, PNG ve daha fazlası dahil olmak üzere çok sayıda formatı destekler.
 
-3. **Lisanslama sorunlarıyla nasıl başa çıkabilirim?**
-   - Değerlendirme için geçici bir lisans talep edin veya uzun süreli kullanım için abonelik satın alın.
+**Lisanslama sorunlarıyla nasıl başa çıkabilirim?**  
+Değerlendirme için geçici bir lisans talep edin veya uzun süreli kullanım için abonelik satın alın.
 
-4. **Aspose.Imaging .NET Core ile uyumlu mu?**
-   - Evet, hem .NET Framework hem de .NET Core ortamlarıyla tam uyumludur.
+**Aspose.Imaging .NET Core ile uyumlu mu?**  
+Evet, hem .NET Framework hem de .NET Core ortamlarıyla tam uyumludur.
 
-5. **Aspose.Imaging kullanmanın performans üzerindeki etkileri nelerdir?**
-   - Verimli olmakla birlikte, yalnızca gerekli görüntü bölümlerini işleyerek kaynak kullanımını optimize etmeyi düşünün.
+**Aspose.Imaging kullanmanın performans üzerindeki etkileri nelerdir?**  
+Verimli olmakla birlikte, yalnızca gerekli görüntü bölümlerini işleyerek kaynak kullanımını optimize etmeyi düşünün.
 
 ## Kaynaklar
 

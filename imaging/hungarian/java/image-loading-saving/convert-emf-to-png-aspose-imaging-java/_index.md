@@ -159,20 +159,20 @@ Fedezze fel az Aspose.Imaging további funkcióit, vagy próbáljon meg más ké
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging?**
-   - Egy átfogó képfeldolgozó könyvtár, amely több fájlformátumot támogat.
+**Mi az Aspose.Imaging?**  
+Egy átfogó képfeldolgozó könyvtár, amely több fájlformátumot támogat.
 
-2. **Hogyan kezelhetem a memóriahasználatot nagyméretű képekkel Java-ban?**
-   - Használjon pufferelt adatfolyamokat és finomhangolja a JVM beállításait a nagyobb munkaterhelések hatékony kezeléséhez.
+**Hogyan kezelhetem a memóriahasználatot nagyméretű képekkel Java-ban?**  
+Használjon pufferelt adatfolyamokat és finomhangolja a JVM beállításait a nagyobb munkaterhelések hatékony kezeléséhez.
 
-3. **Konvertálhatok más fájlformátumokat az Aspose.Imaging segítségével?**
-   - Igen, az EMF-en és a PNG-n kívül számos képformátumot támogat.
+**Konvertálhatok más fájlformátumokat az Aspose.Imaging segítségével?**  
+Igen, az EMF-en és a PNG-n kívül számos képformátumot támogat.
 
-4. **Van támogatás a kötegelt feldolgozáshoz az Aspose.Imaging segítségével?**
-   - Abszolút! Módszereket biztosít több fájl hatékony kezelésére.
+**Van támogatás a kötegelt feldolgozáshoz az Aspose.Imaging segítségével?**  
+Abszolút! Módszereket biztosít több fájl hatékony kezelésére.
 
-5. **Hol találok további fejlett funkciókat az Aspose.Imagingben?**
-   - Látogassa meg a hivatalos [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/) részletes útmutatókért és API-referenciákért.
+**Hol találok további fejlett funkciókat az Aspose.Imagingben?**  
+Látogassa meg a hivatalos [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 

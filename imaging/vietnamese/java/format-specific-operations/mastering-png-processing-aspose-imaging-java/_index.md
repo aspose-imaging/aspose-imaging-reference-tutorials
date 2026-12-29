@@ -175,20 +175,20 @@ Sẵn sàng nâng cao kỹ năng của bạn? Hãy thử áp dụng các giải 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging for Java được sử dụng để làm gì?**
-   - Nó cung cấp một bộ công cụ xử lý hình ảnh toàn diện, bao gồm chuyển đổi định dạng, chỉnh sửa và thêm hình mờ.
+**Aspose.Imaging for Java được sử dụng để làm gì?**  
+Nó cung cấp một bộ công cụ xử lý hình ảnh toàn diện, bao gồm chuyển đổi định dạng, chỉnh sửa và thêm hình mờ.
 
-2. **Làm thế nào để tôi có được giấy phép dùng thử miễn phí cho Aspose.Imaging?**
-   - Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu cấp giấy phép tạm thời cho mục đích đánh giá.
+**Làm thế nào để tôi có được giấy phép dùng thử miễn phí cho Aspose.Imaging?**  
+Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu cấp giấy phép tạm thời cho mục đích đánh giá.
 
-3. **Aspose.Imaging có thể xử lý các định dạng khác ngoài PNG không?**
-   - Có, nó hỗ trợ nhiều định dạng hình ảnh bao gồm JPEG, TIFF, GIF và BMP.
+**Aspose.Imaging có thể xử lý các định dạng khác ngoài PNG không?**  
+Có, nó hỗ trợ nhiều định dạng hình ảnh bao gồm JPEG, TIFF, GIF và BMP.
 
-4. **Một số vấn đề thường gặp khi tải hình ảnh bằng Aspose.Imaging là gì?**
-   - Đảm bảo đường dẫn tệp là chính xác và bạn có quyền đọc cần thiết cho thư mục.
+**Một số vấn đề thường gặp khi tải hình ảnh bằng Aspose.Imaging là gì?**  
+Đảm bảo đường dẫn tệp là chính xác và bạn có quyền đọc cần thiết cho thư mục.
 
-5. **Làm thế nào để tối ưu hóa hiệu suất khi xử lý hình ảnh lớn?**
-   - Hãy cân nhắc sử dụng các biện pháp quản lý bộ nhớ hiệu quả và tận dụng đa luồng khi có thể.
+**Làm thế nào để tối ưu hóa hiệu suất khi xử lý hình ảnh lớn?**  
+Hãy cân nhắc sử dụng các biện pháp quản lý bộ nhớ hiệu quả và tận dụng đa luồng khi có thể.
 
 ## Tài nguyên
 

@@ -124,11 +124,21 @@ Bu eğitimde, Aspose.Imaging for .NET kullanarak SVG dosyalarından raster gör�
 Denemeye hazır mısınız? Bu çözümü bir sonraki projenizde uygulayın ve iş akışınızı nasıl geliştirdiğini görün!
 
 ## SSS Bölümü
-1. **Aspose.Imaging for .NET nedir?** SVG dosyalarıyla çalışma da dahil olmak üzere gelişmiş görüntü işleme yetenekleri sağlayan bir kütüphanedir.
-2. **Lisans satın almadan Aspose.Imaging'i hemen kullanabilir miyim?** Evet, özelliklerini değerlendirmek için ücretsiz denemeye başlayabilirsiniz.
-3. **Bu yöntemi kullanarak SVG'den raster olmayan görüntüleri çıkarmak mümkün müdür?** Bu özel uygulama raster görüntülere odaklanır; diğer türler farklı yaklaşımlar gerektirebilir.
-4. **Büyük SVG dosyalarını nasıl verimli bir şekilde kullanabilirim?** Bunları gruplar halinde işleyin ve verimli bellek yönetimi uygulamalarının takip edildiğinden emin olun.
-5. **Aspose.Imaging mevcut .NET projeleriyle sorunsuz bir şekilde entegre edilebilir mi?** Evet, NuGet veya diğer paket yöneticileri aracılığıyla eklenebilir ve .NET ekosisteminde iyi çalışır.
+
+**Aspose.Imaging for .NET nedir?**  
+SVG dosyalarıyla çalışma da dahil olmak üzere gelişmiş görüntü işleme yetenekleri sağlayan bir kütüphanedir.
+
+**Lisans satın almadan Aspose.Imaging'i hemen kullanabilir miyim?**  
+Evet, özelliklerini değerlendirmek için ücretsiz denemeye başlayabilirsiniz.
+
+**Bu yöntemi kullanarak SVG'den raster olmayan görüntüleri çıkarmak mümkün müdür?**  
+Bu özel uygulama raster görüntülere odaklanır; diğer türler farklı yaklaşımlar gerektirebilir.
+
+**Büyük SVG dosyalarını nasıl verimli bir şekilde kullanabilirim?**  
+Bunları gruplar halinde işleyin ve verimli bellek yönetimi uygulamalarının takip edildiğinden emin olun.
+
+**Aspose.Imaging mevcut .NET projeleriyle sorunsuz bir şekilde entegre edilebilir mi?**  
+Evet, NuGet veya diğer paket yöneticileri aracılığıyla eklenebilir ve .NET ekosisteminde iyi çalışır.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/)

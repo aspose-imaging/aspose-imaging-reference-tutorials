@@ -172,20 +172,20 @@ Gotowy, aby spróbować? Wdróż te rozwiązania i dowiedz się więcej o możli
 
 ## Sekcja FAQ
 
-1. **Czym jest DICOM?**  
-   DICOM to skrót od Digital Imaging and Communications in Medicine, standardowego formatu przechowywania obrazów medycznych.
-   
-2. **Jak zainstalować Aspose.Imaging dla Java?**  
-   Można dodać go jako zależność, używając Maven lub Gradle, albo pobrać plik JAR bezpośrednio.
+**Czym jest DICOM?**  
+DICOM to skrót od Digital Imaging and Communications in Medicine, standardowego formatu przechowywania obrazów medycznych.
 
-3. **Czy mogę zmieniać rozmiary innych formatów obrazów za pomocą Aspose.Imaging?**  
-   Tak, Aspose.Imaging obsługuje szeroką gamę formatów obrazów wykraczających poza DICOM.
+**Jak zainstalować Aspose.Imaging dla Java?**  
+Można dodać go jako zależność, używając Maven lub Gradle, albo pobrać plik JAR bezpośrednio.
 
-4. **Jakie są najczęstsze problemy występujące przy zmianie rozmiaru obrazów?**  
-   Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i błędy zarządzania pamięcią.
+**Czy mogę zmieniać rozmiary innych formatów obrazów za pomocą Aspose.Imaging?**  
+Tak, Aspose.Imaging obsługuje szeroką gamę formatów obrazów wykraczających poza DICOM.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Imaging?**  
-   Odwiedź [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/java/) aby uzyskać kompleksowe przewodniki i przykłady.
+**Jakie są najczęstsze problemy występujące przy zmianie rozmiaru obrazów?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i błędy zarządzania pamięcią.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Imaging?**  
+Odwiedź [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/java/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 

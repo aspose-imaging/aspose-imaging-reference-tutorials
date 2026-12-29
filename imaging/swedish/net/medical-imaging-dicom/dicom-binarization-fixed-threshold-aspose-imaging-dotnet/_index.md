@@ -150,20 +150,20 @@ I den här handledningen går vi igenom hur man implementerar DICOM-binarisering
 
 ## FAQ-sektion
 
-1. **Vad är ett fast tröskelvärde?**
-   - En fördefinierad nivå som används för att konvertera gråskalebilder till binärt format, vilket förbättrar vissa funktioner eller förenklar analysen.
+**Vad är ett fast tröskelvärde?**  
+En fördefinierad nivå som används för att konvertera gråskalebilder till binärt format, vilket förbättrar vissa funktioner eller förenklar analysen.
 
-2. **Kan jag använda Aspose.Imaging för .NET i kommersiella applikationer?**
-   - Ja, men du måste köpa en licens om ditt projekt går utöver den kostnadsfria provperiodens omfattning.
+**Kan jag använda Aspose.Imaging för .NET i kommersiella applikationer?**  
+Ja, men du måste köpa en licens om ditt projekt går utöver den kostnadsfria provperiodens omfattning.
 
-3. **Vilka är vanliga problem med DICOM-bildbehandling?**
-   - Felaktiga sökvägar och tröskelvärden kan leda till oväntade resultat; se till att dessa är korrekt konfigurerade.
+**Vilka är vanliga problem med DICOM-bildbehandling?**  
+Felaktiga sökvägar och tröskelvärden kan leda till oväntade resultat; se till att dessa är korrekt konfigurerade.
 
-4. **Hur felsöker jag licensproblem under utveckling?**
-   - Dubbelkolla att du har ansökt om ditt körkort korrekt eller överväg att skaffa ett tillfälligt körkort för längre provkörningar.
+**Hur felsöker jag licensproblem under utveckling?**  
+Dubbelkolla att du har ansökt om ditt körkort korrekt eller överväg att skaffa ett tillfälligt körkort för längre provkörningar.
 
-5. **Finns det alternativ till Aspose.Imaging för .NET?**
-   - Medan många bibliotek kan hantera bildbehandling, är Aspose.Imaging känt för sin omfattande funktionsuppsättning och användarvänlighet i .NET-miljön.
+**Finns det alternativ till Aspose.Imaging för .NET?**  
+Medan många bibliotek kan hantera bildbehandling, är Aspose.Imaging känt för sin omfattande funktionsuppsättning och användarvänlighet i .NET-miljön.
 
 ## Resurser
 - [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/net/)

@@ -163,20 +163,20 @@ Sie verfügen nun über einen vollständigen, produktionsreifen Workflow, um **P
 
 ## FAQ Abschnitt
 
-1. **Was ist der beste Weg, große PNG‑Dateien in Java zu handhaben?**  
-   Nutzen Sie Streaming‑Optionen und verarbeiten Sie Bilder bei Bedarf in kleineren Segmenten.
+**Was ist der beste Weg, große PNG‑Dateien in Java zu handhaben?**  
+Nutzen Sie Streaming‑Optionen und verarbeiten Sie Bilder bei Bedarf in kleineren Segmenten.
 
-2. **Kann ich mit Aspose.Imaging neben der Bittiefe noch andere Eigenschaften ändern?**  
-   Ja, Sie können Auflösung, Farbprofile, Metadaten und vieles mehr anpassen.
+**Kann ich mit Aspose.Imaging neben der Bittiefe noch andere Eigenschaften ändern?**  
+Ja, Sie können Auflösung, Farbprofile, Metadaten und vieles mehr anpassen.
 
-3. **Wie behebe ich häufige Probleme bei der Bildverarbeitung in Java?**  
-   Prüfen Sie Dateipfade, stellen Sie sicher, dass die Bibliotheks‑Version zu Ihrer Laufzeit passt, und konsultieren Sie die offizielle Dokumentation für Fehlercodes.
+**Wie behebe ich häufige Probleme bei der Bildverarbeitung in Java?**  
+Prüfen Sie Dateipfade, stellen Sie sicher, dass die Bibliotheks‑Version zu Ihrer Laufzeit passt, und konsultieren Sie die offizielle Dokumentation für Fehlercodes.
 
-4. **Entsteht ein Kostenfaktor bei der Nutzung von Aspose.Imaging für Java?**  
-   Eine kostenlose Testversion ist verfügbar; Kaufoptionen finden Sie auf der [Aspose‑Website](https://purchase.aspose.com/buy).
+**Entsteht ein Kostenfaktor bei der Nutzung von Aspose.Imaging für Java?**  
+Eine kostenlose Testversion ist verfügbar; Kaufoptionen finden Sie auf der [Aspose‑Website](https://purchase.aspose.com/buy).
 
-5. **Was tun, wenn meine Bildänderungen nicht sichtbar sind?**  
-   Vergewissern Sie sich, dass das Bild am erwarteten Ort gespeichert wird und dass Sie die neu gespeicherte Datei öffnen.
+**Was tun, wenn meine Bildänderungen nicht sichtbar sind?**  
+Vergewissern Sie sich, dass das Bild am erwarteten Ort gespeichert wird und dass Sie die neu gespeicherte Datei öffnen.
 
 ## Ressourcen
 

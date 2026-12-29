@@ -126,16 +126,21 @@ Bu eğitim size BMP seçeneklerini nasıl ayarlayacağınızı ve Aspose.Imaging
 Sonra, Aspose.Imaging'in daha fazla özelliğini keşfetmeyi veya kütüphane tarafından desteklenen diğer görüntüleme biçimlerine daha derinlemesine dalmayı düşünün. Başka sorularınız varsa veya yardıma ihtiyacınız varsa, şuraya bakın: [destek forumu](https://forum.aspose.com/c/imaging/14).
 
 ## SSS Bölümü
-1. **Aspose.Imaging for .NET nedir?**
-   - .NET uygulamalarında görüntü işleme görevleri için tasarlanmış güçlü bir kütüphanedir.
-2. **Aspose.Imaging'i .NET Core ile kullanabilir miyim?**
-   - Evet, .NET Core ve sonraki sürümleri destekliyor.
-3. **Bellek kullanımını verimli bir şekilde nasıl yönetebilirim?**
-   - Kullanımdan sonra nesneleri atın ve kullanın `using` kaynak temizliğini otomatik olarak halletmek için ifadeler.
-4. **İşlenebilecek görsel boyutunda bir sınır var mı?**
-   - Aspose.Imaging büyük resimleri işlemek için optimize edilmiştir, ancak her zaman sisteminizin kaynaklarını göz önünde bulundurun.
-5. **Aspose.Imaging başka hangi formatları destekliyor?**
-   - JPEG, PNG, GIF ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
+
+**Aspose.Imaging for .NET nedir?**  
+.NET uygulamalarında görüntü işleme görevleri için tasarlanmış güçlü bir kütüphanedir.
+
+**Aspose.Imaging'i .NET Core ile kullanabilir miyim?**  
+Evet, .NET Core ve sonraki sürümleri destekliyor.
+
+**Bellek kullanımını verimli bir şekilde nasıl yönetebilirim?**  
+Kullanımdan sonra nesneleri atın ve kullanın `using` kaynak temizliğini otomatik olarak halletmek için ifadeler.
+
+**İşlenebilecek görsel boyutunda bir sınır var mı?**  
+Aspose.Imaging büyük resimleri işlemek için optimize edilmiştir, ancak her zaman sisteminizin kaynaklarını göz önünde bulundurun.
+
+**Aspose.Imaging başka hangi formatları destekliyor?**  
+JPEG, PNG, GIF ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Imaging .NET Belgeleri](https://reference.aspose.com/imaging/net/)

@@ -179,20 +179,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menggambar elips denga
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Imaging untuk Java?**
-   - Pustaka yang canggih untuk pemrosesan gambar dalam aplikasi Java.
-   
-2. **Bagaimana cara memulai dengan Aspose.Imaging?**
-   - Instal pustaka menggunakan Maven, Gradle, atau langsung dari situs web mereka.
+**Apa itu Aspose.Imaging untuk Java?**  
+Pustaka yang canggih untuk pemrosesan gambar dalam aplikasi Java.
 
-3. **Bisakah saya menggambar bentuk lain dengan teknik serupa?**
-   - Ya, Aspose.Imaging mendukung berbagai bentuk dan garis.
+**Bagaimana cara memulai dengan Aspose.Imaging?**  
+Instal pustaka menggunakan Maven, Gradle, atau langsung dari situs web mereka.
 
-4. **Apa saja masalah umum saat menggambar elips?**
-   - Pastikan konfigurasi pena dan dimensi gambar yang benar.
+**Bisakah saya menggambar bentuk lain dengan teknik serupa?**  
+Ya, Aspose.Imaging mendukung berbagai bentuk dan garis.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Imaging?**
-   - Mengunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/java/) untuk panduan lengkap.
+**Apa saja masalah umum saat menggambar elips?**  
+Pastikan konfigurasi pena dan dimensi gambar yang benar.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Imaging?**  
+Mengunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/java/) untuk panduan lengkap.
 
 ## Sumber daya
 

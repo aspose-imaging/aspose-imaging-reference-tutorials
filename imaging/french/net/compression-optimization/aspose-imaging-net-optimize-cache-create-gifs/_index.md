@@ -167,20 +167,20 @@ Découvrez davantage de fonctionnalités offertes par Aspose.Imaging dans leur [
 
 ## Section FAQ
 
-1. **Quel est l’avantage d’utiliser l’optimisation du cache ?**
-   - L'optimisation du cache réduit l'utilisation du disque et de la mémoire, améliorant ainsi les performances lors des tâches de traitement d'image.
-   
-2. **Puis-je créer des GIF avec plus de 256 couleurs ?**
-   - Bien que vous puissiez définir une palette personnalisée avec jusqu'à 256 couleurs dans Aspose.Imaging pour .NET, il est essentiel d'équilibrer la qualité et la taille du fichier.
+**Quel est l’avantage d’utiliser l’optimisation du cache ?**  
+L'optimisation du cache réduit l'utilisation du disque et de la mémoire, améliorant ainsi les performances lors des tâches de traitement d'image.
 
-3. **Comment gérer efficacement le traitement d’images à grande échelle ?**
-   - Utilisez les paramètres de cache pour gérer efficacement l’allocation des ressources et envisagez des techniques de traitement par lots.
+**Puis-je créer des GIF avec plus de 256 couleurs ?**  
+Bien que vous puissiez définir une palette personnalisée avec jusqu'à 256 couleurs dans Aspose.Imaging pour .NET, il est essentiel d'équilibrer la qualité et la taille du fichier.
 
-4. **Existe-t-il une assistance disponible si je rencontre des problèmes avec Aspose.Imaging ?**
-   - Oui, vous pouvez trouver de l'aide sur le [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14).
+**Comment gérer efficacement le traitement d’images à grande échelle ?**  
+Utilisez les paramètres de cache pour gérer efficacement l’allocation des ressources et envisagez des techniques de traitement par lots.
 
-5. **Quelles sont les meilleures pratiques pour utiliser des palettes personnalisées dans les GIF ?**
-   - Choisissez des couleurs qui correspondent étroitement à vos objectifs de conception et testez différentes combinaisons pour obtenir des résultats optimaux.
+**Existe-t-il une assistance disponible si je rencontre des problèmes avec Aspose.Imaging ?**  
+Oui, vous pouvez trouver de l'aide sur le [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14).
+
+**Quelles sont les meilleures pratiques pour utiliser des palettes personnalisées dans les GIF ?**  
+Choisissez des couleurs qui correspondent étroitement à vos objectifs de conception et testez différentes combinaisons pour obtenir des résultats optimaux.
 
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

@@ -126,17 +126,20 @@ Du har lärt dig hur man konverterar en SVG-fil till ett komprimerat SVGZ-format
 
 ## FAQ-sektion
 
-1. **Vad är SVGZ?**
-   - SVGZ är en komprimerad version av SVG-filer som bibehåller vektorgrafikens kvalitet samtidigt som filstorleken minskas.
-   
-2. **Kan jag använda Aspose.Imaging gratis?**
-   - Ja, du kan börja med en gratis provperiod för att testa de grundläggande funktionerna.
-3. **Hur hanterar jag stora mängder bilder?**
-   - Optimera varje bild och se till att effektiva minneshanteringsmetoder finns på plats.
-4. **Stöds SVGZ i stor utsträckning i alla webbläsare?**
-   - De flesta moderna webbläsare stöder SVGZ; kontrollera dock kompatibiliteten med din målgrupps enheter.
-5. **Kan jag komprimera andra bildformat med Aspose.Imaging?**
-   - Ja, Aspose.Imaging stöder olika bildformat för komprimering och manipulation.
+**Vad är SVGZ?**  
+SVGZ är en komprimerad version av SVG-filer som bibehåller vektorgrafikens kvalitet samtidigt som filstorleken minskas.
+
+**Kan jag använda Aspose.Imaging gratis?**  
+Ja, du kan börja med en gratis provperiod för att testa de grundläggande funktionerna.
+
+**Hur hanterar jag stora mängder bilder?**  
+Optimera varje bild och se till att effektiva minneshanteringsmetoder finns på plats.
+
+**Stöds SVGZ i stor utsträckning i alla webbläsare?**  
+De flesta moderna webbläsare stöder SVGZ; kontrollera dock kompatibiliteten med din målgrupps enheter.
+
+**Kan jag komprimera andra bildformat med Aspose.Imaging?**  
+Ja, Aspose.Imaging stöder olika bildformat för komprimering och manipulation.
 
 ## Resurser
 - [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/net/)

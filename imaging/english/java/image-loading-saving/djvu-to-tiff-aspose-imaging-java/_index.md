@@ -277,20 +277,20 @@ Congratulations! You've successfully learned how to convert DjVu images to TIFF 
 
 ## FAQ Section
 
-1. **Can I convert other image formats using Aspose.Imaging?**
-   - Yes, Aspose.Imaging supports a wide range of formats including JPEG, PNG, BMP, GIF, and more.
+**Can I convert other image formats using Aspose.Imaging?**  
+Yes, Aspose.Imaging supports a wide range of formats including JPEG, PNG, BMP, GIF, and more.
 
-2. **What are some common issues when converting images?**
-   - Common issues include incorrect file paths, unsupported format presets, and memory leaks due to improper resource management.
+**What are some common issues when converting images?**  
+Common issues include incorrect file paths, unsupported format presets, and memory leaks due to improper resource management.
 
-3. **How do I handle large DjVu files efficiently?**
-   - Use batch processing and optimize your export settings to manage large files effectively without consuming excessive resources.
+**How do I handle large DjVu files efficiently?**  
+Use batch processing and optimize your export settings to manage large files effectively without consuming excessive resources.
 
-4. **Is Aspose.Imaging suitable for high-volume image conversion tasks?**
-   - Absolutely! Its robust performance makes it ideal for high-volume and complex image processing scenarios.
+**Is Aspose.Imaging suitable for high-volume image conversion tasks?**  
+Absolutely! Its robust performance makes it ideal for high-volume and complex image processing scenarios.
 
-5. **Can I modify the color depth of TIFF exports?**
-   - Yes, you can configure the color depth settings in `TiffOptions` to suit your needs.
+**Can I modify the color depth of TIFF exports?**  
+Yes, you can configure the color depth settings in `TiffOptions` to suit your needs.
 
 ## Resources
 

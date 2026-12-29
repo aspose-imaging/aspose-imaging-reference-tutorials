@@ -126,20 +126,21 @@ Untuk meningkatkan keterampilan Anda, jelajahi [Dokumentasi Aspose.Imaging](http
 Siap untuk mulai menerapkan solusi ini dalam proyek Anda? Pelajari Aspose.Imaging hari ini!
 
 ## Bagian FAQ
-**Q1: Dapatkah saya menggunakan Aspose.Imaging secara gratis?**
-- Ya, Anda dapat menggunakan versi uji coba. Untuk kemampuan yang lebih baik, pertimbangkan untuk membeli lisensi.
 
-**Q2: Format apa yang didukung Aspose.Imaging selain EMF?**
-- Aspose.Imaging mendukung lebih dari 50 format gambar termasuk PNG, JPEG, TIFF, dan banyak lagi.
+**Q1: Dapatkah saya menggunakan Aspose.Imaging secara gratis?**  
+Ya, Anda dapat menggunakan versi uji coba. Untuk kemampuan yang lebih baik, pertimbangkan untuk membeli lisensi.
 
-**Q3: Bagaimana cara menangani file EMF besar secara efisien di .NET?**
-- Gunakan praktik manajemen memori yang efisien dan teknik pemrosesan batch untuk mengoptimalkan kinerja.
+**Q2: Format apa yang didukung Aspose.Imaging selain EMF?**  
+Aspose.Imaging mendukung lebih dari 50 format gambar termasuk PNG, JPEG, TIFF, dan banyak lagi.
 
-**Q4: Apakah ada batasan jumlah gambar yang dapat saya proses dengan Aspose.Imaging?**
-- Tidak ada batasan khusus yang diberlakukan oleh Aspose.Imaging, tetapi kapasitas pemrosesan bergantung pada sumber daya sistem Anda.
+**Q3: Bagaimana cara menangani file EMF besar secara efisien di .NET?**  
+Gunakan praktik manajemen memori yang efisien dan teknik pemrosesan batch untuk mengoptimalkan kinerja.
 
-**Q5: Bagaimana cara memecahkan masalah saat memuat file EMF?**
-- Periksa jalur dan izin berkas. Pastikan berkas tidak rusak dan kompatibel dengan format Aspose.Imaging.
+**Q4: Apakah ada batasan jumlah gambar yang dapat saya proses dengan Aspose.Imaging?**  
+Tidak ada batasan khusus yang diberlakukan oleh Aspose.Imaging, tetapi kapasitas pemrosesan bergantung pada sumber daya sistem Anda.
+
+**Q5: Bagaimana cara memecahkan masalah saat memuat file EMF?**  
+Periksa jalur dan izin berkas. Pastikan berkas tidak rusak dan kompatibel dengan format Aspose.Imaging.
 
 ## Sumber daya
 - **Dokumentasi:** [Aspose.Imaging untuk .NET](https://reference.aspose.com/imaging/net/)

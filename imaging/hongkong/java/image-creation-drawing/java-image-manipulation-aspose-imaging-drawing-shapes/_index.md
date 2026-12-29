@@ -208,20 +208,20 @@ image.save("YOUR_OUTPUT_DIRECTORY/sample.bmp");
 
 ## 常見問題部分
 
-1. **Aspose.Imaging for Java 用於什麼？**
-   - 它是一個強大的影像處理庫，支援各種格式並提供豐富的繪圖工具。
-   
-2. **我可以使用 Aspose.Imaging 自訂顏色深度嗎？**
-   - 是的！透過使用以下方式設定每像素位數 `setBitsPerPixel()`，您可以定義影像的色彩品質。
+**Aspose.Imaging for Java 用於什麼？**  
+它是一個強大的影像處理庫，支援各種格式並提供豐富的繪圖工具。
 
-3. **如何處理單一影像中的多個形狀？**
-   - 使用 `GraphicsPath` 和 `Figure` 有效地組織和管理多種形狀。
+**我可以使用 Aspose.Imaging 自訂顏色深度嗎？**  
+是的！透過使用以下方式設定每像素位數 `setBitsPerPixel()`，您可以定義影像的色彩品質。
 
-4. **是否可以用不同的圖案填滿路徑？**
-   - 絕對！ `HatchBrush` 允許使用各種背景、前景色和陰影樣式。
+**如何處理單一影像中的多個形狀？**  
+使用 `GraphicsPath` 和 `Figure` 有效地組織和管理多種形狀。
 
-5. **在 Aspose.Imaging 中保存圖像的最佳實踐是什麼？**
-   - 確保檔案路徑規格正確並使用 try-with-resources 有效地管理資源。
+**是否可以用不同的圖案填滿路徑？**  
+絕對！ `HatchBrush` 允許使用各種背景、前景色和陰影樣式。
+
+**在 Aspose.Imaging 中保存圖像的最佳實踐是什麼？**  
+確保檔案路徑規格正確並使用 try-with-resources 有效地管理資源。
 
 ## 資源
 

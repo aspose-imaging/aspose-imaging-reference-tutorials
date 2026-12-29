@@ -154,20 +154,20 @@ Pronto para experimentar? Coloque em prática o que aprendeu hoje e veja os resu
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Imaging para Java?**
-   - Aspose.Imaging para Java é uma biblioteca versátil para processamento de imagens em vários formatos, ideal para desenvolvedores que precisam de recursos robustos de manipulação de imagens.
+**Para que é usado o Aspose.Imaging para Java?**  
+Aspose.Imaging para Java é uma biblioteca versátil para processamento de imagens em vários formatos, ideal para desenvolvedores que precisam de recursos robustos de manipulação de imagens.
 
-2. **Posso converter outros formatos de imagem usando o Aspose.Imaging?**
-   - Sim, o Aspose.Imaging suporta uma ampla variedade de formatos de imagem além de ICO e TIFF.
+**Posso converter outros formatos de imagem usando o Aspose.Imaging?**  
+Sim, o Aspose.Imaging suporta uma ampla variedade de formatos de imagem além de ICO e TIFF.
 
-3. **Há suporte para processamento em lote de imagens?**
-   - O Aspose.Imaging fornece ferramentas para manipular múltiplos arquivos de forma eficiente por meio de recursos de processamento em lote.
+**Há suporte para processamento em lote de imagens?**  
+O Aspose.Imaging fornece ferramentas para manipular múltiplos arquivos de forma eficiente por meio de recursos de processamento em lote.
 
-4. **Como lidar com imagens grandes com o Aspose.Imaging?**
-   - Utilize técnicas eficientes de gerenciamento de memória, como streaming de dados ou uso de tamanhos de imagem otimizados.
+**Como lidar com imagens grandes com o Aspose.Imaging?**  
+Utilize técnicas eficientes de gerenciamento de memória, como streaming de dados ou uso de tamanhos de imagem otimizados.
 
-5. **Quais são algumas limitações da versão de teste gratuita?**
-   - O teste gratuito pode impor limites de uso em determinados recursos; obter uma licença temporária pode fornecer acesso total durante o teste.
+**Quais são algumas limitações da versão de teste gratuita?**  
+O teste gratuito pode impor limites de uso em determinados recursos; obter uma licença temporária pode fornecer acesso total durante o teste.
 
 ## Recursos
 

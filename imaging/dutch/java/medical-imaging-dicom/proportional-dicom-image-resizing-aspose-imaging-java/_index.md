@@ -177,20 +177,20 @@ In deze handleiding hebben we besproken hoe u DICOM-afbeeldingen proportioneel k
 
 ## FAQ-sectie
 
-1. **Wat is de beste manier om een afbeeldingsformaatwijziging van hoge kwaliteit te garanderen?**
-   - Gebruik methoden zoals `AdaptiveResample` voor een beter behoud van de kwaliteit.
-   
-2. **Hoe verwerk ik grote DICOM-bestanden efficiënt?**
-   - Ga zorgvuldig om met het geheugen, gebruik efficiënte laad./opslagtechnieken en overweeg batchverwerking.
+**Wat is de beste manier om een afbeeldingsformaatwijziging van hoge kwaliteit te garanderen?**  
+Gebruik methoden zoals `AdaptiveResample` voor een beter behoud van de kwaliteit.
 
-3. **Kan Aspose.Imaging ook de grootte van andere afbeeldingen dan DICOM-afbeeldingen aanpassen?**
-   - Ja, verschillende formaten worden ondersteund, waaronder JPEG, PNG, TIFF, etc.
+**Hoe verwerk ik grote DICOM-bestanden efficiënt?**  
+Ga zorgvuldig om met het geheugen, gebruik efficiënte laad./opslagtechnieken en overweeg batchverwerking.
 
-4. **Wat zijn de licentieopties voor Aspose.Imaging?**
-   - Opties zijn onder andere een gratis proefversie, tijdelijke licenties ter evaluatie en volledige aankooplicenties.
+**Kan Aspose.Imaging ook de grootte van andere afbeeldingen dan DICOM-afbeeldingen aanpassen?**  
+Ja, verschillende formaten worden ondersteund, waaronder JPEG, PNG, TIFF, etc.
 
-5. **Waar kan ik gedetailleerde documentatie over Aspose.Imaging-functies vinden?**
-   - Bezoek [Aspose.Imaging Java-documentatie](https://reference.aspose.com/imaging/java/).
+**Wat zijn de licentieopties voor Aspose.Imaging?**  
+Opties zijn onder andere een gratis proefversie, tijdelijke licenties ter evaluatie en volledige aankooplicenties.
+
+**Waar kan ik gedetailleerde documentatie over Aspose.Imaging-functies vinden?**  
+Bezoek [Aspose.Imaging Java-documentatie](https://reference.aspose.com/imaging/java/).
 
 ## Bronnen
 

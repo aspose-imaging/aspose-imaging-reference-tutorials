@@ -125,20 +125,20 @@ Fedezze fel az Aspose.Imaging további funkcióit, például a képtranszformác
 
 ## GYIK szekció
 
-**1. kérdés: Mi a legjobb módja a nagy DICOM fájlok kezelésének?**
-- Használjon hatékony memóriakezelési technikákat, és szükség esetén fontolja meg a képek darabokban történő feldolgozását.
+**1. kérdés: Mi a legjobb módja a nagy DICOM fájlok kezelésének?**  
+Használjon hatékony memóriakezelési technikákat, és szükség esetén fontolja meg a képek darabokban történő feldolgozását.
 
-**2. kérdés: Konvertálhatok egyszerre több DICOM oldalt?**
-- Igen, az Aspose.Imaging támogatja a több képkockás DICOM fájlokat. Képkockákon keresztül haladhat, és mentheti őket egyenként vagy egy nagyobb képkészlet részeként.
+**2. kérdés: Konvertálhatok egyszerre több DICOM oldalt?**  
+Igen, az Aspose.Imaging támogatja a több képkockás DICOM fájlokat. Képkockákon keresztül haladhat, és mentheti őket egyenként vagy egy nagyobb képkészlet részeként.
 
-**3. kérdés: Mit tegyek, ha a konvertálás sikertelen?**
-- Ellenőrizze a fájlok betöltése és mentése során fellépő hibákat. Győződjön meg arról, hogy a DICOM fájlok elérhetők és nem sérültek.
+**3. kérdés: Mit tegyek, ha a konvertálás sikertelen?**  
+Ellenőrizze a fájlok betöltése és mentése során fellépő hibákat. Győződjön meg arról, hogy a DICOM fájlok elérhetők és nem sérültek.
 
-**4. kérdés: Hogyan optimalizálhatom tovább a PNG kimeneti minőségét?**
-- Beállítás `PngOptions` beállításokat, például a színmélységet, a tömörítési szintet és a felbontást az igényeidnek megfelelően.
+**4. kérdés: Hogyan optimalizálhatom tovább a PNG kimeneti minőségét?**  
+Beállítás `PngOptions` beállításokat, például a színmélységet, a tömörítési szintet és a felbontást az igényeidnek megfelelően.
 
-**K5: Lehetséges ez a konverzió integrálni egy webes alkalmazásba?**
-- Abszolút. Az Aspose.Imaging for .NET jól működik ASP.NET környezetekben, lehetővé téve a szerveroldali képfeldolgozást.
+**Lehetséges ez a konverzió integrálni egy webes alkalmazásba?**  
+Abszolút. Az Aspose.Imaging for .NET jól működik ASP.NET környezetekben, lehetővé téve a szerveroldali képfeldolgozást.
 
 ## Erőforrás
 

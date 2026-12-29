@@ -135,16 +135,21 @@ Anda sekarang telah mempelajari cara memanfaatkan **Aspose.Imaging untuk .NET** 
 Bereksperimenlah dengan berbagai format gambar yang didukung oleh Aspose.Imaging, atau pelajari lebih dalam fitur-fiturnya yang canggih seperti transformasi gambar dan manipulasi metadata.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Imaging untuk .NET?**
-   - Pustaka yang memungkinkan pengembang menangani gambar dalam aplikasi .NET secara efektif.
-2. **Bagaimana cara mengelola berkas TIFF berukuran besar dengan pustaka ini?**
-   - Gunakan metode streaming yang disediakan oleh perpustakaan untuk memproses gambar besar secara efisien.
-3. **Bisakah saya memodifikasi metadata gambar menggunakan Aspose.Imaging?**
-   - Ya, ia menyediakan opsi komprehensif untuk membaca dan mengedit metadata.
-4. **Apakah ada dukungan untuk format gambar lain selain TIFF?**
-   - Tentu saja! Aspose.Imaging mendukung berbagai format termasuk JPEG, PNG, BMP, dan banyak lagi.
-5. **Apa persyaratan lisensi untuk menggunakan Aspose.Imaging?**
-   - Lisensi sementara tersedia untuk tujuan evaluasi, dan penggunaan penuh memerlukan pembelian lisensi.
+
+**Apa itu Aspose.Imaging untuk .NET?**  
+Pustaka yang memungkinkan pengembang menangani gambar dalam aplikasi .NET secara efektif.
+
+**Bagaimana cara mengelola berkas TIFF berukuran besar dengan pustaka ini?**  
+Gunakan metode streaming yang disediakan oleh perpustakaan untuk memproses gambar besar secara efisien.
+
+**Bisakah saya memodifikasi metadata gambar menggunakan Aspose.Imaging?**  
+Ya, ia menyediakan opsi komprehensif untuk membaca dan mengedit metadata.
+
+**Apakah ada dukungan untuk format gambar lain selain TIFF?**  
+Tentu saja! Aspose.Imaging mendukung berbagai format termasuk JPEG, PNG, BMP, dan banyak lagi.
+
+**Apa persyaratan lisensi untuk menggunakan Aspose.Imaging?**  
+Lisensi sementara tersedia untuk tujuan evaluasi, dan penggunaan penuh memerlukan pembelian lisensi.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

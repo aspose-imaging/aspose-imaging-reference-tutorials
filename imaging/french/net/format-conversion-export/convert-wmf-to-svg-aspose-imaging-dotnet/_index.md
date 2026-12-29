@@ -148,20 +148,20 @@ Prêt à essayer ? Plongez plus profondément dans [Documentation d'Aspose.Imag
 
 ## Section FAQ
 
-1. **Quel est l’avantage d’utiliser SVG par rapport à WMF ?**
-   - SVG offre une meilleure évolutivité et des tailles de fichiers plus petites, idéales pour les applications Web.
+**Quel est l’avantage d’utiliser SVG par rapport à WMF ?**  
+SVG offre une meilleure évolutivité et des tailles de fichiers plus petites, idéales pour les applications Web.
 
-2. **Aspose.Imaging peut-il gérer les conversions par lots ?**
-   - Oui, vous pouvez automatiser plusieurs conversions d’images au sein d’un seul flux d’application.
+**Aspose.Imaging peut-il gérer les conversions par lots ?**  
+Oui, vous pouvez automatiser plusieurs conversions d’images au sein d’un seul flux d’application.
 
-3. **Comment résoudre le problème si ma sortie SVG semble pixelisée ?**
-   - Ajustez les options de rastérisation pour garantir des dimensions et des paramètres de qualité corrects.
+**Comment résoudre le problème si ma sortie SVG semble pixelisée ?**  
+Ajustez les options de rastérisation pour garantir des dimensions et des paramètres de qualité corrects.
 
-4. **Est-il possible de convertir directement des fichiers WMF sans les charger au préalable ?**
-   - Le chargement est nécessaire pour configurer les paramètres de conversion avant l'enregistrement au format SVG.
+**Est-il possible de convertir directement des fichiers WMF sans les charger au préalable ?**  
+Le chargement est nécessaire pour configurer les paramètres de conversion avant l'enregistrement au format SVG.
 
-5. **Quels sont les mots-clés longue traîne liés à ce processus ?**
-   - « Conversion WMF vers SVG d'Aspose.Imaging .NET » et « Configuration des options de rastérisation dans Aspose.Imaging ».
+**Quels sont les mots-clés longue traîne liés à ce processus ?**  
+« Conversion WMF vers SVG d'Aspose.Imaging .NET » et « Configuration des options de rastérisation dans Aspose.Imaging ».
 
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/)

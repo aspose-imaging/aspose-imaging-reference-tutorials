@@ -131,16 +131,21 @@ Elsajátítottad a DJVU képek betöltését és az oldalak PNG formátumba konv
 **Cselekvésre ösztönzés**: Implementáld ezt a megoldást a projektedbe, és oszd meg tapasztalataidat vagy kérdéseidet a közösségi fórumokon!
 
 ## GYIK szekció
-1. **Mi az a DJVU fájl?**
-   - Hatékony tömörítést és többoldalas tárolást biztosító formátum beolvasott dokumentumok tárolására.
-2. **Átalakíthatom a teljes DJVU dokumentumot egyszerre PNG-vé?**
-   - Igen, az összes oldal végigjárásával, a fent látható módon.
-3. **Hogyan tudom beállítani a kimeneti PNG fájlok minőségét?**
-   - Módosítás `PngOptions` olyan tulajdonságok, mint `CompressionLevel` és `ColorType`.
-4. **Mi van, ha az alkalmazásomnak más formátumokat, például PDF-et vagy TIFF-et kell kezelnie?**
-   - Az Aspose.Imaging számos formátumot támogat, beleértve a PDF-et és a TIFF-et is.
-5. **Hol találok részletesebb dokumentációt az Aspose.Imaging for .NET-ről?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/imaging/net/) átfogó útmutatókért és API-referenciákért.
+
+**Mi az a DJVU fájl?**  
+Hatékony tömörítést és többoldalas tárolást biztosító formátum beolvasott dokumentumok tárolására.
+
+**Átalakíthatom a teljes DJVU dokumentumot egyszerre PNG-vé?**  
+Igen, az összes oldal végigjárásával, a fent látható módon.
+
+**Hogyan tudom beállítani a kimeneti PNG fájlok minőségét?**  
+Módosítás `PngOptions` olyan tulajdonságok, mint `CompressionLevel` és `ColorType`.
+
+**Mi van, ha az alkalmazásomnak más formátumokat, például PDF-et vagy TIFF-et kell kezelnie?**  
+Az Aspose.Imaging számos formátumot támogat, beleértve a PDF-et és a TIFF-et is.
+
+**Hol találok részletesebb dokumentációt az Aspose.Imaging for .NET-ről?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/imaging/net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel itt: [Aspose képalkotási dokumentációk](https://reference.aspose.com/imaging/net/).

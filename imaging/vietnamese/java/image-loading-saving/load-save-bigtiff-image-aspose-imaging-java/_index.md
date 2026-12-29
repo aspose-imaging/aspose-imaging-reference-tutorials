@@ -164,20 +164,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tải và lư
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tệp BigTIFF là gì?**
-   - Tệp BigTIFF là phần mở rộng của định dạng TIFF, cho phép tạo ra tệp có kích thước lớn hơn bằng cách hỗ trợ độ lệch 64 bit.
+**Tệp BigTIFF là gì?**  
+Tệp BigTIFF là phần mở rộng của định dạng TIFF, cho phép tạo ra tệp có kích thước lớn hơn bằng cách hỗ trợ độ lệch 64 bit.
 
-2. **Làm thế nào để cài đặt Aspose.Imaging cho Java bằng Maven hoặc Gradle?**
-   - Thêm sự phụ thuộc vào `pom.xml` hoặc `build.gradle` như được hiển thị trong phần thiết lập.
+**Làm thế nào để cài đặt Aspose.Imaging cho Java bằng Maven hoặc Gradle?**  
+Thêm sự phụ thuộc vào `pom.xml` hoặc `build.gradle` như được hiển thị trong phần thiết lập.
 
-3. **Tôi có thể sử dụng Aspose.Imaging mà không cần giấy phép không?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng một số tính năng có thể bị hạn chế cho đến khi bạn có được giấy phép đầy đủ.
+**Tôi có thể sử dụng Aspose.Imaging mà không cần giấy phép không?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng một số tính năng có thể bị hạn chế cho đến khi bạn có được giấy phép đầy đủ.
 
-4. **Tôi có thể lưu ảnh BigTIFF ở định dạng nào khi sử dụng Aspose.Imaging?**
-   - Bạn có thể chuyển đổi và lưu hình ảnh BigTIFF thành nhiều định dạng phụ TIFF khác nhau như TiffLzwRgba, cũng như các định dạng hình ảnh được Aspose.Imaging hỗ trợ.
+**Tôi có thể lưu ảnh BigTIFF ở định dạng nào khi sử dụng Aspose.Imaging?**  
+Bạn có thể chuyển đổi và lưu hình ảnh BigTIFF thành nhiều định dạng phụ TIFF khác nhau như TiffLzwRgba, cũng như các định dạng hình ảnh được Aspose.Imaging hỗ trợ.
 
-5. **Tôi phải xử lý lỗi như thế nào khi tải hoặc lưu hình ảnh bằng Aspose.Imaging?**
-   - Sử dụng khối try-catch để quản lý các ngoại lệ một cách hiệu quả, đảm bảo ứng dụng của bạn xử lý các sự cố liên quan đến tệp một cách trơn tru.
+**Tôi phải xử lý lỗi như thế nào khi tải hoặc lưu hình ảnh bằng Aspose.Imaging?**  
+Sử dụng khối try-catch để quản lý các ngoại lệ một cách hiệu quả, đảm bảo ứng dụng của bạn xử lý các sự cố liên quan đến tệp một cách trơn tru.
 
 ## Tài nguyên
 

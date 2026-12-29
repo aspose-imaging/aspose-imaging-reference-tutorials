@@ -132,16 +132,21 @@ To further explore, consider integrating this functionality into larger systems 
 Ready to put your new skills to the test? Implement this solution in your next project and experience the difference firsthand!
 
 ## FAQ Section
-1. **What is Aspose.Imaging for .NET used for?**
-   - It's a library designed for image processing tasks, including batch conversion of TIFF images.
-2. **Can I rotate TIFF pages by angles other than 90 degrees?**
-   - Yes, you can modify the rotation angle in the code as needed.
-3. **Is it possible to process non-TIFF formats with Aspose.Imaging?**
-   - Absolutely! Aspose.Imaging supports a wide range of image formats beyond TIFF.
-4. **How do I handle large TIFF files efficiently?**
-   - Implement batch processing and ensure proper memory management techniques are in place.
-5. **Where can I find more resources on using Aspose.Imaging for .NET?**
-   - Visit the [Aspose documentation](https://reference.aspose.com/imaging/net/) and other provided links for comprehensive guides and support.
+
+**What is Aspose.Imaging for .NET used for?**  
+It's a library designed for image processing tasks, including batch conversion of TIFF images.
+
+**Can I rotate TIFF pages by angles other than 90 degrees?**  
+Yes, you can modify the rotation angle in the code as needed.
+
+**Is it possible to process non-TIFF formats with Aspose.Imaging?**  
+Absolutely! Aspose.Imaging supports a wide range of image formats beyond TIFF.
+
+**How do I handle large TIFF files efficiently?**  
+Implement batch processing and ensure proper memory management techniques are in place.
+
+**Where can I find more resources on using Aspose.Imaging for .NET?**  
+Visit the [Aspose documentation](https://reference.aspose.com/imaging/net/) and other provided links for comprehensive guides and support.
 
 ## Resources
 - Documentation: [Aspose.Imaging .NET Reference](https://reference.aspose.com/imaging/net/)

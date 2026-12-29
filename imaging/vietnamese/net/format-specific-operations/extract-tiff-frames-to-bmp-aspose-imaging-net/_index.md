@@ -148,16 +148,21 @@ Bây giờ bạn đã biết cách trích xuất khung hình từ ảnh TIFF và
 **Các bước tiếp theo**:Hãy thử tích hợp tính năng này vào một dự án hiện có hoặc khám phá thêm các khả năng của Aspose.Imaging để thực hiện các tác vụ xử lý hình ảnh nâng cao hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Cách tốt nhất để xử lý các tệp TIFF lớn là gì?**
-   - Phân chia tệp bằng cách trích xuất khung và xử lý từng khung riêng lẻ để quản lý việc sử dụng bộ nhớ hiệu quả.
-2. **Tôi có thể trích xuất các định dạng TIFF không chuẩn không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng TIFF; hãy kiểm tra tài liệu để biết các trường hợp cụ thể.
-3. **Làm thế nào để tôi có thể xin được giấy phép tạm thời?**
-   - Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
-4. **Yêu cầu hệ thống để sử dụng Aspose.Imaging là gì?**
-   - Đảm bảo bạn đã cài đặt .NET Framework hoặc .NET Core/5+ trên hệ thống của mình.
-5. **Có giới hạn số khung hình tôi có thể trích xuất không?**
-   - Không có giới hạn cố hữu, nhưng hiệu suất có thể thay đổi tùy theo kích thước hình ảnh và tài nguyên hệ thống.
+
+**Cách tốt nhất để xử lý các tệp TIFF lớn là gì?**  
+Phân chia tệp bằng cách trích xuất khung và xử lý từng khung riêng lẻ để quản lý việc sử dụng bộ nhớ hiệu quả.
+
+**Tôi có thể trích xuất các định dạng TIFF không chuẩn không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng TIFF; hãy kiểm tra tài liệu để biết các trường hợp cụ thể.
+
+**Làm thế nào để tôi có thể xin được giấy phép tạm thời?**  
+Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
+
+**Yêu cầu hệ thống để sử dụng Aspose.Imaging là gì?**  
+Đảm bảo bạn đã cài đặt .NET Framework hoặc .NET Core/5+ trên hệ thống của mình.
+
+**Có giới hạn số khung hình tôi có thể trích xuất không?**  
+Không có giới hạn cố hữu, nhưng hiệu suất có thể thay đổi tùy theo kích thước hình ảnh và tài nguyên hệ thống.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)

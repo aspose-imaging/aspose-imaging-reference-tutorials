@@ -175,20 +175,20 @@ import com.aspose.imaging.examples.Utils;
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Imaging이란 무엇인가요?**
-   - 다양한 형식과 작업을 지원하는 강력한 이미지 처리 라이브러리입니다.
-   
-2. **임시면허는 어떻게 받을 수 있나요?**
-   - 방문하다 [임시 면허](https://purchase.aspose.com/temporary-license/) 요청하려면.
+**Java용 Aspose.Imaging이란 무엇인가요?**  
+다양한 형식과 작업을 지원하는 강력한 이미지 처리 라이브러리입니다.
 
-3. **Aspose.Imaging을 사용하여 대량으로 이미지 크기를 조정할 수 있나요?**
-   - 네, 일괄 처리 기술을 사용하면 여러 이미지를 효율적으로 처리할 수 있습니다.
+**임시면허는 어떻게 받을 수 있나요?**  
+방문하다 [임시 면허](https://purchase.aspose.com/temporary-license/) 요청하려면.
 
-4. **Aspose.Imaging을 사용하기 위한 시스템 요구 사항은 무엇입니까?**
-   - JDK 8 이상 및 호환되는 Java IDE.
+**Aspose.Imaging을 사용하여 대량으로 이미지 크기를 조정할 수 있나요?**  
+네, 일괄 처리 기술을 사용하면 여러 이미지를 효율적으로 처리할 수 있습니다.
 
-5. **문제가 발생하면 어디에서 지원을 받을 수 있나요?**
-   - 참여하세요 [Aspose 포럼](https://forum.aspose.com/c/imaging/14) 커뮤니티와 공식적인 지원을 위해.
+**Aspose.Imaging을 사용하기 위한 시스템 요구 사항은 무엇입니까?**  
+JDK 8 이상 및 호환되는 Java IDE.
+
+**문제가 발생하면 어디에서 지원을 받을 수 있나요?**  
+참여하세요 [Aspose 포럼](https://forum.aspose.com/c/imaging/14) 커뮤니티와 공식적인 지원을 위해.
 
 ## 자원
 

@@ -169,20 +169,20 @@ Java 프로젝트를 한 단계 더 발전시킬 준비가 되셨나요? 지금 
 
 ## FAQ 섹션
 
-**질문 1: Aspose.Imaging으로 AVIF 이미지를 로드할 때 예외를 어떻게 처리합니까?**
-- try-catch 블록을 사용하세요 `Image.load()` 파일을 읽는 동안 발생하는 모든 오류를 포착하고 관리하는 방법입니다.
+**Aspose.Imaging으로 AVIF 이미지를 로드할 때 예외를 어떻게 처리합니까?**  
+try-catch 블록을 사용하세요 `Image.load()` 파일을 읽는 동안 발생하는 모든 오류를 포착하고 관리하는 방법입니다.
 
-**질문 2: Aspose.Imaging은 AVIF 외에 다른 이미지 포맷을 처리할 수 있나요?**
-- 네, Aspose.Imaging은 JPEG, PNG, TIFF 등 다양한 형식을 지원합니다. 각 형식에 대한 자세한 내용은 설명서를 참조하세요.
+**Aspose.Imaging은 AVIF 외에 다른 이미지 포맷을 처리할 수 있나요?**  
+네, Aspose.Imaging은 JPEG, PNG, TIFF 등 다양한 형식을 지원합니다. 각 형식에 대한 자세한 내용은 설명서를 참조하세요.
 
-**질문 3: Aspose.Imaging을 사용하면 이미지를 일괄 처리할 수 있나요?**
-- 물론입니다! 여러 이미지를 루프로 처리하여 각 파일에 동일한 로직을 개별적으로 적용할 수 있습니다.
+**Aspose.Imaging을 사용하면 이미지를 일괄 처리할 수 있나요?**  
+물론입니다! 여러 이미지를 루프로 처리하여 각 파일에 동일한 로직을 개별적으로 적용할 수 있습니다.
 
-**질문 4: Aspose.Imaging을 사용할 때 애플리케이션이 최적화되었는지 어떻게 확인할 수 있나요?**
-- 버퍼링된 스트림을 활용하고 try-with-resources 문 내에서 리소스를 효과적으로 관리하여 메모리 사용량을 모니터링하고 코드를 최적화합니다.
+**Aspose.Imaging을 사용할 때 애플리케이션이 최적화되었는지 어떻게 확인할 수 있나요?**  
+버퍼링된 스트림을 활용하고 try-with-resources 문 내에서 리소스를 효과적으로 관리하여 메모리 사용량을 모니터링하고 코드를 최적화합니다.
 
-**Q5: Java에서 Aspose.Imaging을 사용하는 더 많은 예제는 어디에서 찾을 수 있나요?**
-- 그만큼 [Aspose.Imaging 문서](https://reference.aspose.com/imaging/java/) 다양한 이미지 처리 작업을 시작하는 데 도움이 되는 수많은 예제와 사용 사례를 제공합니다.
+**Java에서 Aspose.Imaging을 사용하는 더 많은 예제는 어디에서 찾을 수 있나요?**  
+그만큼 [Aspose.Imaging 문서](https://reference.aspose.com/imaging/java/) 다양한 이미지 처리 작업을 시작하는 데 도움이 되는 수많은 예제와 사용 사례를 제공합니다.
 
 ## 자원
 

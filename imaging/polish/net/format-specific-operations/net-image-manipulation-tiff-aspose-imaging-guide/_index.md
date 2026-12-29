@@ -157,16 +157,20 @@ Opanowałeś już podstawy ładowania, konwertowania i wyrównywania obrazów TI
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Imaging dla .NET?**
-   - Jest to biblioteka umożliwiająca kompleksowe przetwarzanie obrazów, w tym konwersję formatów i manipulację nimi.
-2. **Czy mogę używać Aspose.Imaging w celach komercyjnych?**
-   - Tak, możesz zakupić licencję, aby korzystać z programu komercyjnie bez ograniczeń.
-3. **Jak obsługiwać duże obrazy za pomocą Aspose.Imaging?**
-   - Zoptymalizuj wykorzystanie pamięci poprzez usuwanie obiektów i rozważ przetwarzanie wsadowe.
-4. **Czy są obsługiwane inne formaty obrazów oprócz TIFF?**
-   - Oczywiście! Aspose.Imaging obsługuje różne formaty, w tym JPEG, PNG, BMP itp.
-5. **Co się stanie, jeśli po rozmowie telefonicznej postanowienia nie będą idealnie spójne? `AlignResolutions()`?**
-   - Sprawdź właściwości pliku wejściowego i upewnij się, że spełnia podstawowe wymagania. W przypadku bardziej złożonych problemów skontaktuj się z forum pomocy technicznej.
+**Czym jest Aspose.Imaging dla .NET?**  
+Jest to biblioteka umożliwiająca kompleksowe przetwarzanie obrazów, w tym konwersję formatów i manipulację nimi.
+
+**Czy mogę używać Aspose.Imaging w celach komercyjnych?**  
+Tak, możesz zakupić licencję, aby korzystać z programu komercyjnie bez ograniczeń.
+
+**Jak obsługiwać duże obrazy za pomocą Aspose.Imaging?**  
+Zoptymalizuj wykorzystanie pamięci poprzez usuwanie obiektów i rozważ przetwarzanie wsadowe.
+
+**Czy są obsługiwane inne formaty obrazów oprócz TIFF?**  
+Oczywiście! Aspose.Imaging obsługuje różne formaty, w tym JPEG, PNG, BMP itp.
+
+**Co się stanie, jeśli po rozmowie telefonicznej postanowienia nie będą idealnie spójne? `AlignResolutions()`?**  
+Sprawdź właściwości pliku wejściowego i upewnij się, że spełnia podstawowe wymagania. W przypadku bardziej złożonych problemów skontaktuj się z forum pomocy technicznej.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/imaging/net/)

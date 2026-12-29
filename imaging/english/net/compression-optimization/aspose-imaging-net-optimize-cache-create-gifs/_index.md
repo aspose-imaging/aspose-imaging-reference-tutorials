@@ -172,20 +172,20 @@ Explore more features offered by Aspose.Imaging in their [official documentation
 
 ## FAQ Section
 
-1. **What is the advantage of using cache optimization?**
-   - Cache optimization reduces disk and memory usage, improving performance during image processing tasks.
-   
-2. **Can I create GIFs with more than 256 colors?**
-   - While you can define a custom palette with up to 256 colors in Aspose.Imaging for .NET, it's crucial to balance quality and file size.
+**What is the advantage of using cache optimization?**  
+Cache optimization reduces disk and memory usage, improving performance during image processing tasks.
 
-3. **How do I handle large-scale image processing efficiently?**
-   - Use cache settings to manage resource allocation effectively and consider batch processing techniques.
+**Can I create GIFs with more than 256 colors?**  
+While you can define a custom palette with up to 256 colors in Aspose.Imaging for .NET, it's crucial to balance quality and file size.
 
-4. **Is there any support available if I encounter issues with Aspose.Imaging?**
-   - Yes, you can find assistance on the [Aspose Support Forum](https://forum.aspose.com/c/imaging/14).
+**How do I handle large-scale image processing efficiently?**  
+Use cache settings to manage resource allocation effectively and consider batch processing techniques.
 
-5. **What are some best practices for using custom palettes in GIFs?**
-   - Choose colors that align closely with your design goals and test different combinations to achieve optimal results.
+**Is there any support available if I encounter issues with Aspose.Imaging?**  
+Yes, you can find assistance on the [Aspose Support Forum](https://forum.aspose.com/c/imaging/14).
+
+**What are some best practices for using custom palettes in GIFs?**  
+Choose colors that align closely with your design goals and test different combinations to achieve optimal results.
 
 ## Resources
 - **Documentation**: [Aspose.Imaging .NET Documentation](https://reference.aspose.com/imaging/net/)

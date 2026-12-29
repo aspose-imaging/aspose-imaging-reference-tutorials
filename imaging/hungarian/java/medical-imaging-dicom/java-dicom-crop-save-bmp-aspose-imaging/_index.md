@@ -193,20 +193,20 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan lehet DICOM képeket betöl
 
 ## GYIK szekció
 
-1. **Mi a DICOM képek elsődleges felhasználása Javában?**
-   - DICOM képeket széles körben használják az orvosi képalkotó alkalmazásokban diagnosztikai információk tárolására és feldolgozására.
+**Mi a DICOM képek elsődleges felhasználása Javában?**  
+DICOM képeket széles körben használják az orvosi képalkotó alkalmazásokban diagnosztikai információk tárolására és feldolgozására.
 
-2. **Hogyan javíthatom ki a DICOM fájlok betöltésekor fellépő hibákat?**
-   - Győződjön meg róla, hogy a fájl elérési útja helyes, és ellenőrizze, hogy az Aspose.Imaging támogatja-e a fájlformátumot.
+**Hogyan javíthatom ki a DICOM fájlok betöltésekor fellépő hibákat?**  
+Győződjön meg róla, hogy a fájl elérési útja helyes, és ellenőrizze, hogy az Aspose.Imaging támogatja-e a fájlformátumot.
 
-3. **Használhatom az Aspose.Imaging programot képek kötegelt feldolgozásához?**
-   - Igen, több képet is feldolgozhatsz egy ciklusban, mindegyikre ugyanazokat a műveleteket alkalmazva.
+**Használhatom az Aspose.Imaging programot képek kötegelt feldolgozásához?**  
+Igen, több képet is feldolgozhatsz egy ciklusban, mindegyikre ugyanazokat a műveleteket alkalmazva.
 
-4. **Milyen licencelési lehetőségek vannak az Aspose.Imaginghez?**
-   - Ingyenes próbaverzióval kezdheted, vagy vásárolhatsz licencet a funkciók teljes eléréséhez.
+**Milyen licencelési lehetőségek vannak az Aspose.Imaginghez?**  
+Ingyenes próbaverzióval kezdheted, vagy vásárolhatsz licencet a funkciók teljes eléréséhez.
 
-5. **Hol találok további forrásokat az Aspose.Imaging-ről?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/imaging/java/) és a támogatói fórumaikon további információkért és segítségért.
+**Hol találok további forrásokat az Aspose.Imaging-ről?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/imaging/java/) és a támogatói fórumaikon további információkért és segítségért.
 
 ## Erőforrás
 

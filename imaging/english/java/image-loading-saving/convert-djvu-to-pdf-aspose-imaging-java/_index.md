@@ -186,20 +186,20 @@ Ready to put this knowledge into practice? Dive deeper into the [Aspose.Imaging 
 
 ## FAQ Section
 
-1. **What is the advantage of using Aspose.Imaging for Java over other libraries?**  
-   - Aspose.Imaging provides comprehensive support for multiple image formats, including DjVu, with advanced options for customization.
+**What is the advantage of using Aspose.Imaging for Java over other libraries?**  
+Aspose.Imaging provides comprehensive support for multiple image formats, including DjVu, with advanced options for customization.
 
-2. **Can I convert images in batch mode?**  
-   - Yes, you can use loops or multi-threading to process multiple files simultaneously.
+**Can I convert images in batch mode?**  
+Yes, you can use loops or multi-threading to process multiple files simultaneously.
 
-3. **Is there a limit on the size of DjVu files that Aspose.Imaging can handle?**  
-   - While there's no explicit file size limit, performance may vary based on your system’s resources.
+**Is there a limit on the size of DjVu files that Aspose.Imaging can handle?**  
+While there's no explicit file size limit, performance may vary based on your system’s resources.
 
-4. **How do I troubleshoot if my conversion fails?**  
-   - Check for exceptions and ensure all necessary configurations are correctly set up. Refer to the documentation or support forums for assistance.
+**How do I troubleshoot if my conversion fails?**  
+Check for exceptions and ensure all necessary configurations are correctly set up. Refer to the documentation or support forums for assistance.
 
-5. **Can Aspose.Imaging be used in a commercial application?**  
-   - Yes, but you’ll need to purchase a license for commercial use. A free trial is available for evaluation purposes.
+**Can Aspose.Imaging be used in a commercial application?**  
+Yes, but you’ll need to purchase a license for commercial use. A free trial is available for evaluation purposes.
 
 ## Resources
 

@@ -118,16 +118,21 @@ Hai imparato a convertire le immagini TIFF RGB in CMYK utilizzando Aspose.Imagin
 **Prossimi passi**: Prova a convertire altri formati di immagine o sperimenta diversi spazi colore all'interno della libreria.
 
 ## Sezione FAQ
-1. **Cosa succede se il mio file TIFF non viene convertito?**
-   - Assicurati che non sia bloccato da un'altra applicazione e di avere i permessi di lettura/scrittura.
-2. **Posso convertire più immagini contemporaneamente?**
-   - Sì, utilizza i loop per un'elaborazione batch efficiente.
-3. **Aspose.Imaging è gratuito per uso commerciale?**
-   - È disponibile una versione di prova; per un utilizzo commerciale a lungo termine è necessario acquistare una licenza.
-4. **Come gestire i profili colore nella conversione?**
-   - La libreria gestisce le conversioni di base; i profili avanzati potrebbero richiedere una configurazione aggiuntiva.
-5. **Quali sono le limitazioni della versione gratuita di Aspose.Imaging?**
-   - La funzionalità potrebbe essere limitata e sulle immagini potrebbero apparire delle filigrane.
+
+**Cosa succede se il mio file TIFF non viene convertito?**  
+Assicurati che non sia bloccato da un'altra applicazione e di avere i permessi di lettura/scrittura.
+
+**Posso convertire più immagini contemporaneamente?**  
+Sì, utilizza i loop per un'elaborazione batch efficiente.
+
+**Aspose.Imaging è gratuito per uso commerciale?**  
+È disponibile una versione di prova; per un utilizzo commerciale a lungo termine è necessario acquistare una licenza.
+
+**Come gestire i profili colore nella conversione?**  
+La libreria gestisce le conversioni di base; i profili avanzati potrebbero richiedere una configurazione aggiuntiva.
+
+**Quali sono le limitazioni della versione gratuita di Aspose.Imaging?**  
+La funzionalità potrebbe essere limitata e sulle immagini potrebbero apparire delle filigrane.
 
 ## Risorse
 - [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/net/)

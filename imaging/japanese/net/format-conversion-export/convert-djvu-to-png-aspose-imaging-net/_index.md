@@ -131,16 +131,21 @@ Aspose.Imaging for .NET を使用して DJVU イメージを読み込み、そ�
 **行動喚起**このソリューションをプロジェクトに実装し、コミュニティ フォーラムで経験や質問を共有してください。
 
 ## FAQセクション
-1. **DJVU ファイルとは何ですか?**
-   - スキャンした文書を効率的に圧縮し、複数ページを保存するための形式です。
-2. **DJVU ドキュメント全体を一度に PNG に変換できますか?**
-   - はい、上記のようにすべてのページを反復処理します。
-3. **出力 PNG ファイルの品質を調整するにはどうすればよいですか?**
-   - 修正する `PngOptions` 次のような特性 `CompressionLevel` そして `ColorType`。
-4. **アプリケーションで PDF や TIFF などの他の形式を処理する必要がある場合はどうなりますか?**
-   - Aspose.Imaging は、PDF や TIFF など、幅広い形式をサポートしています。
-5. **Aspose.Imaging for .NET の詳細なドキュメントはどこで入手できますか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/imaging/net/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
+
+**DJVU ファイルとは何ですか?**  
+スキャンした文書を効率的に圧縮し、複数ページを保存するための形式です。
+
+**DJVU ドキュメント全体を一度に PNG に変換できますか?**  
+はい、上記のようにすべてのページを反復処理します。
+
+**出力 PNG ファイルの品質を調整するにはどうすればよいですか?**  
+修正する `PngOptions` 次のような特性 `CompressionLevel` そして `ColorType`。
+
+**アプリケーションで PDF や TIFF などの他の形式を処理する必要がある場合はどうなりますか?**  
+Aspose.Imaging は、PDF や TIFF など、幅広い形式をサポートしています。
+
+**Aspose.Imaging for .NET の詳細なドキュメントはどこで入手できますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/imaging/net/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
 
 ## リソース
 - **ドキュメント**探索する [Aspose イメージング ドキュメント](https://reference。aspose.com/imaging/net/).

@@ -188,9 +188,12 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách tải và t
 Bạn đã sẵn sàng thử chưa? Hãy bắt đầu triển khai các giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Imaging for .NET được sử dụng để làm gì?**
-   - Đây là thư viện dùng để tải, xử lý và lưu hình ảnh ở nhiều định dạng khác nhau trong các ứng dụng .NET.
-2. **Tôi có thể thay đổi kích thước hình ảnh mà không làm giảm chất lượng bằng Aspose.Imaging không?**
-   - Có, bằng cách chọn phương pháp lấy mẫu lại phù hợp như Lanczos hoặc Nearest Neighbor dựa trên nhu cầu của bạn.
-3. **Có bất kỳ chi phí nào liên quan đến việc sử dụng Aspose.Imaging cho .NET không?**
-   - Mặc dù cung cấp bản dùng thử miễn phí, nhưng để sử dụng lâu dài, bạn cần phải mua giấy phép từ trang web của họ.
+
+**Aspose.Imaging for .NET được sử dụng để làm gì?**  
+Đây là thư viện dùng để tải, xử lý và lưu hình ảnh ở nhiều định dạng khác nhau trong các ứng dụng .NET.
+
+**Tôi có thể thay đổi kích thước hình ảnh mà không làm giảm chất lượng bằng Aspose.Imaging không?**  
+Có, bằng cách chọn phương pháp lấy mẫu lại phù hợp như Lanczos hoặc Nearest Neighbor dựa trên nhu cầu của bạn.
+
+**Có bất kỳ chi phí nào liên quan đến việc sử dụng Aspose.Imaging cho .NET không?**  
+Mặc dù cung cấp bản dùng thử miễn phí, nhưng để sử dụng lâu dài, bạn cần phải mua giấy phép từ trang web của họ.

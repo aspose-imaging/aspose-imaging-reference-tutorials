@@ -166,23 +166,6 @@ Agora você sabe **como usar Aspose.Imaging para Java** para carregar JPEGs e **
 
 Happy coding!
 
-## Seção de Perguntas Frequentes
-
-1. **O que é um perfil ICC?**  
-   - Um perfil ICC é um conjunto de dados que **caracteriza** um dispositivo de entrada ou saída de cor, garantindo reprodução consistente de cores em diferentes dispositivos.
-
-2. **Posso usar Aspose.Imaging para processamento em lote de imagens?**  
-   - Sim, o Aspose.Imaging suporta operações em lote, permitindo processar múltiplas imagens simultaneamente.
-
-3. **Como tratar exceções ao carregar imagens?**  
-   - Use blocos *try‑catch* para gerenciar exceções específicas como `FileNotFoundException` e garantir que seu código falhe de forma controlada.
-
-4. **Existe diferença de desempenho entre perfis RGB e CMYK?**  
-   - A diferença é mínima; ambos são otimizados para seus respectivos casos de uso (exibição vs. impressão).
-
-5. **Posso combinar múltiplos perfis ICC em uma única imagem?**  
-   - Normalmente, uma imagem contém **ou** um perfil RGB **ou** um perfil CMYK de cada vez para manter a precisão de cores.
-
 ## Perguntas Frequentes
 
 **Q: Preciso de uma licença paga para uso em produção?**  
@@ -196,6 +179,21 @@ A: Use `ImageOptions` para carregar apenas as camadas necessárias e sempre desc
 
 **Q: Posso incorporar perfis RGB e CMYK no mesmo arquivo?**  
 A: Não — uma imagem deve conter um único perfil que corresponda ao meio de saída pretendido.
+
+**Q: O que é um perfil ICC?**  
+A: Um perfil ICC é um conjunto de dados que **caracteriza** um dispositivo de entrada ou saída de cor, garantindo reprodução consistente de cores em diferentes dispositivos.
+
+**Q: Posso usar Aspose.Imaging para processamento em lote de imagens?**  
+A: Sim, o Aspose.Imaging suporta operações em lote, permitindo processar múltiplas imagens simultaneamente.
+
+**Q: Como tratar exceções ao carregar imagens?**  
+A: Use blocos *try‑catch* para gerenciar exceções específicas como `FileNotFoundException` e garantir que seu código falhe de forma controlada.
+
+**Q: Existe diferença de desempenho entre perfis RGB e CMYK?**  
+A: A diferença é mínima; ambos são otimizados para seus respectivos casos de uso (exibição vs. impressão).
+
+**Q: Posso combinar múltiplos perfis ICC em uma única imagem?**  
+A: Normalmente, uma imagem contém **ou** um perfil RGB **ou** um perfil CMYK de cada vez para manter a precisão de cores.
 
 ## Recursos
 

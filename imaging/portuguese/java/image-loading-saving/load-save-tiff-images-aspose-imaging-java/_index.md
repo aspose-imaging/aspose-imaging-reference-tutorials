@@ -144,20 +144,20 @@ Neste tutorial, exploramos como carregar e salvar imagens TIFF de forma eficaz u
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o uso principal do Aspose.Imaging Java?**
-   - Ele é usado para processamento avançado de imagens, incluindo carregamento, manipulação e salvamento de imagens em vários formatos.
+**Qual é o uso principal do Aspose.Imaging Java?**  
+Ele é usado para processamento avançado de imagens, incluindo carregamento, manipulação e salvamento de imagens em vários formatos.
 
-2. **Como posso lidar com arquivos TIFF grandes de forma eficiente?**
-   - Utilize métodos que economizam memória, como streaming e processamento em lote.
+**Como posso lidar com arquivos TIFF grandes de forma eficiente?**  
+Utilize métodos que economizam memória, como streaming e processamento em lote.
 
-3. **Posso usar o Aspose.Imaging Java sem uma licença?**
-   - Sim, mas com limitações. Considere solicitar uma licença temporária ou completa para recursos expandidos.
+**Posso usar o Aspose.Imaging Java sem uma licença?**  
+Sim, mas com limitações. Considere solicitar uma licença temporária ou completa para recursos expandidos.
 
-4. **Quais outros formatos o Aspose.Imaging suporta?**
-   - Ele suporta vários formatos de imagem, incluindo PNG, JPEG, BMP e muito mais.
+**Quais outros formatos o Aspose.Imaging suporta?**  
+Ele suporta vários formatos de imagem, incluindo PNG, JPEG, BMP e muito mais.
 
-5. **Onde posso encontrar mais documentação sobre as configurações do TiffOptions?**
-   - Visite o [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/java/) para guias detalhados e referências de API.
+**Onde posso encontrar mais documentação sobre as configurações do TiffOptions?**  
+Visite o [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/java/) para guias detalhados e referências de API.
 
 ## Recursos
 

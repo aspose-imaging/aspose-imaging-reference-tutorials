@@ -146,20 +146,20 @@ Klaar om dieper te duiken? Ontdek de onderstaande bronnen of begin vandaag nog m
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Imaging voor .NET gebruikt?**
-   - Het is een veelzijdige bibliotheek voor beeldverwerking waarmee u afbeeldingen kunt converteren naar verschillende formaten, waaronder WMF en PDF.
+**Waarvoor wordt Aspose.Imaging voor .NET gebruikt?**  
+Het is een veelzijdige bibliotheek voor beeldverwerking waarmee u afbeeldingen kunt converteren naar verschillende formaten, waaronder WMF en PDF.
 
-2. **Hoe ga ik om met grote WMF-bestanden tijdens de conversie?**
-   - Gebruik batchverwerking en geheugenbeheertechnieken om grotere bestanden efficiënt te verwerken.
+**Hoe ga ik om met grote WMF-bestanden tijdens de conversie?**  
+Gebruik batchverwerking en geheugenbeheertechnieken om grotere bestanden efficiënt te verwerken.
 
-3. **Kan ik het PDF-uitvoerformaat aanpassen?**
-   - Ja, door aanpassing `PdfOptions` En `WmfRasterizationOptions`, kunt u verschillende aspecten van het uitvoerbestand beheren.
+**Kan ik het PDF-uitvoerformaat aanpassen?**  
+Ja, door aanpassing `PdfOptions` En `WmfRasterizationOptions`, kunt u verschillende aspecten van het uitvoerbestand beheren.
 
-4. **Wat zijn veelvoorkomende fouten bij het converteren van WMF naar PDF?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden, beschadigde bestanden of onvoldoende machtigingen tijdens opslagbewerkingen.
+**Wat zijn veelvoorkomende fouten bij het converteren van WMF naar PDF?**  
+Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden, beschadigde bestanden of onvoldoende machtigingen tijdens opslagbewerkingen.
 
-5. **Is Aspose.Imaging gratis voor commercieel gebruik?**
-   - Er is een proefversie beschikbaar, maar voor commerciële projecten moet een licentie worden aangeschaft.
+**Is Aspose.Imaging gratis voor commercieel gebruik?**  
+Er is een proefversie beschikbaar, maar voor commerciële projecten moet een licentie worden aangeschaft.
 
 ## Bronnen
 - [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/)

@@ -256,20 +256,20 @@ Sfruttando Aspose.Imaging Java, puoi gestire efficacemente gli SVG con facilità
 
 ## Sezione FAQ
 
-**D1: Posso usare Aspose.Imaging Java per altri formati di immagine?**
-- Sì, Aspose.Imaging supporta un'ampia gamma di formati, tra cui PNG, JPEG, TIFF e altri.
+**D1: Posso usare Aspose.Imaging Java per altri formati di immagine?**  
+Sì, Aspose.Imaging supporta un'ampia gamma di formati, tra cui PNG, JPEG, TIFF e altri.
 
-**D2: Come gestisco gli errori durante l'esportazione SVG?**
-- Implementare blocchi try-catch attorno alle operazioni critiche per gestire efficacemente le eccezioni.
+**D2: Come gestisco gli errori durante l'esportazione SVG?**  
+Implementare blocchi try-catch attorno alle operazioni critiche per gestire efficacemente le eccezioni.
 
-**D3: È possibile convertire gli SVG in altri formati vettoriali utilizzando Aspose.Imaging Java?**
-- Anche se la conversione diretta potrebbe non essere supportata, è possibile salvare le immagini in diversi formati rasterizzati.
+**D3: È possibile convertire gli SVG in altri formati vettoriali utilizzando Aspose.Imaging Java?**  
+Anche se la conversione diretta potrebbe non essere supportata, è possibile salvare le immagini in diversi formati rasterizzati.
 
-**D4: Quali sono i vantaggi dell'incorporamento di risorse in un SVG?**
-- L'incorporamento garantisce che tutte le risorse siano contenute in un unico file, semplificando la distribuzione e la visualizzazione su diverse piattaforme.
+**D4: Quali sono i vantaggi dell'incorporamento di risorse in un SVG?**  
+L'incorporamento garantisce che tutte le risorse siano contenute in un unico file, semplificando la distribuzione e la visualizzazione su diverse piattaforme.
 
-**D5: In che modo l'esportazione delle risorse influisce sulle prestazioni?**
-- L'esportazione può ridurre i tempi di caricamento iniziali consentendo il caricamento asincrono delle immagini, migliorando la reattività dell'applicazione.
+**D5: In che modo l'esportazione delle risorse influisce sulle prestazioni?**  
+L'esportazione può ridurre i tempi di caricamento iniziali consentendo il caricamento asincrono delle immagini, migliorando la reattività dell'applicazione.
 
 ## Risorse
 

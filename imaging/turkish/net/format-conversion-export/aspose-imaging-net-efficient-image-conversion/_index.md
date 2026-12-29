@@ -116,16 +116,21 @@ Artık görüntüleri birden fazla formatta dışa aktarma konusunda uzmanlaşt�
 Toplu işlem veya bulut depolama çözümleriyle entegrasyon gibi Aspose.Imaging'in daha gelişmiş özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Görüntüleri kalite kaybı yaşamadan dönüştürebilir miyim?**
-   - Evet, uygun bit derinliklerini ve sıkıştırma ayarlarını yapılandırarak.
-2. **Büyük resim dosyalarını nasıl verimli bir şekilde kullanabilirim?**
-   - Önbelleği kullanın ve arabellek boyutlarını optimize edin.
-3. **Aspose.Imaging'i kullanmak ücretsiz mi?**
-   - Deneme sürümü mevcut; gelişmiş özellikler için lisans gerekiyor.
-4. **Resimleri hangi formatlarda dışarı aktarabilirim?**
-   - JPEG, PNG, TIFF ve daha fazlası, farklı bit derinlikleriyle.
-5. **TIFF dışa aktarımlarında farklı sıkıştırma seviyelerini nasıl ayarlarım?**
-   - Ayarla `Compression` İhtiyaçlarınıza göre TiffOptions içerisinde mülk.
+
+**Görüntüleri kalite kaybı yaşamadan dönüştürebilir miyim?**  
+Evet, uygun bit derinliklerini ve sıkıştırma ayarlarını yapılandırarak.
+
+**Büyük resim dosyalarını nasıl verimli bir şekilde kullanabilirim?**  
+Önbelleği kullanın ve arabellek boyutlarını optimize edin.
+
+**Aspose.Imaging'i kullanmak ücretsiz mi?**  
+Deneme sürümü mevcut; gelişmiş özellikler için lisans gerekiyor.
+
+**Resimleri hangi formatlarda dışarı aktarabilirim?**  
+JPEG, PNG, TIFF ve daha fazlası, farklı bit derinlikleriyle.
+
+**TIFF dışa aktarımlarında farklı sıkıştırma seviyelerini nasıl ayarlarım?**  
+Ayarla `Compression` İhtiyaçlarınıza göre TiffOptions içerisinde mülk.
 
 ## Kaynaklar
 - [Aspose.Imaging .NET Belgeleri](https://reference.aspose.com/imaging/net/)

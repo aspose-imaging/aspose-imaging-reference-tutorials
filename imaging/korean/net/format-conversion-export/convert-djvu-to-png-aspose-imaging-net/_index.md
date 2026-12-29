@@ -131,16 +131,21 @@ Aspose.Imaging for .NET을 사용하여 DJVU 이미지를 로드하고 해당 �
 **행동 촉구**: 이 솔루션을 여러분의 프로젝트에 구현하고 여러분의 경험이나 질문을 커뮤니티 포럼에서 공유하세요!
 
 ## FAQ 섹션
-1. **DJVU 파일이란 무엇인가요?**
-   - 효율적인 압축과 여러 페이지로 된 저장 기능을 갖춘 스캔한 문서를 저장하는 형식입니다.
-2. **DJVU 문서 전체를 한 번에 PNG로 변환할 수 있나요?**
-   - 네, 위에 표시된 대로 모든 페이지를 반복하면 됩니다.
-3. **PNG 파일 출력 품질을 어떻게 조정할 수 있나요?**
-   - 수정하다 `PngOptions` 다음과 같은 속성 `CompressionLevel` 그리고 `ColorType`.
-4. **내 애플리케이션에서 PDF나 TIFF와 같은 다른 형식을 처리해야 하는 경우는 어떻게 되나요?**
-   - Aspose.Imaging은 PDF, TIFF 등 다양한 형식을 지원합니다.
-5. **Aspose.Imaging for .NET에 대한 더 자세한 문서는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/imaging/net/) 포괄적인 가이드와 API 참조를 확인하세요.
+
+**DJVU 파일이란 무엇인가요?**  
+효율적인 압축과 여러 페이지로 된 저장 기능을 갖춘 스캔한 문서를 저장하는 형식입니다.
+
+**DJVU 문서 전체를 한 번에 PNG로 변환할 수 있나요?**  
+네, 위에 표시된 대로 모든 페이지를 반복하면 됩니다.
+
+**PNG 파일 출력 품질을 어떻게 조정할 수 있나요?**  
+수정하다 `PngOptions` 다음과 같은 속성 `CompressionLevel` 그리고 `ColorType`.
+
+**내 애플리케이션에서 PDF나 TIFF와 같은 다른 형식을 처리해야 하는 경우는 어떻게 되나요?**  
+Aspose.Imaging은 PDF, TIFF 등 다양한 형식을 지원합니다.
+
+**Aspose.Imaging for .NET에 대한 더 자세한 문서는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/imaging/net/) 포괄적인 가이드와 API 참조를 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: 탐색하세요 [Aspose Imaging Docs](https://reference.aspose.com/imaging/net/).

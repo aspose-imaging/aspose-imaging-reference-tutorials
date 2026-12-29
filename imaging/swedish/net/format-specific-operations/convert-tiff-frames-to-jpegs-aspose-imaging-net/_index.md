@@ -218,7 +218,8 @@ Du har nu lärt dig hur du effektivt konverterar TIFF-ramar till JPEG-filer med 
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Imaging för .NET?**
-   - Det är ett kraftfullt bibliotek som förenklar bildmanipulation, inklusive konvertering och redigering.
-2. **Kan jag konvertera TIFF-bilder till andra format än JPEG med hjälp av Aspose.Imaging?**
-   - Ja, Aspose.Imaging stöder ett brett utbud av bildformat för konvertering.
+**Vad är Aspose.Imaging för .NET?**  
+Det är ett kraftfullt bibliotek som förenklar bildmanipulation, inklusive konvertering och redigering.
+
+**Kan jag konvertera TIFF-bilder till andra format än JPEG med hjälp av Aspose.Imaging?**  
+Ja, Aspose.Imaging stöder ett brett utbud av bildformat för konvertering.

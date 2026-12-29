@@ -179,20 +179,20 @@ I den här handledningen har vi utforskat hur man använder Aspose.Imaging för 
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Imaging för Java?**
-   - Ett kraftfullt bildbehandlingsbibliotek som stöder olika filformat, vilket möjliggör avancerade funktioner i Java-applikationer.
+**Vad är Aspose.Imaging för Java?**  
+Ett kraftfullt bildbehandlingsbibliotek som stöder olika filformat, vilket möjliggör avancerade funktioner i Java-applikationer.
 
-2. **Hur hanterar jag licensproblem med Aspose.Imaging?**
-   - Du kan börja med en gratis provperiod genom att ansöka om en tillfällig licens från [Aspose webbplats](https://purchase.aspose.com/temporary-license/).
+**Hur hanterar jag licensproblem med Aspose.Imaging?**  
+Du kan börja med en gratis provperiod genom att ansöka om en tillfällig licens från [Aspose webbplats](https://purchase.aspose.com/temporary-license/).
 
-3. **Kan Aspose.Imaging bearbeta mycket stora bilder?**
-   - Ja, men överväg att optimera ditt arbetsflöde för att hantera minnesanvändningen effektivt.
+**Kan Aspose.Imaging bearbeta mycket stora bilder?**  
+Ja, men överväg att optimera ditt arbetsflöde för att hantera minnesanvändningen effektivt.
 
-4. **Stöder Aspose.Imaging andra filformat för konvertering?**
-   - Absolut! Den stöder ett brett utbud av bildformat utöver CDR och PSD.
+**Stöder Aspose.Imaging andra filformat för konvertering?**  
+Absolut! Den stöder ett brett utbud av bildformat utöver CDR och PSD.
 
-5. **Hur kan jag felsöka problem med att ladda eller spara bilder?**
-   - Kontrollera [Aspose Supportforum](https://forum.aspose.com/c/imaging/14) för vanliga lösningar och se till att din biblioteksversion är uppdaterad.
+**Hur kan jag felsöka problem med att ladda eller spara bilder?**  
+Kontrollera [Aspose Supportforum](https://forum.aspose.com/c/imaging/14) för vanliga lösningar och se till att din biblioteksversion är uppdaterad.
 
 ## Resurser
 

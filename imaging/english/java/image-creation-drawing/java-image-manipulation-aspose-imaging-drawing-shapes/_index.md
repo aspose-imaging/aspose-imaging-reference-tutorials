@@ -215,20 +215,20 @@ Ready to take the next step? Try implementing these skills in your own projects 
 
 ## FAQ Section
 
-1. **What is Aspose.Imaging for Java used for?**
-   - It's a powerful library for image manipulation, supporting various formats and offering extensive drawing tools.
-   
-2. **Can I customize the color depth with Aspose.Imaging?**
-   - Yes! By setting bits per pixel using `setBitsPerPixel()`, you can define the color quality of your images.
+**What is Aspose.Imaging for Java used for?**  
+It's a powerful library for image manipulation, supporting various formats and offering extensive drawing tools.
 
-3. **How do I handle multiple shapes in a single image?**
-   - Use `GraphicsPath` and `Figure` to organize and manage multiple shapes efficiently.
+**Can I customize the color depth with Aspose.Imaging?**  
+Yes! By setting bits per pixel using `setBitsPerPixel()`, you can define the color quality of your images.
 
-4. **Is it possible to fill paths with different patterns?**
-   - Absolutely! The `HatchBrush` allows for various background, foreground colors, and hatch styles.
+**How do I handle multiple shapes in a single image?**  
+Use `GraphicsPath` and `Figure` to organize and manage multiple shapes efficiently.
 
-5. **What are the best practices for image saving in Aspose.Imaging?**
-   - Ensure correct file path specification and manage resources effectively using try-with-resources.
+**Is it possible to fill paths with different patterns?**  
+Absolutely! The `HatchBrush` allows for various background, foreground colors, and hatch styles.
+
+**What are the best practices for image saving in Aspose.Imaging?**  
+Ensure correct file path specification and manage resources effectively using try-with-resources.
 
 ## Resources
 

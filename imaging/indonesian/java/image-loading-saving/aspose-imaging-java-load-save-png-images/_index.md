@@ -151,20 +151,20 @@ Siap menerapkan solusi ini? Cobalah di proyek Anda berikutnya!
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Imaging untuk Java menggunakan Maven?**
-   - Tambahkan ketergantungan ke `pom.xml` seperti yang ditunjukkan sebelumnya.
-   
-2. **Bisakah saya menyimpan gambar dengan format berbeda menggunakan Aspose.Imaging?**
-   - Ya, Aspose.Imaging mendukung berbagai format gambar; jelajahi dokumentasi untuk detail lebih lanjut.
+**Bagaimana cara menginstal Aspose.Imaging untuk Java menggunakan Maven?**  
+Tambahkan ketergantungan ke `pom.xml` seperti yang ditunjukkan sebelumnya.
 
-3. **Bagaimana jika jalur berkas salah saat memuat gambar?**
-   - Pastikan jalur direktori ditentukan dengan benar dan dapat diakses.
+**Bisakah saya menyimpan gambar dengan format berbeda menggunakan Aspose.Imaging?**  
+Ya, Aspose.Imaging mendukung berbagai format gambar; jelajahi dokumentasi untuk detail lebih lanjut.
 
-4. **Bagaimana cara menangani pengecualian selama operasi file?**
-   - Gunakan blok try-catch untuk mengelola potensi kesalahan secara efektif.
+**Bagaimana jika jalur berkas salah saat memuat gambar?**  
+Pastikan jalur direktori ditentukan dengan benar dan dapat diakses.
 
-5. **Apakah ada batasan ukuran gambar yang dapat diproses Aspose.Imaging?**
-   - Pustaka menangani gambar besar secara efisien; memastikan sumber daya sistem yang memadai untuk kinerja optimal.
+**Bagaimana cara menangani pengecualian selama operasi file?**  
+Gunakan blok try-catch untuk mengelola potensi kesalahan secara efektif.
+
+**Apakah ada batasan ukuran gambar yang dapat diproses Aspose.Imaging?**  
+Pustaka menangani gambar besar secara efisien; memastikan sumber daya sistem yang memadai untuk kinerja optimal.
 
 ## Sumber daya
 

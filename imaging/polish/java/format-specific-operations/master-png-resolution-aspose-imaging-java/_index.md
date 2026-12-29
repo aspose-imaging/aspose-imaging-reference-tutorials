@@ -252,23 +252,6 @@ Opanowując kroki **ustawiania rozdzielczości png**, wyodrębniania danych piks
 
 **Kolejne kroki** – eksperymentuj z różnymi wartościami DPI, połącz to podejście z konwersjami przestrzeni kolorów lub zintegrować je w mikroserwisie przetwarzającym obrazy przesyłane przez użytkowników w czasie rzeczywistym.
 
-## Sekcja FAQ
-
-1. **Jak obsługiwać różne formaty obrazów przy użyciu Aspose.Imaging?**  
-   Używaj klas specyficznych dla formatu, takich jak `PngImage`, `JpegImage`, lub ogólnej `RasterImage` dla większości formatów rastrowych.
-
-2. **Co zrobić, jeśli rozdzielczość mojego obrazu nie jest ustawiona prawidłowo po zapisaniu?**  
-   Zweryfikuj, czy `setResolutionSettings()` otrzymało zamierzone wartości DPI oraz czy zapisałeś obraz przy użyciu tej samej instancji `PngOptions`.
-
-3. **Czy mogę manipulować obrazami bez ich pełnego ładowania do pamięci?**  
-   Tak — Aspose.Imaging oferuje opcje strumieniowania poprzez `ImageLoadOptions`, aby efektywnie pracować z dużymi plikami.
-
-4. **Czy istnieje wsparcie dla innych języków programowania poza Javą?**  
-   Aspose.Imaging oferuje także biblioteki dla .NET, C++ i innych platform.
-
-5. **Jak zintegrować Aspose.Imaging z usługami chmurowymi?**  
-   Zapoznaj się z [Aspose Cloud APIs](https://products.aspose.cloud/imaging/family/) do przetwarzania obrazów w chmurze przy użyciu REST.
-
 ## Najczęściej zadawane pytania
 
 **Q: Czy ustawienie DPI wpływa na wymiary obrazu?**  
@@ -285,6 +268,21 @@ A: Zdecydowanie — Aspose.Imaging jest czystą Javą i nie zależy od środowis
 
 **Q: Ile plików PNG mogę przetwarzać równocześnie?**  
 A: Biblioteka jest bezpieczna wątkowo; możesz przetwarzać dziesiątki jednocześnie, ograniczone jedynie przez CPU i pamięć serwera.
+
+**Q: Jak obsługiwać różne formaty obrazów przy użyciu Aspose.Imaging?**  
+A: Używaj klas specyficznych dla formatu, takich jak `PngImage`, `JpegImage`, lub ogólnej `RasterImage` dla większości formatów rastrowych.
+
+**Q: Co zrobić, jeśli rozdzielczość mojego obrazu nie jest ustawiona prawidłowo po zapisaniu?**  
+A: Zweryfikuj, czy `setResolutionSettings()` otrzymało zamierzone wartości DPI oraz czy zapisałeś obraz przy użyciu tej samej instancji `PngOptions`.
+
+**Q: Czy mogę manipulować obrazami bez ich pełnego ładowania do pamięci?**  
+A: Tak — Aspose.Imaging oferuje opcje strumieniowania poprzez `ImageLoadOptions`, aby efektywnie pracować z dużymi plikami.
+
+**Q: Czy istnieje wsparcie dla innych języków programowania poza Javą?**  
+A: Aspose.Imaging oferuje także biblioteki dla .NET, C++ i innych platform.
+
+**Q: Jak zintegrować Aspose.Imaging z usługami chmurowymi?**  
+A: Zapoznaj się z [Aspose Cloud APIs](https://products.aspose.cloud/imaging/family/) do przetwarzania obrazów w chmurze przy użyciu REST.
 
 ## Zasoby
 

@@ -131,20 +131,20 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách mở và xử lý h
 
 ## Phần Câu hỏi thường gặp
 
-1. **Lợi ích chính của việc sử dụng luồng để mở hình ảnh là gì?**
-   - Luồng cho phép xử lý trực tiếp mà không cần lưu trữ trung gian, tiết kiệm thời gian và tài nguyên.
-   
-2. **Tôi có thể sử dụng Aspose.Imaging với các framework Java khác như Spring Boot không?**
-   - Có, việc tích hợp Aspose.Imaging vào ứng dụng Spring Boot tuân theo các thông lệ quản lý phụ thuộc tiêu chuẩn.
+**Lợi ích chính của việc sử dụng luồng để mở hình ảnh là gì?**  
+Luồng cho phép xử lý trực tiếp mà không cần lưu trữ trung gian, tiết kiệm thời gian và tài nguyên.
 
-3. **Làm thế nào để xử lý các tệp hình ảnh lớn trong môi trường hạn chế bộ nhớ?**
-   - Sử dụng luồng đệm và xử lý hình ảnh theo từng phần để tối ưu hóa việc sử dụng bộ nhớ.
+**Tôi có thể sử dụng Aspose.Imaging với các framework Java khác như Spring Boot không?**  
+Có, việc tích hợp Aspose.Imaging vào ứng dụng Spring Boot tuân theo các thông lệ quản lý phụ thuộc tiêu chuẩn.
 
-4. **Aspose.Imaging for Java hỗ trợ những định dạng hình ảnh nào?**
-   - Aspose.Imaging hỗ trợ nhiều định dạng, bao gồm BMP, JPEG, PNG, GIF, TIFF, v.v.
+**Làm thế nào để xử lý các tệp hình ảnh lớn trong môi trường hạn chế bộ nhớ?**  
+Sử dụng luồng đệm và xử lý hình ảnh theo từng phần để tối ưu hóa việc sử dụng bộ nhớ.
 
-5. **Có thể chỉnh sửa hình ảnh trước khi lưu lại vào đĩa không?**
-   - Hoàn toàn đúng! Sử dụng các phương pháp thao tác của Aspose.Imaging để chỉnh sửa hình ảnh sau khi tải chúng từ các luồng.
+**Aspose.Imaging for Java hỗ trợ những định dạng hình ảnh nào?**  
+Aspose.Imaging hỗ trợ nhiều định dạng, bao gồm BMP, JPEG, PNG, GIF, TIFF, v.v.
+
+**Có thể chỉnh sửa hình ảnh trước khi lưu lại vào đĩa không?**  
+Hoàn toàn đúng! Sử dụng các phương pháp thao tác của Aspose.Imaging để chỉnh sửa hình ảnh sau khi tải chúng từ các luồng.
 
 ## Tài nguyên
 

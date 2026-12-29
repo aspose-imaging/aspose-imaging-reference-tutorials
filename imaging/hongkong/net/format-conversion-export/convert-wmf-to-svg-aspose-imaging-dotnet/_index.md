@@ -148,20 +148,20 @@ wmfImage.Save(outputDir + "ConvertWMFMetaFileToSVG_out.svg", new SvgOptions { Ve
 
 ## 常見問題部分
 
-1. **與 WMF 相比，使用 SVG 有什麼優勢？**
-   - SVG 具有更好的可擴展性和更小的檔案大小，非常適合 Web 應用程式。
+**與 WMF 相比，使用 SVG 有什麼優勢？**  
+SVG 具有更好的可擴展性和更小的檔案大小，非常適合 Web 應用程式。
 
-2. **Aspose.Imaging 可以處理批次轉換嗎？**
-   - 是的，您可以在單一應用程式流程中自動執行多個影像轉換。
+**Aspose.Imaging 可以處理批次轉換嗎？**  
+是的，您可以在單一應用程式流程中自動執行多個影像轉換。
 
-3. **如果我的 SVG 輸出看起來像素化，我該如何排除故障？**
-   - 調整光柵化選項以確保正確的尺寸和品質設定。
+**如果我的 SVG 輸出看起來像素化，我該如何排除故障？**  
+調整光柵化選項以確保正確的尺寸和品質設定。
 
-4. **是否可以直接轉換 WMF 檔案而無需先載入它們？**
-   - 在儲存為 SVG 之前，需要載入以配置轉換參數。
+**是否可以直接轉換 WMF 檔案而無需先載入它們？**  
+在儲存為 SVG 之前，需要載入以配置轉換參數。
 
-5. **與此過程相關的長尾關鍵字有哪些？**
-   - “Aspose.Imaging .NET WMF 到 SVG 轉換”和“在 Aspose.Imaging 中配置光柵化選項”。
+**與此過程相關的長尾關鍵字有哪些？**  
+“Aspose.Imaging .NET WMF 到 SVG 轉換”和“在 Aspose.Imaging 中配置光柵化選項”。
 
 ## 資源
 - **文件**： [Aspose.Imaging 文檔](https://reference.aspose.com/imaging/net/)

@@ -162,20 +162,20 @@ Anda kini telah mempelajari cara menggabungkan beberapa gambar menjadi satu meng
 
 ## Bagian FAQ
 
-1. **Format apa yang didukung Aspose.Imaging?**
-   - Mendukung berbagai format termasuk BMP, JPEG, PNG, TIFF, GIF, dan banyak lagi.
+**Format apa yang didukung Aspose.Imaging?**  
+Mendukung berbagai format termasuk BMP, JPEG, PNG, TIFF, GIF, dan banyak lagi.
 
-2. **Bisakah saya menggabungkan lebih dari dua gambar sekaligus?**
-   - Ya, Anda dapat memperluas logika untuk mengakomodasi beberapa gambar dengan menyesuaikan koordinat dan dimensi sebagaimana mestinya.
+**Bisakah saya menggabungkan lebih dari dua gambar sekaligus?**  
+Ya, Anda dapat memperluas logika untuk mengakomodasi beberapa gambar dengan menyesuaikan koordinat dan dimensi sebagaimana mestinya.
 
-3. **Bagaimana cara menangani kesalahan selama pemrosesan gambar?**
-   - Memanfaatkan blok try-catch untuk penanganan dan pencatatan kesalahan, guna memastikan eksekusi yang lancar.
+**Bagaimana cara menangani kesalahan selama pemrosesan gambar?**  
+Memanfaatkan blok try-catch untuk penanganan dan pencatatan kesalahan, guna memastikan eksekusi yang lancar.
 
-4. **Apakah Aspose.Imaging lintas platform?**
-   - Tentu saja! Mendukung semua platform yang dapat menjalankan .NET, termasuk Windows, Linux, dan macOS.
+**Apakah Aspose.Imaging lintas platform?**  
+Tentu saja! Mendukung semua platform yang dapat menjalankan .NET, termasuk Windows, Linux, dan macOS.
 
-5. **Berapa biaya lisensi?**
-   - Harga bervariasi berdasarkan penggunaan; pertimbangkan [halaman pembelian](https://purchase.aspose.com/buy) untuk rencana terperinci.
+**Berapa biaya lisensi?**  
+Harga bervariasi berdasarkan penggunaan; pertimbangkan [halaman pembelian](https://purchase.aspose.com/buy) untuk rencana terperinci.
 
 ## Sumber daya
 

@@ -136,16 +136,21 @@ Bu kılavuzu takip ederek, Aspose.Imaging for .NET kullanarak görsellere filigr
 - Filigranlamayı otomatik bir iş akışına entegre edin.
 
 ## SSS Bölümü (H2)
-1. **Filigranlar için özel bir yazı tipi kullanabilir miyim?**
-   - Evet, oluşturma sırasında hatalardan kaçınmak için özel yazı tipinin makinenizde yüklü olduğundan emin olun.
-2. **Filigranımın opaklığını nasıl değiştirebilirim?**
-   - Ayarla `Opacity` mülkiyeti `SolidBrush` Metin çiziminde kullanılan nesne.
-3. **Filigran olarak metin yerine logo eklemek mümkün müdür?**
-   - Kesinlikle, filigranınız için bir resim kullanın; resmi yükleyip grafik işlemlerini kullanarak ana resminize yerleştirin.
-4. **Birden fazla görsele aynı anda filigran uygulayabilir miyim?**
-   - Evet, bir resim dizininde dolaşın ve her yinelemede aynı mantığı uygulayın.
-5. **Filigranım bozuk görünüyorsa ne yapmalıyım?**
-   - Farklı görüntü boyutlarında daha net bir görüntü elde etmek için DPI ayarlarını kontrol edin veya vektör tabanlı yazı tiplerini kullanın.
+
+**Filigranlar için özel bir yazı tipi kullanabilir miyim?**  
+Evet, oluşturma sırasında hatalardan kaçınmak için özel yazı tipinin makinenizde yüklü olduğundan emin olun.
+
+**Filigranımın opaklığını nasıl değiştirebilirim?**  
+Ayarla `Opacity` mülkiyeti `SolidBrush` Metin çiziminde kullanılan nesne.
+
+**Filigran olarak metin yerine logo eklemek mümkün müdür?**  
+Kesinlikle, filigranınız için bir resim kullanın; resmi yükleyip grafik işlemlerini kullanarak ana resminize yerleştirin.
+
+**Birden fazla görsele aynı anda filigran uygulayabilir miyim?**  
+Evet, bir resim dizininde dolaşın ve her yinelemede aynı mantığı uygulayın.
+
+**Filigranım bozuk görünüyorsa ne yapmalıyım?**  
+Farklı görüntü boyutlarında daha net bir görüntü elde etmek için DPI ayarlarını kontrol edin veya vektör tabanlı yazı tiplerini kullanın.
 
 ## Kaynaklar
 - [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/)

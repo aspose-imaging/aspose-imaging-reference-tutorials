@@ -159,23 +159,6 @@ image.save(outFileName, new PngOptions() {
 | *License not applied* | Verifique la ruta del archivo de licencia y que la clase `License` esté inicializada antes de cualquier llamada de imaging. |
 | *OutOfMemoryError* | Procese los archivos secuencialmente y considere aumentar el tamaño del heap de JVM (`-Xmx`). |
 
-## Sección de preguntas frecuentes
-
-1. **¿Cómo obtengo una licencia temporal para Aspose.Imaging?**  
-   - Visite la [página de licencia temporal](https://purchase.aspose.com/temporary-license/) para solicitar una.
-
-2. **¿Puedo convertir imágenes en lote usando Aspose.Imaging?**  
-   - Sí, puede iterar a través de un directorio de archivos ODG y aplicar la misma lógica de conversión a cada archivo.
-
-3. **¿Qué pasa si la calidad de salida PNG no es la esperada?**  
-   - Revise la configuración de rasterización (tamaño de página, DPI) y asegúrese de que coincidan con las dimensiones de origen.
-
-4. **¿Aspose.Imaging para Java es gratuito?**  
-   - Hay una versión de prueba disponible, pero se requiere una licencia para acceso completo a funciones y uso en producción.
-
-5. **¿Dónde puedo encontrar más documentación sobre Aspose.Imaging?**  
-   - Guías completas y referencias de API están disponibles en [Aspose Documentation](https://reference.aspose.com/imaging/java/).
-
 ## Preguntas frecuentes adicionales
 
 **P: ¿Puedo usar este código en un proyecto Maven sin Gradle?**  
@@ -192,6 +175,21 @@ R: Encierre la lógica de carga, rasterización y guardado dentro de un bucle qu
 
 **P: ¿Qué versión se probó para este tutorial?**  
 R: El código se probó con Aspose.Imaging for Java 25.5.
+
+**P: ¿Cómo obtengo una licencia temporal para Aspose.Imaging?**  
+R: Visite la [página de licencia temporal](https://purchase.aspose.com/temporary-license/) para solicitar una.
+
+**P: ¿Puedo convertir imágenes en lote usando Aspose.Imaging?**  
+R: Sí, puede iterar a través de un directorio de archivos ODG y aplicar la misma lógica de conversión a cada archivo.
+
+**P: ¿Qué pasa si la calidad de salida PNG no es la esperada?**  
+R: Revise la configuración de rasterización (tamaño de página, DPI) y asegúrese de que coincidan con las dimensiones de origen.
+
+**P: ¿Aspose.Imaging para Java es gratuito?**  
+R: Hay una versión de prueba disponible, pero se requiere una licencia para acceso completo a funciones y uso en producción.
+
+**P: ¿Dónde puedo encontrar más documentación sobre Aspose.Imaging?**  
+R: Guías completas y referencias de API están disponibles en [Aspose Documentation](https://reference.aspose.com/imaging/java/).
 
 ## Recursos
 

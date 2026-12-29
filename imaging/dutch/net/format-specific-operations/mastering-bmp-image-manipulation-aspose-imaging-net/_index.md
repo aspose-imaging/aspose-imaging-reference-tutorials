@@ -187,20 +187,20 @@ Als volgende stap kunt u meer geavanceerde functies verkennen in de [officiële 
 
 ## FAQ-sectie
 
-1. **Hoe kan ik de kleurdiepte van mijn BMP-afbeeldingen wijzigen?**
-   - Pas de `BitsPerPixel` eigendom van uw `BmpOptions`.
+**Hoe kan ik de kleurdiepte van mijn BMP-afbeeldingen wijzigen?**  
+Pas de `BitsPerPixel` eigendom van uw `BmpOptions`.
 
-2. **Kan ik complexe vormen tekenen met Aspose.Imaging?**
-   - Ja, gebruik `GraphicsPath` om meerdere vormen tot complexe figuren te combineren.
+**Kan ik complexe vormen tekenen met Aspose.Imaging?**  
+Ja, gebruik `GraphicsPath` om meerdere vormen tot complexe figuren te combineren.
 
-3. **Wat zijn enkele veelvoorkomende problemen bij het gebruik van HatchBrush?**
-   - Zorg ervoor dat de penseelstijlen en kleuren correct zijn ingesteld om onverwachte resultaten te voorkomen.
+**Wat zijn enkele veelvoorkomende problemen bij het gebruik van HatchBrush?**  
+Zorg ervoor dat de penseelstijlen en kleuren correct zijn ingesteld om onverwachte resultaten te voorkomen.
 
-4. **Hoe beheer ik het geheugen efficiënt bij grote afbeeldingen?**
-   - Verwijder afbeeldingen direct na verwerking om bronnen vrij te maken.
+**Hoe beheer ik het geheugen efficiënt bij grote afbeeldingen?**  
+Verwijder afbeeldingen direct na verwerking om bronnen vrij te maken.
 
-5. **Is Aspose.Imaging geschikt voor real-time toepassingen?**
-   - Hoewel het krachtig is, zijn de prestaties afhankelijk van de mogelijkheden van het systeem en de complexiteit van de afbeelding.
+**Is Aspose.Imaging geschikt voor real-time toepassingen?**  
+Hoewel het krachtig is, zijn de prestaties afhankelijk van de mogelijkheden van het systeem en de complexiteit van de afbeelding.
 
 ## Bronnen
 

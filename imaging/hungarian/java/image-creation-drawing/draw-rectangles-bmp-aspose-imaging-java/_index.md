@@ -156,20 +156,20 @@ Az útmutató követésével megtanultad, hogyan használhatod hatékonyan az As
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem hatékonyan a nagyméretű képeket?**
-   - Használjon pufferelt adatfolyamokat, és gondosan kezelje a memóriát a teljesítménybeli szűk keresztmetszetek elkerülése érdekében.
+**Hogyan kezeljem hatékonyan a nagyméretű képeket?**  
+Használjon pufferelt adatfolyamokat, és gondosan kezelje a memóriát a teljesítménybeli szűk keresztmetszetek elkerülése érdekében.
 
-2. **Rajzolhatok más alakzatokat is a téglalapokon kívül?**
-   - Igen, vizsgálja meg az olyan módszereket, mint `drawEllipse()` vagy `drawLine()` további funkciókért.
+**Rajzolhatok más alakzatokat is a téglalapokon kívül?**  
+Igen, vizsgálja meg az olyan módszereket, mint `drawEllipse()` vagy `drawLine()` további funkciókért.
 
-3. **Mi van, ha a kép nem mentődik el megfelelően?**
-   - Győződjön meg arról, hogy a kimeneti könyvtár érvényes és elérhető, valamint ellenőrizze a fájlengedélyeket.
+**Mi van, ha a kép nem mentődik el megfelelően?**  
+Győződjön meg arról, hogy a kimeneti könyvtár érvényes és elérhető, valamint ellenőrizze a fájlengedélyeket.
 
-4. **Hogyan változtathatom meg dinamikusan a téglalapok színét?**
-   - Rajzolás előtt módosítsa a toll- vagy ecsetobjektumokat különböző színértékekkel.
+**Hogyan változtathatom meg dinamikusan a téglalapok színét?**  
+Rajzolás előtt módosítsa a toll- vagy ecsetobjektumokat különböző színértékekkel.
 
-5. **Használható az Aspose.Imaging webes alkalmazásokban?**
-   - Igen, integrálható Java-alapú webszolgáltatásokba szerveroldali képfeldolgozási feladatokhoz.
+**Használható az Aspose.Imaging webes alkalmazásokban?**  
+Igen, integrálható Java-alapú webszolgáltatásokba szerveroldali képfeldolgozási feladatokhoz.
 
 ## Erőforrás
 

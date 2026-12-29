@@ -160,16 +160,20 @@ Pronti a implementare queste soluzioni? Esplorate ulteriormente sperimentando di
 
 ## Sezione FAQ
 
-1. **Come faccio a impostare la durata dei fotogrammi solo per fotogrammi specifici?**
-   - Utilizzo `((GifFrameBlock)image.Pages[frameIndex]).FrameTime = milliseconds;` per colpire singoli fotogrammi.
-2. **Posso utilizzare Aspose.Imaging inizialmente senza licenza?**
-   - Sì, puoi iniziare con una prova gratuita e in seguito ottenere una licenza temporanea o completa, a seconda delle tue esigenze.
-3. **Quali sono i vantaggi dell'impostazione del conteggio dei loop nelle GIF?**
-   - Permette un controllo preciso sulla durata della riproduzione delle animazioni, utile per segnali visivi ripetitivi.
-4. **È possibile eliminare i file a livello di programmazione dopo l'elaborazione?**
-   - Sì, controlla l'esistenza e l'utilizzo del file `File.Delete()` per rimuoverli automaticamente.
-5. **Cosa dovrei prendere in considerazione per le prestazioni quando utilizzo Aspose.Imaging in progetti di grandi dimensioni?**
-   - Ottimizza l'utilizzo delle risorse gestendo efficacemente la memoria e seguendo le linee guida .NET.
+**Come faccio a impostare la durata dei fotogrammi solo per fotogrammi specifici?**  
+Utilizzo `((GifFrameBlock)image.Pages[frameIndex]).FrameTime = milliseconds;` per colpire singoli fotogrammi.
+
+**Posso utilizzare Aspose.Imaging inizialmente senza licenza?**  
+Sì, puoi iniziare con una prova gratuita e in seguito ottenere una licenza temporanea o completa, a seconda delle tue esigenze.
+
+**Quali sono i vantaggi dell'impostazione del conteggio dei loop nelle GIF?**  
+Permette un controllo preciso sulla durata della riproduzione delle animazioni, utile per segnali visivi ripetitivi.
+
+**È possibile eliminare i file a livello di programmazione dopo l'elaborazione?**  
+Sì, controlla l'esistenza e l'utilizzo del file `File.Delete()` per rimuoverli automaticamente.
+
+**Cosa dovrei prendere in considerazione per le prestazioni quando utilizzo Aspose.Imaging in progetti di grandi dimensioni?**  
+Ottimizza l'utilizzo delle risorse gestendo efficacemente la memoria e seguendo le linee guida .NET.
 
 ## Risorse
 

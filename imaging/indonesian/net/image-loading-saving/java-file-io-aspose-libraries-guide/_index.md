@@ -134,16 +134,21 @@ Dalam tutorial ini, Anda telah mempelajari cara mengimplementasikan fungsi memba
 Jelajahi lebih jauh dengan mengintegrasikan teknik ini ke dalam proyek Anda atau bereksperimen dengan produk Aspose lainnya seperti Aspose.Cells untuk tugas manipulasi data yang lebih kompleks.
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani pengecualian dalam operasi I/O file?**
-   - Gunakan blok try-catch untuk mengelola dengan baik `IOExceptions`.
-2. **Dapatkah saya menggunakan pustaka Aspose untuk aplikasi berskala besar?**
-   - Ya, pustaka Aspose dirancang untuk aplikasi tingkat perusahaan dan menawarkan kinerja yang tangguh.
-3. **Pengkodean apa yang harus saya gunakan untuk membaca berkas?**
-   - UTF-8 adalah pilihan yang didukung dan direkomendasikan secara luas.
-4. **Bagaimana cara memastikan jalur berkas saya benar di berbagai OS?**
-   - Menggunakan `Paths.get()` untuk menangani perbedaan jalur berkas antara sistem operasi.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang pustaka Aspose?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/imaging/net/) untuk panduan dan contoh yang lengkap.
+
+**Bagaimana cara menangani pengecualian dalam operasi I/O file?**  
+Gunakan blok try-catch untuk mengelola dengan baik `IOExceptions`.
+
+**Dapatkah saya menggunakan pustaka Aspose untuk aplikasi berskala besar?**  
+Ya, pustaka Aspose dirancang untuk aplikasi tingkat perusahaan dan menawarkan kinerja yang tangguh.
+
+**Pengkodean apa yang harus saya gunakan untuk membaca berkas?**  
+UTF-8 adalah pilihan yang didukung dan direkomendasikan secara luas.
+
+**Bagaimana cara memastikan jalur berkas saya benar di berbagai OS?**  
+Menggunakan `Paths.get()` untuk menangani perbedaan jalur berkas antara sistem operasi.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang pustaka Aspose?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/imaging/net/) untuk panduan dan contoh yang lengkap.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/imaging/net/)

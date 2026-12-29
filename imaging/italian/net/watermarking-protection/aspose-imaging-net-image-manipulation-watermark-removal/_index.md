@@ -141,20 +141,21 @@ In questo tutorial, abbiamo esplorato come sfruttare Aspose.Imaging per .NET per
 Come passaggi successivi, valuta la possibilità di sperimentare altre funzionalità avanzate di Aspose.Imaging o di integrare queste capacità in applicazioni più grandi.
 
 ## Sezione FAQ
-**1. Che cos'è Aspose.Imaging per .NET?**
-- È una libreria che fornisce funzionalità complete di manipolazione delle immagini nell'ambiente .NET.
 
-**2. Come si installa Aspose.Imaging?**
-- Installarlo tramite .NET CLI, Package Manager o NuGet UI come mostrato sopra.
+**1. Che cos'è Aspose.Imaging per .NET?**  
+È una libreria che fornisce funzionalità complete di manipolazione delle immagini nell'ambiente .NET.
 
-**3. Posso usare Aspose.Imaging per progetti commerciali?**
-- Sì, ma dopo il periodo di prova gratuito dovrai acquistare una licenza.
+**2. Come si installa Aspose.Imaging?**  
+Installarlo tramite .NET CLI, Package Manager o NuGet UI come mostrato sopra.
 
-**4. Quali formati di immagine supporta Aspose.Imaging?**
-- Supporta vari formati tra cui PNG, JPEG, BMP e altri.
+**3. Posso usare Aspose.Imaging per progetti commerciali?**  
+Sì, ma dopo il periodo di prova gratuito dovrai acquistare una licenza.
 
-**5. Come posso rimuovere le filigrane dalle immagini utilizzando Aspose.Imaging?**
-- Utilizzare il `ContentAwareFillWatermarkOptions` con una maschera grafica per individuare e rimuovere le filigrane indesiderate.
+**4. Quali formati di immagine supporta Aspose.Imaging?**  
+Supporta vari formati tra cui PNG, JPEG, BMP e altri.
+
+**5. Come posso rimuovere le filigrane dalle immagini utilizzando Aspose.Imaging?**  
+Utilizzare il `ContentAwareFillWatermarkOptions` con una maschera grafica per individuare e rimuovere le filigrane indesiderate.
 
 ## Risorse
 - **Documentazione**: [Riferimento Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

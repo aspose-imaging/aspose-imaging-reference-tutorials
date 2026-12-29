@@ -133,20 +133,20 @@ Aspose.Imaging을 사용할 때 최적의 성능을 보장하려면:
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Imaging이란 무엇인가요?**
-   - Java용 Aspose.Imaging은 SVG 처리를 포함한 포괄적인 이미지 처리 기능을 제공하는 강력한 라이브러리입니다.
+**Java용 Aspose.Imaging이란 무엇인가요?**  
+Java용 Aspose.Imaging은 SVG 처리를 포함한 포괄적인 이미지 처리 기능을 제공하는 강력한 라이브러리입니다.
 
-2. **Aspose.Imaging을 사용하려면 어떻게 해야 하나요?**
-   - Maven이나 Gradle을 통해 환경을 설정하고 필요한 종속성을 추가하는 것으로 시작하세요.
+**Aspose.Imaging을 사용하려면 어떻게 해야 하나요?**  
+Maven이나 Gradle을 통해 환경을 설정하고 필요한 종속성을 추가하는 것으로 시작하세요.
 
-3. **Aspose.Imaging을 사용하여 다른 이미지 형식을 변환할 수 있나요?**
-   - 네, Aspose.Imaging은 SVG와 PNG 외에도 다양한 형식을 지원합니다.
+**Aspose.Imaging을 사용하여 다른 이미지 형식을 변환할 수 있나요?**  
+네, Aspose.Imaging은 SVG와 PNG 외에도 다양한 형식을 지원합니다.
 
-4. **이미지를 로딩할 때 흔히 발생하는 문제는 무엇인가요?**
-   - 일반적인 문제로는 잘못된 파일 경로나 지원되지 않는 파일 형식 등이 있습니다. 파일이 지정된 디렉터리에 있는지 확인하세요.
+**이미지를 로딩할 때 흔히 발생하는 문제는 무엇인가요?**  
+일반적인 문제로는 잘못된 파일 경로나 지원되지 않는 파일 형식 등이 있습니다. 파일이 지정된 디렉터리에 있는지 확인하세요.
 
-5. **Java용 Aspose.Imaging에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose 문서](https://reference.aspose.com/imaging/java/) 그리고 지원을 위해 커뮤니티 포럼을 탐색해 보세요.
+**Java용 Aspose.Imaging에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose 문서](https://reference.aspose.com/imaging/java/) 그리고 지원을 위해 커뮤니티 포럼을 탐색해 보세요.
 
 ## 자원
 

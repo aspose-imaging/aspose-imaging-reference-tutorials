@@ -145,20 +145,20 @@ Prêt à l'essayer ? Implémentez cette solution dans votre projet et constatez
 
 ## Section FAQ
 
-1. **Quel est le but d’ajouter une vignette aux données EXIF ?**
-   - L'intégration de miniatures directement dans EXIF améliore la gestion des métadonnées, permettant des aperçus plus rapides sans accéder aux images en taille réelle.
+**Quel est le but d’ajouter une vignette aux données EXIF ?**  
+L'intégration de miniatures directement dans EXIF améliore la gestion des métadonnées, permettant des aperçus plus rapides sans accéder aux images en taille réelle.
 
-2. **Comment gérer efficacement la mémoire lors du traitement d'images avec Aspose.Imaging ?**
-   - Utiliser `using` déclarations et éliminer les ressources rapidement après utilisation.
+**Comment gérer efficacement la mémoire lors du traitement d'images avec Aspose.Imaging ?**  
+Utiliser `using` déclarations et éliminer les ressources rapidement après utilisation.
 
-3. **Puis-je traiter des images en masse à l’aide d’Aspose.Imaging ?**
-   - Oui, le traitement par lots est pris en charge pour une gestion efficace des images.
+**Puis-je traiter des images en masse à l’aide d’Aspose.Imaging ?**  
+Oui, le traitement par lots est pris en charge pour une gestion efficace des images.
 
-4. **Une licence est-elle requise pour utiliser Aspose.Imaging ?**
-   - Bien qu'un essai gratuit ou une licence temporaire soit disponible pour l'évaluation, l'utilisation en production nécessite l'achat d'une licence complète.
+**Une licence est-elle requise pour utiliser Aspose.Imaging ?**  
+Bien qu'un essai gratuit ou une licence temporaire soit disponible pour l'évaluation, l'utilisation en production nécessite l'achat d'une licence complète.
 
-5. **Quels sont les avantages de l’utilisation de MemoryStream pour la gestion des images ?**
-   - Il permet un traitement en mémoire sans écrire de fichiers sur le disque, améliorant ainsi les performances et la sécurité.
+**Quels sont les avantages de l’utilisation de MemoryStream pour la gestion des images ?**  
+Il permet un traitement en mémoire sans écrire de fichiers sur le disque, améliorant ainsi les performances et la sécurité.
 
 ## Ressources
 

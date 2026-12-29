@@ -153,20 +153,21 @@ Ce guide vous explique comment dessiner des courbes de Bézier avec Aspose.Imagi
 Prêt à mettre ces compétences en pratique ? Commencez dès aujourd'hui à créer des éléments graphiques personnalisés !
 
 ## Section FAQ
-**Q1 : Comment installer Aspose.Imaging pour .NET ?**
-- Installer via NuGet Package Manager ou CLI en utilisant `dotnet add package Aspose.Imaging`.
 
-**Q2 : Qu'est-ce qu'une courbe de Bézier et pourquoi l'utiliser ?**
-- Une courbe de Bézier permet des transitions fluides entre les points. Elle est largement utilisée en graphisme pour sa précision.
+**Q1: Comment installer Aspose.Imaging pour .NET ?**  
+Installer via NuGet Package Manager ou CLI en utilisant `dotnet add package Aspose.Imaging`.
 
-**Q3 : Puis-je changer la couleur de la courbe de Bézier ?**
-- Oui, en modifiant le `Pen` objet avec des couleurs différentes.
+**Q2: Qu'est-ce qu'une courbe de Bézier et pourquoi l'utiliser ?**  
+Une courbe de Bézier permet des transitions fluides entre les points. Elle est largement utilisée en graphisme pour sa précision.
 
-**Q4 : Quelles sont les erreurs courantes lors du dessin de courbes ?**
-- Les problèmes courants incluent des chemins de fichiers incorrects et des options d’image mal configurées.
+**Q3: Puis-je changer la couleur de la courbe de Bézier ?**  
+Oui, en modifiant le `Pen` objet avec des couleurs différentes.
 
-**Q5 : Comment puis-je en savoir plus sur les fonctionnalités d'Aspose.Imaging ?**
-- Explorez le [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/) pour des informations détaillées.
+**Q4: Quelles sont les erreurs courantes lors du dessin de courbes ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects et des options d’image mal configurées.
+
+**Q5: Comment puis-je en savoir plus sur les fonctionnalités d'Aspose.Imaging ?**  
+Explorez le [Documentation d'Aspose.Imaging](https://reference.aspose.com/imaging/net/) pour des informations détaillées.
 
 ## Ressources
 - **Documentation**: [Référence Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

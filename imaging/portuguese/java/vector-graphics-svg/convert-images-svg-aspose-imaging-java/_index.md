@@ -174,20 +174,20 @@ Este tutorial equipou você com o conhecimento necessário para carregar diverso
 
 ## Seção de perguntas frequentes
 
-1. **O que é SVG e por que devo converter minhas imagens para ele?**
-   - SVG significa Scalable Vector Graphics (Gráficos Vetoriais Escaláveis). É ideal para visuais de alta qualidade que precisam ser redimensionados sem perder a nitidez.
+**O que é SVG e por que devo converter minhas imagens para ele?**  
+SVG significa Scalable Vector Graphics (Gráficos Vetoriais Escaláveis). É ideal para visuais de alta qualidade que precisam ser redimensionados sem perder a nitidez.
 
-2. **O Aspose.Imaging pode lidar com todos os formatos de imagem?**
-   - Sim, o Aspose.Imaging suporta uma ampla gama de formatos raster e vetoriais. Verifique a [documentação](https://reference.aspose.com/imaging/java/) para detalhes.
+**O Aspose.Imaging pode lidar com todos os formatos de imagem?**  
+Sim, o Aspose.Imaging suporta uma ampla gama de formatos raster e vetoriais. Verifique a [documentação](https://reference.aspose.com/imaging/java/) para detalhes.
 
-3. **Como obtenho uma licença de teste gratuita para o Aspose.Imaging?**
-   - Visita [Página de lançamento da Aspose](https://releases.aspose.com/imaging/java/) para baixar uma versão de teste.
+**Como obtenho uma licença de teste gratuita para o Aspose.Imaging?**  
+Visita [Página de lançamento da Aspose](https://releases.aspose.com/imaging/java/) para baixar uma versão de teste.
 
-4. **O que devo fazer se a minha saída SVG não for como esperado?**
-   - Verifique as configurações de rasterização e certifique-se de que elas correspondem às dimensões da imagem.
+**O que devo fazer se a minha saída SVG não for como esperado?**  
+Verifique as configurações de rasterização e certifique-se de que elas correspondem às dimensões da imagem.
 
-5. **O Aspose.Imaging é adequado para processamento em lote de imagens?**
-   - Com certeza! O Aspose.Imaging é otimizado para lidar com múltiplas imagens com eficiência.
+**O Aspose.Imaging é adequado para processamento em lote de imagens?**  
+Com certeza! O Aspose.Imaging é otimizado para lidar com múltiplas imagens com eficiência.
 
 ## Recursos
 

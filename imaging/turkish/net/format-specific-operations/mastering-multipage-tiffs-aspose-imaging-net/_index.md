@@ -136,16 +136,21 @@ Verimlilik artışını ilk elden görmek için bu çözümü bir sonraki projen
 
 ## SSS Bölümü (H2)
 İşte aklınıza gelebilecek bazı yaygın sorular:
-1. **Çok sayıda görseli nasıl idare edebilirim?**
-   - Toplu işlemeyi kullanın ve kaynakları kullanımdan sonra serbest bırakarak belleği etkili bir şekilde yönetin.
-2. **Aspose.Imaging TIFF dışındaki formatlarda da çalışabilir mi?**
-   - Evet, JPEG, PNG, BMP, GIF ve daha fazlası dahil olmak üzere çok çeşitli resim formatlarını destekler.
-3. **Çok sayfalı TIFF'lerin kullanılmasının faydaları nelerdir?**
-   - Birden fazla görseli tek bir dosyada birleştirerek belge yönetimini basitleştirirler.
-4. **Aspose.Imaging ticari projeler için uygun mudur?**
-   - Kesinlikle! Lisans satın alma seçenekleriyle kurumsal düzeydeki uygulamalar için yeterince sağlamdır.
-5. **Resim yükleme hatalarını nasıl giderebilirim?**
-   - Yüklemeden önce dosya yollarını, izinleri kontrol edin ve dosyaların bozuk olmadığından emin olun.
+
+**Çok sayıda görseli nasıl idare edebilirim?**  
+Toplu işlemeyi kullanın ve kaynakları kullanımdan sonra serbest bırakarak belleği etkili bir şekilde yönetin.
+
+**Aspose.Imaging TIFF dışındaki formatlarda da çalışabilir mi?**  
+Evet, JPEG, PNG, BMP, GIF ve daha fazlası dahil olmak üzere çok çeşitli resim formatlarını destekler.
+
+**Çok sayfalı TIFF'lerin kullanılmasının faydaları nelerdir?**  
+Birden fazla görseli tek bir dosyada birleştirerek belge yönetimini basitleştirirler.
+
+**Aspose.Imaging ticari projeler için uygun mudur?**  
+Kesinlikle! Lisans satın alma seçenekleriyle kurumsal düzeydeki uygulamalar için yeterince sağlamdır.
+
+**Resim yükleme hatalarını nasıl giderebilirim?**  
+Yüklemeden önce dosya yollarını, izinleri kontrol edin ve dosyaların bozuk olmadığından emin olun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/imaging/net/)

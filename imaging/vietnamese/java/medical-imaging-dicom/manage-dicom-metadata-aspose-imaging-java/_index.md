@@ -155,20 +155,20 @@ Quản lý siêu dữ liệu DICOM bằng Aspose.Imaging for Java là một kh�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Imaging cho Java?**
-   - Sử dụng các phụ thuộc của Maven hoặc Gradle hoặc tải xuống trực tiếp từ trang phát hành.
+**Làm thế nào để cài đặt Aspose.Imaging cho Java?**  
+Sử dụng các phụ thuộc của Maven hoặc Gradle hoặc tải xuống trực tiếp từ trang phát hành.
 
-2. **Tôi có thể sử dụng bản dùng thử miễn phí để kiểm tra Aspose.Imaging không?**
-   - Có, hãy bắt đầu bằng bản dùng thử miễn phí và cân nhắc việc xin giấy phép tạm thời để thử nghiệm mở rộng.
+**Tôi có thể sử dụng bản dùng thử miễn phí để kiểm tra Aspose.Imaging không?**  
+Có, hãy bắt đầu bằng bản dùng thử miễn phí và cân nhắc việc xin giấy phép tạm thời để thử nghiệm mở rộng.
 
-3. **Phiên bản JDK nào tương thích?**
-   - Khuyến khích sử dụng JDK 8 trở lên.
+**Phiên bản JDK nào tương thích?**  
+Khuyến khích sử dụng JDK 8 trở lên.
 
-4. **Làm thế nào để sửa đổi siêu dữ liệu mà không ảnh hưởng đến chất lượng hình ảnh?**
-   - Việc chỉnh sửa siêu dữ liệu không làm thay đổi dữ liệu pixel, đảm bảo chất lượng hình ảnh vẫn được giữ nguyên.
+**Làm thế nào để sửa đổi siêu dữ liệu mà không ảnh hưởng đến chất lượng hình ảnh?**  
+Việc chỉnh sửa siêu dữ liệu không làm thay đổi dữ liệu pixel, đảm bảo chất lượng hình ảnh vẫn được giữ nguyên.
 
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn Aspose.Imaging](https://forum.aspose.com/c/imaging/14) để được hỗ trợ từ các chuyên gia cộng đồng và nhân viên Aspose.
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn Aspose.Imaging](https://forum.aspose.com/c/imaging/14) để được hỗ trợ từ các chuyên gia cộng đồng và nhân viên Aspose.
 
 ## Tài nguyên
 

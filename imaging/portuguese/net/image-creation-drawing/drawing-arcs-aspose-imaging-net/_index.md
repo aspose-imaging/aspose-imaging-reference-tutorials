@@ -154,20 +154,20 @@ Neste tutorial, exploramos como desenhar um arco em uma imagem usando o Aspose.I
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Imaging para .NET?**
-   - É uma biblioteca abrangente de processamento de imagens que suporta diversas operações, incluindo desenho de arcos.
+**O que é Aspose.Imaging para .NET?**  
+É uma biblioteca abrangente de processamento de imagens que suporta diversas operações, incluindo desenho de arcos.
 
-2. **Posso usar o Aspose.Imaging no Linux ou macOS?**
-   - Sim, é multiplataforma e pode ser usado com qualquer ambiente que suporte .NET Core.
+**Posso usar o Aspose.Imaging no Linux ou macOS?**  
+Sim, é multiplataforma e pode ser usado com qualquer ambiente que suporte .NET Core.
 
-3. **Como gerencio o licenciamento do Aspose.Imaging?**
-   - Comece com um teste gratuito e solicite uma licença temporária, se necessário. Para projetos comerciais, adquira uma licença.
+**Como gerencio o licenciamento do Aspose.Imaging?**  
+Comece com um teste gratuito e solicite uma licença temporária, se necessário. Para projetos comerciais, adquira uma licença.
 
-4. **Quais formatos de imagem são suportados pelo Aspose.Imaging?**
-   - Ele suporta BMP, PNG, JPEG, GIF, TIFF e muito mais.
+**Quais formatos de imagem são suportados pelo Aspose.Imaging?**  
+Ele suporta BMP, PNG, JPEG, GIF, TIFF e muito mais.
 
-5. **Como posso otimizar o desempenho ao usar o Aspose.Imaging?**
-   - Descarte os objetos imediatamente e siga as práticas recomendadas de gerenciamento de memória do .NET.
+**Como posso otimizar o desempenho ao usar o Aspose.Imaging?**  
+Descarte os objetos imediatamente e siga as práticas recomendadas de gerenciamento de memória do .NET.
 
 ## Recursos
 

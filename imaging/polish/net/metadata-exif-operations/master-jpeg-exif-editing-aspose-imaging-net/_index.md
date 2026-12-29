@@ -132,16 +132,20 @@ tym przewodniku nauczyłeś się, jak modyfikować dane JPEG EXIF za pomocą Asp
 
 ## Sekcja FAQ
 
-1. **Czym są dane EXIF?**
-   - EXIF (Exchangeable Image File Format) to standard przechowywania metadanych w plikach graficznych.
-2. **Czy mogę zmodyfikować dowolny obraz JPEG za pomocą tej metody?**
-   - Tak, pod warunkiem, że obraz zawiera dane EXIF i masz odpowiednie uprawnienia do jego edycji.
-3. **Czy modyfikacja danych EXIF wpływa na jakość obrazu?**
-   - Nie, modyfikacja metadanych nie zmienia zawartości wizualnej obrazu.
-4. **Czy mogę używać Aspose.Imaging do innych formatów plików?**
-   - Tak, Aspose.Imaging obsługuje wiele formatów obrazów i dokumentów wykraczających poza JPEG.
-5. **Co zrobić, jeśli moje modyfikacje nie zapisują się prawidłowo?**
-   - Upewnij się, że katalog wyjściowy jest zapisywalny i sprawdź, czy `Save()` ścieżka metody odpowiada żądanej lokalizacji.
+**Czym są dane EXIF?**  
+EXIF (Exchangeable Image File Format) to standard przechowywania metadanych w plikach graficznych.
+
+**Czy mogę zmodyfikować dowolny obraz JPEG za pomocą tej metody?**  
+Tak, pod warunkiem, że obraz zawiera dane EXIF i masz odpowiednie uprawnienia do jego edycji.
+
+**Czy modyfikacja danych EXIF wpływa na jakość obrazu?**  
+Nie, modyfikacja metadanych nie zmienia zawartości wizualnej obrazu.
+
+**Czy mogę używać Aspose.Imaging do innych formatów plików?**  
+Tak, Aspose.Imaging obsługuje wiele formatów obrazów i dokumentów wykraczających poza JPEG.
+
+**Co zrobić, jeśli moje modyfikacje nie zapisują się prawidłowo?**  
+Upewnij się, że katalog wyjściowy jest zapisywalny i sprawdź, czy `Save()` ścieżka metody odpowiada żądanej lokalizacji.
 
 ## Zasoby
 

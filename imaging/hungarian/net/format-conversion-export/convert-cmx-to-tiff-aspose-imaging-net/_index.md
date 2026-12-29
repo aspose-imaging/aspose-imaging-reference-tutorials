@@ -168,16 +168,21 @@ Az útmutató követésével megtanultad, hogyan konvertálhatsz hatékonyan CMX
 Készen állsz arra, hogy ezeket a készségeket a gyakorlatban is alkalmazd? Merülj el mélyebben az Aspose.Imaging képességeiben még ma!
 
 ## GYIK szekció
-1. **Mi a TIFF formátum, és miért érdemes képkonvertálásra használni?**
-   - A TIFF (Tagged Image File Format) formátumot azért részesítik előnyben, mert több képet is képes egyetlen fájlban tárolni, és veszteségmentes tömörítést alkalmaz.
-2. **Hogyan kezelhetek nagy CMX fájlokat az Aspose.Imaging segítségével?**
-   - Használjon hatékony memóriakezelési technikákat, mint például a `using` nyilatkozatot annak biztosítására, hogy az erőforrások azonnal felszabaduljanak.
-3. **Konvertálhatok más formátumokat az Aspose.Imaging segítségével?**
-   - Igen, az Aspose.Imaging számos képformátumot támogat konverzió és feldolgozás céljából.
-4. **Mit tegyek, ha a TIFF fájljaim sérültnek tűnnek a konvertálás után?**
-   - Ellenőrizze, hogy a raszterezési beállítások megfelelnek-e a kép követelményeinek, és ellenőrizze a fájlelérési utakat hibák szempontjából.
-5. **Van elérhető támogatás, ha problémákba ütközöm az Aspose.Imaging használatával?**
-   - Igen, látogassa meg a [Aspose fórum](https://forum.aspose.com/c/imaging/14) közösségi támogatásért, vagy vegye fel a kapcsolatot közvetlenül a támogató csapatukkal.
+
+**Mi a TIFF formátum, és miért érdemes képkonvertálásra használni?**  
+A TIFF (Tagged Image File Format) formátumot azért részesítik előnyben, mert több képet is képes egyetlen fájlban tárolni, és veszteségmentes tömörítést alkalmaz.
+
+**Hogyan kezelhetek nagy CMX fájlokat az Aspose.Imaging segítségével?**  
+Használjon hatékony memóriakezelési technikákat, mint például a `using` nyilatkozatot annak biztosítására, hogy az erőforrások azonnal felszabaduljanak.
+
+**Konvertálhatok más formátumokat az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging számos képformátumot támogat konverzió és feldolgozás céljából.
+
+**Mit tegyek, ha a TIFF fájljaim sérültnek tűnnek a konvertálás után?**  
+Ellenőrizze, hogy a raszterezési beállítások megfelelnek-e a kép követelményeinek, és ellenőrizze a fájlelérési utakat hibák szempontjából.
+
+**Van elérhető támogatás, ha problémákba ütközöm az Aspose.Imaging használatával?**  
+Igen, látogassa meg a [Aspose fórum](https://forum.aspose.com/c/imaging/14) közösségi támogatásért, vagy vegye fel a kapcsolatot közvetlenül a támogató csapatukkal.
 
 ## Erőforrás
 - [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/)

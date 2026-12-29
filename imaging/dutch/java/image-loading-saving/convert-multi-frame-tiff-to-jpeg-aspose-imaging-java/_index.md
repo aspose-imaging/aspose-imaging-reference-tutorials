@@ -229,20 +229,20 @@ Klaar om deze oplossing te implementeren? Probeer het eens uit en zie hoe het uw
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Imaging voor Java?**  
-   Het is een uitgebreide bibliotheek die is ontworpen voor robuuste beeldmanipulatie in Java-toepassingen en die meerdere formaten ondersteunt, waaronder TIFF en JPEG.
+**Wat is Aspose.Imaging voor Java?**  
+Het is een uitgebreide bibliotheek die is ontworpen voor robuuste beeldmanipulatie in Java-toepassingen en die meerdere formaten ondersteunt, waaronder TIFF en JPEG.
 
-2. **Kan ik andere afbeeldingformaten converteren met Aspose.Imaging?**  
-   Ja, Aspose.Imaging ondersteunt een breed scala aan formaten naast TIFF en JPEG, zoals PNG, BMP, GIF en meer.
+**Kan ik andere afbeeldingformaten converteren met Aspose.Imaging?**  
+Ja, Aspose.Imaging ondersteunt een breed scala aan formaten naast TIFF en JPEG, zoals PNG, BMP, GIF en meer.
 
-3. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Imaging in Java?**  
-   Voor een effectieve werking van de bibliotheek is Java 8 of hoger vereist.
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Imaging in Java?**  
+Voor een effectieve werking van de bibliotheek is Java 8 of hoger vereist.
 
-4. **Hoe kan ik grote TIFF-bestanden verwerken zonder dat er geheugenproblemen ontstaan?**  
-   Verwerk één frame tegelijk en zorg ervoor dat uw JVM voldoende heapruimte heeft geconfigureerd om grotere afbeeldingen efficiënt te kunnen beheren.
+**Hoe kan ik grote TIFF-bestanden verwerken zonder dat er geheugenproblemen ontstaan?**  
+Verwerk één frame tegelijk en zorg ervoor dat uw JVM voldoende heapruimte heeft geconfigureerd om grotere afbeeldingen efficiënt te kunnen beheren.
 
-5. **Is er ondersteuning voor batchverwerking van meerdere TIFF-bestanden?**  
-   Absoluut! Je kunt door mappen met meerdere TIFF-bestanden heen loopen en dezelfde conversielogica op elk bestand sequentieel toepassen.
+**Is er ondersteuning voor batchverwerking van meerdere TIFF-bestanden?**  
+Absoluut! Je kunt door mappen met meerdere TIFF-bestanden heen loopen en dezelfde conversielogica op elk bestand sequentieel toepassen.
 
 ## Bronnen
 

@@ -167,20 +167,20 @@ Explore más funciones que ofrece Aspose.Imaging, como la conversión de formato
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuáles son los beneficios de convertir WMF a PNG?**
-   - PNG ofrece compresión sin pérdidas y es ampliamente compatible con todas las plataformas, lo que lo hace ideal para uso web.
-   
-2. **¿Puedo personalizar aún más la configuración de rasterización?**
-   - Sí, Aspose.Imaging ofrece varias opciones para ajustar los parámetros de rasterización.
+**¿Cuáles son los beneficios de convertir WMF a PNG?**  
+PNG ofrece compresión sin pérdidas y es ampliamente compatible con todas las plataformas, lo que lo hace ideal para uso web.
 
-3. **¿Existe un límite en el tamaño o la resolución de la imagen durante la conversión?**
-   - Si bien Aspose.Imaging maneja imágenes grandes de manera eficiente, asegúrese de que su sistema tenga recursos adecuados para conversiones de alta resolución.
-   
-4. **¿Cómo manejo las excepciones durante la conversión?**
-   - Implemente bloques try-catch apropiados para gestionar posibles IOExceptions y otras excepciones.
+**¿Puedo personalizar aún más la configuración de rasterización?**  
+Sí, Aspose.Imaging ofrece varias opciones para ajustar los parámetros de rasterización.
 
-5. **¿Es posible automatizar este proceso en modo batch?**
-   - ¡Por supuesto! Puedes crear scripts o aplicaciones que recorran los directorios para automatizar el proceso de conversión.
+**¿Existe un límite en el tamaño o la resolución de la imagen durante la conversión?**  
+Si bien Aspose.Imaging maneja imágenes grandes de manera eficiente, asegúrese de que su sistema tenga recursos adecuados para conversiones de alta resolución.
+
+**¿Cómo manejo las excepciones durante la conversión?**  
+Implemente bloques try-catch apropiados para gestionar posibles IOExceptions y otras excepciones.
+
+**¿Es posible automatizar este proceso en modo batch?**  
+¡Por supuesto! Puedes crear scripts o aplicaciones que recorran los directorios para automatizar el proceso de conversión.
 
 ## Recursos
 

@@ -156,20 +156,20 @@ En suivant ce guide, vous avez appris à utiliser efficacement Aspose.Imaging po
 
 ## Section FAQ
 
-1. **Comment gérer efficacement les images volumineuses ?**
-   - Utilisez des flux mis en mémoire tampon et gérez soigneusement la mémoire pour éviter les goulots d’étranglement des performances.
+**Comment gérer efficacement les images volumineuses ?**  
+Utilisez des flux mis en mémoire tampon et gérez soigneusement la mémoire pour éviter les goulots d’étranglement des performances.
 
-2. **Puis-je dessiner d’autres formes en plus des rectangles ?**
-   - Oui, explorez des méthodes comme `drawEllipse()` ou `drawLine()` pour des fonctionnalités supplémentaires.
+**Puis-je dessiner d’autres formes en plus des rectangles ?**  
+Oui, explorez des méthodes comme `drawEllipse()` ou `drawLine()` pour des fonctionnalités supplémentaires.
 
-3. **Que faire si l'image ne s'enregistre pas correctement ?**
-   - Assurez-vous que votre répertoire de sortie est valide et accessible, et vérifiez les autorisations des fichiers.
+**Que faire si l'image ne s'enregistre pas correctement ?**  
+Assurez-vous que votre répertoire de sortie est valide et accessible, et vérifiez les autorisations des fichiers.
 
-4. **Comment changer les couleurs des rectangles de manière dynamique ?**
-   - Modifiez les objets stylo ou pinceau avec différentes valeurs de couleur avant de dessiner.
+**Comment changer les couleurs des rectangles de manière dynamique ?**  
+Modifiez les objets stylo ou pinceau avec différentes valeurs de couleur avant de dessiner.
 
-5. **Aspose.Imaging peut-il être utilisé dans des applications Web ?**
-   - Oui, intégrez-le dans des services Web basés sur Java pour les tâches de traitement d'images côté serveur.
+**Aspose.Imaging peut-il être utilisé dans des applications Web ?**  
+Oui, intégrez-le dans des services Web basés sur Java pour les tâches de traitement d'images côté serveur.
 
 ## Ressources
 

@@ -173,16 +173,21 @@ Die nächsten Schritte umfassen die Integration dieser Lösungen in größere Pr
 
 ## FAQ-Bereich
 ### Häufig gestellte Fragen
-1. **Wie gehe ich mit großen DICOM-Dateien um?**
-   - Verwenden Sie effiziente Speicherverwaltungstechniken, um große Dateien zu verarbeiten, ohne dass die Ressourcen ausgehen.
-2. **Kann ich neben Exif auch andere Metadatentypen ändern?**
-   - Ja, erkunden Sie die über die API von Aspose.Imaging verfügbaren Eigenschaften für verschiedene Metadatentypen.
-3. **Was ist, wenn mein Bild keine Exif-Daten hat?**
-   - Der Änderungscode überspringt Änderungen, wenn keine Exif-Daten vorhanden sind, und gewährleistet so einen reibungslosen Ablauf.
-4. **Ist es möglich, Aufgaben der Metadatenverwaltung zu automatisieren?**
-   - Auf jeden Fall! Automatisieren Sie diese Prozesse mithilfe von Skripten oder integrieren Sie sie in größere Workflows.
-5. **Wie kann ich Probleme mit Aspose.Imaging beheben?**
-   - Tipps zur Fehlerbehebung und Community-Support finden Sie in der offiziellen Dokumentation und in den Foren.
+
+**Wie gehe ich mit großen DICOM-Dateien um?**  
+Verwenden Sie effiziente Speicherverwaltungstechniken, um große Dateien zu verarbeiten, ohne dass die Ressourcen ausgehen.
+
+**Kann ich neben Exif auch andere Metadatentypen ändern?**  
+Ja, erkunden Sie die über die API von Aspose.Imaging verfügbaren Eigenschaften für verschiedene Metadatentypen.
+
+**Was ist, wenn mein Bild keine Exif-Daten hat?**  
+Der Änderungscode überspringt Änderungen, wenn keine Exif-Daten vorhanden sind, und gewährleistet so einen reibungslosen Ablauf.
+
+**Ist es möglich, Aufgaben der Metadatenverwaltung zu automatisieren?**  
+Auf jeden Fall! Automatisieren Sie diese Prozesse mithilfe von Skripten oder integrieren Sie sie in größere Workflows.
+
+**Wie kann ich Probleme mit Aspose.Imaging beheben?**  
+Tipps zur Fehlerbehebung und Community-Support finden Sie in der offiziellen Dokumentation und in den Foren.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Imaging .NET Dokumentation](https://reference.aspose.com/imaging/net/)

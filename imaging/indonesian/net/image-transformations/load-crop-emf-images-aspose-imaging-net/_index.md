@@ -159,20 +159,20 @@ Siap untuk mempraktikkan apa yang telah Anda pelajari? Pelajari lebih dalam deng
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.Imaging secara gratis?**
-   - Ya, uji coba gratis tersedia, yang memungkinkan akses fitur lengkap untuk sementara.
+**Dapatkah saya menggunakan Aspose.Imaging secara gratis?**  
+Ya, uji coba gratis tersedia, yang memungkinkan akses fitur lengkap untuk sementara.
 
-2. **Format file apa yang didukung Aspose.Imaging?**
-   - Mendukung banyak format termasuk EMF, BMP, JPEG, PNG, dan banyak lagi.
+**Format file apa yang didukung Aspose.Imaging?**  
+Mendukung banyak format termasuk EMF, BMP, JPEG, PNG, dan banyak lagi.
 
-3. **Bagaimana cara menangani masalah perizinan?**
-   - Minta lisensi sementara untuk evaluasi atau beli langganan untuk penggunaan jangka panjang.
+**Bagaimana cara menangani masalah perizinan?**  
+Minta lisensi sementara untuk evaluasi atau beli langganan untuk penggunaan jangka panjang.
 
-4. **Apakah Aspose.Imaging kompatibel dengan .NET Core?**
-   - Ya, sepenuhnya kompatibel dengan lingkungan .NET Framework dan .NET Core.
+**Apakah Aspose.Imaging kompatibel dengan .NET Core?**  
+Ya, sepenuhnya kompatibel dengan lingkungan .NET Framework dan .NET Core.
 
-5. **Apa implikasi kinerja dari penggunaan Aspose.Imaging?**
-   - Meskipun efisien, pertimbangkan untuk mengoptimalkan penggunaan sumber daya dengan hanya memproses bagian gambar yang diperlukan.
+**Apa implikasi kinerja dari penggunaan Aspose.Imaging?**  
+Meskipun efisien, pertimbangkan untuk mengoptimalkan penggunaan sumber daya dengan hanya memproses bagian gambar yang diperlukan.
 
 ## Sumber daya
 

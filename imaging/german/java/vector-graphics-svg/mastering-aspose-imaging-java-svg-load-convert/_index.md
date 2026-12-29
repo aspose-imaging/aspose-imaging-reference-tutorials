@@ -133,20 +133,20 @@ Bereit, tiefer einzutauchen? Versuchen Sie, diese Lösungen in Ihrem nächsten P
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Imaging für Java?**
-   - Aspose.Imaging für Java ist eine leistungsstarke Bibliothek, die umfassende Bildverarbeitungsfunktionen, einschließlich SVG-Verarbeitung, bietet.
+**Was ist Aspose.Imaging für Java?**  
+Aspose.Imaging für Java ist eine leistungsstarke Bibliothek, die umfassende Bildverarbeitungsfunktionen, einschließlich SVG-Verarbeitung, bietet.
 
-2. **Wie beginne ich mit der Verwendung von Aspose.Imaging?**
-   - Beginnen Sie mit der Einrichtung Ihrer Umgebung und dem Hinzufügen der erforderlichen Abhängigkeiten über Maven oder Gradle.
+**Wie beginne ich mit der Verwendung von Aspose.Imaging?**  
+Beginnen Sie mit der Einrichtung Ihrer Umgebung und dem Hinzufügen der erforderlichen Abhängigkeiten über Maven oder Gradle.
 
-3. **Kann ich mit Aspose.Imaging andere Bildformate konvertieren?**
-   - Ja, Aspose.Imaging unterstützt neben SVG und PNG eine Vielzahl von Formaten.
+**Kann ich mit Aspose.Imaging andere Bildformate konvertieren?**  
+Ja, Aspose.Imaging unterstützt neben SVG und PNG eine Vielzahl von Formaten.
 
-4. **Welche Probleme treten häufig beim Laden von Bildern auf?**
-   - Häufige Probleme sind falsche Dateipfade oder nicht unterstützte Dateitypen. Stellen Sie sicher, dass Ihre Dateien im angegebenen Verzeichnis vorhanden sind.
+**Welche Probleme treten häufig beim Laden von Bildern auf?**  
+Häufige Probleme sind falsche Dateipfade oder nicht unterstützte Dateitypen. Stellen Sie sicher, dass Ihre Dateien im angegebenen Verzeichnis vorhanden sind.
 
-5. **Wo finde ich weitere Ressourcen zu Aspose.Imaging für Java?**
-   - Besuchen [Aspose-Dokumentation](https://reference.aspose.com/imaging/java/) und durchsuchen Sie Community-Foren nach Unterstützung.
+**Wo finde ich weitere Ressourcen zu Aspose.Imaging für Java?**  
+Besuchen [Aspose-Dokumentation](https://reference.aspose.com/imaging/java/) und durchsuchen Sie Community-Foren nach Unterstützung.
 
 ## Ressourcen
 

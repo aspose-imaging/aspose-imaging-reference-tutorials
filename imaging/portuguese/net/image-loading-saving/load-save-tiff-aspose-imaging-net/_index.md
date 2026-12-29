@@ -135,16 +135,21 @@ Agora você aprendeu como aproveitar **Aspose.Imaging para .NET** para carregar 
 Experimente diferentes formatos de imagem suportados pelo Aspose.Imaging ou aprofunde-se em seus recursos avançados, como transformação de imagens e manipulação de metadados.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Imaging para .NET?**
-   - Uma biblioteca que permite aos desenvolvedores manipular imagens em aplicativos .NET de forma eficaz.
-2. **Como gerencio arquivos TIFF grandes com esta biblioteca?**
-   - Use métodos de streaming fornecidos pela biblioteca para processar imagens grandes com eficiência.
-3. **Posso modificar metadados de imagem usando o Aspose.Imaging?**
-   - Sim, ele fornece opções abrangentes para leitura e edição de metadados.
-4. **Há suporte para outros formatos de imagem além de TIFF?**
-   - Com certeza! O Aspose.Imaging suporta uma ampla variedade de formatos, incluindo JPEG, PNG, BMP e muito mais.
-5. **Quais são os requisitos de licenciamento para usar o Aspose.Imaging?**
-   - Uma licença temporária está disponível para fins de avaliação, e o uso completo requer a compra de uma licença.
+
+**O que é Aspose.Imaging para .NET?**  
+Uma biblioteca que permite aos desenvolvedores manipular imagens em aplicativos .NET de forma eficaz.
+
+**Como gerencio arquivos TIFF grandes com esta biblioteca?**  
+Use métodos de streaming fornecidos pela biblioteca para processar imagens grandes com eficiência.
+
+**Posso modificar metadados de imagem usando o Aspose.Imaging?**  
+Sim, ele fornece opções abrangentes para leitura e edição de metadados.
+
+**Há suporte para outros formatos de imagem além de TIFF?**  
+Com certeza! O Aspose.Imaging suporta uma ampla variedade de formatos, incluindo JPEG, PNG, BMP e muito mais.
+
+**Quais são os requisitos de licenciamento para usar o Aspose.Imaging?**  
+Uma licença temporária está disponível para fins de avaliação, e o uso completo requer a compra de uma licença.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

@@ -270,20 +270,20 @@ Selamat! Anda telah berhasil mempelajari cara mengonversi gambar DjVu ke TIFF me
 
 ## Bagian FAQ
 
-1. **Bisakah saya mengonversi format gambar lain menggunakan Aspose.Imaging?**
-   - Ya, Aspose.Imaging mendukung berbagai format termasuk JPEG, PNG, BMP, GIF, dan banyak lagi.
+**Bisakah saya mengonversi format gambar lain menggunakan Aspose.Imaging?**  
+Ya, Aspose.Imaging mendukung berbagai format termasuk JPEG, PNG, BMP, GIF, dan banyak lagi.
 
-2. **Apa saja masalah umum saat mengonversi gambar?**
-   - Masalah umum meliputi jalur file yang salah, prasetel format yang tidak didukung, dan kebocoran memori karena manajemen sumber daya yang tidak tepat.
+**Apa saja masalah umum saat mengonversi gambar?**  
+Masalah umum meliputi jalur file yang salah, prasetel format yang tidak didukung, dan kebocoran memori karena manajemen sumber daya yang tidak tepat.
 
-3. **Bagaimana cara menangani file DjVu berukuran besar secara efisien?**
-   - Gunakan pemrosesan batch dan optimalkan pengaturan ekspor Anda untuk mengelola file besar secara efektif tanpa menghabiskan sumber daya yang berlebihan.
+**Bagaimana cara menangani file DjVu berukuran besar secara efisien?**  
+Gunakan pemrosesan batch dan optimalkan pengaturan ekspor Anda untuk mengelola file besar secara efektif tanpa menghabiskan sumber daya yang berlebihan.
 
-4. **Apakah Aspose.Imaging cocok untuk tugas konversi gambar bervolume tinggi?**
-   - Tentu saja! Performanya yang tangguh membuatnya ideal untuk skenario pemrosesan gambar yang rumit dan bervolume tinggi.
+**Apakah Aspose.Imaging cocok untuk tugas konversi gambar bervolume tinggi?**  
+Tentu saja! Performanya yang tangguh membuatnya ideal untuk skenario pemrosesan gambar yang rumit dan bervolume tinggi.
 
-5. **Bisakah saya mengubah kedalaman warna ekspor TIFF?**
-   - Ya, Anda dapat mengonfigurasi pengaturan kedalaman warna di `TiffOptions` untuk memenuhi kebutuhan Anda.
+**Bisakah saya mengubah kedalaman warna ekspor TIFF?**  
+Ya, Anda dapat mengonfigurasi pengaturan kedalaman warna di `TiffOptions` untuk memenuhi kebutuhan Anda.
 
 ## Sumber daya
 

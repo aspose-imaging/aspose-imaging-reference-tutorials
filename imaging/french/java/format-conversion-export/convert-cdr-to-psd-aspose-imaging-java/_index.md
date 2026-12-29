@@ -191,16 +191,14 @@ R : Oui, Aspose.Imaging prend en charge un large éventail de formats d'image. C
 **Q : Où puis‑je obtenir de l'aide en cas de problème ?**  
 R : Visitez le [forum de support Aspose](https://forum.aspose.com/c/imaging/14) pour obtenir de l'aide de la communauté et des experts Aspose.
 
-## Questions fréquemment posées
+**Q: La conversion conserve‑t‑elle le texte éditable ?**  
+R: Lorsque le CDR original contient du texte en tant qu'objets séparés, Aspose.Imaging peut les préserver en tant que calques de texte éditables dans le PSD.
 
-**Q : La conversion conserve‑t‑elle le texte éditable ?**  
-R : Lorsque le CDR original contient du texte en tant qu'objets séparés, Aspose.Imaging peut les préserver en tant que calques de texte éditables dans le PSD.
+**Q: Puis‑je spécifier un profil couleur différent pour le PSD de sortie ?**  
+R: Oui, vous pouvez définir un profil couleur dans `PsdOptions` avant d'enregistrer le fichier.
 
-**Q : Puis‑je spécifier un profil couleur différent pour le PSD de sortie ?**  
-R : Oui, vous pouvez définir un profil couleur dans `PsdOptions` avant d'enregistrer le fichier.
-
-**Q : Est‑il possible de convertir CDR en d'autres formats Adobe, comme le PDF ?**  
-R : Absolument – Aspose.Imaging prend également en charge la conversion vers PDF, PNG, JPEG et bien d'autres.
+**Q: Est‑il possible de convertir CDR en d'autres formats Adobe, comme le PDF ?**  
+R: Absolument – Aspose.Imaging prend également en charge la conversion vers PDF, PNG, JPEG et bien d'autres.
 
 ## Ressources
 

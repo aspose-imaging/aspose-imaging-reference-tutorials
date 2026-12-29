@@ -268,20 +268,20 @@ Hãy thoải mái thử nghiệm và áp dụng những phương pháp này vào
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Imaging cho Java?**
-   - Sử dụng Maven, Gradle hoặc tải xuống trực tiếp như đã nêu ở trên.
+**Làm thế nào để cài đặt Aspose.Imaging cho Java?**  
+Sử dụng Maven, Gradle hoặc tải xuống trực tiếp như đã nêu ở trên.
 
-2. **Aspose.Imaging hỗ trợ những định dạng tệp nào?**
-   - Aspose.Imaging hỗ trợ nhiều định dạng, bao gồm BMP, GIF, JPEG, PNG và WMF.
+**Aspose.Imaging hỗ trợ những định dạng tệp nào?**  
+Aspose.Imaging hỗ trợ nhiều định dạng, bao gồm BMP, GIF, JPEG, PNG và WMF.
 
-3. **Tôi có thể sử dụng Aspose.Imaging cho các dự án thương mại không?**
-   - Có, nhưng hãy đảm bảo bạn có giấy phép phù hợp.
+**Tôi có thể sử dụng Aspose.Imaging cho các dự án thương mại không?**  
+Có, nhưng hãy đảm bảo bạn có giấy phép phù hợp.
 
-4. **Tôi phải xử lý các vấn đề cấp phép với Aspose.Imaging như thế nào?**
-   - Bắt đầu bằng bản dùng thử miễn phí hoặc đăng ký giấy phép tạm thời để đánh giá các tính năng trước khi mua.
+**Tôi phải xử lý các vấn đề cấp phép với Aspose.Imaging như thế nào?**  
+Bắt đầu bằng bản dùng thử miễn phí hoặc đăng ký giấy phép tạm thời để đánh giá các tính năng trước khi mua.
 
-5. **Tôi phải làm gì nếu tốc độ hiển thị đồ họa của tôi chậm?**
-   - Tối ưu hóa việc sử dụng tài nguyên bằng cách tái sử dụng các đối tượng và quản lý bộ nhớ hiệu quả.
+**Tôi phải làm gì nếu tốc độ hiển thị đồ họa của tôi chậm?**  
+Tối ưu hóa việc sử dụng tài nguyên bằng cách tái sử dụng các đối tượng và quản lý bộ nhớ hiệu quả.
 
 ## Tài nguyên
 

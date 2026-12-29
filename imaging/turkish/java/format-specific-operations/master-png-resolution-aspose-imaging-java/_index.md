@@ -251,23 +251,6 @@ Birçok görüntü işlenirken, şu ipuçlarını aklınızda tutun:
 
 **Sonraki adımlar** – farklı DPI değerleriyle deney yapın, bu yaklaşımı renk‑uzayı dönüşümleriyle birleştirin veya kullanıcıların yüklediği görüntüleri anında işleyen bir mikroservise entegre edin.
 
-## SSS Bölümü
-
-1. **Aspose.Imaging ile farklı görüntü formatlarını nasıl yönetirim?**  
-   Çoğu raster formatı için `PngImage`, `JpegImage` gibi format‑özel sınıfları veya genel `RasterImage` sınıfını kullanın.
-
-2. **Kaydetme sonrası görüntü çözünürlüğüm doğru ayarlanmamışsa ne yapmalıyım?**  
-   `setResolutionSettings()`'in istenen DPI değerlerini aldığını ve görüntüyü aynı `PngOptions` örneğiyle kaydettiğinizi doğrulayın.
-
-3. **Görüntüleri tamamen belleğe yüklemeden manipüle edebilir miyim?**  
-   Evet – Aspose.Imaging, büyük dosyalarla verimli çalışmak için `ImageLoadOptions` aracılığıyla akış seçenekleri sunar.
-
-4. **Java dışındaki diğer programlama dilleri destekleniyor mu?**  
-   Aspose.Imaging, .NET, C++ ve diğer platformlar için de kütüphaneler sunar.
-
-5. **Aspose.Imaging'i bulut hizmetleriyle nasıl entegre ederim?**  
-   Bulutta RESTful görüntü işleme için [Aspose Cloud APIs](https://products.aspose.cloud/imaging/family/) inceleyin.
-
 ## Sıkça Sorulan Sorular
 
 **S: DPI ayarlamak görüntü boyutlarını etkiler mi?**  
@@ -284,6 +267,21 @@ C: Kesinlikle – Aspose.Imaging saf Java'dır ve grafik ortamına bağımlı de
 
 **S: Aynı anda kaç PNG dosyasını işleyebilirim?**  
 C: Kütüphane iş parçacığı‑güvenlidir; aynı anda onlarca dosyayı işleyebilirsiniz, sınırlama sadece sunucunuzun CPU ve belleğiyle ilgilidir.
+
+**S: Aspose.Imaging ile farklı görüntü formatlarını nasıl yönetirim?**  
+C: Çoğu raster formatı için `PngImage`, `JpegImage` gibi format‑özel sınıfları veya genel `RasterImage` sınıfını kullanın.
+
+**S: Kaydetme sonrası görüntü çözünürlüğüm doğru ayarlanmamışsa ne yapmalıyım?**  
+C: `setResolutionSettings()`'in istenen DPI değerlerini aldığını ve görüntüyü aynı `PngOptions` örneğiyle kaydettiğinizi doğrulayın.
+
+**S: Görüntüleri tamamen belleğe yüklemeden manipüle edebilir miyim?**  
+C: Evet – Aspose.Imaging, büyük dosyalarla verimli çalışmak için `ImageLoadOptions` aracılığıyla akış seçenekleri sunar.
+
+**S: Java dışındaki diğer programlama dilleri destekleniyor mu?**  
+C: Aspose.Imaging, .NET, C++ ve diğer platformlar için de kütüphaneler sunar.
+
+**S: Aspose.Imaging'i bulut hizmetleriyle nasıl entegre ederim?**  
+C: Bulutta RESTful görüntü işleme için [Aspose Cloud APIs](https://products.aspose.cloud/imaging/family/) inceleyin.
 
 ## Kaynaklar
 

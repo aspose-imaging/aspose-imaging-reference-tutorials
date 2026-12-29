@@ -179,20 +179,20 @@ Seguindo este guia, você aprendeu a desenhar elipses com contornos pontilhados 
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Imaging para Java?**
-   - Uma biblioteca poderosa para processamento de imagens em aplicativos Java.
-   
-2. **Como começo a usar o Aspose.Imaging?**
-   - Instale a biblioteca usando Maven, Gradle ou diretamente do site deles.
+**O que é Aspose.Imaging para Java?**  
+Uma biblioteca poderosa para processamento de imagens em aplicativos Java.
 
-3. **Posso desenhar outras formas com técnicas semelhantes?**
-   - Sim, o Aspose.Imaging suporta várias formas e linhas.
+**Como começo a usar o Aspose.Imaging?**  
+Instale a biblioteca usando Maven, Gradle ou diretamente do site deles.
 
-4. **Quais são alguns problemas comuns ao desenhar elipses?**
-   - Garanta as configurações corretas da caneta e as dimensões da imagem.
+**Posso desenhar outras formas com técnicas semelhantes?**  
+Sim, o Aspose.Imaging suporta várias formas e linhas.
 
-5. **Onde posso encontrar mais recursos no Aspose.Imaging?**
-   - Visita [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/java/) para guias completos.
+**Quais são alguns problemas comuns ao desenhar elipses?**  
+Garanta as configurações corretas da caneta e as dimensões da imagem.
+
+**Onde posso encontrar mais recursos no Aspose.Imaging?**  
+Visita [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/java/) para guias completos.
 
 ## Recursos
 

@@ -141,20 +141,21 @@ I den här handledningen utforskade vi hur man använder Aspose.Imaging för .NE
 Som nästa steg, överväg att experimentera med andra avancerade funktioner i Aspose.Imaging eller integrera dessa funktioner i större applikationer.
 
 ## FAQ-sektion
-**1. Vad är Aspose.Imaging för .NET?**
-- Det är ett bibliotek som tillhandahåller omfattande funktioner för bildmanipulering i .NET-miljön.
 
-**2. Hur installerar jag Aspose.Imaging?**
-- Installera det via .NET CLI, pakethanteraren eller NuGet-gränssnittet som visas ovan.
+**1. Vad är Aspose.Imaging för .NET?**  
+Det är ett bibliotek som tillhandahåller omfattande funktioner för bildmanipulering i .NET-miljön.
 
-**3. Kan jag använda Aspose.Imaging för kommersiella projekt?**
-- Ja, men du måste köpa en licens efter din kostnadsfria provperiod.
+**2. Hur installerar jag Aspose.Imaging?**  
+Installera det via .NET CLI, pakethanteraren eller NuGet-gränssnittet som visas ovan.
 
-**4. Vilka bildformat stöder Aspose.Imaging?**
-- Den stöder olika format inklusive PNG, JPEG, BMP och mer.
+**3. Kan jag använda Aspose.Imaging för kommersiella projekt?**  
+Ja, men du måste köpa en licens efter din kostnadsfria provperiod.
 
-**5. Hur tar jag bort vattenstämplar från bilder med Aspose.Imaging?**
-- Använd `ContentAwareFillWatermarkOptions` med en grafikmask för att rikta in sig på och ta bort oönskade vattenstämplar.
+**4. Vilka bildformat stöder Aspose.Imaging?**  
+Den stöder olika format inklusive PNG, JPEG, BMP och mer.
+
+**5. Hur tar jag bort vattenstämplar från bilder med Aspose.Imaging?**  
+Använd `ContentAwareFillWatermarkOptions` med en grafikmask för att rikta in sig på och ta bort oönskade vattenstämplar.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Imaging .NET-referens](https://reference.aspose.com/imaging/net/)

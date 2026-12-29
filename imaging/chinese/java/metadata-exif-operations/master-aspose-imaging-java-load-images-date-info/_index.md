@@ -147,20 +147,20 @@ System.out.println("Last modify date using info from FileInfo and XMP metadata: 
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Imaging for Java？**
-   - 它是一个强大的Java应用程序中处理图像的库，支持各种图像格式和操作。
+**什么是 Aspose.Imaging for Java？**  
+它是一个强大的Java应用程序中处理图像的库，支持各种图像格式和操作。
 
-2. **如何开始使用 Aspose.Imaging？**
-   - 通过 Maven 或 Gradle 下载它，设置您的环境，并使用提供的示例开始编码。
+**如何开始使用 Aspose.Imaging？**  
+通过 Maven 或 Gradle 下载它，设置您的环境，并使用提供的示例开始编码。
 
-3. **我可以使用 Aspose.Imaging 处理多种图像格式吗？**
-   - 是的，Aspose.Imaging 支持多种图像格式，包括 JPEG、PNG、GIF、BMP 等。
+**我可以使用 Aspose.Imaging 处理多种图像格式吗？**  
+是的，Aspose.Imaging 支持多种图像格式，包括 JPEG、PNG、GIF、BMP 等。
 
-4. **除了修改日期之外，还可以检索其他元数据吗？**
-   - 当然！您可以访问各种类型的元数据，例如 EXIF、IPTC 和 XMP 数据。
+**除了修改日期之外，还可以检索其他元数据吗？**  
+当然！您可以访问各种类型的元数据，例如 EXIF、IPTC 和 XMP 数据。
 
-5. **如果我的应用程序在处理图像时内存不足，我该怎么办？**
-   - 确保正确处理图像对象，考虑以较小的批次处理图像，或增加 JVM 的堆大小。
+**如果我的应用程序在处理图像时内存不足，我该怎么办？**  
+确保正确处理图像对象，考虑以较小的批次处理图像，或增加 JVM 的堆大小。
 
 ## 资源
 

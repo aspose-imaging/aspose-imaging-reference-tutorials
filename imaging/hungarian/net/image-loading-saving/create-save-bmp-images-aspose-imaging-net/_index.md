@@ -126,16 +126,21 @@ Ez az oktatóanyag megtanította, hogyan állíthat be BMP-beállításokat és 
 Ezután érdemes lehet felfedezni az Aspose.Imaging további funkcióit, vagy mélyebben beleásni magát a könyvtár által támogatott egyéb képalkotási formátumokba. Ha további kérdései vannak, vagy segítségre van szüksége, tekintse meg a következő oldalunkat: [támogatási fórum](https://forum.aspose.com/c/imaging/14).
 
 ## GYIK szekció
-1. **Mi az Aspose.Imaging .NET-hez?**
-   - Ez egy nagy teljesítményű könyvtár, amelyet .NET alkalmazások képfeldolgozási feladataihoz terveztek.
-2. **Használhatom az Aspose.Imaging-et .NET Core-ral?**
-   - Igen, támogatja a .NET Core-t és az újabb verziókat.
-3. **Hogyan kezelhetem hatékonyan a memóriahasználatot?**
-   - Használat után dobja ki a tárgyakat, és hasznosítsa azokat `using` utasítások az erőforrás-tisztítás automatikus kezeléséhez.
-4. **Van-e korlátozás a feldolgozható képek méretére vonatkozóan?**
-   - Az Aspose.Imaging nagyméretű képek kezelésére van optimalizálva, de mindig vegye figyelembe a rendszer erőforrásait.
-5. **Milyen más formátumokat támogat az Aspose.Imaging?**
-   - Számos formátumot támogat, beleértve a JPEG, PNG, GIF és egyebeket.
+
+**Mi az Aspose.Imaging .NET-hez?**  
+Ez egy nagy teljesítményű könyvtár, amelyet .NET alkalmazások képfeldolgozási feladataihoz terveztek.
+
+**Használhatom az Aspose.Imaging-et .NET Core-ral?**  
+Igen, támogatja a .NET Core-t és az újabb verziókat.
+
+**Hogyan kezelhetem hatékonyan a memóriahasználatot?**  
+Használat után dobja ki a tárgyakat, és hasznosítsa azokat `using` utasítások az erőforrás-tisztítás automatikus kezeléséhez.
+
+**Van-e korlátozás a feldolgozható képek méretére vonatkozóan?**  
+Az Aspose.Imaging nagyméretű képek kezelésére van optimalizálva, de mindig vegye figyelembe a rendszer erőforrásait.
+
+**Milyen más formátumokat támogat az Aspose.Imaging?**  
+Számos formátumot támogat, beleértve a JPEG, PNG, GIF és egyebeket.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Imaging .NET dokumentáció](https://reference.aspose.com/imaging/net/)

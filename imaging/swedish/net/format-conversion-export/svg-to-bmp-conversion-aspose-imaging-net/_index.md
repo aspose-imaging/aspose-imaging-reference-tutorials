@@ -120,16 +120,21 @@ För att ytterligare förbättra dina färdigheter med Aspose.Imaging, utforska 
 **Nästa steg:** Försök att implementera den här lösningen i ett exempelprojekt för att förstärka din förståelse. Glöm inte att kolla in våra resurser för mer detaljerad dokumentation och supportalternativ.
 
 ## FAQ-sektion
-1. **Vad är skillnaden mellan SVG- och BMP-format?**
-   - SVG är ett vektorformat, skalbart utan kvalitetsförlust, medan BMP är ett rasterformat som lämpar sig för bilder med fast upplösning.
-2. **Kan jag konvertera andra bildtyper med Aspose.Imaging?**
-   - Ja, Aspose.Imaging stöder olika format som JPEG, PNG, TIFF, etc., med liknande konverteringstekniker.
-3. **Finns det något sätt att batchbearbeta flera SVG-filer samtidigt?**
-   - Absolut! Du kan utöka den angivna koden genom att iterera över en katalog med SVG-filer och tillämpa samma konverteringslogik.
-4. **Vad ska jag göra om min BMP-fil är förvrängd?**
-   - Verifiera din `SvgRasterizationOptions` inställningar, särskilt `PageWidth` och `PageHeight`, för att säkerställa att de uppfyller dina bildkrav.
-5. **Hur kan jag förbättra prestandan för högupplösta bilder?**
-   - Överväg att optimera minnesanvändningen genom att bearbeta bilder i mindre omgångar eller justera rasteriseringsparametrar för att balansera kvalitet och prestanda.
+
+**Vad är skillnaden mellan SVG- och BMP-format?**  
+SVG är ett vektorformat, skalbart utan kvalitetsförlust, medan BMP är ett rasterformat som lämpar sig för bilder med fast upplösning.
+
+**Kan jag konvertera andra bildtyper med Aspose.Imaging?**  
+Ja, Aspose.Imaging stöder olika format som JPEG, PNG, TIFF, etc., med liknande konverteringstekniker.
+
+**Finns det något sätt att batchbearbeta flera SVG-filer samtidigt?**  
+Absolut! Du kan utöka den angivna koden genom att iterera över en katalog med SVG-filer och tillämpa samma konverteringslogik.
+
+**Vad ska jag göra om min BMP-fil är förvrängd?**  
+Verifiera din `SvgRasterizationOptions` inställningar, särskilt `PageWidth` och `PageHeight`, för att säkerställa att de uppfyller dina bildkrav.
+
+**Hur kan jag förbättra prestandan för högupplösta bilder?**  
+Överväg att optimera minnesanvändningen genom att bearbeta bilder i mindre omgångar eller justera rasteriseringsparametrar för att balansera kvalitet och prestanda.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

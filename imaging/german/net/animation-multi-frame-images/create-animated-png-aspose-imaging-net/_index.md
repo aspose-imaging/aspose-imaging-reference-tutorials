@@ -150,16 +150,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.Imaging für .NET aus einem einzelnen 
 **Nächste Schritte**: Experimentieren Sie mit verschiedenen Animationseffekten oder erkunden Sie weitere Funktionen der Aspose.Imaging-Bibliothek.
 
 ## FAQ-Bereich
-1. **Was ist ein APNG?**
-   - Ein animiertes PNG, das Transparenz und flüssige Animationen unterstützt, ohne dass Videodateien erforderlich sind.
-2. **Wie passe ich das Frame-Timing in APNGs an?**
-   - Ändern `DefaultFrameTime` und verwalten Sie die Dauer jedes Frames, um die Animationsgeschwindigkeit präzise zu steuern.
-3. **Kann Aspose.Imaging große Bilder verarbeiten?**
-   - Ja, aber stellen Sie sicher, dass Ihr System über ausreichend Ressourcen verfügt, um Leistungsprobleme zu vermeiden.
-4. **Ist es möglich, mehrere Bilder zu animieren?**
-   - Während sich dieses Tutorial auf ein einzelnes Bild konzentriert, können Sie die Logik erweitern, um mehrere Frames aus verschiedenen Quellen einzubeziehen.
-5. **Wie erhalte ich eine Lizenz für Aspose.Imaging?**
-   - Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) für Lizenzierungsoptionen und Support.
+
+**Was ist ein APNG?**  
+Ein animiertes PNG, das Transparenz und flüssige Animationen unterstützt, ohne dass Videodateien erforderlich sind.
+
+**Wie passe ich das Frame-Timing in APNGs an?**  
+Ändern `DefaultFrameTime` und verwalten Sie die Dauer jedes Frames, um die Animationsgeschwindigkeit präzise zu steuern.
+
+**Kann Aspose.Imaging große Bilder verarbeiten?**  
+Ja, aber stellen Sie sicher, dass Ihr System über ausreichend Ressourcen verfügt, um Leistungsprobleme zu vermeiden.
+
+**Ist es möglich, mehrere Bilder zu animieren?**  
+Während sich dieses Tutorial auf ein einzelnes Bild konzentriert, können Sie die Logik erweitern, um mehrere Frames aus verschiedenen Quellen einzubeziehen.
+
+**Wie erhalte ich eine Lizenz für Aspose.Imaging?**  
+Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) für Lizenzierungsoptionen und Support.
 
 ## Ressourcen
 - **Dokumentation**: Mehr erfahren unter [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/net/).

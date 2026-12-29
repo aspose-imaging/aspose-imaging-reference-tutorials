@@ -185,20 +185,20 @@ Ready to implement? Dive into Aspose.Imaging for Java and elevate your image han
 
 ## FAQ Section
 
-1. **What is Aspose.Imaging for Java?**  
-   - WebP, GIF, JPEG 등 다양한 포맷을 지원하는 강력한 Java 이미지 처리 라이브러리입니다.  
+**What is Aspose.Imaging for Java?**  
+WebP, GIF, JPEG 등 다양한 포맷을 지원하는 강력한 Java 이미지 처리 라이브러리입니다.  
 
-2. **How do I install Aspose.Imaging on a Mac?**  
-   - Homebrew를 사용하거나 [Aspose releases](https://releases.aspose.com/imaging/java/)에서 JAR 파일을 직접 다운로드합니다.  
+**How do I install Aspose.Imaging on a Mac?**  
+Homebrew를 사용하거나 [Aspose releases](https://releases.aspose.com/imaging/java/)에서 JAR 파일을 직접 다운로드합니다.  
 
-3. **Can I convert other image formats using Aspose.Imaging?**  
-   - 예, PNG, BMP, TIFF 등 다수의 포맷을 지원합니다.  
+**Can I convert other image formats using Aspose.Imaging?**  
+예, PNG, BMP, TIFF 등 다수의 포맷을 지원합니다.  
 
-4. **What are the system requirements for running Aspose.Imaging?**  
-   - 호환되는 JDK 버전(8 이상)과 최신 Java IDE가 필요합니다.  
+**What are the system requirements for running Aspose.Imaging?**  
+호환되는 JDK 버전(8 이상)과 최신 Java IDE가 필요합니다.  
 
-5. **How do I obtain a free trial of Aspose.Imaging?**  
-   - [Aspose's free trial page](https://releases.aspose.com/imaging/java/)에서 체험 패키지를 다운로드하세요.  
+**How do I obtain a free trial of Aspose.Imaging?**  
+[Aspose's free trial page](https://releases.aspose.com/imaging/java/)에서 체험 패키지를 다운로드하세요.  
 
 **Additional Questions**
 

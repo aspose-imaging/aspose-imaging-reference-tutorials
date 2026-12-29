@@ -150,20 +150,20 @@ Pronto para explorar mais? Experimente implementar esta solução e veja como el
 
 ## Seção de perguntas frequentes
 
-1. **O que é opacidade de PNG e por que ela é importante no desenvolvimento Java?**
-   - A opacidade do PNG permite que você gerencie os níveis de transparência da imagem, essenciais para criar gráficos visualmente atraentes que se integram perfeitamente a diferentes fundos.
+**O que é opacidade de PNG e por que ela é importante no desenvolvimento Java?**  
+A opacidade do PNG permite que você gerencie os níveis de transparência da imagem, essenciais para criar gráficos visualmente atraentes que se integram perfeitamente a diferentes fundos.
 
-2. **Como lidar com erros ao carregar imagens com o Aspose.Imaging?**
-   - Use blocos try-catch para capturar exceções como `FileNotFoundException` ou `IOException`garantindo um tratamento de erros robusto em seu aplicativo.
+**Como lidar com erros ao carregar imagens com o Aspose.Imaging?**  
+Use blocos try-catch para capturar exceções como `FileNotFoundException` ou `IOException`garantindo um tratamento de erros robusto em seu aplicativo.
 
-3. **Posso usar esse recurso com formatos de imagem que não sejam PNG?**
-   - Embora o PNG seja ideal para transparência, explore outros formatos suportados pelo Aspose.Imaging que podem atender a diferentes necessidades.
+**Posso usar esse recurso com formatos de imagem que não sejam PNG?**  
+Embora o PNG seja ideal para transparência, explore outros formatos suportados pelo Aspose.Imaging que podem atender a diferentes necessidades.
 
-4. **Há algum impacto no desempenho ao processar imagens grandes?**
-   - Sim, imagens maiores exigem mais memória e poder de processamento; otimize usando configurações de resolução e formato apropriadas.
+**Há algum impacto no desempenho ao processar imagens grandes?**  
+Sim, imagens maiores exigem mais memória e poder de processamento; otimize usando configurações de resolução e formato apropriadas.
 
-5. **Como faço para atualizar para a versão mais recente do Aspose.Imaging para Java?**
-   - Atualize sua configuração do Maven ou Gradle com o número da versão mais recente do [Página de lançamentos do Aspose](https://releases.aspose.com/imaging/java/).
+**Como faço para atualizar para a versão mais recente do Aspose.Imaging para Java?**  
+Atualize sua configuração do Maven ou Gradle com o número da versão mais recente do [Página de lançamentos do Aspose](https://releases.aspose.com/imaging/java/).
 
 ## Recursos
 

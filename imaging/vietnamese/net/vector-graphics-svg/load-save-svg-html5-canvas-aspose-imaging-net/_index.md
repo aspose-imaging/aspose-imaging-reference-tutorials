@@ -151,20 +151,20 @@ Sẵn sàng áp dụng kiến thức này vào thực tế? Hãy thử áp dụn
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging dành cho .NET là gì?**  
-   Một thư viện giúp đơn giản hóa các tác vụ xử lý hình ảnh, bao gồm tải và lưu hình ảnh ở nhiều định dạng khác nhau như SVG và HTML5 canvas.
+**Aspose.Imaging dành cho .NET là gì?**  
+Một thư viện giúp đơn giản hóa các tác vụ xử lý hình ảnh, bao gồm tải và lưu hình ảnh ở nhiều định dạng khác nhau như SVG và HTML5 canvas.
 
-2. **Tôi có thể sử dụng Aspose.Imaging trên các nền tảng khác nhau không?**  
-   Có, nó hỗ trợ nhiều môi trường .NET như .NET Framework và .NET Core.
+**Tôi có thể sử dụng Aspose.Imaging trên các nền tảng khác nhau không?**  
+Có, nó hỗ trợ nhiều môi trường .NET như .NET Framework và .NET Core.
 
-3. **Tôi phải xử lý việc cấp phép cho Aspose.Imaging như thế nào?**  
-   Bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời từ trang web của họ trước khi mua giấy phép đầy đủ.
+**Tôi phải xử lý việc cấp phép cho Aspose.Imaging như thế nào?**  
+Bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời từ trang web của họ trước khi mua giấy phép đầy đủ.
 
-4. **Lợi ích chính của việc sử dụng HTML5 canvas cho hình ảnh là gì?**  
-   Nó cung cấp khả năng mở rộng, tính tương tác và khả năng tương thích trên nhiều trình duyệt web hiện đại.
+**Lợi ích chính của việc sử dụng HTML5 canvas cho hình ảnh là gì?**  
+Nó cung cấp khả năng mở rộng, tính tương tác và khả năng tương thích trên nhiều trình duyệt web hiện đại.
 
-5. **Có giới hạn nào khi chuyển đổi SVG trong Aspose.Imaging không?**  
-   Mặc dù mạnh mẽ, nhưng điều quan trọng là phải đảm bảo các tệp SVG của bạn được định dạng tốt và tương thích với các thông số kỹ thuật tiêu chuẩn.
+**Có giới hạn nào khi chuyển đổi SVG trong Aspose.Imaging không?**  
+Mặc dù mạnh mẽ, nhưng điều quan trọng là phải đảm bảo các tệp SVG của bạn được định dạng tốt và tương thích với các thông số kỹ thuật tiêu chuẩn.
 
 ## Tài nguyên
 

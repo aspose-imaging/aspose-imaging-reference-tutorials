@@ -122,20 +122,21 @@ Fedezze fel az Aspose.Imaging könyvtár további funkcióit, vagy bővítse ki 
 Készen állsz a konvertálásra? Látogass el ide: [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/) részletesebb információkért!
 
 ## GYIK szekció
-1. **Konvertálhatok más képformátumokat az Aspose.Imaging segítségével?**
-   - Igen, az Aspose.Imaging a GIF-eken kívül számos raszteres és vektoros formátumot is támogat.
 
-2. **Van-e korlátozás arra vonatkozóan, hogy egyszerre hány képet konvertálhatok?**
-   - Nincs konkrét korlátozás, de a teljesítmény a rendszer erőforrásaitól függően változhat.
+**Konvertálhatok más képformátumokat az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging a GIF-eken kívül számos raszteres és vektoros formátumot is támogat.
 
-3. **Hogyan kezeljem a kereskedelmi projektek licencelését?**
-   - Szerezzen be egy kereskedelmi licencet az Aspose vásárlási oldaláról, hogy eltávolítsa az értékelési korlátozásokat.
+**Van-e korlátozás arra vonatkozóan, hogy egyszerre hány képet konvertálhatok?**  
+Nincs konkrét korlátozás, de a teljesítmény a rendszer erőforrásaitól függően változhat.
 
-4. **Mi van, ha a PDF kimenet nem a vártnak megfelelő?**
-   - Ellenőrizze kétszer a `PdfOptions` beállításokat, és győződjön meg arról, hogy a bemeneti kép minősége megfelel az igényeinek.
+**Hogyan kezeljem a kereskedelmi projektek licencelését?**  
+Szerezzen be egy kereskedelmi licencet az Aspose vásárlási oldaláról, hogy eltávolítsa az értékelési korlátozásokat.
 
-5. **Automatizálhatom ezt a folyamatot kötegelt konverziók esetén?**
-   - Természetesen több képen is végighaladhatsz egy könyvtárban a kötegelt feldolgozáshoz.
+**Mi van, ha a PDF kimenet nem a vártnak megfelelő?**  
+Ellenőrizze kétszer a `PdfOptions` beállításokat, és győződjön meg arról, hogy a bemeneti kép minősége megfelel az igényeinek.
+
+**Automatizálhatom ezt a folyamatot kötegelt konverziók esetén?**  
+Természetesen több képen is végighaladhatsz egy könyvtárban a kötegelt feldolgozáshoz.
 
 ## Erőforrás
 - [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/)

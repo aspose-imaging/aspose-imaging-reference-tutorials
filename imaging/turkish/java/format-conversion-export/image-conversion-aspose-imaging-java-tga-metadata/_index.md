@@ -233,18 +233,6 @@ Bu öğretici boyunca, Aspose.Imaging Java kullanarak **png'yi tga'ya dönüşt�
 - Yeniden boyutlandırma, kırpma ve filtreleme gibi ek Aspose.Imaging özelliklerini keşfedin.
 - Çeşitli uygulamalar için Aspose.Imaging'in desteklediği farklı görüntü formatlarıyla deneyler yapın.
 
-## SSS Bölümü
-1. **Kayıpsız kalite için en iyi görüntü formatı nedir?**  
-   - TGA, sıkıştırma artefaktları olmadan görüntü kalitesini korumak için harika bir seçimdir.
-2. **Java'da büyük görüntülerle nasıl başa çıkılır?**  
-   - Verimli bellek yönetimi tekniklerini kullanın ve görüntüleri daha küçük segmentlerde işlemeyi düşünün.
-3. **Aspose.Imaging JPEG ve PNG dışındaki diğer formatları TGA'ya dönüştürebilir mi?**  
-   - Evet, geniş bir format yelpazesini destekler; daha fazla ayrıntı için belgelere bakın.
-4. **Görüntü dönüşümünde yaygın sorunlar nelerdir?**  
-   - Doğru dosya yollarını sağladığınızdan emin olun ve yükleme/kaydetme süreçlerinde istisnaları yönetin.
-5. **Aspose.Imaging Java için lisansı nasıl edinebilirim?**  
-   - Lisans seçeneklerini incelemek için [Aspose'un Satın Alma Sayfasını](https://purchase.aspose.com/buy) ziyaret edin.
-
 ## Ek Sık Sorulan Sorular
 **S: Aspose.Imaging birden çok PNG dosyasını toplu olarak TGA'ya dönüştürmeyi destekliyor mu?**  
 C: Evet, bir dizini döngüyle gezebilir, her PNG'yi yükleyebilir ve aynı try‑with‑resources bloğu içinde `save` metodunu `SaveFormat.Tga` ile çağırabilirsiniz.
@@ -254,6 +242,21 @@ C: TGA kendi başlık alanlarını kullansa da, Aspose.Imaging desteklenen forma
 
 **S: İşleyebileceğim görüntü boyutu konusunda bir sınırlama var mı?**  
 C: Aspose.Imaging, verileri akış olarak işleyerek çok‑yüz‑megabaytlık görüntüleri bile yönetebilir; bu nedenle, mevcut JVM yığını alanını aşmadığınız sürece nadiren bir sınıra takılırsınız.
+
+**S: Kayıpsız kalite için en iyi görüntü formatı nedir?**  
+C: TGA, sıkıştırma artefaktları olmadan görüntü kalitesini korumak için harika bir seçimdir.
+
+**S: Java'da büyük görüntülerle nasıl başa çıkılır?**  
+C: Verimli bellek yönetimi tekniklerini kullanın ve görüntüleri daha küçük segmentlerde işlemeyi düşünün.
+
+**S: Aspose.Imaging JPEG ve PNG dışındaki diğer formatları TGA'ya dönüştürebilir mi?**  
+C: Evet, geniş bir format yelpazesini destekler; daha fazla ayrıntı için belgelere bakın.
+
+**S: Görüntü dönüşümünde yaygın sorunlar nelerdir?**  
+C: Doğru dosya yollarını sağladığınızdan emin olun ve yükleme/kaydetme süreçlerinde istisnaları yönetin.
+
+**S: Aspose.Imaging Java için lisansı nasıl edinebilirim?**  
+C: Lisans seçeneklerini incelemek için [Aspose'un Satın Alma Sayfasını](https://purchase.aspose.com/buy) ziyaret edin.
 
 ## Kaynaklar
 - **Documentation**: Daha fazlasını [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/java/) adresinde keşfedin.

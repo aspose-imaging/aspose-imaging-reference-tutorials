@@ -176,20 +176,20 @@ Siap menerapkan solusi ini? Cobalah dan lihat bagaimana solusi ini meningkatkan 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani file DICOM berukuran besar?**
-   - Gunakan teknik manajemen memori yang efisien dan pertimbangkan untuk memecah pemrosesan menjadi tugas-tugas yang lebih kecil.
+**Bagaimana cara menangani file DICOM berukuran besar?**  
+Gunakan teknik manajemen memori yang efisien dan pertimbangkan untuk memecah pemrosesan menjadi tugas-tugas yang lebih kecil.
 
-2. **Bisakah saya menyesuaikan properti gambar lainnya menggunakan Aspose.Imaging?**
-   - Ya, Anda dapat memanipulasi kecerahan, kontras, dan menerapkan filter.
+**Bisakah saya menyesuaikan properti gambar lainnya menggunakan Aspose.Imaging?**  
+Ya, Anda dapat memanipulasi kecerahan, kontras, dan menerapkan filter.
 
-3. **Apa praktik terbaik untuk mengintegrasikan Aspose.Imaging dalam sistem perusahaan?**
-   - Pastikan penanganan kesalahan yang kuat, optimalkan kinerja, dan perbarui secara berkala ke versi pustaka terbaru.
+**Apa praktik terbaik untuk mengintegrasikan Aspose.Imaging dalam sistem perusahaan?**  
+Pastikan penanganan kesalahan yang kuat, optimalkan kinerja, dan perbarui secara berkala ke versi pustaka terbaru.
 
-4. **Apakah ada biaya lisensi yang terlibat dengan Aspose.Imaging?**
-   - Meskipun uji coba gratis tersedia, pertimbangkan untuk membeli lisensi untuk penggunaan ekstensif.
+**Apakah ada biaya lisensi yang terlibat dengan Aspose.Imaging?**  
+Meskipun uji coba gratis tersedia, pertimbangkan untuk membeli lisensi untuk penggunaan ekstensif.
 
-5. **Bagaimana saya dapat memecahkan masalah umum saat memuat gambar?**
-   - Verifikasi jalur berkas, pastikan format berkas benar, dan periksa pengecualian apa pun selama proses pemuatan.
+**Bagaimana saya dapat memecahkan masalah umum saat memuat gambar?**  
+Verifikasi jalur berkas, pastikan format berkas benar, dan periksa pengecualian apa pun selama proses pemuatan.
 
 ## Sumber daya
 

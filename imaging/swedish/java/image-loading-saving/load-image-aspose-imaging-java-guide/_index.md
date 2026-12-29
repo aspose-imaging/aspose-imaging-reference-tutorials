@@ -152,20 +152,20 @@ Vi uppmuntrar dig att prova att implementera den här lösningen och utforska me
 
 ## Vanliga frågor (H2)
 
-**1. Vilken är den lägsta Java-versionen som krävs för Aspose.Imaging?**
-- Du behöver minst Java 8 för att kunna använda Aspose.Imaging för Java effektivt.
+**1. Vilken är den lägsta Java-versionen som krävs för Aspose.Imaging?**  
+Du behöver minst Java 8 för att kunna använda Aspose.Imaging för Java effektivt.
 
-**2. Hur kan jag hantera undantag när det misslyckas att ladda en bild?**
-- Använd try-catch-block runt din bildinläsningskod för att fånga och reagera på eventuella undantag.
+**2. Hur kan jag hantera undantag när det misslyckas att ladda en bild?**  
+Använd try-catch-block runt din bildinläsningskod för att fånga och reagera på eventuella undantag.
 
-**3. Kan jag ladda bilder från en URL med hjälp av Aspose.Imaging?**
-- Ja, men du måste ladda ner bilden först eftersom Aspose.Imaging använder sökvägar för filer.
+**3. Kan jag ladda bilder från en URL med hjälp av Aspose.Imaging?**  
+Ja, men du måste ladda ner bilden först eftersom Aspose.Imaging använder sökvägar för filer.
 
-**4. Finns det stöd för batchbehandling av flera bilder samtidigt?**
-- Även om individuell inläsning är okomplicerad, överväg anpassade skript eller loopar för att hantera flera filer effektivt.
+**4. Finns det stöd för batchbehandling av flera bilder samtidigt?**  
+Även om individuell inläsning är okomplicerad, överväg anpassade skript eller loopar för att hantera flera filer effektivt.
 
-**5. Var kan jag hitta mer avancerade handledningar om Aspose.Imaging?**
-- Besök [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/java/) för omfattande guider och exempel.
+**5. Var kan jag hitta mer avancerade handledningar om Aspose.Imaging?**  
+Besök [Aspose.Imaging-dokumentation](https://reference.aspose.com/imaging/java/) för omfattande guider och exempel.
 
 ## Resurser
 

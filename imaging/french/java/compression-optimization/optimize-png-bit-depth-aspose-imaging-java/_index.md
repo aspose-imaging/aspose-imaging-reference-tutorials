@@ -165,20 +165,20 @@ Vous disposez maintenant d’un flux de travail complet, prêt pour la productio
 
 ## FAQ
 
-1. **Quelle est la meilleure façon de gérer de gros fichiers PNG en Java ?**  
-   Utilisez les options de streaming et traitez les images par segments plus petits si nécessaire.
+**Quelle est la meilleure façon de gérer de gros fichiers PNG en Java ?**  
+Utilisez les options de streaming et traitez les images par segments plus petits si nécessaire.
 
-2. **Puis‑je modifier d’autres propriétés que la profondeur de bits avec Aspose.Imaging ?**  
-   Oui, vous pouvez ajuster la résolution, les profils couleur, les métadonnées, etc.
+**Puis‑je modifier d’autres propriétés que la profondeur de bits avec Aspose.Imaging ?**  
+Oui, vous pouvez ajuster la résolution, les profils couleur, les métadonnées, etc.
 
-3. **Comment dépanner les problèmes courants de traitement d’image en Java ?**  
-   Vérifiez les chemins de fichiers, assurez‑vous que la version de la bibliothèque correspond à votre environnement d’exécution, et consultez la documentation officielle pour les codes d’erreur.
+**Comment dépanner les problèmes courants de traitement d’image en Java ?**  
+Vérifiez les chemins de fichiers, assurez‑vous que la version de la bibliothèque correspond à votre environnement d’exécution, et consultez la documentation officielle pour les codes d’erreur.
 
-4. **Y a‑t‑il un coût à utiliser Aspose.Imaging pour Java ?**  
-   Un essai gratuit est disponible ; les options d’achat sont détaillées sur le [site Aspose](https://purchase.aspose.com/buy).
+**Y a‑t‑il un coût à utiliser Aspose.Imaging pour Java ?**  
+Un essai gratuit est disponible ; les options d’achat sont détaillées sur le [site Aspose](https://purchase.aspose.com/buy).
 
-5. **Que faire si mes modifications d’image ne sont pas visibles ?**  
-   Confirmez que l’image est enregistrée à l’emplacement attendu et que vous ouvrez bien le fichier nouvellement sauvegardé.
+**Que faire si mes modifications d’image ne sont pas visibles ?**  
+Confirmez que l’image est enregistrée à l’emplacement attendu et que vous ouvrez bien le fichier nouvellement sauvegardé.
 
 ## Ressources
 

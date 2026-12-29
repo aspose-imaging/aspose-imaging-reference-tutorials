@@ -150,20 +150,20 @@ W tym samouczku omówiliśmy, jak zaimplementować binaryzację DICOM przy użyc
 
 ## Sekcja FAQ
 
-1. **Co to jest stała wartość progowa?**
-   - Wstępnie zdefiniowany poziom służący do konwersji obrazów w skali szarości do formatu binarnego, co pozwala udoskonalić niektóre funkcje lub uprościć analizę.
+**Co to jest stała wartość progowa?**  
+Wstępnie zdefiniowany poziom służący do konwersji obrazów w skali szarości do formatu binarnego, co pozwala udoskonalić niektóre funkcje lub uprościć analizę.
 
-2. **Czy mogę używać Aspose.Imaging dla .NET w aplikacjach komercyjnych?**
-   - Tak, ale będziesz musiał kupić licencję, jeśli Twój projekt wykracza poza zakres bezpłatnego okresu próbnego.
+**Czy mogę używać Aspose.Imaging dla .NET w aplikacjach komercyjnych?**  
+Tak, ale będziesz musiał kupić licencję, jeśli Twój projekt wykracza poza zakres bezpłatnego okresu próbnego.
 
-3. **Jakie są najczęstsze problemy związane z przetwarzaniem obrazów DICOM?**
-   - Nieprawidłowe ścieżki plików i ustawienia progów mogą prowadzić do nieoczekiwanych rezultatów. Upewnij się, że są one skonfigurowane poprawnie.
+**Jakie są najczęstsze problemy związane z przetwarzaniem obrazów DICOM?**  
+Nieprawidłowe ścieżki plików i ustawienia progów mogą prowadzić do nieoczekiwanych rezultatów. Upewnij się, że są one skonfigurowane poprawnie.
 
-4. **Jak rozwiązywać problemy z licencjonowaniem w trakcie tworzenia aplikacji?**
-   - Sprawdź dokładnie, czy poprawnie zastosowałeś swoją licencję lub rozważ nabycie licencji tymczasowej na potrzeby dłuższego okresu testowania.
+**Jak rozwiązywać problemy z licencjonowaniem w trakcie tworzenia aplikacji?**  
+Sprawdź dokładnie, czy poprawnie zastosowałeś swoją licencję lub rozważ nabycie licencji tymczasowej na potrzeby dłuższego okresu testowania.
 
-5. **Czy istnieją alternatywy dla Aspose.Imaging dla platformy .NET?**
-   - Choć przetwarzaniem obrazów może zająć się wiele bibliotek, Aspose.Imaging znana jest z kompleksowego zestawu funkcji i łatwości użytkowania w środowisku .NET.
+**Czy istnieją alternatywy dla Aspose.Imaging dla platformy .NET?**  
+Choć przetwarzaniem obrazów może zająć się wiele bibliotek, Aspose.Imaging znana jest z kompleksowego zestawu funkcji i łatwości użytkowania w środowisku .NET.
 
 ## Zasoby
 - [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/net/)

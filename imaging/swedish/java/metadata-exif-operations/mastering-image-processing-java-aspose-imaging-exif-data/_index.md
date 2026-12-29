@@ -190,20 +190,20 @@ Nästa steg? Försök att implementera dessa tekniker i dina projekt och utforsk
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Imaging för Java?**
-   - Det är ett omfattande bibliotek utformat för att hantera bildbehandlingsuppgifter i Java-applikationer.
+**Vad är Aspose.Imaging för Java?**  
+Det är ett omfattande bibliotek utformat för att hantera bildbehandlingsuppgifter i Java-applikationer.
 
-2. **Kan jag använda Aspose.Imaging utan att köpa en licens?**
-   - Ja, du kan börja med en gratis provperiod eller en tillfällig licens för utvärderingsändamål.
+**Kan jag använda Aspose.Imaging utan att köpa en licens?**  
+Ja, du kan börja med en gratis provperiod eller en tillfällig licens för utvärderingsändamål.
 
-3. **Hur felsöker jag problem med att ladda bilder?**
-   - Se till att din filsökväg är korrekt och att du har nödvändiga behörigheter.
+**Hur felsöker jag problem med att ladda bilder?**  
+Se till att din filsökväg är korrekt och att du har nödvändiga behörigheter.
 
-4. **Vilken typ av EXIF-data kan nås?**
-   - Vanliga EXIF-data inkluderar kamerainställningar, tidsstämplar, GPS-koordinater etc.
+**Vilken typ av EXIF-data kan nås?**  
+Vanliga EXIF-data inkluderar kamerainställningar, tidsstämplar, GPS-koordinater etc.
 
-5. **Är Aspose.Imaging lämplig för högpresterande applikationer?**
-   - Ja, med rätt optimeringstekniker kan den hantera storskalig bildbehandling effektivt.
+**Är Aspose.Imaging lämplig för högpresterande applikationer?**  
+Ja, med rätt optimeringstekniker kan den hantera storskalig bildbehandling effektivt.
 
 ## Resurser
 

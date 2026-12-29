@@ -139,20 +139,20 @@ Sẵn sàng triển khai giải pháp này? Hãy tìm hiểu sâu hơn bằng c�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Lợi ích của việc sử dụng AdobeDeflate nén cho ảnh TIFF là gì?**  
-   - Nó mang lại sự cân bằng giữa hiệu quả nén và chất lượng hình ảnh, lý tưởng cho nhiều ứng dụng khác nhau.
+**Lợi ích của việc sử dụng AdobeDeflate nén cho ảnh TIFF là gì?**  
+Nó mang lại sự cân bằng giữa hiệu quả nén và chất lượng hình ảnh, lý tưởng cho nhiều ứng dụng khác nhau.
 
-2. **Tôi phải xử lý các tệp TIFF lớn như thế nào để tránh vấn đề về bộ nhớ?**  
-   - Xử lý hình ảnh thành từng phần hoặc sử dụng các kỹ thuật phát trực tuyến do Aspose.Imaging cung cấp.
+**Tôi phải xử lý các tệp TIFF lớn như thế nào để tránh vấn đề về bộ nhớ?**  
+Xử lý hình ảnh thành từng phần hoặc sử dụng các kỹ thuật phát trực tuyến do Aspose.Imaging cung cấp.
 
-3. **Tôi có thể cấu hình các thiết lập quang trắc khác ngoài Palette không?**  
-   - Vâng, khám phá `TiffPhotometrics` để có các tùy chọn như MinIsBlack và RGB đáp ứng các nhu cầu khác nhau.
+**Tôi có thể cấu hình các thiết lập quang trắc khác ngoài Palette không?**  
+Vâng, khám phá `TiffPhotometrics` để có các tùy chọn như MinIsBlack và RGB đáp ứng các nhu cầu khác nhau.
 
-4. **Phải làm sao nếu tệp TIFF của tôi không tải được đúng cách?**  
-   - Đảm bảo đường dẫn chính xác và kiểm tra xem định dạng hình ảnh có được Aspose.Imaging hỗ trợ hay không.
+**Phải làm sao nếu tệp TIFF của tôi không tải được đúng cách?**  
+Đảm bảo đường dẫn chính xác và kiểm tra xem định dạng hình ảnh có được Aspose.Imaging hỗ trợ hay không.
 
-5. **Làm thế nào để tích hợp những phương pháp này vào ứng dụng web?**  
-   - Sử dụng servlet hoặc framework như Spring Boot để xử lý hình ảnh trong các ứng dụng web dựa trên Java của bạn.
+**Làm thế nào để tích hợp những phương pháp này vào ứng dụng web?**  
+Sử dụng servlet hoặc framework như Spring Boot để xử lý hình ảnh trong các ứng dụng web dựa trên Java của bạn.
 
 ## Tài nguyên
 

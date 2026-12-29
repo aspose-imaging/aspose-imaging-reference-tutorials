@@ -123,16 +123,21 @@ I den här handledningen har du lärt dig hur du använder förlustbringande GIF
 **Uppmaning till handling**Försök att implementera den här lösningen i ditt nästa projekt! Fördelarna med optimerade bilder är betydande, särskilt för webbaserade applikationer.
 
 ## FAQ-sektion
-1. **Vad är förlustbringande GIF-komprimering?**
-   - Det är en metod för att minska GIF-filstorlekar genom att tillåta mindre kvalitetsförsämring genom kontrollerade pixelskillnader.
-2. **Hur hanterar Aspose.Imaging stora bildfiler effektivt?**
-   - Biblioteket tillhandahåller minneseffektiva metoder och stöder batchbearbetning för optimal prestanda.
-3. **Kan jag justera förlustnivån vid komprimering?**
-   - Ja, genom att modifiera `MaxDiff` parametern inom `GifOptions`.
-4. **Vilka är fördelarna med att använda Aspose.Imaging för .NET?**
-   - Den erbjuder robusta bildmanipuleringsfunktioner och integreras enkelt i olika utvecklingsmiljöer.
-5. **Var kan jag hitta fler resurser om Aspose.Imaging?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/imaging/net/) för detaljerade guider och API-referenser.
+
+**Vad är förlustbringande GIF-komprimering?**  
+Det är en metod för att minska GIF-filstorlekar genom att tillåta mindre kvalitetsförsämring genom kontrollerade pixelskillnader.
+
+**Hur hanterar Aspose.Imaging stora bildfiler effektivt?**  
+Biblioteket tillhandahåller minneseffektiva metoder och stöder batchbearbetning för optimal prestanda.
+
+**Kan jag justera förlustnivån vid komprimering?**  
+Ja, genom att modifiera `MaxDiff` parametern inom `GifOptions`.
+
+**Vilka är fördelarna med att använda Aspose.Imaging för .NET?**  
+Den erbjuder robusta bildmanipuleringsfunktioner och integreras enkelt i olika utvecklingsmiljöer.
+
+**Var kan jag hitta fler resurser om Aspose.Imaging?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/imaging/net/) för detaljerade guider och API-referenser.
 
 ## Resurser
 - **Dokumentation**: [Läs mer](https://reference.aspose.com/imaging/net/)

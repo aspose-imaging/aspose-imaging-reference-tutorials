@@ -117,20 +117,20 @@ Dalam tutorial ini, Anda mempelajari cara memanfaatkan Aspose.Imaging for Java u
 
 ## Bagian FAQ (H2)
 
-1. **Apa itu data EXIF?**
-   - Data EXIF berisi metadata tentang sebuah foto, termasuk pengaturan kamera dan stempel waktu.
+**Apa itu data EXIF?**  
+Data EXIF berisi metadata tentang sebuah foto, termasuk pengaturan kamera dan stempel waktu.
 
-2. **Bagaimana cara memulai dengan Aspose.Imaging untuk Java?**
-   - Instal pustaka melalui Maven atau Gradle, atau unduh langsung dari situs web Aspose.
+**Bagaimana cara memulai dengan Aspose.Imaging untuk Java?**  
+Instal pustaka melalui Maven atau Gradle, atau unduh langsung dari situs web Aspose.
 
-3. **Bisakah saya mengekstrak data EXIF dari format selain JPEG?**
-   - Ya, tetapi fitur spesifiknya dapat bervariasi berdasarkan kemampuan format file.
+**Bisakah saya mengekstrak data EXIF dari format selain JPEG?**  
+Ya, tetapi fitur spesifiknya dapat bervariasi berdasarkan kemampuan format file.
 
-4. **Apakah ada biaya untuk menggunakan Aspose.Imaging untuk Java?**
-   - Uji coba gratis tersedia, dan Anda dapat membeli lisensi sesuai kebutuhan.
+**Apakah ada biaya untuk menggunakan Aspose.Imaging untuk Java?**  
+Uji coba gratis tersedia, dan Anda dapat membeli lisensi sesuai kebutuhan.
 
-5. **Di mana saya dapat menemukan informasi atau dukungan lebih lanjut?**
-   - Kunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/java/) atau bergabung dengan forum komunitas mereka untuk mendapatkan dukungan.
+**Di mana saya dapat menemukan informasi atau dukungan lebih lanjut?**  
+Kunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/java/) atau bergabung dengan forum komunitas mereka untuk mendapatkan dukungan.
 
 ## Sumber daya
 

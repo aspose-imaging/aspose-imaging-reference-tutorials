@@ -126,20 +126,20 @@ Att gråskala DICOM-bilder med Aspose.Imaging i Java är en enkel process som ö
 
 ## FAQ-sektion
 
-**F1: Vilka systemkrav finns för att använda Aspose.Imaging Java?**
-- Kräver JDK 8 eller högre och kan köras på alla plattformar som stöds av Java.
+**F1: Vilka systemkrav finns för att använda Aspose.Imaging Java?**  
+Kräver JDK 8 eller högre och kan köras på alla plattformar som stöds av Java.
 
-**F2: Kan jag bearbeta bilder som inte är DICOM-bilder med den här konfigurationen?**
-- Ja, Aspose.Imaging stöder olika bildformat utöver DICOM.
+**F2: Kan jag bearbeta bilder som inte är DICOM-bilder med den här konfigurationen?**  
+Ja, Aspose.Imaging stöder olika bildformat utöver DICOM.
 
-**F3: Hur hanterar jag stora bildfiler effektivt?**
-- Använd batchbehandling och optimera minnesanvändningen enligt beskrivningen i prestandaavsnittet.
+**F3: Hur hanterar jag stora bildfiler effektivt?**  
+Använd batchbehandling och optimera minnesanvändningen enligt beskrivningen i prestandaavsnittet.
 
-**F4: Vilka licensalternativ finns tillgängliga för Aspose.Imaging Java?**
-- Alternativen inkluderar en gratis provperiod, en tillfällig licens för utvärdering eller köp av en fullständig licens.
+**F4: Vilka licensalternativ finns tillgängliga för Aspose.Imaging Java?**  
+Alternativen inkluderar en gratis provperiod, en tillfällig licens för utvärdering eller köp av en fullständig licens.
 
-**F5: Finns det några begränsningar för gråskalefunktionen?**
-- Funktionen är generellt sett robust men testa alltid med dina specifika bildtyper och data.
+**F5: Finns det några begränsningar för gråskalefunktionen?**  
+Funktionen är generellt sett robust men testa alltid med dina specifika bildtyper och data.
 
 ## Resurser
 

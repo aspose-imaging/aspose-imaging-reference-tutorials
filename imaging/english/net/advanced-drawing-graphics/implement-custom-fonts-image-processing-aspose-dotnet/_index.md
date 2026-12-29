@@ -143,16 +143,20 @@ You've now explored how to leverage Aspose.Imaging for .NET to set custom fonts 
 
 ## FAQ Section
 
-1. **How do I get started with Aspose.Imaging?**
-   - Install via NuGet and set up a license as described in this guide.
-2. **Can I use Aspose.Imaging for batch processing images?**
-   - Yes, it supports batch operations efficiently.
-3. **What are the supported image formats?**
-   - A wide range including JPEG, PNG, GIF, TIFF, and more.
-4. **Is there a free version of Aspose.Imaging?**
-   - You can start with a 30-day free trial to test out features.
-5. **How do I handle large image files without running into memory issues?**
-   - Utilize `using` statements for proper disposal and consider processing in chunks.
+**How do I get started with Aspose.Imaging?**  
+Install via NuGet and set up a license as described in this guide.
+
+**Can I use Aspose.Imaging for batch processing images?**  
+Yes, it supports batch operations efficiently.
+
+**What are the supported image formats?**  
+A wide range including JPEG, PNG, GIF, TIFF, and more.
+
+**Is there a free version of Aspose.Imaging?**  
+You can start with a 30-day free trial to test out features.
+
+**How do I handle large image files without running into memory issues?**  
+Utilize `using` statements for proper disposal and consider processing in chunks.
 
 ## Resources
 - [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/net/)

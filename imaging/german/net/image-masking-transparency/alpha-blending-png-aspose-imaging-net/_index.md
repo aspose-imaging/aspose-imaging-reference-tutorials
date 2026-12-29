@@ -130,16 +130,21 @@ Sie beherrschen jetzt Alpha-Blending mit Aspose.Imaging für .NET! Diese leistun
 - Entdecken Sie andere Aspose.Imaging-Funktionen wie das Zuschneiden oder Ändern der Größe von Bildern.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Imaging?** 
-   Eine umfassende .NET-Bibliothek zur Bildverarbeitung, einschließlich Formatkonvertierung und -bearbeitung.
-2. **Kann ich diesen Code in einem kommerziellen Projekt verwenden?**
-   Ja, aber stellen Sie sicher, dass Sie über eine entsprechende Lizenz von Aspose verfügen.
-3. **Wie gehe ich beim Mischen mit Bildern unterschiedlicher Größe um?**
-   Passen Sie die Größe der Überlagerung oder des Hintergrunds vor dem Mischen an die Abmessungen an.
-4. **Welche Dateiformate unterstützt Aspose.Imaging?**
-   Es unterstützt eine große Bandbreite, darunter JPEG, PNG, BMP und viele mehr.
-5. **Ist Alpha-Blending ressourcenintensiv?**
-   Dies hängt von der Bildgröße ab. Optimieren Sie die Bildgröße, wenn möglich, indem Sie sie ändern.
+
+**Was ist Aspose.Imaging?**  
+Eine umfassende .NET-Bibliothek zur Bildverarbeitung, einschließlich Formatkonvertierung und -bearbeitung.
+
+**Kann ich diesen Code in einem kommerziellen Projekt verwenden?**  
+Ja, aber stellen Sie sicher, dass Sie über eine entsprechende Lizenz von Aspose verfügen.
+
+**Wie gehe ich beim Mischen mit Bildern unterschiedlicher Größe um?**  
+Passen Sie die Größe der Überlagerung oder des Hintergrunds vor dem Mischen an die Abmessungen an.
+
+**Welche Dateiformate unterstützt Aspose.Imaging?**  
+Es unterstützt eine große Bandbreite, darunter JPEG, PNG, BMP und viele mehr.
+
+**Ist Alpha-Blending ressourcenintensiv?**  
+Dies hängt von der Bildgröße ab. Optimieren Sie die Bildgröße, wenn möglich, indem Sie sie ändern.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

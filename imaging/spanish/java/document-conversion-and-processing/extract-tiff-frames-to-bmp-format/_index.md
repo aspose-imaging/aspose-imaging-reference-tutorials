@@ -138,22 +138,25 @@ A4: Sí, puede explorar Aspose.Imaging para Java con una prueba gratuita disponi
 
 A5: Para cualquier pregunta, problema o soporte relacionado con Aspose.Imaging para Java, puede visitar el foro de soporte **[here](https://forum.aspose.com/)**.
 
-## Preguntas frecuentes
+### Q6: ¿Puedo convertir un TIFF de varias páginas a otros formatos (p. ej., PNG) usando el mismo enfoque?
 
-**Q: ¿Puedo convertir un TIFF de varias páginas a otros formatos (p. ej., PNG) usando el mismo enfoque?**  
-A: Absolutely. Replace `BmpOptions` with the appropriate options class (e.g., `PngOptions`) and adjust the file extension in the `FileCreateSource` path.
+A6: Absolutely. Replace `BmpOptions` with the appropriate options class (e.g., `PngOptions`) and adjust the file extension in the `FileCreateSource` path.
 
-**Q: ¿Aspose.Imaging maneja TIFFs comprimidos (LZW, CCITT)?**  
-A: Yes, the library transparently decompresses supported TIFF compression schemes during frame extraction.
+### Q7: ¿Aspose.Imaging maneja TIFFs comprimidos (LZW, CCITT)?
 
-**Q: ¿Es posible preservar los metadatos EXIF al convertir a BMP?**  
-A: BMP does not support EXIF metadata. If you need to keep metadata, consider converting to a format that does (e.g., PNG) or manually copy metadata after conversion.
+A7: Yes, the library transparently decompresses supported TIFF compression schemes during frame extraction.
 
-**Q: ¿Cómo proceso por lotes varios archivos TIFF en una carpeta?**  
-A: Wrap the code above in a loop that iterates over `File` objects in a directory, updating `dataDir` and the source filename for each file.
+### Q8: ¿Es posible preservar los metadatos EXIF al convertir a BMP?
 
-**Q: ¿Qué licencia necesito para despliegue comercial?**  
-A: A paid Aspose.Imaging for Java license is required for production use. A temporary trial license can be used during development.
+A8: BMP does not support EXIF metadata. If you need to keep metadata, consider converting to a format that does (e.g., PNG) or manually copy metadata after conversion.
+
+### Q9: ¿Cómo proceso por lotes varios archivos TIFF en una carpeta?
+
+A9: Wrap the code above in a loop that iterates over `File` objects in a directory, updating `dataDir` and the source filename for each file.
+
+### Q10: ¿Qué licencia necesito para despliegue comercial?
+
+A10: A paid Aspose.Imaging for Java license is required for production use. A temporary trial license can be used during development.
 
 ---
 

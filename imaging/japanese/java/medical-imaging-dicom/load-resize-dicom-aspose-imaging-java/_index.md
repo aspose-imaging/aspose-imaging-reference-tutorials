@@ -172,20 +172,20 @@ PACS（画像保管および通信システム）などの他のシステムと�
 
 ## FAQセクション
 
-1. **DICOM とは何ですか?**  
-   DICOM は Digital Imaging and Communications in Medicine の略で、医療用画像を保存するための標準形式です。
-   
-2. **Aspose.Imaging for Java をインストールするにはどうすればよいですか?**  
-   Maven または Gradle を使用して依存関係として追加することも、JAR を直接ダウンロードすることもできます。
+**DICOM とは何ですか?**  
+DICOM は Digital Imaging and Communications in Medicine の略で、医療用画像を保存するための標準形式です。
 
-3. **Aspose.Imaging で他の画像形式のサイズを変更できますか?**  
-   はい、Aspose.Imaging は DICOM 以外にも幅広い画像形式をサポートしています。
+**Aspose.Imaging for Java をインストールするにはどうすればよいですか?**  
+Maven または Gradle を使用して依存関係として追加することも、JAR を直接ダウンロードすることもできます。
 
-4. **画像のサイズを変更するときによくある問題は何ですか?**  
-   一般的な問題としては、ファイル パスが正しくないことやメモリ管理エラーなどがあります。
+**Aspose.Imaging で他の画像形式のサイズを変更できますか?**  
+はい、Aspose.Imaging は DICOM 以外にも幅広い画像形式をサポートしています。
 
-5. **Aspose.Imaging に関するその他のリソースはどこで見つかりますか?**  
-   訪問 [Aspose.Imaging ドキュメント](https://reference.aspose.com/imaging/java/) 包括的なガイドと例については、こちらをご覧ください。
+**画像のサイズを変更するときによくある問題は何ですか?**  
+一般的な問題としては、ファイル パスが正しくないことやメモリ管理エラーなどがあります。
+
+**Aspose.Imaging に関するその他のリソースはどこで見つかりますか?**  
+訪問 [Aspose.Imaging ドキュメント](https://reference.aspose.com/imaging/java/) 包括的なガイドと例については、こちらをご覧ください。
 
 ## リソース
 

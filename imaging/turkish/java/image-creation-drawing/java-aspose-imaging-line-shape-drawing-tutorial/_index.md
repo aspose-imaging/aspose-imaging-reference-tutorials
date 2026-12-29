@@ -214,20 +214,20 @@ Java'da çizgiler, şekiller ve desenler çizmek için Aspose.Imaging kitaplığ
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for Java'yı kullanmaya nasıl başlarım?**
-   - Öncelikle gerekli kütüphaneleri içeren ortamınızı kurun ve tam işlevsellik için lisans alın.
+**Aspose.Imaging for Java'yı kullanmaya nasıl başlarım?**  
+Öncelikle gerekli kütüphaneleri içeren ortamınızı kurun ve tam işlevsellik için lisans alın.
 
-2. **Aspose.Imaging kullanarak karmaşık şekiller çizebilir miyim?**
-   - Evet, kullanabilirsiniz `EmfRecorderGraphics2D` Çeşitli stil ve desenlerle karmaşık tasarımlar yaratmak.
+**Aspose.Imaging kullanarak karmaşık şekiller çizebilir miyim?**  
+Evet, kullanabilirsiniz `EmfRecorderGraphics2D` Çeşitli stil ve desenlerle karmaşık tasarımlar yaratmak.
 
-3. **Grafik çizerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış kalem ayarları veya yanlış yapılandırılmış tuval boyutları bulunur. Tüm parametrelerin tasarım özelliklerinizle eşleştiğinden emin olun.
+**Grafik çizerken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış kalem ayarları veya yanlış yapılandırılmış tuval boyutları bulunur. Tüm parametrelerin tasarım özelliklerinizle eşleştiğinden emin olun.
 
-4. **Grafiklerimi PDF olarak nasıl kaydedebilirim?**
-   - Kullanın `EmfImage.save()` Sanat eserinizi farklı formatlarda dışa aktarmak için uygun seçeneklere sahip bir yöntem.
+**Grafiklerimi PDF olarak nasıl kaydedebilirim?**  
+Kullanın `EmfImage.save()` Sanat eserinizi farklı formatlarda dışa aktarmak için uygun seçeneklere sahip bir yöntem.
 
-5. **Aspose.Imaging yüksek performanslı uygulamalar için uygun mudur?**
-   - Evet, performans için optimize edilmiştir; ancak bellek ve kaynak yönetimi konusunda en iyi uygulamaları takip ettiğinizden emin olun.
+**Aspose.Imaging yüksek performanslı uygulamalar için uygun mudur?**  
+Evet, performans için optimize edilmiştir; ancak bellek ve kaynak yönetimi konusunda en iyi uygulamaları takip ettiğinizden emin olun.
 
 ## Kaynaklar
 

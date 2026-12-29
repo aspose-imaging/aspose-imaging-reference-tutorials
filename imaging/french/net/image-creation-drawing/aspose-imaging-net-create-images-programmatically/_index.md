@@ -156,16 +156,20 @@ Prêt à tester ces techniques ? Mettez-les en œuvre dans votre prochain proje
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Imaging pour .NET ?**
-   - Il est utilisé pour créer, éditer et convertir des images par programmation dans des applications .NET.
-2. **Comment installer Aspose.Imaging dans mon projet .NET ?**
-   - Utilisez la CLI .NET ou le gestionnaire de packages avec `dotnet add package Aspose.Imaging` ou `Install-Package Aspose.Imaging`.
-3. **Puis-je créer des formes personnalisées dans des images à l’aide d’Aspose.Imaging ?**
-   - Oui, vous pouvez dessiner diverses formes comme des ellipses et des polygones à l'aide de l'objet Graphiques.
-4. **Quels sont les avantages de l’utilisation d’un pinceau dégradé dans le traitement d’image ?**
-   - Les pinceaux dégradés ajoutent un intérêt visuel et de la profondeur aux graphiques en mélangeant les couleurs en douceur.
-5. **Comment gérer les licences pour Aspose.Imaging ?**
-   - Obtenez un essai gratuit, une licence temporaire ou achetez une licence complète selon vos besoins.
+**À quoi sert Aspose.Imaging pour .NET ?**  
+Il est utilisé pour créer, éditer et convertir des images par programmation dans des applications .NET.
+
+**Comment installer Aspose.Imaging dans mon projet .NET ?**  
+Utilisez la CLI .NET ou le gestionnaire de packages avec `dotnet add package Aspose.Imaging` ou `Install-Package Aspose.Imaging`.
+
+**Puis-je créer des formes personnalisées dans des images à l’aide d’Aspose.Imaging ?**  
+Oui, vous pouvez dessiner diverses formes comme des ellipses et des polygones à l'aide de l'objet Graphiques.
+
+**Quels sont les avantages de l’utilisation d’un pinceau dégradé dans le traitement d’image ?**  
+Les pinceaux dégradés ajoutent un intérêt visuel et de la profondeur aux graphiques en mélangeant les couleurs en douceur.
+
+**Comment gérer les licences pour Aspose.Imaging ?**  
+Obtenez un essai gratuit, une licence temporaire ou achetez une licence complète selon vos besoins.
 
 ## Ressources
 

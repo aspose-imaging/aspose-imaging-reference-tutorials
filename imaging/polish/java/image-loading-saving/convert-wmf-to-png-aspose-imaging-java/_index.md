@@ -167,20 +167,20 @@ Poznaj więcej funkcji oferowanych przez Aspose.Imaging, takich jak konwersja fo
 
 ## Sekcja FAQ
 
-1. **Jakie są korzyści z konwersji WMF do PNG?**
-   - Format PNG zapewnia bezstratną kompresję i jest szeroko obsługiwany na wielu platformach, co czyni go idealnym do zastosowań w Internecie.
-   
-2. **Czy mogę dodatkowo dostosować ustawienia rasteryzacji?**
-   - Tak, Aspose.Imaging udostępnia różne opcje umożliwiające dokładne dostrajanie parametrów rasteryzacji.
+**Jakie są korzyści z konwersji WMF do PNG?**  
+Format PNG zapewnia bezstratną kompresję i jest szeroko obsługiwany na wielu platformach, co czyni go idealnym do zastosowań w Internecie.
 
-3. **Czy istnieje ograniczenie rozmiaru lub rozdzielczości obrazu podczas konwersji?**
-   - Chociaż Aspose.Imaging sprawnie obsługuje duże obrazy, należy upewnić się, że system dysponuje odpowiednimi zasobami umożliwiającymi konwersję obrazów o wysokiej rozdzielczości.
-   
-4. **Jak obsługiwać wyjątki podczas konwersji?**
-   - Zaimplementuj odpowiednie bloki try-catch, aby zarządzać potencjalnymi wyjątkami IOException i innymi wyjątkami.
+**Czy mogę dodatkowo dostosować ustawienia rasteryzacji?**  
+Tak, Aspose.Imaging udostępnia różne opcje umożliwiające dokładne dostrajanie parametrów rasteryzacji.
 
-5. **Czy ten proces można zautomatyzować w trybie wsadowym?**
-   - Oczywiście! Możesz tworzyć skrypty lub aplikacje, które przechodzą przez katalogi, aby zautomatyzować proces konwersji.
+**Czy istnieje ograniczenie rozmiaru lub rozdzielczości obrazu podczas konwersji?**  
+Chociaż Aspose.Imaging sprawnie obsługuje duże obrazy, należy upewnić się, że system dysponuje odpowiednimi zasobami umożliwiającymi konwersję obrazów o wysokiej rozdzielczości.
+
+**Jak obsługiwać wyjątki podczas konwersji?**  
+Zaimplementuj odpowiednie bloki try-catch, aby zarządzać potencjalnymi wyjątkami IOException i innymi wyjątkami.
+
+**Czy ten proces można zautomatyzować w trybie wsadowym?**  
+Oczywiście! Możesz tworzyć skrypty lub aplikacje, które przechodzą przez katalogi, aby zautomatyzować proces konwersji.
 
 ## Zasoby
 

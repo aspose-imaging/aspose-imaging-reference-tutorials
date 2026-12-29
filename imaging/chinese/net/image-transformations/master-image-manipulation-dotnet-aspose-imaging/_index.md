@@ -217,11 +217,14 @@ namespace FeatureDeletingBMPImageFile
 
 ## 常见问题解答部分
 
-1. **什么是 RLE4 压缩？**  
-   - RLE4（游程编码）通过减小文件大小来压缩图像，同时不影响质量，非常适合 16 色调色板。
-2. **我可以免费使用 Aspose.Imaging 吗？**  
-   - 是的，您可以从免费试用或临时许可证开始探索所有功能。
-3. **如何处理 BMP 以外的图像格式？**  
-   - Aspose.Imaging 支持多种格式；请参阅 [Aspose 的文档](https://reference.aspose.com/imaging/net/) 具体方法。
-4. **RLE4 压缩适合高分辨率图像吗？**  
-   - 它最适合调色板有限的图像，例如图标或图表。
+**什么是 RLE4 压缩？**  
+RLE4（游程编码）通过减小文件大小来压缩图像，同时不影响质量，非常适合 16 色调色板。
+
+**我可以免费使用 Aspose.Imaging 吗？**  
+是的，您可以从免费试用或临时许可证开始探索所有功能。
+
+**如何处理 BMP 以外的图像格式？**  
+Aspose.Imaging 支持多种格式；请参阅 [Aspose 的文档](https://reference.aspose.com/imaging/net/) 具体方法。
+
+**RLE4 压缩适合高分辨率图像吗？**  
+它最适合调色板有限的图像，例如图标或图表。

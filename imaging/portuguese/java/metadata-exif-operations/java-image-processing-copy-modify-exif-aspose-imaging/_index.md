@@ -180,20 +180,20 @@ Experimente diferentes campos EXIF e explore os recursos mais avançados ofereci
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.Imaging para imagens não JPEG?**
-   - Sim, ele suporta uma variedade de formatos de imagem, incluindo PNG, BMP, TIFF, etc.
-   
-2. **Como lidar com exceções durante operações de arquivo?**
-   - Use blocos try-catch para gerenciar `IOException` e outros erros potenciais.
+**Posso usar o Aspose.Imaging para imagens não JPEG?**  
+Sim, ele suporta uma variedade de formatos de imagem, incluindo PNG, BMP, TIFF, etc.
 
-3. **Para que são usados os dados EXIF nas imagens?**
-   - Ele armazena metadados como configurações da câmera, informações de GPS, registros de data e hora, etc., úteis para organizar e processar arquivos de imagem.
+**Como lidar com exceções durante operações de arquivo?**  
+Use blocos try-catch para gerenciar `IOException` e outros erros potenciais.
 
-4. **O Aspose.Imaging é adequado para aplicações de larga escala?**
-   - Com certeza, ele foi projetado para lidar com requisitos de alto desempenho de forma eficaz.
+**Para que são usados os dados EXIF nas imagens?**  
+Ele armazena metadados como configurações da câmera, informações de GPS, registros de data e hora, etc., úteis para organizar e processar arquivos de imagem.
 
-5. **Como posso contribuir com a comunidade ou buscar ajuda para resolver problemas?**
-   - Junte-se a [Fórum Aspose](https://forum.aspose.com/c/imaging/14) para fazer perguntas e compartilhar ideias.
+**O Aspose.Imaging é adequado para aplicações de larga escala?**  
+Com certeza, ele foi projetado para lidar com requisitos de alto desempenho de forma eficaz.
+
+**Como posso contribuir com a comunidade ou buscar ajuda para resolver problemas?**  
+Junte-se a [Fórum Aspose](https://forum.aspose.com/c/imaging/14) para fazer perguntas e compartilhar ideias.
 
 ## Recursos
 

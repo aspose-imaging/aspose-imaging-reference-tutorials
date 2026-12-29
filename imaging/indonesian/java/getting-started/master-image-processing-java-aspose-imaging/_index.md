@@ -143,20 +143,20 @@ Siap membawa pemrosesan gambar Anda ke tingkat berikutnya? Cobalah menerapkan so
 
 ## Bagian FAQ
 
-1. **Apa petunjuk ukuran buffer di Aspose.Imaging untuk Java?**  
-   Menetapkan batas memori saat memuat gambar, memastikan penggunaan sumber daya yang efisien.
-   
-2. **Bagaimana cara menerapkan filter yang berbeda menggunakan Aspose.Imaging?**  
-   Jelajahi `com.aspose.imaging.imagefilters` paket untuk berbagai pilihan filter di luar penyaringan median.
+**Apa petunjuk ukuran buffer di Aspose.Imaging untuk Java?**  
+Menetapkan batas memori saat memuat gambar, memastikan penggunaan sumber daya yang efisien.
 
-3. **Dapatkah saya menggunakan Aspose.Imaging dengan framework Java lain seperti Spring Boot?**  
-   Ya, integrasikan dengan mulus ke aplikasi Java Anda yang sudah ada.
+**Bagaimana cara menerapkan filter yang berbeda menggunakan Aspose.Imaging?**  
+Jelajahi `com.aspose.imaging.imagefilters` paket untuk berbagai pilihan filter di luar penyaringan median.
 
-4. **Apa keuntungan menggunakan filter median dalam pemrosesan gambar?**  
-   Secara efektif mengurangi noise dan menghaluskan gambar tanpa mengaburkan tepi gambar secara signifikan.
+**Dapatkah saya menggunakan Aspose.Imaging dengan framework Java lain seperti Spring Boot?**  
+Ya, integrasikan dengan mulus ke aplikasi Java Anda yang sudah ada.
 
-5. **Di mana saya dapat menemukan dokumentasi lebih lanjut untuk Aspose.Imaging?**  
-   Mengunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/java/) untuk panduan lengkap dan referensi API.
+**Apa keuntungan menggunakan filter median dalam pemrosesan gambar?**  
+Secara efektif mengurangi noise dan menghaluskan gambar tanpa mengaburkan tepi gambar secara signifikan.
+
+**Di mana saya dapat menemukan dokumentasi lebih lanjut untuk Aspose.Imaging?**  
+Mengunjungi [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/java/) untuk panduan lengkap dan referensi API.
 
 ## Sumber daya
 

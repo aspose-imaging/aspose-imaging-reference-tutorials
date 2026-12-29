@@ -175,11 +175,21 @@ Performansı optimize etmek için:
 Aspose.Imaging for .NET kullanarak animasyonlu grafikler oluşturmayı öğrendiniz. Sahneler kurarak, animasyonlar tanımlayarak ve grafik nesneleri işleyerek uygulamalarınızda dinamik görselleri canlandırabilirsiniz. Bu teknikleri daha büyük projelere entegre ederek veya farklı animasyon stilleri deneyerek daha fazlasını keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Imaging nedir?** .NET uygulamalarında görüntü işleme için bir kütüphane.
-2. **Aspose.Imaging'i nasıl kurarım?** Kütüphaneyi projenize eklemek için NuGet paket yöneticisini kullanın.
-3. **Karmaşık sahneleri canlandırabilir miyim?** Evet, birden fazla animasyonu ve nesneyi birleştirerek.
-4. **Yaygın animasyon türleri nelerdir?** Doğrusal, paralel ve ardışık animasyonlar.
-5. **Animasyonların performansını nasıl optimize edebilirim?** Verimli kodlama uygulamalarını kullanın ve kaynak kullanımını dikkatli bir şekilde yönetin.
+
+**Aspose.Imaging nedir?**  
+.NET uygulamalarında görüntü işleme için bir kütüphane.
+
+**Aspose.Imaging'i nasıl kurarım?**  
+Kütüphaneyi projenize eklemek için NuGet paket yöneticisini kullanın.
+
+**Karmaşık sahneleri canlandırabilir miyim?**  
+Evet, birden fazla animasyonu ve nesneyi birleştirerek.
+
+**Yaygın animasyon türleri nelerdir?**  
+Doğrusal, paralel ve ardışık animasyonlar.
+
+**Animasyonların performansını nasıl optimize edebilirim?**  
+Verimli kodlama uygulamalarını kullanın ve kaynak kullanımını dikkatli bir şekilde yönetin.
 
 ## Kaynaklar
 - [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/)

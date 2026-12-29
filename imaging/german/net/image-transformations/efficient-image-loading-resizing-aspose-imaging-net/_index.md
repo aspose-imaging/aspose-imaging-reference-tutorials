@@ -188,9 +188,12 @@ In diesem Handbuch haben wir das effiziente Laden und Ändern der Größe von Bi
 Bereit zum Ausprobieren? Beginnen Sie noch heute mit der Implementierung dieser Lösungen in Ihren Projekten!
 
 ## FAQ-Bereich
-1. **Wofür wird Aspose.Imaging für .NET verwendet?**
-   - Es handelt sich um eine Bibliothek zum Laden, Verarbeiten und Speichern von Bildern in verschiedenen Formaten innerhalb von .NET-Anwendungen.
-2. **Kann ich mit Aspose.Imaging die Größe von Bildern ohne Qualitätsverlust ändern?**
-   - Ja, indem Sie je nach Bedarf geeignete Resampling-Methoden wie Lanczos oder Nearest Neighbor auswählen.
-3. **Fallen für die Verwendung von Aspose.Imaging für .NET Kosten an?**
-   - Es ist zwar eine kostenlose Testversion verfügbar, für die langfristige Nutzung ist jedoch der Erwerb einer Lizenz von der Website erforderlich.
+
+**Wofür wird Aspose.Imaging für .NET verwendet?**  
+Es handelt sich um eine Bibliothek zum Laden, Verarbeiten und Speichern von Bildern in verschiedenen Formaten innerhalb von .NET-Anwendungen.
+
+**Kann ich mit Aspose.Imaging die Größe von Bildern ohne Qualitätsverlust ändern?**  
+Ja, indem Sie je nach Bedarf geeignete Resampling-Methoden wie Lanczos oder Nearest Neighbor auswählen.
+
+**Fallen für die Verwendung von Aspose.Imaging für .NET Kosten an?**  
+Es ist zwar eine kostenlose Testversion verfügbar, für die langfristige Nutzung ist jedoch der Erwerb einer Lizenz von der Website erforderlich.

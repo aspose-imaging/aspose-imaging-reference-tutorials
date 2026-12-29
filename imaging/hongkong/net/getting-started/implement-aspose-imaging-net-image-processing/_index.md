@@ -105,16 +105,22 @@ rasterCachedImage.Save(outputPath + "/BinarizationWithOtsuThreshold_out.jpg");
 在本教程中，您學習如何利用 Aspose.Imaging for .NET 在應用 Otsu 閾值二值化的同時高效地載入和快取圖像。這些技術可以提升應用程式的效能和影像清晰度。
 為了進一步探索，請深入了解 Aspose.Imaging 的大量文件或試驗庫中其他可用的影像處理功能。
 ## 常見問題部分
-**1.什麼是Aspose.Imaging for .NET？**
+
+**1.什麼是Aspose.Imaging for .NET？**  
 Aspose.Imaging for .NET 是一個強大的程式庫，旨在有效地處理 .NET 應用程式中的各種映像處理任務。
-**2. 如何使用 Aspose.Imaging 快取映像？**
+
+**2. 如何使用 Aspose.Imaging 快取映像？**  
 檢查圖像是否已緩存 `IsCached` 並使用 `CacheData()` 暫時保存它。
-**3. Otsu閾值處理起什麼作用？**
+
+**3. Otsu閾值處理起什麼作用？**  
 Otsu 閾值將灰階影像轉換為二進位格式，增強對比度以便更好地進行分析。
-**4. 我可以對非灰階影像應用二值化嗎？**
+
+**4. 我可以對非灰階影像應用二值化嗎？**  
 是的，但必須先使用 Aspose.Imaging 的轉換功能將它們轉換為灰階。
-**5. 在.NET應用程式中使用快取映像有什麼好處？**
+
+**5. 在.NET應用程式中使用快取映像有什麼好處？**  
 快取減少了載入時間和資源使用，顯著提高了應用程式的效能。
+
 ## 資源
 - **文件**： [Aspose.Imaging for .NET 文檔](https://reference.aspose.com/imaging/net/)
 - **下載**： [發佈 Aspose.Imaging for .NET](https://releases.aspose.com/imaging/net/)

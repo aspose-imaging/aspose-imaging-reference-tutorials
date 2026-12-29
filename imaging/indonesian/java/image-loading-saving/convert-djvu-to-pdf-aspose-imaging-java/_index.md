@@ -179,20 +179,20 @@ Siap untuk mempraktikkan pengetahuan ini? Pelajari lebih dalam [Dokumentasi Aspo
 
 ## Bagian FAQ
 
-1. **Apa keuntungan menggunakan Aspose.Imaging untuk Java dibandingkan pustaka lain?**  
-   - Aspose.Imaging menyediakan dukungan komprehensif untuk berbagai format gambar, termasuk DjVu, dengan opsi lanjutan untuk penyesuaian.
+**Apa keuntungan menggunakan Aspose.Imaging untuk Java dibandingkan pustaka lain?**  
+Aspose.Imaging menyediakan dukungan komprehensif untuk berbagai format gambar, termasuk DjVu, dengan opsi lanjutan untuk penyesuaian.
 
-2. **Bisakah saya mengonversi gambar dalam mode batch?**  
-   - Ya, Anda dapat menggunakan loop atau multi-threading untuk memproses beberapa berkas secara bersamaan.
+**Bisakah saya mengonversi gambar dalam mode batch?**  
+Ya, Anda dapat menggunakan loop atau multi-threading untuk memproses beberapa berkas secara bersamaan.
 
-3. **Apakah ada batasan ukuran file DjVu yang dapat ditangani Aspose.Imaging?**  
-   - Meskipun tidak ada batasan ukuran file yang jelas, kinerja dapat bervariasi berdasarkan sumber daya sistem Anda.
+**Apakah ada batasan ukuran file DjVu yang dapat ditangani Aspose.Imaging?**  
+Meskipun tidak ada batasan ukuran file yang jelas, kinerja dapat bervariasi berdasarkan sumber daya sistem Anda.
 
-4. **Bagaimana cara memecahkan masalah jika konversi saya gagal?**  
-   - Periksa pengecualian dan pastikan semua konfigurasi yang diperlukan telah disiapkan dengan benar. Lihat dokumentasi atau forum dukungan untuk mendapatkan bantuan.
+**Bagaimana cara memecahkan masalah jika konversi saya gagal?**  
+Periksa pengecualian dan pastikan semua konfigurasi yang diperlukan telah disiapkan dengan benar. Lihat dokumentasi atau forum dukungan untuk mendapatkan bantuan.
 
-5. **Bisakah Aspose.Imaging digunakan dalam aplikasi komersial?**  
-   - Ya, tetapi Anda perlu membeli lisensi untuk penggunaan komersial. Uji coba gratis tersedia untuk tujuan evaluasi.
+**Bisakah Aspose.Imaging digunakan dalam aplikasi komersial?**  
+Ya, tetapi Anda perlu membeli lisensi untuk penggunaan komersial. Uji coba gratis tersedia untuk tujuan evaluasi.
 
 ## Sumber daya
 

@@ -150,20 +150,20 @@ In questo tutorial, abbiamo spiegato come implementare la binarizzazione DICOM u
 
 ## Sezione FAQ
 
-1. **Che cosa è un valore soglia fisso?**
-   - Livello predefinito utilizzato per convertire le immagini in scala di grigi in formato binario, migliorando determinate caratteristiche o semplificando l'analisi.
+**Che cosa è un valore soglia fisso?**  
+Livello predefinito utilizzato per convertire le immagini in scala di grigi in formato binario, migliorando determinate caratteristiche o semplificando l'analisi.
 
-2. **Posso utilizzare Aspose.Imaging per .NET in applicazioni commerciali?**
-   - Sì, ma se il tuo progetto va oltre l'ambito della prova gratuita dovrai acquistare una licenza.
+**Posso utilizzare Aspose.Imaging per .NET in applicazioni commerciali?**  
+Sì, ma se il tuo progetto va oltre l'ambito della prova gratuita dovrai acquistare una licenza.
 
-3. **Quali sono i problemi più comuni nell'elaborazione delle immagini DICOM?**
-   - Percorsi di file e impostazioni di soglia errati possono dare origine a risultati imprevisti; assicurarsi che siano configurati correttamente.
+**Quali sono i problemi più comuni nell'elaborazione delle immagini DICOM?**  
+Percorsi di file e impostazioni di soglia errati possono dare origine a risultati imprevisti; assicurarsi che siano configurati correttamente.
 
-4. **Come posso risolvere i problemi di licenza durante lo sviluppo?**
-   - Verifica di aver applicato correttamente la tua licenza oppure prendi in considerazione l'idea di acquistarne una temporanea per un periodo di prova più lungo.
+**Come posso risolvere i problemi di licenza durante lo sviluppo?**  
+Verifica di aver applicato correttamente la tua licenza oppure prendi in considerazione l'idea di acquistarne una temporanea per un periodo di prova più lungo.
 
-5. **Esistono alternative ad Aspose.Imaging per .NET?**
-   - Sebbene molte librerie possano gestire l'elaborazione delle immagini, Aspose.Imaging è nota per il suo set completo di funzionalità e la facilità d'uso nell'ambiente .NET.
+**Esistono alternative ad Aspose.Imaging per .NET?**  
+Sebbene molte librerie possano gestire l'elaborazione delle immagini, Aspose.Imaging è nota per il suo set completo di funzionalità e la facilità d'uso nell'ambiente .NET.
 
 ## Risorse
 - [Documentazione di Aspose.Imaging](https://reference.aspose.com/imaging/net/)

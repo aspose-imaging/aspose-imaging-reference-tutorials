@@ -126,16 +126,21 @@ Teraz masz solidne zrozumienie, jak ładować obrazy za pomocą niestandardowych
 Gotowy wdrożyć te rozwiązania w swoich projektach? Spróbuj!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Imaging dla .NET?**
-   - Można go zainstalować za pomocą interfejsu wiersza poleceń .NET CLI, konsoli Menedżera pakietów lub interfejsu użytkownika NuGet.
-2. **Jakie są korzyści ze stosowania niestandardowych czcionek z obrazami?**
-   - Niestandardowe czcionki zapewniają wyjątkową typografię i możliwości budowania marki podczas przetwarzania obrazu.
-3. **Czy mogę używać tej funkcji do przetwarzania dużych partii?**
-   - Tak, należy zadbać o optymalne zarządzanie pamięcią, aby sprawnie obsługiwać operacje masowe.
-4. **Jak zarządzać licencjami Aspose.Imaging?**
-   - Możesz zacząć od bezpłatnego okresu próbnego lub uzyskać tymczasową licencję na dłuższe użytkowanie.
-5. **Jakie opcje renderowania są dostępne w Aspose.Imaging?**
-   - Opcje obejmują wskazówki dotyczące renderowania tekstu i tryby wygładzania, które mają wpływ na jakość wydruku.
+
+**Jak zainstalować Aspose.Imaging dla .NET?**  
+Można go zainstalować za pomocą interfejsu wiersza poleceń .NET CLI, konsoli Menedżera pakietów lub interfejsu użytkownika NuGet.
+
+**Jakie są korzyści ze stosowania niestandardowych czcionek z obrazami?**  
+Niestandardowe czcionki zapewniają wyjątkową typografię i możliwości budowania marki podczas przetwarzania obrazu.
+
+**Czy mogę używać tej funkcji do przetwarzania dużych partii?**  
+Tak, należy zadbać o optymalne zarządzanie pamięcią, aby sprawnie obsługiwać operacje masowe.
+
+**Jak zarządzać licencjami Aspose.Imaging?**  
+Możesz zacząć od bezpłatnego okresu próbnego lub uzyskać tymczasową licencję na dłuższe użytkowanie.
+
+**Jakie opcje renderowania są dostępne w Aspose.Imaging?**  
+Opcje obejmują wskazówki dotyczące renderowania tekstu i tryby wygładzania, które mają wpływ na jakość wydruku.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/imaging/net/)

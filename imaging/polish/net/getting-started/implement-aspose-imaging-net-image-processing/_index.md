@@ -105,16 +105,22 @@ Funkcje te można bezproblemowo zintegrować z różnymi systemami, takimi jak p
 W tym samouczku dowiedziałeś się, jak wykorzystać Aspose.Imaging dla .NET do wydajnego ładowania i buforowania obrazów, stosując jednocześnie binaryzację progową Otsu. Te techniki poprawiają zarówno wydajność, jak i przejrzystość obrazu w Twoich aplikacjach.
 Jeśli chcesz dowiedzieć się więcej, zapoznaj się z obszerną dokumentacją Aspose.Imaging lub poeksperymentuj z innymi dostępnymi w bibliotece funkcjami przetwarzania obrazu.
 ## Sekcja FAQ
-**1. Czym jest Aspose.Imaging dla .NET?**
+
+**1. Czym jest Aspose.Imaging dla .NET?**  
 Aspose.Imaging for .NET to niezawodna biblioteka przeznaczona do wydajnej obsługi różnych zadań przetwarzania obrazów w aplikacjach .NET.
-**2. Jak buforować obraz za pomocą Aspose.Imaging?**
+
+**2. Jak buforować obraz za pomocą Aspose.Imaging?**  
 Sprawdź, czy obraz jest buforowany `IsCached` i użyj `CacheData()` aby go tymczasowo przechować.
-**3. Do czego służy progowanie Otsu?**
+
+**3. Do czego służy progowanie Otsu?**  
 Funkcja progowania Otsu konwertuje obrazy w skali szarości do formatu binarnego, zwiększając kontrast i umożliwiając lepszą analizę.
-**4. Czy mogę zastosować binaryzację do obrazów niebędących w skali szarości?**
+
+**4. Czy mogę zastosować binaryzację do obrazów niebędących w skali szarości?**  
 Tak, ale najpierw należy je przekonwertować do skali szarości, korzystając z funkcji konwersji pakietu Aspose.Imaging.
-**5. Jakie są korzyści ze stosowania obrazów buforowanych w aplikacjach .NET?**
+
+**5. Jakie są korzyści ze stosowania obrazów buforowanych w aplikacjach .NET?**  
 Buforowanie skraca czas ładowania i wykorzystanie zasobów, znacznie poprawiając wydajność aplikacji.
+
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Imaging dla .NET](https://reference.aspose.com/imaging/net/)
 - **Pobierać**: [Wydanie Aspose.Imaging dla .NET](https://releases.aspose.com/imaging/net/)

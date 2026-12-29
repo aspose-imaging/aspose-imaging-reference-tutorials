@@ -172,20 +172,20 @@ You've now learned how to compress images with JPEG-LS and convert them back for
 
 ## FAQ Section
 
-1. **What is JPEG-LS compression?**
-   - JPEG-LS is a lossless and near-lossless compression standard used for high-quality image storage.
+**What is JPEG-LS compression?**  
+JPEG-LS is a lossless and near-lossless compression standard used for high-quality image storage.
 
-2. **How does reducing bits per channel affect image quality?**
-   - Reducing bits per channel decreases file size but can lead to some degradation in image detail, depending on the degree of reduction.
+**How does reducing bits per channel affect image quality?**  
+Reducing bits per channel decreases file size but can lead to some degradation in image detail, depending on the degree of reduction.
 
-3. **Can I use Aspose.Imaging .NET with any version of .NET Framework?**
-   - Yes, as long as you're using .NET Core or .NET Framework 4.6 and above.
+**Can I use Aspose.Imaging .NET with any version of .NET Framework?**  
+Yes, as long as you're using .NET Core or .NET Framework 4.6 and above.
 
-4. **What if my images are not compressing correctly?**
-   - Check the image paths, ensure correct library references, and verify your configuration settings for JPEG-LS compression.
+**What if my images are not compressing correctly?**  
+Check the image paths, ensure correct library references, and verify your configuration settings for JPEG-LS compression.
 
-5. **Where can I find more resources on Aspose.Imaging?**
-   - Visit the [official documentation](https://reference.aspose.com/imaging/net/) or forums for further guidance.
+**Where can I find more resources on Aspose.Imaging?**  
+Visit the [official documentation](https://reference.aspose.com/imaging/net/) or forums for further guidance.
 
 ## Resources
 

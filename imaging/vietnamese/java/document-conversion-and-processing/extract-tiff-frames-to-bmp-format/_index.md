@@ -133,22 +133,20 @@ A4: Có, bạn có thể khám phá Aspose.Imaging cho Java với bản dùng th
 ### Câu 5: Làm thế nào để tôi nhận được hỗ trợ cho Aspose.Imaging cho Java?
 A5: Đối với bất kỳ câu hỏi, vấn đề hoặc hỗ trợ nào liên quan đến Aspose.Imaging cho Java, bạn có thể truy cập diễn đàn hỗ trợ **[here](https://forum.aspose.com/)**.
 
-## Các Câu Hỏi Thường Gặp
+### Câu 6: Tôi có thể chuyển đổi TIFF đa trang sang các định dạng khác (ví dụ, PNG) bằng cùng một cách tiếp cận không?
+A6: Chắc chắn. Thay `BmpOptions` bằng lớp tùy chọn phù hợp (ví dụ, `PngOptions`) và điều chỉnh phần mở rộng tệp trong đường dẫn `FileCreateSource`.
 
-**Q: Tôi có thể chuyển đổi TIFF đa trang sang các định dạng khác (ví dụ, PNG) bằng cùng một cách tiếp cận không?**  
-A: Chắc chắn. Thay `BmpOptions` bằng lớp tùy chọn phù hợp (ví dụ, `PngOptions`) và điều chỉnh phần mở rộng tệp trong đường dẫn `FileCreateSource`.
+### Câu 7: Aspose.Imaging có xử lý các TIFF nén (LZW, CCITT) không?
+A7: Có, thư viện giải nén một cách trong suốt các chế độ nén TIFF được hỗ trợ trong quá trình trích xuất khung.
 
-**Q: Aspose.Imaging có xử lý các TIFF nén (LZW, CCITT) không?**  
-A: Có, thư viện giải nén một cách trong suốt các chế độ nén TIFF được hỗ trợ trong quá trình trích xuất khung.
+### Câu 8: Có thể giữ nguyên siêu dữ liệu EXIF khi chuyển đổi sang BMP không?
+A8: BMP không hỗ trợ siêu dữ liệu EXIF. Nếu bạn cần giữ siêu dữ liệu, hãy cân nhắc chuyển đổi sang định dạng hỗ trợ (ví dụ, PNG) hoặc sao chép siêu dữ liệu một cách thủ công sau khi chuyển đổi.
 
-**Q: Có thể giữ nguyên siêu dữ liệu EXIF khi chuyển đổi sang BMP không?**  
-A: BMP không hỗ trợ siêu dữ liệu EXIF. Nếu bạn cần giữ siêu dữ liệu, hãy cân nhắc chuyển đổi sang định dạng hỗ trợ (ví dụ, PNG) hoặc sao chép siêu dữ liệu một cách thủ công sau khi chuyển đổi.
+### Câu 9: Làm thế nào để tôi xử lý hàng loạt nhiều tệp TIFF trong một thư mục?
+A9: Đặt mã trên trong một vòng lặp duyệt qua các đối tượng `File` trong thư mục, cập nhật `dataDir` và tên tệp nguồn cho mỗi tệp.
 
-**Q: Làm thế nào để tôi xử lý hàng loạt nhiều tệp TIFF trong một thư mục?**  
-A: Đặt mã trên trong một vòng lặp duyệt qua các đối tượng `File` trong thư mục, cập nhật `dataDir` và tên tệp nguồn cho mỗi tệp.
-
-**Q: Tôi cần giấy phép nào cho triển khai thương mại?**  
-A: Cần giấy phép Aspose.Imaging cho Java trả phí cho việc sử dụng trong môi trường sản xuất. Giấy phép dùng thử tạm thời có thể được sử dụng trong quá trình phát triển.
+### Câu 10: Tôi cần giấy phép nào cho triển khai thương mại?
+A10: Cần giấy phép Aspose.Imaging cho Java trả phí cho việc sử dụng trong môi trường sản xuất. Giấy phép dùng thử tạm thời có thể được sử dụng trong quá trình phát triển.
 
 **Cập nhật lần cuối:** 2026-05-03  
 **Kiểm tra với:** Aspose.Imaging for Java 24.12 (latest at time of writing)  

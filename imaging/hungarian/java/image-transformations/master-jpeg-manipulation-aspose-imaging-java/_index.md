@@ -171,20 +171,20 @@ Készen állsz a továbbiakra? Alkalmazd ezeket a technikákat a következő pro
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem hatékonyan a nagy JPEG fájlokat?**
-   - Használjon kötegelt feldolgozást, és biztosítson megfelelő memória-allokációt az erőforrás-felhasználás hatékony kezelése érdekében.
+**Hogyan kezelhetem hatékonyan a nagy JPEG fájlokat?**  
+Használjon kötegelt feldolgozást, és biztosítson megfelelő memória-allokációt az erőforrás-felhasználás hatékony kezelése érdekében.
 
-2. **Az Aspose.Imaging PNG képekhez is használható?**
-   - Igen, az Aspose.Imaging számos formátumot támogat, beleértve a PNG-t is, ami sokoldalú képszerkesztést tesz lehetővé.
+**Az Aspose.Imaging PNG képekhez is használható?**  
+Igen, az Aspose.Imaging számos formátumot támogat, beleértve a PNG-t is, ami sokoldalú képszerkesztést tesz lehetővé.
 
-3. **Milyen gyakori buktatók vannak az EXIF adatok kezelésénél?**
-   - fontos információk elvesztésének elkerülése érdekében felülírás előtt győződjön meg arról, hogy az eredeti EXIF adatokról biztonsági másolatot készített.
+**Milyen gyakori buktatók vannak az EXIF adatok kezelésénél?**  
+fontos információk elvesztésének elkerülése érdekében felülírás előtt győződjön meg arról, hogy az eredeti EXIF adatokról biztonsági másolatot készített.
 
-4. **Lehetséges egyszerre több bélyegképet hozzáadni?**
-   - Bár az Aspose.Imaging egyetlen bélyegkép beállítását támogatja, több képet is kezelhetsz úgy, hogy egymás után végigmész rajtuk, és mented őket.
+**Lehetséges egyszerre több bélyegképet hozzáadni?**  
+Bár az Aspose.Imaging egyetlen bélyegkép beállítását támogatja, több képet is kezelhetsz úgy, hogy egymás után végigmész rajtuk, és mented őket.
 
-5. **Hol találok további példákat az Aspose.Imaging Java használatára?**
-   - Fedezze fel a [Aspose.Imaging példák](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) átfogó útmutatókért és kódrészletekért.
+**Hol találok további példákat az Aspose.Imaging Java használatára?**  
+Fedezze fel a [Aspose.Imaging példák](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) átfogó útmutatókért és kódrészletekért.
 
 ## Erőforrás
 

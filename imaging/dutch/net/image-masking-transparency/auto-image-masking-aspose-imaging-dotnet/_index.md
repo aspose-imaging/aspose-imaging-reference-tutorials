@@ -150,7 +150,9 @@ U beheerst nu de implementatie van automatische beeldmaskering met Aspose.Imagin
 Ontdek meer functies van Aspose.Imaging, zoals beeldconversie en -manipulatie. Overweeg de integratie ervan in grotere systemen om het volledige potentieel te benutten.
 Klaar om het uit te proberen? Implementeer deze stappen in uw projecten en ervaar de kracht van geautomatiseerde beeldmaskering met Aspose.Imaging voor .NET!
 ## FAQ-sectie
-1. **Wat is het belangrijkste gebruik van automatische beeldmaskering in .NET-toepassingen?**
-   Met automatische beeldmaskering kunt u de voorgrond van de achtergrond scheiden; ideaal voor afbeeldingen van e-commerceproducten.
-2. **Hoe optimaliseer ik de prestaties bij gebruik van Aspose.Imaging voor .NET?**
-   Beheer uw bronnen efficiënt en overweeg parallelle verwerking om meerdere taken tegelijkertijd uit te voeren.
+
+**Wat is het belangrijkste gebruik van automatische beeldmaskering in .NET-toepassingen?**  
+Met automatische beeldmaskering kunt u de voorgrond van de achtergrond scheiden; ideaal voor afbeeldingen van e-commerceproducten.
+
+**Hoe optimaliseer ik de prestaties bij gebruik van Aspose.Imaging voor .NET?**  
+Beheer uw bronnen efficiënt en overweeg parallelle verwerking om meerdere taken tegelijkertijd uit te voeren.

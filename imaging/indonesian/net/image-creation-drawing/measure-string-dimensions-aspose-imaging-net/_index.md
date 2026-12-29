@@ -110,16 +110,22 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengukur dimensi strin
 - Bereksperimenlah dengan berbagai jenis huruf dan ukuran.
 - Integrasikan pengukuran teks ke dalam proyek yang lebih besar yang melibatkan manipulasi gambar atau pembuatan konten dinamis.
 ## Bagian FAQ
-1. **Apa cara terbaik untuk menangani kesalahan pemuatan font?**
-   - Pastikan semua font khusus terpasang dengan benar pada sistem.
-2. **Bagaimana cara mengukur senar multi-garis secara akurat?**
-   - Memanfaatkan `StringFormat` pengaturan seperti spasi dan perataan baris untuk pengukuran yang tepat.
-3. **Apakah Aspose.Imaging cocok untuk gambar beresolusi tinggi?**
-   - Ya, ia mendukung berbagai format dan resolusi gambar secara efisien.
-4. **Bisakah saya menggunakan metode ini dalam aplikasi web?**
-   - Tentu saja! Pastikan lingkungan server dikonfigurasi dengan benar untuk menangani pustaka .NET.
-5. **Apa saja kesalahan umum saat mengukur dimensi teks?**
-   - Lupa membuang objek grafik dapat menyebabkan kebocoran memori; selalu bersihkan sumber daya.
+
+**Apa cara terbaik untuk menangani kesalahan pemuatan font?**  
+Pastikan semua font khusus terpasang dengan benar pada sistem.
+
+**Bagaimana cara mengukur senar multi-garis secara akurat?**  
+Memanfaatkan `StringFormat` pengaturan seperti spasi dan perataan baris untuk pengukuran yang tepat.
+
+**Apakah Aspose.Imaging cocok untuk gambar beresolusi tinggi?**  
+Ya, ia mendukung berbagai format dan resolusi gambar secara efisien.
+
+**Bisakah saya menggunakan metode ini dalam aplikasi web?**  
+Tentu saja! Pastikan lingkungan server dikonfigurasi dengan benar untuk menangani pustaka .NET.
+
+**Apa saja kesalahan umum saat mengukur dimensi teks?**  
+Lupa membuang objek grafik dapat menyebabkan kebocoran memori; selalu bersihkan sumber daya.
+
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/imaging/net/)
 - [Unduh Aspose.Imaging untuk .NET](https://releases.aspose.com/imaging/net/)

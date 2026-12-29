@@ -149,16 +149,20 @@ Bây giờ, bạn hẳn đã hiểu rõ cách nhị phân hóa hình ảnh BMP b
 
 ## Phần Câu hỏi thường gặp
 
-1. **Thuật toán ngưỡng Bradley là gì?**
-   - Đây là kỹ thuật nhị phân hóa cục bộ giúp điều chỉnh ngưỡng dựa trên vùng lân cận pixel để có kết quả tốt hơn.
-2. **Tôi có thể sử dụng Aspose.Imaging với các phiên bản .NET khác không?**
-   - Có, nó hỗ trợ nhiều phiên bản .NET Framework và .NET Core.
-3. **Làm thế nào để xử lý các tập tin hình ảnh lớn một cách hiệu quả?**
-   - Hãy cân nhắc việc xử lý hình ảnh thành nhiều phần nhỏ hơn hoặc tối ưu hóa tài nguyên phần cứng của bạn.
-4. **Có những tùy chọn cấp phép nào cho Aspose.Imaging?**
-   - Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời hoặc mua giấy phép đầy đủ.
-5. **Tôi có thể tìm tài liệu về các tính năng nâng cao ở đâu?**
-   - Thăm nom [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+**Thuật toán ngưỡng Bradley là gì?**  
+Đây là kỹ thuật nhị phân hóa cục bộ giúp điều chỉnh ngưỡng dựa trên vùng lân cận pixel để có kết quả tốt hơn.
+
+**Tôi có thể sử dụng Aspose.Imaging với các phiên bản .NET khác không?**  
+Có, nó hỗ trợ nhiều phiên bản .NET Framework và .NET Core.
+
+**Làm thế nào để xử lý các tập tin hình ảnh lớn một cách hiệu quả?**  
+Hãy cân nhắc việc xử lý hình ảnh thành nhiều phần nhỏ hơn hoặc tối ưu hóa tài nguyên phần cứng của bạn.
+
+**Có những tùy chọn cấp phép nào cho Aspose.Imaging?**  
+Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời hoặc mua giấy phép đầy đủ.
+
+**Tôi có thể tìm tài liệu về các tính năng nâng cao ở đâu?**  
+Thăm nom [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

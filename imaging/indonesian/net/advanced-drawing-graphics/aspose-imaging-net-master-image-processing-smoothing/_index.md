@@ -147,16 +147,21 @@ Dengan menguasai teknik-teknik ini, Anda dapat menyederhanakan alur kerja pemros
 **Langkah Berikutnya**Terapkan solusi ini dalam proyek contoh atau jelajahi fitur tambahan seperti transformasi gambar tingkat lanjut.
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani format gambar yang tidak didukung?**
-   - Gunakan `else` blok untuk melempar pengecualian untuk tipe yang tidak didukung.
-2. **Bisakah saya menerapkan pengaturan rasterisasi khusus?**
-   - Ya, konfigurasikan properti dalam setiap spesifik `RasterizationOptions`.
-3. **Apa perbedaan antara SmoothingMode.AntiAlias dan SmoothingMode.None?**
-   - AntiAlias menghaluskan tepian, meningkatkan kualitas visual, sementara None mempertahankan ketajaman asli.
-4. **Bagaimana cara memperbarui Aspose.Imaging di proyek saya?**
-   - Gunakan perintah manajer paket untuk memperbarui ke versi terbaru.
-5. **Apakah ada cara untuk memproses beberapa direktori secara batch?**
-   - Ya, ulangi melalui direktori dan terapkan logika yang sama secara rekursif.
+
+**Bagaimana cara menangani format gambar yang tidak didukung?**  
+Gunakan `else` blok untuk melempar pengecualian untuk tipe yang tidak didukung.
+
+**Bisakah saya menerapkan pengaturan rasterisasi khusus?**  
+Ya, konfigurasikan properti dalam setiap spesifik `RasterizationOptions`.
+
+**Apa perbedaan antara SmoothingMode.AntiAlias dan SmoothingMode.None?**  
+AntiAlias menghaluskan tepian, meningkatkan kualitas visual, sementara None mempertahankan ketajaman asli.
+
+**Bagaimana cara memperbarui Aspose.Imaging di proyek saya?**  
+Gunakan perintah manajer paket untuk memperbarui ke versi terbaru.
+
+**Apakah ada cara untuk memproses beberapa direktori secara batch?**  
+Ya, ulangi melalui direktori dan terapkan logika yang sama secara rekursif.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/)

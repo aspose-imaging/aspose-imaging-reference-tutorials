@@ -150,20 +150,20 @@ Siap untuk menjelajah lebih jauh? Coba terapkan solusi ini dan lihat bagaimana s
 
 ## Bagian FAQ
 
-1. **Apa itu opasitas PNG, dan mengapa itu penting dalam pengembangan Java?**
-   - Opacity PNG memungkinkan Anda mengelola tingkat transparansi gambar, penting untuk menciptakan grafis menarik secara visual yang terintegrasi mulus dengan latar belakang berbeda.
+**Apa itu opasitas PNG, dan mengapa itu penting dalam pengembangan Java?**  
+Opacity PNG memungkinkan Anda mengelola tingkat transparansi gambar, penting untuk menciptakan grafis menarik secara visual yang terintegrasi mulus dengan latar belakang berbeda.
 
-2. **Bagaimana cara menangani kesalahan saat memuat gambar dengan Aspose.Imaging?**
-   - Gunakan blok try-catch untuk menangkap pengecualian seperti `FileNotFoundException` atau `IOException`memastikan penanganan kesalahan yang kuat dalam aplikasi Anda.
+**Bagaimana cara menangani kesalahan saat memuat gambar dengan Aspose.Imaging?**  
+Gunakan blok try-catch untuk menangkap pengecualian seperti `FileNotFoundException` atau `IOException`memastikan penanganan kesalahan yang kuat dalam aplikasi Anda.
 
-3. **Bisakah saya menggunakan fitur ini dengan format gambar non-PNG?**
-   - Meskipun PNG ideal untuk transparansi, jelajahi format lain yang didukung oleh Aspose.Imaging yang mungkin sesuai dengan kebutuhan berbeda.
+**Bisakah saya menggunakan fitur ini dengan format gambar non-PNG?**  
+Meskipun PNG ideal untuk transparansi, jelajahi format lain yang didukung oleh Aspose.Imaging yang mungkin sesuai dengan kebutuhan berbeda.
 
-4. **Apakah ada dampak kinerja saat memproses gambar besar?**
-   - Ya, gambar yang lebih besar memerlukan lebih banyak memori dan daya pemrosesan; optimalkan dengan menggunakan pengaturan resolusi dan format yang tepat.
+**Apakah ada dampak kinerja saat memproses gambar besar?**  
+Ya, gambar yang lebih besar memerlukan lebih banyak memori dan daya pemrosesan; optimalkan dengan menggunakan pengaturan resolusi dan format yang tepat.
 
-5. **Bagaimana cara memperbarui Aspose.Imaging untuk Java ke versi terbaru?**
-   - Perbarui konfigurasi Maven atau Gradle Anda dengan nomor versi terbaru dari [Aspose merilis halaman](https://releases.aspose.com/imaging/java/).
+**Bagaimana cara memperbarui Aspose.Imaging untuk Java ke versi terbaru?**  
+Perbarui konfigurasi Maven atau Gradle Anda dengan nomor versi terbaru dari [Aspose merilis halaman](https://releases.aspose.com/imaging/java/).
 
 ## Sumber daya
 

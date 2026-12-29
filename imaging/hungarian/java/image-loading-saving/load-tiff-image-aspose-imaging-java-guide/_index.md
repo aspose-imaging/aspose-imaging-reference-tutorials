@@ -169,20 +169,20 @@ Következő lépésként próbálja meg integrálni ezt a funkciót egy meglév�
 
 ## GYIK szekció
 
-1. **Feldolgozhatok 4 GB-nál nagyobb TIFF fájlokat az Aspose.Imaging segítségével?**
-   - Igen, az Aspose.Imaging nagy fájlok hatékony kezelésére lett tervezve.
+**Feldolgozhatok 4 GB-nál nagyobb TIFF fájlokat az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging nagy fájlok hatékony kezelésére lett tervezve.
 
-2. **Vannak-e költségek az Aspose.Imaging használatának?**
-   - Bár a könyvtár ingyenes próbaverziót kínál, a próbaidőszakon túli további használathoz licenc vásárlása szükséges.
+**Vannak-e költségek az Aspose.Imaging használatának?**  
+Bár a könyvtár ingyenes próbaverziót kínál, a próbaidőszakon túli további használathoz licenc vásárlása szükséges.
 
-3. **Hogyan javíthatom ki a TIFF képek betöltésekor fellépő hibákat?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy az összes függőséget megfelelően telepítette. Ellenőrizze, hogy nem történt-e kivétel a végrehajtás során.
+**Hogyan javíthatom ki a TIFF képek betöltésekor fellépő hibákat?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy az összes függőséget megfelelően telepítette. Ellenőrizze, hogy nem történt-e kivétel a végrehajtás során.
 
-4. **Az Aspose.Imaging a TIFF-en kívül más képformátumokat is tud kezelni?**
-   - Abszolút! Az Aspose.Imaging számos képformátumot támogat, beleértve a JPEG, PNG, BMP és egyebeket.
+**Az Aspose.Imaging a TIFF-en kívül más képformátumokat is tud kezelni?**  
+Abszolút! Az Aspose.Imaging számos képformátumot támogat, beleértve a JPEG, PNG, BMP és egyebeket.
 
-5. **Milyen rendszerkövetelmények vannak az Aspose.Imaging használatához Java-ban?**
-   - Kompatibilis JDK szükséges, valamint IDE vagy parancssori eszközök a Java alkalmazások futtatásához.
+**Milyen rendszerkövetelmények vannak az Aspose.Imaging használatához Java-ban?**  
+Kompatibilis JDK szükséges, valamint IDE vagy parancssori eszközök a Java alkalmazások futtatásához.
 
 ## Erőforrás
 

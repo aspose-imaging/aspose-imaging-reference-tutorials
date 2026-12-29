@@ -127,20 +127,20 @@ Bạn đã học cách làm mờ hình ảnh bằng Aspose.Imaging cho .NET, ho�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để khắc phục lỗi tải hình ảnh?**
-   - Đảm bảo đường dẫn tệp chính xác và có thể truy cập được và xác minh rằng tệp không bị hỏng.
+**Làm thế nào để khắc phục lỗi tải hình ảnh?**  
+Đảm bảo đường dẫn tệp chính xác và có thể truy cập được và xác minh rằng tệp không bị hỏng.
 
-2. **Tôi có thể điều chỉnh cường độ mờ một cách linh hoạt không?**
-   - Có, sửa đổi `GaussianBlurFilterOptions` giá trị bán kính để đạt được các hiệu ứng khác nhau.
+**Tôi có thể điều chỉnh cường độ mờ một cách linh hoạt không?**  
+Có, sửa đổi `GaussianBlurFilterOptions` giá trị bán kính để đạt được các hiệu ứng khác nhau.
 
-3. **Aspose.Imaging có phù hợp để xử lý hình ảnh quy mô lớn không?**
-   - Chắc chắn rồi! Nó được thiết kế để mang lại hiệu suất và hiệu quả trong môi trường chuyên nghiệp.
+**Aspose.Imaging có phù hợp để xử lý hình ảnh quy mô lớn không?**  
+Chắc chắn rồi! Nó được thiết kế để mang lại hiệu suất và hiệu quả trong môi trường chuyên nghiệp.
 
-4. **Phải làm sao nếu ứng dụng của tôi bị sập sau khi áp dụng bộ lọc?**
-   - Kiểm tra mức sử dụng bộ nhớ và đảm bảo mọi tài nguyên được xử lý đúng cách sau khi thực hiện thao tác.
+**Phải làm sao nếu ứng dụng của tôi bị sập sau khi áp dụng bộ lọc?**  
+Kiểm tra mức sử dụng bộ nhớ và đảm bảo mọi tài nguyên được xử lý đúng cách sau khi thực hiện thao tác.
 
-5. **Tôi có thể tìm hiểu thêm về các tính năng khác của Aspose.Imaging bằng cách nào?**
-   - Khám phá [tài liệu chính thức](https://reference.aspose.com/imaging/net/) để có hướng dẫn toàn diện về các khả năng bổ sung.
+**Tôi có thể tìm hiểu thêm về các tính năng khác của Aspose.Imaging bằng cách nào?**  
+Khám phá [tài liệu chính thức](https://reference.aspose.com/imaging/net/) để có hướng dẫn toàn diện về các khả năng bổ sung.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

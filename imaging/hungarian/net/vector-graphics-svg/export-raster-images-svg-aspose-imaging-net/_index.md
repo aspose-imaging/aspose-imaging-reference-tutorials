@@ -141,20 +141,21 @@ Megtanultad, hogyan konvertálhatsz raszteres képeket SVG formátumba az Aspose
 Készen áll a megvalósításra? Kezdje el a képek konvertálását még ma!
 
 ## GYIK szekció (H2)
-1. **Milyen fájlformátumok konvertálhatók az Aspose.Imaging for .NET segítségével?**
-   - Különböző formátumok, beleértve a JPEG, PNG, GIF és egyebeket.
 
-2. **Több képet is konvertálhatok egyszerre?**
-   - Igen, a képútvonalak tömbjén keresztüli iterációval, ahogy az az útmutatóban is látható.
+**Milyen fájlformátumok konvertálhatók az Aspose.Imaging for .NET segítségével?**  
+Különböző formátumok, beleértve a JPEG, PNG, GIF és egyebeket.
 
-3. **Van-e képméret- vagy dimenziókorlátozás SVG-be konvertáláskor?**
-   - Általában nem; azonban a teljesítmény csökkenhet a nagyon nagy fájlok esetén.
+**Több képet is konvertálhatok egyszerre?**  
+Igen, a képútvonalak tömbjén keresztüli iterációval, ahogy az az útmutatóban is látható.
 
-4. **Hogyan kezeljem a konvertálás során fellépő hibákat?**
-   - Használj try-catch blokkokat a kivételek észleléséhez és a részletes hibaüzenetek naplózásához a hibaelhárításhoz.
+**Van-e képméret- vagy dimenziókorlátozás SVG-be konvertáláskor?**  
+Általában nem; azonban a teljesítmény csökkenhet a nagyon nagy fájlok esetén.
 
-5. **Az Aspose.Imaging támogatja a kötegelt feldolgozást nagyobb projektek esetén?**
-   - Igen, hatékonyan képes több képet kezelni ciklusban vagy kötegelt feldolgozási beállításban.
+**Hogyan kezeljem a konvertálás során fellépő hibákat?**  
+Használj try-catch blokkokat a kivételek észleléséhez és a részletes hibaüzenetek naplózásához a hibaelhárításhoz.
+
+**Az Aspose.Imaging támogatja a kötegelt feldolgozást nagyobb projektek esetén?**  
+Igen, hatékonyan képes több képet kezelni ciklusban vagy kötegelt feldolgozási beállításban.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/imaging/net/)

@@ -207,20 +207,20 @@ Trong suốt hướng dẫn này, chúng tôi đã khám phá cách cấu hình 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Mục đích của việc thiết lập số bit trên mỗi pixel trong tùy chọn bitmap là gì?**
-   - Nó xác định độ sâu và chất lượng màu, cho phép tạo ra hình ảnh phong phú hơn với độ trong suốt alpha khi đặt thành 32.
+**Mục đích của việc thiết lập số bit trên mỗi pixel trong tùy chọn bitmap là gì?**  
+Nó xác định độ sâu và chất lượng màu, cho phép tạo ra hình ảnh phong phú hơn với độ trong suốt alpha khi đặt thành 32.
 
-2. **Làm thế nào để tối ưu hóa hiệu suất khi vẽ nhiều đường?**
-   - Sử dụng `beginUpdate()` trước khi bắt đầu và `endUpdate()` sau khi hoàn tất thao tác vẽ của bạn.
+**Làm thế nào để tối ưu hóa hiệu suất khi vẽ nhiều đường?**  
+Sử dụng `beginUpdate()` trước khi bắt đầu và `endUpdate()` sau khi hoàn tất thao tác vẽ của bạn.
 
-3. **Ý nghĩa của việc sử dụng nhiều loại cọ khác nhau trong bản vẽ đường nét là gì?**
-   - Cọ vẽ cho phép bạn tùy chỉnh kiểu dáng, chẳng hạn như tô màu đặc hoặc có hoa văn cho các đường nét.
+**Ý nghĩa của việc sử dụng nhiều loại cọ khác nhau trong bản vẽ đường nét là gì?**  
+Cọ vẽ cho phép bạn tùy chỉnh kiểu dáng, chẳng hạn như tô màu đặc hoặc có hoa văn cho các đường nét.
 
-4. **Tôi có thể tích hợp Aspose.Imaging với các thư viện Java khác không?**
-   - Có, nó có thể được tích hợp liền mạch vào các dự án sử dụng các thư viện và framework Java phổ biến.
+**Tôi có thể tích hợp Aspose.Imaging với các thư viện Java khác không?**  
+Có, nó có thể được tích hợp liền mạch vào các dự án sử dụng các thư viện và framework Java phổ biến.
 
-5. **Làm thế nào để khắc phục lỗi khi lưu hình ảnh?**
-   - Đảm bảo thư mục đầu ra được chỉ định chính xác và có thể ghi. Kiểm tra xem có bất kỳ ngoại lệ nào trong quá trình lưu không.
+**Làm thế nào để khắc phục lỗi khi lưu hình ảnh?**  
+Đảm bảo thư mục đầu ra được chỉ định chính xác và có thể ghi. Kiểm tra xem có bất kỳ ngoại lệ nào trong quá trình lưu không.
 
 ## Tài nguyên
 

@@ -160,19 +160,6 @@ Utils.deleteFile(outDir + "output.dxf");
 | **文本显示为块** | 设置 `options.setTextAsLines(true)` 和 `options.setConvertTextBeziers(true)` 以改进文本渲染。 |
 | **内存不足错误** | 增加 JVM 堆大小或将图像分成更小的块处理。 |
 
-## 常见问题章节
-
-1. **我可以将 Aspose.Imaging 与其他文件格式一起使用吗？**  
-   - 可以！Aspose.Imaging 支持除 DXF 之外的数十种光栅和矢量格式。  
-2. **如果我的图像未正确转换怎么办？**  
-   - 再次检查 DXF 选项并确认源图像类型受支持。  
-3. **如何处理大量图像批量？**  
-   - 将示例代码放入循环中，并复用单个 `DxfOptions` 实例以提升性能。  
-4. **我可以转换的图像大小是否有限制？**  
-   - 限制取决于可用的 JVM 内存；对更大的文件分配更多堆空间。  
-5. **我可以进一步自定义 DXF 输出吗？**  
-   - 当然。探索 `DxfOptions` 的其他属性，如 `setExportLayers` 和 `setExportText`。  
-
 ## 常见问答
 
 **问：此方法适用于 PNG 或 JPEG 文件吗？**  
@@ -186,6 +173,21 @@ Utils.deleteFile(outDir + "output.dxf");
 
 **问：每个部署环境是否需要单独的许可证？**  
 答：只要遵守许可条款，一个许可证即可覆盖应用运行的所有环境。
+
+**问: 我可以将 Aspose.Imaging 与其他文件格式一起使用吗？**  
+答: 可以！Aspose.Imaging 支持除 DXF 之外的数十种光栅和矢量格式。  
+
+**问: 如果我的图像未正确转换怎么办？**  
+答: 再次检查 DXF 选项并确认源图像类型受支持。  
+
+**问: 如何处理大量图像批量？**  
+答: 将示例代码放入循环中，并复用单个 `DxfOptions` 实例以提升性能。  
+
+**问: 我可以转换的图像大小是否有限制？**  
+答: 限制取决于可用的 JVM 内存；对更大的文件分配更多堆空间。  
+
+**问: 我可以进一步自定义 DXF 输出吗？**  
+答: 当然。探索 `DxfOptions` 的其他属性，如 `setExportLayers` 和 `setExportText`。  
 
 ## 资源
 

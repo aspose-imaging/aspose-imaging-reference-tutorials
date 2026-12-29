@@ -130,20 +130,20 @@ Gotowy do wdrożenia tego rozwiązania? Zacznij eksperymentować z różnymi typ
 
 ## Sekcja FAQ
 
-1. **Jakie jest główne zastosowanie Aspose.Imaging w Javie?**
-   - Ułatwia złożone zadania przetwarzania obrazu w aplikacjach Java.
+**Jakie jest główne zastosowanie Aspose.Imaging w Javie?**  
+Ułatwia złożone zadania przetwarzania obrazu w aplikacjach Java.
 
-2. **Jak zapewnić kompatybilność różnych formatów obrazów?**
-   - Zastosuj kontrole warunkowe, aby zastosować operacje specyficzne dla formatu, jak pokazano na ilustracji.
+**Jak zapewnić kompatybilność różnych formatów obrazów?**  
+Zastosuj kontrole warunkowe, aby zastosować operacje specyficzne dla formatu, jak pokazano na ilustracji.
 
-3. **Czy mogę zintegrować Aspose.Imaging z usługami w chmurze?**
-   - Tak, można ją połączyć z pamięcią masową w chmurze, aby uzyskać skalowalne rozwiązania.
+**Czy mogę zintegrować Aspose.Imaging z usługami w chmurze?**  
+Tak, można ją połączyć z pamięcią masową w chmurze, aby uzyskać skalowalne rozwiązania.
 
-4. **Jakie są wymagania systemowe dla korzystania z Aspose.Imaging?**
-   - Zestaw Java Development Kit (JDK) i zgodne z nim środowisko IDE.
+**Jakie są wymagania systemowe dla korzystania z Aspose.Imaging?**  
+Zestaw Java Development Kit (JDK) i zgodne z nim środowisko IDE.
 
-5. **Czy jest dostępna pomoc w rozwiązywaniu problemów?**
-   - Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14) po pomoc.
+**Czy jest dostępna pomoc w rozwiązywaniu problemów?**  
+Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14) po pomoc.
 
 ## Zasoby
 

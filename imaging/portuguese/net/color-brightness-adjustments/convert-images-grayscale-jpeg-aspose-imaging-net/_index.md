@@ -137,20 +137,21 @@ Você aprendeu a converter imagens em JPEGs em tons de cinza usando o Aspose.Ima
 Pronto para se aprofundar? Experimente implementar essas técnicas hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Posso converter imagens para outros formatos além de JPEG usando o Aspose.Imaging?**
-   Sim, o Aspose.Imaging suporta vários formatos de imagem, incluindo PNG, BMP, TIFF, etc.
 
-2. **Como lidar com exceções durante a conversão de imagens?**
-   Use blocos try-catch em seu código de processamento de imagem para um gerenciamento de erros mais eficiente.
+**Posso converter imagens para outros formatos além de JPEG usando o Aspose.Imaging?**  
+Sim, o Aspose.Imaging suporta vários formatos de imagem, incluindo PNG, BMP, TIFF, etc.
 
-3. **Quais são os requisitos de sistema para executar o Aspose.Imaging?**
-   Certifique-se de ter o .NET Framework ou o .NET Core instalado com recursos de memória suficientes.
+**Como lidar com exceções durante a conversão de imagens?**  
+Use blocos try-catch em seu código de processamento de imagem para um gerenciamento de erros mais eficiente.
 
-4. **O Aspose.Imaging pode ser usado em um ambiente comercial?**
-   Sim, ele pode ser utilizado em qualquer ambiente de produção após a compra de uma licença.
+**Quais são os requisitos de sistema para executar o Aspose.Imaging?**  
+Certifique-se de ter o .NET Framework ou o .NET Core instalado com recursos de memória suficientes.
 
-5. **Há suporte disponível para solução de problemas com o Aspose.Imaging?**
-   Sim, você pode procurar ajuda do [Fóruns Aspose](https://forum.aspose.com/c/imaging/14).
+**O Aspose.Imaging pode ser usado em um ambiente comercial?**  
+Sim, ele pode ser utilizado em qualquer ambiente de produção após a compra de uma licença.
+
+**Há suporte disponível para solução de problemas com o Aspose.Imaging?**  
+Sim, você pode procurar ajuda do [Fóruns Aspose](https://forum.aspose.com/c/imaging/14).
 
 ## Recursos
 - **Documentação:** https://reference.aspose.com/imaging/net/

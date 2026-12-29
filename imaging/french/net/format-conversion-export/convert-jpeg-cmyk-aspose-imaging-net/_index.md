@@ -115,16 +115,22 @@ Lorsque vous utilisez Aspose.Imaging dans .NET, tenez compte de ces conseils de 
 ## Conclusion
 Tout au long de ce tutoriel, vous avez appris à enregistrer des images JPEG au format CMJN sans perte et à les convertir au format PNG avec Aspose.Imaging pour .NET. Ces compétences sont précieuses pour maintenir la qualité des images sur différentes plateformes et applications. N'hésitez pas à explorer d'autres fonctionnalités avancées d'Aspose.Imaging ou à l'intégrer à d'autres systèmes pour améliorer vos projets.
 ## Section FAQ
-**1. Quel est l’avantage de convertir JPEG en CMJN ?**
+
+**1. Quel est l’avantage de convertir JPEG en CMJN ?**  
 La conversion des images JPEG au format CMJN est essentielle pour les supports imprimés, garantissant la précision des couleurs et une sortie de haute qualité.
-**2. Comment la compression sans perte affecte-t-elle la qualité de l’image ?**
+
+**2. Comment la compression sans perte affecte-t-elle la qualité de l’image ?**  
 La compression sans perte conserve toutes les données d'origine, empêchant toute dégradation de la qualité de l'image lors de la réduction de la taille du fichier.
-**3. Aspose.Imaging peut-il gérer d'autres formats d'image en plus de JPEG et PNG ?**
+
+**3. Aspose.Imaging peut-il gérer d'autres formats d'image en plus de JPEG et PNG ?**  
 Oui, Aspose.Imaging prend en charge une large gamme de formats, notamment TIFF, BMP, GIF, etc.
-**4. Y a-t-il des frais associés à l’utilisation d’Aspose.Imaging pour .NET ?**
+
+**4. Y a-t-il des frais associés à l’utilisation d’Aspose.Imaging pour .NET ?**  
 Bien qu'un essai gratuit soit disponible, une utilisation prolongée peut nécessiter l'achat d'une licence ou l'obtention d'une licence temporaire.
-**5. Où puis-je trouver plus de ressources sur Aspose.Imaging ?**
+
+**5. Où puis-je trouver plus de ressources sur Aspose.Imaging ?**  
 Consultez la documentation officielle et les liens de téléchargement dans la section Ressources pour des conseils complets.
+
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)
 - **Télécharger**: [Téléchargements d'Aspose.Imaging](https://releases.aspose.com/imaging/net/)

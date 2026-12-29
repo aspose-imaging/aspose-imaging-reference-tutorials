@@ -171,20 +171,20 @@ Aspose.Imaging for Java 的功能非常強大，遠遠超出了基本的影像�
 
 ## 常見問題部分
 
-1. **如何有效地處理大型 JPEG 檔案？**
-   - 使用批次並確保足夠的記憶體分配以有效管理資源使用情況。
+**如何有效地處理大型 JPEG 檔案？**  
+使用批次並確保足夠的記憶體分配以有效管理資源使用情況。
 
-2. **Aspose.Imaging 也可以用於 PNG 映像嗎？**
-   - 是的，Aspose.Imaging 支援包括 PNG 在內的多種格式，允許進行多種映像處理。
+**Aspose.Imaging 也可以用於 PNG 映像嗎？**  
+是的，Aspose.Imaging 支援包括 PNG 在內的多種格式，允許進行多種映像處理。
 
-3. **操作 EXIF 資料時常見的陷阱有哪些？**
-   - 確保在覆蓋之前備份原始 EXIF 數據，以防止丟失重要資訊。
+**操作 EXIF 資料時常見的陷阱有哪些？**  
+確保在覆蓋之前備份原始 EXIF 數據，以防止丟失重要資訊。
 
-4. **可以一次新增多個縮圖嗎？**
-   - 雖然 Aspose.Imaging 支援設定單一縮圖，但您可以透過遍歷並按順序儲存來管理多個影像。
+**可以一次新增多個縮圖嗎？**  
+雖然 Aspose.Imaging 支援設定單一縮圖，但您可以透過遍歷並按順序儲存來管理多個影像。
 
-5. **在哪裡可以找到更多使用 Aspose.Imaging Java 的範例？**
-   - 探索 [Aspose.Imaging 範例](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) 以獲得全面的指南和程式碼片段。
+**在哪裡可以找到更多使用 Aspose.Imaging Java 的範例？**  
+探索 [Aspose.Imaging 範例](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) 以獲得全面的指南和程式碼片段。
 
 ## 資源
 

@@ -163,20 +163,20 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng bổ sung như
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Làm thế nào để bắt đầu sử dụng Aspose.Imaging cho Java?**
-- Bắt đầu bằng cách thêm nó dưới dạng phần phụ thuộc bằng Maven hoặc Gradle và tải xuống tệp giấy phép cần thiết từ trang web chính thức của họ.
+**Câu hỏi 1: Làm thế nào để bắt đầu sử dụng Aspose.Imaging cho Java?**  
+Bắt đầu bằng cách thêm nó dưới dạng phần phụ thuộc bằng Maven hoặc Gradle và tải xuống tệp giấy phép cần thiết từ trang web chính thức của họ.
 
-**Câu hỏi 2: Một số vấn đề thường gặp khi lưu trữ hình ảnh là gì?**
-- Đảm bảo rằng bạn có đủ bộ nhớ, đặc biệt là khi xử lý hình ảnh có độ phân giải cao. Bộ nhớ đệm có thể làm tăng đáng kể mức sử dụng bộ nhớ.
+**Câu hỏi 2: Một số vấn đề thường gặp khi lưu trữ hình ảnh là gì?**  
+Đảm bảo rằng bạn có đủ bộ nhớ, đặc biệt là khi xử lý hình ảnh có độ phân giải cao. Bộ nhớ đệm có thể làm tăng đáng kể mức sử dụng bộ nhớ.
 
-**Câu hỏi 3: Tôi có thể sử dụng Aspose.Imaging để xử lý hàng loạt nhiều hình ảnh không?**
-- Có, thư viện hỗ trợ các hoạt động hàng loạt bằng cách lặp lại các bộ sưu tập hình ảnh và áp dụng các chuyển đổi mong muốn hoặc các chiến lược lưu trữ đệm.
+**Câu hỏi 3: Tôi có thể sử dụng Aspose.Imaging để xử lý hàng loạt nhiều hình ảnh không?**  
+Có, thư viện hỗ trợ các hoạt động hàng loạt bằng cách lặp lại các bộ sưu tập hình ảnh và áp dụng các chuyển đổi mong muốn hoặc các chiến lược lưu trữ đệm.
 
-**Câu hỏi 4: Aspose.Imaging có miễn phí sử dụng không?**
-- Bạn có thể tải xuống phiên bản dùng thử với khả năng hạn chế. Để có đầy đủ chức năng, bạn sẽ cần phải mua giấy phép.
+**Câu hỏi 4: Aspose.Imaging có miễn phí sử dụng không?**  
+Bạn có thể tải xuống phiên bản dùng thử với khả năng hạn chế. Để có đầy đủ chức năng, bạn sẽ cần phải mua giấy phép.
 
-**Câu hỏi 5: Làm thế nào để xử lý hình ảnh ở các định dạng khác nhau khi sử dụng Aspose.Imaging?**
-- Thư viện hỗ trợ nhiều định dạng ngay khi cài đặt, cho phép chuyển đổi và thao tác liền mạch bất kể định dạng nguồn.
+**Câu hỏi 5: Làm thế nào để xử lý hình ảnh ở các định dạng khác nhau khi sử dụng Aspose.Imaging?**  
+Thư viện hỗ trợ nhiều định dạng ngay khi cài đặt, cho phép chuyển đổi và thao tác liền mạch bất kể định dạng nguồn.
 
 ## Tài nguyên
 

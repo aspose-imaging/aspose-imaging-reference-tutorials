@@ -148,20 +148,20 @@ Hãy thử áp dụng giải pháp này ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
 
-1. **DICOM là gì?**
-   - DICOM là viết tắt của Digital Imaging and Communications in Medicine (Hình ảnh và truyền thông kỹ thuật số trong y học), một tiêu chuẩn để xử lý, lưu trữ, in ấn và truyền thông tin trong hình ảnh y tế.
+**DICOM là gì?**  
+DICOM là viết tắt của Digital Imaging and Communications in Medicine (Hình ảnh và truyền thông kỹ thuật số trong y học), một tiêu chuẩn để xử lý, lưu trữ, in ấn và truyền thông tin trong hình ảnh y tế.
 
-2. **Làm thế nào để bắt đầu sử dụng Aspose.Imaging cho Java?**
-   - Bắt đầu bằng cách tải xuống thư viện từ trang web chính thức [Trang phát hành Aspose.Imaging](https://releases.aspose.com/imaging/java/) và làm theo hướng dẫn thiết lập được cung cấp ở trên.
+**Làm thế nào để bắt đầu sử dụng Aspose.Imaging cho Java?**  
+Bắt đầu bằng cách tải xuống thư viện từ trang web chính thức [Trang phát hành Aspose.Imaging](https://releases.aspose.com/imaging/java/) và làm theo hướng dẫn thiết lập được cung cấp ở trên.
 
-3. **Tôi có thể xử lý các định dạng hình ảnh khác bằng Aspose.Imaging không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh ngoài DICOM, bao gồm JPEG, PNG, GIF, TIFF, v.v.
+**Tôi có thể xử lý các định dạng hình ảnh khác bằng Aspose.Imaging không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh ngoài DICOM, bao gồm JPEG, PNG, GIF, TIFF, v.v.
 
-4. **Một số vấn đề thường gặp khi tải hình ảnh DICOM là gì?**
-   - Đảm bảo đường dẫn tệp chính xác và bạn có quyền đọc phù hợp đối với tệp DICOM.
+**Một số vấn đề thường gặp khi tải hình ảnh DICOM là gì?**  
+Đảm bảo đường dẫn tệp chính xác và bạn có quyền đọc phù hợp đối với tệp DICOM.
 
-5. **Làm thế nào để tối ưu hóa hiệu suất trong Aspose.Imaging?**
-   - Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và xem xét xử lý nhiều tác vụ cùng lúc để nâng cao hiệu suất.
+**Làm thế nào để tối ưu hóa hiệu suất trong Aspose.Imaging?**  
+Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và xem xét xử lý nhiều tác vụ cùng lúc để nâng cao hiệu suất.
 
 ## Tài nguyên
 

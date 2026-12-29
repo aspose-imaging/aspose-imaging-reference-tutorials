@@ -142,16 +142,21 @@ Du har nu bemästrat tillämpningen av Otsu-tröskelvärdesbinarisering på DICO
 Utforska ytterligare funktioner i Aspose.Imaging för att ytterligare förbättra dina projekt eller integrera lösningen i större arbetsflöden.
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Imaging gratis?**
-   - Ja, en gratis provperiod är tillgänglig. För kommersiellt bruk måste du dock köpa en licens.
-2. **Vilka bildformat stöder Aspose.Imaging?**
-   - Den stöder över 20 bildformat inklusive DICOM, BMP, PNG och fler.
-3. **Stöds .NET Core?**
-   - Ja, Aspose.Imaging är kompatibelt med både .NET Framework och .NET Core.
-4. **Hur hanterar jag stora bilder utan att minnet tar slut?**
-   - Använd Asposes inbyggda minneshanteringstekniker för att optimera prestandan.
-5. **Kan detta integreras i befintliga system?**
-   - Absolut! Aspose.Imaging kan enkelt integreras i olika applikationer, vilket förbättrar dina nuvarande bildbehandlingsmöjligheter.
+
+**Kan jag använda Aspose.Imaging gratis?**  
+Ja, en gratis provperiod är tillgänglig. För kommersiellt bruk måste du dock köpa en licens.
+
+**Vilka bildformat stöder Aspose.Imaging?**  
+Den stöder över 20 bildformat inklusive DICOM, BMP, PNG och fler.
+
+**Stöds .NET Core?**  
+Ja, Aspose.Imaging är kompatibelt med både .NET Framework och .NET Core.
+
+**Hur hanterar jag stora bilder utan att minnet tar slut?**  
+Använd Asposes inbyggda minneshanteringstekniker för att optimera prestandan.
+
+**Kan detta integreras i befintliga system?**  
+Absolut! Aspose.Imaging kan enkelt integreras i olika applikationer, vilket förbättrar dina nuvarande bildbehandlingsmöjligheter.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/imaging/net/)

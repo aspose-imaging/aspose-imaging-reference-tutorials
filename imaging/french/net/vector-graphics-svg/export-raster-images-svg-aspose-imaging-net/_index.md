@@ -141,20 +141,21 @@ Vous avez appris à convertir des images raster en SVG avec Aspose.Imaging pour 
 Prêt à mettre en œuvre ? Commencez à convertir vos images dès aujourd'hui !
 
 ## Section FAQ (H2)
-1. **Quels formats de fichiers peuvent être convertis à l'aide d'Aspose.Imaging pour .NET ?**
-   - Différents formats, notamment JPEG, PNG, GIF, etc.
 
-2. **Puis-je convertir plusieurs images à la fois ?**
-   - Oui, en parcourant un tableau de chemins d’image comme démontré dans le guide.
+**Quels formats de fichiers peuvent être convertis à l'aide d'Aspose.Imaging pour .NET ?**  
+Différents formats, notamment JPEG, PNG, GIF, etc.
 
-3. **Existe-t-il une limite à la taille ou aux dimensions de l'image lors de la conversion en SVG ?**
-   - Généralement non ; cependant, les performances peuvent être affectées avec des fichiers très volumineux.
+**Puis-je convertir plusieurs images à la fois ?**  
+Oui, en parcourant un tableau de chemins d’image comme démontré dans le guide.
 
-4. **Comment gérer les erreurs lors de la conversion ?**
-   - Utilisez les blocs try-catch pour intercepter les exceptions et consigner les messages d'erreur détaillés pour le dépannage.
+**Existe-t-il une limite à la taille ou aux dimensions de l'image lors de la conversion en SVG ?**  
+Généralement non ; cependant, les performances peuvent être affectées avec des fichiers très volumineux.
 
-5. **Aspose.Imaging prend-il en charge le traitement par lots pour les projets plus volumineux ?**
-   - Oui, il peut gérer efficacement plusieurs images dans une configuration de processus en boucle ou par lots.
+**Comment gérer les erreurs lors de la conversion ?**  
+Utilisez les blocs try-catch pour intercepter les exceptions et consigner les messages d'erreur détaillés pour le dépannage.
+
+**Aspose.Imaging prend-il en charge le traitement par lots pour les projets plus volumineux ?**  
+Oui, il peut gérer efficacement plusieurs images dans une configuration de processus en boucle ou par lots.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/imaging/net/)

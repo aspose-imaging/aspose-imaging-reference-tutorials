@@ -15,6 +15,22 @@ weight: 15
 Aspose.Imaging for Java を使用した **wmf を svg に変換する方法** のステップバイステップガイドへようこそ。経験豊富な開発者でも、これから始める方でも、このチュートリアルは変換を迅速かつ確実に実行するために必要なすべてを提供します。
 
 ## よくある質問
+
+**Q: Aspose.Imaging for Java は無料ですか？**  
+A: いいえ、Aspose.Imaging は商用ライブラリです。無料トライアルは[こちら](https://releases.aspose.com/)から取得でき、ライセンスの購入は[こちら](https://purchase.aspose.com/buy)をご検討ください。
+
+**Q: 商用プロジェクトで Aspose.Imaging for Java を使用できますか？**  
+A: はい、有効なライセンスを取得すれば商用プロジェクトで使用できます。
+
+**Q: Aspose.Imaging for Java で変換できる他の画像形式は何ですか？**  
+A: Aspose.Imaging は BMP、JPEG、PNG、TIFF など多数の画像形式をサポートしています。
+
+**Q: Aspose.Imaging のサポート用コミュニティフォーラムはありますか？**  
+A: はい、サポートや議論のためのコミュニティフォーラムは [Aspose.Imaging Forum](https://forum.aspose.com/) にあります。
+
+**Q: Aspose.Imaging for Java と互換性のある Java バージョンは何ですか？**  
+A: Aspose.Imaging for Java は Java 8 以降のバージョンと互換性があります。
+
 - **変換は何を行いますか？** Windows Metafile (WMF) グラフィックをスケーラブルな SVG マークアップに変換します。  
 - **必要なライブラリはどれですか？** Aspose.Imaging for Java（公式サイトからダウンロード可能）。  
 - **ライセンスは必要ですか？** 開発用には無料トライアルで動作しますが、製品環境では商用ライセンスが必要です。  
@@ -91,23 +107,6 @@ image.save("Your Document Directory" + "ConvertWMFMetaFileToSVG_out.svg", new Sv
 - **ファイルが見つかりません** – `dataDir` が正しいフォルダーを指しており、`input.wmf` が存在することを確認してください。  
 - **空の SVG 出力** – ラスタライズオプションが元画像の寸法と一致しているか確認してください。サイズが合わないと空のコンテンツになることがあります。  
 - **ライセンス例外** – 評価用にはトライアルライセンスで動作しますが、製品環境では購入したライセンスが必要です。
-
-## よくある質問
-
-**Q: Aspose.Imaging for Java は無料ですか？**  
-A: いいえ、Aspose.Imaging は商用ライブラリです。無料トライアルは[こちら](https://releases.aspose.com/)から取得でき、ライセンスの購入は[こちら](https://purchase.aspose.com/buy)をご検討ください。
-
-**Q: 商用プロジェクトで Aspose.Imaging for Java を使用できますか？**  
-A: はい、有効なライセンスを取得すれば商用プロジェクトで使用できます。
-
-**Q: Aspose.Imaging for Java で変換できる他の画像形式は何ですか？**  
-A: Aspose.Imaging は BMP、JPEG、PNG、TIFF など多数の画像形式をサポートしています。
-
-**Q: Aspose.Imaging のサポート用コミュニティフォーラムはありますか？**  
-A: はい、サポートや議論のためのコミュニティフォーラムは [Aspose.Imaging Forum](https://forum.aspose.com/) にあります。
-
-**Q: Aspose.Imaging for Java と互換性のある Java バージョンは何ですか？**  
-A: Aspose.Imaging for Java は Java 8 以降のバージョンと互換性があります。
 
 ## まとめ
 

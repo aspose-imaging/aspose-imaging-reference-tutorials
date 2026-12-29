@@ -201,11 +201,14 @@ Tutorial ini memandu Anda dalam mengimplementasikan pemuatan dan penyimpanan gam
 
 ## Bagian FAQ
 
-1. **Apa perbedaan antara peristiwa pemuatan gambar dan penyimpanan kemajuan?**
-   - Peristiwa kemajuan pemuatan gambar melacak pembacaan gambar dari disk, sedangkan peristiwa kemajuan penyimpanan memantau penulisan ke dalam berkas.
-2. **Bagaimana saya dapat menyesuaikan kualitas JPEG selama operasi penyimpanan?**
-   - Ubah `Quality` properti di `JpegOptions` saat menelepon `Save` metode.
-3. **Untuk apa Aspose.Imaging for .NET digunakan?**
-   - Ini adalah pustaka yang hebat untuk berbagai tugas pemrosesan gambar, termasuk konversi format, pengeditan, dan manipulasi metadata.
-4. **Dapatkah saya menggunakan Aspose.Imaging dalam proyek komersial?**
-   - Ya, setelah membeli lisensi. Anda dapat meminta lisensi sementara untuk evaluasi.
+**Apa perbedaan antara peristiwa pemuatan gambar dan penyimpanan kemajuan?**  
+Peristiwa kemajuan pemuatan gambar melacak pembacaan gambar dari disk, sedangkan peristiwa kemajuan penyimpanan memantau penulisan ke dalam berkas.
+
+**Bagaimana saya dapat menyesuaikan kualitas JPEG selama operasi penyimpanan?**  
+Ubah `Quality` properti di `JpegOptions` saat menelepon `Save` metode.
+
+**Untuk apa Aspose.Imaging for .NET digunakan?**  
+Ini adalah pustaka yang hebat untuk berbagai tugas pemrosesan gambar, termasuk konversi format, pengeditan, dan manipulasi metadata.
+
+**Dapatkah saya menggunakan Aspose.Imaging dalam proyek komersial?**  
+Ya, setelah membeli lisensi. Anda dapat meminta lisensi sementara untuk evaluasi.

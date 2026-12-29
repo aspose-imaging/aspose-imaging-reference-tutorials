@@ -143,20 +143,20 @@ Készen állsz arra, hogy a képfeldolgozásodat a következő szintre emeld? Pr
 
 ## GYIK szekció
 
-1. **Mi az a pufferméret-tipp az Aspose.Imaging programban Java-ban?**  
-   Beállítja a memóriakorlátot egy kép betöltésekor, biztosítva a hatékony erőforrás-felhasználást.
-   
-2. **Hogyan alkalmazhatok különböző szűrőket az Aspose.Imaging használatával?**  
-   Fedezze fel a `com.aspose.imaging.imagefilters` csomag a medián szűrésen túlmutató különféle szűrési lehetőségekhez.
+**Mi az a pufferméret-tipp az Aspose.Imaging programban Java-ban?**  
+Beállítja a memóriakorlátot egy kép betöltésekor, biztosítva a hatékony erőforrás-felhasználást.
 
-3. **Használhatom az Aspose.Imaging-et más Java keretrendszerekkel, például a Spring Boot-tal?**  
-   Igen, zökkenőmentesen integrálható a meglévő Java alkalmazásaiba.
+**Hogyan alkalmazhatok különböző szűrőket az Aspose.Imaging használatával?**  
+Fedezze fel a `com.aspose.imaging.imagefilters` csomag a medián szűrésen túlmutató különféle szűrési lehetőségekhez.
 
-4. **Milyen előnyei vannak a medián szűrő használatának a képfeldolgozásban?**  
-   Hatékonyan csökkenti a zajt és simítja a képeket anélkül, hogy jelentősen elmosódnának a szélek.
+**Használhatom az Aspose.Imaging-et más Java keretrendszerekkel, például a Spring Boot-tal?**  
+Igen, zökkenőmentesen integrálható a meglévő Java alkalmazásaiba.
 
-5. **Hol találok további dokumentációt az Aspose.Imaginghez?**  
-   Látogatás [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/) átfogó útmutatókért és API-referenciákért.
+**Milyen előnyei vannak a medián szűrő használatának a képfeldolgozásban?**  
+Hatékonyan csökkenti a zajt és simítja a képeket anélkül, hogy jelentősen elmosódnának a szélek.
+
+**Hol találok további dokumentációt az Aspose.Imaginghez?**  
+Látogatás [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 

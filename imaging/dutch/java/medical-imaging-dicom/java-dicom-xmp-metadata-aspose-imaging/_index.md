@@ -201,20 +201,20 @@ In deze tutorial hebt u geleerd hoe u DICOM-afbeeldingen kunt laden, wijzigen en
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Imaging voor Java?**
-   - Een krachtige bibliotheek waarmee u verschillende afbeeldingsformaten, waaronder DICOM, in Java-toepassingen kunt bewerken.
+**Wat is Aspose.Imaging voor Java?**  
+Een krachtige bibliotheek waarmee u verschillende afbeeldingsformaten, waaronder DICOM, in Java-toepassingen kunt bewerken.
 
-2. **Hoe ga ik aan de slag met Aspose.Imaging voor Java?**
-   - Voeg het toe als afhankelijkheid via Maven of Gradle, download de JAR van hun [releasepagina](https://releases.aspose.com/imaging/java/)en richt uw ontwikkelomgeving dienovereenkomstig in.
+**Hoe ga ik aan de slag met Aspose.Imaging voor Java?**  
+Voeg het toe als afhankelijkheid via Maven of Gradle, download de JAR van hun [releasepagina](https://releases.aspose.com/imaging/java/)en richt uw ontwikkelomgeving dienovereenkomstig in.
 
-3. **Kan ik elk type metadata toevoegen aan DICOM-afbeeldingen?**
-   - Ja, u kunt verschillende typen XMP-metagegevens aanpassen en toevoegen met behulp van de klasse DicomPackage.
+**Kan ik elk type metadata toevoegen aan DICOM-afbeeldingen?**  
+Ja, u kunt verschillende typen XMP-metagegevens aanpassen en toevoegen met behulp van de klasse DicomPackage.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het werken met DICOM-bestanden in Java?**
-   - Compatibiliteit van bestandsindelingen en het garanderen van de juiste verwijdering van afbeeldingsobjecten om geheugenlekken te voorkomen.
+**Wat zijn enkele veelvoorkomende problemen bij het werken met DICOM-bestanden in Java?**  
+Compatibiliteit van bestandsindelingen en het garanderen van de juiste verwijdering van afbeeldingsobjecten om geheugenlekken te voorkomen.
 
-5. **Is Aspose.Imaging voor Java gratis te gebruiken?**
-   - Er is een proefversie beschikbaar, maar voor gebruik in productieomgevingen moet u een licentie aanschaffen. 
+**Is Aspose.Imaging voor Java gratis te gebruiken?**  
+Er is een proefversie beschikbaar, maar voor gebruik in productieomgevingen moet u een licentie aanschaffen. 
 
 ## Bronnen
 

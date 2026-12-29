@@ -191,20 +191,20 @@ Pronti a mettere a frutto le vostre competenze? Provate a implementare queste te
 
 ## Sezione FAQ
 
-1. **Come posso ottenere una licenza di prova gratuita per Aspose.Imaging?**
-   - Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza di valutazione gratuita.
+**Come posso ottenere una licenza di prova gratuita per Aspose.Imaging?**  
+Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza di valutazione gratuita.
 
-2. **Posso disegnare forme personalizzate su immagini DICOM con Aspose.Imaging?**
-   - Sì, puoi creare oggetti grafici personalizzati e definire la tua logica di disegno.
+**Posso disegnare forme personalizzate su immagini DICOM con Aspose.Imaging?**  
+Sì, puoi creare oggetti grafici personalizzati e definire la tua logica di disegno.
 
-3. **Quali sono i requisiti di sistema per utilizzare Aspose.Imaging?**
-   - Per utilizzare Aspose.Imaging in modo efficace è necessario un ambiente .NET compatibile (versione 3.1 o superiore).
+**Quali sono i requisiti di sistema per utilizzare Aspose.Imaging?**  
+Per utilizzare Aspose.Imaging in modo efficace è necessario un ambiente .NET compatibile (versione 3.1 o superiore).
 
-4. **Come posso gestire in modo efficiente file DICOM di grandi dimensioni con Aspose.Imaging?**
-   - Utilizzare metodi di elaborazione asincrona e streaming per gestire meglio l'utilizzo della memoria.
+**Come posso gestire in modo efficiente file DICOM di grandi dimensioni con Aspose.Imaging?**  
+Utilizzare metodi di elaborazione asincrona e streaming per gestire meglio l'utilizzo della memoria.
 
-5. **È possibile integrare Aspose.Imaging con altre librerie di imaging?**
-   - Sì, Aspose.Imaging può essere combinato con altri strumenti di imaging compatibili con .NET per funzionalità migliorate.
+**È possibile integrare Aspose.Imaging con altre librerie di imaging?**  
+Sì, Aspose.Imaging può essere combinato con altri strumenti di imaging compatibili con .NET per funzionalità migliorate.
 
 ## Risorse
 

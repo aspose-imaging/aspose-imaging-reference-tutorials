@@ -131,16 +131,21 @@ for (int pageNum = 0; pageNum < pageNumber; pageNum++) {
 **號召性用語**：在您的專案中實施此解決方案並在社區論壇上分享您的經驗或問題！
 
 ## 常見問題部分
-1. **什麼是 DJVU 檔？**
-   - 一種用於儲存掃描文件的格式，具有高效壓縮和多頁儲存功能。
-2. **我可以一次性將整個 DJVU 文件轉換為 PNG 嗎？**
-   - 是的，透過遍歷所有頁面，如上所示。
-3. **如何調整輸出 PNG 檔案的品質？**
-   - 調整 `PngOptions` 屬性，例如 `CompressionLevel` 和 `ColorType`。
-4. **如果我的應用程式需要處理其他格式（如 PDF 或 TIFF）怎麼辦？**
-   - Aspose.Imaging 支援多種格式，包括 PDF 和 TIFF。
-5. **在哪裡可以找到有關 Aspose.Imaging for .NET 的更詳細文件？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/imaging/net/) 以獲得全面的指南和 API 參考。
+
+**什麼是 DJVU 檔？**  
+一種用於儲存掃描文件的格式，具有高效壓縮和多頁儲存功能。
+
+**我可以一次性將整個 DJVU 文件轉換為 PNG 嗎？**  
+是的，透過遍歷所有頁面，如上所示。
+
+**如何調整輸出 PNG 檔案的品質？**  
+調整 `PngOptions` 屬性，例如 `CompressionLevel` 和 `ColorType`。
+
+**如果我的應用程式需要處理其他格式（如 PDF 或 TIFF）怎麼辦？**  
+Aspose.Imaging 支援多種格式，包括 PDF 和 TIFF。
+
+**在哪裡可以找到有關 Aspose.Imaging for .NET 的更詳細文件？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/imaging/net/) 以獲得全面的指南和 API 參考。
 
 ## 資源
 - **文件**：探索 [Aspose Imaging 文檔](https://reference。aspose.com/imaging/net/).

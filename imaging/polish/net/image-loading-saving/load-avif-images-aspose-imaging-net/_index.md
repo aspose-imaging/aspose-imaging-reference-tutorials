@@ -130,16 +130,20 @@ Teraz wiesz, jak ładować obrazy AVIF za pomocą Aspose.Imaging dla .NET. Ta po
 
 ## Sekcja FAQ
 
-1. **Jaka jest główna zaleta stosowania formatu AVIF w porównaniu z innymi formatami obrazów?**
-   - Format AVIF zapewnia doskonałą kompresję bez utraty jakości, dzięki czemu idealnie nadaje się do zastosowań w sieci.
-2. **Jak efektywnie obsługiwać duże pliki AVIF za pomocą Aspose.Imaging?**
-   - Korzystaj z przetwarzania asynchronicznego i optymalizuj zarządzanie pamięcią, aby efektywnie obsługiwać większe pliki.
-3. **Czy mogę konwertować obrazy AVIF do innych formatów za pomocą Aspose.Imaging?**
-   - Tak, możesz konwertować obrazy AVIF do innych formatów, takich jak JPEG, PNG lub BMP.
-4. **Co powinienem zrobić, jeśli obraz nie załaduje się w mojej aplikacji?**
-   - Sprawdź ścieżkę pliku, upewnij się, że uprawnienia są prawidłowe i zweryfikuj, czy środowisko jest poprawnie skonfigurowane do obsługi plików AVIF.
-5. **Czy Aspose.Imaging nadaje się do zastosowań korporacyjnych?**
-   - Oczywiście! Jego solidny zestaw funkcji sprawia, że jest idealny zarówno do małych projektów, jak i rozwiązań korporacyjnych na dużą skalę.
+**Jaka jest główna zaleta stosowania formatu AVIF w porównaniu z innymi formatami obrazów?**  
+Format AVIF zapewnia doskonałą kompresję bez utraty jakości, dzięki czemu idealnie nadaje się do zastosowań w sieci.
+
+**Jak efektywnie obsługiwać duże pliki AVIF za pomocą Aspose.Imaging?**  
+Korzystaj z przetwarzania asynchronicznego i optymalizuj zarządzanie pamięcią, aby efektywnie obsługiwać większe pliki.
+
+**Czy mogę konwertować obrazy AVIF do innych formatów za pomocą Aspose.Imaging?**  
+Tak, możesz konwertować obrazy AVIF do innych formatów, takich jak JPEG, PNG lub BMP.
+
+**Co powinienem zrobić, jeśli obraz nie załaduje się w mojej aplikacji?**  
+Sprawdź ścieżkę pliku, upewnij się, że uprawnienia są prawidłowe i zweryfikuj, czy środowisko jest poprawnie skonfigurowane do obsługi plików AVIF.
+
+**Czy Aspose.Imaging nadaje się do zastosowań korporacyjnych?**  
+Oczywiście! Jego solidny zestaw funkcji sprawia, że jest idealny zarówno do małych projektów, jak i rozwiązań korporacyjnych na dużą skalę.
 
 ## Zasoby
 

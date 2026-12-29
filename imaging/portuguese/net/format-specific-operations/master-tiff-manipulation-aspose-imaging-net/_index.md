@@ -142,20 +142,20 @@ Explore mais recursos do Aspose.Imaging ou integre-os aos seus projetos existent
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a diferença entre copiar e renomear um arquivo TIFF?**  
-   Copiar cria uma duplicata exata, enquanto renomear fornece um novo nome para melhor organização sem alterar o conteúdo.
+**Qual é a diferença entre copiar e renomear um arquivo TIFF?**  
+Copiar cria uma duplicata exata, enquanto renomear fornece um novo nome para melhor organização sem alterar o conteúdo.
 
-2. **Posso modificar outros formatos de imagem usando o Aspose.Imaging .NET?**  
-   Sim, ele suporta vários formatos, incluindo JPEG, PNG, GIF, BMP e mais.
+**Posso modificar outros formatos de imagem usando o Aspose.Imaging .NET?**  
+Sim, ele suporta vários formatos, incluindo JPEG, PNG, GIF, BMP e mais.
 
-3. **Como posso lidar com arquivos TIFF grandes de forma eficiente?**  
-   Utilize os recursos de gerenciamento de memória do Aspose.Imaging para processar imagens grandes sem consumir recursos excessivos.
+**Como posso lidar com arquivos TIFF grandes de forma eficiente?**  
+Utilize os recursos de gerenciamento de memória do Aspose.Imaging para processar imagens grandes sem consumir recursos excessivos.
 
-4. **Existe uma maneira de processar em lote várias imagens TIFF?**  
-   Sim, implemente loops ou processamento paralelo para manipular lotes de imagens.
+**Existe uma maneira de processar em lote várias imagens TIFF?**  
+Sim, implemente loops ou processamento paralelo para manipular lotes de imagens.
 
-5. **E se eu encontrar erros durante a modificação da imagem?**  
-   Verifique as permissões dos arquivos e certifique-se de que todos os caminhos estejam corretos. Consulte a documentação do Aspose para dicas de solução de problemas.
+**E se eu encontrar erros durante a modificação da imagem?**  
+Verifique as permissões dos arquivos e certifique-se de que todos os caminhos estejam corretos. Consulte a documentação do Aspose para dicas de solução de problemas.
 
 ## Recursos
 - [Documentação do Aspose.Imaging](https://reference.aspose.com/imaging/net/)

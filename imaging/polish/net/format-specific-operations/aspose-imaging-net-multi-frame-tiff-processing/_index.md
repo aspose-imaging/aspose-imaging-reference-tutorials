@@ -145,16 +145,20 @@ Opanowałeś już ładowanie i zapisywanie ramek TIFF za pomocą Aspose.Imaging 
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z dużymi plikami TIFF?**
-   - Podziel obciążenie przetwarzaniem, stosując efektywne techniki zarządzania pamięcią i, jeśli to konieczne, rozważ zastosowanie wielowątkowości.
-2. **Czy mogę użyć tej metody do konwersji klatek TIFF do innych formatów?**
-   - Tak, Aspose.Imaging obsługuje różne formaty obrazów na potrzeby konwersji.
-3. **Jakie są najczęstsze błędy występujące przy ładowaniu pliku TIFF?**
-   - Sprawdź ścieżkę pliku i upewnij się, że plik nie jest uszkodzony lub ma nieobsługiwany format.
-4. **Jak mogę jeszcze bardziej zoptymalizować wydajność?**
-   - Jeśli ma to zastosowanie w Twoim przypadku, korzystaj z buforowanych strumieni i przetwarzaj obrazy równolegle.
-5. **Czy są obsługiwane inne formaty obrazów poza TIFF?**
-   - Oczywiście, Aspose.Imaging obsługuje wiele formatów, takich jak PNG, JPEG, BMP itp.
+**Jak radzić sobie z dużymi plikami TIFF?**  
+Podziel obciążenie przetwarzaniem, stosując efektywne techniki zarządzania pamięcią i, jeśli to konieczne, rozważ zastosowanie wielowątkowości.
+
+**Czy mogę użyć tej metody do konwersji klatek TIFF do innych formatów?**  
+Tak, Aspose.Imaging obsługuje różne formaty obrazów na potrzeby konwersji.
+
+**Jakie są najczęstsze błędy występujące przy ładowaniu pliku TIFF?**  
+Sprawdź ścieżkę pliku i upewnij się, że plik nie jest uszkodzony lub ma nieobsługiwany format.
+
+**Jak mogę jeszcze bardziej zoptymalizować wydajność?**  
+Jeśli ma to zastosowanie w Twoim przypadku, korzystaj z buforowanych strumieni i przetwarzaj obrazy równolegle.
+
+**Czy są obsługiwane inne formaty obrazów poza TIFF?**  
+Oczywiście, Aspose.Imaging obsługuje wiele formatów, takich jak PNG, JPEG, BMP itp.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Imaging .NET Dokumentacja](https://reference.aspose.com/imaging/net/)

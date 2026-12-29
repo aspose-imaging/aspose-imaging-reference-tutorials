@@ -182,20 +182,20 @@ Anda kini telah menguasai cara memuat, memotong berkas EMF, dan mengonversinya k
 
 ## Bagian FAQ
 
-1. **Apa cara terbaik untuk menangani gambar berukuran besar?**
-   - Gunakan teknik manajemen memori yang efisien dan optimalkan pengaturan rasterisasi.
-   
-2. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Imaging Java?**
-   - Daftar melalui situs web mereka [Di Sini](https://purchase.aspose.com/temporary-license/).
+**Apa cara terbaik untuk menangani gambar berukuran besar?**  
+Gunakan teknik manajemen memori yang efisien dan optimalkan pengaturan rasterisasi.
 
-3. **Bisakah Aspose.Imaging menangani format selain EMF dan PNG?**
-   - Ya, ia mendukung berbagai format gambar, termasuk JPEG, TIFF, BMP, dan banyak lagi.
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Imaging Java?**  
+Daftar melalui situs web mereka [Di Sini](https://purchase.aspose.com/temporary-license/).
 
-4. **Apa saja masalah umum saat memotong gambar menggunakan Aspose.Imaging?**
-   - Pastikan nilai pergeseran tidak melebihi dimensi gambar untuk menghindari kesalahan.
+**Bisakah Aspose.Imaging menangani format selain EMF dan PNG?**  
+Ya, ia mendukung berbagai format gambar, termasuk JPEG, TIFF, BMP, dan banyak lagi.
 
-5. **Bagaimana cara mengintegrasikan Aspose.Imaging ke dalam proyek Java yang ada?**
-   - Sertakan ini sebagai dependensi dalam sistem pembangunan Anda (Maven atau Gradle) dan inisialisasikan dengan lisensi yang valid.
+**Apa saja masalah umum saat memotong gambar menggunakan Aspose.Imaging?**  
+Pastikan nilai pergeseran tidak melebihi dimensi gambar untuk menghindari kesalahan.
+
+**Bagaimana cara mengintegrasikan Aspose.Imaging ke dalam proyek Java yang ada?**  
+Sertakan ini sebagai dependensi dalam sistem pembangunan Anda (Maven atau Gradle) dan inisialisasikan dengan lisensi yang valid.
 
 ## Sumber daya
 

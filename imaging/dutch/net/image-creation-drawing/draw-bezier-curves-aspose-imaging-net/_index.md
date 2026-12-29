@@ -153,20 +153,21 @@ Deze handleiding heeft u laten zien hoe u Bézier-curven tekent met Aspose.Imagi
 Klaar om deze vaardigheden toe te passen? Begin vandaag nog met het maken van aangepaste grafische elementen!
 
 ## FAQ-sectie
-**V1: Hoe installeer ik Aspose.Imaging voor .NET?**
-- Installeer via NuGet Package Manager of CLI met behulp van `dotnet add package Aspose.Imaging`.
 
-**Vraag 2: Wat is een Béziercurve en waarom zou je deze gebruiken?**
-- Een Béziercurve zorgt voor vloeiende overgangen tussen punten. Het wordt veel gebruikt in grafisch ontwerp vanwege de precisie.
+**Hoe installeer ik Aspose.Imaging voor .NET?**  
+Installeer via NuGet Package Manager of CLI met behulp van `dotnet add package Aspose.Imaging`.
 
-**V3: Kan ik de kleur van de Bézier-curve veranderen?**
-- Ja, door de `Pen` voorwerp met verschillende kleuren.
+**Wat is een Béziercurve en waarom zou je deze gebruiken?**  
+Een Béziercurve zorgt voor vloeiende overgangen tussen punten. Het wordt veel gebruikt in grafisch ontwerp vanwege de precisie.
 
-**Vraag 4: Wat zijn veelvoorkomende fouten bij het tekenen van curven?**
-- Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden en verkeerd geconfigureerde afbeeldingsopties.
+**Kan ik de kleur van de Bézier-curve veranderen?**  
+Ja, door de `Pen` voorwerp met verschillende kleuren.
 
-**V5: Hoe kan ik meer te weten komen over de functies van Aspose.Imaging?**
-- Ontdek de [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/) voor gedetailleerde inzichten.
+**Wat zijn veelvoorkomende fouten bij het tekenen van curven?**  
+Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden en verkeerd geconfigureerde afbeeldingsopties.
+
+**Hoe kan ik meer te weten komen over de functies van Aspose.Imaging?**  
+Ontdek de [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/) voor gedetailleerde inzichten.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Imaging .NET-referentie](https://reference.aspose.com/imaging/net/)

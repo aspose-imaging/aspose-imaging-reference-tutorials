@@ -153,20 +153,21 @@ Esta guía le ha mostrado cómo dibujar curvas de Bézier con Aspose.Imaging par
 ¿Listo para aplicar estas habilidades? ¡Empieza a crear elementos gráficos personalizados hoy mismo!
 
 ## Sección de preguntas frecuentes
-**P1: ¿Cómo instalo Aspose.Imaging para .NET?**
-- Instalar a través del Administrador de paquetes NuGet o CLI usando `dotnet add package Aspose.Imaging`.
 
-**P2: ¿Qué es una curva de Bézier y por qué utilizarla?**
-- Una curva de Bézier permite transiciones suaves entre puntos. Se usa ampliamente en diseño gráfico para lograr precisión.
+**P1: ¿Cómo instalo Aspose.Imaging para .NET?**  
+Instalar a través del Administrador de paquetes NuGet o CLI usando `dotnet add package Aspose.Imaging`.
 
-**P3: ¿Puedo cambiar el color de la curva de Bézier?**
-- Sí, modificando el `Pen` objeto con diferentes colores.
+**P2: ¿Qué es una curva de Bézier y por qué utilizarla?**  
+Una curva de Bézier permite transiciones suaves entre puntos. Se usa ampliamente en diseño gráfico para lograr precisión.
 
-**P4: ¿Cuáles son los errores comunes al dibujar curvas?**
-- Los problemas comunes incluyen rutas de archivos incorrectas y opciones de imagen mal configuradas.
+**P3: ¿Puedo cambiar el color de la curva de Bézier?**  
+Sí, modificando el `Pen` objeto con diferentes colores.
 
-**P5: ¿Cómo puedo obtener más información sobre las funciones de Aspose.Imaging?**
-- Explora el [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/) Para obtener información detallada.
+**P4: ¿Cuáles son los errores comunes al dibujar curvas?**  
+Los problemas comunes incluyen rutas de archivos incorrectas y opciones de imagen mal configuradas.
+
+**P5: ¿Cómo puedo obtener más información sobre las funciones de Aspose.Imaging?**  
+Explora el [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/) Para obtener información detallada.
 
 ## Recursos
 - **Documentación**: [Referencia de Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

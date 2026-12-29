@@ -150,20 +150,20 @@ Gotowy do rozpoczęcia wdrażania? Zanurz się w świecie przetwarzania obrazu z
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Imaging dla Java?**  
-   Potężna biblioteka do obróbki obrazów w aplikacjach Java.
+**Czym jest Aspose.Imaging dla Java?**  
+Potężna biblioteka do obróbki obrazów w aplikacjach Java.
 
-2. **Jak połączyć więcej niż dwa obrazy?**  
-   Rozszerz logikę rysowania, ładując i pozycjonując dodatkowe obrazy w razie potrzeby.
+**Jak połączyć więcej niż dwa obrazy?**  
+Rozszerz logikę rysowania, ładując i pozycjonując dodatkowe obrazy w razie potrzeby.
 
-3. **Czy mogę używać tego z innymi formatami obrazów?**  
-   Tak, Aspose.Imaging obsługuje inne formaty niż JPEG.
+**Czy mogę używać tego z innymi formatami obrazów?**  
+Tak, Aspose.Imaging obsługuje inne formaty niż JPEG.
 
-4. **Co powinienem zrobić, jeśli moja aplikacja ulegnie awarii z powodu problemów z pamięcią?**  
-   Zapewnij efektywne zarządzanie zasobami, zamykając wszystkie `Image` instancji po przetworzeniu.
+**Co powinienem zrobić, jeśli moja aplikacja ulegnie awarii z powodu problemów z pamięcią?**  
+Zapewnij efektywne zarządzanie zasobami, zamykając wszystkie `Image` instancji po przetworzeniu.
 
-5. **Gdzie mogę znaleźć więcej dokumentacji?**  
-   Odwiedź [Dokumentacja Aspose.Imaging dla Java](https://reference.aspose.com/imaging/java/) aby uzyskać szczegółowe informacje i przykłady.
+**Gdzie mogę znaleźć więcej dokumentacji?**  
+Odwiedź [Dokumentacja Aspose.Imaging dla Java](https://reference.aspose.com/imaging/java/) aby uzyskać szczegółowe informacje i przykłady.
 
 ## Zasoby
 

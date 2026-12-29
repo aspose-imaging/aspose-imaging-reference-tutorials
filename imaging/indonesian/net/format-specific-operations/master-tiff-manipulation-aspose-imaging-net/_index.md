@@ -142,20 +142,20 @@ Jelajahi lebih banyak fitur Aspose.Imaging atau integrasikan kemampuan ini ke da
 
 ## Bagian FAQ
 
-1. **Apa perbedaan antara menyalin dan mengganti nama berkas TIFF?**  
-   Menyalin menciptakan duplikat yang persis, sementara mengganti nama memberikan nama baru untuk pengorganisasian yang lebih baik tanpa mengubah konten.
+**Apa perbedaan antara menyalin dan mengganti nama berkas TIFF?**  
+Menyalin menciptakan duplikat yang persis, sementara mengganti nama memberikan nama baru untuk pengorganisasian yang lebih baik tanpa mengubah konten.
 
-2. **Bisakah saya memodifikasi format gambar lain menggunakan Aspose.Imaging .NET?**  
-   Ya, ia mendukung berbagai format termasuk JPEG, PNG, GIF, BMP, dan banyak lagi.
+**Bisakah saya memodifikasi format gambar lain menggunakan Aspose.Imaging .NET?**  
+Ya, ia mendukung berbagai format termasuk JPEG, PNG, GIF, BMP, dan banyak lagi.
 
-3. **Bagaimana cara menangani file TIFF berukuran besar secara efisien?**  
-   Manfaatkan fitur manajemen memori Aspose.Imaging untuk memproses gambar besar tanpa menghabiskan sumber daya berlebihan.
+**Bagaimana cara menangani file TIFF berukuran besar secara efisien?**  
+Manfaatkan fitur manajemen memori Aspose.Imaging untuk memproses gambar besar tanpa menghabiskan sumber daya berlebihan.
 
-4. **Apakah ada cara untuk memproses beberapa gambar TIFF secara batch?**  
-   Ya, terapkan loop atau pemrosesan paralel untuk menangani kumpulan gambar.
+**Apakah ada cara untuk memproses beberapa gambar TIFF secara batch?**  
+Ya, terapkan loop atau pemrosesan paralel untuk menangani kumpulan gambar.
 
-5. **Bagaimana jika saya menemukan kesalahan selama modifikasi gambar?**  
-   Periksa izin berkas dan pastikan semua jalur sudah benar. Lihat dokumentasi Aspose untuk kiat pemecahan masalah.
+**Bagaimana jika saya menemukan kesalahan selama modifikasi gambar?**  
+Periksa izin berkas dan pastikan semua jalur sudah benar. Lihat dokumentasi Aspose untuk kiat pemecahan masalah.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/)

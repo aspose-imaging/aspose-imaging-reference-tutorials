@@ -156,16 +156,20 @@ Seguir las mejores prácticas garantiza que sus aplicaciones funcionen sin probl
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Imaging para .NET?**
-   - Se utiliza para crear, editar y convertir imágenes mediante programación dentro de aplicaciones .NET.
-2. **¿Cómo instalo Aspose.Imaging en mi proyecto .NET?**
-   - Utilice la CLI de .NET o el Administrador de paquetes con `dotnet add package Aspose.Imaging` o `Install-Package Aspose.Imaging`.
-3. **¿Puedo crear formas personalizadas en imágenes usando Aspose.Imaging?**
-   - Sí, puedes dibujar varias formas como elipses y polígonos utilizando el objeto Gráficos.
-4. **¿Cuáles son los beneficios de utilizar un pincel degradado en el procesamiento de imágenes?**
-   - Los pinceles degradados añaden interés visual y profundidad a los gráficos al combinar los colores suavemente.
-5. **¿Cómo administro las licencias de Aspose.Imaging?**
-   - Obtenga una prueba gratuita, una licencia temporal o compre una licencia completa según sus necesidades.
+**¿Para qué se utiliza Aspose.Imaging para .NET?**  
+Se utiliza para crear, editar y convertir imágenes mediante programación dentro de aplicaciones .NET.
+
+**¿Cómo instalo Aspose.Imaging en mi proyecto .NET?**  
+Utilice la CLI de .NET o el Administrador de paquetes con `dotnet add package Aspose.Imaging` o `Install-Package Aspose.Imaging`.
+
+**¿Puedo crear formas personalizadas en imágenes usando Aspose.Imaging?**  
+Sí, puedes dibujar varias formas como elipses y polígonos utilizando el objeto Gráficos.
+
+**¿Cuáles son los beneficios de utilizar un pincel degradado en el procesamiento de imágenes?**  
+Los pinceles degradados añaden interés visual y profundidad a los gráficos al combinar los colores suavemente.
+
+**¿Cómo administro las licencias de Aspose.Imaging?**  
+Obtenga una prueba gratuita, una licencia temporal o compre una licencia completa según sus necesidades.
 
 ## Recursos
 

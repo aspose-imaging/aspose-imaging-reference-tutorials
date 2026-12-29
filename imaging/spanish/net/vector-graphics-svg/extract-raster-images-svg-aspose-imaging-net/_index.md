@@ -124,11 +124,21 @@ En este tutorial, aprendiste a extraer imágenes rasterizadas de archivos SVG co
 ¿Listo para probarlo? ¡Implementa esta solución en tu próximo proyecto y descubre cómo mejora tu flujo de trabajo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Imaging para .NET?** Es una biblioteca que proporciona capacidades avanzadas de procesamiento de imágenes, incluido el trabajo con archivos SVG.
-2. **¿Puedo utilizar Aspose.Imaging sin comprar una licencia inmediatamente?** Sí, puedes comenzar con una prueba gratuita para evaluar sus funciones.
-3. **¿Es posible extraer imágenes no rasterizadas de SVG usando este método?** Esta implementación específica se centra en imágenes rasterizadas; otros tipos pueden requerir enfoques diferentes.
-4. **¿Cómo puedo manejar archivos SVG grandes de manera eficiente?** Procesarlos en lotes y garantizar que se sigan prácticas eficientes de gestión de memoria.
-5. **¿Puede Aspose.Imaging integrarse sin problemas con proyectos .NET existentes?** Sí, se puede agregar a través de NuGet u otros administradores de paquetes y funciona bien dentro del ecosistema .NET.
+
+**¿Qué es Aspose.Imaging para .NET?**  
+Es una biblioteca que proporciona capacidades avanzadas de procesamiento de imágenes, incluido el trabajo con archivos SVG.
+
+**¿Puedo utilizar Aspose.Imaging sin comprar una licencia inmediatamente?**  
+Sí, puedes comenzar con una prueba gratuita para evaluar sus funciones.
+
+**¿Es posible extraer imágenes no rasterizadas de SVG usando este método?**  
+Esta implementación específica se centra en imágenes rasterizadas; otros tipos pueden requerir enfoques diferentes.
+
+**¿Cómo puedo manejar archivos SVG grandes de manera eficiente?**  
+Procesarlos en lotes y garantizar que se sigan prácticas eficientes de gestión de memoria.
+
+**¿Puede Aspose.Imaging integrarse sin problemas con proyectos .NET existentes?**  
+Sí, se puede agregar a través de NuGet u otros administradores de paquetes y funciona bien dentro del ecosistema .NET.
 
 ## Recursos
 - **Documentación**: [Documentación de imágenes de Aspose](https://reference.aspose.com/imaging/net/)

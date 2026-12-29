@@ -189,20 +189,20 @@ Próbáld ki ezt a megoldást a következő projektedben, hogy lásd, hogyan ala
 
 ## GYIK szekció
 
-1. **Mi az a vágógörbe, és miért fontos?**
-   - vágógörbe meghatározza egy objektum alakját egy képen a pontos szerkesztés vagy kivágás érdekében. Ez elengedhetetlen a grafikai tervezőszoftverekkel való zökkenőmentes integrációhoz.
+**Mi az a vágógörbe, és miért fontos?**  
+vágógörbe meghatározza egy objektum alakját egy képen a pontos szerkesztés vagy kivágás érdekében. Ez elengedhetetlen a grafikai tervezőszoftverekkel való zökkenőmentes integrációhoz.
 
-2. **Hogyan telepíthetem az Aspose.Imaging for .NET-et?**
-   - Az Aspose.Imaging függőségként való hozzáadásához használhatod a .NET CLI-t, a Package Manager Console-t vagy a NuGet felhasználói felületét.
+**Hogyan telepíthetem az Aspose.Imaging for .NET-et?**  
+Az Aspose.Imaging függőségként való hozzáadásához használhatod a .NET CLI-t, a Package Manager Console-t vagy a NuGet felhasználói felületét.
 
-3. **Ki tudok vonni görbéket bármilyen TIFF képből?**
-   - Az elérési utak kinyerhetők, ha léteznek a TIFF fájl elérési út erőforrásaiban. Nem minden kép tartalmazza ezeket az erőforrásokat alapértelmezés szerint.
+**Ki tudok vonni görbéket bármilyen TIFF képből?**  
+Az elérési utak kinyerhetők, ha léteznek a TIFF fájl elérési út erőforrásaiban. Nem minden kép tartalmazza ezeket az erőforrásokat alapértelmezés szerint.
 
-4. **Milyen gyakori problémák merülhetnek fel a vágógörbék létrehozásakor?**
-   - A helytelen koordinátaértékek vagy a rosszul konfigurált elérési útrekordok hibákhoz vezethetnek. Győződjön meg arról, hogy a koordinátái érvényes elérési utat alkotnak.
+**Milyen gyakori problémák merülhetnek fel a vágógörbék létrehozásakor?**  
+A helytelen koordinátaértékek vagy a rosszul konfigurált elérési útrekordok hibákhoz vezethetnek. Győződjön meg arról, hogy a koordinátái érvényes elérési utat alkotnak.
 
-5. **Hogyan optimalizálhatom a teljesítményt az Aspose.Imaging segítségével?**
-   - Hatékonyan kezelje a memóriát, lehetőség szerint aszinkron feldolgozást használjon, és nagy adathalmazok esetén fontolja meg a kötegelt műveleteket.
+**Hogyan optimalizálhatom a teljesítményt az Aspose.Imaging segítségével?**  
+Hatékonyan kezelje a memóriát, lehetőség szerint aszinkron feldolgozást használjon, és nagy adathalmazok esetén fontolja meg a kötegelt műveleteket.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Imaging .NET referencia](https://reference.aspose.com/imaging/net/)

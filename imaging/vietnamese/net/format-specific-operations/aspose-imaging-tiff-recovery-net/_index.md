@@ -188,9 +188,11 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách sử dụng Aspose.
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thiết lập Aspose.Imaging cho .NET?**
-   - Cài đặt nó thông qua NuGet Package Manager hoặc sử dụng .NET CLI với `dotnet add package Aspose.Imaging`.
-2. **Tôi có thể khôi phục bất kỳ loại tệp TIFF nào bị hỏng bằng Aspose.Imaging không?**
-   - Mặc dù Aspose.Imaging rất mạnh mẽ, nhưng hiệu quả của nó có thể khác nhau tùy thuộc vào mức độ và bản chất của lỗi.
-3. **Tôi có cần giấy phép để sử dụng Aspose.Imaging không?**
-   - Cần có giấy phép dùng thử hoặc mua đầy đủ cho các tính năng không phải để đánh giá.
+**Làm thế nào để thiết lập Aspose.Imaging cho .NET?**  
+Cài đặt nó thông qua NuGet Package Manager hoặc sử dụng .NET CLI với `dotnet add package Aspose.Imaging`.
+
+**Tôi có thể khôi phục bất kỳ loại tệp TIFF nào bị hỏng bằng Aspose.Imaging không?**  
+Mặc dù Aspose.Imaging rất mạnh mẽ, nhưng hiệu quả của nó có thể khác nhau tùy thuộc vào mức độ và bản chất của lỗi.
+
+**Tôi có cần giấy phép để sử dụng Aspose.Imaging không?**  
+Cần có giấy phép dùng thử hoặc mua đầy đủ cho các tính năng không phải để đánh giá.

@@ -150,20 +150,20 @@ Uygulamaya hazır mısınız? Sağlanan kod parçacıklarını deneyin ve daha f
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for .NET nedir?**
-   - Geliştiricilerin .NET uygulamaları içerisinde çeşitli formatlardaki görüntüleri düzenlemelerine olanak sağlayan bir kütüphane.
+**Aspose.Imaging for .NET nedir?**  
+Geliştiricilerin .NET uygulamaları içerisinde çeşitli formatlardaki görüntüleri düzenlemelerine olanak sağlayan bir kütüphane.
 
-2. **Lisans olmadan Aspose.Imaging'i kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilir ve ihtiyaç duymanız halinde geçici lisans başvurusunda bulunabilirsiniz.
+**Lisans olmadan Aspose.Imaging'i kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilir ve ihtiyaç duymanız halinde geçici lisans başvurusunda bulunabilirsiniz.
 
-3. **Büyük resim dosyalarını işlerken performansı nasıl optimize edebilirim?**
-   - Verimli kaynak yönetimi kullanın ve toplu işlemler için paralel işlemeyi göz önünde bulundurun.
+**Büyük resim dosyalarını işlerken performansı nasıl optimize edebilirim?**  
+Verimli kaynak yönetimi kullanın ve toplu işlemler için paralel işlemeyi göz önünde bulundurun.
 
-4. **Aspose.Imaging kullanarak CDR dışındaki diğer formatları PNG'ye dönüştürmek mümkün müdür?**
-   - Kesinlikle, Aspose.Imaging JPEG, BMP, TIFF gibi birçok formatı destekler.
+**Aspose.Imaging kullanarak CDR dışındaki diğer formatları PNG'ye dönüştürmek mümkün müdür?**  
+Kesinlikle, Aspose.Imaging JPEG, BMP, TIFF gibi birçok formatı destekler.
 
-5. **Karşılaşabileceğim yaygın sorunlar nelerdir?**
-   - Doğru dosya yollarına sahip olduğunuzdan ve dosya erişim izinleriyle ilgili istisnaları işlediğinizden emin olun.
+**Karşılaşabileceğim yaygın sorunlar nelerdir?**  
+Doğru dosya yollarına sahip olduğunuzdan ve dosya erişim izinleriyle ilgili istisnaları işlediğinizden emin olun.
 
 ## Kaynaklar
 

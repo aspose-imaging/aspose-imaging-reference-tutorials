@@ -131,20 +131,20 @@ image.Save(resultFile, options);
 
 ## 常見問題部分
 
-**1.什麼是Aspose.Imaging for .NET？**
-- 一個允許開發人員在其 .NET 應用程式中處理影像處理任務（包括格式轉換）的函式庫。
+**1.什麼是Aspose.Imaging for .NET？**  
+一個允許開發人員在其 .NET 應用程式中處理影像處理任務（包括格式轉換）的函式庫。
 
-**2. 如何安裝 Aspose.Imaging？**
-- 您可以透過 NuGet 套件管理器或使用 .NET CLI 安裝它 `dotnet add package Aspose。Imaging`.
+**2. 如何安裝 Aspose.Imaging？**  
+您可以透過 NuGet 套件管理器或使用 .NET CLI 安裝它 `dotnet add package Aspose。Imaging`.
 
-**3. 我可以將 BMP 以外的圖片轉換為 PNG 嗎？**
-- 是的，Aspose.Imaging 支援多種影像格式的轉換。
+**3. 我可以將 BMP 以外的圖片轉換為 PNG 嗎？**  
+是的，Aspose.Imaging 支援多種影像格式的轉換。
 
-**4. 在生產中使用 Aspose.Imaging 需要許可證嗎？**
-- 對於商業應用，您將需要購買或臨時許可證。
+**4. 在生產中使用 Aspose.Imaging 需要許可證嗎？**  
+對於商業應用，您將需要購買或臨時許可證。
 
-**5. 使用 Aspose.Imaging 時有哪些常見問題？**
-- 常見問題包括檔案路徑不正確和許可錯誤；確保兩者都正確設定以確保順利運行。
+**5. 使用 Aspose.Imaging 時有哪些常見問題？**  
+常見問題包括檔案路徑不正確和許可錯誤；確保兩者都正確設定以確保順利運行。
 
 ## 資源
 - **文件**： [Aspose.Imaging .NET文檔](https://reference.aspose.com/imaging/net/)

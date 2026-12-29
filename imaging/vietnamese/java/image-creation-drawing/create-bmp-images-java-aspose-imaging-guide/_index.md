@@ -212,20 +212,20 @@ Các bước tiếp theo bao gồm khám phá thêm các tính năng của Aspos
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Imaging là gì?**
-   - Một thư viện mạnh mẽ để chỉnh sửa hình ảnh ở nhiều định dạng khác nhau, bao gồm BMP, PNG và JPEG.
+**Aspose.Imaging là gì?**  
+Một thư viện mạnh mẽ để chỉnh sửa hình ảnh ở nhiều định dạng khác nhau, bao gồm BMP, PNG và JPEG.
 
-2. **Làm thế nào để quản lý các tệp tạm thời trong Java bằng Aspose.Imaging?**
-   - Sử dụng `File.createTempFile` để tạo ra và `deleteOnExit()` để lên lịch xóa.
+**Làm thế nào để quản lý các tệp tạm thời trong Java bằng Aspose.Imaging?**  
+Sử dụng `File.createTempFile` để tạo ra và `deleteOnExit()` để lên lịch xóa.
 
-3. **Aspose.Imaging có thể xử lý hình ảnh lớn một cách hiệu quả không?**
-   - Có, thông qua quản lý bộ nhớ và xử lý luồng được tối ưu hóa.
+**Aspose.Imaging có thể xử lý hình ảnh lớn một cách hiệu quả không?**  
+Có, thông qua quản lý bộ nhớ và xử lý luồng được tối ưu hóa.
 
-4. **Lợi ích của việc sử dụng Aspose.Imaging so với các thư viện khác là gì?**
-   - Hỗ trợ định dạng toàn diện, đầu ra chất lượng cao và dễ dàng tích hợp với các ứng dụng Java.
+**Lợi ích của việc sử dụng Aspose.Imaging so với các thư viện khác là gì?**  
+Hỗ trợ định dạng toàn diện, đầu ra chất lượng cao và dễ dàng tích hợp với các ứng dụng Java.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Imaging cho Java ở đâu?**
-   - Thăm nom [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/) để biết hướng dẫn chi tiết và ví dụ.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Imaging cho Java ở đâu?**  
+Thăm nom [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/) để biết hướng dẫn chi tiết và ví dụ.
 
 ## Tài nguyên
 

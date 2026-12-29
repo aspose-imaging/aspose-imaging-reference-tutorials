@@ -141,20 +141,20 @@ celu dalszej eksploracji rozważ eksperymentowanie z różnymi kombinacjami prof
 
 ## Sekcja FAQ
 
-1. **Czym jest bezstratna kompresja JPEG?**
-   - Metoda kompresji obrazów bez utraty danych i przy zachowaniu oryginalnej jakości.
+**Czym jest bezstratna kompresja JPEG?**  
+Metoda kompresji obrazów bez utraty danych i przy zachowaniu oryginalnej jakości.
 
-2. **Dlaczego warto korzystać z niestandardowych profili RGB i CMYK?**
-   - Aby zapewnić spójność kolorów na różnych urządzeniach i typach mediów.
+**Dlaczego warto korzystać z niestandardowych profili RGB i CMYK?**  
+Aby zapewnić spójność kolorów na różnych urządzeniach i typach mediów.
 
-3. **Jak efektywnie zarządzać dużymi plikami obrazów za pomocą Aspose.Imaging?**
-   - Używaj strumieni pamięci i odpowiednio zarządzaj zasobami, aby obsługiwać duże obrazy bez pogorszenia wydajności.
+**Jak efektywnie zarządzać dużymi plikami obrazów za pomocą Aspose.Imaging?**  
+Używaj strumieni pamięci i odpowiednio zarządzaj zasobami, aby obsługiwać duże obrazy bez pogorszenia wydajności.
 
-4. **Czy tę metodę można stosować do przetwarzania wsadowego?**
-   - Tak, można przechodzić przez wiele obrazów i stosować tę samą logikę w celu wydajnego przetwarzania wsadowego.
+**Czy tę metodę można stosować do przetwarzania wsadowego?**  
+Tak, można przechodzić przez wiele obrazów i stosować tę samą logikę w celu wydajnego przetwarzania wsadowego.
 
-5. **Jakie są najlepsze praktyki konfiguracji Aspose.Imaging w środowisku produkcyjnym?**
-   - Upewnij się, że nabyłeś odpowiednią licencję i skonfigurowałeś właściwą obsługę błędów, aby sprawnie zarządzać wyjątkami.
+**Jakie są najlepsze praktyki konfiguracji Aspose.Imaging w środowisku produkcyjnym?**  
+Upewnij się, że nabyłeś odpowiednią licencję i skonfigurowałeś właściwą obsługę błędów, aby sprawnie zarządzać wyjątkami.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/imaging/net/)

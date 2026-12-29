@@ -150,16 +150,21 @@ apngImage.Save();
 **後續步驟**：嘗試不同的動畫效果或探索 Aspose.Imaging 庫的更多功能。
 
 ## 常見問題部分
-1. **什麼是 APNG？**
-   - 動畫 PNG 支援透明度和流暢的動畫，無需影片檔案。
-2. **如何調整 APNG 中的幀時間？**
-   - 調整 `DefaultFrameTime` 並管理每幀的持續時間，以精確控制動畫速度。
-3. **Aspose.Imaging 可以處理大圖像嗎？**
-   - 是的，但請確保您的系統有足夠的資源以防止效能問題。
-4. **可以製作多幅動畫嗎？**
-   - 雖然本教學重點介紹單一影像，但您可以擴展邏輯以包含來自不同來源的多個影格。
-5. **如何取得 Aspose.Imaging 的許可證？**
-   - 訪問 [Aspose的購買頁面](https://purchase.aspose.com/buy) 以獲得許可選項和支援。
+
+**什麼是 APNG？**  
+動畫 PNG 支援透明度和流暢的動畫，無需影片檔案。
+
+**如何調整 APNG 中的幀時間？**  
+調整 `DefaultFrameTime` 並管理每幀的持續時間，以精確控制動畫速度。
+
+**Aspose.Imaging 可以處理大圖像嗎？**  
+是的，但請確保您的系統有足夠的資源以防止效能問題。
+
+**可以製作多幅動畫嗎？**  
+雖然本教學重點介紹單一影像，但您可以擴展邏輯以包含來自不同來源的多個影格。
+
+**如何取得 Aspose.Imaging 的許可證？**  
+訪問 [Aspose的購買頁面](https://purchase.aspose.com/buy) 以獲得許可選項和支援。
 
 ## 資源
 - **文件**：了解更多信息 [Aspose.Imaging 文檔](https://reference。aspose.com/imaging/net/).

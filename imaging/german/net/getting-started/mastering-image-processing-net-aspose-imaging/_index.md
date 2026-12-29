@@ -161,11 +161,15 @@ Sie beherrschen nun die Grundlagen der Verwendung von Aspose.Imaging für .NET z
 - Entdecken Sie zusätzliche Funktionen von Aspose.Imaging für fortgeschrittenere Anwendungsfälle.
 Bereit, Ihre Fähigkeiten zu erweitern? Tauchen Sie ein in die umfassende [Aspose.Imaging-Dokumentation](https://reference.aspose.com/imaging/net/) für weitere Einblicke und Beispiele.
 ## FAQ-Bereich
-1. **Was ist Aspose.Imaging und warum sollte ich es verwenden?**
-   - Aspose.Imaging bietet eine robuste Bibliothek für die Bildverarbeitung in .NET-Anwendungen und bietet Funktionen wie Formatkonvertierung, Manipulation und Optimierung.
-2. **Wie gehe ich mit Aspose.Imaging mit verschiedenen Dateiformaten um?**
-   - Verwenden Sie bestimmte Klassen (z. B. `OdImage`), um verschiedene Dateitypen entsprechend zu prüfen und zu verarbeiten.
-3. **Kann ich Aspose.Imaging für die Stapelverarbeitung von Bildern verwenden?**
-   - Ja, Sie können das Laden, Verarbeiten und Speichern mehrerer Bilder in einer Schleife oder mithilfe paralleler Aufgaben automatisieren.
-4. **Was sind die Best Practices für die Speicherverwaltung mit Aspose.Imaging?**
-   - Entsorgen Sie Bildobjekte umgehend nach der Verwendung, um Ressourcen freizugeben.
+
+**Was ist Aspose.Imaging und warum sollte ich es verwenden?**  
+Aspose.Imaging bietet eine robuste Bibliothek für die Bildverarbeitung in .NET-Anwendungen und bietet Funktionen wie Formatkonvertierung, Manipulation und Optimierung.
+
+**Wie gehe ich mit Aspose.Imaging mit verschiedenen Dateiformaten um?**  
+Verwenden Sie bestimmte Klassen (z. B. `OdImage`), um verschiedene Dateitypen entsprechend zu prüfen und zu verarbeiten.
+
+**Kann ich Aspose.Imaging für die Stapelverarbeitung von Bildern verwenden?**  
+Ja, Sie können das Laden, Verarbeiten und Speichern mehrerer Bilder in einer Schleife oder mithilfe paralleler Aufgaben automatisieren.
+
+**Was sind die Best Practices für die Speicherverwaltung mit Aspose.Imaging?**  
+Entsorgen Sie Bildobjekte umgehend nach der Verwendung, um Ressourcen freizugeben.

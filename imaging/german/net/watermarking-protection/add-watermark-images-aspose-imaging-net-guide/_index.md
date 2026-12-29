@@ -136,16 +136,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Imaging für .NET Wass
 - Integrieren Sie Wasserzeichen in einen automatisierten Arbeitsablauf.
 
 ## FAQ-Bereich (H2)
-1. **Kann ich für Wasserzeichen eine benutzerdefinierte Schriftart verwenden?**
-   - Ja, stellen Sie sicher, dass die benutzerdefinierte Schriftart auf Ihrem Computer installiert ist, um Fehler beim Rendern zu vermeiden.
-2. **Wie ändere ich die Deckkraft meines Wasserzeichens?**
-   - Passen Sie die `Opacity` Eigentum der `SolidBrush` Objekt, das beim Zeichnen von Text verwendet wird.
-3. **Ist es möglich, anstelle von Text ein Logo als Wasserzeichen hinzuzufügen?**
-   - Verwenden Sie unbedingt ein Bild für Ihr Wasserzeichen, indem Sie es laden und mithilfe von Grafikoperationen auf Ihrem Hauptbild platzieren.
-4. **Kann ich Wasserzeichen auf mehrere Bilder gleichzeitig anwenden?**
-   - Ja, durchlaufen Sie ein Verzeichnis mit Bildern und wenden Sie bei jeder Iteration dieselbe Logik an.
-5. **Was soll ich tun, wenn mein Wasserzeichen verzerrt erscheint?**
-   - Überprüfen Sie die DPI-Einstellungen oder verwenden Sie vektorbasierte Schriftarten für eine klarere Darstellung bei unterschiedlichen Bildgrößen.
+
+**Kann ich für Wasserzeichen eine benutzerdefinierte Schriftart verwenden?**  
+Ja, stellen Sie sicher, dass die benutzerdefinierte Schriftart auf Ihrem Computer installiert ist, um Fehler beim Rendern zu vermeiden.
+
+**Wie ändere ich die Deckkraft meines Wasserzeichens?**  
+Passen Sie die `Opacity` Eigentum der `SolidBrush` Objekt, das beim Zeichnen von Text verwendet wird.
+
+**Ist es möglich, anstelle von Text ein Logo als Wasserzeichen hinzuzufügen?**  
+Verwenden Sie unbedingt ein Bild für Ihr Wasserzeichen, indem Sie es laden und mithilfe von Grafikoperationen auf Ihrem Hauptbild platzieren.
+
+**Kann ich Wasserzeichen auf mehrere Bilder gleichzeitig anwenden?**  
+Ja, durchlaufen Sie ein Verzeichnis mit Bildern und wenden Sie bei jeder Iteration dieselbe Logik an.
+
+**Was soll ich tun, wenn mein Wasserzeichen verzerrt erscheint?**  
+Überprüfen Sie die DPI-Einstellungen oder verwenden Sie vektorbasierte Schriftarten für eine klarere Darstellung bei unterschiedlichen Bildgrößen.
 
 ## Ressourcen
 - [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/net/)

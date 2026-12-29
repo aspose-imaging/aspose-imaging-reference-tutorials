@@ -176,20 +176,20 @@ Készen áll a megoldás bevezetésére? Próbálja ki, és nézze meg, hogyan s
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a nagy DICOM fájlokat?**
-   - Használjon hatékony memóriakezelési technikákat, és fontolja meg a feldolgozás kisebb feladatokra bontását.
+**Hogyan kezeljem a nagy DICOM fájlokat?**  
+Használjon hatékony memóriakezelési technikákat, és fontolja meg a feldolgozás kisebb feladatokra bontását.
 
-2. **Módosíthatok más képtulajdonságokat az Aspose.Imaging segítségével?**
-   - Igen, módosíthatod a fényerőt, a kontrasztot és alkalmazhatsz szűrőket.
+**Módosíthatok más képtulajdonságokat az Aspose.Imaging segítségével?**  
+Igen, módosíthatod a fényerőt, a kontrasztot és alkalmazhatsz szűrőket.
 
-3. **Melyek az Aspose.Imaging vállalati rendszerekbe való integrálásának legjobb gyakorlatai?**
-   - Biztosítson robusztus hibakezelést, optimalizálja a teljesítményt, és rendszeresen frissítsen a legújabb könyvtárverziókra.
+**Melyek az Aspose.Imaging vállalati rendszerekbe való integrálásának legjobb gyakorlatai?**  
+Biztosítson robusztus hibakezelést, optimalizálja a teljesítményt, és rendszeresen frissítsen a legújabb könyvtárverziókra.
 
-4. **Vannak licencköltségek az Aspose.Imaging használatához?**
-   - Bár elérhető egy ingyenes próbaverzió, érdemes lehet licencet vásárolni a szélesebb körű használathoz.
+**Vannak licencköltségek az Aspose.Imaging használatához?**  
+Bár elérhető egy ingyenes próbaverzió, érdemes lehet licencet vásárolni a szélesebb körű használathoz.
 
-5. **Hogyan oldhatom meg a képbetöltéssel kapcsolatos gyakori problémákat?**
-   - Ellenőrizze a fájlelérési utakat, gondoskodjon a fájlformátumok helyességéről, és keressen kivételeket a betöltési folyamat során.
+**Hogyan oldhatom meg a képbetöltéssel kapcsolatos gyakori problémákat?**  
+Ellenőrizze a fájlelérési utakat, gondoskodjon a fájlformátumok helyességéről, és keressen kivételeket a betöltési folyamat során.
 
 ## Erőforrás
 

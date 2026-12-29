@@ -158,23 +158,6 @@ image.save(outFileName, new PngOptions() {
 | *라이선스가 적용되지 않음* | 라이선스 파일 경로를 확인하고, 이미지 호출 전에 `License` 클래스를 초기화했는지 점검하세요. |
 | *OutOfMemoryError* | 파일을 순차적으로 처리하고 JVM 힙 크기(`-Xmx`)를 늘리는 것을 고려하세요. |
 
-## FAQ 섹션
-
-1. **Aspose.Imaging 임시 라이선스는 어떻게 얻나요?**  
-   - [temporary license page](https://purchase.aspose.com/temporary-license/)에서 신청하면 됩니다.
-
-2. **Aspose.Imaging을 사용해 대량 이미지 변환이 가능한가요?**  
-   - 네, ODG 파일이 들어 있는 디렉터리를 순회하면서 동일한 변환 로직을 적용하면 됩니다.
-
-3. **PNG 출력 품질이 기대에 못 미치면 어떻게 해야 하나요?**  
-   - 래스터화 설정(페이지 크기, DPI)을 검토하고 원본 차원에 맞게 조정하세요.
-
-4. **Aspose.Imaging for Java는 무료인가요?**  
-   - 체험 버전은 제공되지만, 전체 기능 및 프로덕션 사용을 위해서는 라이선스가 필요합니다.
-
-5. **Aspose.Imaging에 대한 추가 문서는 어디서 찾을 수 있나요?**  
-   - [Aspose Documentation](https://reference.aspose.com/imaging/java/)에서 포괄적인 가이드와 API 레퍼런스를 확인할 수 있습니다.
-
 ## 추가 자주 묻는 질문
 
 **Q: Maven 프로젝트에서 Gradle 없이 이 코드를 사용할 수 있나요?**  
@@ -191,6 +174,21 @@ A: 디렉터리 내 파일을 순회하면서 로드, 래스터화, 저장 로�
 
 **Q: 이 튜토리얼은 어떤 버전에서 테스트했나요?**  
 A: Aspose.Imaging for Java 25.5 버전에서 테스트되었습니다.
+
+**Q: Aspose.Imaging 임시 라이선스는 어떻게 얻나요?**  
+A: [temporary license page](https://purchase.aspose.com/temporary-license/)에서 신청하면 됩니다.
+
+**Q: Aspose.Imaging을 사용해 대량 이미지 변환이 가능한가요?**  
+A: 네, ODG 파일이 들어 있는 디렉터리를 순회하면서 동일한 변환 로직을 적용하면 됩니다.
+
+**Q: PNG 출력 품질이 기대에 못 미치면 어떻게 해야 하나요?**  
+A: 래스터화 설정(페이지 크기, DPI)을 검토하고 원본 차원에 맞게 조정하세요.
+
+**Q: Aspose.Imaging for Java는 무료인가요?**  
+A: 체험 버전은 제공되지만, 전체 기능 및 프로덕션 사용을 위해서는 라이선스가 필요합니다.
+
+**Q: Aspose.Imaging에 대한 추가 문서는 어디서 찾을 수 있나요?**  
+A: [Aspose Documentation](https://reference.aspose.com/imaging/java/)에서 포괄적인 가이드와 API 레퍼런스를 확인할 수 있습니다.
 
 ## 리소스
 

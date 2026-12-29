@@ -167,20 +167,20 @@ Fedezze fel az Aspose.Imaging által kínált további funkciókat, például a 
 
 ## GYIK szekció
 
-1. **Milyen előnyei vannak a WMF PNG-vé konvertálásának?**
-   - A PNG veszteségmentes tömörítést kínál, és széles körben támogatott a platformokon, így ideális webes használatra.
-   
-2. **Testreszabhatom a raszterizálási beállításokat?**
-   - Igen, az Aspose.Imaging különféle lehetőségeket kínál a raszterizációs paraméterek finomhangolására.
+**Milyen előnyei vannak a WMF PNG-vé konvertálásának?**  
+A PNG veszteségmentes tömörítést kínál, és széles körben támogatott a platformokon, így ideális webes használatra.
 
-3. **Van-e korlátozás a kép méretére vagy felbontására a konvertálás során?**
-   - Bár az Aspose.Imaging hatékonyan kezeli a nagy képeket, győződjön meg arról, hogy a rendszere elegendő erőforrással rendelkezik a nagy felbontású konverziókhoz.
-   
-4. **Hogyan kezeljem a kivételeket az átalakítás során?**
-   - Implementáljon megfelelő try-catch blokkokat a potenciális IOException-ök és egyéb kivételek kezelésére.
+**Testreszabhatom a raszterizálási beállításokat?**  
+Igen, az Aspose.Imaging különféle lehetőségeket kínál a raszterizációs paraméterek finomhangolására.
 
-5. **Automatizálható ez a folyamat kötegelt módban?**
-   - Természetesen! Létrehozhatsz szkripteket vagy alkalmazásokat, amelyek végighaladnak a könyvtárakon az átalakítási folyamat automatizálása érdekében.
+**Van-e korlátozás a kép méretére vagy felbontására a konvertálás során?**  
+Bár az Aspose.Imaging hatékonyan kezeli a nagy képeket, győződjön meg arról, hogy a rendszere elegendő erőforrással rendelkezik a nagy felbontású konverziókhoz.
+
+**Hogyan kezeljem a kivételeket az átalakítás során?**  
+Implementáljon megfelelő try-catch blokkokat a potenciális IOException-ök és egyéb kivételek kezelésére.
+
+**Automatizálható ez a folyamat kötegelt módban?**  
+Természetesen! Létrehozhatsz szkripteket vagy alkalmazásokat, amelyek végighaladnak a könyvtárakon az átalakítási folyamat automatizálása érdekében.
 
 ## Erőforrás
 

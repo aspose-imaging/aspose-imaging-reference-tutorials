@@ -169,20 +169,20 @@ Gotowy pójść o krok dalej? Spróbuj wdrożyć te techniki w swoich projektach
 
 ## Sekcja FAQ
 
-1. **Czym są dane EXIF?**
-   - Metadane EXIF (Exchangeable Image File Format) obejmują ustawienia aparatu, informacje o orientacji i inne informacje mające kluczowe znaczenie dla automatycznego obracania zdjęć.
+**Czym są dane EXIF?**  
+Metadane EXIF (Exchangeable Image File Format) obejmują ustawienia aparatu, informacje o orientacji i inne informacje mające kluczowe znaczenie dla automatycznego obracania zdjęć.
 
-2. **Czy mogę używać Aspose.Imaging z .NET Core?**
-   - Tak, Aspose.Imaging bezproblemowo obsługuje aplikacje .NET Core.
+**Czy mogę używać Aspose.Imaging z .NET Core?**  
+Tak, Aspose.Imaging bezproblemowo obsługuje aplikacje .NET Core.
 
-3. **Jak sobie poradzić z brakującymi danymi EXIF?**
-   - Wprowadź domyślną logikę orientacji lub poproś użytkowników o ręczną korektę obrazu.
+**Jak sobie poradzić z brakującymi danymi EXIF?**  
+Wprowadź domyślną logikę orientacji lub poproś użytkowników o ręczną korektę obrazu.
 
-4. **Czy automatyczne obracanie dużych obrazów ma wpływ na wydajność?**
-   - Aby uzyskać optymalną wydajność, należy rozważyć przetwarzanie wsadowe i wykorzystanie metod asynchronicznych.
+**Czy automatyczne obracanie dużych obrazów ma wpływ na wydajność?**  
+Aby uzyskać optymalną wydajność, należy rozważyć przetwarzanie wsadowe i wykorzystanie metod asynchronicznych.
 
-5. **Czy Aspose.Imaging można używać w zastosowaniach komercyjnych?**
-   - Tak, ale upewnij się, że posiadasz odpowiednią licencję, dostosowaną do Twoich potrzeb.
+**Czy Aspose.Imaging można używać w zastosowaniach komercyjnych?**  
+Tak, ale upewnij się, że posiadasz odpowiednią licencję, dostosowaną do Twoich potrzeb.
 
 ## Zasoby
 

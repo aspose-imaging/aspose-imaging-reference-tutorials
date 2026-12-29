@@ -189,16 +189,20 @@ Uygulamanızın yeteneklerini daha da geliştirmek için Aspose.Imaging'in diğe
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging .NET nedir?**
-   - .NET uygulamaları içerisinde çeşitli görüntü işleme görevlerini yönetmek için güçlü bir kütüphane.
-2. **Görüntü dönüştürme sırasında oluşan hataları nasıl düzeltebilirim?**
-   - İstisnaları etkili bir şekilde yakalamak ve yönetmek için kritik bölümlerin etrafına try-catch blokları uygulayın.
-3. **Birden fazla resmi aynı anda dönüştürebilir miyim?**
-   - Evet, ayrı iş parçacıklarını yöneterek veya asenkron yöntemleri kullanarak birden fazla görüntüyü aynı anda işleyebilirsiniz.
-4. **Aspose.Imaging'i çalıştırmak için sistem gereksinimleri nelerdir?**
-   - Aspose.Imaging ile uyumluluk için makinenizde .NET Framework 4.6.1+ sürümünün yüklü olduğundan emin olun.
-5. **Aspose.Imaging'in daha yeni bir sürümüne nasıl yükseltebilirim?**
-   - En son sürüme güncellemek için Visual Studio'daki NuGet Paket Yöneticisini kullanın.
+**Aspose.Imaging .NET nedir?**  
+.NET uygulamaları içerisinde çeşitli görüntü işleme görevlerini yönetmek için güçlü bir kütüphane.
+
+**Görüntü dönüştürme sırasında oluşan hataları nasıl düzeltebilirim?**  
+İstisnaları etkili bir şekilde yakalamak ve yönetmek için kritik bölümlerin etrafına try-catch blokları uygulayın.
+
+**Birden fazla resmi aynı anda dönüştürebilir miyim?**  
+Evet, ayrı iş parçacıklarını yöneterek veya asenkron yöntemleri kullanarak birden fazla görüntüyü aynı anda işleyebilirsiniz.
+
+**Aspose.Imaging'i çalıştırmak için sistem gereksinimleri nelerdir?**  
+Aspose.Imaging ile uyumluluk için makinenizde .NET Framework 4.6.1+ sürümünün yüklü olduğundan emin olun.
+
+**Aspose.Imaging'in daha yeni bir sürümüne nasıl yükseltebilirim?**  
+En son sürüme güncellemek için Visual Studio'daki NuGet Paket Yöneticisini kullanın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/imaging/net/)

@@ -128,20 +128,20 @@ Försök att implementera den här lösningen i dina projekt idag!
 
 ## FAQ-sektion
 
-1. **Vad är dataåterställningsläge?**
-   - Det är ett alternativ för att ange hur Aspose.Imaging försöker återställa skadad bilddata.
+**Vad är dataåterställningsläge?**  
+Det är ett alternativ för att ange hur Aspose.Imaging försöker återställa skadad bilddata.
 
-2. **Kan jag använda andra bakgrundsfärger?**
-   - Ja, vilken färg som helst från `Color` klassen kan användas som en `DataBackgroundColor`.
+**Kan jag använda andra bakgrundsfärger?**  
+Ja, vilken färg som helst från `Color` klassen kan användas som en `DataBackgroundColor`.
 
-3. **Hur hanterar Aspose.Imaging irreparabelt skadade filer?**
-   - Den gör sitt bästa men kanske inte återställer alla detaljer om korruptionen är allvarlig.
+**Hur hanterar Aspose.Imaging irreparabelt skadade filer?**  
+Den gör sitt bästa men kanske inte återställer alla detaljer om korruptionen är allvarlig.
 
-4. **Finns det stöd för andra bildformat?**
-   - Ja, Aspose.Imaging stöder flera format som JPEG, PNG och mer.
+**Finns det stöd för andra bildformat?**  
+Ja, Aspose.Imaging stöder flera format som JPEG, PNG och mer.
 
-5. **Var kan jag hitta ytterligare resurser om Aspose.Imaging?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/imaging/java/) eller utforska nedladdningssektionen på [Aspose släppsida](https://releases.aspose.com/imaging/java/).
+**Var kan jag hitta ytterligare resurser om Aspose.Imaging?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/imaging/java/) eller utforska nedladdningssektionen på [Aspose släppsida](https://releases.aspose.com/imaging/java/).
 
 ## Resurser
 

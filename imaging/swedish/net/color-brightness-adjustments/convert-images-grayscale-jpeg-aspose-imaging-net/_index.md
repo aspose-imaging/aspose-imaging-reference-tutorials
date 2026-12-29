@@ -137,20 +137,21 @@ Du har lärt dig hur man konverterar bilder till gråskaliga JPEG-filer med Aspo
 Redo att dyka djupare? Försök att implementera dessa tekniker idag!
 
 ## FAQ-sektion
-1. **Kan jag konvertera bilder till andra format än JPEG med Aspose.Imaging?**
-   Ja, Aspose.Imaging stöder olika bildformat inklusive PNG, BMP, TIFF, etc.
 
-2. **Hur hanterar jag undantag under bildkonvertering?**
-   Använd try-catch-block runt din bildbehandlingskod för smidig felhantering.
+**Kan jag konvertera bilder till andra format än JPEG med Aspose.Imaging?**  
+Ja, Aspose.Imaging stöder olika bildformat inklusive PNG, BMP, TIFF, etc.
 
-3. **Vilka är systemkraven för att köra Aspose.Imaging?**
-   Se till att du har .NET Framework eller .NET Core installerat med tillräckligt med minnesresurser.
+**Hur hanterar jag undantag under bildkonvertering?**  
+Använd try-catch-block runt din bildbehandlingskod för smidig felhantering.
 
-4. **Kan Aspose.Imaging användas i en kommersiell miljö?**
-   Ja, den kan användas i vilken produktionsmiljö som helst efter att en licens har köpts.
+**Vilka är systemkraven för att köra Aspose.Imaging?**  
+Se till att du har .NET Framework eller .NET Core installerat med tillräckligt med minnesresurser.
 
-5. **Finns det support tillgänglig för felsökning av problem med Aspose.Imaging?**
-   Ja, du kan söka hjälp från [Aspose-forum](https://forum.aspose.com/c/imaging/14).
+**Kan Aspose.Imaging användas i en kommersiell miljö?**  
+Ja, den kan användas i vilken produktionsmiljö som helst efter att en licens har köpts.
+
+**Finns det support tillgänglig för felsökning av problem med Aspose.Imaging?**  
+Ja, du kan söka hjälp från [Aspose-forum](https://forum.aspose.com/c/imaging/14).
 
 ## Resurser
 - **Dokumentation:** https://reference.aspose.com/imaging/net/

@@ -161,16 +161,20 @@ Most már elsajátítottad a JPEG képek betöltését és az EXIF címkéik kin
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem az EXIF adatok nélküli képeket?**
-   - Mindenképpen ellenőrizze, hogy `exif` null értékű a tulajdonságainak elérése előtt, hogy elkerülje a kivételeket.
-2. **Ki tudok nyerni más típusú metaadatokat az Aspose.Imaging segítségével?**
-   - Igen, az Aspose.Imaging az EXIF-en kívül számos más metaadat-formátumot is támogat.
-3. **Lehetséges módosítani a JPEG képek EXIF adatait?**
-   - Természetesen! Szerkesztheted és mentheted a változtatásokat vissza a képfájlba.
-4. **Milyen gyakori hibák fordulnak elő az Aspose.Imaging for .NET használatakor?**
-   - Gyakori problémák közé tartoznak a hiányzó licencek, a helytelen elérési utak vagy az elavult könyvtárverziók használata.
-5. **Hogyan biztosíthatom a kompatibilitást a különböző képformátumok között?**
-   - Használj speciális osztályokat, mint például `JpegImage` JPEG-specifikus műveletekhez, és hasonló osztályok vizsgálata az Aspose.Imaging által támogatott más formátumokhoz.
+**Hogyan kezelhetem az EXIF adatok nélküli képeket?**  
+Mindenképpen ellenőrizze, hogy `exif` null értékű a tulajdonságainak elérése előtt, hogy elkerülje a kivételeket.
+
+**Ki tudok nyerni más típusú metaadatokat az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging az EXIF-en kívül számos más metaadat-formátumot is támogat.
+
+**Lehetséges módosítani a JPEG képek EXIF adatait?**  
+Természetesen! Szerkesztheted és mentheted a változtatásokat vissza a képfájlba.
+
+**Milyen gyakori hibák fordulnak elő az Aspose.Imaging for .NET használatakor?**  
+Gyakori problémák közé tartoznak a hiányzó licencek, a helytelen elérési utak vagy az elavult könyvtárverziók használata.
+
+**Hogyan biztosíthatom a kompatibilitást a különböző képformátumok között?**  
+Használj speciális osztályokat, mint például `JpegImage` JPEG-specifikus műveletekhez, és hasonló osztályok vizsgálata az Aspose.Imaging által támogatott más formátumokhoz.
 
 ## Erőforrás
 - [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/)

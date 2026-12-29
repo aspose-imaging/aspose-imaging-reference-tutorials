@@ -129,16 +129,21 @@ Anda telah mempelajari cara mengonversi gambar CMX ke PNG menggunakan Aspose.Ima
 Siap untuk mencobanya sendiri? Terapkan langkah-langkah ini dalam proyek Anda dan lihat hasilnya!
 
 ## Bagian FAQ
-1. **Bisakah saya mengonversi format gambar lain menggunakan Aspose.Imaging?**
-   - Ya, Aspose.Imaging mendukung berbagai format gambar untuk konversi.
-2. **Bagaimana cara menangani gambar besar tanpa kehabisan memori?**
-   - Memanfaatkan teknik manajemen memori yang efisien dan memproses gambar dalam kelompok yang dapat dikelola.
-3. **Apa keuntungan mengonversi CMX ke PNG?**
-   - PNG menawarkan dukungan kompresi dan transparansi yang lebih baik, membuatnya ideal untuk penggunaan web.
-4. **Dapatkah saya mengotomatiskan tugas pemrosesan gambar menggunakan Aspose.Imaging?**
-   - Tentu saja! Aspose.Imaging dirancang untuk mengotomatiskan alur kerja pemrosesan gambar yang rumit.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Imaging?**
-   - Kunjungi dokumentasi resmi dan forum dukungan untuk panduan lengkap dan bantuan komunitas.
+
+**Bisakah saya mengonversi format gambar lain menggunakan Aspose.Imaging?**  
+Ya, Aspose.Imaging mendukung berbagai format gambar untuk konversi.
+
+**Bagaimana cara menangani gambar besar tanpa kehabisan memori?**  
+Memanfaatkan teknik manajemen memori yang efisien dan memproses gambar dalam kelompok yang dapat dikelola.
+
+**Apa keuntungan mengonversi CMX ke PNG?**  
+PNG menawarkan dukungan kompresi dan transparansi yang lebih baik, membuatnya ideal untuk penggunaan web.
+
+**Dapatkah saya mengotomatiskan tugas pemrosesan gambar menggunakan Aspose.Imaging?**  
+Tentu saja! Aspose.Imaging dirancang untuk mengotomatiskan alur kerja pemrosesan gambar yang rumit.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Imaging?**  
+Kunjungi dokumentasi resmi dan forum dukungan untuk panduan lengkap dan bantuan komunitas.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

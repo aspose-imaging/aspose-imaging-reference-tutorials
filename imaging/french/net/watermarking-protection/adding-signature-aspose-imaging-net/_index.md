@@ -139,16 +139,20 @@ Pour poursuivre votre exploration, pensez à tester d'autres fonctionnalités d'
 
 ## Section FAQ
 
-1. **Quels formats de fichiers Aspose.Imaging prend-il en charge ?** 
-   Il prend en charge une large gamme de formats d'image, notamment TIFF, GIF, PNG, JPEG, BMP, etc.
-2. **Comment puis-je optimiser les performances avec des images volumineuses ?**
-   Utilisez des pratiques efficaces de gestion de la mémoire et envisagez de traiter les images en sections plus petites si possible.
-3. **Est-il possible de superposer du texte au lieu d'une image ?**
-   Oui, vous pouvez utiliser le `Graphics.DrawString` méthode pour ajouter des superpositions de texte.
-4. **Aspose.Imaging peut-il être utilisé à des fins commerciales ?**
-   Absolument ! Obtenez une licence commerciale sur leur site web pour une utilisation à long terme.
-5. **Que dois-je faire si mes images ne parviennent pas à se charger ?**
-   Vérifiez les chemins d’accès aux fichiers et assurez-vous que votre application dispose de l’autorisation d’accéder à ces répertoires.
+**Quels formats de fichiers Aspose.Imaging prend-il en charge ?**  
+Il prend en charge une large gamme de formats d'image, notamment TIFF, GIF, PNG, JPEG, BMP, etc.
+
+**Comment puis-je optimiser les performances avec des images volumineuses ?**  
+Utilisez des pratiques efficaces de gestion de la mémoire et envisagez de traiter les images en sections plus petites si possible.
+
+**Est-il possible de superposer du texte au lieu d'une image ?**  
+Oui, vous pouvez utiliser le `Graphics.DrawString` méthode pour ajouter des superpositions de texte.
+
+**Aspose.Imaging peut-il être utilisé à des fins commerciales ?**  
+Absolument ! Obtenez une licence commerciale sur leur site web pour une utilisation à long terme.
+
+**Que dois-je faire si mes images ne parviennent pas à se charger ?**  
+Vérifiez les chemins d’accès aux fichiers et assurez-vous que votre application dispose de l’autorisation d’accéder à ces répertoires.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/imaging/net/)

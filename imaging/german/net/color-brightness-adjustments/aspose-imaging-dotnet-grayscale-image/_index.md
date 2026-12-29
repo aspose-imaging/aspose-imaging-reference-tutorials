@@ -132,20 +132,20 @@ Sind Sie bereit, diese Lösungen in Ihrem eigenen Projekt zu implementieren? Exp
 
 ## FAQ-Bereich
 
-**F1: Wie richte ich Aspose.Imaging auf einem Mac ein?**
-- A: Sie können .NET Core verwenden, das plattformübergreifend ist und es Ihnen ermöglicht, Aspose.Imaging auch auf macOS auszuführen.
+**F1: Wie richte ich Aspose.Imaging auf einem Mac ein?**  
+Sie können .NET Core verwenden, das plattformübergreifend ist und es Ihnen ermöglicht, Aspose.Imaging auch auf macOS auszuführen.
 
-**F2: Kann Aspose.Imaging große Bilder effizient verarbeiten?**
-- A: Ja, mit dem richtigen Caching und Speichermanagement verarbeitet es große Bilder effektiv.
+**F2: Kann Aspose.Imaging große Bilder effizient verarbeiten?**  
+Ja, mit dem richtigen Caching und Speichermanagement verarbeitet es große Bilder effektiv.
 
-**F3: Gibt es eine Begrenzung für die Anzahl der Bildtransformationen, die ich durchführen kann?**
-- A: Es gibt keine festgelegte Grenze. Die Leistung kann jedoch je nach Ihren Systemressourcen variieren.
+**F3: Gibt es eine Begrenzung für die Anzahl der Bildtransformationen, die ich durchführen kann?**  
+Es gibt keine festgelegte Grenze. Die Leistung kann jedoch je nach Ihren Systemressourcen variieren.
 
-**F4: Wie erhalte ich Support, wenn ich Probleme mit Aspose.Imaging habe?**
-- A: Sie können über das offizielle Support-Forum Hilfe erhalten.
+**F4: Wie erhalte ich Support, wenn ich Probleme mit Aspose.Imaging habe?**  
+Sie können über das offizielle Support-Forum Hilfe erhalten.
 
-**F5: Was sind einige häufige Fallstricke bei der Verwendung von Aspose.Imaging für .NET?**
-- A: Wenn häufig aufgerufene Bilder nicht zwischengespeichert werden oder der Speicher nicht richtig verwaltet wird, kann dies zu Leistungsproblemen führen.
+**F5: Was sind einige häufige Fallstricke bei der Verwendung von Aspose.Imaging für .NET?**  
+Wenn häufig aufgerufene Bilder nicht zwischengespeichert werden oder der Speicher nicht richtig verwaltet wird, kann dies zu Leistungsproblemen führen.
 
 ## Ressourcen
 Ausführlichere Informationen und Ressourcen finden Sie hier:

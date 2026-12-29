@@ -182,20 +182,20 @@ Most már elsajátítottad az EMF fájlok betöltését, vágását és PNG form
 
 ## GYIK szekció
 
-1. **Mi a legjobb módja a nagyméretű képek kezelésének?**
-   - Használjon hatékony memóriakezelési technikákat és optimalizálja a raszterizálási beállításokat.
-   
-2. **Hogyan szerezhetek ideiglenes licencet az Aspose.Imaging Java-hoz?**
-   - Jelentkezz a weboldalukon keresztül [itt](https://purchase.aspose.com/temporary-license/).
+**Mi a legjobb módja a nagyméretű képek kezelésének?**  
+Használjon hatékony memóriakezelési technikákat és optimalizálja a raszterizálási beállításokat.
 
-3. **Az Aspose.Imaging az EMF-en és a PNG-n kívül más formátumokat is képes kezelni?**
-   - Igen, számos képformátumot támogat, beleértve a JPEG, TIFF, BMP és egyebeket.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Imaging Java-hoz?**  
+Jelentkezz a weboldalukon keresztül [itt](https://purchase.aspose.com/temporary-license/).
 
-4. **Milyen gyakori problémák merülhetnek fel a képek Aspose.Imaging használatával történő vágásával kapcsolatban?**
-   - A hibák elkerülése érdekében ügyeljen arra, hogy az eltolási értékek ne haladják meg a kép méreteit.
+**Az Aspose.Imaging az EMF-en és a PNG-n kívül más formátumokat is képes kezelni?**  
+Igen, számos képformátumot támogat, beleértve a JPEG, TIFF, BMP és egyebeket.
 
-5. **Hogyan integrálhatom az Aspose.Imaging-et egy meglévő Java projektbe?**
-   - Függőségként vedd fel a build rendszeredbe (Maven vagy Gradle), és inicializáld érvényes licenccel.
+**Milyen gyakori problémák merülhetnek fel a képek Aspose.Imaging használatával történő vágásával kapcsolatban?**  
+A hibák elkerülése érdekében ügyeljen arra, hogy az eltolási értékek ne haladják meg a kép méreteit.
+
+**Hogyan integrálhatom az Aspose.Imaging-et egy meglévő Java projektbe?**  
+Függőségként vedd fel a build rendszeredbe (Maven vagy Gradle), és inicializáld érvényes licenccel.
 
 ## Erőforrás
 

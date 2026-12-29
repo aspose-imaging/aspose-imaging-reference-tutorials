@@ -128,16 +128,21 @@ Trong hướng dẫn này, bạn đã học cách thiết lập và sử dụng 
 Khám phá các tính năng bổ sung của Aspose.Imaging hoặc tích hợp các kỹ thuật xử lý hình ảnh khác để mở rộng khả năng của ứng dụng.
 
 ## Phần Câu hỏi thường gặp
-1. **Cách tốt nhất để xử lý các tệp DICOM lớn bằng Aspose.Imaging là gì?**
-   - Sử dụng kỹ thuật xử lý hàng loạt và phát trực tuyến tiết kiệm bộ nhớ.
-2. **Tôi có thể chuyển đổi hình ảnh sang định dạng khác ngoài BMP không?**
-   - Có, Aspose.Imaging hỗ trợ nhiều định dạng đầu ra như JPEG và PNG.
-3. **Làm thế nào để khắc phục sự cố trong quá trình chuyển đổi hình ảnh?**
-   - Kiểm tra đường dẫn tệp, đảm bảo sử dụng đúng phiên bản thư viện và tham khảo [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/imaging/14).
-4. **Aspose.Imaging có phù hợp cho các ứng dụng thời gian thực không?**
-   - Mặc dù mạnh mẽ, hãy cân nhắc tối ưu hóa hiệu suất cho nhu cầu xử lý thời gian thực.
-5. **Một số trường hợp sử dụng phổ biến cho chuyển đổi thang độ xám DICOM là gì?**
-   - Nghiên cứu y khoa, quản lý dữ liệu bệnh nhân và nền tảng y tế từ xa được hưởng lợi từ quá trình xử lý hình ảnh hợp lý.
+
+**Cách tốt nhất để xử lý các tệp DICOM lớn bằng Aspose.Imaging là gì?**  
+Sử dụng kỹ thuật xử lý hàng loạt và phát trực tuyến tiết kiệm bộ nhớ.
+
+**Tôi có thể chuyển đổi hình ảnh sang định dạng khác ngoài BMP không?**  
+Có, Aspose.Imaging hỗ trợ nhiều định dạng đầu ra như JPEG và PNG.
+
+**Làm thế nào để khắc phục sự cố trong quá trình chuyển đổi hình ảnh?**  
+Kiểm tra đường dẫn tệp, đảm bảo sử dụng đúng phiên bản thư viện và tham khảo [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/imaging/14).
+
+**Aspose.Imaging có phù hợp cho các ứng dụng thời gian thực không?**  
+Mặc dù mạnh mẽ, hãy cân nhắc tối ưu hóa hiệu suất cho nhu cầu xử lý thời gian thực.
+
+**Một số trường hợp sử dụng phổ biến cho chuyển đổi thang độ xám DICOM là gì?**  
+Nghiên cứu y khoa, quản lý dữ liệu bệnh nhân và nền tảng y tế từ xa được hưởng lợi từ quá trình xử lý hình ảnh hợp lý.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/imaging/net/)

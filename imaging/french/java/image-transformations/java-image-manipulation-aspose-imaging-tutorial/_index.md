@@ -186,20 +186,20 @@ Prêt à mettre en pratique vos apprentissages ? Essayez d'intégrer ces foncti
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Imaging pour Java dans mon IDE ?**
-   - Utilisez les dépendances Maven/Gradle ou téléchargez directement le fichier JAR et ajoutez-le au chemin de la bibliothèque de votre projet.
+**Comment installer Aspose.Imaging pour Java dans mon IDE ?**  
+Utilisez les dépendances Maven/Gradle ou téléchargez directement le fichier JAR et ajoutez-le au chemin de la bibliothèque de votre projet.
 
-2. **Puis-je charger des images à partir d'URL à l'aide d'Aspose.Imaging ?**
-   - Oui, vous pouvez charger des images à partir d'une URL en spécifiant la chaîne d'URL au lieu d'un chemin de fichier local.
+**Puis-je charger des images à partir d'URL à l'aide d'Aspose.Imaging ?**  
+Oui, vous pouvez charger des images à partir d'une URL en spécifiant la chaîne d'URL au lieu d'un chemin de fichier local.
 
-3. **Quels formats Aspose.Imaging prend-il en charge pour l'enregistrement des images ?**
-   - Il prend en charge divers formats, notamment PNG, JPEG, BMP, TIFF, etc.
+**Quels formats Aspose.Imaging prend-il en charge pour l'enregistrement des images ?**  
+Il prend en charge divers formats, notamment PNG, JPEG, BMP, TIFF, etc.
 
-4. **Existe-t-il des limitations dans l’utilisation de la version d’essai gratuite d’Aspose.Imaging ?**
-   - L'essai gratuit comprend des filigranes d'évaluation sur les images traitées mais offre un accès complet aux fonctionnalités.
+**Existe-t-il des limitations dans l’utilisation de la version d’essai gratuite d’Aspose.Imaging ?**  
+L'essai gratuit comprend des filigranes d'évaluation sur les images traitées mais offre un accès complet aux fonctionnalités.
 
-5. **Comment puis-je optimiser les performances de traitement d'image avec Aspose.Imaging ?**
-   - Utilisez des pratiques de gestion de la mémoire efficaces, telles que la suppression d’objets, et envisagez le traitement par lots pour les grands ensembles de données.
+**Comment puis-je optimiser les performances de traitement d'image avec Aspose.Imaging ?**  
+Utilisez des pratiques de gestion de la mémoire efficaces, telles que la suppression d’objets, et envisagez le traitement par lots pour les grands ensembles de données.
 
 ## Ressources
 

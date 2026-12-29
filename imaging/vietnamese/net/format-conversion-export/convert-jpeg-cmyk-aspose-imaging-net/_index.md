@@ -115,16 +115,22 @@ Khi sử dụng Aspose.Imaging trong .NET, hãy cân nhắc những mẹo về h
 ## Phần kết luận
 Trong suốt hướng dẫn này, bạn đã học cách lưu ảnh JPEG ở định dạng CMYK không mất dữ liệu và chuyển đổi chúng sang PNG bằng Aspose.Imaging cho .NET. Những kỹ năng này vô cùng hữu ích để duy trì chất lượng hình ảnh trên nhiều nền tảng và ứng dụng khác nhau. Hãy cân nhắc khám phá các tính năng nâng cao khác của Aspose.Imaging hoặc tích hợp nó với các hệ thống bổ sung để nâng cao dự án của bạn.
 ## Phần Câu hỏi thường gặp
-**1. Lợi ích của việc chuyển đổi JPEG sang CMYK là gì?**
+
+**1. Lợi ích của việc chuyển đổi JPEG sang CMYK là gì?**  
 Việc chuyển đổi hình ảnh JPEG sang định dạng CMYK rất cần thiết cho phương tiện in ấn, đảm bảo độ chính xác của màu sắc và chất lượng đầu ra cao.
-**2. Nén không mất dữ liệu ảnh hưởng đến chất lượng hình ảnh như thế nào?**
+
+**2. Nén không mất dữ liệu ảnh hưởng đến chất lượng hình ảnh như thế nào?**  
 Nén không mất dữ liệu vẫn giữ nguyên toàn bộ dữ liệu gốc, ngăn ngừa mọi sự suy giảm chất lượng hình ảnh trong quá trình giảm kích thước tệp.
-**3. Aspose.Imaging có thể xử lý các định dạng hình ảnh khác ngoài JPEG và PNG không?**
+
+**3. Aspose.Imaging có thể xử lý các định dạng hình ảnh khác ngoài JPEG và PNG không?**  
 Có, Aspose.Imaging hỗ trợ nhiều định dạng khác nhau, bao gồm TIFF, BMP, GIF, v.v.
-**4. Có mất phí gì khi sử dụng Aspose.Imaging cho .NET không?**
+
+**4. Có mất phí gì khi sử dụng Aspose.Imaging cho .NET không?**  
 Mặc dù có bản dùng thử miễn phí, nhưng để sử dụng lâu dài, bạn có thể phải mua giấy phép hoặc xin giấy phép tạm thời.
-**5. Tôi có thể tìm thêm tài nguyên về Aspose.Imaging ở đâu?**
+
+**5. Tôi có thể tìm thêm tài nguyên về Aspose.Imaging ở đâu?**  
 Kiểm tra tài liệu chính thức và liên kết tải xuống trong phần Tài nguyên để biết hướng dẫn toàn diện.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)
 - **Tải về**: [Tải xuống Aspose.Imaging](https://releases.aspose.com/imaging/net/)

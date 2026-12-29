@@ -126,16 +126,21 @@ Bu kılavuzda, Aspose.Imaging for .NET ile güçlü Lanczos yeniden örnekleme t
 Sonraki adımlar olarak, Aspose.Imaging'in diğer özelliklerini keşfetmeyi veya görüntü işleme tekniklerine daha derinlemesine dalmayı düşünün. Denemeye hazır mısınız? Bu çözümü küçük bir projede uygulayarak başlayın ve oradan genişletin!
 
 ## SSS Bölümü
-1. **Lanczos yeniden örneklemesi nedir?**
-   - Görüntülerin yeniden boyutlandırılması için kalite kaybını en aza indiren gelişmiş bir algoritma.
-2. **Aspose.Imaging ile JPEG dışındaki formatların boyutunu değiştirebilir miyim?**
-   - Evet, Aspose.Imaging PNG, BMP ve TIFF gibi çeşitli formatları destekler.
-3. **Yeniden boyutlandırma sırasında resim boyutlarında bir sınır var mıdır?**
-   - Belirli bir sınır yok ancak çok büyük resimler için bellek kullanımına dikkat edin.
-4. **Kodumdaki istisnaları nasıl ele alırım?**
-   - Hataları zarif bir şekilde yönetmek için görüntü işleme mantığınız etrafında try-catch bloklarını kullanın.
-5. **Aspose.Imaging hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/imaging/net/) Kapsamlı kılavuzlar ve örnekler için.
+
+**Lanczos yeniden örneklemesi nedir?**  
+Görüntülerin yeniden boyutlandırılması için kalite kaybını en aza indiren gelişmiş bir algoritma.
+
+**Aspose.Imaging ile JPEG dışındaki formatların boyutunu değiştirebilir miyim?**  
+Evet, Aspose.Imaging PNG, BMP ve TIFF gibi çeşitli formatları destekler.
+
+**Yeniden boyutlandırma sırasında resim boyutlarında bir sınır var mıdır?**  
+Belirli bir sınır yok ancak çok büyük resimler için bellek kullanımına dikkat edin.
+
+**Kodumdaki istisnaları nasıl ele alırım?**  
+Hataları zarif bir şekilde yönetmek için görüntü işleme mantığınız etrafında try-catch bloklarını kullanın.
+
+**Aspose.Imaging hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/imaging/net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeleme**: https://reference.aspose.com/imaging/net/

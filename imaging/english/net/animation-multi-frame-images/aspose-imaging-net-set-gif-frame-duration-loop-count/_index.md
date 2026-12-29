@@ -165,16 +165,20 @@ Ready to implement these solutions? Explore further by experimenting with differ
 
 ## FAQ Section
 
-1. **How do I set the frame duration for specific frames only?**
-   - Use `((GifFrameBlock)image.Pages[frameIndex]).FrameTime = milliseconds;` to target individual frames.
-2. **Can I use Aspose.Imaging without a license initially?**
-   - Yes, start with a free trial and later obtain a temporary or full license as needed.
-3. **What are the benefits of setting loop counts in GIFs?**
-   - It allows precise control over how long animations play, useful for repetitive visual cues.
-4. **Is it possible to delete files programmatically after processing?**
-   - Yes, check file existence and use `File.Delete()` to remove them automatically.
-5. **What should I consider for performance when using Aspose.Imaging in large projects?**
-   - Optimize resource usage by managing memory effectively and following .NET guidelines.
+**How do I set the frame duration for specific frames only?**  
+Use `((GifFrameBlock)image.Pages[frameIndex]).FrameTime = milliseconds;` to target individual frames.
+
+**Can I use Aspose.Imaging without a license initially?**  
+Yes, start with a free trial and later obtain a temporary or full license as needed.
+
+**What are the benefits of setting loop counts in GIFs?**  
+It allows precise control over how long animations play, useful for repetitive visual cues.
+
+**Is it possible to delete files programmatically after processing?**  
+Yes, check file existence and use `File.Delete()` to remove them automatically.
+
+**What should I consider for performance when using Aspose.Imaging in large projects?**  
+Optimize resource usage by managing memory effectively and following .NET guidelines.
 
 ## Resources
 

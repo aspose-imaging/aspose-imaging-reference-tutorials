@@ -163,20 +163,20 @@ Door multithreaded DJVU-verwerking te implementeren met Aspose.Imaging .NET, kun
 
 ## FAQ-sectie
 
-1. **Wat is multithreading en waarom zou je het gebruiken met DJVU-bestanden?**
-   - Met multithreading kunnen taken gelijktijdig worden uitgevoerd, waardoor de beeldverwerking aanzienlijk wordt versneld door het gebruik van meerdere CPU-kernen.
+**Wat is multithreading en waarom zou je het gebruiken met DJVU-bestanden?**  
+Met multithreading kunnen taken gelijktijdig worden uitgevoerd, waardoor de beeldverwerking aanzienlijk wordt versneld door het gebruik van meerdere CPU-kernen.
 
-2. **Hoe ga ik om met uitzonderingen tijdens multithreaded verwerking?**
-   - Gebruik try-catch-blokken binnen elke taak om fouten op een elegante manier af te handelen zonder andere threads te beïnvloeden.
+**Hoe ga ik om met uitzonderingen tijdens multithreaded verwerking?**  
+Gebruik try-catch-blokken binnen elke taak om fouten op een elegante manier af te handelen zonder andere threads te beïnvloeden.
 
-3. **Kan ik met deze methode ook afbeeldingen verwerken die niet van DJVU zijn?**
-   - Ja, Aspose.Imaging ondersteunt verschillende formaten; pas de code indien nodig aan voor verschillende invoertypen.
+**Kan ik met deze methode ook afbeeldingen verwerken die niet van DJVU zijn?**  
+Ja, Aspose.Imaging ondersteunt verschillende formaten; pas de code indien nodig aan voor verschillende invoertypen.
 
-4. **Wat zijn de systeemvereisten voor optimale prestaties?**
-   - Een multi-coreprocessor en voldoende RAM om meerdere taken tegelijkertijd uit te voeren, worden aanbevolen.
+**Wat zijn de systeemvereisten voor optimale prestaties?**  
+Een multi-coreprocessor en voldoende RAM om meerdere taken tegelijkertijd uit te voeren, worden aanbevolen.
 
-5. **Hoe kan ik problemen oplossen als mijn applicatie crasht tijdens de verwerking?**
-   - Controleer het aantal threads, zorg voor goed resourcebeheer en implementeer gedetailleerde logboekregistratie in elke taak voor foutopsporing.
+**Hoe kan ik problemen oplossen als mijn applicatie crasht tijdens de verwerking?**  
+Controleer het aantal threads, zorg voor goed resourcebeheer en implementeer gedetailleerde logboekregistratie in elke taak voor foutopsporing.
 
 ## Bronnen
 - [Aspose.Imaging-documentatie](https://reference.aspose.com/imaging/net/)

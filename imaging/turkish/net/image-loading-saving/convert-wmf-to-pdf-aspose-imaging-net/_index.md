@@ -146,20 +146,20 @@ Daha derine dalmaya hazır mısınız? Aşağıdaki kaynakları keşfedin veya b
 
 ## SSS Bölümü
 
-1. **Aspose.Imaging for .NET ne için kullanılır?**
-   - Görüntü işleme için çok yönlü bir kütüphanedir ve WMF ve PDF dahil olmak üzere farklı formatlardaki görüntüleri dönüştürmenize olanak tanır.
+**Aspose.Imaging for .NET ne için kullanılır?**  
+Görüntü işleme için çok yönlü bir kütüphanedir ve WMF ve PDF dahil olmak üzere farklı formatlardaki görüntüleri dönüştürmenize olanak tanır.
 
-2. **Dönüştürme sırasında büyük WMF dosyalarını nasıl işlerim?**
-   - Daha büyük dosyaları verimli bir şekilde işlemek için toplu işlem ve bellek yönetimi tekniklerini kullanın.
+**Dönüştürme sırasında büyük WMF dosyalarını nasıl işlerim?**  
+Daha büyük dosyaları verimli bir şekilde işlemek için toplu işlem ve bellek yönetimi tekniklerini kullanın.
 
-3. **Çıktı PDF formatını özelleştirebilir miyim?**
-   - Evet, ayarlayarak `PdfOptions` Ve `WmfRasterizationOptions`, çıktı dosyasının çeşitli yönlerini kontrol edebilirsiniz.
+**Çıktı PDF formatını özelleştirebilir miyim?**  
+Evet, ayarlayarak `PdfOptions` Ve `WmfRasterizationOptions`, çıktı dosyasının çeşitli yönlerini kontrol edebilirsiniz.
 
-4. **WMF'den PDF'e dönüştürmede yaygın hatalar nelerdir?**
-   - Yaygın sorunlar arasında, kaydetme işlemleri sırasında yanlış dosya yolları, bozuk dosyalar veya yetersiz izinler yer alır.
+**WMF'den PDF'e dönüştürmede yaygın hatalar nelerdir?**  
+Yaygın sorunlar arasında, kaydetme işlemleri sırasında yanlış dosya yolları, bozuk dosyalar veya yetersiz izinler yer alır.
 
-5. **Aspose.Imaging ticari kullanım için ücretsiz mi?**
-   - Deneme sürümü mevcut ancak ticari projeler için lisans satın alınması gerekiyor.
+**Aspose.Imaging ticari kullanım için ücretsiz mi?**  
+Deneme sürümü mevcut ancak ticari projeler için lisans satın alınması gerekiyor.
 
 ## Kaynaklar
 - [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/)

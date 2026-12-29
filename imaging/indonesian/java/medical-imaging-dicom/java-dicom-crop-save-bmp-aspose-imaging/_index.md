@@ -193,20 +193,20 @@ Dalam tutorial ini, kami mempelajari cara memuat, memotong, dan menyimpan gambar
 
 ## Bagian FAQ
 
-1. **Apa penggunaan utama gambar DICOM di Java?**
-   - Gambar DICOM digunakan secara luas dalam aplikasi pencitraan medis untuk menyimpan dan memproses informasi diagnostik.
+**Apa penggunaan utama gambar DICOM di Java?**  
+Gambar DICOM digunakan secara luas dalam aplikasi pencitraan medis untuk menyimpan dan memproses informasi diagnostik.
 
-2. **Bagaimana cara memecahkan masalah kesalahan saat memuat berkas DICOM?**
-   - Pastikan jalur file Anda benar, dan periksa apakah format file didukung oleh Aspose.Imaging.
+**Bagaimana cara memecahkan masalah kesalahan saat memuat berkas DICOM?**  
+Pastikan jalur file Anda benar, dan periksa apakah format file didukung oleh Aspose.Imaging.
 
-3. **Dapatkah saya menggunakan Aspose.Imaging untuk pemrosesan gambar secara batch?**
-   - Ya, Anda dapat memproses beberapa gambar sekaligus, menerapkan operasi yang sama pada masing-masing gambar.
+**Dapatkah saya menggunakan Aspose.Imaging untuk pemrosesan gambar secara batch?**  
+Ya, Anda dapat memproses beberapa gambar sekaligus, menerapkan operasi yang sama pada masing-masing gambar.
 
-4. **Apa saja pilihan lisensi untuk Aspose.Imaging?**
-   - Anda dapat memulai dengan uji coba gratis atau membeli lisensi untuk akses penuh ke fitur-fitur.
+**Apa saja pilihan lisensi untuk Aspose.Imaging?**  
+Anda dapat memulai dengan uji coba gratis atau membeli lisensi untuk akses penuh ke fitur-fitur.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Imaging?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/imaging/java/) dan forum dukungan mereka untuk informasi dan bantuan tambahan.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Imaging?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/imaging/java/) dan forum dukungan mereka untuk informasi dan bantuan tambahan.
 
 ## Sumber daya
 

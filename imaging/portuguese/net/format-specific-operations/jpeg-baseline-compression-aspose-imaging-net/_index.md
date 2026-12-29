@@ -125,16 +125,20 @@ Pronto para levar suas habilidades em processamento de imagens para o próximo n
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Imaging para .NET?**
-   - Use o NuGet ou a CLI, conforme mostrado anteriormente.
-2. **A compactação de linha de base pode ser usada para todas as imagens JPEG?**
-   - Sim, mas sempre teste para garantir que a qualidade atenda aos seus padrões.
-3. **Quais são os benefícios de usar dicas de tamanho de buffer?**
-   - Eles ajudam a otimizar o uso da memória durante o processamento de imagens.
-4. **Como lidar com grandes lotes de imagens de forma eficiente?**
-   - Considere técnicas de processamento assíncrono e gerenciamento de lote.
-5. **É possível automatizar a compactação JPEG em um pipeline de CI/CD?**
-   - Sim, integre o Aspose.Imaging aos seus scripts de compilação para tarefas automatizadas.
+**Como instalo o Aspose.Imaging para .NET?**  
+Use o NuGet ou a CLI, conforme mostrado anteriormente.
+
+**A compactação de linha de base pode ser usada para todas as imagens JPEG?**  
+Sim, mas sempre teste para garantir que a qualidade atenda aos seus padrões.
+
+**Quais são os benefícios de usar dicas de tamanho de buffer?**  
+Eles ajudam a otimizar o uso da memória durante o processamento de imagens.
+
+**Como lidar com grandes lotes de imagens de forma eficiente?**  
+Considere técnicas de processamento assíncrono e gerenciamento de lote.
+
+**É possível automatizar a compactação JPEG em um pipeline de CI/CD?**  
+Sim, integre o Aspose.Imaging aos seus scripts de compilação para tarefas automatizadas.
 
 ## Recursos
 - [Documentação do Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

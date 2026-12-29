@@ -147,11 +147,21 @@ tym samouczku przyjrzeliśmy się sposobowi stosowania filtra medianowego do usu
 Gotowy, aby zacząć? Wdróż te kroki i doświadcz ulepszonej jakości obrazu już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest filtr medianowy i dlaczego warto go używać?** Filtr medianowy redukuje szum, a jednocześnie zachowuje krawędzie, zastępując wartość każdego piksela medianą wartości pikseli sąsiednich.
-2. **Jak skonfigurować Aspose.Imaging dla .NET na moim komputerze?** Zainstaluj za pomocą NuGet, korzystając z .NET CLI lub konsoli Menedżera pakietów, zgodnie z opisem w sekcji dotyczącej konfiguracji.
-3. **Czy mogę zastosować filtr medianowy do obrazów kolorowych?** Tak, choć jest to stosowane osobno do każdego kanału (RGB).
-4. **Jakie alternatywne filtry są dostępne w Aspose.Imaging dla .NET?** Inne filtry obejmują m.in. rozmycie Gaussa, filtr dwustronny i filtry wyostrzające.
-5. **Jak zoptymalizować wydajność podczas przetwarzania dużych obrazów?** Zmień rozmiar obrazów przed filtrowaniem, przetwarzaj pliki w partiach i efektywnie zarządzaj pamięcią, usuwając obiekty po użyciu.
+
+**Czym jest filtr medianowy i dlaczego warto go używać?**  
+Filtr medianowy redukuje szum, a jednocześnie zachowuje krawędzie, zastępując wartość każdego piksela medianą wartości pikseli sąsiednich.
+
+**Jak skonfigurować Aspose.Imaging dla .NET na moim komputerze?**  
+Zainstaluj za pomocą NuGet, korzystając z .NET CLI lub konsoli Menedżera pakietów, zgodnie z opisem w sekcji dotyczącej konfiguracji.
+
+**Czy mogę zastosować filtr medianowy do obrazów kolorowych?**  
+Tak, choć jest to stosowane osobno do każdego kanału (RGB).
+
+**Jakie alternatywne filtry są dostępne w Aspose.Imaging dla .NET?**  
+Inne filtry obejmują m.in. rozmycie Gaussa, filtr dwustronny i filtry wyostrzające.
+
+**Jak zoptymalizować wydajność podczas przetwarzania dużych obrazów?**  
+Zmień rozmiar obrazów przed filtrowaniem, przetwarzaj pliki w partiach i efektywnie zarządzaj pamięcią, usuwając obiekty po użyciu.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/imaging/net/)

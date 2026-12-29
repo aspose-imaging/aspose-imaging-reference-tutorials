@@ -102,36 +102,34 @@ finally
 ## 常見問答
 
 ### Q1: Aspose.Imaging for Java 是否免費使用？
-A1：Aspose.Imaging for Java 為商業函式庫。您可取得 [free trial](https://releases.aspose.com/) 以評估其功能，但若要持續使用，必須擁有有效授權。
+A1: Aspose.Imaging for Java 為商業函式庫。您可取得 [free trial](https://releases.aspose.com/) 以評估其功能，但若要持續使用，必須擁有有效授權。
 
 ### Q2: 我可以使用 Aspose.Imaging for Java 將多張影像轉換為單一 PDF 文件嗎？
-A2：是的，您可以透過對每張影像重複轉換程序，然後合併產生的 PDF，輕鬆將多張影像合併成單一 PDF 文件。
+A2: 是的，您可以透過對每張影像重複轉換程序，然後合併產生的 PDF，輕鬆將多張影像合併成單一 PDF 文件。
 
 ### Q3: 支援哪些影像格式轉換為 PDF？
-A3：Aspose.Imaging for Java 支援多種影像格式，包括 PNG、JPEG、GIF、BMP、TIFF 等，可轉換為 PDF。
+A3: Aspose.Imaging for Java 支援多種影像格式，包括 PNG、JPEG、GIF、BMP、TIFF 等，可轉換為 PDF。
 
 ### Q4: 如何使用 Aspose.Imaging for Java 自訂 PDF 輸出？
-A4：您可透過 `PdfOptions` 類別設定各種選項，如影像品質、頁面大小等，以自訂 PDF 輸出。
+A4: 您可透過 `PdfOptions` 類別設定各種選項，如影像品質、頁面大小等，以自訂 PDF 輸出。
 
-### Q5：Aspose.Imaging for Java 使用者是否提供技術支援？
-A5：是的，Aspose 為其產品（包括 Aspose.Imaging for Java）提供技術支援。您可在其 [forum](https://forum.aspose.com/) 向支援團隊尋求協助。
+### Q5: Aspose.Imaging for Java 使用者是否提供技術支援？
+A5: 是的，Aspose 為其產品（包括 Aspose.Imaging for Java）提供技術支援。您可在其 [forum](https://forum.aspose.com/) 向支援團隊尋求協助。
 
-## 常見問題
+### Q6: 如何將 GIF 轉換為 PDF 而不失去動畫？
+A6: Aspose.Imaging 只會轉換動畫 GIF 的第一幀。若要保留每一幀，請將其提取為獨立影像，然後合併產生的 PDF。
 
-**Q: 如何將 GIF 轉換為 PDF 而不失去動畫？**  
-A: Aspose.Imaging 只會轉換動畫 GIF 的第一幀。若要保留每一幀，請將其提取為獨立影像，然後合併產生的 PDF。
+### Q7: 轉換時能設定自訂頁面大小嗎？
+A7: 可以。使用 `PdfOptions.setPageSize()` 來指定尺寸，如 A4、Letter 或自訂大小。
 
-**Q: 轉換時能設定自訂頁面大小嗎？**  
-A: 可以。使用 `PdfOptions.setPageSize()` 來指定尺寸，如 A4、Letter 或自訂大小。
+### Q8: 有沒有方法批次處理資料夾中的影像？
+A8: 當然可以。遍歷目錄中的檔案，套用相同的轉換邏輯，之後可選擇合併 PDF。
 
-**Q: 有沒有方法批次處理資料夾中的影像？**  
-A: 當然可以。遍歷目錄中的檔案，套用相同的轉換邏輯，之後可選擇合併 PDF。
+### Q9: 如果需要在 PDF 中嵌入中繼資料該怎麼做？
+A9: 儲存後，您可使用 Aspose.PDF 開啟產生的 PDF，並加入如標題、作者、關鍵字等中繼資料。
 
-**Q: 如果需要在 PDF 中嵌入中繼資料該怎麼做？**  
-A: 儲存後，您可使用 Aspose.PDF 開啟產生的 PDF，並加入如標題、作者、關鍵字等中繼資料。
-
-**Q: 此函式庫支援高解析度的 TIFF 檔案嗎？**  
-A: 支援，Aspose.Imaging 可處理多頁 TIFF，並將每頁轉換為單獨的 PDF 頁面。
+### Q10: 此函式庫支援高解析度的 TIFF 檔案嗎？
+A10: 支援，Aspose.Imaging 可處理多頁 TIFF，並將每頁轉換為單獨的 PDF 頁面。
 
 ---
 

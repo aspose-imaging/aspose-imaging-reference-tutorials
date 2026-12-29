@@ -133,20 +133,20 @@ Az útmutató követésével megtanultad, hogyan konvertálhatsz WebP képeket P
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging?**
-   - Egy nagy teljesítményű .NET könyvtár, amely különféle formátumok, például WebP és PDF formátumok feldolgozására és konvertálására szolgál.
+**Mi az Aspose.Imaging?**  
+Egy nagy teljesítményű .NET könyvtár, amely különféle formátumok, például WebP és PDF formátumok feldolgozására és konvertálására szolgál.
 
-2. **Hogyan kezdjem el az Aspose.Imaging használatát?**
-   - Telepítsd a NuGet-en vagy az általad választott csomagkezelőn keresztül, és kövesd ezt az útmutatót egy alapvető konverziós feladathoz.
+**Hogyan kezdjem el az Aspose.Imaging használatát?**  
+Telepítsd a NuGet-en vagy az általad választott csomagkezelőn keresztül, és kövesd ezt az útmutatót egy alapvető konverziós feladathoz.
 
-3. **Használhatom az Aspose.Imaging-et éles környezetben?**
-   - Igen, érvényes licenc beszerzése után, amely biztosítja a korlátozások nélküli teljes funkcionalitást.
+**Használhatom az Aspose.Imaging-et éles környezetben?**  
+Igen, érvényes licenc beszerzése után, amely biztosítja a korlátozások nélküli teljes funkcionalitást.
 
-4. **Milyen gyakori problémák merülnek fel képek Aspose.Imaging segítségével történő konvertálásakor?**
-   - Győződjön meg arról, hogy a bemeneti fájl megfelelően van formázva, és az elérési utak pontosan vannak beállítva, hogy elkerülje a konvertálás során fellépő hibákat.
+**Milyen gyakori problémák merülnek fel képek Aspose.Imaging segítségével történő konvertálásakor?**  
+Győződjön meg arról, hogy a bemeneti fájl megfelelően van formázva, és az elérési utak pontosan vannak beállítva, hogy elkerülje a konvertálás során fellépő hibákat.
 
-5. **Hogyan optimalizálhatom a teljesítményt az Aspose.Imaging használatával?**
-   - A .NET alkalmazásokban megfelelően selejtezd meg az objektumokat, rendszeresen frissítsd a könyvtáradat, és hatékonyan kezeld a memóriahasználatot.
+**Hogyan optimalizálhatom a teljesítményt az Aspose.Imaging használatával?**  
+A .NET alkalmazásokban megfelelően selejtezd meg az objektumokat, rendszeresen frissítsd a könyvtáradat, és hatékonyan kezeld a memóriahasználatot.
 
 ## Erőforrás
 

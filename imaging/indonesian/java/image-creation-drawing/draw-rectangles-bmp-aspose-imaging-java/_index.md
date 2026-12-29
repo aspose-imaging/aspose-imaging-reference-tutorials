@@ -156,20 +156,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menggunakan Aspose.Ima
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani gambar besar secara efisien?**
-   - Gunakan aliran buffer dan kelola memori secara hati-hati untuk menghindari kemacetan kinerja.
+**Bagaimana cara menangani gambar besar secara efisien?**  
+Gunakan aliran buffer dan kelola memori secara hati-hati untuk menghindari kemacetan kinerja.
 
-2. **Bisakah saya menggambar bentuk lain selain persegi panjang?**
-   - Ya, jelajahi metode seperti `drawEllipse()` atau `drawLine()` untuk fungsionalitas tambahan.
+**Bisakah saya menggambar bentuk lain selain persegi panjang?**  
+Ya, jelajahi metode seperti `drawEllipse()` atau `drawLine()` untuk fungsionalitas tambahan.
 
-3. **Bagaimana jika gambar tidak tersimpan dengan benar?**
-   - Pastikan direktori keluaran Anda valid dan dapat diakses, lalu periksa izin file.
+**Bagaimana jika gambar tidak tersimpan dengan benar?**  
+Pastikan direktori keluaran Anda valid dan dapat diakses, lalu periksa izin file.
 
-4. **Bagaimana cara mengubah warna persegi panjang secara dinamis?**
-   - Ubah objek pena atau kuas dengan nilai warna yang berbeda sebelum menggambar.
+**Bagaimana cara mengubah warna persegi panjang secara dinamis?**  
+Ubah objek pena atau kuas dengan nilai warna yang berbeda sebelum menggambar.
 
-5. **Bisakah Aspose.Imaging digunakan dalam aplikasi web?**
-   - Ya, integrasikan ke dalam layanan web berbasis Java untuk tugas pemrosesan gambar sisi server.
+**Bisakah Aspose.Imaging digunakan dalam aplikasi web?**  
+Ya, integrasikan ke dalam layanan web berbasis Java untuk tugas pemrosesan gambar sisi server.
 
 ## Sumber daya
 

@@ -141,20 +141,20 @@ A következő lépések magukban foglalhatják az Aspose.Imaging által támogat
 
 ## GYIK szekció
 
-1. **Mi a WMF képek elsődleges felhasználási módja?**
-   - A WMF fájlokat gyakran használják vektorgrafikákhoz Windows alapú rendszereken.
+**Mi a WMF képek elsődleges felhasználási módja?**  
+A WMF fájlokat gyakran használják vektorgrafikákhoz Windows alapú rendszereken.
 
-2. **Hogyan kezelhetek hatékonyan nagy képmennyiségeket?**
-   - Kisebb csoportokban dolgozd fel őket, és gondoskodj az erőforrások azonnali felszabadításáról.
+**Hogyan kezelhetek hatékonyan nagy képmennyiségeket?**  
+Kisebb csoportokban dolgozd fel őket, és gondoskodj az erőforrások azonnali felszabadításáról.
 
-3. **Az Aspose.Imaging tud más képformátumokat is kezelni?**
-   - Igen, támogatja a különféle formátumokat, például a PNG-t, JPEG-et, BMP-t és egyebeket.
+**Az Aspose.Imaging tud más képformátumokat is kezelni?**  
+Igen, támogatja a különféle formátumokat, például a PNG-t, JPEG-et, BMP-t és egyebeket.
 
-4. **Mit tegyek, ha a kivágott terület nem a vártnak megfelelő?**
-   - Ellenőrizd a téglalap koordinátáit, hogy megbizonyosodj arról, hogy a kép megfelelő részére mutatnak.
+**Mit tegyek, ha a kivágott terület nem a vártnak megfelelő?**  
+Ellenőrizd a téglalap koordinátáit, hogy megbizonyosodj arról, hogy a kép megfelelő részére mutatnak.
 
-5. **Hol találok további forrásokat az Aspose.Imaging oldalon?**
-   - Látogatás [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/) átfogó útmutatókért és API-referenciákért.
+**Hol találok további forrásokat az Aspose.Imaging oldalon?**  
+Látogatás [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 

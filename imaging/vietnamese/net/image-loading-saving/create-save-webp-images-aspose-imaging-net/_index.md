@@ -162,20 +162,20 @@ Sẵn sàng nâng cao kỹ năng của bạn hơn nữa? Áp dụng các kỹ th
 
 ## Phần Câu hỏi thường gặp
 
-1. **WebP là gì và tại sao lại sử dụng nó?**
-   - WebP là định dạng hình ảnh hiện đại, cung cấp khả năng nén hình ảnh vượt trội trên web mà không làm giảm chất lượng.
+**WebP là gì và tại sao lại sử dụng nó?**  
+WebP là định dạng hình ảnh hiện đại, cung cấp khả năng nén hình ảnh vượt trội trên web mà không làm giảm chất lượng.
 
-2. **Làm thế nào để cài đặt Aspose.Imaging cho .NET?**
-   - Sử dụng .NET CLI hoặc Package Manager Console để thêm gói vào dự án của bạn.
+**Làm thế nào để cài đặt Aspose.Imaging cho .NET?**  
+Sử dụng .NET CLI hoặc Package Manager Console để thêm gói vào dự án của bạn.
 
-3. **Tôi có thể sử dụng Aspose.Imaging miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí và khám phá các tính năng của nó.
+**Tôi có thể sử dụng Aspose.Imaging miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí và khám phá các tính năng của nó.
 
-4. **Gợi ý về kích thước bộ đệm trong tùy chọn WebP là gì?**
-   - Nó kiểm soát việc sử dụng bộ nhớ trong quá trình xử lý hình ảnh, giúp tối ưu hóa hiệu suất.
+**Gợi ý về kích thước bộ đệm trong tùy chọn WebP là gì?**  
+Nó kiểm soát việc sử dụng bộ nhớ trong quá trình xử lý hình ảnh, giúp tối ưu hóa hiệu suất.
 
-5. **Làm thế nào để khắc phục sự cố khi tạo hình ảnh?**
-   - Kiểm tra đường dẫn thư mục, đảm bảo đủ bộ nhớ và điều chỉnh kích thước bộ đệm nếu cần.
+**Làm thế nào để khắc phục sự cố khi tạo hình ảnh?**  
+Kiểm tra đường dẫn thư mục, đảm bảo đủ bộ nhớ và điều chỉnh kích thước bộ đệm nếu cần.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

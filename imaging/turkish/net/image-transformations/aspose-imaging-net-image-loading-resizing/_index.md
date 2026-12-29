@@ -143,16 +143,21 @@ Bu becerileri uygulamaya hazır mısınız? Bu çözümü bugün bir sonraki pro
 
 ## SSS Bölümü
 ### Sık Sorulan Sorular:
-1. **Aspose.Imaging .NET nedir?**
-   - .NET uygulamalarında gelişmiş görüntü işleme görevleri için tasarlanmış kapsamlı bir kütüphanedir.
-2. **Büyük görselleri nasıl verimli bir şekilde kullanabilirim?**
-   - Kullanın `BufferSizeHint` resim yüklenirken bellek sınırlarını belirlemek için.
-3. **Resimlerin boyutunu kalite kaybı yaşamadan değiştirebilir miyim?**
-   - Evet, Lanczos yeniden örnekleme gibi algoritmaların kullanılması yüksek kaliteli sonuçları garanti eder.
-4. **Aspose.Imaging web uygulamaları için uygun mudur?**
-   - Kesinlikle! Sayfaların daha hızlı yüklenmesi için görselleri etkili bir şekilde optimize eder.
-5. **Aspose.Imaging için lisanslama seçenekleri nelerdir?**
-   - Ücretsiz denemeyle başlayabilir ve ihtiyaçlarınıza göre geçici veya tam lisanslar arasından seçim yapabilirsiniz.
+
+**Aspose.Imaging .NET nedir?**  
+.NET uygulamalarında gelişmiş görüntü işleme görevleri için tasarlanmış kapsamlı bir kütüphanedir.
+
+**Büyük görselleri nasıl verimli bir şekilde kullanabilirim?**  
+Kullanın `BufferSizeHint` resim yüklenirken bellek sınırlarını belirlemek için.
+
+**Resimlerin boyutunu kalite kaybı yaşamadan değiştirebilir miyim?**  
+Evet, Lanczos yeniden örnekleme gibi algoritmaların kullanılması yüksek kaliteli sonuçları garanti eder.
+
+**Aspose.Imaging web uygulamaları için uygun mudur?**  
+Kesinlikle! Sayfaların daha hızlı yüklenmesi için görselleri etkili bir şekilde optimize eder.
+
+**Aspose.Imaging için lisanslama seçenekleri nelerdir?**  
+Ücretsiz denemeyle başlayabilir ve ihtiyaçlarınıza göre geçici veya tam lisanslar arasından seçim yapabilirsiniz.
 
 ## Kaynaklar
 Daha fazla bilgi için şu kaynaklara göz atın:

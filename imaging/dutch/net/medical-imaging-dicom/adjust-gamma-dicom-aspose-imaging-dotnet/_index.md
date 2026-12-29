@@ -111,20 +111,20 @@ Om uw kennis verder te vergroten, kunt u de andere functies van Aspose.Imaging v
 
 ## FAQ-sectie
 
-1. **Wat is gammacorrectie?**
-   - Met gammacorrectie worden de helderheid en het contrast van afbeeldingen aangepast voor een helderder beeld.
+**Wat is gammacorrectie?**  
+Met gammacorrectie worden de helderheid en het contrast van afbeeldingen aangepast voor een helderder beeld.
 
-2. **Hoe installeer ik Aspose.Imaging?**
-   - Gebruik .NET CLI, Package Manager of NuGet UI zoals beschreven in deze handleiding.
+**Hoe installeer ik Aspose.Imaging?**  
+Gebruik .NET CLI, Package Manager of NuGet UI zoals beschreven in deze handleiding.
 
-3. **Kan ik naast gamma ook andere beeldeigenschappen aanpassen?**
-   - Ja, Aspose.Imaging biedt verschillende methoden om beeldattributen te manipuleren.
+**Kan ik naast gamma ook andere beeldeigenschappen aanpassen?**  
+Ja, Aspose.Imaging biedt verschillende methoden om beeldattributen te manipuleren.
 
-4. **Wat zijn de licentieopties voor Aspose.Imaging?**
-   - Opties zijn onder andere een gratis proefperiode, tijdelijke licenties en volledige aankoop.
+**Wat zijn de licentieopties voor Aspose.Imaging?**  
+Opties zijn onder andere een gratis proefperiode, tijdelijke licenties en volledige aankoop.
 
-5. **Hoe kan ik de prestaties optimaliseren bij het verwerken van meerdere afbeeldingen?**
-   - Overweeg om parallelle taken en efficiënte bestandsverwerkingspraktijken te gebruiken.
+**Hoe kan ik de prestaties optimaliseren bij het verwerken van meerdere afbeeldingen?**  
+Overweeg om parallelle taken en efficiënte bestandsverwerkingspraktijken te gebruiken.
 
 ## Bronnen
 

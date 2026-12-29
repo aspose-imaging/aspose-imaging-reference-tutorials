@@ -217,20 +217,20 @@ Ez az oktatóanyag az Aspose.Imaging Java-hoz való beállítását és használ
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Imaging Java-hoz?**
-   - Az Aspose.Imaging for Java egy olyan könyvtár, amely fejlett képalkotási funkciókat biztosít, lehetővé téve a fejlesztők számára a képek programozott létrehozását, módosítását és feldolgozását.
+**Mi az Aspose.Imaging Java-hoz?**  
+Az Aspose.Imaging for Java egy olyan könyvtár, amely fejlett képalkotási funkciókat biztosít, lehetővé téve a fejlesztők számára a képek programozott létrehozását, módosítását és feldolgozását.
 
-2. **Hogyan kezeljem az Aspose.Imaging betűtípusokkal kapcsolatos hibákat?**
-   - Győződjön meg arról, hogy a betűtípus-könyvtár elérési útja helyes és elérhető. Ellenőrizze, hogy a betűtípusok kompatibilisek-e a rendszer kódolási beállításaival.
+**Hogyan kezeljem az Aspose.Imaging betűtípusokkal kapcsolatos hibákat?**  
+Győződjön meg arról, hogy a betűtípus-könyvtár elérési útja helyes és elérhető. Ellenőrizze, hogy a betűtípusok kompatibilisek-e a rendszer kódolási beállításaival.
 
-3. **Használható az Aspose.Imaging kereskedelmi alkalmazásokban?**
-   - Igen, használhatod megvásárolt licenc vagy próbalicenc alapján fejlesztési és tesztelési célokra.
+**Használható az Aspose.Imaging kereskedelmi alkalmazásokban?**  
+Igen, használhatod megvásárolt licenc vagy próbalicenc alapján fejlesztési és tesztelési célokra.
 
-4. **Mik az EMU egységek az Aspose.Imagingben?**
-   - Az EMU-k (angol metrikus egységek) a Windows grafikus programozásban használt mértékegységek, ahol 1 EMU 0,25 mikrométernek felel meg.
+**Mik az EMU egységek az Aspose.Imagingben?**  
+Az EMU-k (angol metrikus egységek) a Windows grafikus programozásban használt mértékegységek, ahol 1 EMU 0,25 mikrométernek felel meg.
 
-5. **Hogyan integrálhatom ezt a megoldást más Java könyvtárakkal?**
-   - Használjon függőségkezelő eszközöket, mint például a Maven vagy a Gradle, az Aspose.Imaging és más könyvtárak közötti függőségek kezelésére és feloldására.
+**Hogyan integrálhatom ezt a megoldást más Java könyvtárakkal?**  
+Használjon függőségkezelő eszközöket, mint például a Maven vagy a Gradle, az Aspose.Imaging és más könyvtárak közötti függőségek kezelésére és feloldására.
 
 ## Erőforrás
 

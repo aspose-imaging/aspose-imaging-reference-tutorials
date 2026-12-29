@@ -157,20 +157,20 @@ try (JpegImage image = (JpegImage) Image.load(dataDir + "aspose-logo.jpg")) {
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Imaging을 어떻게 설치하나요?**
-   - "설정" 섹션의 Maven 또는 Gradle 설정 지침을 따르세요.
+**Java용 Aspose.Imaging을 어떻게 설치하나요?**  
+"설정" 섹션의 Maven 또는 Gradle 설정 지침을 따르세요.
 
-2. **Aspose.Imaging을 다른 이미지 포맷과 함께 사용할 수 있나요?**
-   - 네, Aspose.Imaging은 JPEG 외에도 다양한 포맷을 지원합니다.
+**Aspose.Imaging을 다른 이미지 포맷과 함께 사용할 수 있나요?**  
+네, Aspose.Imaging은 JPEG 외에도 다양한 포맷을 지원합니다.
 
-3. **이미지가 자동으로 올바르게 회전되지 않으면 어떻게 해야 하나요?**
-   - EXIF 방향 데이터가 있고 올바른지 확인하세요. 필요한 경우 수동으로 회전 각도를 설정하세요.
+**이미지가 자동으로 올바르게 회전되지 않으면 어떻게 해야 하나요?**  
+EXIF 방향 데이터가 있고 올바른지 확인하세요. 필요한 경우 수동으로 회전 각도를 설정하세요.
 
-4. **동시에 처리할 수 있는 이미지 수에 제한이 있나요?**
-   - 특별한 제한은 없지만, 동시 처리를 위해 시스템 리소스가 충분한지 확인하세요.
+**동시에 처리할 수 있는 이미지 수에 제한이 있나요?**  
+특별한 제한은 없지만, 동시 처리를 위해 시스템 리소스가 충분한지 확인하세요.
 
-5. **임시면허는 어떻게 받을 수 있나요?**
-   - 방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 이를 얻기 위한 지침을 확인하세요.
+**임시면허는 어떻게 받을 수 있나요?**  
+방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 이를 얻기 위한 지침을 확인하세요.
 
 ## 자원
 

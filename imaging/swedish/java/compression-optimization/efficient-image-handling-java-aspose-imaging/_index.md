@@ -236,19 +236,17 @@ A4: Använd specifika alternativklasser såsom `PngOptions`, `JpegOptions` osv. 
 **Q5: Vad ska jag göra om min bildbehandlingsapplikation är långsam?**  
 A5: Säkerställ att du cachar bilder efter laddning, ändrar storlek effektivt med proportionella metoder och hanterar minnet korrekt genom att frigöra resurser i tid.
 
-## Vanliga frågor
+**Q6: Är Aspose.Imaging lämpligt för storskalig batch‑behandling?**  
+A6: Absolut. Genom att kombinera caching med streaming‑API:er kan du bearbeta tusentals bilder med minimal minnesbelastning.
 
-**Q: Är Aspose.Imaging lämpligt för storskalig batch‑behandling?**  
-A: Absolut. Genom att kombinera caching med streaming‑API:er kan du bearbeta tusentals bilder med minimal minnesbelastning.
+**Q7: Stöder biblioteket storleksändring av animerade GIF‑filer?**  
+A7: Ja, Aspose.Imaging kan hantera animerade format samtidigt som bildramsdata bevaras under storleksändring.
 
-**Q: Stöder biblioteket storleksändring av animerade GIF‑filer?**  
-A: Ja, Aspose.Imaging kan hantera animerade format samtidigt som bildramsdata bevaras under storleksändring.
+**Q8: Kan jag integrera detta arbetsflöde i en Spring Boot‑tjänst?**  
+A8: Självklart. Injicera bara bildhanteringskoden i en service‑bean och exponera REST‑endpoints för on‑the‑fly‑optimering.
 
-**Q: Kan jag integrera detta arbetsflöde i en Spring Boot‑tjänst?**  
-A: Självklart. Injicera bara bildhanteringskoden i en service‑bean och exponera REST‑endpoints för on‑the‑fly‑optimering.
-
-**Q: Finns det licensrestriktioner för utveckling kontra produktion?**  
-A: Den kostnadsfria provversionen är obegränsad för utveckling och testning. Produktionsdistributioner kräver en köpt licens eller en temporär licens för korttidsutvärdering.
+**Q9: Finns det licensrestriktioner för utveckling kontra produktion?**  
+A9: Den kostnadsfria provversionen är obegränsad för utveckling och testning. Produktionsdistributioner kräver en köpt licens eller en temporär licens för korttidsutvärdering.
 
 ## Slutsats
 

@@ -188,9 +188,12 @@ Bu kılavuzda, Aspose.Imaging for .NET kullanarak resimleri etkili bir şekilde 
 Denemeye hazır mısınız? Bu çözümleri bugün projelerinizde uygulamaya başlayın!
 
 ## SSS Bölümü
-1. **Aspose.Imaging for .NET ne için kullanılır?**
-   - .NET uygulamalarında çeşitli formatlardaki görüntüleri yüklemek, işlemek ve kaydetmek için kullanılan bir kütüphanedir.
-2. **Aspose.Imaging kullanarak kalite kaybı yaşamadan görsellerin boyutunu değiştirebilir miyim?**
-   - Evet, ihtiyaçlarınıza göre Lanczos veya En Yakın Komşu gibi uygun yeniden örnekleme yöntemlerini seçerek.
-3. **Aspose.Imaging for .NET kullanmanın herhangi bir maliyeti var mı?**
-   - Ücretsiz deneme imkânı sunmasına rağmen, uzun vadeli kullanım için web sitelerinden lisans satın almak gerekiyor.
+
+**Aspose.Imaging for .NET ne için kullanılır?**  
+.NET uygulamalarında çeşitli formatlardaki görüntüleri yüklemek, işlemek ve kaydetmek için kullanılan bir kütüphanedir.
+
+**Aspose.Imaging kullanarak kalite kaybı yaşamadan görsellerin boyutunu değiştirebilir miyim?**  
+Evet, ihtiyaçlarınıza göre Lanczos veya En Yakın Komşu gibi uygun yeniden örnekleme yöntemlerini seçerek.
+
+**Aspose.Imaging for .NET kullanmanın herhangi bir maliyeti var mı?**  
+Ücretsiz deneme imkânı sunmasına rağmen, uzun vadeli kullanım için web sitelerinden lisans satın almak gerekiyor.
