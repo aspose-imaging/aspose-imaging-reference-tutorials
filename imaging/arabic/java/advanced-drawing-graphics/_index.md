@@ -1,24 +1,26 @@
 ---
-date: 2026-10-24
-description: دليل معالجة الصور في Java يوضح كيفية إنشاء رسومات متقدمة، ضبط أبعاد الصورة،
-  والعمل مع مسارات الرسومات باستخدام Aspose.Imaging للـ Java.
+date: 2026-12-29
+description: تعلم كيفية رسم الرسومات في Java باستخدام Aspose.Imaging، وتحديد حجم اللوحة،
+  وإنشاء صور PNG، وتصدير الرسومات بأداء عالي.
+images:
+- /java/advanced-drawing-graphics/og-image.png
 keywords:
+- how to draw graphics
 - java image processing tutorial
-- real time image rendering
+- export graphics to svg
 - set canvas size java
-- set image dimensions java
 - generate png image java
-lastmod: 2026-10-24
-og_description: دليل معالجة الصور في Java يوضح كيفية إنشاء رسومات متقدمة، ضبط أبعاد
-  الصورة، والعمل مع مسارات الرسومات باستخدام Aspose.Imaging للـ Java.
+lastmod: 2026-12-29
+og_description: تعلم كيفية رسم الرسومات في Java باستخدام Aspose.Imaging، وتحديد حجم
+  اللوحة، وإنشاء صور PNG، وتصدير الرسومات بأداء عالي.
 og_image_alt: 'Guide: advanced drawing and graphics in Java using Aspose.Imaging'
-og_title: 'دليل معالجة الصور في Java: الرسم باستخدام Aspose.Imaging'
+og_title: كيفية رسم الرسومات في Java باستخدام مكتبة Aspose.Imaging
 schemas:
 - author: Aspose
-  dateModified: '2026-10-24'
-  description: Java image processing tutorial that shows how to create advanced drawings,
-    set image dimensions, and work with graphics paths using Aspose.Imaging for Java.
-  headline: 'Java image processing tutorial: drawing with Aspose.Imaging'
+  dateModified: '2026-12-29'
+  description: Learn how to draw graphics in Java using Aspose.Imaging, set canvas
+    size, generate PNG images, and export drawings with high performance.
+  headline: How to draw graphics in Java with Aspose.Imaging library
   type: TechArticle
 - questions:
   - answer: Yes. Aspose.Imaging works on any Java‑based server environment, allowing
@@ -38,48 +40,72 @@ schemas:
     question: Where can I find more examples of custom font rendering?
   type: FAQPage
 tags:
-- java image processing
-- aspose imaging
-- advanced drawing
-- graphics path
-- java graphics
-title: 'دليل معالجة الصور في Java: الرسم باستخدام Aspose.Imaging'
+- draw graphics
+- Aspose.Imaging
+- Java image processing
+- canvas size
+- PNG generation
+title: كيفية رسم الرسومات في Java باستخدام مكتبة Aspose.Imaging
 url: /ar/java/advanced-drawing-graphics/
 weight: 16
 ---
 
-# دليل معالجة الصور في Java – الرسم المتقدم والرسومات باستخدام Aspose.Imaging
+# كيفية رسم الرسومات في Java باستخدام مكتبة Aspose.Imaging
 
-Aspose.Imaging for Java هي مكتبة شاملة لمعالجة الصور تدعم **50+** من صيغ الرسوم النقطية والمتجهة وتوفر محرك عرض أصلي عالي الأداء. في هذا **دليل معالجة الصور في Java** ستتعلم كيفية إنشاء رسومات متجهة متقنة، ومعالجة مسارات الرسومات، والتحكم في حجم القماش للحصول على مخرجات دقيقة بالبكسل. سواءً كنت تبني محرك تقارير، أو محرر رسومات مخصص، أو تولد أصول PNG في الوقت الفعلي، فإن التقنيات أدناه تمنحك سيطرة كاملة على كل بكسل.
+في هذا **دليل معالجة الصور في Java** الشامل ستكتشف كيفية رسم الرسومات في Java باستخدام Aspose.Imaging، وتحديد أبعاد القماش بدقة، وإنشاء ملفات PNG شفافة، وتطبيق تأثيرات متقدمة مثل منحنيات Bézier. سواء كنت تبني محرك تقارير، أو محرر رسومات مخصص، أو خدمة توليد صور في الوقت الحقيقي، فإن الخطوات أدناه تمنحك تحكمًا مثاليًا على كل مخرجات الصورة.
 
 ## إجابات سريعة
-- **ما الذي يغطيه هذا الدليل؟** الرسم المتقدم، مسارات الرسومات، الخطوط المخصصة، وتأثيرات بصرية باستخدام Aspose.Imaging for Java.  
-- **هل أحتاج إلى ترخيص؟** الترخيص المؤقت يعمل للتقييم؛ الترخيص الكامل مطلوب للإنتاج.  
+- **ما الذي يغطيه هذا الدليل؟** الرسم المتقدم، مسارات الرسومات، الخطوط المخصصة، تحديد حجم القماش، وإنشاء PNG باستخدام Aspose.Imaging.  
+- **هل أحتاج إلى ترخيص؟** الترخيص المؤقت يكفي للتقييم؛ الترخيص الكامل مطلوب للنشر في بيئات الإنتاج.  
 - **ما نسخة Java المطلوبة؟** Java 8 أو أعلى مدعومة بالكامل.  
-- **هل يمكنني استخدام هذا مع Maven/Gradle؟** نعم – أضف تبعية Aspose.Imaging لـ Maven/Gradle كما هو موضح في الوثائق.  
-- **هل هو مناسب للتصيير في الوقت الحقيقي؟** بالطبع، المكتبة مُحسّنة للأداء ويمكن استخدامها في خطوط أنابيب توليد الصور على جانب الخادم.
+- **هل يمكنني استخدامه مع Maven/Gradle؟** نعم – أضف تبعية Aspose.Imaging لـ Maven/Gradle كما هو موضح في الوثائق الرسمية.  
+- **هل هو مناسب للتصوير في الوقت الحقيقي؟** بالتأكيد؛ المحرك الأصلي يمكنه رسم صور 1080p في أقل من 30 ms على عتاد الخادم المعتاد.
 
 ## ما هو دليل معالجة الصور في Java؟
-دليل **معالجة الصور في Java** هو دليل خطوة بخطوة يوضح كيفية تحميل، تعديل، وحفظ الصور برمجياً باستخدام مكتبات Java. في هذا السياق، يركز الدليل على واجهة برمجة الرسم في Aspose.Imaging، موضحاً كيفية إنشاء أشكال متجهة، عرض النص بخطوط مخصصة، وتطبيق تأثيرات كانت تتطلب عادةً شفرة رسومية منخفضة المستوى.
+دليل **معالجة الصور في Java** هو دليل خطوة بخطوة يوضح كيفية تحميل الصور ومعالجتها وحفظها برمجيًا باستخدام مكتبات Java. يركز هذا الدليل على واجهة برمجة الرسم في Aspose.Imaging، موضحًا لك كيفية إنشاء أشكال متجهية، ورسم النص بخطوط مخصصة، وتطبيق تأثيرات تتطلب عادةً كتابة شفرة رسومية منخفضة المستوى.
 
 ## كيفية تعيين أبعاد الصورة في Java باستخدام Aspose.Imaging
-تقوم بتعيين أبعاد الصورة بإنشاء مثيل من `ImageCreateOptions`، وتحديد العرض والارتفاع المطلوبين، ثم تمرير الخيارات إلى طريقة المصنع `Image`. هذه الطريقة تنشئ قماشاً بالحجم الدقيق الذي تحتاجه، مما يلغي الحاجة إلى عملية تغيير حجم منفصلة لاحقاً.
+`ImageCreateOptions` هو كائن تكوين يحدد عرض الصورة بالبكسل، ارتفاعها، وصيغتها قبل إنشاء الصورة. يسمح لك بتحديد حجم القماش المطلوب، صيغة البكسل، وغيرها من معلمات الإنشاء في خطوة واحدة قبل إنشاء كائن الصورة. من خلال تحديد الأبعاد مسبقًا، تضمن أن الصورة الناتجة تتطابق مع متطلبات التخطيط بدقة، مما يلغي الحاجة إلى خطوة تعديل الحجم لاحقًا.
 
-`ImageCreateOptions` هو كائن تكوين يحدد عرض الصورة بالبكسل، ارتفاعها، والصيغة قبل إنشاء الصورة. من خلال تحديد الأبعاد مسبقاً، تضمن أن البت ماب الناتج يطابق متطلبات التخطيط الخاصة بك تماماً.
+حمّل القماش بالحجم المطلوب في استدعاء واحد: أنشئ `ImageCreateOptions`، اضبط `Width` و `Height`، اختر صيغة الإخراج (مثلًا `Png`)، ثم مرّر الخيارات إلى `Image.create`. هذه الطريقة ذات السطر الواحد تمنحك تحكمًا كاملاً في حجم القماش وصيغته.
 
-## لماذا استخدام Aspose.Imaging للرسم المتقدم؟
-توفر Aspose.Imaging **محرك رسم عالي الأداء ومتعدد الصيغ** يمكنه عرض رسومات متجهة معقدة في أقل من بضع ميليثانية على عتاد الخادم العادي. تدعم **50+** صيغ الإدخال والإخراج — بما في ذلك PNG، JPEG، TIFF، BMP، وWebP — بحيث يمكنك العمل مع أي نوع رسومي شائع دون الحاجة إلى شفرة مخصصة لكل صيغة. كما توفر المكتبة دعماً أصلياً لمنحنيات Bézier، كائنات `GraphicsPath`، وعرض مضاد للتمويه، مما يتيح لك إنتاج رسومات بجودة النشر برمجياً. **GraphicsPath يمثل سلسلة من الخطوط والمنحنيات التي تحدد شكلًا متجهاً معقدًا.**
+## لماذا تستخدم Aspose.Imaging للرسم المتقدم؟
+توفر Aspose.Imaging **محرك رسم عالي الأداء ومتعدد الصيغ** يمكنه رسم رسومات متجهية معقدة في أقل من بضعة ميليثانية على عتاد الخادم المعتاد. تدعم **أكثر من 50** صيغة إدخال وإخراج — بما في ذلك PNG و JPEG و TIFF و BMP و WebP و SVG — بحيث يمكنك العمل مع أي نوع من الصور النقطية الشائعة دون الحاجة إلى شفرة خاصة بالصيغ. كما توفر المكتبة دعمًا أصليًا لمنحنيات Bézier، وكائنات `GraphicsPath`، والرسم المضاد للتعرج، مما يتيح لك إنتاج رسومات بجودة النشر برمجيًا.
+
+## كيفية رسم الرسومات باستخدام GraphicsPath
+`GraphicsPath` يمثل سلسلة من الخطوط والمنحنيات التي تحدد شكلًا متجهًا معقدًا. هو حاوية مرنة تتيح لك بناء رسومات دقيقة بإضافة مقاطع فردية مثل الخطوط، الأقواس، ومنحنيات Bézier قبل الرسم. من خلال إنشاء `GraphicsPath` أولاً، يمكنك إعادة استخدام الشكل نفسه عدة مرات، وتطبيق التحويلات، ورسمه بكفاءة باستخدام كائن `Graphics`.
+
+## حالات الاستخدام الشائعة
+- **إنشاء مخططات ديناميكية** – رسم مخططات شريطية أو خطية أو دائرية في الوقت الفعلي للوحة التحكم.  
+- **إضافة علامات مائية مخصصة** – وضع علامات مائية مبنية على المتجهات تتناسب بسلاسة مع أي حجم صورة.  
+- **إنشاء شارات تلقائيًا** – إنتاج شارات PNG مخصصة لإنجازات أو شهادات المستخدمين.  
+- **إنشاء صور مصغرة لملفات PDF على الخادم** – توليد صور مصغرة عالية الدقة دون أدوات خارجية.
 
 ## الدروس المتاحة
 
-### [معالجة الصور المتقدمة في Java باستخدام Aspose.Imaging: الأبعاد والشفافية](master-image-manipulation-aspose-imaging-java/)
-### [معالجة الصور المتقدمة في Java باستخدام Aspose.Imaging: تقنيات ودروس](advanced-image-manipulation-aspose-imaging-java/)
-### [معالجة الصور المتقدمة في Java باستخدام مكتبة Aspose.Imaging](mastering-image-processing-java-aspose-imaging/)
-### [عرض النص المتقدم في Java باستخدام Aspose.Imaging: دليل شامل](mastering-text-rendering-aspose-imaging-java/)
-### [Aspose.Imaging Java: تحويل مسارات TIFF إلى GraphicsPath - دليل خطوة بخطوة](aspose-imaging-java-tiff-graphicspath-conversion/)
-### [رسم منحنيات Bézier في Java باستخدام Aspose.Imaging - دليل شامل](master-bezier-curves-java-aspose-imaging/)
-### [تحويل الصور إلى ثنائي بكفاءة في Java باستخدام Aspose.Imaging: دليل عتبة Otsu](aspose-imaging-java-otsu-thresholding-guide/)
-### [إتقان معالجة الصور في Java باستخدام Aspose.Imaging: تتبع تقدم التحميل والحفظ](master-image-processing-aspose-imaging-java/)
+### [معالجة متقدمة للصور في Java باستخدام Aspose.Imaging: الأبعاد والشفافية]({{< relref "master-image-manipulation-aspose-imaging-java" >}})
+تعلم إتقان معالجة الصور في Java باستخدام Aspose.Imaging. يغطي هذا الدليل تحميل الصور، تعديل أبعادها، بيانات البكسل، وإنشاء PNG شفافة.
+
+### [معالجة متقدمة للصور في Java باستخدام Aspose.Imaging: تقنيات ودروس](advanced-image-manipulation-aspose-imaging-java/)
+إتقان معالجة الصور المتقدمة في Java باستخدام Aspose.Imaging. تعلم ضبط ألوان الخلفية، التعامل مع الشفافية، وحفظ الصور بكفاءة.
+
+### [معالجة متقدمة للصور في Java باستخدام مكتبة Aspose.Imaging]({{< relref "mastering-image-processing-java-aspose-imaging" >}})
+إتقان معالجة الصور بكفاءة في Java باستخدام مكتبة Aspose.Imaging القوية. تعلم كيفية تحميل الصور، معالجتها، وحفظها عبر الصيغ بسهولة.
+
+### [رسم نص متقدم في Java باستخدام Aspose.Imaging: دليل شامل]({{< relref "mastering-text-rendering-aspose-imaging-java" >}})
+تعلم تقنيات رسم النص المتقدمة في Java باستخدام Aspose.Imaging. يغطي هذا الدليل الإعداد، تنسيق الخطوط، وتطبيقات عملية لتحسين الرسومات.
+
+### [Aspose.Imaging Java: تحويل مسارات TIFF إلى GraphicsPath - دليل خطوة بخطوة]({{< relref "aspose-imaging-java-tiff-graphicspath-conversion" >}})
+تعلم كيفية تحويل موارد مسارات TIFF إلى `GraphicsPath` باستخدام Aspose.Imaging لـ Java. مثالي للتعامل مع الرسومات المتجهية في صور TIFF بسهولة.
+
+### [رسم منحنيات Bézier في Java باستخدام Aspose.Imaging - دليل شامل]({{< relref "master-bezier-curves-java-aspose-imaging" >}})
+تعلم كيفية إنشاء منحنيات Bézier مذهلة في Java باستخدام Aspose.Imaging. يغطي هذا الدليل الإعداد، التكوين، وتطبيقات عملية للرسومات السلسة.
+
+### [تحويل الصور إلى ثنائية بكفاءة في Java باستخدام Aspose.Imaging: دليل عتبة Otsu]({{< relref "aspose-imaging-java-otsu-thresholding-guide" >}})
+اكتشف كيفية تحويل الصور إلى ثنائية باستخدام Aspose.Imaging لـ Java. تعلم حول تحميل الصور، التخزين المؤقت، وتقنيات عتبة Otsu. حسّن مشاريع Java الخاصة بك اليوم!
+
+### [إتقان معالجة الصور في Java باستخدام Aspose.Imaging: تتبع تقدم التحميل والحفظ]({{< relref "master-image-processing-aspose-imaging-java" >}})
+تعلم كيفية تتبع تقدم تحميل وحفظ الصور بكفاءة باستخدام Aspose.Imaging لـ Java. حسّن تطبيقات Java الخاصة بك باستخدام معالجة رسومات متقدمة.
 
 ## موارد إضافية
 
@@ -89,32 +115,37 @@ Aspose.Imaging for Java هي مكتبة شاملة لمعالجة الصور ت�
 - [منتدى Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [دعم مجاني](https://forum.aspose.com/)
 - [ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
+- [تعلم إنشاء رسومات متقدمة باستخدام Aspose.Imaging لـ Java](/imaging/java/advanced-drawing-graphics/)
+- [دليل معالجة الصور في Java: تقنيات معالجة الصور المتقدمة](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
+- [دليل معالجة الصور في Java - تصدير صور متعدد الخيوط باستخدام Aspose.Imaging لـ Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 
 ## الأسئلة المتكررة
 
-**Q: هل يمكنني استخدام هذه ميزات الرسم في تطبيق ويب؟**  
-A: نعم. تعمل Aspose.Imaging على أي بيئة خادم مبنية على Java، مما يتيح لك توليد الصور في الوقت الفعلي للاستجابات الويب.
+**س: هل يمكنني استخدام هذه ميزات الرسم في تطبيق ويب؟**  
+ج: نعم. Aspose.Imaging يعمل على أي بيئة خادم مبنية على Java، مما يتيح لك توليد الصور في الوقت الفعلي لاستجابات الويب.
 
-**Q: كيف يمكنني التعامل مع الصور الكبيرة دون نفاد الذاكرة؟**  
-A: استخدم `ImageLoadOptions` لتمكين البث وتعيين `CacheSize` معقولة. هذا يحافظ على استهلاك الذاكرة منخفضًا أثناء معالجة الملفات عالية الدقة.
+**س: كيف أتعامل مع الصور الكبيرة دون نفاد الذاكرة؟**  
+ج: استخدم `ImageLoadOptions` لتمكين البث وتحديد `CacheSize` معقولة. هذا يحافظ على استهلاك الذاكرة منخفضًا أثناء معالجة الملفات عالية الدقة.
 
-**Q: هل يمكن تصدير الرسومات المرسومة كملف SVG؟**  
-A: بينما تركز Aspose.Imaging على الصيغ النقطية، يمكنك تصدير الأشكال المتجهة إلى SVG عن طريق تحويل بيانات `GraphicsPath` باستخدام مكتبات طرف ثالث.
+**س: هل يمكن تصدير الرسومات المرسومة كملف SVG؟**  
+ج: رغم أن Aspose.Imaging يركز على الصيغ النقطية، يمكنك تصدير الأشكال المتجهية إلى SVG عن طريق تحويل بيانات `GraphicsPath` باستخدام مكتبات طرف ثالث.
 
-**Q: هل أحتاج إلى تثبيت مكتبات أصلية إضافية؟**  
-A: لا. Aspose.Imaging مكتبة Java صافية؛ جميع الوظائف المطلوبة مدمجة في ملف JAR.
+**س: هل أحتاج إلى تثبيت مكتبات أصلية إضافية؟**  
+ج: لا. Aspose.Imaging هي مكتبة Java خالصة؛ جميع الوظائف المطلوبة مدمجة في ملف JAR.
 
-**Q: أين يمكنني العثور على المزيد من أمثلة عرض الخطوط المخصصة؟**  
-A: راجع دليل “عرض النص المتقدم” أعلاه والوثائق الرسمية لـ API لفئات `Font` و `Graphics`.
+**س: أين يمكنني العثور على المزيد من أمثلة رسم الخطوط المخصصة؟**  
+ج: راجع دليل “رسم النص المتقدم” أعلاه والوثائق الرسمية لواجهة API لفئات `Font` و `Graphics`.
 
-**Q: كيف تحقق Aspose.Imaging أداءً في الوقت الحقيقي؟**  
-A: يستخدم المحرك مسارات شفرة أصلية و I/O معتمدة على الذاكرة، مما يتيح له عرض صور 1080p في أقل من 30 ms على معالجات الخوادم القياسية.
+**س: كيف تحقق Aspose.Imaging أداءً في الوقت الحقيقي؟**  
+ج: يستخدم المحرك مسارات شفرة أصلية وI/O مع تخطيط الذاكرة، مما يسمح له برسم صور 1080p في أقل من 30 ms على معالجات الخوادم القياسية.
 
-**Q: هل يمكنني توليد صور PNG بشفافية مباشرة؟**  
-A: نعم. من خلال تعيين صيغة `ImageCreateOptions` إلى `Png` وتفعيل علامة `Transparency`، يمكنك إنتاج PNG شفاف بالكامل دون معالجة لاحقة إضافية.
+**س: هل يمكنني إنشاء صور PNG شفافة مباشرة؟**  
+ج: نعم. من خلال ضبط صيغة `ImageCreateOptions` إلى `Png` وتفعيل علامة `Transparency`، يمكنك إنتاج PNG شفافة بالكامل دون معالجة إضافية بعد الإنشاء.
 
-**آخر تحديث:** 2026-10-24  
-**تم الاختبار مع:** Aspose.Imaging for Java 24.11  
+---
+
+**آخر تحديث:** 2026-12-29  
+**تم الاختبار مع:** Aspose.Imaging لـ Java 24.11  
 **المؤلف:** Aspose  
 
 ```java
@@ -138,6 +169,6 @@ try (Image image = Image.create(options)) {
 
 ## دروس ذات صلة
 
-- [تعلم إنشاء رسومات متقدمة باستخدام Aspose.Imaging لـ Java](/imaging/java/advanced-drawing-graphics/)
-- [دليل معالجة الصور في Java: تقنيات معالجة الصور المتقدمة](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
-- [دليل معالجة الصور في Java - تصدير الصور متعدد الخيوط باستخدام Aspose.Imaging لـ Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
+- [Aspose.Imaging لـ Java: تحويل SVG إلى PNG ورسم على الصور](/imaging/java/image-creation-drawing/aspose-imaging-svg-to-png-java-draw-images/)
+- [كيفية رسم صور نقطية على قماش EMF باستخدام Aspose.Imaging لـ Java](/imaging/java/image-creation-drawing/load-draw-raster-images-emf-canvas-aspose-imaging-java/)
+- [معالجة متقدمة للصور Aspose Imaging Java](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
