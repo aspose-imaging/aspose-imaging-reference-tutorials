@@ -141,9 +141,6 @@ Töltse be a képét egy `ByteArrayInputStream`-be, csomagolja be `StreamContain
 **Közvetlen válasz:** Ahhoz, hogy szinkronizált adatfolyamot hozzon létre Java-ban az Aspose.Imaging segítségével, hozza létre a `StreamContainer` példányt a forrásadatfolyam körül, és zárja le a `streamContainer.getSyncRoot()`-on I/O műveletek közben; ez biztosítja a kizárólagos hozzáférést és megakadályozza az adatversenyeket. A zár könnyű, és csak a rövid I/O szekciót kell védeni, a nehéz képfeldolgozást a záron kívül hagyva az optimális áteresztőképesség érdekében.
 
 `StreamContainer` az Aspose.Imaging csomagolója, amely beépített szinkronizációs objektumot biztosít bármely `InputStream` vagy `OutputStream` számára.  
-```text
-// definition anchor: the StreamContainer class is Aspose.Imaging's thread‑safe wrapper for streams.
-```
 Ezután a `synchronized (streamContainer.getSyncRoot())` blokkban végzi az olvasást/írást, meghívja az Aspose.Imaging API-kat a kép betöltéséhez vagy mentéséhez, és a blokk végén a zár automatikusan felszabadul.
 
 #### A kulcsfontosságú fogalmak magyarázata

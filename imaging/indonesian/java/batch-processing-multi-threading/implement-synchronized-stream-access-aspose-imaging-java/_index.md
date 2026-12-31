@@ -139,9 +139,6 @@ Muat gambar Anda ke dalam `ByteArrayInputStream`, bungkus dengan `StreamContaine
 **Jawaban langsung:** Untuk membuat stream tersinkronisasi di Java dengan Aspose.Imaging, buat sebuah `StreamContainer` di sekitar stream sumber Anda dan kunci pada `streamContainer.getSyncRoot()` saat melakukan I/O; ini memastikan akses eksklusif dan mencegah race condition. Kunci tersebut ringan, dan Anda hanya perlu melindungi bagian I/O yang singkat, meninggalkan pemrosesan gambar berat di luar kunci untuk throughput optimal.
 
 `StreamContainer` adalah pembungkus Aspose.Imaging yang menyediakan objek sinkronisasi bawaan untuk setiap `InputStream` atau `OutputStream`.  
-```text
-// definition anchor: the StreamContainer class is Aspose.Imaging's thread‑safe wrapper for streams.
-```
 Anda kemudian melakukan read/write di dalam blok `synchronized (streamContainer.getSyncRoot())`, memanggil API Aspose.Imaging untuk memuat atau menyimpan gambar, dan akhirnya kunci dilepaskan secara otomatis ketika blok berakhir.
 
 #### Penjelasan Konsep Kunci

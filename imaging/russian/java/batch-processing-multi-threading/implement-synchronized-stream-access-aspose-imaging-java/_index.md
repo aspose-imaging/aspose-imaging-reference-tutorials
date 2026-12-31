@@ -140,9 +140,6 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 **Прямой ответ:** Чтобы создать синхронизированный поток в Java с Aspose.Imaging, создайте экземпляр `StreamContainer` вокруг вашего исходного потока и блокируйте `streamContainer.getSyncRoot()` во время выполнения ввода‑вывода; это обеспечивает эксклюзивный доступ и предотвращает гонки данных. Замок лёгкий, и вам нужно защищать только короткий участок ввода‑вывода, оставляя тяжёлую обработку изображения вне замка для оптимальной пропускной способности.
 
 `StreamContainer` — обёртка Aspose.Imaging, предоставляющая встроенный объект синхронизации для любого `InputStream` или `OutputStream`.  
-```text
-// definition anchor: the StreamContainer class is Aspose.Imaging's thread‑safe wrapper for streams.
-```
 
 Затем вы выполняете чтение/запись внутри блока `synchronized (streamContainer.getSyncRoot())`, вызываете API Aspose.Imaging для загрузки или сохранения изображения и, наконец, замок автоматически освобождается по завершении блока.
 

@@ -138,10 +138,7 @@ Görüntünüzü bir `ByteArrayInputStream` içine yükleyin, `StreamContainer` 
 
 **Doğrudan cevap:** Java'da Aspose.Imaging ile eşzamanlı bir akış oluşturmak için, kaynak akışınızın etrafında bir `StreamContainer` örneği oluşturun ve I/O işlemleri sırasında `streamContainer.getSyncRoot()` üzerinde kilitleme yapın; bu, münhasır erişimi sağlar ve veri yarışlarını önler. Kilit hafiftir ve yalnızca kısa I/O bölümünü korumanız yeterlidir; yoğun görüntü işleme kilit dışına bırakılarak optimal verim elde edilir.
 
-`StreamContainer`, Aspose.Imaging’in herhangi bir `InputStream` veya `OutputStream` için yerleşik bir senkronizasyon nesnesi sağlayan sarmalayıcısıdır.  ```text
-// definition anchor: the StreamContainer class is Aspose.Imaging's thread‑safe wrapper for streams.
-```
-Daha sonra, `synchronized (streamContainer.getSyncRoot())` bloğu içinde okuma/yazma işlemini gerçekleştirir, görüntüyü yüklemek veya kaydetmek için Aspose.Imaging API'lerini çağırırsınız ve blok sona erdiğinde kilit otomatik olarak serbest bırakılır.
+`StreamContainer`, Aspose.Imaging’in herhangi bir `InputStream` veya `OutputStream` için yerleşik bir senkronizasyon nesnesi sağlayan sarmalayıcısıdır.Daha sonra, `synchronized (streamContainer.getSyncRoot())` bloğu içinde okuma/yazma işlemini gerçekleştirir, görüntüyü yüklemek veya kaydetmek için Aspose.Imaging API'lerini çağırırsınız ve blok sona erdiğinde kilit otomatik olarak serbest bırakılır.
 
 #### Temel kavramların açıklaması
 - **`StreamContainer`** – Herhangi bir `InputStream`/`OutputStream`'i sarar ve kilitleme için bir `getSyncRoot()` metodu sağlar.  

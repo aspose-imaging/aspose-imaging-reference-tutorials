@@ -139,9 +139,6 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 **Direct answer:** لإنشاء تدفق متزامن في Java باستخدام Aspose.Imaging، أنشئ كائن `StreamContainer` حول تدفق المصدر الخاص بك وقم بالقفل على `streamContainer.getSyncRoot()` أثناء تنفيذ عمليات I/O؛ هذا يضمن وصولًا حصريًا ويمنع سباقات البيانات. القفل خفيف الوزن، وتحتاج فقط إلى حماية قسم I/O القصير، مع ترك معالجة الصورة الثقيلة خارج القفل لتحقيق أعلى إنتاجية.
 
 `StreamContainer` هو غلاف Aspose.Imaging الذي يوفر كائن مزامنة مدمج لأي `InputStream` أو `OutputStream`.  
-```text
-// definition anchor: the StreamContainer class is Aspose.Imaging's thread‑safe wrapper for streams.
-```
 بعد ذلك تقوم بالقراءة/الكتابة داخل كتلة `synchronized (streamContainer.getSyncRoot())`، تستدعي واجهات Aspose.Imaging لتحميل أو حفظ الصورة، وأخيرًا يتم تحرير القفل تلقائيًا عند انتهاء الكتلة.
 
 #### شرح المفاهيم الرئيسية
