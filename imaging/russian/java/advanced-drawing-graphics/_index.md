@@ -83,28 +83,28 @@ Aspose.Imaging предоставляет **high‑performance, cross‑format d
 
 ## Доступные учебники
 
-### [Продвинутая манипуляция изображениями в java с Aspose.Imaging: размеры и прозрачность]({{< relref "master-image-manipulation-aspose-imaging-java" >}})
+### [Продвинутая манипуляция изображениями в java с Aspose.Imaging: размеры и прозрачность](/imaging/ru/java/advanced-drawing-graphics/master-image-manipulation-aspose-imaging-java/)
 Learn to master image manipulation in Java using Aspose.Imaging. This tutorial covers loading, modifying image dimensions, pixel data, and creating transparent PNGs.
 
 ### [Продвинутая манипуляция изображениями java с Aspose.Imaging: техники и учебники](advanced-image-manipulation-aspose-imaging-java/)
 Master advanced image manipulation in Java using Aspose.Imaging. Learn to set background colors, handle transparency, and save images efficiently.
 
-### [Продвинутая обработка изображений java с библиотекой Aspose.Imaging]({{< relref "mastering-image-processing-java-aspose-imaging" >}})
+### [Продвинутая обработка изображений java с библиотекой Aspose.Imaging](/imaging/ru/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-imaging/)
 Master efficient image processing in Java using the powerful Aspose.Imaging library. Learn how to load, manipulate, and save images across formats with ease.
 
-### [Продвинутое рендеринг текста в java с Aspose.Imaging: полное руководство]({{< relref "mastering-text-rendering-aspose-imaging-java" >}})
+### [Продвинутое рендеринг текста в java с Aspose.Imaging: полное руководство](/imaging/ru/java/advanced-drawing-graphics/mastering-text-rendering-aspose-imaging-java/)
 Learn advanced text rendering techniques in Java using Aspose.Imaging. This guide covers setup, font styling, and practical applications for enhanced graphics.
 
-### [Aspose.Imaging java: конвертация TIFF путей в graphicsPath — пошаговое руководство]({{< relref "aspose-imaging-java-tiff-graphicspath-conversion" >}})
+### [Aspose.Imaging java: конвертация TIFF путей в graphicsPath — пошаговое руководство](/imaging/ru/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
 Learn how to convert TIFF path resources into `GraphicsPath` using Aspose.Imaging for Java. Perfect for handling vector graphics in TIFF images with ease.
 
-### [Рисование кривых Безье в java с Aspose.Imaging — полное руководство]({{< relref "master-bezier-curves-java-aspose-imaging" >}})
+### [Рисование кривых Безье в java с Aspose.Imaging — полное руководство](/imaging/ru/java/advanced-drawing-graphics/master-bezier-curves-java-aspose-imaging/)
 Learn how to create stunning Bézier curves in Java using Aspose.Imaging. This guide covers setup, configuration, and practical applications for smooth graphics.
 
-### [Эффективная бинаризация изображений в java с Aspose.Imaging: руководство по порогу Оцу]({{< relref "aspose-imaging-java-otsu-thresholding-guide" >}})
+### [Эффективная бинаризация изображений в java с Aspose.Imaging: руководство по порогу Оцу](/imaging/ru/java/advanced-drawing-graphics/aspose-imaging-java-otsu-thresholding-guide/)
 Discover how to binarize images using Aspose.Imaging for Java. Learn about image loading, caching, and Otsu thresholding techniques. Enhance your Java projects today!
 
-### [Мастерская обработка изображений в java с Aspose.Imaging: отслеживание загрузки и сохранения]({{< relref "master-image-processing-aspose-imaging-java" >}})
+### [Мастерская обработка изображений в java с Aspose.Imaging: отслеживание загрузки и сохранения](/imaging/ru/java/advanced-drawing-graphics/master-image-processing-aspose-imaging-java/)
 Learn how to efficiently track image load and save progress using Aspose.Imaging for Java. Optimize your Java applications with advanced graphics handling.
 
 ## Дополнительные ресурсы
@@ -115,8 +115,8 @@ Learn how to efficiently track image load and save progress using Aspose.Imaging
 - [Форум Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-- [Изучите создание продвинутых рисунков с Aspose.Imaging для Java](/imaging/java/advanced-drawing-graphics/)
-- [Учебник по обработке изображений Java: продвинутые техники манипуляции изображениями](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
+- [Изучите создание продвинутых рисунков с Aspose.Imaging для Java](/imaging/ru/java/advanced-drawing-graphics/)
+- [Учебник по обработке изображений Java: продвинутые техники манипуляции изображениями](/imaging/ru/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
 - [Учебник по обработке изображений Java — многопоточный экспорт изображений с Aspose.Imaging для Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 
 ## Часто задаваемые вопросы
@@ -169,4 +169,4 @@ try (Image image = Image.create(options)) {
 
 - [Aspose.Imaging для Java: конвертация SVG в PNG и рисование на изображениях](/imaging/java/image-creation-drawing/aspose-imaging-svg-to-png-java-draw-images/)
 - [Как рисовать растровые изображения на холсте EMF с Aspose.Imaging для Java](/imaging/java/image-creation-drawing/load-draw-raster-images-emf-canvas-aspose-imaging-java/)
-- [Продвинутая манипуляция изображениями Aspose Imaging Java](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
+- [Продвинутая манипуляция изображениями Aspose Imaging Java](/imaging/ru/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)

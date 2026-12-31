@@ -83,28 +83,28 @@ weight: 16
 
 ## الدروس المتاحة
 
-### [معالجة متقدمة للصور في Java باستخدام Aspose.Imaging: الأبعاد والشفافية]({{< relref "master-image-manipulation-aspose-imaging-java" >}})
+### [معالجة متقدمة للصور في Java باستخدام Aspose.Imaging: الأبعاد والشفافية](/imaging/ar/java/advanced-drawing-graphics/master-image-manipulation-aspose-imaging-java/)
 تعلم إتقان معالجة الصور في Java باستخدام Aspose.Imaging. يغطي هذا الدليل تحميل الصور، تعديل أبعادها، بيانات البكسل، وإنشاء PNG شفافة.
 
 ### [معالجة متقدمة للصور في Java باستخدام Aspose.Imaging: تقنيات ودروس](advanced-image-manipulation-aspose-imaging-java/)
 إتقان معالجة الصور المتقدمة في Java باستخدام Aspose.Imaging. تعلم ضبط ألوان الخلفية، التعامل مع الشفافية، وحفظ الصور بكفاءة.
 
-### [معالجة متقدمة للصور في Java باستخدام مكتبة Aspose.Imaging]({{< relref "mastering-image-processing-java-aspose-imaging" >}})
+### [معالجة متقدمة للصور في Java باستخدام مكتبة Aspose.Imaging](/imaging/ar/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-imaging/)
 إتقان معالجة الصور بكفاءة في Java باستخدام مكتبة Aspose.Imaging القوية. تعلم كيفية تحميل الصور، معالجتها، وحفظها عبر الصيغ بسهولة.
 
-### [رسم نص متقدم في Java باستخدام Aspose.Imaging: دليل شامل]({{< relref "mastering-text-rendering-aspose-imaging-java" >}})
+### [رسم نص متقدم في Java باستخدام Aspose.Imaging: دليل شامل](/imaging/ar/java/advanced-drawing-graphics/mastering-text-rendering-aspose-imaging-java/)
 تعلم تقنيات رسم النص المتقدمة في Java باستخدام Aspose.Imaging. يغطي هذا الدليل الإعداد، تنسيق الخطوط، وتطبيقات عملية لتحسين الرسومات.
 
-### [Aspose.Imaging Java: تحويل مسارات TIFF إلى GraphicsPath - دليل خطوة بخطوة]({{< relref "aspose-imaging-java-tiff-graphicspath-conversion" >}})
+### [Aspose.Imaging Java: تحويل مسارات TIFF إلى GraphicsPath - دليل خطوة بخطوة](/imaging/ar/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
 تعلم كيفية تحويل موارد مسارات TIFF إلى `GraphicsPath` باستخدام Aspose.Imaging لـ Java. مثالي للتعامل مع الرسومات المتجهية في صور TIFF بسهولة.
 
-### [رسم منحنيات Bézier في Java باستخدام Aspose.Imaging - دليل شامل]({{< relref "master-bezier-curves-java-aspose-imaging" >}})
+### [رسم منحنيات Bézier في Java باستخدام Aspose.Imaging - دليل شامل](/imaging/ar/java/advanced-drawing-graphics/master-bezier-curves-java-aspose-imaging/)
 تعلم كيفية إنشاء منحنيات Bézier مذهلة في Java باستخدام Aspose.Imaging. يغطي هذا الدليل الإعداد، التكوين، وتطبيقات عملية للرسومات السلسة.
 
-### [تحويل الصور إلى ثنائية بكفاءة في Java باستخدام Aspose.Imaging: دليل عتبة Otsu]({{< relref "aspose-imaging-java-otsu-thresholding-guide" >}})
+### [تحويل الصور إلى ثنائية بكفاءة في Java باستخدام Aspose.Imaging: دليل عتبة Otsu](/imaging/ar/java/advanced-drawing-graphics/aspose-imaging-java-otsu-thresholding-guide/)
 اكتشف كيفية تحويل الصور إلى ثنائية باستخدام Aspose.Imaging لـ Java. تعلم حول تحميل الصور، التخزين المؤقت، وتقنيات عتبة Otsu. حسّن مشاريع Java الخاصة بك اليوم!
 
-### [إتقان معالجة الصور في Java باستخدام Aspose.Imaging: تتبع تقدم التحميل والحفظ]({{< relref "master-image-processing-aspose-imaging-java" >}})
+### [إتقان معالجة الصور في Java باستخدام Aspose.Imaging: تتبع تقدم التحميل والحفظ](/imaging/ar/java/advanced-drawing-graphics/master-image-processing-aspose-imaging-java/)
 تعلم كيفية تتبع تقدم تحميل وحفظ الصور بكفاءة باستخدام Aspose.Imaging لـ Java. حسّن تطبيقات Java الخاصة بك باستخدام معالجة رسومات متقدمة.
 
 ## موارد إضافية
@@ -115,8 +115,8 @@ weight: 16
 - [منتدى Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [دعم مجاني](https://forum.aspose.com/)
 - [ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
-- [تعلم إنشاء رسومات متقدمة باستخدام Aspose.Imaging لـ Java](/imaging/java/advanced-drawing-graphics/)
-- [دليل معالجة الصور في Java: تقنيات معالجة الصور المتقدمة](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
+- [تعلم إنشاء رسومات متقدمة باستخدام Aspose.Imaging لـ Java](/imaging/ar/java/advanced-drawing-graphics/)
+- [دليل معالجة الصور في Java: تقنيات معالجة الصور المتقدمة](/imaging/ar/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
 - [دليل معالجة الصور في Java - تصدير صور متعدد الخيوط باستخدام Aspose.Imaging لـ Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 
 ## الأسئلة المتكررة
@@ -171,4 +171,4 @@ try (Image image = Image.create(options)) {
 
 - [Aspose.Imaging لـ Java: تحويل SVG إلى PNG ورسم على الصور](/imaging/java/image-creation-drawing/aspose-imaging-svg-to-png-java-draw-images/)
 - [كيفية رسم صور نقطية على قماش EMF باستخدام Aspose.Imaging لـ Java](/imaging/java/image-creation-drawing/load-draw-raster-images-emf-canvas-aspose-imaging-java/)
-- [معالجة متقدمة للصور Aspose Imaging Java](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
+- [معالجة متقدمة للصور Aspose Imaging Java](/imaging/ar/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
