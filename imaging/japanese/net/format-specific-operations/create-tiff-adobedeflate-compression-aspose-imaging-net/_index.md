@@ -148,8 +148,7 @@ using (TiffImage tiffImage = new TiffImage(new TiffFrame(options, 100, 100)))
 
 もっと詳しく知りたいですか？ [FAQセクション](#faq-section) さらに詳しい情報をご覧ください。
 
-## FAQセクション
-
+## FAQセクション {#faq-section}
 **質問1**: Aspose.Imaging で他の種類の圧縮を使用できますか?
 - **あ**はい、Aspose.ImagingはLZWやPackBitsといった様々なTIFF圧縮形式をサポートしています。詳細はドキュメントをご覧ください。
 

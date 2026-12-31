@@ -137,8 +137,8 @@ Alternativement, vous pouvez **télécharger directement** le dernier JAR Aspose
 Vous pouvez commencer avec un essai gratuit pour explorer les fonctionnalités d'Aspose.Imaging. Pour une utilisation prolongée, envisagez de demander une licence temporaire ou d'acheter une licence complète :
 
 - **Essai gratuit :** Visitez [Aspose Imaging Java Releases](/imaging/java/) pour télécharger et essayer la bibliothèque.
-- **Licence temporaire :** Obtenez‑la sur [Aspose Temporary License Page](/purchase/temporary-license/).
-- **Achat :** Pour une solution permanente, rendez‑vous sur [Aspose Purchase](/purchase/buy).
+- **Licence temporaire :** Obtenez‑la sur [Aspose Temporary License Page](https://purchase.aspose.com/temporary-license/).
+- **Achat :** Pour une solution permanente, rendez‑vous sur [Aspose Purchase](https://purchase.aspose.com/buy).
 
 Une fois que vous avez intégré Aspose.Imaging à votre projet et configuré les licences nécessaires, vous êtes prêt à commencer à mettre en œuvre notre guide de création de TIFF multipage.
 
@@ -274,13 +274,13 @@ R : Oui. Utilisez `Image.load("existing.tiff")` et parcourez `((TiffImage)image)
 R : Traitez les pages par lots et appelez périodiquement `System.gc()` ou utilisez le modèle `try-with-resources` de Java (comme montré) pour libérer la mémoire rapidement.
 
 ## Ressources
-- [Documentation Aspose.Imaging pour Java](/reference/imaging/java/)
+- [Documentation Aspose.Imaging pour Java](https://reference.aspose.com/imaging/java/)
 - [Télécharger la dernière version](/imaging/java/)
-- [Options d'achat de licence](/purchase/buy)
+- [Options d'achat de licence](https://purchase.aspose.com/buy)
 - [Commencer avec un essai gratuit](/imaging/java/)
-- [Informations sur la licence temporaire](/purchase/temporary-license/)
-- [Support communautaire et forums](/forum/imaging/14)
-- [Achat Aspose](/purchase/buy)
+- [Informations sur la licence temporaire](https://purchase.aspose.com/temporary-license/)
+- [Support communautaire et forums](https://forum.aspose.com/c/imaging/10)
+- [Achat Aspose](https://purchase.aspose.com/buy)
 
 En exploitant ces ressources, vous pouvez approfondir votre compréhension d'Aspose.Imaging pour Java et l'appliquer efficacement dans vos projets. Bon codage !
 

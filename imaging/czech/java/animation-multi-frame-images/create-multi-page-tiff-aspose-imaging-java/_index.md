@@ -139,8 +139,8 @@ Alternativně můžete **přímo stáhnout** nejnovější JAR Aspose.Imaging pr
 
 Můžete začít s bezplatnou zkušební verzí a prozkoumat funkce Aspose.Imaging. Pro rozšířené použití zvažte dočasnou licenci nebo zakoupení plné licence:
 - **Bezplatná zkušební verze:** Navštivte [Aspose Imaging Java Releases](/imaging/java/) a stáhněte si knihovnu k vyzkoušení.
-- **Dočasná licence:** Získejte ji na [Aspose Temporary License Page](/purchase/temporary-license/).
-- **Nákup:** Pro trvalé řešení přejděte na [Aspose Purchase](/purchase/buy).
+- **Dočasná licence:** Získejte ji na [Aspose Temporary License Page](https://purchase.aspose.com/temporary-license/).
+- **Nákup:** Pro trvalé řešení přejděte na [Aspose Purchase](https://purchase.aspose.com/buy).
 
 Jakmile integrujete Aspose.Imaging do svého projektu a nastavíte potřebné licence, jste připraveni začít implementovat náš průvodce tvorbou vícestránkových TIFF.
 
@@ -284,13 +284,13 @@ A: Zpracovávejte stránky po dávkách a periodicky volajte `System.gc()` nebo 
 
 ## Zdroje
 
-- [Aspose.Imaging pro Java Dokumentace](/reference/imaging/java/)
+- [Aspose.Imaging pro Java Dokumentace](https://reference.aspose.com/imaging/java/)
 - [Stáhnout nejnovější verzi](/imaging/java/)
-- [Možnosti nákupu licencí](/purchase/buy)
+- [Možnosti nákupu licencí](https://purchase.aspose.com/buy)
 - [Začít s bezplatnou zkušební verzí](/imaging/java/)
-- [Informace o dočasné licenci](/purchase/temporary-license/)
-- [Komunitní podpora a fóra](/forum/imaging/14)
-- [Aspose Nákup](/purchase/buy)
+- [Informace o dočasné licenci](https://purchase.aspose.com/temporary-license/)
+- [Komunitní podpora a fóra](https://forum.aspose.com/c/imaging/10)
+- [Aspose Nákup](https://purchase.aspose.com/buy)
 
 Využitím těchto zdrojů můžete prohloubit své porozumění Aspose.Imaging pro Java a efektivně jej aplikovat ve svých projektech. Šťastné programování!
 

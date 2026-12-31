@@ -138,8 +138,8 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 您可以先使用免費試用版來探索 Aspose.Imaging 的功能。若需長期使用，請考慮申請臨時授權或購買完整授權：
 
 - **免費試用：** 前往 [Aspose Imaging Java Releases](/imaging/java/) 下載並試用此函式庫。
-- **臨時授權：** 可從 [Aspose Temporary License Page](/purchase/temporary-license/) 取得。
-- **購買：** 若需永久方案，請前往 [Aspose Purchase](/purchase/buy)。
+- **臨時授權：** 可從 [Aspose Temporary License Page](https://purchase.aspose.com/temporary-license/) 取得。
+- **購買：** 若需永久方案，請前往 [Aspose Purchase](https://purchase.aspose.com/buy)。
 
 當您已將 Aspose.Imaging 整合至專案並設定好必要的授權後，即可開始實作我們的多頁 TIFF 建立指南。
 
@@ -285,13 +285,13 @@ A: 將頁面分批處理，並定期呼叫 `System.gc()` 或使用 Java 的 `try
 
 ## 資源
 
-- [Aspose.Imaging for Java 文件](/reference/imaging/java/)
+- [Aspose.Imaging for Java 文件](https://reference.aspose.com/imaging/java/)
 - [下載最新版本](/imaging/java/)
-- [購買授權選項](/purchase/buy)
+- [購買授權選項](https://purchase.aspose.com/buy)
 - [開始免費試用](/imaging/java/)
-- [臨時授權資訊](/purchase/temporary-license/)
-- [社群支援與論壇](/forum/imaging/14)
-- [Aspose 購買](/purchase/buy)
+- [臨時授權資訊](https://purchase.aspose.com/temporary-license/)
+- [社群支援與論壇](https://forum.aspose.com/c/imaging/10)
+- [Aspose 購買](https://purchase.aspose.com/buy)
 
 透過這些資源，您可以加深對 Aspose.Imaging for Java 的了解，並在專案中有效運用。祝開發順利！
 

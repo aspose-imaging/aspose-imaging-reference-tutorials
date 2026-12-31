@@ -153,8 +153,7 @@ In this tutorial, you've learned how to create a TIFF image with AdobeDeflate co
 
 Ready to dive deeper? Head over to our [FAQ section](#faq-section) for more insights.
 
-## FAQ Section
-
+## FAQ Section {#faq-section}
 **Q1**: Can I use other types of compression with Aspose.Imaging?
 - **A**: Yes, Aspose.Imaging supports various TIFF compressions like LZW and PackBits. Refer to the documentation for specifics.
 

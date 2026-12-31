@@ -146,7 +146,7 @@ Trong hướng dẫn này, bạn đã học cách tạo ảnh TIFF với AdobeDe
 - Hãy thử áp dụng những kỹ thuật này vào dự án của bạn.
 - Khám phá các tính năng bổ sung của thư viện Aspose.Imaging.
 
-Sẵn sàng để lặn sâu hơn? Hãy đến với [Phần Câu hỏi thường gặp](#faq-section) để có thêm thông tin chi tiết.
+Sẵn sàng để lặn sâu hơn? Hãy đến với Phần Câu hỏi thường gặp để có thêm thông tin chi tiết.
 
 ## Phần Câu hỏi thường gặp
 

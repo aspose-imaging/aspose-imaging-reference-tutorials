@@ -141,8 +141,8 @@ Alternatively, you can **directly download** the latest Aspose.Imaging for Java 
 
 You can start with a free trial to explore the features of Aspose.Imaging. For extended use, consider applying for a temporary license or purchasing a full license:
 - **Free trial:** Visit [Aspose Imaging Java Releases](/imaging/java/) to download and try out the library.
-- **Temporary license:** Obtain it from [Aspose Temporary License Page](/purchase/temporary-license/).
-- **Purchase:** For a permanent solution, head over to [Aspose Purchase](/purchase/buy).
+- **Temporary license:** Obtain it from [Aspose Temporary License Page](https://purchase.aspose.com/temporary-license/).
+- **Purchase:** For a permanent solution, head over to [Aspose Purchase](https://purchase.aspose.com/buy).
 
 Once you have integrated Aspose.Imaging into your project and set up the necessary licenses, you're ready to begin implementing our multi‑page TIFF creation guide.
 
@@ -288,13 +288,13 @@ A: Process pages in batches and periodically call `System.gc()` or use Java's `t
 
 ## Resources
 
-- [Aspose.Imaging for Java Documentation](/reference/imaging/java/)
+- [Aspose.Imaging for Java Documentation](https://reference.aspose.com/imaging/java/)
 - [Download Latest Version](/imaging/java/)
-- [Purchase Licensing Options](/purchase/buy)
+- [Purchase Licensing Options](https://purchase.aspose.com/buy)
 - [Start with a Free Trial](/imaging/java/)
-- [Temporary License Information](/purchase/temporary-license/)
-- [Community Support and Forums](/forum/imaging/14)
-- [Aspose Purchase](/purchase/buy)
+- [Temporary License Information](https://purchase.aspose.com/temporary-license/)
+- [Community Support and Forums](https://forum.aspose.com/c/imaging/10)
+- [Aspose Purchase](https://purchase.aspose.com/buy)
 
 By leveraging these resources, you can deepen your understanding of Aspose.Imaging for Java and apply it effectively in your projects. Happy coding!
 

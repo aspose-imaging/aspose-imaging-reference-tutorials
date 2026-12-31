@@ -140,8 +140,8 @@ Alternativt kan du **direkt ladda ner** den senaste Aspose.Imaging för Java JAR
 Du kan börja med en gratis provperiod för att utforska funktionerna i Aspose.Imaging. För längre användning, överväg att ansöka om en tillfällig licens eller köpa en fullständig licens:
 
 - **Gratis provperiod:** Besök [Aspose Imaging Java-utgåvor](/imaging/java/) för att ladda ner och prova biblioteket.
-- **Tillfällig licens:** Skaffa den från [Aspose Tillfällig Licens-sida](/purchase/temporary-license/).
-- **Köp:** För en permanent lösning, gå till [Aspose Köp](/purchase/buy).
+- **Tillfällig licens:** Skaffa den från [Aspose Tillfällig Licens-sida](https://purchase.aspose.com/temporary-license/).
+- **Köp:** För en permanent lösning, gå till [Aspose Köp](https://purchase.aspose.com/buy).
 
 När du har integrerat Aspose.Imaging i ditt projekt och ställt in nödvändiga licenser, är du redo att börja implementera vår guide för skapande av flersidig TIFF.
 
@@ -287,13 +287,13 @@ A: Bearbeta sidor i batcher och anropa periodiskt `System.gc()` eller använd Ja
 
 ## Resurser
 
-- [Aspose.Imaging för Java-dokumentation](/reference/imaging/java/)
+- [Aspose.Imaging för Java-dokumentation](https://reference.aspose.com/imaging/java/)
 - [Ladda ner senaste versionen](/imaging/java/)
-- [Köp licensalternativ](/purchase/buy)
+- [Köp licensalternativ](https://purchase.aspose.com/buy)
 - [Börja med en gratis provperiod](/imaging/java/)
-- [Information om tillfällig licens](/purchase/temporary-license/)
-- [Community‑stöd och forum](/forum/imaging/14)
-- [Aspose Köp](/purchase/buy)
+- [Information om tillfällig licens](https://purchase.aspose.com/temporary-license/)
+- [Community‑stöd och forum](https://forum.aspose.com/c/imaging/10)
+- [Aspose Köp](https://purchase.aspose.com/buy)
 
 Genom att utnyttja dessa resurser kan du fördjupa din förståelse för Aspose.Imaging för Java och tillämpa det effektivt i dina projekt. Lycka till med kodningen!
 

@@ -140,8 +140,8 @@ Alternatif olarak, en son Aspose.Imaging for Java JAR dosyasını doğrudan [Asp
 
 Özellikleri keşfetmek için ücretsiz bir deneme ile başlayabilirsiniz. Uzun vadeli kullanım için geçici bir lisans almayı veya tam bir lisans satın almayı düşünün:
 - **Ücretsiz deneme:** Kütüphaneyi indirmek ve denemek için [Aspose Imaging Java Releases](/imaging/java/) adresini ziyaret edin.
-- **Geçici lisans:** [Aspose Geçici Lisans Sayfası](/purchase/temporary-license/) üzerinden temin edin.
-- **Satın alma:** Kalıcı bir çözüm için [Aspose Satın Alma](/purchase/buy) sayfasına gidin.
+- **Geçici lisans:** [Aspose Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) üzerinden temin edin.
+- **Satın alma:** Kalıcı bir çözüm için [Aspose Satın Alma](https://purchase.aspose.com/buy) sayfasına gidin.
 
 Aspose.Imaging'i projenize entegre edip gerekli lisansları ayarladığınızda, çok‑sayfalı TIFF oluşturma rehberimizi uygulamaya hazır olacaksınız.
 
@@ -287,13 +287,13 @@ Java'da görüntü işleme kütüphaneleriyle çalışırken:
 
 ## Kaynaklar
 
-- [Aspose.Imaging for Java Belgeleri](/reference/imaging/java/)
+- [Aspose.Imaging for Java Belgeleri](https://reference.aspose.com/imaging/java/)
 - [En Son Sürümü İndir](/imaging/java/)
-- [Lisans Satın Alma Seçenekleri](/purchase/buy)
+- [Lisans Satın Alma Seçenekleri](https://purchase.aspose.com/buy)
 - [Ücretsiz Deneme ile Başlayın](/imaging/java/)
-- [Geçici Lisans Bilgileri](/purchase/temporary-license/)
-- [Topluluk Desteği ve Forumlar](/forum/imaging/14)
-- [Aspose Satın Alma](/purchase/buy)
+- [Geçici Lisans Bilgileri](https://purchase.aspose.com/temporary-license/)
+- [Topluluk Desteği ve Forumlar](https://forum.aspose.com/c/imaging/10)
+- [Aspose Satın Alma](https://purchase.aspose.com/buy)
 
 Bu kaynakları kullanarak Aspose.Imaging for Java hakkında bilginizi derinleştirebilir ve projelerinizde etkili bir şekilde uygulayabilirsiniz. İyi kodlamalar!
 

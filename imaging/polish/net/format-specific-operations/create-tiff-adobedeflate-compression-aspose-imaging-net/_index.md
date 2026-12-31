@@ -148,8 +148,7 @@ W tym samouczku dowiedziałeś się, jak utworzyć obraz TIFF z kompresją Adobe
 
 Gotowy na głębsze zanurzenie? Przejdź do naszego [Sekcja FAQ](#faq-section) aby uzyskać więcej informacji.
 
-## Sekcja FAQ
-
+## Sekcja FAQ {#faq-section}
 **Pytanie 1**: Czy mogę używać innych typów kompresji z Aspose.Imaging?
 - **A**: Tak, Aspose.Imaging obsługuje różne kompresje TIFF, takie jak LZW i PackBits. Szczegóły można znaleźć w dokumentacji.
 

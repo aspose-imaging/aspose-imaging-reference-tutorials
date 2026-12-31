@@ -270,4 +270,4 @@ A: Visita il [forum Aspose.Imaging](https://forum.aspose.com/c/imaging/14) per a
 
 - [Guida completa: Aspose.Imaging Java per l'elaborazione e l'esportazione di immagini](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
 - [Convertire JPEG in PNG usando Aspose.Imaging Java: Guida per sviluppatori](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
-- [Convertire PNG in JPEG in Java con Aspose.Imaging: Guida completa](/imaging/java/formats-specific-operations/aspose-imaging-java-png-to-jpeg-conversion/)
+- [Convertire PNG in JPEG in Java con Aspose.Imaging: Guida completa](/imaging/it/java/format-specific-operations/aspose-imaging-java-png-to-jpeg-conversion/)

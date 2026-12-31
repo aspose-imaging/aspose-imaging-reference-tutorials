@@ -142,8 +142,8 @@ Alternativamente, puede **descargar directamente** el último JAR de Aspose.Imag
 Puede comenzar con una prueba gratuita para explorar las funciones de Aspose.Imaging. Para uso prolongado, considere solicitar una licencia temporal o comprar una licencia completa:
 
 - **Prueba gratuita:** Visite [Lanzamientos de Aspose Imaging Java](/imaging/java/) para descargar y probar la biblioteca.
-- **Licencia temporal:** Obténgala en [Página de licencia temporal de Aspose](/purchase/temporary-license/).
-- **Compra:** Para una solución permanente, diríjase a [Compra de Aspose](/purchase/buy).
+- **Licencia temporal:** Obténgala en [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/).
+- **Compra:** Para una solución permanente, diríjase a [Compra de Aspose](https://purchase.aspose.com/buy).
 
 Una vez que haya integrado Aspose.Imaging en su proyecto y configurado las licencias necesarias, está listo para comenzar a implementar nuestra guía de creación de TIFF multipágina.
 
@@ -289,13 +289,13 @@ A: Procese las páginas en lotes y llame periódicamente a `System.gc()` o use e
 
 ## Recursos
 
-- [Documentación de Aspose.Imaging para Java](/reference/imaging/java/)
+- [Documentación de Aspose.Imaging para Java](https://reference.aspose.com/imaging/java/)
 - [Descargar la última versión](/imaging/java/)
-- [Opciones de licencia de compra](/purchase/buy)
+- [Opciones de licencia de compra](https://purchase.aspose.com/buy)
 - [Comenzar con una prueba gratuita](/imaging/java/)
-- [Información sobre licencia temporal](/purchase/temporary-license/)
-- [Soporte comunitario y foros](/forum/imaging/14)
-- [Compra de Aspose](/purchase/buy)
+- [Información sobre licencia temporal](https://purchase.aspose.com/temporary-license/)
+- [Soporte comunitario y foros](https://forum.aspose.com/c/imaging/10)
+- [Compra de Aspose](https://purchase.aspose.com/buy)
 
 Al aprovechar estos recursos, puede profundizar su comprensión de Aspose.Imaging para Java y aplicarlo eficazmente en sus proyectos. ¡Feliz codificación!
 
