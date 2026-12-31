@@ -83,28 +83,28 @@ Aspose.Imaging cung cấp một **engine vẽ đa định dạng, hiệu suất 
 
 ## Các hướng dẫn có sẵn
 
-### [Xử lý ảnh nâng cao trong java với Aspose.Imaging: kích thước & độ trong suốt]({{< relref "master-image-manipulation-aspose-imaging-java" >}})
+### [Xử lý ảnh nâng cao trong java với Aspose.Imaging: kích thước & độ trong suốt](/imaging/vi/java/advanced-drawing-graphics/master-image-manipulation-aspose-imaging-java/)
 Learn to master image manipulation in Java using Aspose.Imaging. This tutorial covers loading, modifying image dimensions, pixel data, and creating transparent PNGs.
 
 ### [Xử lý ảnh java nâng cao với Aspose.Imaging: kỹ thuật và hướng dẫn](advanced-image-manipulation-aspose-imaging-java/)
 Master advanced image manipulation in Java using Aspose.Imaging. Learn to set background colors, handle transparency, and save images efficiently.
 
-### [Xử lý ảnh java nâng cao với thư viện Aspose.Imaging]({{< relref "mastering-image-processing-java-aspose-imaging" >}})
+### [Xử lý ảnh java nâng cao với thư viện Aspose.Imaging](/imaging/vi/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-imaging/)
 Master efficient image processing in Java using the powerful Aspose.Imaging library. Learn how to load, manipulate, and save images across formats with ease.
 
-### [Kỹ thuật hiển thị văn bản nâng cao trong java với Aspose.Imaging: hướng dẫn đầy đủ]({{< relref "mastering-text-rendering-aspose-imaging-java" >}})
+### [Kỹ thuật hiển thị văn bản nâng cao trong java với Aspose.Imaging: hướng dẫn đầy đủ](/imaging/vi/java/advanced-drawing-graphics/mastering-text-rendering-aspose-imaging-java/)
 Learn advanced text rendering techniques in Java using Aspose.Imaging. This guide covers setup, font styling, and practical applications for enhanced graphics.
 
-### [Aspose.Imaging java: chuyển đổi đường dẫn TIFF sang graphicsPath - hướng dẫn từng bước]({{< relref "aspose-imaging-java-tiff-graphicspath-conversion" >}})
+### [Aspose.Imaging java: chuyển đổi đường dẫn TIFF sang graphicsPath - hướng dẫn từng bước](/imaging/vi/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
 Learn how to convert TIFF path resources into `GraphicsPath` using Aspose.Imaging for Java. Perfect for handling vector graphics in TIFF images with ease.
 
-### [Vẽ đường cong Bézier trong java với Aspose.Imaging - hướng dẫn toàn diện]({{< relref "master-bezier-curves-java-aspose-imaging" >}})
+### [Vẽ đường cong Bézier trong java với Aspose.Imaging - hướng dẫn toàn diện](/imaging/vi/java/advanced-drawing-graphics/master-bezier-curves-java-aspose-imaging/)
 Learn how to create stunning Bézier curves in Java using Aspose.Imaging. This guide covers setup, configuration, and practical applications for smooth graphics.
 
-### [Nhị phân ảnh hiệu quả trong java với Aspose.Imaging: hướng dẫn ngưỡng Otsu]({{< relref "aspose-imaging-java-otsu-thresholding-guide" >}})
+### [Nhị phân ảnh hiệu quả trong java với Aspose.Imaging: hướng dẫn ngưỡng Otsu](/imaging/vi/java/advanced-drawing-graphics/aspose-imaging-java-otsu-thresholding-guide/)
 Discover how to binarize images using Aspose.Imaging for Java. Learn about image loading, caching, and Otsu thresholding techniques. Enhance your Java projects today!
 
-### [Thành thạo xử lý ảnh trong java với Aspose.Imaging: theo dõi tiến trình tải và lưu]({{< relref "master-image-processing-aspose-imaging-java" >}})
+### [Thành thạo xử lý ảnh trong java với Aspose.Imaging: theo dõi tiến trình tải và lưu](/imaging/vi/java/advanced-drawing-graphics/master-image-processing-aspose-imaging-java/)
 Learn how to efficiently track image load and save progress using Aspose.Imaging for Java. Optimize your Java applications with advanced graphics handling.
 
 ## Tài nguyên bổ sung
@@ -115,8 +115,8 @@ Learn how to efficiently track image load and save progress using Aspose.Imaging
 - [Diễn đàn Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-- [Học cách tạo bản vẽ nâng cao với Aspose.Imaging cho Java](/imaging/java/advanced-drawing-graphics/)
-- [Hướng dẫn xử lý ảnh Java: Kỹ thuật xử lý ảnh nâng cao](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
+- [Học cách tạo bản vẽ nâng cao với Aspose.Imaging cho Java](/imaging/vi/java/advanced-drawing-graphics/)
+- [Hướng dẫn xử lý ảnh Java: Kỹ thuật xử lý ảnh nâng cao](/imaging/vi/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
 - [Hướng dẫn xử lý ảnh Java - Xuất ảnh đa luồng với Aspose.Imaging cho Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 
 ## Các câu hỏi thường gặp
@@ -171,4 +171,4 @@ try (Image image = Image.create(options)) {
 
 - [Aspose.Imaging for Java: Convert SVG to PNG & Draw on Images](/imaging/java/image-creation-drawing/aspose-imaging-svg-to-png-java-draw-images/)
 - [How to Draw Raster Images on EMF Canvas with Aspose.Imaging for Java](/imaging/java/image-creation-drawing/load-draw-raster-images-emf-canvas-aspose-imaging-java/)
-- [Advanced Image Manipulation Aspose Imaging Java](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
+- [Advanced Image Manipulation Aspose Imaging Java](/imaging/vi/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)

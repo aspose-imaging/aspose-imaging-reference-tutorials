@@ -81,28 +81,28 @@ Aspose.Imaging 提供 **高效能、跨格式的繪圖引擎**，可在一般伺
 
 ## 可用教學
 
-### [使用 Aspose.Imaging 的 Java 進階影像操作：尺寸與透明度]({{< relref "master-image-manipulation-aspose-imaging-java" >}})
+### [使用 Aspose.Imaging 的 Java 進階影像操作：尺寸與透明度](/imaging/zh-hant/java/advanced-drawing-graphics/master-image-manipulation-aspose-imaging-java/)
 Learn to master image manipulation in Java using Aspose.Imaging. This tutorial covers loading, modifying image dimensions, pixel data, and creating transparent PNGs.
 
 ### [使用 Aspose.Imaging 的 Java 進階影像操作：技術與教學](advanced-image-manipulation-aspose-imaging-java/)
 Master advanced image manipulation in Java using Aspose.Imaging. Learn to set background colors, handle transparency, and save images efficiently.
 
-### [使用 Aspose.Imaging 庫的 Java 進階影像處理]({{< relref "mastering-image-processing-java-aspose-imaging" >}})
+### [使用 Aspose.Imaging 庫的 Java 進階影像處理](/imaging/zh-hant/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-imaging/)
 Master efficient image processing in Java using the powerful Aspose.Imaging library. Learn how to load, manipulate, and save images across formats with ease.
 
-### [使用 Aspose.Imaging 的 Java 進階文字渲染：完整指南]({{< relref "mastering-text-rendering-aspose-imaging-java" >}})
+### [使用 Aspose.Imaging 的 Java 進階文字渲染：完整指南](/imaging/zh-hant/java/advanced-drawing-graphics/mastering-text-rendering-aspose-imaging-java/)
 Learn advanced text rendering techniques in Java using Aspose.Imaging. This guide covers setup, font styling, and practical applications for enhanced graphics.
 
-### [Aspose.Imaging Java：將 TIFF 路徑轉換為 GraphicsPath - 步驟教學]({{< relref "aspose-imaging-java-tiff-graphicspath-conversion" >}})
+### [Aspose.Imaging Java：將 TIFF 路徑轉換為 GraphicsPath - 步驟教學](/imaging/zh-hant/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
 Learn how to convert TIFF path resources into `GraphicsPath` using Aspose.Imaging for Java. Perfect for handling vector graphics in TIFF images with ease.
 
-### [使用 Aspose.Imaging 在 Java 中繪製貝塞爾曲線 - 完整指南]({{< relref "master-bezier-curves-java-aspose-imaging" >}})
+### [使用 Aspose.Imaging 在 Java 中繪製貝塞爾曲線 - 完整指南](/imaging/zh-hant/java/advanced-drawing-graphics/master-bezier-curves-java-aspose-imaging/)
 Learn how to create stunning Bézier curves in Java using Aspose.Imaging. This guide covers setup, configuration, and practical applications for smooth graphics.
 
-### [使用 Aspose.Imaging 在 Java 中高效影像二值化：Otsu 閾值指南]({{< relref "aspose-imaging-java-otsu-thresholding-guide" >}})
+### [使用 Aspose.Imaging 在 Java 中高效影像二值化：Otsu 閾值指南](/imaging/zh-hant/java/advanced-drawing-graphics/aspose-imaging-java-otsu-thresholding-guide/)
 Discover how to binarize images using Aspose.Imaging for Java. Learn about image loading, caching, and Otsu thresholding techniques. Enhance your Java projects today!
 
-### [使用 Aspose.Imaging 在 Java 中精通影像處理：追蹤載入與儲存進度]({{< relref "master-image-processing-aspose-imaging-java" >}})
+### [使用 Aspose.Imaging 在 Java 中精通影像處理：追蹤載入與儲存進度](/imaging/zh-hant/java/advanced-drawing-graphics/master-image-processing-aspose-imaging-java/)
 Learn how to efficiently track image load and save progress using Aspose.Imaging for Java. Optimize your Java applications with advanced graphics handling.
 
 ## 其他資源
@@ -113,8 +113,8 @@ Learn how to efficiently track image load and save progress using Aspose.Imaging
 - [Aspose.Imaging 論壇](https://forum.aspose.com/c/imaging)
 - [免費支援](https://forum.aspose.com/)
 - [臨時授權](https://purchase.aspose.com/temporary-license/)
-- [學習使用 Aspose.Imaging for Java 建立進階圖形](/imaging/java/advanced-drawing-graphics/)
-- [Java 影像處理教學：進階影像操作技術](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
+- [學習使用 Aspose.Imaging for Java 建立進階圖形](/imaging/zh-hant/java/advanced-drawing-graphics/)
+- [Java 影像處理教學：進階影像操作技術](/imaging/zh-hant/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
 - [Java 影像處理教學 - 使用 Aspose.Imaging for Java 的多執行緒影像匯出](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 
 ## 常見問題
@@ -169,4 +169,4 @@ try (Image image = Image.create(options)) {
 
 - [Aspose.Imaging for Java：將 SVG 轉換為 PNG 並在影像上繪圖](/imaging/java/image-creation-drawing/aspose-imaging-svg-to-png-java-draw-images/)
 - [如何在 EMF 畫布上使用 Aspose.Imaging for Java 繪製點陣影像](/imaging/java/image-creation-drawing/load-draw-raster-images-emf-canvas-aspose-imaging-java/)
-- [Aspose Imaging Java 進階影像操作](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
+- [Aspose Imaging Java 進階影像操作](/imaging/zh-hant/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
