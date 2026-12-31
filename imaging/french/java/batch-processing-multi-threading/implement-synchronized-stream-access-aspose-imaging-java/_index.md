@@ -140,9 +140,6 @@ Chargez votre image dans un `ByteArrayInputStream`, enveloppez‑la avec `Stream
 **Réponse directe :** Pour créer un flux synchronisé en Java avec Aspose.Imaging, instanciez un `StreamContainer` autour de votre flux source et verrouillez sur `streamContainer.getSyncRoot()` pendant les opérations d'E/S ; cela assure un accès exclusif et empêche les conditions de concurrence. Le verrou est léger, et vous n'avez besoin de protéger que la courte section d'E/S, laissant le traitement d'image lourd en dehors du verrou pour un débit optimal.
 
 `StreamContainer` est l'enveloppe d'Aspose.Imaging qui fournit un objet de synchronisation intégré pour tout `InputStream` ou `OutputStream`.  
-```text
-// definition anchor: the StreamContainer class is Aspose.Imaging's thread‑safe wrapper for streams.
-```
 Vous effectuez ensuite la lecture/écriture à l'intérieur d'un bloc `synchronized (streamContainer.getSyncRoot())`, appelez les API d'Aspose.Imaging pour charger ou enregistrer l'image, et enfin le verrou est libéré automatiquement à la fin du bloc.
 
 #### Explication des concepts clés

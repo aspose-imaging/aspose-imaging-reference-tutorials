@@ -136,9 +136,6 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 **直接答案：** 要在 Java 中使用 Aspose.Imaging 建立同步串流，請在來源串流周圍建立 `StreamContainer`，並在執行 I/O 時以 `streamContainer.getSyncRoot()` 加鎖；這可確保獨占存取並防止資料競爭。此鎖定輕量，您只需保護短暫的 I/O 區段，將大量圖像處理放在鎖定之外，以獲得最佳吞吐量。
 
 `StreamContainer` 是 Aspose.Imaging 的包裝器，為任何 `InputStream` 或 `OutputStream` 提供內建的同步物件。  
-```text
-// definition anchor: the StreamContainer class is Aspose.Imaging's thread‑safe wrapper for streams.
-```
 接著在 `synchronized (streamContainer.getSyncRoot())` 區塊內執行讀寫，呼叫 Aspose.Imaging API 載入或儲存圖像，區塊結束時鎖定會自動釋放。
 
 #### 關鍵概念說明

@@ -139,9 +139,6 @@ Läs in din bild i en `ByteArrayInputStream`, omslut den med `StreamContainer` o
 **Direct answer:** För att skapa en synkroniserad ström i Java med Aspose.Imaging, instansiera en `StreamContainer` runt din källström och lås på `streamContainer.getSyncRoot()` medan du utför I/O; detta säkerställer exklusiv åtkomst och förhindrar dataracing. Låset är lättviktigt, och du behöver bara skydda den korta I/O‑sektionen, medan tung bildbehandling sker utanför låset för optimal genomströmning.
 
 `StreamContainer` är Aspose.Imaging:s omslag som tillhandahåller ett inbyggt synkroniseringsobjekt för alla `InputStream` eller `OutputStream`.  
-```text
-// definition anchor: the StreamContainer class is Aspose.Imaging's thread‑safe wrapper for streams.
-```
 
 Du utför sedan läs/skriv inuti ett `synchronized (streamContainer.getSyncRoot())`‑block, anropar Aspose.Imaging‑API:er för att läsa in eller spara bilden, och släpper slutligen låset automatiskt när blocket avslutas.
 

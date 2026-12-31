@@ -138,9 +138,6 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 **คำตอบโดยตรง:** เพื่อสร้างสตรีมที่ซิงโครไนซ์ใน Java ด้วย Aspose.Imaging ให้สร้าง `StreamContainer` รอบสตรีมต้นทางของคุณและล็อกที่ `streamContainer.getSyncRoot()` ขณะทำ I/O; วิธีนี้ทำให้การเข้าถึงเป็นแบบเฉพาะเจาะจงและป้องกันการแข่งขันของข้อมูล ล็อกมีน้ำหนักเบาและคุณเพียงแค่ต้องปกป้องส่วน I/O สั้น ๆ เท่านั้น ส่วนการประมวลผลภาพหนักให้ทำนอกล็อกเพื่อให้ได้อัตราการส่งผ่านที่ดีที่สุด
 
 `StreamContainer` เป็นตัวห่อของ Aspose.Imaging ที่ให้วัตถุซิงโครไนซ์ในตัวสำหรับ `InputStream` หรือ `OutputStream` ใด ๆ  
-```text
-// definition anchor: the StreamContainer class is Aspose.Imaging's thread‑safe wrapper for streams.
-```
 จากนั้นคุณทำการอ่าน/เขียนภายในบล็อก `synchronized (streamContainer.getSyncRoot())` เรียก API ของ Aspose.Imaging เพื่อโหลดหรือบันทึกภาพ และล็อกจะถูกปล่อยโดยอัตโนมัติเมื่อบล็อกสิ้นสุด
 
 #### คำอธิบายแนวคิดสำคัญ

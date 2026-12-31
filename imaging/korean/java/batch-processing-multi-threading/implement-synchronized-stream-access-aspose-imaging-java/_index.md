@@ -138,9 +138,6 @@ JAR 파일을 추가한 후 `License` 인스턴스를 생성하고 라이선스 
 **직접 답변:** Aspose.Imaging을 사용해 Java에서 동기화 스트림을 만들려면 소스 스트림을 `StreamContainer`로 감싸고 I/O 수행 중 `streamContainer.getSyncRoot()`에 잠금을 걸면 됩니다. 이렇게 하면 독점 접근이 보장되고 데이터 레이스가 방지됩니다. 잠금은 가볍고, I/O 짧은 구간만 보호하면 되므로 무거운 이미지 처리 작업은 잠금 밖에서 수행해 최적의 처리량을 유지할 수 있습니다.
 
 `StreamContainer`는 모든 `InputStream` 또는 `OutputStream`에 대해 내장된 동기화 객체를 제공하는 Aspose.Imaging 래퍼입니다.  
-```text
-// definition anchor: the StreamContainer class is Aspose.Imaging's thread‑safe wrapper for streams.
-```
 그 후 `synchronized (streamContainer.getSyncRoot())` 블록 안에서 읽기·쓰기 작업을 수행하고, Aspose.Imaging API로 이미지를 로드·저장한 뒤 블록이 종료되면 자동으로 잠금이 해제됩니다.
 
 #### 핵심 개념 설명

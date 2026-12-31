@@ -140,9 +140,6 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 **Άμεση απάντηση:** Για να δημιουργήσετε μια συγχρονισμένη ροή σε Java με το Aspose.Imaging, δημιουργήστε ένα `StreamContainer` γύρω από τη ροή προέλευσης και κλειδώστε το `streamContainer.getSyncRoot()` ενώ εκτελείτε I/O· αυτό εξασφαλίζει αποκλειστική πρόσβαση και αποτρέπει τις συνθήκες αγώνα. Το κλείδωμα είναι ελαφρύ, και χρειάζεται να προστατέψετε μόνο το σύντομο τμήμα I/O, αφήνοντας την βαριά επεξεργασία εικόνας εκτός του κλειδώματος για βέλτιστη απόδοση.
 
 `StreamContainer` είναι το wrapper του Aspose.Imaging που παρέχει ενσωματωμένο αντικείμενο συγχρονισμού για οποιοδήποτε `InputStream` ή `OutputStream`.  
-```text
-// definition anchor: the StreamContainer class is Aspose.Imaging's thread‑safe wrapper for streams.
-```
 Στη συνέχεια εκτελείτε την ανάγνωση/εγγραφή μέσα σε ένα `synchronized (streamContainer.getSyncRoot())` block, καλείτε τα API του Aspose.Imaging για φόρτωση ή αποθήκευση της εικόνας, και το κλείδωμα απελευθερώνεται αυτόματα όταν το block λήξει.
 
 #### Επεξήγηση βασικών εννοιών

@@ -138,9 +138,6 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 **直接回答：** 要在 Java 中使用 Aspose.Imaging 创建同步流，实例化一个 `StreamContainer` 包裹源流，并在执行 I/O 时锁定 `streamContainer.getSyncRoot()`；这可确保独占访问并防止数据竞争。锁开销轻微，您只需保护短暂的 I/O 部分，将繁重的图像处理放在锁外，以获得最佳吞吐量。
 
 `StreamContainer` 是 Aspose.Imaging 的包装器，为任何 `InputStream` 或 `OutputStream` 提供内置的同步对象。  
-```text
-// definition anchor: the StreamContainer class is Aspose.Imaging's thread‑safe wrapper for streams.
-```
 
 然后，您在 `synchronized (streamContainer.getSyncRoot())` 块中执行读写，调用 Aspose.Imaging API 加载或保存图像，块结束时锁会自动释放。
 

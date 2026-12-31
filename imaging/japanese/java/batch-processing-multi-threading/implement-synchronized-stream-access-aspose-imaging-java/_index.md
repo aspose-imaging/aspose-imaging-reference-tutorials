@@ -138,9 +138,6 @@ JAR を追加したら、`License` インスタンスを作成し、ライセン
 **Direct answer:** Java で Aspose.Imaging を使用して同期ストリームを作成するには、ソースストリームを `StreamContainer` でインスタンス化し、I/O を実行中は `streamContainer.getSyncRoot()` でロックします。これにより排他アクセスが保証され、データ競合を防止します。ロックは軽量で、短い I/O 部分だけを保護し、重い画像処理はロック外で行うことでスループットを最適化できます。
 
 `StreamContainer` は任意の `InputStream` または `OutputStream` に対して組み込みの同期オブジェクトを提供する Aspose.Imaging のラッパーです。  
-```text
-// definition anchor: the StreamContainer class is Aspose.Imaging's thread‑safe wrapper for streams.
-```
 
 その後、`synchronized (streamContainer.getSyncRoot())` ブロック内で読み書きを実行し、Aspose.Imaging API を呼び出して画像をロードまたは保存し、ブロックが終了するとロックは自動的に解放されます。
 

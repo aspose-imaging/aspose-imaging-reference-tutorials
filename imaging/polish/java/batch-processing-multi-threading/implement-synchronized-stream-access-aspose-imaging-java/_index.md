@@ -140,9 +140,6 @@ Wczytaj swój obraz do `ByteArrayInputStream`, owiń go przy pomocy `StreamConta
 **Bezpośrednia odpowiedź:** Aby utworzyć zsynchronizowany strumień w Javie z Aspose.Imaging, utwórz instancję `StreamContainer` wokół swojego źródłowego strumienia i zablokuj `streamContainer.getSyncRoot()` podczas wykonywania operacji I/O; zapewnia to wyłączny dostęp i zapobiega wyścigom danych. Blokada jest lekka, a jedynie krótką sekcję I/O musisz chronić, pozostawiając ciężkie przetwarzanie obrazu poza blokadą dla optymalnej przepustowości.
 
 `StreamContainer` to opakowanie Aspose.Imaging, które zapewnia wbudowany obiekt synchronizacji dla dowolnego `InputStream` lub `OutputStream`.  
-```text
-// definition anchor: the StreamContainer class is Aspose.Imaging's thread‑safe wrapper for streams.
-```
 
 Następnie wykonujesz odczyt/zapis wewnątrz bloku `synchronized (streamContainer.getSyncRoot())`, wywołujesz API Aspose.Imaging do wczytania lub zapisania obrazu i ostatecznie blokada zostaje zwolniona automatycznie po zakończeniu bloku.
 
