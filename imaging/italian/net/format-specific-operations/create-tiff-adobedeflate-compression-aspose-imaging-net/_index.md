@@ -148,8 +148,7 @@ In questo tutorial, hai imparato a creare un'immagine TIFF con compressione Adob
 
 Pronti ad approfondire? Visitate il nostro [Sezione FAQ](#faq-section) per ulteriori approfondimenti.
 
-## Sezione FAQ
-
+## Sezione FAQ {#faq-section}
 **Primo trimestre**: Posso utilizzare altri tipi di compressione con Aspose.Imaging?
 - **UN**Sì, Aspose.Imaging supporta diverse compressioni TIFF, come LZW e PackBits. Consultare la documentazione per i dettagli.
 

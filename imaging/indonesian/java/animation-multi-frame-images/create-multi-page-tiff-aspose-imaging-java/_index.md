@@ -139,8 +139,8 @@ Alternatively, you can **directly download** the latest Aspose.Imaging for Java 
 
 You can start with a free trial to explore the features of Aspose.Imaging. For extended use, consider applying for a temporary license or purchasing a full license:
 - **Uji coba gratis:** Kunjungi [Aspose Imaging Java Releases](/imaging/java/) untuk mengunduh dan mencoba pustaka.
-- **Lisensi sementara:** Dapatkan dari [Aspose Temporary License Page](/purchase/temporary-license/).
-- **Pembelian:** Untuk solusi permanen, kunjungi [Aspose Purchase](/purchase/buy).
+- **Lisensi sementara:** Dapatkan dari [Aspose Temporary License Page](https://purchase.aspose.com/temporary-license/).
+- **Pembelian:** Untuk solusi permanen, kunjungi [Aspose Purchase](https://purchase.aspose.com/buy).
 
 Once you have integrated Aspose.Imaging into your project and set up the necessary licenses, you're ready to begin implementing our multi‑page TIFF creation guide.
 
@@ -284,13 +284,13 @@ A: Process pages in batches and periodically call `System.gc()` or use Java's `t
 
 ## Sumber Daya
 
-- [Dokumentasi Aspose.Imaging untuk Java](/reference/imaging/java/)
+- [Dokumentasi Aspose.Imaging untuk Java](https://reference.aspose.com/imaging/java/)
 - [Unduh Versi Terbaru](/imaging/java/)
-- [Opsi Lisensi Pembelian](/purchase/buy)
+- [Opsi Lisensi Pembelian](https://purchase.aspose.com/buy)
 - [Mulai dengan Uji Coba Gratis](/imaging/java/)
-- [Informasi Lisensi Sementara](/purchase/temporary-license/)
-- [Dukungan Komunitas dan Forum](/forum/imaging/14)
-- [Pembelian Aspose](/purchase/buy)
+- [Informasi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
+- [Dukungan Komunitas dan Forum](https://forum.aspose.com/c/imaging/10)
+- [Pembelian Aspose](https://purchase.aspose.com/buy)
 
 Dengan memanfaatkan sumber daya ini, Anda dapat memperdalam pemahaman tentang Aspose.Imaging untuk Java dan menerapkannya secara efektif dalam proyek Anda. Selamat coding!
 

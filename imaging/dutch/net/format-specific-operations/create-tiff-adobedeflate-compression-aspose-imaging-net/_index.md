@@ -148,8 +148,7 @@ In deze tutorial heb je geleerd hoe je een TIFF-afbeelding met AdobeDeflate-comp
 
 Klaar om dieper te duiken? Ga naar onze [FAQ-sectie](#faq-section) voor meer inzichten.
 
-## FAQ-sectie
-
+## FAQ-sectie {#faq-section}
 **Q1**: Kan ik andere soorten compressie gebruiken met Aspose.Imaging?
 - **A**: Ja, Aspose.Imaging ondersteunt verschillende TIFF-compressies zoals LZW en PackBits. Raadpleeg de documentatie voor meer informatie.
 

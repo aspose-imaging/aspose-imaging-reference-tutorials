@@ -148,8 +148,7 @@ Dans ce tutoriel, vous avez appris à créer une image TIFF avec la compression 
 
 Prêt à approfondir ? Rendez-vous sur notre [Section FAQ](#faq-section) pour plus d'informations.
 
-## Section FAQ
-
+## Section FAQ {#faq-section}
 **Q1**:Puis-je utiliser d’autres types de compression avec Aspose.Imaging ?
 - **UN**Oui, Aspose.Imaging prend en charge diverses compressions TIFF, comme LZW et PackBits. Consultez la documentation pour plus de détails.
 

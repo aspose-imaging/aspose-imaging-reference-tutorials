@@ -140,8 +140,8 @@ Je kunt ook **direct downloaden** de nieuwste Aspose.Imaging for Java JAR van [A
 
 Je kunt starten met een gratis proefversie om de functies van Aspose.Imaging te verkennen. Voor uitgebreid gebruik, overweeg een tijdelijke licentie of koop een volledige licentie:
 - **Gratis proefversie:** Bezoek [Aspose Imaging Java Releases](/imaging/java/) om de bibliotheek te downloaden en uit te proberen.
-- **Tijdelijke licentie:** Verkrijg deze van [Aspose Temporary License Page](/purchase/temporary-license/).
-- **Aankoop:** Voor een permanente oplossing, ga naar [Aspose Purchase](/purchase/buy).
+- **Tijdelijke licentie:** Verkrijg deze van [Aspose Temporary License Page](https://purchase.aspose.com/temporary-license/).
+- **Aankoop:** Voor een permanente oplossing, ga naar [Aspose Purchase](https://purchase.aspose.com/buy).
 
 Zodra je Aspose.Imaging in je project hebt geïntegreerd en de benodigde licenties hebt ingesteld, ben je klaar om onze gids voor het maken van multi‑page TIFF's te volgen.
 
@@ -287,13 +287,13 @@ A: Verwerk pagina's in batches en roep periodiek `System.gc()` aan of gebruik Ja
 
 ## Bronnen
 
-- [Aspose.Imaging voor Java Documentatie](/reference/imaging/java/)
+- [Aspose.Imaging voor Java Documentatie](https://reference.aspose.com/imaging/java/)
 - [Download nieuwste versie](/imaging/java/)
-- [Aankoop licentie‑opties](/purchase/buy)
+- [Aankoop licentie‑opties](https://purchase.aspose.com/buy)
 - [Start met een gratis proefversie](/imaging/java/)
-- [Tijdelijke licentie‑informatie](/purchase/temporary-license/)
-- [Community‑ondersteuning en forums](/forum/imaging/14)
-- [Aspose Purchase](/purchase/buy)
+- [Tijdelijke licentie‑informatie](https://purchase.aspose.com/temporary-license/)
+- [Community‑ondersteuning en forums](https://forum.aspose.com/c/imaging/10)
+- [Aspose Purchase](https://purchase.aspose.com/buy)
 
 Door deze bronnen te benutten kun je je kennis van Aspose.Imaging for Java verdiepen en effectief toepassen in je projecten. Veel programmeerplezier!
 

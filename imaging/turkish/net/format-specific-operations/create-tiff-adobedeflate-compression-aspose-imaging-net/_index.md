@@ -146,7 +146,7 @@ Bu eğitimde, Aspose.Imaging for .NET kullanarak AdobeDeflate sıkıştırmasıy
 - Bu teknikleri kendi projelerinizde uygulamaya çalışın.
 - Aspose.Imaging kütüphanesinin ek özelliklerini keşfedin.
 
-Daha derinlere dalmaya hazır mısınız? Şuraya gidin: [SSS bölümü](#faq-section) Daha fazla bilgi için.
+Daha derinlere dalmaya hazır mısınız? Şuraya gidin: SSS bölümü Daha fazla bilgi için.
 
 ## SSS Bölümü
 

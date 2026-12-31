@@ -141,8 +141,8 @@ Alternatively, you can **напрямую скачать** the latest Aspose.Ima
 
 Вы можете начать с бесплатной пробной версии, чтобы изучить возможности Aspose.Imaging. Для длительного использования рассмотрите возможность получения временной лицензии или покупки полной лицензии:
 - **Бесплатная пробная версия:** Посетите [Выпуски Aspose Imaging Java](/imaging/java/), чтобы скачать и опробовать библиотеку.
-- **Временная лицензия:** Получите её со страницы [Страница временной лицензии Aspose](/purchase/temporary-license/).
-- **Покупка:** Для постоянного решения перейдите к [Покупка Aspose](/purchase/buy).
+- **Временная лицензия:** Получите её со страницы [Страница временной лицензии Aspose](https://purchase.aspose.com/temporary-license/).
+- **Покупка:** Для постоянного решения перейдите к [Покупка Aspose](https://purchase.aspose.com/buy).
 
 Once you have integrated Aspose.Imaging into your project and set up the necessary licenses, you're ready to begin implementing our multi‑page TIFF creation guide.
 
@@ -288,13 +288,13 @@ A: Обрабатывайте страницы пакетами и период�
 
 ## Ресурсы
 
-- [Документация Aspose.Imaging для Java](/reference/imaging/java/)
+- [Документация Aspose.Imaging для Java](https://reference.aspose.com/imaging/java/)
 - [Скачать последнюю версию](/imaging/java/)
-- [Варианты лицензирования покупки](/purchase/buy)
+- [Варианты лицензирования покупки](https://purchase.aspose.com/buy)
 - [Начать с бесплатной пробной версии](/imaging/java/)
-- [Информация о временной лицензии](/purchase/temporary-license/)
-- [Поддержка сообщества и форумы](/forum/imaging/14)
-- [Покупка Aspose](/purchase/buy)
+- [Информация о временной лицензии](https://purchase.aspose.com/temporary-license/)
+- [Поддержка сообщества и форумы](https://forum.aspose.com/c/imaging/10)
+- [Покупка Aspose](https://purchase.aspose.com/buy)
 
 By leveraging these resources, you can deepen your understanding of Aspose.Imaging for Java and apply it effectively in your projects. Happy coding!
 

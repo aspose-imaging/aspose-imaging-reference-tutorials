@@ -142,8 +142,8 @@ Alternatív megoldásként **közvetlenül letöltheti** a legújabb Aspose.Imag
 Kezdhet egy ingyenes próbaverzióval az Aspose.Imaging funkcióinak felfedezéséhez. Kiterjesztett használathoz fontolja meg egy ideiglenes licenc igénylését vagy egy teljes licenc megvásárlását:
 
 - **Ingyenes próba:** Látogassa meg a [Aspose Imaging Java Releases](/imaging/java/) oldalt a könyvtár letöltéséhez és kipróbálásához.
-- **Ideiglenes licenc:** Szerezze be a [Aspose Temporary License Page](/purchase/temporary-license/) oldalról.
-- **Vásárlás:** Állandó megoldáshoz menjen a [Aspose Purchase](/purchase/buy) oldalra.
+- **Ideiglenes licenc:** Szerezze be a [Aspose Temporary License Page](https://purchase.aspose.com/temporary-license/) oldalról.
+- **Vásárlás:** Állandó megoldáshoz menjen a [Aspose Purchase](https://purchase.aspose.com/buy) oldalra.
 
 Miután integrálta az Aspose.Imaging-et a projektjébe és beállította a szükséges licenceket, készen áll a többoldalas TIFF létrehozási útmutató megvalósítására.
 
@@ -289,13 +289,13 @@ A: Az oldalakat kötegekben dolgozza fel, és időnként hívja a `System.gc()`-
 
 ## Erőforrások
 
-- [Aspose.Imaging for Java dokumentáció](/reference/imaging/java/)
+- [Aspose.Imaging for Java dokumentáció](https://reference.aspose.com/imaging/java/)
 - [Legújabb verzió letöltése](/imaging/java/)
-- [Licenc vásárlási lehetőségek](/purchase/buy)
+- [Licenc vásárlási lehetőségek](https://purchase.aspose.com/buy)
 - [Kezdje ingyenes próbával](/imaging/java/)
-- [Ideiglenes licenc információk](/purchase/temporary-license/)
-- [Közösségi támogatás és fórumok](/forum/imaging/14)
-- [Aspose vásárlás](/purchase/buy)
+- [Ideiglenes licenc információk](https://purchase.aspose.com/temporary-license/)
+- [Közösségi támogatás és fórumok](https://forum.aspose.com/c/imaging/10)
+- [Aspose vásárlás](https://purchase.aspose.com/buy)
 
 Ezeknek az erőforrásoknak a felhasználásával mélyítheti az Aspose.Imaging for Java megértését, és hatékonyan alkalmazhatja projektjeiben. Boldog kódolást!
 

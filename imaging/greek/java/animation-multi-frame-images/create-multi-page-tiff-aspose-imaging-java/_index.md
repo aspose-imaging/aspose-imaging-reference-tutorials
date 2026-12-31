@@ -142,8 +142,8 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 
 Μπορείτε να ξεκινήσετε με μια δωρεάν δοκιμή για να εξερευνήσετε τις δυνατότητες του Aspose.Imaging. Για εκτεταμένη χρήση, σκεφτείτε την απόκτηση προσωρινής άδειας ή την αγορά μόνιμης άδειας:
 - **Δωρεάν δοκιμή:** Επισκεφθείτε το [Aspose Imaging Java Releases](/imaging/java/) για να κατεβάσετε και να δοκιμάσετε τη βιβλιοθήκη.
-- **Προσωρινή άδεια:** Αποκτήστε την από τη [Σελίδα Προσωρινής Άδειας Aspose](/purchase/temporary-license/).
-- **Αγορά:** Για μόνιμη λύση, μεταβείτε στο [Aspose Purchase](/purchase/buy).
+- **Προσωρινή άδεια:** Αποκτήστε την από τη [Σελίδα Προσωρινής Άδειας Aspose](https://purchase.aspose.com/temporary-license/).
+- **Αγορά:** Για μόνιμη λύση, μεταβείτε στο [Aspose Purchase](https://purchase.aspose.com/buy).
 
 Αφού ενσωματώσετε το Aspose.Imaging στο έργο σας και ρυθμίσετε τις απαραίτητες άδειες, είστε έτοιμοι να ξεκινήσετε την υλοποίηση του οδηγού δημιουργίας πολυ‑σελίδων TIFF.
 
@@ -289,13 +289,13 @@ tiffImage.save("YOUR_OUTPUT_DIRECTORY/output.tiff");
 
 ## Πόροι
 
-- [Τεκμηρίωση Aspose.Imaging για Java](/reference/imaging/java/)
+- [Τεκμηρίωση Aspose.Imaging για Java](https://reference.aspose.com/imaging/java/)
 - [Λήψη Τελευταίας Έκδοσης](/imaging/java/)
-- [Αγορά Άδειας](/purchase/buy)
+- [Αγορά Άδειας](https://purchase.aspose.com/buy)
 - [Έναρξη με Δωρεάν Δοκιμή](/imaging/java/)
-- [Πληροφορίες Προσωρινής Άδειας](/purchase/temporary-license/)
-- [Κοινότητα Υποστήριξης και Φόρουμ](/forum/imaging/14)
-- [Aspose Purchase](/purchase/buy)
+- [Πληροφορίες Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
+- [Κοινότητα Υποστήριξης και Φόρουμ](https://forum.aspose.com/c/imaging/10)
+- [Aspose Purchase](https://purchase.aspose.com/buy)
 
 Αξιοποιώντας αυτούς τους πόρους, μπορείτε να εμβαθύνετε την κατανόησή σας για το Aspose.Imaging για Java και να το εφαρμόσετε αποτελεσματικά στα έργα σας. Καλό προγραμματισμό!
 

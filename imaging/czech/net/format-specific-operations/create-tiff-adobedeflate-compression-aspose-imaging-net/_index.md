@@ -146,7 +146,7 @@ V tomto tutoriálu jste se naučili, jak vytvořit obrázek TIFF s kompresí Ado
 - Zkuste tyto techniky implementovat ve svých vlastních projektech.
 - Prozkoumejte další funkce knihovny Aspose.Imaging.
 
-Jste připraveni ponořit se hlouběji? Zamiřte do našich [Sekce Často kladených otázek](#faq-section) pro více informací.
+Jste připraveni ponořit se hlouběji? Zamiřte do našich Sekce Často kladených otázek pro více informací.
 
 ## Sekce Často kladených otázek
 

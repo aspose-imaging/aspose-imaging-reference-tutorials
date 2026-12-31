@@ -138,8 +138,8 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 
 무료 체험판으로 Aspose.Imaging의 기능을 탐색할 수 있습니다. 장기 사용을 위해서는 임시 라이선스를 신청하거나 정식 라이선스를 구매하세요.
 - **무료 체험:** 라이브러리를 다운로드하고 사용해 보려면 [Aspose Imaging Java Releases](/imaging/java/)를 방문하세요.
-- **임시 라이선스:** [Aspose Temporary License Page](/purchase/temporary-license/)에서 얻을 수 있습니다.
-- **구매:** 영구 솔루션이 필요하면 [Aspose Purchase](/purchase/buy)로 이동하세요.
+- **임시 라이선스:** [Aspose Temporary License Page](https://purchase.aspose.com/temporary-license/)에서 얻을 수 있습니다.
+- **구매:** 영구 솔루션이 필요하면 [Aspose Purchase](https://purchase.aspose.com/buy)로 이동하세요.
 
 Aspose.Imaging을 프로젝트에 통합하고 필요한 라이선스를 설정하면 다중 페이지 TIFF 생성 가이드를 바로 시작할 수 있습니다.
 
@@ -285,13 +285,13 @@ A: 페이지를 배치로 처리하고 주기적으로 `System.gc()`를 호출�
 
 ## 리소스
 
-- [Aspose.Imaging for Java Documentation](/reference/imaging/java/)
+- [Aspose.Imaging for Java Documentation](https://reference.aspose.com/imaging/java/)
 - [Download Latest Version](/imaging/java/)
-- [Purchase Licensing Options](/purchase/buy)
+- [Purchase Licensing Options](https://purchase.aspose.com/buy)
 - [Start with a Free Trial](/imaging/java/)
-- [Temporary License Information](/purchase/temporary-license/)
-- [Community Support and Forums](/forum/imaging/14)
-- [Aspose Purchase](/purchase/buy)
+- [Temporary License Information](https://purchase.aspose.com/temporary-license/)
+- [Community Support and Forums](https://forum.aspose.com/c/imaging/10)
+- [Aspose Purchase](https://purchase.aspose.com/buy)
 
 위 리소스를 활용하면 Aspose.Imaging for Java에 대한 이해를 심화하고 프로젝트에 효과적으로 적용할 수 있습니다. 즐거운 코딩 되세요!
 

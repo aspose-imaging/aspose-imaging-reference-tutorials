@@ -140,8 +140,8 @@ Alternativ können Sie die neueste Aspose.Imaging für Java JAR **direkt herunte
 
 Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen von Aspose.Imaging zu erkunden. Für den erweiterten Einsatz sollten Sie eine temporäre Lizenz beantragen oder eine Voll‑Lizenz erwerben:
 - **Kostenlose Testversion:** Besuchen Sie [Aspose Imaging Java Releases](/imaging/java/) zum Download und Testen der Bibliothek.
-- **Temporäre Lizenz:** Erhalten Sie sie von der [Aspose Temporary License Page](/purchase/temporary-license/).
-- **Kauf:** Für eine permanente Lösung gehen Sie zu [Aspose Purchase](/purchase/buy).
+- **Temporäre Lizenz:** Erhalten Sie sie von der [Aspose Temporary License Page](https://purchase.aspose.com/temporary-license/).
+- **Kauf:** Für eine permanente Lösung gehen Sie zu [Aspose Purchase](https://purchase.aspose.com/buy).
 
 Nachdem Sie Aspose.Imaging in Ihr Projekt integriert und die erforderlichen Lizenzen eingerichtet haben, können Sie mit der Implementierung unseres Leitfadens zur Erstellung mehrseitiger TIFFs beginnen.
 
@@ -287,13 +287,13 @@ A: Verarbeiten Sie Seiten in Batches und rufen Sie periodisch `System.gc()` auf 
 
 ## Ressourcen
 
-- [Aspose.Imaging for Java Documentation](/reference/imaging/java/)
+- [Aspose.Imaging for Java Documentation](https://reference.aspose.com/imaging/java/)
 - [Download Latest Version](/imaging/java/)
-- [Purchase Licensing Options](/purchase/buy)
+- [Purchase Licensing Options](https://purchase.aspose.com/buy)
 - [Start with a Free Trial](/imaging/java/)
-- [Temporary License Information](/purchase/temporary-license/)
-- [Community Support and Forums](/forum/imaging/14)
-- [Aspose Purchase](/purchase/buy)
+- [Temporary License Information](https://purchase.aspose.com/temporary-license/)
+- [Community Support and Forums](https://forum.aspose.com/c/imaging/10)
+- [Aspose Purchase](https://purchase.aspose.com/buy)
 
 Durch die Nutzung dieser Ressourcen können Sie Ihr Verständnis von Aspose.Imaging für Java vertiefen und effektiv in Ihren Projekten einsetzen. Viel Spaß beim Coden!
 

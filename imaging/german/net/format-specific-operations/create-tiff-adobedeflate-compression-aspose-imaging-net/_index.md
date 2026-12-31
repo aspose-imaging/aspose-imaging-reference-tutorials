@@ -148,8 +148,7 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Imaging für .NET ein T
 
 Bereit, tiefer einzutauchen? Besuchen Sie unsere [FAQ-Bereich](#faq-section) für weitere Einblicke.
 
-## FAQ-Bereich
-
+## FAQ-Bereich {#faq-section}
 **Frage 1**: Kann ich mit Aspose.Imaging andere Komprimierungsarten verwenden?
 - **A**: Ja, Aspose.Imaging unterstützt verschiedene TIFF-Komprimierungen wie LZW und PackBits. Weitere Informationen finden Sie in der Dokumentation.
 
