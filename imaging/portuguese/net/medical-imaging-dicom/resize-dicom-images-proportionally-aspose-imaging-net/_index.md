@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Aprenda a redimensionar imagens DICOM proporcionalmente usando o Aspose.Imaging for .NET, mantendo a qualidade e a eficiência nos fluxos de trabalho de imagens médicas."
 "title": "Redimensionamento proporcional de imagens DICOM com Aspose.Imaging para .NET - Um guia completo"

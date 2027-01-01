@@ -146,7 +146,7 @@ using (TiffImage tiffImage = new TiffImage(new TiffFrame(options, 100, 100)))
 - 嘗試在您自己的專案中實施這些技術。
 - 探索 Aspose.Imaging 庫的其他功能。
 
-準備好深入了解了嗎？前往我們的 [常見問題部分](#faq-section) 以獲得更多見解。
+準備好深入了解了嗎？前往我們的 常見問題部分 以獲得更多見解。
 
 ## 常見問題部分
 

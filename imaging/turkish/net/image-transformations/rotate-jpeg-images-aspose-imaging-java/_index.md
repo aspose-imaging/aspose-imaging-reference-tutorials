@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Aspose.Imaging for Java kullanarak JPEG görüntülerini 270 derece döndürmeyi öğrenin. Bu kılavuz görüntüleri verimli bir şekilde yüklemeyi, döndürmeyi ve kaydetmeyi kapsar."
 "title": "Aspose.Imaging'i Java'da Kullanarak JPEG Görüntülerini Döndürme: Adım Adım Kılavuz"

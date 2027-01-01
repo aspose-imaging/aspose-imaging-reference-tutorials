@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Leer hoe u DICOM-afbeeldingen efficiënt kunt omdraaien met Aspose.Imaging voor .NET. Deze handleiding behandelt de installatie, verwerking en opslag van omgedraaide afbeeldingen met duidelijke stappen en codevoorbeelden."
 "title": "DICOM-afbeeldingen spiegelen met Aspose.Imaging voor .NET in medische beeldvormingstoepassingen"

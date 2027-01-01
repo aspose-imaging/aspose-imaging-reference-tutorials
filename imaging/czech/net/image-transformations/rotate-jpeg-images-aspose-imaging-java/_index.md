@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Naučte se, jak otáčet obrázky JPEG o 270 stupňů pomocí Aspose.Imaging pro Javu. Tato příručka se zabývá efektivním načítáním, otáčením a ukládáním obrázků."
 "title": "Otáčení obrázků JPEG pomocí Aspose.Imaging v Javě – Podrobný návod"

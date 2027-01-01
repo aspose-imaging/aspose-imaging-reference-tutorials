@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tải và quản lý hình ảnh TIFF có độ phân giải cao bằng Aspose.Imaging cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước, ứng dụng thực tế và mẹo tối ưu hóa hiệu suất."
 "title": "Tải hình ảnh TIFF hiệu quả với Aspose.Imaging cho .NET: Hướng dẫn từng bước"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Pelajari cara memuat dan menyimpan gambar sebagai PNG secara efisien menggunakan Aspose.Imaging untuk .NET. Panduan ini mencakup teknik pemuatan, manipulasi, dan penyimpanan."
 "title": "Kuasai Penanganan Gambar di .NET dengan Aspose.Imaging: Muat dan Simpan Gambar PNG dengan Mudah"

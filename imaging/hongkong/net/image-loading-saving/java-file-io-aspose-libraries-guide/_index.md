@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "學習如何使用 Aspose 函式庫高效管理 Java 應用程式中的檔案操作。本指南涵蓋了 Aspose.Imaging 的讀取、寫入以及與 Java 的整合。"
 "title": "使用 Aspose 庫掌握 Java 檔案 I/O — 圖片載入和儲存完整指南"

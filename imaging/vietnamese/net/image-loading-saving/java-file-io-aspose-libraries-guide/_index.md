@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Tìm hiểu cách quản lý hiệu quả các hoạt động tệp trong các ứng dụng Java với các thư viện Aspose. Hướng dẫn này bao gồm đọc, viết và tích hợp Aspose.Imaging với Java."
 "title": "Làm chủ Java File I/O bằng cách sử dụng Aspose Libraries: Hướng dẫn đầy đủ về việc tải và lưu hình ảnh"

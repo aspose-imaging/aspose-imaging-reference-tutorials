@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Naučte se, jak načítat a spravovat obrázky TIFF ve vysokém rozlišení pomocí Aspose.Imaging pro .NET. Tato příručka obsahuje podrobné pokyny, praktické aplikace a tipy pro optimalizaci výkonu."
 "title": "Efektivní načítání obrázků TIFF pomocí Aspose.Imaging pro .NET – podrobný návod"

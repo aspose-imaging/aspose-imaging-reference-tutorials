@@ -81,28 +81,28 @@ Aspose.Imaging 提供 **高性能、跨格式的绘图引擎**，能够在典型
 
 ## 可用教程
 
-### [高级图像处理（Java）使用 Aspose.Imaging：尺寸与透明度]({{< relref "master-image-manipulation-aspose-imaging-java" >}})
+### [高级图像处理（Java）使用 Aspose.Imaging：尺寸与透明度](/imaging/zh/java/advanced-drawing-graphics/master-image-manipulation-aspose-imaging-java/)
 学习使用 Aspose.Imaging 在 Java 中进行图像处理。教程涵盖加载、修改图像尺寸、像素数据以及创建透明 PNG。
 
 ### [高级 Java 图像处理使用 Aspose.Imaging：技术与教程](advanced-image-manipulation-aspose-imaging-java/)
 掌握使用 Aspose.Imaging 在 Java 中的高级图像处理。学习设置背景颜色、处理透明度以及高效保存图像。
 
-### [使用 Aspose.Imaging 库的高级 Java 图像处理]({{< relref "mastering-image-processing-java-aspose-imaging" >}})
+### [使用 Aspose.Imaging 库的高级 Java 图像处理](/imaging/zh/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-imaging/)
 使用强大的 Aspose.Imaging 库在 Java 中实现高效图像处理。轻松学习跨格式加载、操作和保存图像。
 
-### [使用 Aspose.Imaging 的高级文本渲染（Java）：完整指南]({{< relref "mastering-text-rendering-aspose-imaging-java" >}})
+### [使用 Aspose.Imaging 的高级文本渲染（Java）：完整指南](/imaging/zh/java/advanced-drawing-graphics/mastering-text-rendering-aspose-imaging-java/)
 学习在 Java 中使用 Aspose.Imaging 的高级文本渲染技术。指南涵盖设置、字体样式以及实用案例，提升图形效果。
 
-### [Aspose.Imaging Java：将 TIFF 路径转换为 GraphicsPath - 步骤指南]({{< relref "aspose-imaging-java-tiff-graphicspath-conversion" >}})
+### [Aspose.Imaging Java：将 TIFF 路径转换为 GraphicsPath - 步骤指南](/imaging/zh/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
 学习如何使用 Aspose.Imaging for Java 将 TIFF 路径资源转换为 `GraphicsPath`。轻松处理 TIFF 图像中的矢量图形。
 
-### [在 Java 中使用 Aspose.Imaging 绘制 Bézier 曲线 - 综合指南]({{< relref "master-bezier-curves-java-aspose-imaging" >}})
+### [在 Java 中使用 Aspose.Imaging 绘制 Bézier 曲线 - 综合指南](/imaging/zh/java/advanced-drawing-graphics/master-bezier-curves-java-aspose-imaging/)
 学习使用 Aspose.Imaging 在 Java 中创建惊艳的 Bézier 曲线。指南覆盖设置、配置以及平滑图形的实用案例。
 
-### [使用 Aspose.Imaging 在 Java 中高效图像二值化：Otsu 阈值指南]({{< relref "aspose-imaging-java-otsu-thresholding-guide" >}})
+### [使用 Aspose.Imaging 在 Java 中高效图像二值化：Otsu 阈值指南](/imaging/zh/java/advanced-drawing-graphics/aspose-imaging-java-otsu-thresholding-guide/)
 了解如何使用 Aspose.Imaging for Java 对图像进行二值化。学习图像加载、缓存以及 Otsu 阈值技术，提升 Java 项目效果。
 
-### [使用 Aspose.Imaging 掌握 Java 图像处理：跟踪加载与保存进度]({{< relref "master-image-processing-aspose-imaging-java" >}})
+### [使用 Aspose.Imaging 掌握 Java 图像处理：跟踪加载与保存进度](/imaging/zh/java/advanced-drawing-graphics/master-image-processing-aspose-imaging-java/)
 学习如何使用 Aspose.Imaging for Java 高效跟踪图像加载和保存进度。通过高级图形处理优化 Java 应用程序。
 
 ## 其他资源
@@ -113,8 +113,8 @@ Aspose.Imaging 提供 **高性能、跨格式的绘图引擎**，能够在典型
 - [Aspose.Imaging 论坛](https://forum.aspose.com/c/imaging)
 - [免费支持](https://forum.aspose.com/)
 - [临时许可证](https://purchase.aspose.com/temporary-license/)
-- [学习使用 Aspose.Imaging for Java 创建高级绘图](/imaging/java/advanced-drawing-graphics/)
-- [Java 图像处理教程：高级图像处理技术](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
+- [学习使用 Aspose.Imaging for Java 创建高级绘图](/imaging/zh/java/advanced-drawing-graphics/)
+- [Java 图像处理教程：高级图像处理技术](/imaging/zh/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
 - [Java 图像处理教程 - 使用 Aspose.Imaging for Java 的多线程图像导出](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 
 ## 常见问题
@@ -167,4 +167,4 @@ try (Image image = Image.create(options)) {
 
 - [Aspose.Imaging for Java：将 SVG 转换为 PNG 并在图像上绘制](/imaging/java/image-creation-drawing/aspose-imaging-svg-to-png-java-draw-images/)
 - [如何使用 Aspose.Imaging for Java 在 EMF 画布上绘制光栅图像](/imaging/java/image-creation-drawing/load-draw-raster-images-emf-canvas-aspose-imaging-java/)
-- [高级图像处理 Aspose Imaging Java](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
+- [高级图像处理 Aspose Imaging Java](/imaging/zh/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)

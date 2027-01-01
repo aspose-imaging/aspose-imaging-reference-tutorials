@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "學習如何使用 Aspose.Imaging for .NET 有效率地載入和儲存 PNG 格式圖片。本指南涵蓋載入、操作和儲存技巧。"
 "title": "使用 Aspose.Imaging 掌握 .NET 中的圖像處理 - 輕鬆載入並儲存 PNG 圖像"

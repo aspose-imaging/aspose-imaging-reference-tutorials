@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Aspose.Imaging을 사용하여 .NET 애플리케이션에서 이미지 처리를 최적화하는 방법을 알아보세요. 더 나은 성능을 위한 효율적인 로딩, 캐싱, 자르기 기법을 알아보세요."
 "title": "Aspose.Imaging .NET을 활용한 이미지 최적화 마스터하기: 로딩, 캐싱 및 자르기 기술"

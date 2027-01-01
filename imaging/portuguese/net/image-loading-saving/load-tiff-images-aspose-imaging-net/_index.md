@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Aprenda a carregar e gerenciar imagens TIFF de alta resolução usando o Aspose.Imaging para .NET. Este guia fornece instruções passo a passo, aplicações práticas e dicas de otimização de desempenho."
 "title": "Carregue imagens TIFF de forma eficiente com Aspose.Imaging para .NET - Um guia passo a passo"

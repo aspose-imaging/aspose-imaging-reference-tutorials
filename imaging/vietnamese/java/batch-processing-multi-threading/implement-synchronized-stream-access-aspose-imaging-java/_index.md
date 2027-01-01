@@ -139,9 +139,6 @@ Tải hình ảnh của bạn vào một `ByteArrayInputStream`, bao bọc nó b
 **Câu trả lời trực tiếp:** Để tạo một luồng đồng bộ trong Java với Aspose.Imaging, khởi tạo một `StreamContainer` quanh luồng nguồn của bạn và khóa trên `streamContainer.getSyncRoot()` khi thực hiện I/O; điều này đảm bảo quyền truy cập độc quyền và ngăn ngừa các cuộc đua dữ liệu. Khóa này nhẹ, và bạn chỉ cần bảo vệ phần I/O ngắn, để phần xử lý ảnh nặng nằm ngoài khóa nhằm tối ưu thông lượng.
 
 `StreamContainer` là lớp bao bọc của Aspose.Imaging cung cấp một đối tượng đồng bộ tích hợp cho bất kỳ `InputStream` hoặc `OutputStream` nào.  
-```text
-// definition anchor: the StreamContainer class is Aspose.Imaging's thread‑safe wrapper for streams.
-```
 Bạn sau đó thực hiện đọc/ghi bên trong khối `synchronized (streamContainer.getSyncRoot())`, gọi các API của Aspose.Imaging để tải hoặc lưu ảnh, và cuối cùng khóa sẽ được giải tự động khi khối kết thúc.
 
 #### Giải thích các khái niệm chính

@@ -85,28 +85,28 @@ Aspose.Imaging, tipik sunucu donanımında birkaç milisaniye içinde karmaşık
 
 ## Mevcut öğreticiler
 
-### [Java'da Aspose.Imaging ile gelişmiş görüntü işleme: boyutlar ve şeffaflık]({{< relref "master-image-manipulation-aspose-imaging-java" >}})
+### [Java'da Aspose.Imaging ile gelişmiş görüntü işleme: boyutlar ve şeffaflık](/imaging/tr/java/advanced-drawing-graphics/master-image-manipulation-aspose-imaging-java/)
 Java'da Aspose.Imaging kullanarak görüntü işleme konusunda uzmanlaşın. Bu öğretici, görüntü yükleme, boyut değiştirme, piksel verisi ve şeffaf PNG oluşturma konularını kapsar.
 
 ### [Aspose.Imaging ile gelişmiş Java görüntü işleme: teknikler ve öğreticiler](advanced-image-manipulation-aspose-imaging-java/)
 Aspose.Imaging ile Java’da gelişmiş görüntü işleme konularında uzmanlaşın. Arka plan renkleri ayarlama, şeffaflık yönetimi ve verimli görüntü kaydetme konularını öğrenin.
 
-### [Aspose.Imaging kitaplığı ile gelişmiş Java görüntü işleme]({{< relref "mastering-image-processing-java-aspose-imaging" >}})
+### [Aspose.Imaging kitaplığı ile gelişmiş Java görüntü işleme](/imaging/tr/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-imaging/)
 Güçlü Aspose.Imaging kitaplığıyla Java’da verimli görüntü işleme konularında uzmanlaşın. Formatlar arasında kolayca görüntü yükleme, manipülasyon ve kaydetme öğrenin.
 
-### [Java'da Aspose.Imaging ile gelişmiş metin renderleme: tam bir rehber]({{< relref "mastering-text-rendering-aspose-imaging-java" >}})
+### [Java'da Aspose.Imaging ile gelişmiş metin renderleme: tam bir rehber](/imaging/tr/java/advanced-drawing-graphics/mastering-text-rendering-aspose-imaging-java/)
 Aspose.Imaging kullanarak Java’da gelişmiş metin renderleme tekniklerini öğrenin. Kurulum, yazı tipi stillendirme ve geliştirilmiş grafikler için pratik uygulamaları kapsar.
 
-### [Aspose.Imaging Java: TIFF yollarını GraphicsPath'e dönüştürme - adım adım rehber]({{< relref "aspose-imaging-java-tiff-graphicspath-conversion" >}})
+### [Aspose.Imaging Java: TIFF yollarını GraphicsPath'e dönüştürme - adım adım rehber](/imaging/tr/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
 Aspose.Imaging for Java ile TIFF yol kaynaklarını `GraphicsPath`e dönüştürmeyi öğrenin. TIFF görüntülerindeki vektör grafikleri kolayca yönetmek için mükemmeldir.
 
-### [Java'da Aspose.Imaging ile Bézier eğrileri çizme - kapsamlı bir rehber]({{< relref "master-bezier-curves-java-aspose-imaging" >}})
+### [Java'da Aspose.Imaging ile Bézier eğrileri çizme - kapsamlı bir rehber](/imaging/tr/java/advanced-drawing-graphics/master-bezier-curves-java-aspose-imaging/)
 Aspose.Imaging kullanarak Java’da çarpıcı Bézier eğrileri oluşturmayı öğrenin. Kurulum, yapılandırma ve sorunsuz grafikler için pratik uygulamaları kapsar.
 
-### [Java'da Aspose.Imaging ile verimli görüntü ikiliği: Otsu eşikleme rehberi]({{< relref "aspose-imaging-java-otsu-thresholding-guide" >}})
+### [Java'da Aspose.Imaging ile verimli görüntü ikiliği: Otsu eşikleme rehberi](/imaging/tr/java/advanced-drawing-graphics/aspose-imaging-java-otsu-thresholding-guide/)
 Aspose.Imaging for Java ile görüntüleri ikiliğe dönüştürmeyi keşfedin. Görüntü yükleme, önbellekleme ve Otsu eşikleme tekniklerini öğrenin. Java projelerinizi bugün geliştirin!
 
-### [Aspose.Imaging ile Java’da görüntü işleme uzmanlığı: yükleme ve kaydetme ilerlemesini izleme]({{< relref "master-image-processing-aspose-imaging-java" >}})
+### [Aspose.Imaging ile Java’da görüntü işleme uzmanlığı: yükleme ve kaydetme ilerlemesini izleme](/imaging/tr/java/advanced-drawing-graphics/master-image-processing-aspose-imaging-java/)
 Aspose.Imaging for Java ile görüntü yükleme ve kaydetme ilerlemesini verimli bir şekilde izlemeyi öğrenin. Gelişmiş grafik işleme ile Java uygulamalarınızı optimize edin.
 
 ## Ek kaynaklar
@@ -117,8 +117,8 @@ Aspose.Imaging for Java ile görüntü yükleme ve kaydetme ilerlemesini verimli
 - [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-- [Learn to Create Advanced Drawings with Aspose.Imaging for Java](/imaging/java/advanced-drawing-graphics/)
-- [Java Image Processing Tutorial: Advanced Image Manipulation Techniques](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
+- [Learn to Create Advanced Drawings with Aspose.Imaging for Java](/imaging/tr/java/advanced-drawing-graphics/)
+- [Java Image Processing Tutorial: Advanced Image Manipulation Techniques](/imaging/tr/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
 - [Java Image Processing Tutorial - Multi-Threaded Image Export with Aspose.Imaging for Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 
 ## Sıkça Sorulan Sorular
@@ -173,4 +173,4 @@ try (Image image = Image.create(options)) {
 
 - [Aspose.Imaging for Java: SVG'yi PNG'ye dönüştürme ve Görüntülere Çizim](/imaging/java/image-creation-drawing/aspose-imaging-svg-to-png-java-draw-images/)
 - [Aspose.Imaging for Java ile EMF tuvaline raster görüntüler çizme](/imaging/java/image-creation-drawing/load-draw-raster-images-emf-canvas-aspose-imaging-java/)
-- [Aspose Imaging Java ile Gelişmiş Görüntü İşleme](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
+- [Aspose Imaging Java ile Gelişmiş Görüntü İşleme](/imaging/tr/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)

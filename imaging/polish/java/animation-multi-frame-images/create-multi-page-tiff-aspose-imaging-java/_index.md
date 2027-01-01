@@ -141,8 +141,8 @@ Ewentualnie możesz **bezpośrednio pobrać** najnowszy plik JAR Aspose.Imaging 
 
 Możesz rozpocząć od darmowej wersji próbnej, aby przetestować funkcje Aspose.Imaging. W przypadku dłuższego użycia rozważ uzyskanie licencji tymczasowej lub zakup pełnej licencji:
 - **Darmowa wersja próbna:** Odwiedź [Aspose Imaging Java Releases](/imaging/java/), aby pobrać i wypróbować bibliotekę.
-- **Licencja tymczasowa:** Uzyskaj ją na [Aspose Temporary License Page](/purchase/temporary-license/).
-- **Zakup:** Dla stałego rozwiązania przejdź do [Aspose Purchase](/purchase/buy).
+- **Licencja tymczasowa:** Uzyskaj ją na [Aspose Temporary License Page](https://purchase.aspose.com/temporary-license/).
+- **Zakup:** Dla stałego rozwiązania przejdź do [Aspose Purchase](https://purchase.aspose.com/buy).
 
 Gdy już zintegrowałeś Aspose.Imaging z projektem i skonfigurowałeś niezbędne licencje, jesteś gotowy, aby rozpocząć wdrażanie naszego przewodnika tworzenia wielostronicowego TIFF.
 
@@ -288,13 +288,13 @@ Podczas pracy z bibliotekami przetwarzania obrazów w Javie:
 
 ## Zasoby
 
-- [Aspose.Imaging for Java Documentation](/reference/imaging/java/)
+- [Aspose.Imaging for Java Documentation](https://reference.aspose.com/imaging/java/)
 - [Pobierz najnowszą wersję](/imaging/java/)
-- [Opcje zakupu licencji](/purchase/buy)
+- [Opcje zakupu licencji](https://purchase.aspose.com/buy)
 - [Rozpocznij od darmowej wersji próbnej](/imaging/java/)
-- [Informacje o licencji tymczasowej](/purchase/temporary-license/)
-- [Wsparcie społeczności i fora](/forum/imaging/14)
-- [Zakup Aspose](/purchase/buy)
+- [Informacje o licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
+- [Wsparcie społeczności i fora](https://forum.aspose.com/c/imaging/10)
+- [Zakup Aspose](https://purchase.aspose.com/buy)
 
 Korzystając z tych zasobów, możesz pogłębić swoją wiedzę o Aspose.Imaging dla Javy i skutecznie zastosować ją w swoich projektach. Szczęśliwego kodowania!
 

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Java uygulamalarında Aspose kütüphaneleriyle dosya işlemlerini nasıl verimli bir şekilde yöneteceğinizi öğrenin. Bu kılavuz, Aspose.Imaging'i Java ile okumayı, yazmayı ve entegre etmeyi kapsar."
 "title": "Aspose Kütüphanelerini Kullanarak Ana Java Dosya G/Ç'si: Görüntü Yükleme ve Kaydetme İçin Eksiksiz Bir Kılavuz"

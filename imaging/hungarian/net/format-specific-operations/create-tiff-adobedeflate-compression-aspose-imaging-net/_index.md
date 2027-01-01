@@ -146,7 +146,7 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre TIFF képet AdobeDe
 - Próbáld meg alkalmazni ezeket a technikákat a saját projektjeidben.
 - Fedezze fel az Aspose.Imaging könyvtár további funkcióit.
 
-Készen állsz mélyebbre merülni? Látogass el a mi oldalunkra [GYIK szekció](#faq-section) további információkért.
+Készen állsz mélyebbre merülni? Látogass el a mi oldalunkra GYIK szekció további információkért.
 
 ## GYIK szekció
 

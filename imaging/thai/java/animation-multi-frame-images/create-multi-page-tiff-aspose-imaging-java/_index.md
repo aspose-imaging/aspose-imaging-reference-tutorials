@@ -138,8 +138,8 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 
 คุณสามารถเริ่มต้นด้วยการทดลองใช้ฟรีเพื่อสำรวจคุณสมบัติของ Aspose.Imaging. หากต้องการใช้ต่อเนื่อง, พิจารณาขอใบอนุญาตชั่วคราวหรือซื้อใบอนุญาตเต็มรูปแบบ:
 - **Free trial:** เยี่ยมชม [Aspose Imaging Java Releases](/imaging/java/) เพื่อดาวน์โหลดและทดลองใช้ไลบรารี.
-- **Temporary license:** รับได้จาก [Aspose Temporary License Page](/purchase/temporary-license/).
-- **Purchase:** สำหรับโซลูชันถาวร, ไปที่ [Aspose Purchase](/purchase/buy).
+- **Temporary license:** รับได้จาก [Aspose Temporary License Page](https://purchase.aspose.com/temporary-license/).
+- **Purchase:** สำหรับโซลูชันถาวร, ไปที่ [Aspose Purchase](https://purchase.aspose.com/buy).
 
 เมื่อคุณได้รวม Aspose.Imaging เข้ากับโปรเจกต์และตั้งค่าใบอนุญาตที่จำเป็นแล้ว, คุณพร้อมที่จะเริ่มต้นทำตามคำแนะนำการสร้าง TIFF แบบหลายหน้าแล้ว.
 
@@ -284,13 +284,13 @@ A: ประมวลผลหน้าเป็นชุดและเรี�
 
 ## แหล่งข้อมูล
 
-- [เอกสาร Aspose.Imaging for Java](/reference/imaging/java/)
+- [เอกสาร Aspose.Imaging for Java](https://reference.aspose.com/imaging/java/)
 - [ดาวน์โหลดเวอร์ชันล่าสุด](/imaging/java/)
-- [ตัวเลือกการซื้อใบอนุญาต](/purchase/buy)
+- [ตัวเลือกการซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - [เริ่มต้นด้วยการทดลองใช้ฟรี](/imaging/java/)
-- [ข้อมูลใบอนุญาตชั่วคราว](/purchase/temporary-license/)
-- [การสนับสนุนและฟอรั่มของชุมชน](/forum/imaging/14)
-- [การซื้อ Aspose](/purchase/buy)
+- [ข้อมูลใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
+- [การสนับสนุนและฟอรั่มของชุมชน](https://forum.aspose.com/c/imaging/10)
+- [การซื้อ Aspose](https://purchase.aspose.com/buy)
 
 โดยการใช้แหล่งข้อมูลเหล่านี้, คุณสามารถเพิ่มพูนความเข้าใจใน Aspose.Imaging for Java และนำไปใช้ได้อย่างมีประสิทธิภาพในโปรเจกต์ของคุณ. Happy coding!
 

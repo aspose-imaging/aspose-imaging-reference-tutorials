@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Naučte se, jak efektivně převrátit snímky DICOM pomocí Aspose.Imaging pro .NET. Tato příručka popisuje nastavení, zpracování a ukládání převrátených snímků s jasnými kroky a příklady kódu."
 "title": "Jak převrátit snímky DICOM pomocí Aspose.Imaging pro .NET v lékařských zobrazovacích aplikacích"

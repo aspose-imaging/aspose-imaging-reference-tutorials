@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Tanulja meg, hogyan méretezheti át arányosan a DICOM képeket az Aspose.Imaging for .NET használatával, megőrizve a minőséget és a hatékonyságot az orvosi képalkotási munkafolyamatokban."
 "title": "Arányos DICOM képátméretezés az Aspose.Imaging for .NET segítségével: Teljes körű útmutató"

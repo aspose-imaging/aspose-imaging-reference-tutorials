@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Naucz się optymalizować obsługę obrazów w aplikacjach .NET przy użyciu Aspose.Imaging. Odkryj wydajne techniki ładowania, buforowania i przycinania, aby uzyskać lepszą wydajność."
 "title": "Poznaj optymalizację obrazu dzięki technikom ładowania, buforowania i przycinania w Aspose.Imaging .NET"

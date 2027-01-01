@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Pelajari cara memutar gambar JPEG hingga 270 derajat menggunakan Aspose.Imaging untuk Java. Panduan ini mencakup pemuatan, pemutaran, dan penyimpanan gambar secara efisien."
 "title": "Memutar Gambar JPEG Menggunakan Aspose.Imaging di Java: Panduan Langkah demi Langkah"

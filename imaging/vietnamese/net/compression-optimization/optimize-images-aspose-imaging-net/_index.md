@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Học cách tối ưu hóa xử lý hình ảnh trong các ứng dụng .NET bằng Aspose.Imaging. Khám phá các kỹ thuật tải, lưu trữ đệm, cắt xén hiệu quả để có hiệu suất tốt hơn."
 "title": "Làm chủ tối ưu hóa hình ảnh với Aspose.Imaging .NET: Kỹ thuật tải, lưu trữ đệm và cắt xén"

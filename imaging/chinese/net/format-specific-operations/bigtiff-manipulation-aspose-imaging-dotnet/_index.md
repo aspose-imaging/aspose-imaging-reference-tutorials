@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "了解如何使用 Aspose.Imaging for .NET 高效加载、修改和保存 BigTIFF 图像。遵循我们的分步指南，提升应用程序的性能。"
 "title": "使用 Aspose.Imaging 掌握 .NET 中的 BigTIFF 图像处理"

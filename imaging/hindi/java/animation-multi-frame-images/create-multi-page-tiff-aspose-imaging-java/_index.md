@@ -141,8 +141,8 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 आप Aspose.Imaging की सुविधाओं को खोजने के लिए फ्री ट्रायल से शुरू कर सकते हैं। विस्तारित उपयोग के लिए, अस्थायी लाइसेंस के लिए आवेदन करने या पूर्ण लाइसेंस खरीदने पर विचार करें:
 
 - **फ़्री ट्रायल:** लाइब्रेरी डाउनलोड करने और आज़माने के लिए [Aspose Imaging Java Releases](/imaging/java/) पर जाएँ।
-- **अस्थायी लाइसेंस:** इसे [Aspose Temporary License Page](/purchase/temporary-license/) से प्राप्त करें।
-- **खरीद:** स्थायी समाधान के लिए, [Aspose Purchase](/purchase/buy) पर जाएँ।
+- **अस्थायी लाइसेंस:** इसे [Aspose Temporary License Page](https://purchase.aspose.com/temporary-license/) से प्राप्त करें।
+- **खरीद:** स्थायी समाधान के लिए, [Aspose Purchase](https://purchase.aspose.com/buy) पर जाएँ।
 
 एक बार जब आप अपने प्रोजेक्ट में Aspose.Imaging को इंटीग्रेट कर लेते हैं और आवश्यक लाइसेंस सेट कर लेते हैं, तो आप हमारे मल्टी‑पेज TIFF निर्माण गाइड को लागू करना शुरू करने के लिए तैयार हैं।
 
@@ -286,13 +286,13 @@ A: पेजों को बैच में प्रोसेस करें
 
 ## संसाधन
 
-- [Aspose.Imaging for Java दस्तावेज़ीकरण](/reference/imaging/java/)
+- [Aspose.Imaging for Java दस्तावेज़ीकरण](https://reference.aspose.com/imaging/java/)
 - [नवीनतम संस्करण डाउनलोड करें](/imaging/java/)
-- [लाइसेंसिंग विकल्प खरीदें](/purchase/buy)
+- [लाइसेंसिंग विकल्प खरीदें](https://purchase.aspose.com/buy)
 - [फ़्री ट्रायल से शुरू करें](/imaging/java/)
-- [अस्थायी लाइसेंस जानकारी](/purchase/temporary-license/)
-- [समुदाय समर्थन और फ़ोरम](/forum/imaging/14)
-- [Aspose खरीद](/purchase/buy)
+- [अस्थायी लाइसेंस जानकारी](https://purchase.aspose.com/temporary-license/)
+- [समुदाय समर्थन और फ़ोरम](https://forum.aspose.com/c/imaging/10)
+- [Aspose खरीद](https://purchase.aspose.com/buy)
 
 इन संसाधनों का उपयोग करके, आप Aspose.Imaging for Java की समझ को गहरा कर सकते हैं और इसे अपने प्रोजेक्ट्स में प्रभावी रूप से लागू कर सकते हैं। कोडिंग का आनंद लें!
 

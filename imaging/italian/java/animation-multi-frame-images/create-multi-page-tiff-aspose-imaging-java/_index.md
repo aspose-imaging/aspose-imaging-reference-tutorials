@@ -141,8 +141,8 @@ In alternativa, puoi **scaricare direttamente** l'ultimo JAR di Aspose.Imaging p
 Puoi iniziare con una prova gratuita per esplorare le funzionalità di Aspose.Imaging. Per un uso prolungato, considera di richiedere una licenza temporanea o acquistare una licenza completa:
 
 - **Prova gratuita:** Visita [Aspose Imaging Java Releases](/imaging/java/) per scaricare e provare la libreria.
-- **Licenza temporanea:** Ottienila da [Aspose Temporary License Page](/purchase/temporary-license/).
-- **Acquisto:** Per una soluzione permanente, vai a [Aspose Purchase](/purchase/buy).
+- **Licenza temporanea:** Ottienila da [Aspose Temporary License Page](https://purchase.aspose.com/temporary-license/).
+- **Acquisto:** Per una soluzione permanente, vai a [Aspose Purchase](https://purchase.aspose.com/buy).
 
 Una volta integrato Aspose.Imaging nel tuo progetto e configurate le licenze necessarie, sei pronto per iniziare a implementare la nostra guida alla creazione di TIFF multipagina.
 
@@ -288,13 +288,13 @@ R: Elabora le pagine in batch e chiama periodicamente `System.gc()` o utilizza i
 
 ## Risorse
 
-- [Documentazione Aspose.Imaging per Java](/reference/imaging/java/)
+- [Documentazione Aspose.Imaging per Java](https://reference.aspose.com/imaging/java/)
 - [Scarica l'ultima versione](/imaging/java/)
-- [Opzioni di licenza d'acquisto](/purchase/buy)
+- [Opzioni di licenza d'acquisto](https://purchase.aspose.com/buy)
 - [Inizia con una prova gratuita](/imaging/java/)
-- [Informazioni sulla licenza temporanea](/purchase/temporary-license/)
-- [Supporto della community e forum](/forum/imaging/14)
-- [Acquisto Aspose](/purchase/buy)
+- [Informazioni sulla licenza temporanea](https://purchase.aspose.com/temporary-license/)
+- [Supporto della community e forum](https://forum.aspose.com/c/imaging/10)
+- [Acquisto Aspose](https://purchase.aspose.com/buy)
 
 Sfruttando queste risorse, potrai approfondire la tua comprensione di Aspose.Imaging per Java e applicarla efficacemente nei tuoi progetti. Buon coding!
 

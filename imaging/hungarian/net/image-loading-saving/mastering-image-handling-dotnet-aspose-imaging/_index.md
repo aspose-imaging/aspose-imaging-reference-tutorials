@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Tanuld meg, hogyan tölthetsz be és menthetsz el hatékonyan képeket PNG formátumban az Aspose.Imaging for .NET segítségével. Ez az útmutató a betöltési, manipulációs és mentési technikákat ismerteti."
 "title": "Képkezelés elsajátítása .NET-ben az Aspose.Imaging segítségével – PNG képek egyszerű betöltése és mentése"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "学习如何使用 Aspose.Imaging for Java 将 JPEG 图像旋转 270 度。本指南涵盖了如何高效地加载、旋转和保存图像。"
 "title": "使用 Java 中的 Aspose.Imaging 旋转 JPEG 图像 — 分步指南"

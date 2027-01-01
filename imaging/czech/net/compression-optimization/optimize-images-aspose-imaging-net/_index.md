@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Naučte se optimalizovat práci s obrázky v .NET aplikacích pomocí Aspose.Imaging. Objevte efektivní techniky načítání, ukládání do mezipaměti a ořezávání pro lepší výkon."
 "title": "Zvládněte optimalizaci obrazu s technikami načítání, ukládání do mezipaměti a ořezávání v Aspose.Imaging .NET"

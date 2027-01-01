@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Flip DICOM Images Using Aspose.Imaging for .NET in Medical Imaging Applications"
 description: "Learn how to efficiently flip DICOM images using Aspose.Imaging for .NET. This guide covers setup, processing, and saving flipped images with clear steps and code examples."
 date: "2025-06-03"

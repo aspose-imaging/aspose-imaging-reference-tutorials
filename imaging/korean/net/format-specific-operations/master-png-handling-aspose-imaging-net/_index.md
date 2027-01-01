@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET을 사용하여 PNG 이미지를 효율적으로 관리하는 방법을 알아보세요. 이 가이드에서는 PNG 파일을 품질 유지를 위해 로드, 수정 및 저장하는 방법을 다룹니다."
 "title": "Aspose.Imaging for .NET을 활용한 PNG 처리 마스터하기: 단계별 가이드"

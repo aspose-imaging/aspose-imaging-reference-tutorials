@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Dowiedz się, jak obracać obrazy JPEG o 270 stopni za pomocą Aspose.Imaging for Java. Ten przewodnik obejmuje ładowanie, obracanie i zapisywanie obrazów w sposób wydajny."
 "title": "Obróć obrazy JPEG za pomocą Aspose.Imaging w Javie — przewodnik krok po kroku"

@@ -139,8 +139,8 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 
 يمكنك البدء بنسخة تجريبية مجانية لاستكشاف ميزات Aspose.Imaging. للاستخدام الممتد، فكر في الحصول على ترخيص مؤقت أو شراء ترخيص كامل:
 - **نسخة تجريبية مجانية:** زر [Aspose Imaging Java Releases](/imaging/java/) لتنزيل وتجربة المكتبة.
-- **ترخيص مؤقت:** احصل عليه من [Aspose Temporary License Page](/purchase/temporary-license/).
-- **شراء:** للحصول على حل دائم، انتقل إلى [Aspose Purchase](/purchase/buy).
+- **ترخيص مؤقت:** احصل عليه من [Aspose Temporary License Page](https://purchase.aspose.com/temporary-license/).
+- **شراء:** للحصول على حل دائم، انتقل إلى [Aspose Purchase](https://purchase.aspose.com/buy).
 
 بعد دمج Aspose.Imaging في مشروعك وإعداد التراخيص اللازمة، أنت جاهز لبدء تنفيذ دليل إنشاء TIFF متعدد الصفحات.
 
@@ -286,13 +286,13 @@ tiffImage.save("YOUR_OUTPUT_DIRECTORY/output.tiff");
 
 ## الموارد
 
-- [توثيق Aspose.Imaging للغة Java](/reference/imaging/java/)
+- [توثيق Aspose.Imaging للغة Java](https://reference.aspose.com/imaging/java/)
 - [تنزيل أحدث نسخة](/imaging/java/)
-- [خيارات ترخيص الشراء](/purchase/buy)
+- [خيارات ترخيص الشراء](https://purchase.aspose.com/buy)
 - [ابدأ بنسخة تجريبية مجانية](/imaging/java/)
-- [معلومات الترخيص المؤقت](/purchase/temporary-license/)
-- [دعم المجتمع والمنتديات](/forum/imaging/14)
-- [شراء Aspose](/purchase/buy)
+- [معلومات الترخيص المؤقت](https://purchase.aspose.com/temporary-license/)
+- [دعم المجتمع والمنتديات](https://forum.aspose.com/c/imaging/10)
+- [شراء Aspose](https://purchase.aspose.com/buy)
 
 من خلال الاستفادة من هذه الموارد، يمكنك تعميق فهمك لـ Aspose.Imaging للغة Java وتطبيقه بفعالية في مشاريعك. برمجة سعيدة!
 

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Aspose.Imaging for Java를 사용하여 JPEG 이미지를 270도 회전하는 방법을 알아보세요. 이 가이드에서는 이미지를 효율적으로 로드, 회전 및 저장하는 방법을 다룹니다."
 "title": "Java에서 Aspose.Imaging을 사용하여 JPEG 이미지 회전하기 - 단계별 가이드"

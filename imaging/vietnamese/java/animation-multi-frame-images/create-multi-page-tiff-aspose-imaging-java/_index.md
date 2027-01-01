@@ -141,8 +141,8 @@ Bạn có thể **tải trực tiếp** JAR mới nhất của Aspose.Imaging ch
 Bạn có thể bắt đầu với một bản dùng thử miễn phí để khám phá các tính năng của Aspose.Imaging. Đối với việc sử dụng kéo dài, hãy cân nhắc xin giấy phép tạm thời hoặc mua giấy phép đầy đủ:
 
 - **Dùng thử miễn phí:** Truy cập [Aspose Imaging Java Releases](/imaging/java/) để tải và thử thư viện.  
-- **Giấy phép tạm thời:** Lấy từ [Aspose Temporary License Page](/purchase/temporary-license/).  
-- **Mua bản quyền:** Đối với giải pháp lâu dài, truy cập [Aspose Purchase](/purchase/buy).
+- **Giấy phép tạm thời:** Lấy từ [Aspose Temporary License Page](https://purchase.aspose.com/temporary-license/).  
+- **Mua bản quyền:** Đối với giải pháp lâu dài, truy cập [Aspose Purchase](https://purchase.aspose.com/buy).
 
 Sau khi bạn đã tích hợp Aspose.Imaging vào dự án và thiết lập các giấy phép cần thiết, bạn đã sẵn sàng bắt đầu thực hiện hướng dẫn tạo TIFF đa trang của chúng tôi.
 
@@ -288,13 +288,13 @@ A: Xử lý các trang theo lô và định kỳ gọi `System.gc()` hoặc sử
 
 ## Tài nguyên
 
-- [Tài liệu Aspose.Imaging cho Java](/reference/imaging/java/)  
+- [Tài liệu Aspose.Imaging cho Java](https://reference.aspose.com/imaging/java/)  
 - [Tải phiên bản mới nhất](/imaging/java/)  
-- [Mua các tùy chọn cấp phép](/purchase/buy)  
+- [Mua các tùy chọn cấp phép](https://purchase.aspose.com/buy)  
 - [Bắt đầu với bản dùng thử miễn phí](/imaging/java/)  
-- [Thông tin giấy phép tạm thời](/purchase/temporary-license/)  
-- [Hỗ trợ cộng đồng và diễn đàn](/forum/imaging/14)  
-- [Mua Aspose](/purchase/buy)
+- [Thông tin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)  
+- [Hỗ trợ cộng đồng và diễn đàn](https://forum.aspose.com/c/imaging/10)  
+- [Mua Aspose](https://purchase.aspose.com/buy)
 
 Bằng cách tận dụng các tài nguyên này, bạn có thể nâng cao hiểu biết về Aspose.Imaging cho Java và áp dụng hiệu quả trong các dự án của mình. Chúc lập trình vui vẻ!
 

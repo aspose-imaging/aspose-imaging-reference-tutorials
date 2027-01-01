@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Lär dig optimera bildhantering i .NET-applikationer med hjälp av Aspose.Imaging. Upptäck effektiva inläsnings-, cachnings- och beskärningstekniker för bättre prestanda."
 "title": "Bemästra bildoptimering med Aspose.Imaging .NET-tekniker för laddning, cachning och beskärning"

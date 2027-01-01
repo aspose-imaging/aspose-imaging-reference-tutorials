@@ -146,7 +146,7 @@ En este tutorial, aprendiste a crear una imagen TIFF con compresión AdobeDeflat
 - Intente implementar estas técnicas en sus propios proyectos.
 - Explore características adicionales de la biblioteca Aspose.Imaging.
 
-¿Listo para profundizar más? Visita nuestra [Sección de preguntas frecuentes](#faq-section) Para más información.
+¿Listo para profundizar más? Visita nuestra Sección de preguntas frecuentes Para más información.
 
 ## Sección de preguntas frecuentes
 

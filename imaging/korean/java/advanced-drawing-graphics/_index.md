@@ -83,28 +83,28 @@ Aspose.Imaging은 **고성능, 크로스 포맷 드로잉 엔진**을 제공하�
 
 ## 사용 가능한 튜토리얼
 
-### [Aspose.Imaging을 사용한 Java 고급 이미지 조작: 차원 및 투명도]({{< relref "master-image-manipulation-aspose-imaging-java" >}})
+### [Aspose.Imaging을 사용한 Java 고급 이미지 조작: 차원 및 투명도](/imaging/ko/java/advanced-drawing-graphics/master-image-manipulation-aspose-imaging-java/)
 Aspose.Imaging을 사용하여 Java에서 이미지 조작을 마스터하는 방법을 배웁니다. 이 튜토리얼은 이미지 로드, 차원 수정, 픽셀 데이터 처리 및 투명 PNG 생성에 대해 다룹니다.
 
 ### [Aspose.Imaging을 사용한 Java 고급 이미지 조작: 기술 및 튜토리얼](advanced-image-manipulation-aspose-imaging-java/)
 Aspose.Imaging을 사용하여 Java에서 고급 이미지 조작을 마스터합니다. 배경 색상 설정, 투명도 처리, 효율적인 이미지 저장 방법을 배웁니다.
 
-### [Aspose.Imaging 라이브러리를 사용한 Java 고급 이미지 처리]({{< relref "mastering-image-processing-java-aspose-imaging" >}})
+### [Aspose.Imaging 라이브러리를 사용한 Java 고급 이미지 처리](/imaging/ko/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-imaging/)
 강력한 Aspose.Imaging 라이브러리를 사용하여 Java에서 효율적인 이미지 처리를 마스터합니다. 다양한 포맷의 이미지를 손쉽게 로드, 조작 및 저장하는 방법을 배웁니다.
 
-### [Aspose.Imaging을 사용한 Java 고급 텍스트 렌더링: 완전 가이드]({{< relref "mastering-text-rendering-aspose-imaging-java" >}})
+### [Aspose.Imaging을 사용한 Java 고급 텍스트 렌더링: 완전 가이드](/imaging/ko/java/advanced-drawing-graphics/mastering-text-rendering-aspose-imaging-java/)
 Aspose.Imaging을 사용하여 Java에서 고급 텍스트 렌더링 기술을 배웁니다. 이 가이드는 설정, 폰트 스타일링 및 향상된 그래픽을 위한 실용적인 적용 사례를 다룹니다.
 
-### [Aspose.Imaging Java: TIFF 경로를 GraphicsPath로 변환 - 단계별 가이드]({{< relref "aspose-imaging-java-tiff-graphicspath-conversion" >}})
+### [Aspose.Imaging Java: TIFF 경로를 GraphicsPath로 변환 - 단계별 가이드](/imaging/ko/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
 Aspose.Imaging for Java를 사용하여 TIFF 경로 리소스를 `GraphicsPath`로 변환하는 방법을 배웁니다. TIFF 이미지의 벡터 그래픽을 손쉽게 처리하는 데 적합합니다.
 
-### [Aspose.Imaging을 사용한 Java 베지어 곡선 그리기 - 종합 가이드]({{< relref "master-bezier-curves-java-aspose-imaging" >}})
+### [Aspose.Imaging을 사용한 Java 베지어 곡선 그리기 - 종합 가이드](/imaging/ko/java/advanced-drawing-graphics/master-bezier-curves-java-aspose-imaging/)
 Aspose.Imaging을 사용하여 Java에서 놀라운 Bézier 곡선을 만드는 방법을 배웁니다. 이 가이드는 설정, 구성 및 부드러운 그래픽을 위한 실용적인 적용 사례를 다룹니다.
 
-### [Aspose.Imaging을 사용한 Java 효율적인 이미지 이진화: Otsu 임계값 가이드]({{< relref "aspose-imaging-java-otsu-thresholding-guide" >}})
+### [Aspose.Imaging을 사용한 Java 효율적인 이미지 이진화: Otsu 임계값 가이드](/imaging/ko/java/advanced-drawing-graphics/aspose-imaging-java-otsu-thresholding-guide/)
 Aspose.Imaging for Java를 사용하여 이미지를 이진화하는 방법을 알아봅니다. 이미지 로드, 캐싱 및 Otsu 임계값 기법에 대해 배우고, 오늘 바로 Java 프로젝트를 향상시키세요!
 
-### [Aspose.Imaging을 사용한 Java 이미지 처리 마스터: 로드 및 저장 진행 상황 추적]({{< relref "master-image-processing-aspose-imaging-java" >}})
+### [Aspose.Imaging을 사용한 Java 이미지 처리 마스터: 로드 및 저장 진행 상황 추적](/imaging/ko/java/advanced-drawing-graphics/master-image-processing-aspose-imaging-java/)
 Aspose.Imaging for Java를 사용하여 이미지 로드 및 저장 진행 상황을 효율적으로 추적하는 방법을 배웁니다. 고급 그래픽 처리를 통해 Java 애플리케이션을 최적화하세요.
 
 ## 추가 리소스
@@ -115,8 +115,8 @@ Aspose.Imaging for Java를 사용하여 이미지 로드 및 저장 진행 상�
 - [Aspose.Imaging 포럼](https://forum.aspose.com/c/imaging)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 라이선스](https://purchase.aspose.com/temporary-license/)
-- [Aspose.Imaging for Java로 고급 드로잉 만들기 배우기](/imaging/java/advanced-drawing-graphics/)
-- [Java 이미지 처리 튜토리얼: 고급 이미지 조작 기술](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
+- [Aspose.Imaging for Java로 고급 드로잉 만들기 배우기](/imaging/ko/java/advanced-drawing-graphics/)
+- [Java 이미지 처리 튜토리얼: 고급 이미지 조작 기술](/imaging/ko/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
 - [Java 이미지 처리 튜토리얼 - Aspose.Imaging for Java를 사용한 멀티스레드 이미지 내보내기](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 
 ## 자주 묻는 질문
@@ -169,4 +169,4 @@ try (Image image = Image.create(options)) {
 
 - [Aspose.Imaging for Java: SVG를 PNG로 변환 및 이미지에 그리기](/imaging/java/image-creation-drawing/aspose-imaging-svg-to-png-java-draw-images/)
 - [Aspose.Imaging for Java를 사용하여 EMF 캔버스에 래스터 이미지 그리기](/imaging/java/image-creation-drawing/load-draw-raster-images-emf-canvas-aspose-imaging-java/)
-- [Aspose Imaging Java 고급 이미지 조작](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
+- [Aspose Imaging Java 고급 이미지 조작](/imaging/ko/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)

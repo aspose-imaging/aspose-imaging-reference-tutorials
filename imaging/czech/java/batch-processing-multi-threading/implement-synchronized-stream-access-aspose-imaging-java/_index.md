@@ -140,9 +140,6 @@ Načtěte svůj obrázek do `ByteArrayInputStream`, obalte jej pomocí `StreamCo
 **Přímá odpověď:** Pro vytvoření synchronizovaného streamu v Javě s Aspose.Imaging vytvořte instanci `StreamContainer` kolem vašeho zdrojového streamu a zamkněte `streamContainer.getSyncRoot()` během provádění I/O; to zajišťuje výlučný přístup a zabraňuje závodům o data. Zámek je lehký a stačí chránit jen krátkou I/O část, těžké zpracování obrázku ponechat mimo zámek pro optimální propustnost.
 
 `StreamContainer` je obal Aspose.Imaging, který poskytuje vestavěný synchronizační objekt pro jakýkoli `InputStream` nebo `OutputStream`.  
-```text
-// definition anchor: the StreamContainer class is Aspose.Imaging's thread‑safe wrapper for streams.
-```
 Poté provedete čtení/zápis uvnitř bloku `synchronized (streamContainer.getSyncRoot())`, zavoláte API Aspose.Imaging pro načtení nebo uložení obrázku a nakonec se zámek automaticky uvolní po skončení bloku.
 
 #### Vysvětlení klíčových konceptů

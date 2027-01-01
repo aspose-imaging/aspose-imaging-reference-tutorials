@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET kullanarak DICOM görüntülerini nasıl verimli bir şekilde çevireceğinizi öğrenin. Bu kılavuz, çevrilmiş görüntüleri net adımlar ve kod örnekleriyle kurulum, işleme ve kaydetmeyi kapsar."
 "title": "Tıbbi Görüntüleme Uygulamalarında Aspose.Imaging for .NET Kullanılarak DICOM Görüntülerinin Nasıl Tersine Çevrileceği"

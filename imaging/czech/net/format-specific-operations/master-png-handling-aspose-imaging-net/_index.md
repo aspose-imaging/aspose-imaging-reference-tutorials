@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Naučte se, jak efektivně spravovat obrázky PNG pomocí Aspose.Imaging pro .NET. Tato příručka se zabývá načítáním, úpravami a ukládáním souborů PNG při zachování kvality."
 "title": "Zvládněte práci s PNG pomocí Aspose.Imaging pro .NET – podrobný návod"

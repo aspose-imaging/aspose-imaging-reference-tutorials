@@ -148,8 +148,7 @@ Dalam tutorial ini, Anda telah mempelajari cara membuat gambar TIFF dengan kompr
 
 Siap untuk menyelami lebih dalam? Kunjungi situs kami [Bagian FAQ](#faq-section) untuk wawasan lebih dalam.
 
-## Bagian FAQ
-
+## Bagian FAQ {#faq-section}
 **Q1**:Dapatkah saya menggunakan jenis kompresi lain dengan Aspose.Imaging?
 - **A**: Ya, Aspose.Imaging mendukung berbagai kompresi TIFF seperti LZW dan PackBits. Lihat dokumentasi untuk informasi lebih lanjut.
 

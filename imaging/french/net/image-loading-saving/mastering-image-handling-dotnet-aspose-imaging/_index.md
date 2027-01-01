@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Apprenez à charger et enregistrer efficacement des images au format PNG avec Aspose.Imaging pour .NET. Ce guide couvre les techniques de chargement, de manipulation et d'enregistrement."
 "title": "Maîtrisez la gestion des images dans .NET avec Aspose.Imaging: chargez et enregistrez facilement des images PNG"

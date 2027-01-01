@@ -148,8 +148,7 @@ I den här handledningen har du lärt dig hur du skapar en TIFF-bild med AdobeDe
 
 Redo att dyka djupare? Gå till vår [FAQ-sektion](#faq-section) för mer insikter.
 
-## FAQ-sektion
-
+## FAQ-sektion {#faq-section}
 **Q1**Kan jag använda andra typer av komprimering med Aspose.Imaging?
 - **En**Ja, Aspose.Imaging stöder olika TIFF-komprimeringar som LZW och PackBits. Se dokumentationen för mer information.
 

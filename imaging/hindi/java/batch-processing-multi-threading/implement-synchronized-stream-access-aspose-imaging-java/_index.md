@@ -139,9 +139,6 @@ JAR जोड़ने के बाद, एक `License` इंस्टें�
 **Direct answer:** Aspose.Imaging के साथ Java में सिंक्रनाइज़्ड स्ट्रीम बनाने के लिए, अपने स्रोत स्ट्रीम के चारों ओर एक `StreamContainer` इंस्टैंसिएट करें और I/O करने के दौरान `streamContainer.getSyncRoot()` पर लॉक करें; यह एक्सक्लूसिव एक्सेस सुनिश्चित करता है और डेटा रेस को रोकता है। लॉक हल्का है, और आपको केवल छोटे I/O सेक्शन की सुरक्षा करनी होती है, जबकि भारी इमेज प्रोसेसिंग को लॉक के बाहर रखकर थ्रूपुट को ऑप्टिमाइज़ किया जाता है।
 
 `StreamContainer` Aspose.Imaging का रैपर है जो किसी भी `InputStream` या `OutputStream` के लिए बिल्ट‑इन सिंक्रनाइज़ेशन ऑब्जेक्ट प्रदान करता है।  
-```text
-// definition anchor: the StreamContainer class is Aspose.Imaging's thread‑safe wrapper for streams.
-```
 आप फिर `synchronized (streamContainer.getSyncRoot())` ब्लॉक के अंदर पढ़/लिख करते हैं, Aspose.Imaging API को इमेज लोड या सेव करने के लिए कॉल करते हैं, और ब्लॉक समाप्त होने पर लॉक स्वचालित रूप से रिलीज़ हो जाता है।
 
 #### मुख्य अवधारणाओं की व्याख्या

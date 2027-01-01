@@ -138,8 +138,8 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 
 無料トライアルで機能を試した後、長期利用の場合は一時ライセンスの取得またはフルライセンスの購入をご検討ください:
 - **無料トライアル:** [Aspose Imaging Java Releases](/imaging/java/) からダウンロードしてライブラリを試せます。
-- **一時ライセンス:** [Aspose Temporary License Page](/purchase/temporary-license/) から取得。
-- **購入:** 永続的なソリューションが必要な場合は、[Aspose Purchase](/purchase/buy) にアクセスしてください。
+- **一時ライセンス:** [Aspose Temporary License Page](https://purchase.aspose.com/temporary-license/) から取得。
+- **購入:** 永続的なソリューションが必要な場合は、[Aspose Purchase](https://purchase.aspose.com/buy) にアクセスしてください。
 
 Aspose.Imaging をプロジェクトに統合し、必要なライセンスを設定したら、マルチページ TIFF 作成ガイドの実装を開始できます。
 
@@ -285,13 +285,13 @@ A: ページをバッチ処理し、定期的に `System.gc()` を呼び出す�
 
 ## リソース
 
-- [Aspose.Imaging for Java Documentation](/reference/imaging/java/)
+- [Aspose.Imaging for Java Documentation](https://reference.aspose.com/imaging/java/)
 - [Download Latest Version](/imaging/java/)
-- [Purchase Licensing Options](/purchase/buy)
+- [Purchase Licensing Options](https://purchase.aspose.com/buy)
 - [Start with a Free Trial](/imaging/java/)
-- [Temporary License Information](/purchase/temporary-license/)
-- [Community Support and Forums](/forum/imaging/14)
-- [Aspose Purchase](/purchase/buy)
+- [Temporary License Information](https://purchase.aspose.com/temporary-license/)
+- [Community Support and Forums](https://forum.aspose.com/c/imaging/10)
+- [Aspose Purchase](https://purchase.aspose.com/buy)
 
 これらのリソースを活用して、Aspose.Imaging for Java の理解を深め、プロジェクトに効果的に適用してください。Happy coding!
 

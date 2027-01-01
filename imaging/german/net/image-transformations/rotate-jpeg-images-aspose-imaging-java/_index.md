@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Erfahren Sie, wie Sie JPEG-Bilder mit Aspose.Imaging für Java um 270 Grad drehen. Diese Anleitung beschreibt das effiziente Laden, Drehen und Speichern von Bildern."
 "title": "Drehen Sie JPEG-Bilder mit Aspose.Imaging in Java – Eine Schritt-für-Schritt-Anleitung"

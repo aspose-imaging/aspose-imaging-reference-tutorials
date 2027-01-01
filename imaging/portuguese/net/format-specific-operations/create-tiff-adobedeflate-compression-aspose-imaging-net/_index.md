@@ -146,7 +146,7 @@ Neste tutorial, você aprendeu a criar uma imagem TIFF com compactação AdobeDe
 - Tente implementar essas técnicas em seus próprios projetos.
 - Explore recursos adicionais da biblioteca Aspose.Imaging.
 
-Pronto para mergulhar mais fundo? Acesse nosso [Seção de perguntas frequentes](#faq-section) para mais informações.
+Pronto para mergulhar mais fundo? Acesse nosso Seção de perguntas frequentes para mais informações.
 
 ## Seção de perguntas frequentes
 
