@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Erfahren Sie, wie Sie DICOM-Bilder mit Aspose.Imaging für .NET effizient spiegeln. Diese Anleitung beschreibt die Einrichtung, Verarbeitung und Speicherung gespiegelter Bilder mit klaren Schritten und Codebeispielen."
 "title": "So spiegeln Sie DICOM-Bilder mit Aspose.Imaging für .NET in medizinischen Bildgebungsanwendungen"

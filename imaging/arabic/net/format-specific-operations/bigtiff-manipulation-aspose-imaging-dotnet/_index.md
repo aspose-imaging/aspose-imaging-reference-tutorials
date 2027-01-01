@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "تعلّم كيفية تحميل صور BigTIFF وتعديلها وحفظها بكفاءة باستخدام Aspose.Imaging for .NET. حسّن أداء تطبيقك باتباع دليلنا المفصل."
 "title": "إتقان معالجة صور BigTIFF في .NET باستخدام Aspose.Imaging"

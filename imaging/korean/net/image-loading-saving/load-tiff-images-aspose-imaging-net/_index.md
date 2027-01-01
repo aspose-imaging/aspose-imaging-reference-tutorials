@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET을 사용하여 고해상도 TIFF 이미지를 로드하고 관리하는 방법을 알아보세요. 이 가이드에서는 단계별 지침, 실용적인 응용 프로그램 및 성능 최적화 팁을 제공합니다."
 "title": "Aspose.Imaging for .NET을 사용하여 TIFF 이미지를 효율적으로 로드하는 단계별 가이드"

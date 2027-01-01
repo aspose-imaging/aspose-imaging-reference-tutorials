@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET を使用して DICOM 画像のサイズを比例的に変更し、医療用画像処理ワークフローの品質と効率を維持する方法を学習します。"
 "title": "Aspose.Imaging for .NET による DICOM 画像の比例サイズ変更の完全ガイド"

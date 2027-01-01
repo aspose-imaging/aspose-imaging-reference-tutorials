@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Tanulja meg, hogyan kezelheti hatékonyan a PNG képeket az Aspose.Imaging for .NET segítségével. Ez az útmutató a PNG fájlok betöltését, módosítását és mentését ismerteti a minőség megőrzése mellett."
 "title": "PNG-kezelés elsajátítása az Aspose.Imaging for .NET segítségével – lépésről lépésre útmutató"

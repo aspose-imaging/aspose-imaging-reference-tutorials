@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Tanuld meg, hogyan lehet hatékonyan DICOM képeket tükrözni az Aspose.Imaging for .NET segítségével. Ez az útmutató a tükrözött képek beállítását, feldolgozását és mentését mutatja be világos lépésekkel és kódpéldákkal."
 "title": "DICOM képek tükrözése az Aspose.Imaging for .NET használatával orvosi képalkotó alkalmazásokban"

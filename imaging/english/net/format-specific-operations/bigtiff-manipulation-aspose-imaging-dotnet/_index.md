@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Master BigTIFF Image Manipulation in .NET Using Aspose.Imaging"
 description: "Learn how to efficiently load, modify, and save BigTIFF images using Aspose.Imaging for .NET. Enhance your application's performance with our step-by-step guide."
 date: "2025-06-03"

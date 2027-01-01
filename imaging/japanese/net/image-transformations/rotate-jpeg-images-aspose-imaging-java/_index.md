@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Aspose.Imaging for Javaを使用してJPEG画像を270度回転させる方法を学びましょう。このガイドでは、画像の読み込み、回転、保存を効率的に行う方法について説明します。"
 "title": "JavaでAspose.Imagingを使用してJPEG画像を回転するステップバイステップガイド"

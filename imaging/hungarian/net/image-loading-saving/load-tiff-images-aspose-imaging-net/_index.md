@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Ismerje meg, hogyan tölthet be és kezelhet nagy felbontású TIFF képeket az Aspose.Imaging for .NET segítségével. Ez az útmutató lépésről lépésre bemutatja a részleteket, gyakorlati alkalmazásokat és teljesítményoptimalizálási tippeket tartalmaz."
 "title": "TIFF képek hatékony betöltése az Aspose.Imaging for .NET segítségével – lépésről lépésre útmutató"

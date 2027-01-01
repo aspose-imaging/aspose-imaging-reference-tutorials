@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Scopri come gestire in modo efficiente le operazioni sui file nelle applicazioni Java con le librerie Aspose. Questa guida illustra la lettura, la scrittura e l'integrazione di Aspose.Imaging con Java."
 "title": "Padroneggiare l'I/O dei file Java utilizzando le librerie Aspose: una guida completa per il caricamento e il salvataggio delle immagini"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Aprenda a inverter imagens DICOM com eficiência usando o Aspose.Imaging para .NET. Este guia aborda a configuração, o processamento e o salvamento de imagens invertidas com etapas claras e exemplos de código."
 "title": "Como inverter imagens DICOM usando Aspose.Imaging for .NET em aplicativos de imagem médica"

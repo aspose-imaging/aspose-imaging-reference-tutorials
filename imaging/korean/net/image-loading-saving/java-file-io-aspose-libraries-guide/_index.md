@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Aspose 라이브러리를 사용하여 Java 애플리케이션에서 파일 작업을 효율적으로 관리하는 방법을 알아보세요. 이 가이드에서는 Aspose.Imaging을 Java에서 읽고, 쓰고, 통합하는 방법을 다룹니다."
 "title": "Aspose 라이브러리를 활용한 Java 파일 I/O 마스터하기: 이미지 로딩 및 저장을 위한 완벽한 가이드"

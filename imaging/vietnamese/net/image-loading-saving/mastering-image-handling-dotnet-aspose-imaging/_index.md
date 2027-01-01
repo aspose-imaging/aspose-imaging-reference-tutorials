@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tải và lưu hình ảnh hiệu quả dưới dạng PNG bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm các kỹ thuật tải, thao tác và lưu."
 "title": "Làm chủ xử lý hình ảnh trong .NET với Aspose.Imaging: Tải và lưu hình ảnh PNG dễ dàng"

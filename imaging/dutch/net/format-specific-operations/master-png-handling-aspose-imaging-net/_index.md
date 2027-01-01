@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Leer hoe u PNG-afbeeldingen efficiënt kunt beheren met Aspose.Imaging voor .NET. Deze handleiding behandelt het laden, wijzigen en opslaan van PNG-bestanden met behoud van kwaliteit."
 "title": "PNG-verwerking onder de knie krijgen met Aspose.Imaging voor .NET: een stapsgewijze handleiding"

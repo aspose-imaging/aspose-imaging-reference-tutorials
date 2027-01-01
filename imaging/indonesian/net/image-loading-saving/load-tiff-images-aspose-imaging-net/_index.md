@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Pelajari cara memuat dan mengelola gambar TIFF beresolusi tinggi menggunakan Aspose.Imaging untuk .NET. Panduan ini menyediakan petunjuk langkah demi langkah, aplikasi praktis, dan kiat pengoptimalan kinerja."
 "title": "Memuat Gambar TIFF Secara Efisien dengan Aspose.Imaging untuk .NET: Panduan Langkah demi Langkah"

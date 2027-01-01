@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "學習如何使用 Aspose.Imaging 優化 .NET 應用程式中的圖像處理。探索高效的載入、快取和裁剪技術，以獲得更佳效能。"
 "title": "掌握使用 Aspose.Imaging .NET 進行影像最佳化的載入、快取和裁剪技術"

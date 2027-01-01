@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Dowiedz się, jak skutecznie odwracać obrazy DICOM za pomocą Aspose.Imaging dla .NET. Ten przewodnik obejmuje konfigurację, przetwarzanie i zapisywanie odwróconych obrazów z jasnymi krokami i przykładami kodu."
 "title": "Jak odwracać obrazy DICOM za pomocą Aspose.Imaging dla .NET w aplikacjach do obrazowania medycznego"

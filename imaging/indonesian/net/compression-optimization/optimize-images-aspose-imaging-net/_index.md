@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Pelajari cara mengoptimalkan penanganan gambar dalam aplikasi .NET menggunakan Aspose.Imaging. Temukan teknik pemuatan, penyimpanan sementara, pemotongan yang efisien untuk kinerja yang lebih baik."
 "title": "Menguasai Optimasi Gambar dengan Teknik Pemuatan, Penembolokan, dan Pemotongan Aspose.Imaging .NET"

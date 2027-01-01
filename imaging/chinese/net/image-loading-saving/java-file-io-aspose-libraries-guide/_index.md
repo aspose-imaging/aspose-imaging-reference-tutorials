@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "学习如何使用 Aspose 库高效管理 Java 应用程序中的文件操作。本指南涵盖了 Aspose.Imaging 的读取、写入以及与 Java 的集成。"
 "title": "使用 Aspose 库掌握 Java 文件 I/O — 图像加载和保存完整指南"

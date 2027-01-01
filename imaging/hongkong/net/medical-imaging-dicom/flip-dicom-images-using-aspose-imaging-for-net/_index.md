@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "學習如何使用 Aspose.Imaging for .NET 高效翻轉 DICOM 影像。本指南涵蓋翻轉影像的設定、處理和保存，並提供清晰的步驟和程式碼範例。"
 "title": "如何在醫學影像應用程式中使用 Aspose.Imaging for .NET 翻轉 DICOM 影像"

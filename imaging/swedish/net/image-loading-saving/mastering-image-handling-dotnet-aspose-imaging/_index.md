@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Lär dig hur du effektivt laddar och sparar bilder som PNG med Aspose.Imaging för .NET. Den här guiden behandlar tekniker för att ladda, manipulera och spara."
 "title": "Bemästra bildhantering i .NET med Aspose.Imaging. Ladda och spara PNG-bilder enkelt."

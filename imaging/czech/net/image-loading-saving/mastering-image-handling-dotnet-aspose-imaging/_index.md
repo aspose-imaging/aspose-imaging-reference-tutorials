@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Naučte se, jak efektivně načítat a ukládat obrázky ve formátu PNG pomocí Aspose.Imaging pro .NET. Tato příručka se zabývá technikami načítání, manipulace a ukládání."
 "title": "Zvládněte práci s obrázky v .NET s Aspose.Imaging – snadné načítání a ukládání obrázků PNG"

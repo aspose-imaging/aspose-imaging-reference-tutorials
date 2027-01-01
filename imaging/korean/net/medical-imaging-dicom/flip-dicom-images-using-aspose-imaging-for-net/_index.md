@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET을 사용하여 DICOM 이미지를 효율적으로 반전하는 방법을 알아보세요. 이 가이드에서는 반전된 이미지를 설정, 처리 및 저장하는 방법을 명확한 단계와 코드 예제를 통해 다룹니다."
 "title": "의료 영상 애플리케이션에서 Aspose.Imaging for .NET을 사용하여 DICOM 이미지를 반전하는 방법"

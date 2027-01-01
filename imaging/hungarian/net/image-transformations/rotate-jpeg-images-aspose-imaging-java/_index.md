@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Tanuld meg, hogyan forgathatod el a JPEG képeket 270 fokkal az Aspose.Imaging for Java segítségével. Ez az útmutató a képek hatékony betöltését, forgatását és mentését ismerteti."
 "title": "JPEG képek forgatása az Aspose.Imaging használatával Java nyelven – lépésről lépésre útmutató"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Ismerje meg, hogyan kezelheti hatékonyan a fájlműveleteket Java alkalmazásokban az Aspose könyvtárak segítségével. Ez az útmutató az Aspose.Imaging Java-val való olvasását, írását és integrálását tárgyalja."
 "title": "Master Java fájl I/O Aspose könyvtárak használatával; Teljes körű útmutató a képek betöltéséhez és mentéséhez"

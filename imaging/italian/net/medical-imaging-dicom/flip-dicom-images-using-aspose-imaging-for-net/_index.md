@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Scopri come capovolgere in modo efficiente le immagini DICOM utilizzando Aspose.Imaging per .NET. Questa guida illustra la configurazione, l'elaborazione e il salvataggio delle immagini capovolte con passaggi chiari ed esempi di codice."
 "title": "Come capovolgere le immagini DICOM utilizzando Aspose.Imaging per .NET nelle applicazioni di imaging medico"

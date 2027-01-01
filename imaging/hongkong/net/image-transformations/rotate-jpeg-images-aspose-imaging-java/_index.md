@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "學習如何使用 Aspose.Imaging for Java 將 JPEG 影像旋轉 270 度。本指南涵蓋如何有效地載入、旋轉和儲存影像。"
 "title": "使用 Java 中的 Aspose.Imaging 旋轉 JPEG 影像 — 逐步指南"

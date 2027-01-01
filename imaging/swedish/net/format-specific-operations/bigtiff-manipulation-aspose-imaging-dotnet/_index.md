@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Lär dig hur du effektivt laddar, modifierar och sparar BigTIFF-bilder med Aspose.Imaging för .NET. Förbättra din applikations prestanda med vår steg-för-steg-guide."
 "title": "Bemästra BigTIFF-bildmanipulation i .NET med hjälp av Aspose.Imaging"

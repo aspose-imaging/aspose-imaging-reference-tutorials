@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET kullanarak DICOM görüntülerinin orantılı olarak nasıl yeniden boyutlandırılacağını öğrenin; tıbbi görüntüleme iş akışlarında kalite ve verimliliği koruyun."
 "title": "Aspose.Imaging for .NET ile Orantılı DICOM Görüntü Yeniden Boyutlandırma: Tam Bir Kılavuz"

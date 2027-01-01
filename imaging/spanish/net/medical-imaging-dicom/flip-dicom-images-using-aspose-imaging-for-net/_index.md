@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Aprenda a voltear imágenes DICOM eficientemente con Aspose.Imaging para .NET. Esta guía explica cómo configurar, procesar y guardar imágenes volteadas con pasos claros y ejemplos de código."
 "title": "Cómo voltear imágenes DICOM con Aspose.Imaging para .NET en aplicaciones de imágenes médicas"

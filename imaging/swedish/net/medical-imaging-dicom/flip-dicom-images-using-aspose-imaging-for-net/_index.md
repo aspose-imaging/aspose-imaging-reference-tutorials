@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Lär dig hur du effektivt kan vända DICOM-bilder med Aspose.Imaging för .NET. Den här guiden beskriver hur man konfigurerar, bearbetar och sparar vända bilder med tydliga steg och kodexempel."
 "title": "Hur man vänder DICOM-bilder med Aspose.Imaging för .NET i medicinska bildapplikationer"

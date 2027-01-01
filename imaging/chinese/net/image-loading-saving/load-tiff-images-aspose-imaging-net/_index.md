@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "了解如何使用 Aspose.Imaging for .NET 加载和管理高分辨率 TIFF 图像。本指南提供分步说明、实际应用和性能优化技巧。"
 "title": "使用 Aspose.Imaging for .NET 高效加载 TIFF 图像——分步指南"

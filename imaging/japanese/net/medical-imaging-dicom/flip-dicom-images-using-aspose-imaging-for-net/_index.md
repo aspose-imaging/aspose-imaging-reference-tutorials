@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET を使用して、DICOM 画像を効率的に反転する方法を学びましょう。このガイドでは、設定、処理、そして反転した画像の保存について、分かりやすい手順とコード例を用いて解説します。"
 "title": "医用画像処理アプリケーションで Aspose.Imaging for .NET を使用して DICOM 画像を反転する方法"

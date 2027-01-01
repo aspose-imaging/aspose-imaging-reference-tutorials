@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Tìm hiểu cách lật ảnh DICOM hiệu quả bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm thiết lập, xử lý và lưu ảnh lật với các bước rõ ràng và ví dụ về mã."
 "title": "Cách lật ảnh DICOM bằng Aspose.Imaging cho .NET trong ứng dụng hình ảnh y tế"

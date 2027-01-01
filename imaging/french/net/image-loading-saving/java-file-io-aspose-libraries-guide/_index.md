@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Apprenez à gérer efficacement les opérations sur les fichiers dans les applications Java avec les bibliothèques Aspose. Ce guide couvre la lecture, l'écriture et l'intégration d'Aspose.Imaging avec Java."
 "title": "Maîtriser les E/S de fichiers Java à l'aide des bibliothèques Aspose: un guide complet pour le chargement et l'enregistrement d'images"

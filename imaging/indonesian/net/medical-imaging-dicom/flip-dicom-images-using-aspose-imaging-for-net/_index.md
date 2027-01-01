@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Pelajari cara membalik gambar DICOM secara efisien menggunakan Aspose.Imaging untuk .NET. Panduan ini mencakup pengaturan, pemrosesan, dan penyimpanan gambar terbalik dengan langkah-langkah dan contoh kode yang jelas."
 "title": "Cara Membalik Gambar DICOM Menggunakan Aspose.Imaging untuk .NET dalam Aplikasi Pencitraan Medis"

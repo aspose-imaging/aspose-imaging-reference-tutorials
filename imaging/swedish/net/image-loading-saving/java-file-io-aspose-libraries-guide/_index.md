@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Lär dig hur du effektivt hanterar filoperationer i Java-applikationer med Aspose-bibliotek. Den här guiden behandlar läsning, skrivning och integrering av Aspose.Imaging med Java."
 "title": "Master Java File I/O med Aspose Libraries: En komplett guide för att ladda och spara bilder"

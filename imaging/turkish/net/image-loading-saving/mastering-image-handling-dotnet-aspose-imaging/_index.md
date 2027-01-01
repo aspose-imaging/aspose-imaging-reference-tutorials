@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET kullanarak görüntüleri PNG olarak nasıl verimli bir şekilde yükleyeceğinizi ve kaydedeceğinizi öğrenin. Bu kılavuz yükleme, düzenleme ve kaydetme tekniklerini kapsar."
 "title": "Aspose.Imaging ile .NET'te Usta Görüntü İşleme: PNG Görüntülerini Kolayca Yükleyin ve Kaydedin"

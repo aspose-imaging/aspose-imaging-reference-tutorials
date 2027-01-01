@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Tìm hiểu cách quản lý hiệu quả hình ảnh PNG bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm việc tải, sửa đổi và lưu tệp PNG trong khi vẫn giữ nguyên chất lượng."
 "title": "Làm chủ xử lý PNG với Aspose.Imaging cho .NET: Hướng dẫn từng bước"

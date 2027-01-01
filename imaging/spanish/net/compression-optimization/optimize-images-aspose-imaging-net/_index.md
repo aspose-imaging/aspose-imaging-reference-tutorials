@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Aprenda a optimizar el manejo de imágenes en aplicaciones .NET con Aspose.Imaging. Descubra técnicas eficientes de carga, almacenamiento en caché y recorte para un mejor rendimiento."
 "title": "Domine la optimización de imágenes con Aspose.Imaging .NET: técnicas de carga, almacenamiento en caché y recorte"

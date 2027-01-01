@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Dowiedz się, jak efektywnie zarządzać operacjami plików w aplikacjach Java z bibliotekami Aspose. Ten przewodnik obejmuje czytanie, pisanie i integrowanie Aspose.Imaging z Java."
 "title": "Opanuj obsługę plików Java I/O za pomocą bibliotek Aspose — kompletny przewodnik po ładowaniu i zapisywaniu obrazów"

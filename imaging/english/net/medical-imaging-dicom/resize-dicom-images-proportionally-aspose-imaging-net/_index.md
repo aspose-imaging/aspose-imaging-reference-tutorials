@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Proportional DICOM Image Resizing with Aspose.Imaging for .NET: A Complete Guide"
 description: "Learn how to resize DICOM images proportionally using Aspose.Imaging for .NET, maintaining quality and efficiency in medical imaging workflows."
 date: "2025-06-03"

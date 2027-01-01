@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-06-03"
 "description": "Naučte se, jak efektivně spravovat operace se soubory v aplikacích Java pomocí knihoven Aspose. Tato příručka se zabývá čtením, zápisem a integrací knihovny Aspose.Imaging s Javou."
 "title": "Zvládnutí souborového I/O v Javě pomocí knihoven Aspose - Kompletní průvodce načítáním a ukládáním obrázků"
